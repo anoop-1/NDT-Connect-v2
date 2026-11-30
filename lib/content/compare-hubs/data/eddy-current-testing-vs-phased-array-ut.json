@@ -1,0 +1,281 @@
+{
+ "slug": "eddy-current-testing-vs-phased-array-ut",
+ "methodA": "Eddy Current Testing",
+ "methodB": "Phased Array Ultrasonic Testing",
+ "shortA": "ECT",
+ "shortB": "PAUT",
+ "updated": "2026-11-30",
+ "title": "Eddy Current vs PAUT: Surface Crack Screening or Full-Volume Ultrasonic Inspection?",
+ "metaTitle": "Eddy Current (ECT/ECA) vs PAUT: Which to Use and When",
+ "description": "Eddy current testing and eddy current array vs phased array UT: depth reach, coatings, materials, sizing, ASTM E3052 / E690 / E2700 and how to choose.",
+ "quickAnswer": "**Eddy current** is a near-surface method: it finds and sizes surface-breaking cracks quickly, works through paint and thin non-conductive coatings, needs no couplant and is the standard tool for non-magnetic heat-exchanger tubing [1][6][8]. Its reach falls off exponentially with depth because of the skin effect [3]. **PAUT** examines the full volume — buried lack of fusion, root cracks, corrosion on the far wall — but needs couplant and access to a suitable surface [9]. On welds the two are complementary: ECA for the cap and toes, PAUT for the body and root.",
+ "keyFacts": [
+  {
+   "label": "Depth reach",
+   "value": "ECT: strongest at the surface, decaying exponentially; standard depth of penetration is where current density falls to 37% of the surface value [3]. PAUT: through the full wall [9]."
+  },
+  {
+   "label": "Coatings",
+   "value": "ECA weld practice ASTM E3052 allows non-magnetic, non-conductive coatings up to about 5 mm (typical) [2]; commercial probes report crack detection through up to 3 mm of paint [8]."
+  },
+  {
+   "label": "Couplant",
+   "value": "ECT: none. PAUT: required between probe or wedge and surface [9]."
+  },
+  {
+   "label": "Key standards",
+   "value": "ASTM E3052 (ECA on carbon-steel welds) [1], ASTM E690 (in-situ tubing) [6], ASME Section V Article 8 [11]; PAUT: ASTM E2700 [9], ISO 13588 [10]."
+  }
+ ],
+ "matrix": {
+  "caption": "Eddy current vs phased array UT — what each method is good at",
+  "rows": [
+   [
+    "Physics",
+    "Induced currents in a conductor; flaws disturb current flow and coil impedance [3]",
+    "Steered, focused ultrasonic beams from a multi-element probe [12]"
+   ],
+   [
+    "Detection zone",
+    "Surface and near-surface; sensitivity drops with depth (skin effect) [3]",
+    "Full volume: surface, mid-wall, root and far wall [9]"
+   ],
+   [
+    "Coatings and paint",
+    "Can inspect through non-conductive coatings with lift-off compensation [1][8]",
+    "Coatings affect coupling and sound transmission; usually needs prepared surface"
+   ],
+   [
+    "Materials",
+    "Electrically conductive materials; ferromagnetic steels need special probes or compensation [5]",
+    "Most metals; coarse-grained/austenitic welds need specific techniques [10]"
+   ],
+   [
+    "Couplant and surface prep",
+    "None; minimal cleaning [7]",
+    "Couplant required; scanning surface prepared [9]"
+   ],
+   [
+    "Crack sizing",
+    "Length and depth of surface-breaking cracks with suitable ECA systems [1]",
+    "Length and height of embedded and surface flaws; sizing needs caution [9]"
+   ],
+   [
+    "Data record",
+    "ECA produces encoded C-scan images and stored data [7]",
+    "Encoded S-/E-/C-scans and stored data [9]"
+   ],
+   [
+    "Best fit",
+    "Weld toes and caps in service, fatigue cracks, tubing, aerospace fasteners and skins",
+    "Weld volume, buried fusion flaws, root and corrosion, RT replacement"
+   ]
+  ]
+ },
+ "chooseA": [
+  "You are hunting surface-breaking fatigue or stress-corrosion cracks at weld toes and want to avoid stripping paint — ASTM E3052 covers coated carbon-steel welds [1][2].",
+  "You need to inspect hundreds of non-magnetic heat-exchanger tubes from the inside quickly (ASTM E690) [6].",
+  "Couplant is undesirable or impractical, or the surface is wet, cold or awkward for ultrasonic contact [7].",
+  "You want a faster, recordable alternative to magnetic particle on in-service welds — ECA records crack length and depth that MT does not [7]."
+ ],
+ "chooseB": [
+  "The flaws that matter are embedded — lack of fusion, slag, incomplete penetration or root cracks — out of eddy-current reach [3][13].",
+  "You need code acceptance for weld volume examination or UT in lieu of RT, which uses PAUT/TOFD rather than eddy current [9][10].",
+  "Corrosion or erosion is on the far (inside) wall of a thick component and you need remaining-wall values.",
+  "The material is thick ferritic steel where eddy-current penetration is very shallow because of high permeability [3][5]."
+ ],
+ "sections": [
+  {
+   "id": "physics",
+   "h2": "How each method works",
+   "paragraphs": [
+    "Eddy current testing passes alternating current through a coil near a conductive surface. The changing magnetic field induces circulating currents — eddy currents — in the part. A crack, a change in conductivity or a change in thickness disturbs those currents, which changes the coil's impedance, and the instrument displays that change. Eddy current arrays (ECA) place many coils side by side and multiplex them, so one pass covers a strip of surface and builds a C-scan image [7].",
+    "Phased array UT is an acoustic method. A probe with many elements fires them with timed delays so the ultrasonic beam can be steered through angles and focused at depth; echoes from flaws and boundaries build sectorial and linear images of the volume below the probe [12][9].",
+    "The practical consequence: eddy current looks at the skin of the part very quickly and without contact medium; PAUT looks through the part and needs coupling, set-up and a suitable scanning surface."
+   ]
+  },
+  {
+   "id": "depth",
+   "h2": "Depth: the skin effect sets eddy current's limit",
+   "paragraphs": [
+    "Eddy current density is greatest at the surface and decreases exponentially with depth — the skin effect. The standard depth of penetration, where density has fallen to 37% of the surface value, decreases as frequency, conductivity or permeability increase [3]. Low frequencies push the field deeper but reduce sensitivity to small flaws; high frequencies give excellent near-surface sensitivity but very shallow reach.",
+    "Magnetic permeability has a dominant effect, which is why ferritic steels are harder for conventional eddy current: penetration is very shallow, and permeability variations at welds create noise. Techniques such as magnetic saturation, multi-frequency inspection and differential coils are used to suppress permeability effects [5], and modern weld ECA probes add real-time lift-off compensation [8]. For carbon-steel welds, eddy current is therefore a surface-crack method, not a volumetric one.",
+    "PAUT has no equivalent limit: sound propagates through the full wall of most engineering metals, and ASTM E2700 addresses weld thicknesses from roughly 9 to 200 mm [14]. Coarse-grained and austenitic materials attenuate and scatter sound and need specific techniques [10], but the method remains volumetric."
+   ]
+  },
+  {
+   "id": "welds",
+   "h2": "Weld inspection: complementary, not competing",
+   "paragraphs": [
+    "In-service welds crack most often at the toe and cap, where stress concentrates — exactly the zone eddy current array covers best. ASTM E3052 is a standard practice for examining carbon-steel welds with ECA, covering fatigue cracks and other planar discontinuities at the heat-affected zone, toe and cap, with length and depth sizing of surface-breaking flaws on flush-ground and not-flush-ground welds [1]. It allows a non-magnetic, non-conductive coating up to about 5 mm thick (typical) between sensor and joint [2], and conformable array sensors are normally required when welds are not ground flush [1].",
+    "Eddy current array is increasingly used in place of magnetic particle inspection on painted welds: it avoids stripping and repainting, is less affected by weather, and records defect length and depth for traceability [7]. One vendor reports crack detection through paint up to 3 mm thick with dynamic lift-off compensation [8].",
+    "What ECA cannot do is see inside the weld. Lack of sidewall fusion, inter-run slag, porosity and root defects need volumetric methods. PAUT was shown in an NRC-sponsored study to be much more capable than standard radiography of detecting planar flaws in carbon-steel welds [13]. A complete weld programme often uses ECA for the surface and PAUT for the volume — two quick, recordable techniques instead of MT plus RT."
+   ]
+  },
+  {
+   "id": "tubing",
+   "h2": "Heat-exchanger and condenser tubing",
+   "paragraphs": [
+    "Tubing is eddy current's home territory. ASTM E690 describes in-situ eddy current examination of non-magnetic heat-exchanger tubes using an internal bobbin-type coil, aimed at detecting and evaluating tube-wall degradation during scheduled maintenance or establishing a baseline after installation [6]. Thousands of tubes can be inspected in a shutdown because the probe is pushed and pulled through each tube at speed.",
+    "The standard also flags limitations. With an internal probe, eddy current density falls rapidly with distance from the inner surface, so response to outer-surface flaws is weaker; supports, tube ends and rolled sections cause non-relevant indications, and end effect masks flaws near tube ends [6]. Ferromagnetic tubes generally need other electromagnetic techniques such as remote field testing or ultrasonic IRIS rather than conventional bobbin eddy current. PAUT is rarely used inside small-bore tubes; it is more relevant for tube-to-tubesheet welds and headers. Our [heat exchanger tube inspection guide](/pillars/heat-exchanger-tube-inspection-pillar) covers the full technique selection."
+   ]
+  },
+  {
+   "id": "materials",
+   "h2": "Materials, surface and environment",
+   "paragraphs": [
+    "Eddy current needs an electrically conductive material and responds strongly to conductivity — aluminium is roughly 37% IACS relative to copper, for example [5]. That makes it excellent on aluminium aircraft structure, titanium and stainless tubing, and for conductivity sorting and coating-thickness checks, but useless on non-conductive composites or plastics.",
+    "PAUT works on most metals and many composites, but it needs couplant and a scanning surface the wedge can follow. Rough weld caps, heavy scale, very hot surfaces and confined access all make PAUT slower. ECA's contact-free coils and lack of couplant make it practical in rain, cold or heat and on painted surfaces where ultrasonic coupling would be difficult [7]."
+   ]
+  },
+  {
+   "id": "setup",
+   "h2": "Set-up and calibration: frequency versus focal laws",
+   "paragraphs": [
+    "Set-up effort is a hidden part of the comparison. For eddy current, the key decision is test frequency. Penetration depends on the coil's frequency and the specimen's conductivity and permeability; as frequency rises, the depth of penetration falls [4]. Operators choose a frequency that puts enough current density at the depth of interest while keeping good sensitivity to the smallest crack that matters, then calibrate on a reference standard of the same material with machined notches of known depth. Lift-off — the gap between coil and surface, including paint — produces a strong signal of its own, so the instrument is set so lift-off and crack signals separate clearly on the impedance plane; ASTM E3052 requires the system to monitor lift-off over the range of interest and to keep sensitivity uniform across the array elements [1].",
+    "PAUT set-up revolves around the scan plan: probe and wedge selection, element groups, the angular range or electronic scan, focusing depth, and focal-law calculation, followed by calibration of time base and sensitivity on a reference block and, for encoded work, encoder calibration [9]. Neither method is plug-and-play, but for a crew already equipped, ECA set-up on a known weld type is usually quicker, and its scanning is faster because no couplant has to be managed. That speed difference is one reason ECA has become popular for screening long lengths of in-service weld for surface cracking, with PAUT reserved for areas where volumetric information is needed."
+   ]
+  },
+  {
+   "id": "codes",
+   "h2": "Codes and qualification",
+   "paragraphs": [
+    "Both methods are recognised in ASME Section V — Article 8 for eddy current and Article 4 for ultrasonic examination — but only when the construction or in-service code calls for them [11]. Weld volume acceptance and UT in lieu of RT use ultrasonic techniques, which is why PAUT, not eddy current, appears in those requirements [9][10]. ECA weld examination follows ASTM E3052 [1]; tubing follows ASTM E690 and owner procedures [6].",
+    "Personnel need method-specific qualification: eddy current and ultrasonic testing are separate methods under employer written practices and ISO 9712. ECA and PAUT each add equipment- and software-specific training on top of the base method."
+   ]
+  },
+  {
+   "id": "specify",
+   "h2": "How to choose for your job",
+   "paragraphs": [
+    "Start with the damage mechanism. Surface-breaking fatigue or stress-corrosion cracking at weld toes, fastener holes or tube walls points to eddy current or ECA. Fabrication flaws inside welds, root cracking, or wall loss on the inaccessible side points to PAUT. If both are credible — as on many in-service pressure equipment welds — specify both and let each do what it does well.",
+    "Then check practicalities: coating type and thickness, material (ferritic or not), access, temperature, and whether the client needs encoded data. Ask suppliers to state the detection capability they will demonstrate on a reference block with realistic flaws. Our [EC fill-factor calculator](/tools/ec-fill-factor) helps check bobbin probe sizing for tubing, and the [UT vs PAUT comparison](/compare/ultrasonic-testing-vs-phased-array-ut) explains the ultrasonic side in more depth."
+   ],
+   "bullets": [
+    "Name the damage mechanism and the zone of interest (surface, volume, far wall).",
+    "State coating type and thickness and whether removal is acceptable.",
+    "Give material grade — ferritic steels change the eddy current approach.",
+    "Specify the governing standard (ASTM E3052, E690, E2700, ISO 13588) and acceptance criteria.",
+    "Ask for encoded data delivery for both ECA and PAUT where trending matters."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can eddy current replace ultrasonic testing on welds?",
+   "a": "Only for surface-breaking flaws. Eddy current penetration decays exponentially with depth [3], so embedded lack of fusion, slag and root defects still need a volumetric method such as PAUT [9]."
+  },
+  {
+   "q": "Can eddy current inspect through paint?",
+   "a": "Yes. ASTM E3052 covers ECA through non-magnetic, non-conductive coatings up to about 5 mm (typical) [2], and vendors report crack detection through paint up to 3 mm with lift-off compensation [8]."
+  },
+  {
+   "q": "Does eddy current work on carbon steel?",
+   "a": "Yes, for surface cracks, with suitable probes. High permeability makes penetration very shallow and adds noise, which is handled with saturation, multi-frequency or differential techniques and lift-off compensation [5][8]."
+  },
+  {
+   "q": "Is ECA better than magnetic particle testing?",
+   "a": "For in-service painted welds it is often faster and records crack length and depth without paint removal [7]. MT remains simpler and cheaper for bare welds and is still specified by many codes."
+  },
+  {
+   "q": "Which method is used for heat-exchanger tubes?",
+   "a": "Eddy current with internal probes for non-magnetic tubing, per ASTM E690 [6]. Magnetic tubes usually need remote field testing or ultrasonic IRIS."
+  },
+  {
+   "q": "What is the standard depth of penetration?",
+   "a": "The depth at which eddy current density falls to about 37% of its surface value; it decreases with higher frequency, conductivity or permeability [3]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ASTM E3052-21, Standard Practice for Examination of Carbon Steel Welds Using An Eddy Current Array",
+   "url": "https://store.astm.org/e3052-21.html"
+  },
+  {
+   "title": "iTeh Standards — ASTM E3052-21 summary and preview (coatings up to about 5 mm)",
+   "url": "https://standards.iteh.ai/catalog/standards/astm/93592ce0-1b9a-4552-94a9-37213a6a04d9/astm-e3052-21"
+  },
+  {
+   "title": "Evident — Depth of penetration in eddy current testing",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/eca-tutorial/what-is-eca/depth"
+  },
+  {
+   "title": "TWI — How far can eddy currents penetrate?",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-how-far-can-eddy-currents-penetrate"
+  },
+  {
+   "title": "TWI — What factors affect eddy currents?",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-factors-affect-eddy-currents"
+  },
+  {
+   "title": "ASTM E690-25, In Situ Electromagnetic (Eddy Current) Examination of Nonmagnetic Heat Exchanger Tubes",
+   "url": "https://store.astm.org/e0690-25.html"
+  },
+  {
+   "title": "Evident — Eddy current as an alternative to magnetic particle inspection for carbon steel welds",
+   "url": "https://ims.evidentscientific.com/en/applications/eddy-current-as-an-alternative-to-magnetic-particle-inspection-for-carbon-steel-welds"
+  },
+  {
+   "title": "Evident — Weld inspection through paint with dynamic lift-off compensation",
+   "url": "https://ims.evidentscientific.com/en/insights/weld-inspection-through-paint"
+  },
+  {
+   "title": "ASTM E2700-26, Contact Ultrasonic Testing of Welds Using Phased Arrays",
+   "url": "https://store.astm.org/e2700-26.html"
+  },
+  {
+   "title": "ISO 13588:2019, Ultrasonic testing — Use of automated phased array technology",
+   "url": "https://www.iso.org/standard/72747.html"
+  },
+  {
+   "title": "ASME BPVC Section V — Nondestructive Examination",
+   "url": "https://www.asme.org/codes-standards/find-codes-standards/bpvc-v-bpvc-section-v-nondestructive-examination/2023/print-book"
+  },
+  {
+   "title": "Evident — Introduction to Phased Array Ultrasonic Testing",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/intro/ut"
+  },
+  {
+   "title": "US NRC, NUREG/CR-7204: Applying Ultrasonic Testing in Lieu of Radiography for Volumetric Examination of Carbon Steel Piping",
+   "url": "https://www.nrc.gov/docs/ml1525/ml15253a674.pdf"
+  },
+  {
+   "title": "ANSI Webstore — ASTM E2700-20 scope (9 to 200 mm)",
+   "url": "https://webstore.ansi.org/standards/astm/astme270020"
+  }
+ ],
+ "related": [
+  {
+   "label": "Eddy current testing — method guide",
+   "href": "/methods/eddy-current-testing"
+  },
+  {
+   "label": "Phased array UT — method guide",
+   "href": "/methods/phased-array-ut"
+  },
+  {
+   "label": "Heat exchanger tube inspection guide",
+   "href": "/pillars/heat-exchanger-tube-inspection-pillar"
+  },
+  {
+   "label": "EC fill-factor calculator",
+   "href": "/tools/ec-fill-factor"
+  },
+  {
+   "label": "UT vs PAUT",
+   "href": "/compare/ultrasonic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "ISO 15548 explained",
+   "href": "/standards/iso-15548"
+  },
+  {
+   "label": "ASTM E243 explained",
+   "href": "/standards/astm-e243"
+  },
+  {
+   "label": "ASME Section V explained",
+   "href": "/standards/asme-section-v"
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "slug": "magnetic-particle-testing-vs-penetrant-testing",
+ "methodA": "Magnetic Particle Testing",
+ "methodB": "Liquid Penetrant Testing",
+ "shortA": "MT",
+ "shortB": "PT",
+ "updated": "2026-11-30",
+ "title": "MT vs PT: Magnetic Particle or Liquid Penetrant Testing — Which Should You Use?",
+ "metaTitle": "MT vs PT: Magnetic Particle vs Penetrant Testing Compared",
+ "description": "Magnetic particle vs liquid penetrant testing: materials, sensitivity, near-surface flaws, speed, codes (ASTM E709, E165, ISO 9934, ISO 3452) and how to choose.",
+ "quickAnswer": "If the part is **ferromagnetic** (carbon and low-alloy steel), MT is usually the better choice: it is quick, gives immediate indications, and detects flaws just below the surface as well as surface-breaking cracks [5][7]. If the material is **non-magnetic** — austenitic stainless steel, aluminium, titanium, nickel alloys, glazed ceramics, some plastics — PT is the standard option, because it works on any non-porous material but only finds discontinuities open to the surface [4][6]. Neither method sizes depth, and both need clean, accessible surfaces.",
+ "keyFacts": [
+  {
+   "label": "Materials",
+   "value": "MT: ferromagnetic materials only [5]. PT: non-porous metals (ferrous and non-ferrous) plus glazed ceramics, some plastics and glass [4]."
+  },
+  {
+   "label": "What they find",
+   "value": "MT: surface-breaking and some just-below-surface flaws, with sensitivity falling rapidly with depth [5]. PT: only discontinuities open to the surface [6]."
+  },
+  {
+   "label": "Typical time",
+   "value": "MT gives immediate indications [7]; a PT examination can rarely be completed in under 30 minutes because of dwell and development times [8]."
+  },
+  {
+   "label": "Key standards",
+   "value": "MT: ASTM E709 [1], ISO 9934-1 [5]; PT: ASTM E165/E165M [3], ISO 3452-1 [6]; ASME Section V Articles 6 and 7 when invoked [10]."
+  }
+ ],
+ "matrix": {
+  "caption": "Magnetic particle vs liquid penetrant testing — side by side",
+  "rows": [
+   [
+    "Principle",
+    "Magnetize the part; flaws create leakage fields that attract fine iron particles [2][9]",
+    "Penetrant drawn into surface openings by capillary action, then pulled out by a developer [12]"
+   ],
+   [
+    "Materials",
+    "Ferromagnetic only (carbon/low-alloy steel, some martensitic stainless) [5]",
+    "Any non-porous material: steel, stainless, aluminium, titanium, ceramics, some plastics [4][6]"
+   ],
+   [
+    "Flaw location",
+    "Surface and near-surface; sensitivity drops quickly with depth [5]",
+    "Surface-breaking only [6]"
+   ],
+   [
+    "Effect of coatings",
+    "Thin coatings reduce sensitivity; procedures limit thickness",
+    "Paint or plating closes openings — must be removed [8][12]"
+   ],
+   [
+    "Speed",
+    "Fast; immediate indications [7]",
+    "Slower: cleaning, dwell, removal, development; rarely under 30 min [8]"
+   ],
+   [
+    "Flaw orientation",
+    "Best when the field is close to 90° to the flaw; examine in two directions [1]",
+    "Not orientation-sensitive if the flaw is open to the surface"
+   ],
+   [
+    "Equipment",
+    "Yoke, prods or bench unit; power or permanent magnet; particles; UV lamp for fluorescent",
+    "Aerosol kits need no power for visible dye methods [8]; UV-A lamp for fluorescent [6]"
+   ],
+   [
+    "Post-cleaning",
+    "Demagnetization may be required; particle removal",
+    "Developer and penetrant residue removal; chemical waste"
+   ]
+  ]
+ },
+ "chooseA": [
+  "The part is carbon or low-alloy steel and you need the fastest reliable surface-crack check — MT is quick and gives immediate indications [7].",
+  "Flaws may be just below the surface (for example tight cracks under a thin smeared layer), which PT cannot reveal [5].",
+  "You are inspecting welds, forgings or castings in ferromagnetic steel during fabrication or maintenance, the main uses described in ASTM E709 [2].",
+  "Surfaces are moderately rough or the part is large — MT tolerates conditions that make penetrant removal and interpretation difficult."
+ ],
+ "chooseB": [
+  "The material is non-magnetic — austenitic stainless steel, aluminium, titanium or nickel alloys — where MT simply does not work [4][5].",
+  "The part is small and awkwardly shaped, and portable kits without a power supply are an advantage [8].",
+  "You need a method that is insensitive to flaw orientation, as long as the flaw is open to the surface [6].",
+  "Non-metallic, non-porous materials such as glazed ceramics or certain plastics must be checked [4]."
+ ],
+ "sections": [
+  {
+   "id": "how-they-work",
+   "h2": "How each method reveals a crack",
+   "paragraphs": [
+    "Magnetic particle testing magnetizes the part with a yoke, prods, a coil or direct current. Where a crack interrupts the magnetic flux, a leakage field forms at the surface, and finely divided iron particles — dry powder or a wet suspension, visible or fluorescent — gather there to outline the flaw [2][9]. Because the effect depends on flux leakage, MT can also respond to discontinuities just below the surface, although sensitivity diminishes rapidly with depth [5].",
+    "Liquid penetrant testing relies on capillary action. A low-viscosity penetrant is applied to a clean surface and left to dwell so it can enter surface openings. Excess penetrant is removed, and a developer draws the trapped penetrant back out to form a visible or fluorescent indication [12]. The flaw has to be open to the surface; anything covered by paint, plating or smeared metal will not show [6][12]."
+   ]
+  },
+  {
+   "id": "materials",
+   "h2": "Material is usually the deciding factor",
+   "paragraphs": [
+    "The quickest way to choose is to ask whether a magnet sticks to the part. ISO 9934-1 applies magnetic particle testing to ferromagnetic materials [5], and ASTM E709 describes MT as a method for materials that can be magnetized [2]. That covers carbon steels, low-alloy steels, cast irons and some martensitic stainless steels. It excludes austenitic stainless steels, aluminium, copper alloys, titanium and most nickel alloys.",
+    "Penetrant testing has a much broader scope. ASTM E165 applies to non-porous metallic materials, both ferrous and non-ferrous, and to non-metallic materials such as glazed or fully densified ceramics, certain non-porous plastics and glass [4]. ISO 3452-1 says it is mainly applied to metallic materials but can be used on others that are inert to the test media and not excessively porous [6]. Porous materials — some castings, unglazed ceramics, sintered parts — hold penetrant everywhere and produce background that hides real flaws."
+   ]
+  },
+  {
+   "id": "sensitivity",
+   "h2": "Sensitivity and what each method misses",
+   "paragraphs": [
+    "On ferromagnetic steel, MT is generally regarded as the more sensitive and practical surface method, particularly for tight cracks and for flaws just below the surface. Its sensitivity depends on field direction: ASTM E709 notes that detection improves when the field is oriented as close as possible to 90° to the suspected discontinuity, and when fluorescent particles and smoother surfaces are used [1]. Procedures therefore magnetize in two directions roughly at right angles.",
+    "PT detects surface-breaking cracks, laps, folds, porosity and lack of fusion regardless of their orientation, provided they are open to the surface [6]. It is very sensitive on smooth, clean surfaces, but anything that closes the opening — smeared metal from grinding or shot peening, paint, plating or tightly compressed oxide — prevents the penetrant from entering. NASA's penetrant practice warns that testing should be done before paint or metallic coatings are applied because coatings close flaws [12].",
+    "Neither method measures depth. ASTM E165 notes that penetrant indications show presence, location and only to a limited extent the nature and magnitude of discontinuities [3]. If you need flaw depth, follow up with ultrasonic or eddy current techniques."
+   ]
+  },
+  {
+   "id": "speed-practical",
+   "h2": "Speed, preparation and practical considerations",
+   "paragraphs": [
+    "MT is fast: magnetize, apply particles, inspect — indications appear immediately [7]. That makes it attractive for weld inspection in fabrication shops and for in-service weld checks where many metres must be covered. It does need electrical power for most yokes and benches (permanent magnets excepted), good access for the poles, and sometimes demagnetization afterwards.",
+    "PT is slower. TWI notes that the method can rarely be completed in less than 30 minutes, that preparation can be time-consuming and costly, that it normally cannot be applied to painted objects, and that it is messy [8]. Dwell and development times are set by the procedure and the penetrant manufacturer and vary with material, temperature and the flaws sought, which is why the overall cycle is longer than MT. On the other hand, visible-dye aerosol kits need no power supply, small and awkward shapes are easy to treat, and the method is simple to understand [8].",
+    "Both methods require removal of paint, scale and contamination from the test area, which adds stripping and repainting cost on in-service equipment. That is one reason eddy current array is increasingly used as a through-paint alternative on carbon-steel welds [11]; see our [eddy current vs PAUT comparison](/compare/eddy-current-testing-vs-phased-array-ut) for when that makes sense."
+   ]
+  },
+  {
+   "id": "techniques",
+   "h2": "Technique choices inside each method",
+   "paragraphs": [
+    "Choosing MT or PT is only the first decision; each method has variants that change sensitivity, speed and cost. In magnetic particle testing the main choices are dry or wet particles, visible or fluorescent particles, and how the field is applied. ASTM E709 covers both dry and wet techniques and notes that fluorescent particles in a suitable vehicle, combined with a properly oriented field, improve the ability to find small discontinuities [1]. Portable yokes suit field welds; prods give strong local fields but can cause arc strikes, which is why many owners restrict them on finished or high-strength parts; bench units with coils and head shots suit production parts [2][9]. Fluorescent wet MT needs a darkened area and UV-A lighting, so it is more common in shops than on open sites.",
+    "Penetrant testing variants differ by penetrant type and removal method. ISO 3452-1 covers both visible (white light) and fluorescent (UV-A, 365 nm) penetrants and the families of removal — water-washable, solvent-removable and post-emulsifiable with hydrophilic or lipophilic emulsifiers [6]. Fluorescent systems are generally used where higher sensitivity is needed, such as aerospace parts; solvent-removable visible-dye kits are the portable choice for site work and spot checks. The technique, sensitivity level and removal method should be stated in the procedure and the work order, because they change what the inspection can find."
+   ]
+  },
+  {
+   "id": "codes",
+   "h2": "Codes, standards and procedures",
+   "paragraphs": [
+    "In North America, ASTM E709 is the guide for magnetic particle testing techniques and ASTM E1444 the practice often invoked for MT in aerospace and manufacturing; ASTM E165/E165M covers penetrant testing for general industry and ASTM E1417 is common in aerospace [1][3]. Internationally, ISO 9934-1 sets the general principles for MT and ISO 3452-1 for PT, including process and control testing; neither defines acceptance criteria [5][6]. For pressure equipment built to ASME codes, Section V Article 6 (penetrant) and Article 7 (magnetic particle) apply when the construction code references them [10].",
+    "Acceptance criteria come from the product or construction code — for example, linear indication length limits in ASME Section VIII or AWS D1.1 — not from the method standards. Always state the acceptance standard in the work order, along with the technique (wet or dry, visible or fluorescent, yoke or prods for MT; penetrant type and removal method for PT)."
+   ],
+   "bullets": [
+    "**ASTM E709** — magnetic particle testing guide [1].",
+    "**ISO 9934-1** — MT general principles, ferromagnetic materials [5].",
+    "**ASTM E165/E165M** — penetrant testing for general industry [3].",
+    "**ISO 3452-1** — PT general principles, white light or UV-A [6].",
+    "**ASME Section V, Articles 6 and 7** — PT and MT methods referenced by ASME codes [10]."
+   ]
+  },
+  {
+   "id": "weld-example",
+   "h2": "Worked decisions: common jobs",
+   "paragraphs": [
+    "Carbon-steel pipe welds during fabrication: MT with a yoke in two directions is usually fastest and most sensitive, and picks up toe cracks and lack of fusion breaking the surface. Austenitic stainless steel or duplex process piping: PT, because MT will not work on austenitic material and gives unreliable results on mixed-phase structures. Aluminium aircraft fittings: fluorescent PT to an aerospace specification. Painted in-service carbon-steel structure: MT or PT after paint removal — or consider eddy current array through the paint [11].",
+    "Grinding dressed welds before PT needs care: aggressive grinding can smear metal over cracks, so procedures often require etching or light blasting before penetrant on machined or ground surfaces. MT is less affected by smearing because the leakage field still forms. Our [PT dwell time tool](/tools/pt-dwell-time) and [MT coil amperage calculator](/tools/mt-coil-amperage) help set parameters once the method is chosen."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "Cost and how to request a quote",
+   "paragraphs": [
+    "Consumables for both methods are inexpensive; most of the cost is technician time, access and surface preparation. MT is usually cheaper per metre of ferromagnetic weld because it is faster. PT costs more in time per area but needs less equipment, which helps for small jobs and remote locations. Our [NDT inspection cost guide](/blog/ndt-inspection-cost-guide) lists what to include in a request so quotes are comparable.",
+    "In the request, give the material grade, the areas to examine, surface condition and coating, the governing code and acceptance criteria, any technique requirements (fluorescent or visible, wet or dry), and whether a written procedure and qualified Level II personnel are required."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can magnetic particle testing be used on stainless steel?",
+   "a": "Not on austenitic stainless steels, which are non-magnetic. MT applies only to ferromagnetic materials [5]; use penetrant testing for austenitic stainless steel [4]."
+  },
+  {
+   "q": "Which is more sensitive, MT or PT?",
+   "a": "On ferromagnetic steel MT is generally preferred and can also detect flaws just below the surface [5]. PT finds only surface-open flaws but works on any non-porous material [6]."
+  },
+  {
+   "q": "Can PT find subsurface defects?",
+   "a": "No. Penetrant must enter an opening, so only discontinuities open to the surface are detected [6]."
+  },
+  {
+   "q": "How long does a penetrant test take?",
+   "a": "Typically 30 minutes or more including cleaning, dwell, removal and development [8]; dwell times are set by the procedure and penetrant manufacturer."
+  },
+  {
+   "q": "Do I need to remove paint for MT or PT?",
+   "a": "For PT, yes — coatings close surface openings [12][8]. For MT, coatings reduce sensitivity and procedures limit allowable thickness; eddy current array can inspect through paint on carbon-steel welds [11]."
+  },
+  {
+   "q": "Which standards apply?",
+   "a": "ASTM E709 and ISO 9934-1 for MT [1][5]; ASTM E165/E165M and ISO 3452-1 for PT [3][6]; ASME Section V Articles 7 and 6 when ASME codes invoke them [10]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ASTM E709-21, Standard Guide for Magnetic Particle Testing",
+   "url": "https://store.astm.org/e0709-21.html"
+  },
+  {
+   "title": "ASTM E709-15, significance and use — ferromagnetic materials, production and field use",
+   "url": "https://store.astm.org/e0709-15.html"
+  },
+  {
+   "title": "ASTM E165/E165M-23, Standard Practice for Liquid Penetrant Testing for General Industry",
+   "url": "https://store.astm.org/e0165_e0165m-23.html"
+  },
+  {
+   "title": "ANSI Webstore — ASTM E165/E165M-18 scope (non-porous metallic and non-metallic materials)",
+   "url": "https://webstore.ansi.org/standards/astm/astme165e165m18"
+  },
+  {
+   "title": "ISO 9934-1:2016, Magnetic particle testing — Part 1: General principles",
+   "url": "https://www.iso.org/standard/71070.html"
+  },
+  {
+   "title": "ISO 3452-1:2021, Penetrant testing — Part 1: General principles",
+   "url": "https://www.iso.org/standard/75696.html"
+  },
+  {
+   "title": "TWI — Advantages and disadvantages of magnetic particle inspection",
+   "url": "https://twi-global.com/technical-knowledge/faqs/faq-what-are-the-advantages-and-disadvantages-of-magnetic-particle-inspection-mpi-in-non-destructive-examination-nde"
+  },
+  {
+   "title": "TWI — Advantages and disadvantages of penetrant examination",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-are-the-advantages-and-disadvantages-of-penetrant-examination-in-non-destructive-examination-nde"
+  },
+  {
+   "title": "ASNT — Magnetic Particle Testing",
+   "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/magnetic-particle-testing"
+  },
+  {
+   "title": "ASME BPVC Section V — Nondestructive Examination",
+   "url": "https://www.asme.org/codes-standards/find-codes-standards/bpvc-v-bpvc-section-v-nondestructive-examination/2023/print-book"
+  },
+  {
+   "title": "Evident — Eddy current as an alternative to magnetic particle inspection for carbon steel welds",
+   "url": "https://ims.evidentscientific.com/en/applications/eddy-current-as-an-alternative-to-magnetic-particle-inspection-for-carbon-steel-welds"
+  },
+  {
+   "title": "NASA Marshall Space Flight Center — Preferred Reliability Practice PT-TE-1426, Penetrant Testing of Aerospace Materials",
+   "url": "https://extapps.ksc.nasa.gov/Reliability/Documents/Preferred_Practices/1426.pdf"
+  }
+ ],
+ "related": [
+  {
+   "label": "Magnetic particle testing — method guide",
+   "href": "/methods/magnetic-particle-testing"
+  },
+  {
+   "label": "Penetrant testing — method guide",
+   "href": "/methods/penetrant-testing"
+  },
+  {
+   "label": "MT coil amperage calculator",
+   "href": "/tools/mt-coil-amperage"
+  },
+  {
+   "label": "PT dwell time tool",
+   "href": "/tools/pt-dwell-time"
+  },
+  {
+   "label": "UT vs MT",
+   "href": "/compare/ultrasonic-testing-vs-magnetic-particle-testing"
+  },
+  {
+   "label": "PT vs VT",
+   "href": "/compare/penetrant-testing-vs-visual-testing"
+  },
+  {
+   "label": "ASTM E709 explained",
+   "href": "/standards/astm-e709"
+  },
+  {
+   "label": "ISO 3452 explained",
+   "href": "/standards/iso-3452"
+  }
+ ]
+}

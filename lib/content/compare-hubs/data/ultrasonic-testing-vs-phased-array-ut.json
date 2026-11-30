@@ -1,0 +1,275 @@
+{
+ "slug": "ultrasonic-testing-vs-phased-array-ut",
+ "methodA": "Conventional Ultrasonic Testing",
+ "methodB": "Phased Array Ultrasonic Testing",
+ "shortA": "UT",
+ "shortB": "PAUT",
+ "updated": "2026-11-30",
+ "title": "UT vs PAUT: How to Choose Between Conventional and Phased Array Ultrasonic Testing",
+ "metaTitle": "UT vs PAUT (Phased Array): When to Use Each — 2026 Guide",
+ "description": "Conventional UT vs phased array UT compared: coverage, sizing, code acceptance (ASME, ISO 13588, ASTM E2700), data, speed and when each is the right call.",
+ "quickAnswer": "Use **conventional UT** for spot thickness readings, simple geometry and quick manual flaw checks where a recorded image is not required. Use **PAUT** when you need full weld volume coverage from fewer probe positions, encoded and auditable data, better imaging of planar flaws, or when a code lets UT replace radiography — ASME Sections I and VIII only accept that substitution with encoded, mechanically guided PAUT or TOFD, not manual scanning [9]. PAUT steers and focuses the beam electronically with timed focal laws across a multi-element probe [1], so one probe can sweep many angles that conventional UT would need several probes and passes to cover [2].",
+ "keyFacts": [
+  {
+   "label": "Probe",
+   "value": "UT: one crystal (or a dual) at a fixed angle set by the wedge. PAUT: typically 16–256 individually pulsed elements fired in groups to form steerable beams [5][4]."
+  },
+  {
+   "label": "Governing practices",
+   "value": "PAUT of welds: ASTM E2700 (manual or encoded contact) [1] and ISO 13588 (automated, ≥6 mm) [3]. Both sit alongside the ASME Section V article your code invokes [11]."
+  },
+  {
+   "label": "Typical weld thickness",
+   "value": "ASTM E2700 is written for roughly 9–200 mm; other thicknesses need a demonstrated technique on mock-ups [13]."
+  },
+  {
+   "label": "Biggest practical difference",
+   "value": "PAUT can store an encoded, re-analysable record of the whole scan; manual UT usually leaves only the operator's report [12][1]."
+  }
+ ],
+ "matrix": {
+  "caption": "Conventional UT vs PAUT — practical comparison for weld and plant inspection",
+  "rows": [
+   [
+    "Beam control",
+    "Fixed angle per wedge; change angle by changing probe or wedge",
+    "Electronic steering, focusing and sweeping through angle ranges with focal laws [1][10]"
+   ],
+   [
+    "Coverage per probe position",
+    "One angle, one beam path",
+    "Sector (S-scan) or linear (E-scan) sweep — many angles in a single pass [2]"
+   ],
+   [
+    "Data record",
+    "A-scan on screen; usually not stored unless an encoded system is added",
+    "Encoded data can be stored for audit, re-analysis and comparison over time [2]"
+   ],
+   [
+    "Flaw sizing",
+    "Amplitude-based methods (e.g. 6 dB drop); height sizing depends on operator skill",
+    "Imaging helps sizing, but ASTM E2700 warns extreme caution is still needed when sizing [13]"
+   ],
+   [
+    "UT in lieu of RT (ASME I / VIII)",
+    "Manual UT not accepted as the substitute [9]",
+    "Accepted only with computerized, mechanically guided (automated or semi-automated) PAUT or TOFD [9]"
+   ],
+   [
+    "Equipment and set-up",
+    "Low-cost flaw detector; quick to configure",
+    "Higher instrument and probe cost; scan plan and focal-law set-up required [4]"
+   ],
+   [
+    "Operator qualification",
+    "Standard UT Level II",
+    "Additional PAUT-specific training and experience; ISO 13588 and ASTM E2700 both expect qualified personnel [3][1]"
+   ],
+   [
+    "Best fit",
+    "Spot thickness, simple welds, lamination checks, quick troubleshooting",
+    "Code welds, complex geometry, limited access, corrosion mapping, RT replacement [2][12]"
+   ]
+  ]
+ },
+ "chooseA": [
+  "You need individual wall-thickness readings or a quick lamination check rather than a recorded image.",
+  "The geometry is simple, access is easy and a single beam angle covers the volume of interest.",
+  "The job is small or one-off and the cost of a PAUT scan plan, encoder and reporting would outweigh the benefit.",
+  "The client specification calls for manual UT to a workmanship standard and does not require stored data."
+ ],
+ "chooseB": [
+  "A code or contract lets UT replace radiography — ASME I and VIII require encoded, mechanically guided PAUT or TOFD for that [9].",
+  "You need an auditable, re-analysable record of the full weld volume for the client, the authorized inspector or future comparison [2].",
+  "Geometry is complex (nozzles, branch connections, tapered sections) or access is limited to one side or a short scan path [2].",
+  "Planar flaws such as lack of fusion and cracks are the main concern — PAUT outperformed standard radiography on planar flaws in an NRC-sponsored study [7]."
+ ],
+ "sections": [
+  {
+   "id": "how-they-differ",
+   "h2": "How conventional UT and PAUT actually differ",
+   "paragraphs": [
+    "Both methods send high-frequency sound into the part and interpret the echoes. The difference is how the beam is made. A conventional probe has one piezoelectric element, so the refracted angle is fixed by the wedge and the operator moves the probe to cover the weld. A phased array probe contains many separately wired elements; the instrument fires them with pre-calculated time delays — focal laws — and the interference between the wavefronts steers, shapes and focuses the beam electronically [1][6].",
+    "That single change has practical consequences. Instead of switching between a 45°, 60° and 70° probe, a PAUT operator can sweep a sector of angles from one probe position, and can focus the beam at the depth where flaws are expected [10]. Phased array systems typically use probes with 16 to 256 elements and fire them in groups — often 4 to 32 at a time — to form each beam [5][4].",
+    "Because the scan is electronic, PAUT also produces images: the sectorial S-scan, the linear E-scan and, when an encoder is fitted, B-, C- and D-scan views built from position-tagged data [2]. Conventional UT shows an A-scan — an amplitude-versus-time trace — and the interpretation lives in the operator's head and report."
+   ]
+  },
+  {
+   "id": "coverage-speed",
+   "h2": "Coverage, speed and probability of detection",
+   "paragraphs": [
+    "For weld inspection the main advantage of PAUT is coverage per pass. ASTM lists faster scanning and an increased probability of detection because multiple angles and lines are acquired and displayed in a single pass, along with a better ability to examine complex geometry and areas with limited access [2]. On a long girth weld, one encoded line scan along each side can replace several raster passes with different fixed-angle probes.",
+    "Speed is not automatic, though. PAUT needs a scan plan, focal-law calculation, calibration on a reference block and, for encoded work, a scanner and encoder set-up. On a short repair weld or a single nozzle, a competent manual UT technician can finish before a PAUT crew has calibrated. The time savings appear on volume: many welds of the same configuration, or long seams where encoded scanning runs continuously.",
+    "Probability of detection also depends on the flaw. In an NRC-sponsored study by Pacific Northwest National Laboratory, PAUT detected all but very small volumetric flaws in carbon-steel welds and was much more capable of detecting planar flaws than standard radiography [7]. The same study noted that telling planar from volumetric indications on ultrasonic images can be subjective and that radiographic images may have an advantage for characterization [7]. In other words, PAUT is a better detector of the flaws that most often cause failures, but not a perfect substitute for every purpose of RT."
+   ]
+  },
+  {
+   "id": "codes",
+   "h2": "What the codes and standards say",
+   "paragraphs": [
+    "PAUT is no longer an exotic technique. ASTM E2700 is the standard practice for contact ultrasonic testing of welds using phased arrays; it covers S-scan and E-scan techniques, primarily for butt and tee welds, and points users to ASME Section V Article 4, ASTM E2491 and other practices for related requirements [1][13]. Internationally, ISO 13588 specifies automated phased array testing of fusion-welded joints in metallic materials at least 6 mm thick, defines testing levels that correspond to different probabilities of detection, and refers coarse-grained or austenitic steels to ISO 22825 in addition [3].",
+    "The most commercially important question is often whether PAUT can replace radiography. Under ASME Section I and Section VIII Divisions 1 and 2, UT may be used in lieu of RT only with TOFD or PAUT that uses computer-based data acquisition and equipment mechanically mounted and guided on the examination surface — manual straight-beam, manual angle-beam and manual PAUT are not permitted as the substitute [9]. Code Case 2235 and Code Case 2816 use fracture-mechanics-based acceptance criteria, while Section I PW-52.1 points to the workmanship-based criteria in Section V Article 4 Mandatory Appendix VII [9].",
+    "Equipment vendors and owners have pushed this substitution because it removes radiation exclusion zones and gives flaw height information that RT does not; it has moved from code cases into the main body of ASME Section V Article 4 since the 2010 edition [8]. Other documents that allow ultrasonic examination in place of radiography include API 620/650 Appendix U and several ASME nuclear code cases [8]. Always check the edition your contract invokes."
+   ],
+   "bullets": [
+    "**ASTM E2700** — phased array contact UT of welds, manual or encoded [1].",
+    "**ISO 13588** — automated phased array UT of welds, minimum 6 mm, with testing levels [3].",
+    "**ASME Section V, Article 4** — ultrasonic examination methods referenced by the construction codes [11].",
+    "**ASME Code Cases 2235 and 2816** — UT in lieu of RT for Sections I and VIII, with encoded PAUT or TOFD [9]."
+   ]
+  },
+  {
+   "id": "sizing",
+   "h2": "Flaw sizing and characterization",
+   "paragraphs": [
+    "Sizing is where users most often over-estimate PAUT. Images make flaws look precisely drawn, but ASTM E2700 states that extreme caution should be used when attempting to size indications using phased array [13]. Length sizing from an encoded scan is usually reliable; through-wall height sizing depends on the technique (tip diffraction, amplitude drop, focusing), the calibration and the operator's experience.",
+    "Conventional UT sizes with amplitude methods — the 6 dB or 20 dB drop along a flaw, compared against a reference reflector — and is equally operator-dependent. Where accurate height matters for a fitness-for-service assessment, many owners pair PAUT with time-of-flight diffraction, and modern acquisition units can collect both at once [8]. The point for a buyer: specify how flaws will be sized and against which acceptance criteria before the job, not after the report arrives."
+   ]
+  },
+  {
+   "id": "corrosion",
+   "h2": "Beyond welds: thickness and corrosion mapping",
+   "paragraphs": [
+    "For wall-thickness work the comparison changes. A conventional UT thickness gauge gives one reading at one point and is the right tool for routine thickness monitoring locations. Phased array corrosion mapping uses linear arrays with water-coupled or contact wedges and two-axis encoding to build a C-scan of remaining wall over a whole area, and can separate mid-wall damage such as hydrogen blistering or laminations from true wall loss [12].",
+    "If the question is 'what is the minimum thickness at these 40 monitoring points?', a gauge is faster and cheaper. If it is 'where is the corrosion on this elbow and how is it distributed?', mapping gives an answer spot readings cannot. Our free [UT thickness calculator](/tools/ut-thickness) and [corrosion rate and remaining life tool](/tools/corrosion-rate-remaining-life) help turn either kind of reading into an inspection decision."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "Cost: what drives the price difference",
+   "paragraphs": [
+    "PAUT usually costs more per shift than manual UT. The drivers are the instrument and probe, the scanner and encoder, the time to build a scan plan and focal laws, and data analysis and reporting by a qualified technician [4]. Against that, PAUT can reduce cost when it replaces radiography — no exclusion zone, no film processing and no night-shift working around radiation — and when encoded coverage avoids repeat visits or disputes over what was examined [8].",
+    "We do not publish a single price for either method because rates vary by region, mobilisation, access, code and volume. Our [NDT inspection cost guide](/blog/ndt-inspection-cost-guide) explains what to put in a request for quotation so suppliers price the same scope, and the [cost index](/learn/ndt-inspection-cost-index) shows how the main methods compare relative to each other."
+   ]
+  },
+  {
+   "id": "how-to-specify",
+   "h2": "How to specify the right method for your job",
+   "paragraphs": [
+    "Start with the code and the reason for the examination, not the technology. Write down the component, material, thickness range, weld configuration, access, the governing code and edition, the acceptance criteria and whether a stored record is required. Then ask: does the code allow or require a particular technique? Is the purpose detection, sizing or both? Is this a one-off check or a recurring programme where data comparison has value?",
+    "If the answers point to code acceptance with UT in place of RT, auditable coverage, complex geometry or recurring comparison, specify encoded PAUT to ASTM E2700 or ISO 13588 with a written, demonstrated procedure [1][3]. If they point to quick spot checks or simple geometry with a workmanship standard, conventional UT is the efficient choice. When in doubt, ask suppliers to propose a technique and justify it — a qualified Level III should be able to explain why their method covers the volume and detects the flaws you care about."
+   ],
+   "bullets": [
+    "State the governing code, edition and acceptance criteria in the request.",
+    "Say whether encoded data must be delivered and in what format.",
+    "Specify how flaw height will be sized if it matters for the decision.",
+    "Ask for the scan plan and demonstration on a representative mock-up for PAUT.",
+    "Confirm personnel qualification for the specific technique, not just 'UT Level II'."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is PAUT always better than conventional UT?",
+   "a": "No. PAUT gives more coverage per pass, images and stored data [2], but costs more to set up. For spot thickness readings, simple geometry and quick checks, conventional UT is usually faster and cheaper."
+  },
+  {
+   "q": "Can PAUT replace radiography?",
+   "a": "Often, if the code allows it. Under ASME Sections I and VIII, UT may replace RT only with encoded, mechanically guided PAUT or TOFD using computer-based data acquisition; manual PAUT is not accepted as the substitute [9]. PAUT also detects planar flaws better than standard RT, though RT can be better for characterizing volumetric flaws [7]."
+  },
+  {
+   "q": "Which standards cover phased array weld inspection?",
+   "a": "ASTM E2700 for contact phased array UT of welds [1], ISO 13588 for automated phased array UT of welds 6 mm and thicker [3], and ASME Section V Article 4 when the construction code references it [11]."
+  },
+  {
+   "q": "Do PAUT technicians need extra certification?",
+   "a": "Yes in practice. Both ASTM E2700 and ISO 13588 expect personnel qualified for the technique [1][3], and most employers and clients require PAUT-specific training and experience on top of UT Level II."
+  },
+  {
+   "q": "Is PAUT sizing accurate enough for fitness-for-service?",
+   "a": "It can be, with the right technique and a qualified operator, but ASTM E2700 warns that extreme caution is needed when sizing with phased array [13]. Many owners add TOFD when through-wall height drives the decision [8]."
+  },
+  {
+   "q": "What is the difference between an S-scan and an E-scan?",
+   "a": "An S-scan sweeps the beam through a range of angles from a fixed group of elements; an E-scan keeps one angle and moves the active group along the array. Both are standard PAUT scan types described in ASTM E2700 [2]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ASTM E2700-26, Standard Practice for Contact Ultrasonic Testing of Welds Using Phased Arrays — scope and significance",
+   "url": "https://store.astm.org/e2700-26.html"
+  },
+  {
+   "title": "ASTM E2700-20 — advantages of phased arrays (section 5.4)",
+   "url": "https://store.astm.org/e2700-20.html"
+  },
+  {
+   "title": "ISO 13588:2019, Non-destructive testing of welds — Ultrasonic testing — Use of automated phased array technology",
+   "url": "https://www.iso.org/standard/72747.html"
+  },
+  {
+   "title": "Evident — Introduction to Phased Array Ultrasonic Testing",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/intro/ut"
+  },
+  {
+   "title": "Evident — Introduction to Phased Array Equipment",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/intro/phased-array-equipment"
+  },
+  {
+   "title": "ASNT — NDT Overview: An Introduction to Phased Array Ultrasonic Testing",
+   "url": "https://www.asnt.org/standards-publications/blog/ndt-overview-an-introduction-to-phased-array-ultrasonic-testing"
+  },
+  {
+   "title": "US NRC, NUREG/CR-7204 (PNNL-24232): Applying Ultrasonic Testing in Lieu of Radiography for Volumetric Examination of Carbon Steel Piping",
+   "url": "https://www.nrc.gov/docs/ml1525/ml15253a674.pdf"
+  },
+  {
+   "title": "Evident — Ultrasonic Phased Array in Lieu of Radiography (application note)",
+   "url": "https://ims.evidentscientific.com/en/applications/ultrasonic-phased-array-in-lieu-of-radiography"
+  },
+  {
+   "title": "Ultrasonic Examination in Lieu of Radiographic Examination for ASME Sections I and VIII Division 1 & 2",
+   "url": "https://news.thomasnet.com/companystory/ultrasonic-examination-in-lieu-of-radiographic-examination-for-asme-sections-i-and-viii-division-1-and-2-40004582"
+  },
+  {
+   "title": "Evident — Phased array beam steering",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/transducers/pa-beam/steering"
+  },
+  {
+   "title": "ASME BPVC Section V — Nondestructive Examination",
+   "url": "https://www.asme.org/codes-standards/find-codes-standards/bpvc-v-bpvc-section-v-nondestructive-examination/2023/print-book"
+  },
+  {
+   "title": "Evident — HydroFORM phased array corrosion mapping scanner",
+   "url": "https://ims.evidentscientific.com/products/industrial-scanners/hydroform"
+  },
+  {
+   "title": "ANSI Webstore — ASTM E2700-20 scope (9 to 200 mm; sizing caution)",
+   "url": "https://webstore.ansi.org/standards/astm/astme270020"
+  }
+ ],
+ "related": [
+  {
+   "label": "Ultrasonic testing — method guide",
+   "href": "/methods/ultrasonic-testing"
+  },
+  {
+   "label": "Phased array UT — method guide",
+   "href": "/methods/phased-array-ut"
+  },
+  {
+   "label": "PAUT vs TOFD",
+   "href": "/compare/phased-array-ut-vs-tofd-testing"
+  },
+  {
+   "label": "RT vs PAUT",
+   "href": "/compare/radiographic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "6 dB drop flaw sizing calculator",
+   "href": "/tools/six-db-drop-sizing"
+  },
+  {
+   "label": "How to calibrate a UT flaw detector",
+   "href": "/learn/how-to-calibrate-ut-flaw-detector"
+  },
+  {
+   "label": "ISO 13588 explained",
+   "href": "/standards/iso-13588"
+  },
+  {
+   "label": "ASTM E2491 explained",
+   "href": "/standards/astm-e2491"
+  }
+ ]
+}

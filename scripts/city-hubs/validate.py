@@ -2,6 +2,7 @@
 Usage: python3 scripts/city-hubs/validate.py [slug ...]"""
 import json, re, sys, glob, os
 D = os.environ.get('CITY_DIR') or os.path.join(os.path.dirname(__file__), '..', '..', 'lib', 'content', 'city-hubs', 'data')
+REQ_COMPARE = ['slug','methodA','methodB','shortA','shortB','updated','title','metaTitle','description','quickAnswer','keyFacts','matrix','chooseA','chooseB','sections','faqs','references','related']
 REQ = ['slug','city','region','country','countrySlug','wave','updated','title','metaTitle','description','quickAnswer','keyFacts','industries','sections','faqs','references','nearby','related']
 def words(t): return len(re.findall(r"[A-Za-z0-9À-ÿ][\w'’\-./%]*", re.sub(r'\[\d+\]|\*\*', ' ', t)))
 def texts(c):
@@ -12,13 +13,17 @@ def texts(c):
         if s.get('table'): yield from (x for r in s['table']['rows'] for x in r)
     for f in c['faqs']: yield f['q']; yield f['a']
     for sc in c.get('schools', []): yield sc['name']; yield sc['offers']; yield sc['location']; yield sc['type']
+    if 'matrix' in c:
+        yield c['matrix']['caption']
+        for r in c['matrix']['rows']: yield from r
+        yield from c['chooseA']; yield from c['chooseB']
 files = sorted(glob.glob(D + '/*.json'))
 want = set(sys.argv[1:])
 ok = True; seen = set()
 for p in files:
     c = json.load(open(p, encoding='utf-8'))
     if want and c['slug'] not in want: continue
-    errs = [k for k in REQ if k not in c]
+    errs = [k for k in (REQ_COMPARE if 'matrix' in c else REQ) if k not in c]
     if c['slug'] in seen: errs.append('dup slug')
     seen.add(c['slug'])
     if os.path.basename(p) != c['slug'] + '.json': errs.append('filename != slug')

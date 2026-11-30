@@ -1,0 +1,281 @@
+{
+ "slug": "phased-array-ut-vs-guided-wave-testing",
+ "methodA": "Phased Array Ultrasonic Testing",
+ "methodB": "Guided Wave Testing",
+ "shortA": "PAUT",
+ "shortB": "GWT",
+ "updated": "2026-11-30",
+ "title": "PAUT vs Guided Wave Testing: Detailed Corrosion Mapping or Long-Range Screening?",
+ "metaTitle": "PAUT vs Guided Wave Testing (GWT/LRUT) for Pipe Corrosion",
+ "description": "PAUT vs guided wave (LRUT) compared for piping: range, sensitivity, what each measures, ASTM E2775 / ISO 18211 rules and how to combine them in one programme.",
+ "quickAnswer": "They answer different questions. **Guided wave testing** screens tens of metres of pipe from one transducer collar to find *where* wall loss is — including under insulation, at supports and in cased crossings — but it does not measure wall thickness [1][2]. **PAUT corrosion mapping** measures remaining wall over an accessible area in detail and can separate mid-wall damage from real wall loss [12]. Most integrity programmes use GWT to find suspect zones, then PAUT or conventional UT to size them; ASTM E2775 itself says follow-up inspection of GWT indications with UT or other methods is normally required [1].",
+ "keyFacts": [
+  {
+   "label": "What GWT reports",
+   "value": "Location and an estimated severity class based on the change in cross-section — not a thickness value [1][2]."
+  },
+  {
+   "label": "What PAUT reports",
+   "value": "Encoded C-scan of remaining wall, flaw images and stored data for comparison over time [12][11]."
+  },
+  {
+   "label": "Typical GWT range",
+   "value": "Highly variable: tens of metres per test location is common, up to ~100 m on uncoated pipe in air in favourable conditions [7]; coatings, soil, bends and fittings shorten it [6]."
+  },
+  {
+   "label": "Typical GWT sensitivity",
+   "value": "Detection is tied to the fraction of cross-section lost; the earliest TWI work showed about 3% of the pipe wall cross-section as the smallest detectable loss [8]."
+  }
+ ],
+ "matrix": {
+  "caption": "PAUT vs guided wave testing for in-service piping",
+  "rows": [
+   [
+    "Primary purpose",
+    "Detailed measurement and imaging of a local area",
+    "Rapid screening of long lengths to locate suspect areas [1]"
+   ],
+   [
+    "Output",
+    "Remaining wall thickness map (C-scan), flaw images [12]",
+    "Indication location and qualitative severity; no direct wall thickness [2]"
+   ],
+   [
+    "Access needed",
+    "Probe or scanner must touch the whole area examined",
+    "Local access at the collar position only; screens the pipe beyond it [14]"
+   ],
+   [
+    "Insulated or buried pipe",
+    "Insulation must be removed over the scanned area",
+    "Can screen under insulation and into cased road crossings from an exposed section [4]"
+   ],
+   [
+    "Sensitivity",
+    "Millimetre-scale pits and wall loss over the mapped area [13]",
+    "Related to % cross-section loss; about 3% CSA was the early detection limit [8]"
+   ],
+   [
+    "Governing practices",
+    "ASTM E2700 for welds; corrosion mapping by written procedure [11]",
+    "ASTM E2775 (piezoelectric), ASTM E2929 (magnetostrictive), ISO 18211, BS 9690 [1][3][4][5]"
+   ],
+   [
+    "Effect of coatings and soil",
+    "Coupling through wedge/water column; surface condition matters",
+    "Bitumen-type coatings and soil attenuate the wave and shorten range [6]"
+   ],
+   [
+    "Best fit",
+    "Elbows, hot spots, known corrosion areas, welds, follow-up sizing",
+    "Long runs, pipe racks, insulated lines, road crossings, wall penetrations"
+   ]
+  ]
+ },
+ "chooseA": [
+  "You already know where the damage is and need remaining-wall values for a fitness-for-service or retirement decision.",
+  "The area is accessible and you want a high-resolution map — PAUT elbow mapping can reach 1 mm × 1 mm resolution [13].",
+  "You need to tell mid-wall laminations or hydrogen blistering apart from true wall loss [12].",
+  "You must follow up guided wave indications to confirm and size them, as ASTM E2775 expects [1]."
+ ],
+ "chooseB": [
+  "You have long lengths of pipe and limited budget or access — GWT gives 100% screening coverage with only local access at the collar [14].",
+  "The line is insulated, runs through a wall or sleeve, or sits in a cased road crossing that cannot be exposed cheaply [4].",
+  "You want to prioritise where to remove insulation or excavate before spending on detailed inspection.",
+  "You are setting up a baseline on above-ground carbon or low-alloy steel pipe within the scope of ISO 18211 or BS 9690 [4][5]."
+ ],
+ "sections": [
+  {
+   "id": "physics",
+   "h2": "Two very different kinds of ultrasound",
+   "paragraphs": [
+    "PAUT uses bulk ultrasonic waves at megahertz frequencies that travel through the wall thickness directly under the probe. A multi-element probe steers and focuses those beams electronically, so the operator sees a detailed cross-section of exactly the material beneath the scanner [11].",
+    "Guided wave testing works the other way round. A ring of transducers clamped around the pipe launches low-frequency waves — typically in the tens to low hundreds of kilohertz [9] — that travel along the pipe wall, guided by its inner and outer surfaces. When the wave meets a change in cross-section, such as a weld cap, a support or a patch of corrosion, part of it reflects back to the collar. Timing gives distance; the size of the echo relates to how much of the cross-section changed [6].",
+    "That is why GWT can look a long way along the pipe from one position but cannot give a thickness reading. ASTM E2775 is explicit: the method does not directly measure wall thickness; it is sensitive to a combination of the cross-sectional change and the circumferential and axial extent of metal loss, from which a severity classification is assigned [1]."
+   ]
+  },
+  {
+   "id": "range",
+   "h2": "Range versus resolution — the real trade-off",
+   "paragraphs": [
+    "Range is GWT's selling point, but it is not a fixed number. TWI reports test ranges of up to about 100 metres for an uncoated pipe in air, depending on diameter, wall thickness, bends and other factors [7], and early long-range systems were reported to inspect up to 350 metres of pipework from a single test point in ideal conditions [8]. Equipment makers describe a working balance of sensitivity and range in the order of 5% cross-sectional loss over up to about 30 metres [9]. Real plant piping with fittings, supports, heavy coatings or soil burial often gives far less.",
+    "Resolution is PAUT's strength. A flexible phased array probe has mapped a full pipe elbow at 1 mm × 1 mm resolution in about four minutes, showing flow-accelerated corrosion down to near 2 mm remaining wall [13]. Guided waves cannot resolve features at that scale; they flag a zone for someone to examine."
+   ]
+  },
+  {
+   "id": "sensitivity",
+   "h2": "Sensitivity: what each method can and cannot find",
+   "paragraphs": [
+    "Guided wave sensitivity is expressed as a percentage of the pipe's cross-sectional area. Detectability depends on the proportion of the wall cross-section lost — the combination of depth and circumferential extent — so a deep but very narrow pit can go undetected while a shallow patch around much of the circumference is obvious [10][8]. TWI's early work put the smallest detectable loss at roughly 3% of cross-section [8].",
+    "Large losses also affect GWT: a big defect can reduce the interpretable range behind it because of noise and energy loss [6]. And because GWT reports a severity class rather than a measurement, ASTM E2775 treats identification and severity as qualitative, requiring interpretation to separate relevant from non-relevant signals [1].",
+    "PAUT corrosion mapping finds and measures isolated pits within the mapped area and can distinguish mid-wall damage — hydrogen-induced blistering or manufacturing laminations — from loss of wall thickness [12]. Its limitation is simply coverage: it only knows about the metal it has touched."
+   ]
+  },
+  {
+   "id": "standards",
+   "h2": "Standards and qualification",
+   "paragraphs": [
+    "Guided wave testing has its own family of standards. ASTM E2775 covers GWT of above-ground steel pipework using piezoelectric transduction, limited to basic pipe configuration — straight, single size and schedule, simple supports, and free of internal or external coatings, though the pipe may be insulated or painted [2]. ASTM E2929 covers magnetostrictive transduction and likewise requires follow-up inspection to obtain thickness and extent [3]. ISO 18211 specifies long-range testing of carbon and low-alloy steel above-ground pipelines and plant piping, including painted and insulated lines and cased road crossings, as qualitative screening typically performed on operating systems [4]. BS 9690-2 sets basic requirements for ferritic steel pipes from 1 inch (25 mm) to 60 inches (1.52 m) diameter with walls up to 55 mm [5].",
+    "These documents also make a point buyers should note: GWT does not establish acceptance criteria and interpretation is a specialist skill [2]. ASTM E2929 says qualifications shall include training specific to the equipment, interpretation and guided wave technology [3]. Ask for evidence of GWT-specific training, not only general UT certification.",
+    "PAUT corrosion mapping is normally performed to a written procedure based on the client's requirements and ASME Section V Article 4 where it is invoked, with weld examination to ASTM E2700 [11]."
+   ]
+  },
+  {
+   "id": "programme",
+   "h2": "How to combine them in an integrity programme",
+   "paragraphs": [
+    "The two techniques fit together naturally. A typical sequence on a refinery pipe rack or an insulated transfer line looks like this: GWT from a handful of exposed collar positions screens the whole run; indications are ranked by severity class and location; insulation is removed only at the ranked locations; PAUT mapping or conventional UT measures remaining wall; the results feed remaining-life and repair decisions.",
+    "This avoids the two expensive extremes — stripping insulation along the whole line, or relying on screening data that cannot support a thickness-based decision. ISO 18211 frames GWT exactly as a tool for fast qualitative screening and localisation of probable corroded areas [4], and ASTM E2775 makes follow-up with UT the normal next step [1]."
+   ],
+   "bullets": [
+    "Screen long or inaccessible runs with GWT; record collar positions and features for repeat surveys.",
+    "Rank indications and decide where to excavate or remove insulation.",
+    "Map ranked areas with PAUT (or spot UT for small areas) to get remaining wall.",
+    "Calculate corrosion rate and remaining life — see our [remaining-life calculator](/tools/corrosion-rate-remaining-life).",
+    "Repeat GWT at the same collar positions to trend changes between surveys."
+   ]
+  },
+  {
+   "id": "reports",
+   "h2": "What a usable report from each method contains",
+   "paragraphs": [
+    "A guided wave report should let someone else repeat the survey. Look for the collar position marked on the pipe and on a drawing, the test frequency or frequencies used, the achieved test range in each direction, the features identified along the line (welds, supports, flanges, bends), each indication with its distance from the collar and its severity class, and a statement of the sensitivity achieved at that location. Because GWT findings are qualitative, the report should also say which indications need follow-up and by what method [1][2].",
+    "A PAUT corrosion-mapping report should include the scanned area referenced to a datum, the encoder resolution and probe used, the calibration record, a colour C-scan of remaining wall with the scale stated, the minimum measured thickness and its location, any mid-wall indications and the raw data files in a format the owner can open later [12]. Raw data matters: it is what lets the next survey be compared like-for-like, which is where most of the long-term value of mapping comes from."
+   ]
+  },
+  {
+   "id": "limitations",
+   "h2": "Where each method struggles",
+   "paragraphs": [
+    "Guided waves lose energy into heavy bitumen-type coatings and surrounding soil, and complex features — bends, tees, flanges, clusters of supports — scatter and reflect the wave, shortening the range and complicating interpretation [6]. ASTM E2775's own scope is limited to basic pipe configurations [2]. Work on inspecting beyond bends and on distinguishing uniform thinning from localised loss has been a long-running research topic for exactly that reason [10].",
+    "PAUT corrosion mapping needs access to the surface it examines, a scanner that can follow the geometry, and couplant. Rough or heavily scaled surfaces, very high temperatures and small-bore congested piping all reduce its practicality, although high-temperature polymer coupling systems have extended its range [12]. It is also slower per metre than screening, so it is uneconomic as the first look at a long line."
+   ]
+  },
+  {
+   "id": "cost-specify",
+   "h2": "Cost and how to write the request",
+   "paragraphs": [
+    "Per metre covered, GWT is usually far cheaper because one collar position screens a long length. Per square metre measured, PAUT is the efficient way to get detailed remaining-wall data. Comparing day rates between the two is misleading; compare the cost of reaching a decision. Our [NDT inspection cost guide](/blog/ndt-inspection-cost-guide) explains which scope details suppliers need to quote consistently.",
+    "In the request, give line numbers, diameters, schedules, materials, coatings and insulation, operating temperature, known features (bends, supports, crossings), the governing practice (ASTM E2775/E2929, ISO 18211 or BS 9690 for GWT; your procedure and code for PAUT) and what decision the data must support. Ask GWT suppliers to state the expected test range and sensitivity per location, and PAUT suppliers to state the mapping resolution and reporting format."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can guided wave testing measure wall thickness?",
+   "a": "No. ASTM E2775 states GWT does not provide a direct measurement of wall thickness; it gives a location and a severity estimate, and follow-up UT is normally required [1]."
+  },
+  {
+   "q": "How far can guided waves inspect?",
+   "a": "It depends heavily on the pipe and surroundings. Up to about 100 m on uncoated pipe in air has been reported [7], while coatings, soil, bends and fittings reduce range considerably [6]."
+  },
+  {
+   "q": "Is guided wave testing good for insulated pipe?",
+   "a": "Yes — screening insulated lines and cased road crossings from a small exposed area is one of its main uses, and ISO 18211 explicitly covers insulated pipelines and plant piping [4]."
+  },
+  {
+   "q": "Which is more sensitive, PAUT or guided wave?",
+   "a": "PAUT, within the area it scans — it can map pits at millimetre resolution [13]. Guided wave sensitivity is expressed as a percentage of cross-section loss, around 3% at best in early work [8]."
+  },
+  {
+   "q": "Do I need both methods?",
+   "a": "On long or inaccessible lines, usually yes: GWT to find where to look, then PAUT or UT to measure. That combination is the approach the GWT standards themselves describe [1][4]."
+  },
+  {
+   "q": "What is the difference between ASTM E2775 and E2929?",
+   "a": "Both cover guided wave testing of above-ground steel piping; E2775 uses piezoelectric transduction [2] and E2929 uses magnetostrictive transduction [3]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ASTM E2775-16, Guided Wave Testing of Above Ground Steel Pipework Using Piezoelectric Effect Transduction — significance and use",
+   "url": "https://store.astm.org/e2775-16.html"
+  },
+  {
+   "title": "ANSI Webstore — ASTM E2775-16 scope (basic pipe configuration, screening tool)",
+   "url": "https://webstore.ansi.org/standards/astm/astme277516"
+  },
+  {
+   "title": "ASTM E2929-18, Guided Wave Testing of Above Ground Steel Piping with Magnetostrictive Transduction",
+   "url": "https://store.astm.org/e2929-18.html"
+  },
+  {
+   "title": "ISO 18211:2016, Long-range inspection of above-ground pipelines and plant piping using guided wave testing with axial propagation",
+   "url": "https://www.iso.org/standard/61765.html"
+  },
+  {
+   "title": "BSI — BS 9690-2, Guided wave testing: basic requirements for pipes, pipelines and structural tubulars",
+   "url": "https://knowledge.bsigroup.com/products/non-destructive-testing-guided-wave-testing-basic-requirements-for-guided-wave-testing-of-pipes-pipelines-and-structural-tubulars"
+  },
+  {
+   "title": "TWI — What is long range ultrasonic testing?",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/what-is-long-range-ultrasonic-testing"
+  },
+  {
+   "title": "TWI — Pipeline Corrosion Control: A Historical Perspective and a Long Range Approach to the Future (2007)",
+   "url": "https://www.twi-global.com/technical-knowledge/published-papers/pipeline-corrosion-control-a-historical-perspective-and-a-long-range-approach-to-the-future-may-2007"
+  },
+  {
+   "title": "Inspectioneering Journal — Long-range Ultrasonic Testing (LRUT) of Pipelines and Piping",
+   "url": "https://inspectioneering.com/journal/2004-09-01/315/long-range-ultrasonic-testing-"
+  },
+  {
+   "title": "Eddyfi Technologies — Standardizing guided wave testing methods",
+   "url": "https://www.eddyfi.com/en/appnote/standardizing-guided-wave-testing-methods-and-the-role-of-sonyks"
+  },
+  {
+   "title": "TWI — Long-Range Ultrasonic Testing (LRUT) of Pipelines and Piping (Mudge and Speck, 2004)",
+   "url": "https://www.twi-global.com/technical-knowledge/published-papers/long-range-ultrasonic-testing-lrut-of-pipelines-and-piping-september-2004"
+  },
+  {
+   "title": "ASTM E2700-26, Contact Ultrasonic Testing of Welds Using Phased Arrays",
+   "url": "https://store.astm.org/e2700-26.html"
+  },
+  {
+   "title": "Evident — HydroFORM phased array corrosion mapping scanner",
+   "url": "https://ims.evidentscientific.com/products/industrial-scanners/hydroform"
+  },
+  {
+   "title": "Evident — Inspecting pipe elbows for flow-accelerated corrosion using the FlexoFORM scanner",
+   "url": "https://ims.evidentscientific.com/en/applications/inspecting-pipe-elbows-for-flow-accelerated-corrosion-and-erosion-corrosion-using-the-flexoform-scanner"
+  },
+  {
+   "title": "TWI — Long Range Ultrasonic Technologies brochure",
+   "url": "https://www.twi-global.com/pdfs/PDFs-Public/lrut-brochure.pdf"
+  }
+ ],
+ "related": [
+  {
+   "label": "Phased array UT — method guide",
+   "href": "/methods/phased-array-ut"
+  },
+  {
+   "label": "UT vs PAUT",
+   "href": "/compare/ultrasonic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "Corrosion mapping services",
+   "href": "/services/corrosion-mapping"
+  },
+  {
+   "label": "ASTM E2775 explained",
+   "href": "/standards/astm-e2775"
+  },
+  {
+   "label": "ISO 18211 explained",
+   "href": "/standards/iso-18211"
+  },
+  {
+   "label": "BS 9690 explained",
+   "href": "/standards/bs-9690"
+  },
+  {
+   "label": "Corrosion rate and remaining life calculator",
+   "href": "/tools/corrosion-rate-remaining-life"
+  },
+  {
+   "label": "API 570 piping inspection",
+   "href": "/standards/api-570"
+  }
+ ]
+}
