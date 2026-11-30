@@ -1,0 +1,279 @@
+{
+ "slug": "ultrasonic-testing-vs-magnetic-particle-testing",
+ "methodA": "Ultrasonic Testing",
+ "methodB": "Magnetic Particle Testing",
+ "shortA": "UT",
+ "shortB": "MT",
+ "updated": "2026-11-30",
+ "title": "UT vs MT: Ultrasonic or Magnetic Particle Testing — Volumetric vs Surface Inspection",
+ "metaTitle": "UT vs MT: Ultrasonic vs Magnetic Particle Testing Compared",
+ "description": "Ultrasonic vs magnetic particle testing: what each finds, materials, depth, speed, codes (ASME V, ASTM E709, ISO 9934) and when to use one, the other or both.",
+ "quickAnswer": "They do different jobs, so the answer is often **both**. **UT** is volumetric: it sends high-frequency sound through the part to find internal flaws and measure thickness, works on most metals and needs couplant and a trained operator [1][10]. **MT** is a surface method for ferromagnetic steel only: it shows surface-breaking cracks and some just-below-surface flaws quickly and visibly, with sensitivity falling rapidly with depth [3][4]. Choose UT when the flaws that matter are inside the material or you need wall thickness; choose MT for fast surface-crack detection on carbon and low-alloy steel.",
+ "keyFacts": [
+  {
+   "label": "Detection zone",
+   "value": "UT: full volume, internal discontinuities [1]. MT: surface and near-surface only [3][4]."
+  },
+  {
+   "label": "Materials",
+   "value": "UT: most metals and many non-metals. MT: ferromagnetic materials only [4]."
+  },
+  {
+   "label": "Typical frequency / medium",
+   "value": "UT: roughly 0.5–20 MHz sound with couplant [10]. MT: magnetic field plus iron particles, dry or wet [3]."
+  },
+  {
+   "label": "Key standards",
+   "value": "UT: ASME Section V Article 4 when invoked [8]; MT: ASTM E709 [5], ISO 9934-1 [4], ASME Section V Article 7 [8]."
+  }
+ ],
+ "matrix": {
+  "caption": "Ultrasonic vs magnetic particle testing — practical comparison",
+  "rows": [
+   [
+    "What it finds",
+    "Internal flaws (lack of fusion, inclusions, cracks, laminations) and wall thickness [1]",
+    "Surface-breaking cracks and some just-below-surface flaws [3][4]"
+   ],
+   [
+    "Materials",
+    "Most metals, plus many plastics and composites",
+    "Ferromagnetic only — carbon and low-alloy steel, cast iron [4]"
+   ],
+   [
+    "Depth",
+    "Through the full thickness",
+    "Sensitivity diminishes rapidly below the surface [4]"
+   ],
+   [
+    "Flaw sizing",
+    "Location, depth and, with technique, size",
+    "Length on the surface; no depth information"
+   ],
+   [
+    "Speed and simplicity",
+    "Slower; calibration and interpretation skill needed",
+    "Quick, uncomplicated, immediate visible indications [6]"
+   ],
+   [
+    "Surface condition",
+    "Needs a scanning surface and couplant",
+    "Needs clean surface; coatings reduce sensitivity"
+   ],
+   [
+    "Records",
+    "A-scan by default; encoded UT/PAUT gives stored data",
+    "Photo or sketch of indications; no inherent data record"
+   ],
+   [
+    "Typical use",
+    "Weld volume, thickness surveys, forgings, laminations",
+    "Weld toes and caps, forgings, castings, in-service fatigue cracks"
+   ]
+  ]
+ },
+ "chooseA": [
+  "The flaws that matter can be inside the material — lack of fusion, slag, inclusions or root cracks — which MT cannot see [1].",
+  "You need wall thickness or corrosion data, not just a yes/no on surface cracks [1].",
+  "The material is not ferromagnetic (austenitic stainless, aluminium, titanium), so MT is not an option [4].",
+  "A code requires volumetric examination of a weld, for example in place of radiography [8]."
+ ],
+ "chooseB": [
+  "You are looking for surface-breaking cracks in carbon or low-alloy steel and want a fast, visible result [6].",
+  "Weld toes, fillet welds and complex shapes make ultrasonic coupling and interpretation awkward.",
+  "Flaws may be very shallow or just below the surface, where MT is effective and UT near-surface resolution can be limited [4].",
+  "The specification calls for MT to ASTM E709, ISO 9934-1 or ASME Section V Article 7 [5][4][8]."
+ ],
+ "sections": [
+  {
+   "id": "principles",
+   "h2": "How UT and MT work",
+   "paragraphs": [
+    "Ultrasonic testing uses high-frequency sound waves — commonly in the range of about 0.5 to 20 MHz — transmitted into the part through a couplant. Echoes from flaws or from the back wall return to the probe, and their timing and amplitude tell the operator where reflectors are and how thick the material is [10][1]. Because sound travels through the full thickness, UT is a volumetric method: unlike surface-based methods such as penetrant and magnetic particle testing, it detects internal discontinuities [1]. Phased array is an advanced form of UT that steers and focuses the beam electronically for wider coverage and imaging [7].",
+    "Magnetic particle testing magnetizes a ferromagnetic part with a yoke, prods, a coil or a current passed through the part. A crack interrupts the magnetic flux and creates a leakage field at the surface; finely divided iron particles, visible or fluorescent, collect there and outline the flaw [2][3]. The indication forms directly on the part, which is why MT is quick and easy to interpret [6]."
+   ]
+  },
+  {
+   "id": "what-each-finds",
+   "h2": "What each method finds — and misses",
+   "paragraphs": [
+    "MT is primarily applicable to surface-breaking discontinuities, especially cracks. It can detect discontinuities just below the surface, but ISO 9934-1 notes that sensitivity diminishes rapidly with depth [4]. Detection is best when the magnetic field is close to 90° to the flaw, so procedures magnetize in two directions roughly at right angles [5]. MT gives no information on depth or through-wall height.",
+    "UT finds discontinuities throughout the thickness: lack of fusion between weld passes, slag, porosity clusters, laminations in plate, internal cracks and root defects. It also measures thickness, which makes it the standard method for corrosion surveys [1]. Its weaknesses are complex geometry and coarse-grained materials, which complicate interpretation, and the near-surface zone, where a flaw very close to the probe can be masked by the initial pulse unless a suitable probe or technique is used [1].",
+    "In practice, weld inspection plans commonly specify both: MT on the cap and toes for surface cracking, and UT (or radiography) for the volume. Each covers the other's blind spot."
+   ]
+  },
+  {
+   "id": "materials",
+   "h2": "Material decides much of the choice",
+   "paragraphs": [
+    "MT only works on materials that can be magnetized [3]. That covers carbon steels, low-alloy steels and cast irons, but excludes austenitic stainless steels, aluminium, copper alloys, titanium and most nickel alloys. On those materials the surface method is liquid penetrant testing, not MT.",
+    "UT works on most engineering metals and many non-metals. Coarse-grained materials such as austenitic welds and some castings scatter and attenuate sound, so they need specialised probes and techniques, but they remain testable [1]. For thick ferritic forgings and plate, UT is the main volumetric method because radiography becomes slow and impractical at large thicknesses."
+   ]
+  },
+  {
+   "id": "speed-skill",
+   "h2": "Speed, skill and practicalities",
+   "paragraphs": [
+    "TWI lists MT's advantages as being quick and relatively uncomplicated and giving immediate indications of defects [6]. A technician with a yoke and aerosol particles can cover metres of fillet weld per hour with minimal set-up. Limitations are surface preparation, access for the yoke poles, electrical power for most equipment, the need to demagnetize some parts afterwards, and the absence of a stored data record.",
+    "UT needs calibration on reference blocks, a suitable scanning surface and couplant, and considerable interpretation skill — the result is only as good as the operator's understanding of what each echo means [1]. In exchange it gives location, depth and size information MT cannot, and encoded UT or phased array can store a full record of what was examined. ASNT also notes UT's safety advantage over radiography: no ionising radiation [1].",
+    "Both methods need the surface free of loose scale, heavy rust and thick coatings. On painted in-service welds, stripping for MT adds cost; eddy current array is increasingly used instead because it can inspect through paint and records crack length and depth [9]."
+   ]
+  },
+  {
+   "id": "codes",
+   "h2": "Codes and standards",
+   "paragraphs": [
+    "Both methods appear in ASME BPVC Section V — Article 4 for ultrasonic and Article 7 for magnetic particle examination — and become mandatory when a construction or in-service code references them [8]. ASTM E709 is the general guide to MT techniques [5], and ISO 9934-1 sets general principles for MT of ferromagnetic materials without defining acceptance criteria [4].",
+    "Acceptance criteria come from the governing code — for example linear indication limits for MT and amplitude or flaw-size limits for UT in ASME Section VIII, AWS D1.1 or API 1104. Put the code, edition and acceptance criteria in the work order, along with technique details: wet or dry, visible or fluorescent particles and yoke or prods for MT; probe angles, frequencies and scanning coverage for UT."
+   ],
+   "bullets": [
+    "**ASME Section V, Article 4** — ultrasonic examination [8].",
+    "**ASME Section V, Article 7** — magnetic particle examination [8].",
+    "**ASTM E709** — guide to magnetic particle testing [5].",
+    "**ISO 9934-1** — MT general principles for ferromagnetic materials [4]."
+   ]
+  },
+  {
+   "id": "flaw-types",
+   "h2": "Which weld flaws each method is suited to",
+   "paragraphs": [
+    "Think about the flaws that are credible for the joint and the process. Toe cracks, crater cracks, hydrogen-induced cracks that break the surface, undercut and surface-breaking lack of fusion at the cap are surface-connected, and MT is strong on all of them in ferritic steel because the flux leakage gathers particles directly over the crack [2][3]. Planar flaws buried in the weld — sidewall lack of fusion, incomplete penetration in a double-sided joint, interpass lack of fusion and centreline cracking that does not reach the surface — are invisible to MT and are exactly what angle-beam UT is designed to find [1].",
+    "Volumetric flaws such as porosity and slag are found by UT, though radiography is often better at characterizing their shape. Laminations in the parent plate, which can cause lamellar tearing near T-joints, are found with straight-beam UT before welding; MT only sees a lamination where it breaks out at a plate edge. For in-service work, fatigue cracks start at the surface at weld toes and other stress concentrations, so MT is usually the screening method, with UT then used to estimate how deep a crack has grown before a repair decision."
+   ]
+  },
+  {
+   "id": "limitations",
+   "h2": "Common pitfalls with each method",
+   "paragraphs": [
+    "With MT, the most common failures are a magnetic field that is too weak or in the wrong direction, particles applied after the field is removed when the technique calls for continuous application, too little light for visible particles or too much ambient light for fluorescent ones, and coatings left in place that the procedure does not qualify. Because a crack parallel to the field gives little or no indication, testing in only one direction can miss whole families of flaws, which is why standards call for two magnetizations at roughly right angles [5]. Edges, holes and changes of section can also produce non-relevant indications that an inexperienced technician may record as cracks.",
+    "With UT, the usual problems are poor coupling on rough or curved surfaces, a calibration that does not represent the actual material and geometry, an incomplete scan pattern that leaves parts of the weld volume unexamined, and misreading geometric echoes from the root or cap as flaws. Manual UT also leaves little record of what was scanned, so it depends on the operator's discipline. Encoded UT and phased array address that by storing the full data set for review, which is one reason codes accept them in place of radiography only when they are encoded and the procedure is demonstrated [7][8].",
+    "Both methods depend on qualified personnel. In the US that usually means technicians certified to an employer's written practice under ASNT SNT-TC-1A or to ANSI/ASNT CP-189, and the procedure, technique sheet and acceptance criteria should all be checked before work starts."
+   ]
+  },
+  {
+   "id": "weld-programme",
+   "h2": "Using UT and MT together on welds",
+   "paragraphs": [
+    "A typical fabrication sequence for pressure-equipment or structural butt welds is visual inspection, then MT of the cap and heat-affected zone for surface cracks, then UT for the weld volume. On fillet welds, where UT is geometrically difficult, MT is often the main method after visual inspection. In service, MT finds fatigue cracks at weld toes; UT checks how deep a crack goes and whether wall loss is present.",
+    "Asking 'UT or MT?' is often the wrong question for a weld. Ask which flaws are credible and where they would be, then assign methods to zones. If the answer includes both surface and internal flaws — as it does for most structural and pressure welds — specify both."
+   ]
+  },
+  {
+   "id": "cost-specify",
+   "h2": "Cost and how to request a quote",
+   "paragraphs": [
+    "MT is usually cheaper per metre of weld because it is fast and needs little equipment. UT costs more per hour because of calibration and interpretation, and more again for encoded phased array, but it answers questions MT cannot. Compare the cost of reaching a decision, not just day rates; see our [NDT inspection cost guide](/blog/ndt-inspection-cost-guide).",
+    "In the request, give the material grade and thickness, weld types and lengths, access and surface condition, the governing code and acceptance criteria, and which method applies to which zone. For UT state whether encoded data is required; for MT state the technique. Our [MT coil amperage calculator](/tools/mt-coil-amperage) and [UT thickness tool](/tools/ut-thickness) help with set-up once the methods are chosen."
+   ],
+   "bullets": [
+    "Material grade — confirms MT is possible.",
+    "Thickness range and weld configuration — drives UT technique.",
+    "Zone assignment: surface (MT) vs volume (UT).",
+    "Code, edition and acceptance criteria.",
+    "Data and reporting requirements."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is ultrasonic testing better than magnetic particle testing?",
+   "a": "Neither is better overall. UT finds internal flaws and measures thickness [1]; MT finds surface and near-surface cracks quickly on ferromagnetic steel [3][6]. Most weld programmes use both."
+  },
+  {
+   "q": "Can MT detect internal defects?",
+   "a": "Only flaws just below the surface, and sensitivity falls rapidly with depth [4]. For internal flaws use UT or radiography."
+  },
+  {
+   "q": "Can UT find surface cracks?",
+   "a": "Yes, with suitable angle-beam techniques, but very shallow or near-surface flaws can be harder to resolve than with MT, and surface-crack screening is usually faster with MT on ferromagnetic steel."
+  },
+  {
+   "q": "Does MT work on stainless steel?",
+   "a": "Not on austenitic stainless steel, which is non-magnetic. MT applies only to ferromagnetic materials [4]; use penetrant testing instead."
+  },
+  {
+   "q": "Which is faster?",
+   "a": "MT, for surface inspection of ferromagnetic welds — it is quick and gives immediate indications [6]. UT takes longer to calibrate and interpret."
+  },
+  {
+   "q": "Which standards apply?",
+   "a": "ASME Section V Articles 4 (UT) and 7 (MT) when invoked [8]; ASTM E709 and ISO 9934-1 for MT [5][4]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ASNT — Ultrasonic Testing",
+   "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/ultrasonic-testing"
+  },
+  {
+   "title": "ASNT — Magnetic Particle Testing",
+   "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/magnetic-particle-testing"
+  },
+  {
+   "title": "ASTM E709-15, significance and use — ferromagnetic materials",
+   "url": "https://store.astm.org/e0709-15.html"
+  },
+  {
+   "title": "ISO 9934-1:2016, Magnetic particle testing — Part 1: General principles",
+   "url": "https://www.iso.org/standard/71070.html"
+  },
+  {
+   "title": "ASTM E709-21, Standard Guide for Magnetic Particle Testing",
+   "url": "https://store.astm.org/e0709-21.html"
+  },
+  {
+   "title": "TWI — Advantages and disadvantages of magnetic particle inspection",
+   "url": "https://twi-global.com/technical-knowledge/faqs/faq-what-are-the-advantages-and-disadvantages-of-magnetic-particle-inspection-mpi-in-non-destructive-examination-nde"
+  },
+  {
+   "title": "Evident — Introduction to Phased Array Ultrasonic Testing",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/intro/ut"
+  },
+  {
+   "title": "ASME BPVC Section V — Nondestructive Examination",
+   "url": "https://www.asme.org/codes-standards/find-codes-standards/bpvc-v-bpvc-section-v-nondestructive-examination/2023/print-book"
+  },
+  {
+   "title": "Evident — Eddy current as an alternative to magnetic particle inspection for carbon steel welds",
+   "url": "https://ims.evidentscientific.com/en/applications/eddy-current-as-an-alternative-to-magnetic-particle-inspection-for-carbon-steel-welds"
+  },
+  {
+   "title": "IEEE TechNav — Nondestructive testing overview (UT frequency range)",
+   "url": "https://technav.ieee.org/topic/nondestructive-testing/"
+  }
+ ],
+ "related": [
+  {
+   "label": "Ultrasonic testing — method guide",
+   "href": "/methods/ultrasonic-testing"
+  },
+  {
+   "label": "Magnetic particle testing — method guide",
+   "href": "/methods/magnetic-particle-testing"
+  },
+  {
+   "label": "MT vs PT",
+   "href": "/compare/magnetic-particle-testing-vs-penetrant-testing"
+  },
+  {
+   "label": "UT vs PAUT",
+   "href": "/compare/ultrasonic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "MT coil amperage calculator",
+   "href": "/tools/mt-coil-amperage"
+  },
+  {
+   "label": "UT thickness calculator",
+   "href": "/tools/ut-thickness"
+  },
+  {
+   "label": "ASTM E709 explained",
+   "href": "/standards/astm-e709"
+  },
+  {
+   "label": "ISO 9934 explained",
+   "href": "/standards/iso-9934"
+  }
+ ]
+}

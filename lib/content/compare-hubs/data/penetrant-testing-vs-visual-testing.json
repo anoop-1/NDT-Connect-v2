@@ -1,0 +1,281 @@
+{
+ "slug": "penetrant-testing-vs-visual-testing",
+ "methodA": "Liquid Penetrant Testing",
+ "methodB": "Visual Testing",
+ "shortA": "PT",
+ "shortB": "VT",
+ "updated": "2026-11-30",
+ "title": "PT vs VT: Penetrant Testing or Visual Testing — Which Surface Method Do You Need?",
+ "metaTitle": "PT vs VT: Penetrant Testing vs Visual Testing Compared",
+ "description": "Penetrant vs visual testing: what each detects, tight cracks, materials, speed, codes (ASTM E165, ISO 3452, ISO 17637, ASME V) and when to add PT after VT.",
+ "quickAnswer": "**VT comes first, PT goes further.** Visual testing is direct observation of the surface, with the eye or with aids such as mirrors, borescopes and cameras; it is fast, cheap and finds gross surface flaws, profile and dimensional problems [1][2]. Its limit is that very tight cracks cannot be seen, which is where **PT** comes in [12]: penetrant drawn into open surface discontinuities and pulled out by a developer makes fine surface-breaking cracks and porosity visible on almost any non-porous material [5][7]. Neither finds subsurface flaws [1][7].",
+ "keyFacts": [
+  {
+   "label": "Detection zone",
+   "value": "Both: surface only. PT only finds flaws open to the surface [7]; VT only what can be seen [1]."
+  },
+  {
+   "label": "Sensitivity",
+   "value": "PT reveals tight cracks VT cannot see [12][7]; VT finds profile, dimensional and gross defects."
+  },
+  {
+   "label": "Materials",
+   "value": "PT: non-porous metals and non-metals [4]. VT: anything with a viewable surface."
+  },
+  {
+   "label": "Key standards",
+   "value": "VT: ISO 17637 [3], ASME V Art. 9 [10]. PT: ASTM E165 [5], ISO 3452-1 [6], ASME V Art. 6 [10]."
+  }
+ ],
+ "matrix": {
+  "caption": "Penetrant testing vs visual testing — practical comparison",
+  "rows": [
+   [
+    "What it finds",
+    "Surface-breaking cracks, porosity, laps and seams, including very fine ones [5][7]",
+    "Visible surface flaws, weld profile, undercut, misalignment, spatter, corrosion [1][3]"
+   ],
+   [
+    "What it misses",
+    "Subsurface flaws; flaws closed or smeared over [7]",
+    "Very tight cracks and anything below the surface [12][1]"
+   ],
+   [
+    "Materials",
+    "Non-porous metals and non-metals [4]",
+    "Any material"
+   ],
+   [
+    "Equipment",
+    "Cleaner, penetrant, remover, developer; UV-A lamp for fluorescent",
+    "Eye, lighting, gauges, magnifier, mirrors, borescope or camera [1]"
+   ],
+   [
+    "Process time",
+    "Cleaning, dwell, removal, development — typically tens of minutes per area [7]",
+    "Immediate"
+   ],
+   [
+    "Surface preparation",
+    "Thorough cleaning essential; coatings must be removed [7]",
+    "Clean enough to see the surface"
+   ],
+   [
+    "Chemicals and waste",
+    "Yes — handling, disposal and post-cleaning needed [7]",
+    "None"
+   ],
+   [
+    "Typical use",
+    "Stainless and aluminium welds, castings, aerospace parts, crack confirmation",
+    "Every weld and component, before and alongside other NDT"
+   ]
+  ]
+ },
+ "chooseA": [
+  "You need to find fine surface-breaking cracks that the eye cannot see, even with magnification [12][7].",
+  "The material is non-magnetic — austenitic stainless, aluminium, titanium, nickel alloys — so MT is not an option [4].",
+  "VT has found a suspected crack and you need to confirm it and outline its length.",
+  "The specification calls for PT to ASTM E165, ISO 3452-1 or ASME Section V Article 6 [5][6][10]."
+ ],
+ "chooseB": [
+  "You need to check weld size, profile, undercut, overlap, misalignment and surface finish against a code [3].",
+  "You want a fast screen of every weld before deciding where other methods are needed [2].",
+  "The defects that matter are gross and visible — for example corrosion, mechanical damage or incomplete welds.",
+  "A code requires visual examination to ISO 17637, ASME Section V Article 9 or by a certified welding inspector [3][10][8]."
+ ],
+ "sections": [
+  {
+   "id": "principles",
+   "h2": "How VT and PT work",
+   "paragraphs": [
+    "Visual testing is the direct observation of a component to detect surface discontinuities [1]. ASNT describes it as the foundation of NDT: looking at a part during and after manufacture to check that it serves its purpose [2]. It can be direct — the eye at a suitable distance and angle with adequate light — or remote, using mirrors, borescopes, fibre optics or cameras where the eye cannot reach. Gauges for weld size, undercut depth and misalignment, and magnifiers, are part of the method. One feature makes VT unusual: it shows the discontinuity itself, while other NDT methods show an indication that has to be interpreted [2].",
+    "Liquid penetrant testing applies a low-viscosity liquid, usually a visible red dye or a fluorescent dye, to a clean surface. After a dwell time the penetrant has been drawn into open discontinuities by capillary action; the excess is removed from the surface, and a developer draws the trapped penetrant back out to form a visible indication that is wider than the flaw itself [5][6]. That magnification effect is why PT can reveal cracks too tight to see by eye."
+   ]
+  },
+  {
+   "id": "what-each-finds",
+   "h2": "What each method finds — and misses",
+   "paragraphs": [
+    "VT finds what can be seen: weld size and profile, excess reinforcement, concavity, undercut, overlap, arc strikes, spatter, surface porosity, visible cracks, misalignment, distortion, corrosion and mechanical damage [1][3]. A great deal of weld acceptance is dimensional and visual, and no other NDT method replaces that. The limitation is sensitivity: very tight cracks cannot be seen visually, and ASNT notes that this requires other methods such as MT or PT [12]. VT also cannot detect anything below the surface; subsurface flaws need UT or RT [1].",
+    "PT finds surface-breaking discontinuities — cracks, porosity, laps, seams and lack of fusion that reaches the surface — with sensitivity far beyond the unaided eye [5][7]. It finds nothing that is not open to the surface, and it can miss flaws that are filled with contaminant, closed by compressive stress or smeared over by grinding or machining [7]. It also gives no information about depth. PT is not a substitute for VT either: it does not assess weld profile or dimensions.",
+    "The practical relationship is sequential. VT is done on every weld and part; PT is added where the consequence of a missed fine crack is high, where the material is non-magnetic, or where VT has found something that needs confirming."
+   ]
+  },
+  {
+   "id": "materials",
+   "h2": "Materials and surfaces",
+   "paragraphs": [
+    "PT works on non-porous metallic and non-metallic materials [4], which covers steels, stainless steels, aluminium, titanium, nickel and copper alloys, many ceramics and some plastics. It does not work on porous materials, where penetrant soaks into the whole surface, and rough, scaled or coated surfaces give heavy background that can mask indications. On ferromagnetic steels MT is usually faster and finds slightly subsurface flaws as well; PT's niche is everything that cannot be magnetized.",
+    "VT works on any material, but its reliability depends on surface condition, lighting and access. ISO 17637 sets requirements for test conditions including illuminance and viewing angle, and it covers testing equipment, personnel qualification and records [3]. Poor light, glare and awkward access are the usual reasons visual inspection misses things.",
+    "Temperature matters for PT as well. Penetrant systems are qualified for a stated surface temperature range, and testing hot welds straight after welding, or cold parts outdoors in winter, can change how penetrant flows and how long it needs to dwell. Procedures for testing outside the normal range need qualifying for that range [5][6]. VT has no such limit, which is why it is also done during welding and between passes."
+   ]
+  },
+  {
+   "id": "process",
+   "h2": "Process, time and cost",
+   "paragraphs": [
+    "VT is immediate. An inspector with a light, a weld gauge and a magnifier can examine a weld as fast as they can look at it and record the result, which makes it the cheapest method per metre and the natural first step [2]. Remote visual equipment such as video borescopes adds capital cost but opens up pipe interiors, heat exchangers and engine internals.",
+    "PT is a multi-step process: pre-cleaning, penetrant application, dwell, removal of excess, developer application, development time, inspection and post-cleaning. TWI lists its advantages as being relatively easy to use, applicable to many materials and portable, and its disadvantages as the need for good surface preparation, the detection of surface-breaking flaws only, the need for chemical handling and the time involved [7]. Water-washable, post-emulsifiable and solvent-removable systems, and visible versus fluorescent penetrants, give different sensitivity levels and practicalities; ASTM E165 and ISO 3452-1 classify them [5][6].",
+    "Use our [PT dwell-time tool](/tools/pt-dwell-time) for planning, but the dwell and development times that apply are the ones in the qualified procedure and the penetrant manufacturer's data."
+   ]
+  },
+  {
+   "id": "remote-vt-alternatives",
+   "h2": "Remote visual inspection and other alternatives",
+   "paragraphs": [
+    "Remote visual testing has widened what VT can reach. Borescopes, videoscopes, crawler cameras and drones put the inspector's view inside pipework, vessels, boiler tubes, turbines and tall structures without entry or scaffolding [1]. ASNT notes that optoelectronic devices and cameras now play a large part in visual testing [2]. Recorded video and still images also give VT a permanent record, which direct VT lacks unless the inspector photographs what they see. Remote VT is still limited by resolution and lighting, so a finding on screen is often followed by closer examination or another method.",
+    "PT also has alternatives. On ferromagnetic steels, MT is generally faster and less messy and also detects some slightly subsurface flaws; see our [MT vs PT comparison](/compare/magnetic-particle-testing-vs-penetrant-testing). Eddy current array can screen for surface-breaking cracks on many conductive materials without removing paint and without chemicals, but it needs a qualified procedure and different skills. Where neither suits the material or the code, PT remains the general-purpose answer for fine surface cracks on non-porous parts [4][7]."
+   ]
+  },
+  {
+   "id": "codes",
+   "h2": "Codes, standards and personnel",
+   "paragraphs": [
+    "ASME BPVC Section V covers both methods: Article 6 for liquid penetrant examination and Article 9 for visual examination [10]. ISO 17637 specifies visual testing of fusion welds in metallic materials, including joint preparation, during welding, the finished weld and repairs [3]. ASTM E165 is the general practice for liquid penetrant testing [5] and ISO 3452-1 gives PT general principles [6]. In aerospace, NASA's reliability practice describes penetrant testing as a widely used method for surface flaws in flight hardware [11].",
+    "Personnel requirements differ by sector. Visual welding inspection in the US is often done by an AWS Certified Welding Inspector; AWS QC1 requires documented experience, an examination and proof of visual acuity [8][9]. NDT technicians performing VT or PT are typically certified by their employer to ASNT SNT-TC-1A; VT was added to SNT-TC-1A as a method in 1988 [2]. Acceptance criteria come from the construction code — for example AWS D1.1 for structural welds or ASME Section VIII for pressure vessels."
+   ],
+   "bullets": [
+    "**ISO 17637** — visual testing of fusion-welded joints [3].",
+    "**ASME Section V, Article 9** — visual examination [10].",
+    "**ASTM E165** — liquid penetrant testing, general industry [5].",
+    "**ISO 3452-1** — penetrant testing general principles [6].",
+    "**ASME Section V, Article 6** — liquid penetrant examination [10]."
+   ]
+  },
+  {
+   "id": "pitfalls",
+   "h2": "Common pitfalls",
+   "paragraphs": [
+    "For VT, the usual failures are inadequate lighting, viewing from too far or at too shallow an angle, rushing long weld runs, and not having the right gauges to measure what the code actually limits. Remote VT has its own problems: image resolution, lighting from the probe and the difficulty of judging scale on a screen. A written procedure that states lighting, access, equipment and what to record removes most of these [3].",
+    "For PT, the critical errors are inadequate pre-cleaning, which leaves oil or scale in the very cracks the penetrant needs to enter; dwell times that are too short; over-washing or over-removal, which pulls penetrant out of shallow flaws; developer applied too thickly; and inspecting before or long after the specified development time [7]. Mechanical cleaning such as grinding or wire brushing can smear metal over a crack and close it, so procedures often require etching or prohibit certain cleaning methods before PT on soft metals. Fluorescent PT also needs a properly darkened area and calibrated UV-A lighting.",
+    "In both methods, a clear record — photographs, sketches with locations and lengths, and the procedure and acceptance criteria used — is what makes the result defensible later."
+   ]
+  },
+  {
+   "id": "weld-programme",
+   "h2": "Putting VT and PT together",
+   "paragraphs": [
+    "On a stainless or aluminium piping job, a common sequence is VT of fit-up, VT during welding where required, VT of the finished weld, then PT of the root and cap on a sampling or 100% basis depending on the code and service. On carbon steel the same logic applies with MT in PT's place. VT is never skipped because PT is also specified: a weld can pass PT and still fail for undercut, under-size or excess reinforcement.",
+    "When requesting work, give the material, joint types and quantity, surface condition, access, the governing code and acceptance criteria, and whether PT is visible or fluorescent and which removal method is acceptable. Say whether remote VT is needed and what records you expect. Compare quotes on what each provider includes, not just the rate; our [NDT inspection cost guide](/blog/ndt-inspection-cost-guide) explains the usual pricing structures."
+   ],
+   "bullets": [
+    "Material and surface condition.",
+    "Joint types, lengths and quantities.",
+    "Code, edition and acceptance criteria.",
+    "PT system: visible or fluorescent, removal method.",
+    "Records: photos, sketches, report format."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is penetrant testing more sensitive than visual testing?",
+   "a": "For fine surface-breaking cracks, yes. Very tight cracks cannot be seen visually and need methods such as PT or MT [12]; the developer makes the penetrant indication wider than the crack [5]."
+  },
+  {
+   "q": "Can PT replace VT?",
+   "a": "No. PT does not check weld size, profile, undercut or alignment, which VT does [3]. Codes that require PT generally still require VT."
+  },
+  {
+   "q": "Do PT and VT find subsurface defects?",
+   "a": "No. Both are surface methods [1][7]. Use UT or RT for internal flaws."
+  },
+  {
+   "q": "Which is faster?",
+   "a": "VT, which is immediate. PT needs cleaning, dwell, removal and development time [7]."
+  },
+  {
+   "q": "What standards apply?",
+   "a": "VT: ISO 17637 and ASME Section V Article 9 [3][10]. PT: ASTM E165, ISO 3452-1 and ASME Section V Article 6 [5][6][10]."
+  },
+  {
+   "q": "Who performs visual weld inspection in the US?",
+   "a": "Often an AWS Certified Welding Inspector, or an NDT technician certified in VT under an employer's written practice [8][2]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ASNT — Visual Testing",
+   "url": "https://asnt.org/what-is-nondestructive-testing/methods/visual-testing"
+  },
+  {
+   "title": "ASNT — NDT Method Overview: Visual Testing",
+   "url": "https://www.asnt.org/standards-publications/blog/ndt-method-overview-visual-testing"
+  },
+  {
+   "title": "BSI — ISO 17637, Visual testing of fusion-welded joints",
+   "url": "https://www.bsigroup.com/en-IE/products-and-services/standards/iso-17637-visual-testing-of-fusion-welded-joints/"
+  },
+  {
+   "title": "ANSI Webstore — ASTM E165/E165M-18 scope (non-porous metallic and non-metallic materials)",
+   "url": "https://webstore.ansi.org/standards/astm/astme165e165m18"
+  },
+  {
+   "title": "ASTM E165/E165M-23, Standard Practice for Liquid Penetrant Testing for General Industry",
+   "url": "https://store.astm.org/e0165_e0165m-23.html"
+  },
+  {
+   "title": "ISO 3452-1:2021, Penetrant testing — Part 1: General principles",
+   "url": "https://www.iso.org/standard/75696.html"
+  },
+  {
+   "title": "TWI — Advantages and disadvantages of penetrant examination",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-are-the-advantages-and-disadvantages-of-penetrant-examination-in-non-destructive-examination-nde"
+  },
+  {
+   "title": "AWS — Certified Welding Inspector (CWI)",
+   "url": "https://www.aws.org/Certification-and-Education/Professional-Certification/Certified-Welding-Inspector/"
+  },
+  {
+   "title": "AWS QC1, Standard for AWS Certification of Welding Inspectors",
+   "url": "https://s3.amazonaws.com/pubs-www.aws.org/docs/AWS_QC1_2007_STANDARD_FOR_AWS_CERTIFICATION_OF_WELDING_INSPECTORS.pdf"
+  },
+  {
+   "title": "ASME BPVC Section V — Nondestructive Examination",
+   "url": "https://www.asme.org/codes-standards/find-codes-standards/bpvc-v-bpvc-section-v-nondestructive-examination/2023/print-book"
+  },
+  {
+   "title": "NASA Marshall Space Flight Center — Preferred Reliability Practice PT-TE-1426, Penetrant Testing of Aerospace Materials",
+   "url": "https://extapps.ksc.nasa.gov/Reliability/Documents/Preferred_Practices/1426.pdf"
+  },
+  {
+   "title": "ASNT — Visual testing limitations (tight cracks)",
+   "url": "https://source.asnt.org/25r210l/22"
+  }
+ ],
+ "related": [
+  {
+   "label": "Visual testing — method guide",
+   "href": "/methods/visual-testing"
+  },
+  {
+   "label": "Penetrant testing — method guide",
+   "href": "/methods/penetrant-testing"
+  },
+  {
+   "label": "MT vs PT",
+   "href": "/compare/magnetic-particle-testing-vs-penetrant-testing"
+  },
+  {
+   "label": "UT vs MT",
+   "href": "/compare/ultrasonic-testing-vs-magnetic-particle-testing"
+  },
+  {
+   "label": "PT dwell-time tool",
+   "href": "/tools/pt-dwell-time"
+  },
+  {
+   "label": "ISO 3452 explained",
+   "href": "/standards/iso-3452"
+  },
+  {
+   "label": "ASTM E165 explained",
+   "href": "/standards/astm-e165"
+  },
+  {
+   "label": "NDT inspection cost guide",
+   "href": "/blog/ndt-inspection-cost-guide"
+  }
+ ]
+}

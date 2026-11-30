@@ -2,6 +2,10 @@
 import type { CompareHub } from './types';
 import k_eddy_current_testing_vs_phased_array_ut from './data/eddy-current-testing-vs-phased-array-ut.json';
 import k_magnetic_particle_testing_vs_penetrant_testing from './data/magnetic-particle-testing-vs-penetrant-testing.json';
+import k_penetrant_testing_vs_visual_testing from './data/penetrant-testing-vs-visual-testing.json';
 import k_phased_array_ut_vs_guided_wave_testing from './data/phased-array-ut-vs-guided-wave-testing.json';
+import k_phased_array_ut_vs_tofd_testing from './data/phased-array-ut-vs-tofd-testing.json';
+import k_radiographic_testing_vs_phased_array_ut from './data/radiographic-testing-vs-phased-array-ut.json';
+import k_ultrasonic_testing_vs_magnetic_particle_testing from './data/ultrasonic-testing-vs-magnetic-particle-testing.json';
 import k_ultrasonic_testing_vs_phased_array_ut from './data/ultrasonic-testing-vs-phased-array-ut.json';
-export const ALL_COMPARE_HUBS = [k_eddy_current_testing_vs_phased_array_ut, k_magnetic_particle_testing_vs_penetrant_testing, k_phased_array_ut_vs_guided_wave_testing, k_ultrasonic_testing_vs_phased_array_ut] as CompareHub[];
+export const ALL_COMPARE_HUBS = [k_eddy_current_testing_vs_phased_array_ut, k_magnetic_particle_testing_vs_penetrant_testing, k_penetrant_testing_vs_visual_testing, k_phased_array_ut_vs_guided_wave_testing, k_phased_array_ut_vs_tofd_testing, k_radiographic_testing_vs_phased_array_ut, k_ultrasonic_testing_vs_magnetic_particle_testing, k_ultrasonic_testing_vs_phased_array_ut] as CompareHub[];

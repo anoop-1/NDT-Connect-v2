@@ -1,0 +1,283 @@
+{
+ "slug": "radiographic-testing-vs-phased-array-ut",
+ "methodA": "Radiographic Testing",
+ "methodB": "Phased Array Ultrasonic Testing",
+ "shortA": "RT",
+ "shortB": "PAUT",
+ "updated": "2026-11-30",
+ "title": "RT vs PAUT: Radiography or Phased Array UT for Weld Inspection?",
+ "metaTitle": "RT vs PAUT: Radiographic Testing vs Phased Array UT Compared",
+ "description": "Radiography vs phased array UT for welds: detection of planar vs volumetric flaws, radiation safety, speed, records and when ASME accepts PAUT in lieu of RT.",
+ "quickAnswer": "Both are volumetric weld methods with permanent records, but they are strong at different things. **RT** produces an image of the weld that is excellent for volumetric flaws such as porosity and slag and easy to audit, but it needs radiation controls and gives no direct depth or height [1][8]. **PAUT** steers and focuses ultrasound to image the weld cross-section, is generally much more capable on planar flaws such as lack of fusion and cracks, gives depth and height, and has no radiation hazard [3][6][10]. NRC-sponsored research found PAUT detected all but very small volumetric flaws, while RT may remain better for characterizing them [3]. Many codes accept encoded PAUT in lieu of RT under defined conditions [5].",
+ "keyFacts": [
+  {
+   "label": "Best at",
+   "value": "RT: volumetric flaws and characterization [3]. PAUT: planar flaws, depth and height sizing [3][6]."
+  },
+  {
+   "label": "Safety",
+   "value": "RT: ionizing radiation, licensed operations and exclusion zones [8]. PAUT: no radiation hazard [10]."
+  },
+  {
+   "label": "Record",
+   "value": "RT: film or digital radiograph [1][2]. PAUT: encoded data set of the weld volume [6][7]."
+  },
+  {
+   "label": "Code route",
+   "value": "PAUT in lieu of RT under ASME I/VIII needs encoded, mechanized scanning and a qualified procedure [5]."
+  }
+ ],
+ "matrix": {
+  "caption": "Radiographic testing vs phased array UT — practical comparison",
+  "rows": [
+   [
+    "Physical principle",
+    "X- or gamma-ray absorption recorded on film or a digital detector [1][2]",
+    "Electronically steered and focused ultrasound, encoded position [6]"
+   ],
+   [
+    "Planar flaws (lack of fusion, cracks)",
+    "Orientation-dependent; can be missed if not aligned with the beam [3]",
+    "Generally much more capable than RT on planar flaws [3]"
+   ],
+   [
+    "Volumetric flaws (porosity, slag)",
+    "Excellent detection and characterization [3]",
+    "Detects all but very small volumetric flaws in NRC research [3]"
+   ],
+   [
+    "Depth and through-wall height",
+    "Not directly from a single exposure",
+    "Measured from the data [6]"
+   ],
+   [
+    "Radiation safety",
+    "Licensed sources, exclusion zones, two-person rule for byproduct sources at temporary sites [8][9]",
+    "None [10]"
+   ],
+   [
+    "Work in parallel with others",
+    "Area usually cleared during exposures",
+    "Other trades can keep working nearby"
+   ],
+   [
+    "Access",
+    "Both sides of the weld (source and film/detector)",
+    "One side, from the scanning surface"
+   ],
+   [
+    "Interpretation",
+    "Image is intuitive and widely understood",
+    "Needs trained analysts and data review [6]"
+   ]
+  ]
+ },
+ "chooseA": [
+  "Volumetric flaws such as porosity, slag and tungsten inclusions are the main concern and you want them characterized [3].",
+  "Geometry or material makes UT difficult — very thin sections, small-bore pipe, complex castings or coarse-grained welds.",
+  "The code, client or regulator requires radiography, or reviewers expect a radiographic image [1].",
+  "You can control the area for radiation safety and schedule exposures around other work [8]."
+ ],
+ "chooseB": [
+  "Planar flaws such as lack of fusion and cracks are the critical concern [3].",
+  "You need flaw depth and through-wall height for fitness-for-service or ECA decisions [6].",
+  "Radiation exclusion zones would stop other trades or production, or the site cannot accommodate radiography [8][10].",
+  "The code allows encoded UT in lieu of RT and you can qualify the procedure [5][7]."
+ ],
+ "sections": [
+  {
+   "id": "principles",
+   "h2": "How RT and PAUT work",
+   "paragraphs": [
+    "Radiographic testing passes X-rays or gamma rays through the weld onto film or a digital detector. Thicker or denser material absorbs more radiation, so voids and inclusions, which absorb less, show as darker areas on the image. ISO 17636-1 covers film techniques for fusion-welded joints in plates and pipes [1]; ISO 17636-2 covers digital radiography with computed radiography plates or digital detector arrays and sets minimum requirements so that digital images have sensitivity equivalent to film [2]. Neither standard sets acceptance levels; those come from the ISO 10675 series or the governing code [1]. ASNT's overview of the method describes the same principle and its range of film and digital techniques [12].",
+    "Phased array UT uses a probe with many small elements fired with controlled time delays, which steers and focuses the ultrasonic beam electronically. A single probe position can sweep a range of angles across the weld, and an encoder records probe position so the whole weld volume is captured as data [6]. ASTM E2700 sets practice for contact PAUT of welds [6], and ISO 13588 covers automated phased array weld testing [7]."
+   ]
+  },
+  {
+   "id": "detection",
+   "h2": "Detection: planar vs volumetric flaws",
+   "paragraphs": [
+    "The most useful way to compare the two methods is by flaw type. Radiography detects flaws that change the amount of material in the beam path, so it is very good at porosity, slag inclusions, tungsten inclusions and incomplete penetration with a gap. Planar flaws such as lack of sidewall fusion and cracks have little volume; radiography shows them well only when they are roughly aligned with the beam, and they can be faint or invisible otherwise [3].",
+    "Ultrasound reflects strongly from planar flaws, especially when the beam meets them near perpendicular, and phased array sweeps many angles to make that likely. NRC-sponsored research on carbon steel piping (NUREG/CR-7204) found PAUT detected all but very small volumetric flaws and was much more capable than RT at detecting planar flaws, while RT may be better at characterizing volumetric ones [3]. Since lack of fusion and cracking are usually the flaws that matter most for structural integrity, that finding is the technical basis for allowing UT in place of RT on many codes.",
+    "In practice, the choice often depends on the welding process. Processes and joint designs prone to lack of fusion, such as GMAW short-circuit transfer and narrow-groove welds, favour PAUT; processes prone to porosity and slag favour RT, or both methods."
+   ]
+  },
+  {
+   "id": "sizing",
+   "h2": "Sizing, location and records",
+   "paragraphs": [
+    "A radiograph gives length and position along the weld, and an experienced interpreter can tell flaw type from its appearance, but a single exposure does not give depth or through-wall height. PAUT gives position along the weld, depth below the surface and, with suitable technique, through-wall height [6]. That is why PAUT data supports fitness-for-service and engineering critical assessment work, where flaw height drives the decision. ASTM E2700 notes that sizing accuracy depends on the technique and that amplitude-based sizing should be used with caution [13].",
+    "Both methods give a permanent record. Radiographs are intuitive and widely understood by inspectors, clients and auditors. Encoded PAUT gives a data file covering the full weld volume that can be re-analysed later, compared with future inspections and reviewed by a second analyst [7]. The trade-off is that PAUT data needs a trained analyst to interpret, and its quality depends on scan plan, calibration and coverage."
+   ]
+  },
+  {
+   "id": "safety",
+   "h2": "Radiation safety and site impact",
+   "paragraphs": [
+    "Radiography uses ionizing radiation, which drives much of its cost and scheduling. In the US, industrial radiography with sealed sources of byproduct material is licensed and regulated under 10 CFR Part 34, which sets requirements for equipment, training, radiographer certification, surveys and operating procedures [8]. At temporary job sites the NRC's two-person rule requires a second qualified individual to be present during radiographic operations [9]. Agreement States apply equivalent rules, and X-ray equipment is regulated by state programmes.",
+    "On site, radiography means exclusion zones, barriers and often night shifts or work stoppages for other trades. That can be the deciding factor on congested construction sites, in operating plants and in shipyards. PAUT has no radiation hazard [10], so other trades can work nearby and inspection can run during the day alongside welding, which often shortens the schedule even when the inspection itself is not faster."
+   ]
+  },
+  {
+   "id": "codes",
+   "h2": "Codes: when PAUT can replace RT",
+   "paragraphs": [
+    "Many construction codes now accept ultrasonic examination in lieu of radiography under defined conditions. For ASME Section I and Section VIII Divisions 1 and 2, UT in lieu of RT requires an encoded, computerized and mechanically guided examination such as PAUT or TOFD; manual PAUT is not permitted for this route [5]. The procedure must be qualified, often by demonstration on blocks containing real or simulated flaws, and acceptance is usually based on flaw size rather than indication amplitude. ASME Section V Article 4 contains the UT requirements and Article 2 the radiography requirements [11].",
+    "Evident's application note on PAUT in lieu of radiography summarises the practical case: no radiation, faster set-up on site and data that gives depth information [4]. The conditions still matter: thickness ranges, joint geometry, materials and personnel qualification are all specified, and the owner or authorised inspector must accept the approach. Where the code does not offer the alternative, RT remains mandatory regardless of PAUT's technical merits."
+   ],
+   "bullets": [
+    "**ISO 17636-1 / 17636-2** — film and digital radiography of welds [1][2].",
+    "**ASME Section V, Article 2** — radiographic examination [11].",
+    "**ASTM E2700** — contact PAUT of welds [6].",
+    "**ISO 13588** — automated phased array testing of welds [7].",
+    "**10 CFR Part 34** — US industrial radiography licensing and safety [8]."
+   ]
+  },
+  {
+   "id": "combined",
+   "h2": "Using RT and PAUT together",
+   "paragraphs": [
+    "RT and PAUT are not always alternatives. Some owners specify both on critical welds — for example PAUT for the full volume and planar flaws, and RT on a sample for porosity and slag characterization — or use one to resolve indications from the other. If PAUT reports an indication whose type is unclear, a radiograph can show whether it is porosity, slag or something planar. If RT shows a linear indication, PAUT can measure its depth and height to support a repair or fitness-for-service decision [3][6].",
+    "The two methods also complement each other over a programme. During qualification of a new welding procedure or a new welder, radiography gives an easily reviewed picture of the weld quality, and PAUT data on the same welds can help qualify the ultrasonic procedure that will then be used in production. On pipelines and plant projects, many contractors now run PAUT, or PAUT combined with TOFD, as the production method and keep radiography for tie-ins, small-bore lines and geometries where ultrasound is impractical.",
+    "Digital radiography narrows some of the gap in speed: images are available within minutes rather than after film processing, can be enhanced and measured on screen, and are stored and shared electronically [2]. It does not change the radiation safety constraints or the physics of planar-flaw detection, so the selection logic above still applies."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "Where each method struggles",
+   "paragraphs": [
+    "RT struggles with thick sections, where exposure times become long and sensitivity falls, and with planar flaws at unfavourable angles [3]. It needs access to both sides of the weld, one for the source and one for the film or detector, although double-wall techniques work on pipe. Film processing adds time and chemicals; digital radiography removes processing and speeds turnaround while keeping the same safety constraints [2].",
+    "PAUT struggles with very thin material, small-diameter pipe, coarse-grained austenitic and dissimilar-metal welds and complex geometries, where beam distortion and noise complicate interpretation. It needs a suitable scanning surface beside the weld, couplant and, for code work, an encoder and scanner [6]. ASTM E2700-20's scope addresses a defined thickness range and notes the need to demonstrate capability outside it [13]. Neither method is a reliable surface-crack detector on its own; codes pair both with VT and often MT or PT."
+   ]
+  },
+  {
+   "id": "cost-specify",
+   "h2": "Cost, schedule and how to request a quote",
+   "paragraphs": [
+    "Day rates for PAUT crews are often higher than for RT crews, but total cost depends on throughput, site disruption and repair rates. RT's hidden costs are exclusion zones, stopped work and night shifts; PAUT's are procedure qualification, set-up and data analysis. On large projects with many similar welds, PAUT's ability to run alongside production frequently wins; on small or irregular jobs RT may be simpler. Our [NDT inspection cost guide](/blog/ndt-inspection-cost-guide) explains the usual pricing structures.",
+    "When requesting quotes, state material, thickness range, diameter, joint design and welding process; the governing code, edition and acceptance criteria; whether UT in lieu of RT is permitted and has owner approval; site constraints on radiation; and the record format you need. Ask PAUT providers for their qualified procedure and scan plan, and RT providers for technique, source type and image quality requirements. Our [RT exposure-time](/tools/rt-exposure-time) and [radiation safe-distance](/tools/radiation-safe-distance) tools help with RT planning."
+   ],
+   "bullets": [
+    "Material, thickness, diameter, joint and process.",
+    "Code, edition, acceptance criteria and in-lieu-of approval.",
+    "Site radiation constraints and working hours.",
+    "Required record: film, digital image or encoded data file.",
+    "Personnel qualification and procedure demonstration needs."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is PAUT better than radiography?",
+   "a": "For planar flaws such as lack of fusion and cracks, PAUT is generally much more capable; for characterizing volumetric flaws, RT may still be better [3]. Many programmes use one or the other depending on flaw type and code."
+  },
+  {
+   "q": "Can PAUT replace RT under ASME?",
+   "a": "Often, yes. ASME Sections I and VIII allow UT in lieu of RT with encoded, mechanically guided PAUT or TOFD and a qualified procedure; manual PAUT is not permitted for this [5]."
+  },
+  {
+   "q": "Does PAUT need radiation safety controls?",
+   "a": "No. Ultrasound is harmless to personnel, so there are no exclusion zones [10]."
+  },
+  {
+   "q": "Does radiography show flaw depth?",
+   "a": "Not from a single exposure; it shows length and position along the weld. PAUT measures depth and height [6]."
+  },
+  {
+   "q": "What is digital radiography?",
+   "a": "RT with computed radiography plates or digital detector arrays instead of film, covered by ISO 17636-2 [2]. The radiation safety requirements are the same."
+  },
+  {
+   "q": "Which regulations apply to radiography in the US?",
+   "a": "10 CFR Part 34 for sealed-source industrial radiography, including the two-person rule at temporary job sites, or equivalent Agreement State rules [8][9]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ISO 17636-1:2022, Radiographic testing of welds — Part 1: X- and gamma-ray techniques with film",
+   "url": "https://www.iso.org/standard/78319.html"
+  },
+  {
+   "title": "ISO 17636-2:2022, Radiographic testing of welds — Part 2: X- and gamma-ray techniques with digital detectors",
+   "url": "https://www.iso.org/standard/78320.html"
+  },
+  {
+   "title": "US NRC, NUREG/CR-7204 (PNNL-24232): Applying Ultrasonic Testing in Lieu of Radiography for Volumetric Examination of Carbon Steel Piping",
+   "url": "https://www.nrc.gov/docs/ml1525/ml15253a674.pdf"
+  },
+  {
+   "title": "Evident — Ultrasonic Phased Array in Lieu of Radiography (application note)",
+   "url": "https://ims.evidentscientific.com/en/applications/ultrasonic-phased-array-in-lieu-of-radiography"
+  },
+  {
+   "title": "Ultrasonic Examination in Lieu of Radiographic Examination for ASME Sections I and VIII Division 1 & 2",
+   "url": "https://news.thomasnet.com/companystory/ultrasonic-examination-in-lieu-of-radiographic-examination-for-asme-sections-i-and-viii-division-1-and-2-40004582"
+  },
+  {
+   "title": "ASTM E2700-26, Standard Practice for Contact Ultrasonic Testing of Welds Using Phased Arrays",
+   "url": "https://store.astm.org/e2700-26.html"
+  },
+  {
+   "title": "ISO 13588:2019, Ultrasonic testing of welds — Use of automated phased array technology",
+   "url": "https://www.iso.org/standard/72747.html"
+  },
+  {
+   "title": "US NRC — 10 CFR Part 34, Licenses for industrial radiography and radiation safety requirements",
+   "url": "https://www.nrc.gov/reading-rm/doc-collections/cfr/part034"
+  },
+  {
+   "title": "Federal Register, 1 June 2021 — NRC industrial radiographic operations and the two-person rule",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2021-06-01/html/2021-11436.htm"
+  },
+  {
+   "title": "ASNT — Ultrasonic Testing (safety vs radiography)",
+   "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/ultrasonic-testing"
+  },
+  {
+   "title": "ASME BPVC Section V — Nondestructive Examination",
+   "url": "https://www.asme.org/codes-standards/find-codes-standards/bpvc-v-bpvc-section-v-nondestructive-examination/2023/print-book"
+  },
+  {
+   "title": "ASNT — Radiographic Testing",
+   "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/radiographic-testing"
+  },
+  {
+   "title": "ANSI Webstore — ASTM E2700-20 scope (thickness range; sizing caution)",
+   "url": "https://webstore.ansi.org/standards/astm/astme270020"
+  }
+ ],
+ "related": [
+  {
+   "label": "Radiographic testing — method guide",
+   "href": "/methods/radiographic-testing"
+  },
+  {
+   "label": "Phased array UT — method guide",
+   "href": "/methods/phased-array-ut"
+  },
+  {
+   "label": "UT vs PAUT",
+   "href": "/compare/ultrasonic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "PAUT vs TOFD",
+   "href": "/compare/phased-array-ut-vs-tofd-testing"
+  },
+  {
+   "label": "RT exposure-time calculator",
+   "href": "/tools/rt-exposure-time"
+  },
+  {
+   "label": "Radiation safe-distance calculator",
+   "href": "/tools/radiation-safe-distance"
+  },
+  {
+   "label": "ISO 17636 explained",
+   "href": "/standards/iso-17636"
+  },
+  {
+   "label": "ISO 13588 explained",
+   "href": "/standards/iso-13588"
+  }
+ ]
+}

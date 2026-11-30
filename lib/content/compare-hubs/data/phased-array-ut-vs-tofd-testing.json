@@ -1,0 +1,289 @@
+{
+ "slug": "phased-array-ut-vs-tofd-testing",
+ "methodA": "Phased Array Ultrasonic Testing",
+ "methodB": "Time-of-Flight Diffraction",
+ "shortA": "PAUT",
+ "shortB": "TOFD",
+ "updated": "2026-11-30",
+ "title": "PAUT vs TOFD: Phased Array or Time-of-Flight Diffraction for Weld Inspection?",
+ "metaTitle": "PAUT vs TOFD: Phased Array UT vs Time-of-Flight Diffraction",
+ "description": "PAUT vs TOFD for welds: detection, flaw height sizing, dead zones, standards (ASTM E2700, E2373, ISO 13588, ISO 10863) and why most projects run both together.",
+ "quickAnswer": "They are complementary, and code-quality weld inspection often uses **both on the same scanner**. **TOFD** uses diffracted signals from flaw tips rather than reflected amplitude, which makes it widely regarded as the most accurate ultrasonic technique for measuring the height of embedded planar flaws [6][3]; its weakness is dead zones near the scanning surface and back wall [7][9]. **PAUT** steers and focuses a beam across many angles, giving strong detection and characterization across the weld, including near the surfaces, with amplitude-based sizing that needs care [10][12]. Choose TOFD for height sizing and fast volumetric screening of simple joints, PAUT for detection and imaging across complex geometry — and combine them when the code or the consequences justify it.",
+ "keyFacts": [
+  {
+   "label": "Physical basis",
+   "value": "TOFD: time of diffracted tip signals, not amplitude [3]. PAUT: reflected amplitude from steered, focused beams [12]."
+  },
+  {
+   "label": "Height sizing",
+   "value": "TOFD: most accurate UT technique for embedded planar flaw height [6]. PAUT: good, technique-dependent [10]."
+  },
+  {
+   "label": "Blind spots",
+   "value": "TOFD: dead zones near scanning surface and back wall [7][9]. PAUT: fewer, depends on scan plan."
+  },
+  {
+   "label": "Key standards",
+   "value": "TOFD: ASTM E2373 [1], ISO 10863 [4], ISO 16828 [5]. PAUT: ASTM E2700 [10], ISO 13588 [11]."
+  }
+ ],
+ "matrix": {
+  "caption": "Phased array UT vs TOFD — practical comparison",
+  "rows": [
+   [
+    "What it measures",
+    "Reflected echo amplitude and time across a sweep of angles [12]",
+    "Arrival time of diffracted signals from flaw tips [3]"
+   ],
+   [
+    "Flaw height sizing",
+    "Good with suitable technique; amplitude sizing needs care [10]",
+    "Most accurate UT technique for embedded planar flaws [6]"
+   ],
+   [
+    "Detection vs orientation",
+    "Best when beam meets flaw near perpendicular; multiple angles help",
+    "Largely independent of flaw orientation [8]"
+   ],
+   [
+    "Near-surface zone",
+    "Covered with suitable angles and focusing",
+    "Lateral-wave dead zone can obscure surface-breaking flaws [7]"
+   ],
+   [
+    "Back-wall zone",
+    "Covered with suitable angles",
+    "Back-wall dead zone [9]"
+   ],
+   [
+    "Probes and set-up",
+    "Array probe, focal laws, scan plan [12]",
+    "Pair of single-element probes at fixed separation"
+   ],
+   [
+    "Geometry",
+    "Handles complex joints, varying thickness",
+    "Best on simple butt welds in plate and pipe [4]"
+   ],
+   [
+    "Data",
+    "Sectorial and linear scans, C-scans",
+    "D-scan (side view) of full weld volume"
+   ]
+  ]
+ },
+ "chooseA": [
+  "Joint geometry is complex — nozzles, T-joints, varying thickness — or access is limited, so you need steered beams [12].",
+  "Flaws near the scanning or back surface matter and must be detected reliably, where TOFD has dead zones [7].",
+  "You need to characterize indications, not just size them, from multiple angles and images [10].",
+  "The code route specifies PAUT, for example ASME UT in lieu of RT with encoded PAUT [13]."
+ ],
+ "chooseB": [
+  "Accurate through-wall height of embedded planar flaws drives the decision, such as fitness-for-service or ECA [6].",
+  "You want fast single-pass screening of long, simple butt welds in plate or pipe [4][8].",
+  "Detection should be largely independent of flaw orientation [8].",
+  "The specification calls for TOFD to ASTM E2373 or ISO 10863, alone or with PAUT [1][4]."
+ ],
+ "sections": [
+  {
+   "id": "principles",
+   "h2": "How PAUT and TOFD work",
+   "paragraphs": [
+    "Phased array UT uses an array probe whose elements are fired with controlled time delays, which steers and focuses the beam electronically. One probe position can sweep a range of angles across the weld, producing sectorial and linear scans; an encoder records position so the whole weld can be stored and reviewed [12][10]. Detection and sizing are mainly based on the amplitude and timing of reflected echoes.",
+    "Time-of-flight diffraction uses two probes on either side of the weld, one transmitting and one receiving. Part of the sound travels along the surface as a lateral wave and part reflects from the back wall; when the beam meets a flaw, its upper and lower tips diffract sound, and the arrival times of those tip signals give their depths [6]. ASTM notes that TOFD is not based on amplitude response, although enough sensitivity is needed to identify indications [3]. TOFD was developed for the UK nuclear industry in the 1970s specifically to measure the height of planar flaws [6]."
+   ]
+  },
+  {
+   "id": "sizing",
+   "h2": "Flaw sizing: where TOFD leads",
+   "paragraphs": [
+    "TWI describes TOFD as generally recognised as the most accurate ultrasonic technique for measuring the height of embedded planar flaws such as cracks and lack of fusion lying perpendicular to the surface [6]. If a flaw is tall enough for the tip signals from its top and bottom to be resolved, the difference in their arrival times gives the through-wall height directly [6]. TWI reports that accuracy better than ±1 mm can be obtained across a wide range of thicknesses [8].",
+    "Because TOFD measures time rather than amplitude, it avoids the common sources of error in amplitude-based sizing, such as flaw roughness, orientation and coupling variation. ASTM E2373 also describes TOFD's use alongside manual or mechanized pulse-echo weld examinations to improve sizing estimates of flaws found by those methods and to help discriminate flaws from geometric reflectors [3].",
+    "PAUT sizing can be very good, particularly with tip-diffraction techniques within the phased array data and with focused beams, but it depends heavily on procedure, calibration and analyst skill. ASTM E2700 includes cautions on amplitude-based sizing [10]."
+   ]
+  },
+  {
+   "id": "detection",
+   "h2": "Detection and coverage: where PAUT leads",
+   "paragraphs": [
+    "TOFD's main limitation is its dead zones. Flaws open to the scanned surface can be obscured by the lateral wave, which makes identification and sizing difficult; modern equipment has improved near-surface detection, but TWI notes that when very near-surface critical sizing is required, TOFD may need to be paired with a surface method [7]. A similar dead zone exists near the back wall [9]. TOFD also produces a weak signal from some flaw types and relies on simple geometry with probes on both sides of the weld.",
+    "PAUT covers the near-surface and root regions with suitable angles and focusing and works from one side of the weld if needed. It handles complex geometries — nozzles, T-joints, fillet and set-on welds — that are difficult for TOFD. That is why many owners and codes treat PAUT as the detection method and TOFD as the sizing method, or run both together so that each covers the other's blind spots [9].",
+    "Detection is not one-sided, however. TOFD detection is largely independent of flaw type and orientation [8], so it can find planar flaws at angles that a poorly planned PAUT scan might miss. And a TOFD scan covers the full weld volume in a single pass on simple butt welds, which makes it fast [4]."
+   ]
+  },
+  {
+   "id": "standards",
+   "h2": "Standards and code routes",
+   "paragraphs": [
+    "For TOFD, ASTM E2373 establishes requirements for developing TOFD examination procedures [1]; an earlier edition notes the technique has proven effective on thicknesses from 9 to 300 mm, with demonstration required outside that range [2]. ISO 10863 specifies TOFD for semi- or fully automated testing of fusion-welded joints in metallic materials of at least 6 mm thickness, primarily low-alloyed carbon steel, and describes TOFD's capabilities and limitations [4]. ISO 16828 gives general TOFD principles, with acceptance criteria for welds in ISO 15626 [5].",
+    "For PAUT, ASTM E2700 covers contact phased array testing of welds [10] and ISO 13588 covers automated phased array weld testing [11]. ASME BPVC Section V Article 4 contains requirements for both techniques [14]. For ASME Section I and Section VIII Divisions 1 and 2, UT in lieu of RT requires an encoded, computerized and mechanically guided examination — PAUT or TOFD qualify, manual PAUT does not [13]. Many project specifications for pipelines and pressure equipment require PAUT and TOFD together for that route."
+   ],
+   "bullets": [
+    "**ASTM E2373** — TOFD procedure requirements [1].",
+    "**ISO 10863** — TOFD testing of welds [4].",
+    "**ISO 16828** — TOFD general principles [5].",
+    "**ASTM E2700** — contact PAUT of welds [10].",
+    "**ISO 13588** — automated PAUT of welds [11]."
+   ]
+  },
+  {
+   "id": "combined",
+   "h2": "Why PAUT and TOFD are usually combined",
+   "paragraphs": [
+    "Combined PAUT and TOFD scanning puts both probe sets on one encoded scanner. In a single pass the system collects TOFD data across the weld volume and PAUT data from each side. The analyst uses TOFD to screen and size and PAUT to detect near-surface and root flaws and to characterize indications. The extra probes add little scanning time but make the inspection far more robust.",
+    "The pairing addresses each technique's weaknesses directly. TOFD's lateral-wave and back-wall dead zones are covered by PAUT [7][9]; PAUT's dependence on amplitude for sizing is cross-checked by TOFD timing [3][10]; and flaws at orientations unfavourable to one technique are more likely to show in the other. For fitness-for-service, ECA-based acceptance criteria and in-lieu-of-RT work, that combination is often what owners expect.",
+    "Stand-alone TOFD still has a place for fast screening and monitoring of known flaws, where repeatable height measurement over time matters. Stand-alone PAUT suits geometries TOFD cannot handle and jobs where detection and imaging matter more than precise height."
+   ]
+  },
+  {
+   "id": "in-service",
+   "h2": "In-service inspection and flaw monitoring",
+   "paragraphs": [
+    "TOFD was originally developed to monitor and size in-service discontinuities, and that remains one of its strongest uses [8]. Because height is measured from timing rather than amplitude, repeat TOFD scans of the same weld give repeatable height measurements, which lets an owner track whether a known flaw is growing between outages. TWI lists in-service inspection, including of bridges, among TOFD's applications [8]. For fitness-for-service assessments of planar flaws, through-wall height is usually the most important input, so TOFD data is often requested even where PAUT did the initial detection [6].",
+    "PAUT is widely used in service for weld inspection where geometry is complex, for crack detection at nozzles and attachments, and — with linear scanning — for corrosion mapping of wall loss. Its images make it easier to explain findings to engineers who are not ultrasonic specialists. For damage mechanisms such as stress-corrosion cracking or high-temperature hydrogen attack, owners frequently ask for advanced techniques combining PAUT, TOFD and other methods, qualified for that specific damage type rather than for fabrication flaws.",
+    "Whichever technique is used, comparing inspections over time requires consistent probe positions, settings and reference points, so record the set-up in enough detail for the next team to repeat it."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "Practical limitations",
+   "paragraphs": [
+    "Both techniques need trained, qualified operators and analysts, encoded scanners for code work, couplant and a suitable scanning surface. Coarse-grained and austenitic welds, dissimilar-metal welds and some cast materials cause beam distortion and noise for both, and ISO 10863 notes that its parameters are based on low-alloyed carbon steel, with adjustments needed for other materials [4]. Thin sections are difficult for TOFD because the dead zones occupy much of the wall [9].",
+    "TOFD needs access to both sides of the weld at a fixed probe spacing; caps, nozzles and attachments can prevent that. PAUT needs a well-designed scan plan, focal laws matched to the geometry and calibration on representative blocks. Data from either technique is only as good as the coverage — a scan plan that does not cover the full weld and heat-affected zone gives a clean-looking but incomplete result."
+   ]
+  },
+  {
+   "id": "specify",
+   "h2": "How to specify and request a quote",
+   "paragraphs": [
+    "Define the goal first: detection only, detection with sizing, or acceptance against flaw-size criteria. State the material, thickness, diameter and joint design; whether access is available on both sides; the governing code, edition and acceptance criteria; whether the work is UT in lieu of RT; and the data and reporting format. Ask providers for their scan plan, technique details for each zone of the weld and evidence of procedure qualification.",
+    "Compare quotes on coverage and analysis, not just scanning days. A combined PAUT and TOFD inspection costs more per day than either alone, but usually less than re-inspection or unnecessary repairs caused by poor sizing. Our [NDT inspection cost guide](/blog/ndt-inspection-cost-guide) explains the usual pricing structures, and the [Snell's law angle](/tools/snells-law-angle) and [near-field](/tools/ut-near-field) tools help with technique checks."
+   ],
+   "bullets": [
+    "Goal: detection, sizing or acceptance by flaw size.",
+    "Material, thickness, diameter and joint design.",
+    "Access on one or both sides of the weld.",
+    "Code, edition, acceptance criteria and in-lieu-of status.",
+    "Scan plan, qualification evidence and data format."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is TOFD better than PAUT?",
+   "a": "For height sizing of embedded planar flaws TOFD is usually more accurate [6]; for detection near surfaces and in complex geometry PAUT is stronger [7][12]. Many projects use both."
+  },
+  {
+   "q": "What is the TOFD dead zone?",
+   "a": "A region near the scanning surface where the lateral wave can obscure flaw signals, with a similar zone near the back wall [7][9]. PAUT or a surface method covers it."
+  },
+  {
+   "q": "Can TOFD be used in lieu of radiography under ASME?",
+   "a": "Yes, as an encoded, computerized and mechanically guided technique, with a qualified procedure, under ASME Sections I and VIII [13]."
+  },
+  {
+   "q": "What thickness range does TOFD cover?",
+   "a": "ISO 10863 applies from 6 mm [4]; an earlier ASTM E2373 edition notes proven effectiveness from 9 to 300 mm, with demonstration outside that range [2]."
+  },
+  {
+   "q": "Is TOFD amplitude-based?",
+   "a": "No. TOFD uses the arrival time of diffracted tip signals, though enough sensitivity is needed to identify indications [3]."
+  },
+  {
+   "q": "Which standards apply?",
+   "a": "TOFD: ASTM E2373, ISO 10863 and ISO 16828 [1][4][5]. PAUT: ASTM E2700 and ISO 13588 [10][11]. ASME Section V Article 4 for both [14]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ANSI Webstore — ASTM E2373/E2373M-19(2024), Standard Practice for Use of the Ultrasonic TOFD Technique",
+   "url": "https://webstore.ansi.org/standards/astm/astme2373e2373m192024"
+  },
+  {
+   "title": "ASTM E2373-09, significance and use (thickness range)",
+   "url": "https://store.astm.org/e2373-09.html"
+  },
+  {
+   "title": "ASTM E2373-04, significance and use (not amplitude-based; use with pulse-echo)",
+   "url": "https://store.astm.org/e2373-04.html"
+  },
+  {
+   "title": "ISO 10863:2020, Ultrasonic testing of welds — Use of time-of-flight diffraction technique (TOFD)",
+   "url": "https://www.iso.org/standard/75443.html"
+  },
+  {
+   "title": "ISO 16828:2025, Time-of-flight diffraction technique for detection and sizing of discontinuities",
+   "url": "https://www.iso.org/standard/86368.html"
+  },
+  {
+   "title": "TWI — Structural integrity with TOFD ultrasonic inspection (Inspectioneering Journal, 2005)",
+   "url": "https://www.twi-global.com/technical-knowledge/published-papers/structural-integrity-with-time-of-flight-diffraction-tofd-ultrasonic-inspection-july-2005"
+  },
+  {
+   "title": "TWI — FAQ: TOFD for rapid weld inspection and its limitations",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-i-understand-that-the-ultrasonic-time-of-flight-diffraction-tofd-technique-can-be-used-to-rapidly-inspect-welds"
+  },
+  {
+   "title": "TWI — Time of Flight Diffraction (ToFD) services",
+   "url": "https://www.twi-global.com/what-we-do/services-and-support/asset-management/non-destructive-testing/ndt-techniques/time-of-flight-diffraction"
+  },
+  {
+   "title": "Baker Hughes — What is time of flight diffraction (TOFD)?",
+   "url": "https://www.bakerhughes.com/blog/what-is-time-of-flight-diffraction-tofd"
+  },
+  {
+   "title": "ASTM E2700-26, Standard Practice for Contact Ultrasonic Testing of Welds Using Phased Arrays",
+   "url": "https://store.astm.org/e2700-26.html"
+  },
+  {
+   "title": "ISO 13588:2019, Ultrasonic testing of welds — Use of automated phased array technology",
+   "url": "https://www.iso.org/standard/72747.html"
+  },
+  {
+   "title": "Evident — Introduction to Phased Array Ultrasonic Testing",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/intro/ut"
+  },
+  {
+   "title": "Ultrasonic Examination in Lieu of Radiographic Examination for ASME Sections I and VIII Division 1 & 2",
+   "url": "https://news.thomasnet.com/companystory/ultrasonic-examination-in-lieu-of-radiographic-examination-for-asme-sections-i-and-viii-division-1-and-2-40004582"
+  },
+  {
+   "title": "ASME BPVC Section V — Nondestructive Examination",
+   "url": "https://www.asme.org/codes-standards/find-codes-standards/bpvc-v-bpvc-section-v-nondestructive-examination/2023/print-book"
+  }
+ ],
+ "related": [
+  {
+   "label": "Phased array UT — method guide",
+   "href": "/methods/phased-array-ut"
+  },
+  {
+   "label": "TOFD — method guide",
+   "href": "/methods/tofd-testing"
+  },
+  {
+   "label": "UT vs PAUT",
+   "href": "/compare/ultrasonic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "RT vs PAUT",
+   "href": "/compare/radiographic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "ISO 10863 explained",
+   "href": "/standards/iso-10863"
+  },
+  {
+   "label": "ASTM E2373 explained",
+   "href": "/standards/astm-e2373"
+  },
+  {
+   "label": "ISO 13588 explained",
+   "href": "/standards/iso-13588"
+  },
+  {
+   "label": "Snell's law angle calculator",
+   "href": "/tools/snells-law-angle"
+  }
+ ]
+}
