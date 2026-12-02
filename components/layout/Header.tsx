@@ -4,7 +4,7 @@
 import Link from 'next/link';
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { LogOut, LayoutDashboard, Settings, Shield, UserCircle, Menu, X } from 'lucide-react';
+import { LogOut, LayoutDashboard, Settings, Shield, UserCircle, Menu, ChevronDown } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import {
@@ -21,17 +21,52 @@ import { Logo } from '@/components/shared/Logo';
 import { NotificationBell } from '@/components/shared/NotificationBell';
 import { DefaultAvatar } from '@/components/shared/DefaultAvatar';
 
-const navLinks = [
-  { label: 'Calculators', href: '/tools', badge: 'FREE' as const },
-  { label: 'Find Providers', href: '/find-providers' },
+// Mirrors the live main-app header (keep in sync): primary links + "More" menu.
+const primaryLinks = [
+  { label: 'Articles', href: '/blog' },
+  { label: 'Providers', href: '/find-providers' },
+  { label: 'NDT Jobs', href: '/jobs' },
+  { label: 'Free Tools', href: '/free-tools', badge: 'FREE' as const },
+  { label: 'Resources', href: '/resources' },
+];
+const moreLinks = [
+  { label: 'Free NDT Reporting', href: '/free-tools/digital-ndt-reporting' },
+  { label: 'Calculators', href: '/tools' },
+  { label: 'Practical Guides', href: '/learn' },
   { label: 'Services', href: '/services' },
+  { label: 'Country Guides', href: '/ndt-services#country-guides' },
   { label: 'Methods', href: '/methods' },
-  { label: 'Guides', href: '/pillars' },
+  { label: 'In-Depth Guides', href: '/pillars' },
   { label: 'Industries', href: '/industries' },
   { label: 'About', href: '/about' },
-  { label: 'Blog', href: '/blog' },
   { label: 'Contact', href: '/contact' },
 ];
+const navLinks = [...primaryLinks, ...moreLinks];
+const navItemCls = 'inline-flex min-h-11 items-center whitespace-nowrap rounded-lg px-2.5 text-sm font-medium text-slate-700 transition-colors hover:bg-brand/5 hover:text-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand';
+
+function PrimaryNav({ className }: { className: string }) {
+  return (
+    <nav aria-label="Primary navigation" className={className}>
+      {primaryLinks.map((l) => (
+        <Link key={l.href} href={l.href} className={navItemCls}>{l.label}</Link>
+      ))}
+      <DropdownMenu>
+        <DropdownMenuTrigger asChild>
+          <Button variant="ghost" className="h-9 min-h-11 gap-1 rounded-lg px-2.5 text-slate-700 hover:bg-brand/5 hover:text-brand" aria-label="More site sections">
+            More <ChevronDown className="h-4 w-4" aria-hidden="true" />
+          </Button>
+        </DropdownMenuTrigger>
+        <DropdownMenuContent align="end" className="w-56 rounded-xl border-brand/10 shadow-xl">
+          {moreLinks.map((l) => (
+            <DropdownMenuItem key={l.href} asChild className="rounded-lg">
+              <Link href={l.href}>{l.label}</Link>
+            </DropdownMenuItem>
+          ))}
+        </DropdownMenuContent>
+      </DropdownMenu>
+    </nav>
+  );
+}
 
 export function Header() {
   const { user, logout, loading } = useAuth();
@@ -45,25 +80,16 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full glass-strong shadow-sm">
-      <div className="layout-wrapper flex h-20 sm:h-22 lg:h-24 items-center justify-between">
-        {/* Logo */}
-        <Link href="/" className="flex items-center gap-2 group" aria-label="NDT Connect Home">
+      <div className="layout-wrapper">
+      <div className="flex min-h-16 items-center justify-between gap-3 py-3 sm:min-h-20 lg:gap-5">
+        <Link href="/" className="group flex shrink-0 items-center [&_img]:h-8 [&_img]:w-auto sm:[&_img]:h-12" aria-label="NDT Connect Home">
           <Logo size="sm" />
         </Link>
 
-        {/* Desktop: Free Tools quick-access link */}
-        <Link
-          href="/free-tools"
-          className="hidden md:inline-flex items-center gap-2 ml-6 mr-auto px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brand hover:bg-brand/5 transition-colors"
-        >
-          Free Tools
-          <span className="inline-flex items-center px-1.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-700 tracking-wide">
-            FREE
-          </span>
-        </Link>
+        <PrimaryNav className="hidden min-w-0 items-center justify-center gap-0.5 lg:flex" />
 
         {/* Right Side Actions */}
-        <div className="flex items-center gap-3">
+        <div className="flex shrink-0 items-center gap-2 sm:gap-3">
           {loading ? (
             <div className="h-8 w-20 animate-pulse rounded-lg bg-brand/10"></div>
           ) : user ? (
@@ -158,10 +184,10 @@ export function Header() {
             </SheetTrigger>
             <SheetContent side="right" className="w-[280px] sm:w-[320px] p-0">
               <div className="flex flex-col h-full">
-                <div className="p-6 border-b border-slate-200">
-                  <Logo />
+                <div className="p-6 border-b border-slate-200 [&_img]:h-12 [&_img]:w-auto">
+                  <Logo size="sm" />
                 </div>
-                <nav className="flex-1 px-4 py-6 space-y-1">
+                <nav className="flex-1 overflow-y-auto px-4 py-6 space-y-1">
                   {navLinks.map((link) => (
                     <SheetClose asChild key={link.href}>
                       <Link
@@ -196,6 +222,8 @@ export function Header() {
             </SheetContent>
           </Sheet>
         </div>
+      </div>
+      <PrimaryNav className="hidden items-center justify-center gap-1 border-t border-slate-200/70 py-1 md:flex lg:hidden" />
       </div>
     </header>
   );

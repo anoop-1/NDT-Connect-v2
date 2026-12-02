@@ -1,0 +1,256 @@
+{
+ "slug": "corrosion-mapping-guide",
+ "published": "2026-12-02",
+ "updated": "2026-12-02",
+ "category": "Corrosion & integrity",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm operating in the USA, India and the Middle East, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "Corrosion Mapping in NDT: Spot UT, Phased Array C-Scans, PEC and When to Use Each",
+ "metaTitle": "Corrosion Mapping Guide: UT Spot Readings vs PAUT C-Scan vs PEC",
+ "description": "How corrosion mapping works and when to use spot UT thickness readings, encoded phased array C-scans or pulsed eddy current, with grid and reporting tips.",
+ "quickAnswer": "Corrosion mapping measures remaining wall over an area instead of at a few points. **Spot UT** at condition monitoring locations is cheap and good for trending general corrosion but can miss localized pitting between points [1][5]. **Encoded phased array corrosion mapping** collects thickness across the full scanned area as a C-scan, catching localized loss and mid-wall damage [2][3]. **Pulsed eddy current (PEC)** screens through insulation, giving average wall over the probe footprint rather than minimum wall [9]. Choose by the damage you expect: general thinning, localized pitting or corrosion under insulation.",
+ "keyTakeaways": [
+  "Spot readings trend general corrosion; they do not guarantee coverage of localized damage [1][2].",
+  "PAUT corrosion mapping produces an encoded C-scan of the whole area, with stored A-scans [2].",
+  "Dual element probes remain the standard for manual pit-sensitive thickness readings [6][7].",
+  "PEC measures average wall through insulation; confirm minimum wall with UT where it matters [9].",
+  "Temperature, surface condition and coverage plan decide whether the data can be trusted."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What corrosion mapping is — and why spot readings are not enough",
+   "paragraphs": [
+    "Corrosion can be general, spread fairly evenly across a component, or localized at particular spots. General corrosion is often predictable and easy to detect, while localized corrosion is not always detectable from the outside during on-stream inspection [1]. Traditional programmes measure thickness at condition monitoring locations (CMLs) — fixed points revisited at each inspection — and trend the readings to estimate corrosion rate and remaining life [1].",
+    "Corrosion mapping goes further: it plots thickness over a grid or a continuous area so the inspector sees the condition of the whole region, not just the points [1]. Spot readings at thickness measurement locations provide useful trend data but cannot guarantee area coverage, because corrosion does not follow the grid [2]. As one comparison puts it, on a predefined grid the material between measurement points is simply not characterized [5]. A 3 ft by 3 ft area on a 4 in grid gives about 100 readings, and a pit between them is invisible [5].",
+    "The choice of method is therefore a choice about coverage, resolution and cost: how much of the surface needs to be seen, how small a defect matters and how much time and access are available."
+   ]
+  },
+  {
+   "id": "spot",
+   "h2": "Manual UT thickness readings: still the backbone",
+   "paragraphs": [
+    "Manual ultrasonic thickness gauging remains the most widely used corrosion measurement. Ultrasonic testing of corroded metal is usually done with dual element transducers and gauges designed to measure remaining wall [7]. Dual probes cross their transmit and receive beams under the surface, a pseudo-focusing effect that optimizes minimum-wall measurement, and they handle rough, pitted surfaces better than single-element probes, which suffer from ringing echoes from couplant trapped in surface pits [6]. Duals are also more sensitive than single-element probes to echoes from the base of pits [7].",
+    "ASTM E797 gives the practice for manual contact pulse-echo thickness measurement up to 93 °C (200 °F) [8]. For good data, calibrate velocity and zero on a step wedge of the same material, mark CMLs permanently so readings are repeatable, and record minimum readings within a defined area around each point rather than a single reading. On coated surfaces, use echo-to-echo modes where the instrument allows, so the coating is excluded from the reading.",
+    "Spot readings are ideal for general corrosion with predictable rates, for trending at fixed points between outages and for quick checks. Their weakness is coverage, which is exactly what scanning methods address."
+   ]
+  },
+  {
+   "id": "paut",
+   "h2": "Encoded phased array corrosion mapping",
+   "paragraphs": [
+    "Phased array corrosion mapping (PACM) uses a multi-element linear array to sweep the beam electronically across a strip while an encoder records position, so a single scan covers the full area as a high-resolution C-scan (top view) of thickness [2]. Software then reports minimum thickness, area statistics and profiles, and the stored A-scans let an analyst re-examine any point after the fact. Compared with thickness gauging and pulse-echo A-scans, PAUT corrosion mapping has better coverage and can detect general and localized corrosion over large areas [4].",
+    "Scanning resolution is set in the procedure. Automated crawlers can collect data at intervals as fine as 0.5 mm by 0.5 mm, or as coarse as 50 mm by 50 mm when speed matters more than resolution [3]. Water-wedge scanners such as the HydroFORM keep a column of water between the probe and the surface, improving coupling and near-surface resolution on rough or corroded surfaces [10]. Phased array data also helps distinguish wall loss from mid-wall features such as laminations and hydrogen blistering, which can look like thinning on a spot gauge.",
+    "Conventional single-element automated UT (AUT) on a scanner is an alternative, and Inspectioneering has compared conventional AUT and phased array AUT for corrosion mapping [1]. The choice usually comes down to required resolution, area and the equipment the provider has."
+   ],
+   "table": {
+    "caption": "Corrosion assessment methods compared",
+    "head": [
+     "Method",
+     "What it measures",
+     "Coverage",
+     "Best for"
+    ],
+    "rows": [
+     [
+      "Manual UT spot readings (duals)",
+      "Point thickness, pit-sensitive with duals [6][7]",
+      "Points only",
+      "General corrosion trending at CMLs"
+     ],
+     [
+      "Encoded PAUT corrosion mapping",
+      "Thickness C-scan with stored A-scans [2]",
+      "Full scanned area",
+      "Localized pitting, erosion, mid-wall damage"
+     ],
+     [
+      "Pulsed eddy current (PEC)",
+      "Average wall over footprint, through insulation [9]",
+      "Screening grid",
+      "Corrosion under insulation screening"
+     ],
+     [
+      "Guided wave (long range)",
+      "Cross-section loss over long lengths",
+      "Long pipe runs",
+      "Screening inaccessible or buried pipe"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pec",
+   "h2": "Pulsed eddy current for corrosion under insulation",
+   "paragraphs": [
+    "Removing insulation to reach the metal is expensive, and corrosion under insulation is one of the costliest damage mechanisms in process plants. Pulsed eddy current is an electromagnetic technique that measures through insulation, cladding or weather jacketing and provides average wall thickness over the probe footprint area [9]. PEC readings are relative values showing variation in average wall, although absolute values can be obtained by calibrating against a known wall thickness at a specific point [9].",
+    "The averaging is both PEC's strength and its limit. It is reliable for finding areas of general wall loss under insulation quickly and without surface preparation, but a small, deep pit inside the footprint will be underestimated. Use PEC to screen, then remove insulation at the worst locations and confirm minimum wall with UT. For long, inaccessible pipe runs, long-range guided wave testing is another screening option; see our [PAUT vs guided wave comparison](/compare/phased-array-ut-vs-guided-wave-testing)."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "Choosing the right corrosion assessment method",
+   "paragraphs": [
+    "Start with the damage mechanism and the decision the data must support. If the concern is general thinning at a predictable rate, spot UT at well-chosen CMLs is usually enough. If the mechanism produces localized pitting, erosion or under-deposit corrosion, coverage matters and an encoded scan is justified. If the equipment is insulated, PEC screening can target where insulation must come off. Fitness-for-service assessments of locally thinned areas typically need thickness profiles, which encoded mapping provides directly."
+   ],
+   "bullets": [
+    "**Predictable general corrosion:** manual UT at CMLs, trended over time [1].",
+    "**Localized pitting or erosion:** encoded PAUT corrosion mapping [2][4].",
+    "**Insulated lines and vessels:** PEC screening, then UT confirmation [9].",
+    "**Long or buried runs:** guided wave screening, then local follow-up.",
+    "**FFS of local thin areas:** thickness grids or C-scans with defined resolution."
+   ]
+  },
+  {
+   "id": "grids",
+   "h2": "Planning grids, resolution and coverage",
+   "paragraphs": [
+    "Whatever the method, write down the coverage before mobilizing. For manual grids, specify the grid size, origin and orientation, and how readings are taken within each cell — single reading, minimum of a scan, or several readings averaged. Smaller grid spacing finds smaller areas of loss but costs time; the 4 in grid example above leaves large gaps between points [5].",
+    "For encoded scans, specify index and scan resolution, the area to be covered, overlap between strips and the thickness range of interest. Ask for C-scans with a consistent colour scale, minimum-thickness location and value, and the raw data files. Agree reference points on the asset so future scans can be overlaid on today's data; repeatability is what turns a map into a corrosion rate.",
+    "For PEC, agree the grid, the calibration point, how readings will be normalized, and the threshold that triggers insulation removal and UT confirmation."
+   ]
+  },
+  {
+   "id": "temperature",
+   "h2": "Hot surfaces and other practical limits",
+   "paragraphs": [
+    "Many corrosion surveys are done on-stream. Standard ultrasonic practice limits contact thickness measurement to modest temperatures; ASTM E797 covers measurements up to 93 °C (200 °F) [8]. Above that, high-temperature duals with limited contact time and special couplants are used, and readings must be corrected for velocity change with temperature. Research on phased array corrosion mapping on hot steel highlights temperature as a remaining challenge, including velocity change in the material and wedge [4]. Our [UT temperature correction tool](/tools/ut-temperature-correction) estimates the correction for steel.",
+    "Surface condition matters as much as temperature. Heavy scale, disbonded coatings and rough external corrosion scatter sound and reduce coupling. Clean the scan path to the procedure's requirement, use water wedges or delay lines where possible, and record areas that could not be scanned rather than leaving gaps unexplained."
+   ]
+  },
+  {
+   "id": "programme",
+   "h2": "Building methods into an inspection programme",
+   "paragraphs": [
+    "The most cost-effective programmes combine methods rather than choosing one. A typical pattern on process piping is to screen insulated circuits with PEC, keep manual UT at established CMLs for trending, and add encoded mapping at injection points, dead legs, elbows downstream of control valves and other locations where the damage mechanism is localized. Results from each feed the next: a PEC anomaly triggers insulation removal and a map; a map showing unexpected pitting adds CMLs or shortens the interval.",
+    "On storage tanks and vessels the same logic applies to shells, nozzles and bottoms. Encoded mapping of a representative area on a shell course gives a far better picture of the corrosion distribution than a handful of spot readings, and repeat scans at the next inspection show where and how fast the loss is progressing. For floors, specialist floor-scanning techniques screen the plate and UT confirms the worst areas.",
+    "Whatever the combination, keep the data in one place, tied to the asset and location, so each inspection builds on the last. A corrosion programme is only as good as its ability to compare like with like over time, and that depends on consistent locations, methods and reporting more than on any single technology."
+   ]
+  },
+  {
+   "id": "report",
+   "h2": "Reporting corrosion data that engineers can use",
+   "paragraphs": [
+    "A corrosion report should let an engineer make a decision without calling the inspector. Include the asset and location, the method and procedure, equipment and calibration details, coverage achieved and any gaps, nominal and minimum thickness with locations, C-scan images or grid tables with a stated colour scale, and comparison with previous data where it exists. State the measurement uncertainty or resolution, and flag any readings below the minimum required thickness.",
+    "The inspection data then feeds corrosion rate, remaining life and inspection interval calculations. Our [corrosion rate and remaining life calculator](/tools/corrosion-rate-remaining-life) and [inspection interval tool](/tools/inspection-interval) take thickness readings and return rates and the next inspection date for planning."
+   ]
+  },
+  {
+   "id": "buy",
+   "h2": "Buying corrosion mapping services",
+   "paragraphs": [
+    "When requesting quotes, describe the asset, material, nominal thickness, temperature, coating or insulation, access, area to be covered, the damage mechanism of concern and the deliverables required. Ask providers which method they propose and why, the resolution and coverage they will achieve, and the qualifications of the technicians and analysts. Comparing a spot-reading quote with a mapping quote on price alone is misleading: they deliver different information. Our [RFQ builder](/tools/ndt-rfq-builder) structures the request so quotes can be compared fairly."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is corrosion mapping in NDT?",
+   "a": "Measuring remaining wall over an area — as a grid of readings or an encoded C-scan — so localized damage between fixed points is not missed [1][2]."
+  },
+  {
+   "q": "Is phased array better than spot UT for corrosion?",
+   "a": "For localized pitting and erosion, yes: PAUT mapping covers the whole scanned area [2][4]. For trending general corrosion at fixed points, spot UT is often sufficient and cheaper."
+  },
+  {
+   "q": "Why use dual element probes for corrosion?",
+   "a": "Their crossed beams optimize minimum-wall measurement and handle rough, pitted surfaces better than single-element probes [6][7]."
+  },
+  {
+   "q": "Can pulsed eddy current measure minimum wall?",
+   "a": "No. PEC gives average wall over the probe footprint through insulation [9]; confirm minimum wall with UT."
+  },
+  {
+   "q": "What grid size should I use for corrosion mapping?",
+   "a": "It depends on the smallest area of loss that matters; coarser grids leave more material uncharacterized between points [5]. Encoded scans can resolve down to sub-millimetre intervals [3]."
+  },
+  {
+   "q": "Can corrosion mapping be done on hot pipe?",
+   "a": "Yes with high-temperature probes and corrections, but ASTM E797 covers contact measurement only up to 93 °C [8], and temperature remains a challenge for PAUT mapping [4]."
+  }
+ ],
+ "references": [
+  {
+   "title": "Inspectioneering Journal — Comparing conventional AUT and phased array AUT corrosion mapping",
+   "url": "https://inspectioneering.com/journal/2022-10-27/10326/comparing-conventional-aut-and-phased-array-aut-corrosion-mapping"
+  },
+  {
+   "title": "Eddyfi Technologies — Phased array corrosion mapping: from spot readings to full coverage",
+   "url": "https://blog.eddyfi.com/en/phased-array-corrosion-mapping-the-pick-a-mix-of-customer-driven-solution-packages"
+  },
+  {
+   "title": "Eddyfi Technologies — The efficiency of phased array UT for corrosion mapping",
+   "url": "https://blog.eddyfi.com/en/the-efficiency-of-phased-array-ut-for-corrosion-mapping"
+  },
+  {
+   "title": "Materials (MDPI) 2023 — Corrosion detectability of A36 steel by phased array corrosion mapping",
+   "url": "https://www.mdpi.com/1996-1944/16/15/5297"
+  },
+  {
+   "title": "Inspenet — Manual UT vs encoded corrosion mapping (sampling vs mapping)",
+   "url": "https://inspenet.com/en/articles/manual-ut-vs-krautkramer-paxys/"
+  },
+  {
+   "title": "Evident — Corrosion detection using dual element transducers",
+   "url": "https://ims.evidentscientific.com/en/applications/corrosion-gaging-dual-element-transducers"
+  },
+  {
+   "title": "Evident — Precision ultrasonic gauging: corrosion",
+   "url": "https://ims.evidentscientific.com/en/applications/applications-precision-corrosion"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "TÜV Rheinland — Pulsed eddy current (PEC) testing and inspection",
+   "url": "https://www.tuv.com/usa/en/pulsed-eddy-current-(pec).html"
+  },
+  {
+   "title": "Evident — HydroFORM phased array corrosion mapping scanner",
+   "url": "https://ims.evidentscientific.com/products/industrial-scanners/hydroform"
+  }
+ ],
+ "related": [
+  {
+   "label": "Corrosion rate & remaining life calculator",
+   "href": "/tools/corrosion-rate-remaining-life"
+  },
+  {
+   "label": "Inspection interval calculator",
+   "href": "/tools/inspection-interval"
+  },
+  {
+   "label": "Ultrasonic transducers guide",
+   "href": "/blog/ultrasonic-transducers-guide"
+  },
+  {
+   "label": "PAUT vs guided wave",
+   "href": "/compare/phased-array-ut-vs-guided-wave-testing"
+  },
+  {
+   "label": "EC vs PAUT",
+   "href": "/compare/eddy-current-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "NDT inspection RFQ builder",
+   "href": "/tools/ndt-rfq-builder"
+  }
+ ]
+}

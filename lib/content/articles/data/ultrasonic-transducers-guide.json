@@ -1,0 +1,253 @@
+{
+ "slug": "ultrasonic-transducers-guide",
+ "published": "2026-12-02",
+ "updated": "2026-12-02",
+ "category": "Ultrasonic testing",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm operating in the USA, India and the Middle East, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "Ultrasonic Transducers for NDT: Types, Frequency, Size and How to Choose",
+ "metaTitle": "Ultrasonic Transducers for NDT: Types, Frequency & Selection Guide",
+ "description": "A Level III's guide to UT transducers: contact, angle beam, dual, delay line, immersion and phased array probes, plus frequency, size and bandwidth.",
+ "quickAnswer": "An ultrasonic transducer converts electrical pulses into sound and back again, and its design decides what a UT inspection can see. Most industrial UT uses roughly 0.5 to 20 MHz: lower frequencies penetrate further, higher frequencies resolve smaller flaws and give sharper focus [1]. Element diameter and frequency set the near field and beam spread [3], bandwidth sets resolution [1], and the probe style — contact, angle beam, dual, delay line, immersion or phased array — must suit the surface, thickness and flaw orientation [6][2]. Choose the probe for the flaw and the part, then verify it on a reference block.",
+ "keyTakeaways": [
+  "Frequency trades penetration for resolution: lower penetrates, higher resolves [1].",
+  "Near field length N = D²f/4c; flaws inside it are hard to size reliably [3].",
+  "Dual element probes are the standard choice for corrosion thickness on rough, pitted surfaces [5].",
+  "Delay lines and immersion improve near-surface resolution and handle heat or curvature [6].",
+  "ASTM E1065 gives standard ways to measure a probe's actual frequency, bandwidth and beam [7]."
+ ],
+ "sections": [
+  {
+   "id": "how",
+   "h2": "How an ultrasonic transducer works",
+   "paragraphs": [
+    "A transducer is a device that converts one form of energy into another. In ultrasonic testing it acts as both speaker and microphone: an electrical spike from the instrument makes a piezoelectric element vibrate and launch a short pulse of sound, and returning echoes make the same or a second element vibrate and produce a voltage the instrument can display [2].",
+    "Three parts do most of the work. The active element, traditionally a piezoelectric ceramic and increasingly a piezocomposite, sets the frequency; composite elements can give more bandwidth and better sensitivity in many flaw detection applications [2]. Behind it, a backing block of damping material quiets the element after each pulse so it can listen for close echoes. In front, a wearplate or acoustic lens protects the element and couples the sound into the part [2].",
+    "Everything that follows — frequency, bandwidth, beam shape and near-surface resolution — comes from how those three parts are designed and matched. That is why two probes labelled '5 MHz, 0.5 in' from different manufacturers can behave differently on the same block, and why measured characteristics matter more than the label."
+   ]
+  },
+  {
+   "id": "frequency",
+   "h2": "Frequency: penetration versus resolution",
+   "paragraphs": [
+    "Most industrial ultrasonic testing is done between about 500 kHz and 20 MHz, although commercial transducers exist from below 50 kHz to above 200 MHz [1]. IEEE's overview of NDT puts typical UT in the 0.5 to 20 MHz range for detecting internal flaws and measuring wall thickness [9]. Within that range, the rule is simple: penetration increases at lower frequency, while resolution and focal sharpness increase at higher frequency [1].",
+    "The physical reason is wavelength. Wavelength equals velocity divided by frequency, so a 5 MHz longitudinal wave in steel has a wavelength of about 1.2 mm and a 2.25 MHz wave about 2.6 mm. Smaller wavelengths reflect from smaller discontinuities and separate echoes that are closer together. But attenuation from scattering and absorption also rises with frequency, and at high frequencies the effect can be dramatic, so the optimum frequency must account for the material [10].",
+    "For weld examination, ASTM E164 notes that frequencies of 1 to 5 MHz are generally employed for both angle-beam and straight-beam testing [11]. Coarse-grained materials such as austenitic welds and castings push you toward the low end; thin, fine-grained parts and precise thickness work push you toward the high end."
+   ],
+   "table": {
+    "caption": "Typical frequency choices (starting points, not rules)",
+    "head": [
+     "Application",
+     "Typical frequency",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Fine-grained carbon steel welds, angle beam",
+      "2.25–5 MHz",
+      "Good balance of penetration and resolution [11]"
+     ],
+     [
+      "Coarse-grained castings, austenitic welds",
+      "0.5–2.25 MHz",
+      "Lower scattering and attenuation [1][10]"
+     ],
+     [
+      "Corrosion thickness with dual probes",
+      "5–10 MHz",
+      "Near-surface resolution on thin, pitted walls [5]"
+     ],
+     [
+      "Thin precision parts, delay line or immersion",
+      "10–20 MHz",
+      "Resolves close echoes in thin sections [1][6]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "diameter",
+   "h2": "Element size, near field and beam spread",
+   "paragraphs": [
+    "A circular element behaves like a piston. Close to it, interference between waves from different parts of the face makes the sound pressure rise and fall erratically; this is the near field. Its end is the natural focus, at N = D²f/4c, or N = D²/4λ, where D is element diameter, f frequency, c velocity and λ wavelength [3]. Beyond N lies the far field, where the beam spreads and amplitude falls steadily with distance [3].",
+    "This has practical consequences. Reflectors inside the near field give amplitudes that do not follow distance-amplitude rules, so sizing there is unreliable. Larger diameters and higher frequencies push the near field deeper and narrow the beam; smaller diameters and lower frequencies shorten it and widen the beam. A 0.5 in (12.7 mm), 5 MHz probe in steel has a near field of roughly 34 mm; halve the diameter and N falls to about a quarter. Our [near-field calculator](/tools/ut-near-field) does the arithmetic for your probe.",
+    "Larger elements cover more area per pass and suit thick sections and flat surfaces. Smaller elements fit curved surfaces and tight access. ASTM E164 gives a recommended range of transducer sizes for weld testing [11]; within it, choose the size that couples well and keeps the region of interest in the far field or within a focal zone."
+   ]
+  },
+  {
+   "id": "bandwidth",
+   "h2": "Bandwidth, damping and resolution",
+   "paragraphs": [
+    "A transducer does not emit one pure frequency but a band around its centre frequency. Bandwidth is the part of the frequency response within specified amplitude limits, and the industry convention is to specify it at the −6 dB or half-amplitude points [1]. Waveform duration is the number of cycles per pulse: a narrow-band probe rings for more cycles, a broadband probe for fewer [1].",
+    "Short, broadband pulses give better axial resolution — the ability to separate two reflectors at slightly different depths, or a near-surface flaw from the front-surface echo. Heavily damped probes trade some sensitivity for that resolution. Narrow-band probes concentrate energy and can give more sensitivity and penetration but blur close echoes. For thickness gauging with contact, delay line and immersion probes, broad bandwidth is usually desirable [6]."
+   ]
+  },
+  {
+   "id": "types",
+   "h2": "Transducer types and where each fits",
+   "paragraphs": [
+    "**Contact (straight beam) transducers** sit directly on the part through couplant, with a hard wearplate protecting the element. They are the simplest to use and the usual first choice for thickness and straight-beam flaw detection other than corrosion [6]. Their weakness is near-surface resolution, because the front-surface echo and element ring-down mask the first millimetres.",
+    "**Angle beam transducers** mount an element on a plastic wedge so that sound refracts into the part at a chosen angle, usually as a shear wave at 45°, 60° or 70° in steel. They are the workhorse of manual weld inspection because they direct the beam across the weld from the parent metal. The refracted angle follows Snell's law and depends on the wedge material and the part's velocity; check the exit point and angle on an IIW-type block before use. See our [Snell's law](/tools/snells-law-angle) and [skip distance](/tools/skip-distance) calculators.",
+    "**Dual element transducers** house separate transmitting and receiving elements on delay lines angled toward each other, so their beams cross below the surface. This pseudo-focusing optimizes minimum-wall measurement in corrosion work [5]. Duals improve near-surface resolution, couple well on rough or curved surfaces and can be built for high-temperature use [4]. They are the standard tool for corrosion surveys because couplant trapped in pits on rough surfaces produces ringing interface echoes that interfere with single-element probes [5].",
+    "**Delay line transducers** place a cylinder of plastic, epoxy or fused silica between the element and the part. The delay separates the excitation pulse from the front-surface echo, improving near-surface resolution and thin-material measurement, and it can act as a thermal insulator or be contoured to fit curved parts [6].",
+    "**Immersion transducers** couple through a water path or bath. The water column acts as a delay, the beam can be focused with a lens, and scanning is easy to automate, which suits production inspection of tubes, bars and machined parts.",
+    "**Phased array probes** contain many small elements fired with controlled delays to steer and focus the beam electronically, producing sectorial and linear scans from one probe position [12][13]. They are covered in our [UT vs PAUT comparison](/compare/ultrasonic-testing-vs-phased-array-ut)."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "How to choose a transducer: a Level III's checklist",
+   "paragraphs": [
+    "Start from the inspection question, not the probe catalogue. What flaw are you looking for, how big, how deep and in which orientation? What material, thickness and surface? Surface roughness, temperature, access, flaw position and inspection speed all influence the choice [1]. Then pick the style, frequency and size, and prove the choice on a reference block containing the reflector you need to find.",
+    "In procedure reviews the most common problems I see are probes chosen by habit rather than for the flaw, near-field effects ignored when sizing shallow reflectors, and worn wedges whose angle and exit point no longer match the label. A two-minute check on a calibration block catches most of them."
+   ],
+   "bullets": [
+    "**Flaw orientation:** planar flaws parallel to the surface suit straight beam; flaws across the beam path in welds need angle beam.",
+    "**Thickness and depth:** keep the region of interest beyond the near field or within a focal zone [3].",
+    "**Material grain:** coarse grain needs lower frequency [10].",
+    "**Surface:** rough or pitted surfaces favour duals; curved surfaces need small or contoured probes [4].",
+    "**Temperature:** use high-temperature duals or delay lines within their duty cycle [4][6].",
+    "**Near-surface flaws:** use delay line, dual or higher frequency [6]."
+   ]
+  },
+  {
+   "id": "verify",
+   "h2": "Verifying transducer performance",
+   "paragraphs": [
+    "Labels describe nominal values. ASTM E1065 provides standardized procedures for measuring the acoustic and electrical response of ultrasonic search units — the standard's term for probes — as individual components separate from the test instrument [7]. It does not set acceptance criteria; it provides data from which purchasers and users can set them [7]. The procedures are intended for manufacturing acceptance, incoming inspection and periodic evaluation throughout a probe's service life [8].",
+    "In practice that means asking the manufacturer for a test certificate with the measured centre frequency, bandwidth and waveform, and checking probes periodically on site: beam index and refracted angle for angle-beam probes, resolution on a suitable block, and signal-to-noise on representative material. Record the checks; auditors look for them, and a drifting probe is a common hidden cause of missed indications."
+   ]
+  },
+  {
+   "id": "care",
+   "h2": "Care, wear and common mistakes",
+   "paragraphs": [
+    "Transducers are precision devices that require care in design and manufacture to perform consistently [2], and they degrade with use. Wearplates scratch, wedges wear unevenly and change the refracted angle and exit point, cables fatigue at the connector and high-temperature use without cooling damages elements. Duals used on hot surfaces need their duty cycle respected; one manufacturer specifies short contact periods followed by air cooling at elevated temperatures [4].",
+    "Avoid scraping or twisting probes on rough metal; lift and place them instead. Replace wedges when the angle drifts beyond your procedure's tolerance, and retire probes whose waveform has broadened or lost amplitude. Keep a probe log with serial numbers, checks and repairs — it pays for itself in the first audit.",
+    "Coupling is part of the transducer system too. Air gaps reflect almost all ultrasound, so the couplant layer must be thin, continuous and free of bubbles; on rough or hot surfaces use a couplant rated for the condition and keep pressure on the probe steady. Changes in couplant thickness under an angle-beam wedge shift amplitudes and can mimic changes in reflector size, so keep technique consistent between calibration and scanning. Record the couplant used on the technique sheet, especially when results from different crews or inspections will be compared over time, because a change of couplant or wedge can explain an apparent change in an indication."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What frequency transducer should I use for weld inspection?",
+   "a": "For fine-grained carbon steel welds, 2.25 to 5 MHz is common, and ASTM E164 notes 1 to 5 MHz is generally employed [11]. Use lower frequencies on coarse-grained material."
+  },
+  {
+   "q": "What is the near field of an ultrasonic transducer?",
+   "a": "The zone in front of the element where pressure varies irregularly; it ends at N = D²f/4c [3]. Sizing reflectors inside it is unreliable."
+  },
+  {
+   "q": "When should I use a dual element transducer?",
+   "a": "For corrosion thickness measurement on rough or pitted surfaces, near-surface resolution and hot surfaces within the probe's rating [4][5]."
+  },
+  {
+   "q": "What does transducer bandwidth mean?",
+   "a": "The span of frequencies within set amplitude limits, normally specified at −6 dB [1]. Broadband probes give shorter pulses and better resolution."
+  },
+  {
+   "q": "How is transducer performance checked?",
+   "a": "ASTM E1065 describes standard measurements of a probe's acoustic and electrical response [7], used for acceptance, incoming inspection and periodic checks [8]."
+  },
+  {
+   "q": "Is higher frequency always better?",
+   "a": "No. Higher frequency improves resolution but reduces penetration and increases attenuation, especially in coarse or attenuative materials [1][10]."
+  }
+ ],
+ "references": [
+  {
+   "title": "Evident — A review of conventional beam characteristics",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/transducers/characteristics"
+  },
+  {
+   "title": "Evident — An introduction to ultrasonic transducers for nondestructive testing (T. Nelligan)",
+   "url": "https://ims.evidentscientific.com/en/learn/white-papers/intro-ultrasonic-transducers-ndt-testing"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial: beam characteristics and near field",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/beam-characteristics"
+  },
+  {
+   "title": "Evident — Dual element transducers",
+   "url": "https://ims.evidentscientific.com/en/probes/single-and-dual-element/dual-element-transducers"
+  },
+  {
+   "title": "Evident — Corrosion detection using dual element transducers",
+   "url": "https://ims.evidentscientific.com/en/applications/corrosion-gaging-dual-element-transducers"
+  },
+  {
+   "title": "Evident — Thickness gauge tutorial: transducer types",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/thickness-gauge/transducers"
+  },
+  {
+   "title": "ASTM E1065/E1065M-20(2025) — Evaluating characteristics of ultrasonic search units",
+   "url": "https://store.astm.org/e1065_e1065m-20r25.html"
+  },
+  {
+   "title": "ANSI Webstore — ASTM E1065/E1065M-20(2025) scope",
+   "url": "https://webstore.ansi.org/standards/astm/astme1065e1065m202025"
+  },
+  {
+   "title": "IEEE TechNav — Nondestructive testing overview",
+   "url": "https://technav.ieee.org/topic/nondestructive-testing/"
+  },
+  {
+   "title": "Evident — Application considerations in specifying high frequency ultrasonic transducers",
+   "url": "https://ims.evidentscientific.com/en/applications/high-frequency"
+  },
+  {
+   "title": "ASTM E164-03 — Contact ultrasonic examination of weldments (university copy)",
+   "url": "https://home.engineering.iastate.edu/~jdm/engr340-2011/E164.pdf"
+  },
+  {
+   "title": "Evident — Introduction to phased array ultrasonic testing",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/intro/ut"
+  },
+  {
+   "title": "Evident — Phased array beam steering",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/transducers/pa-beam/steering"
+  }
+ ],
+ "related": [
+  {
+   "label": "UT calibration & reference blocks guide",
+   "href": "/blog/ut-calibration-reference-blocks-guide"
+  },
+  {
+   "label": "UT near-field calculator",
+   "href": "/tools/ut-near-field"
+  },
+  {
+   "label": "Snell's law angle calculator",
+   "href": "/tools/snells-law-angle"
+  },
+  {
+   "label": "UT vs PAUT",
+   "href": "/compare/ultrasonic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "Ultrasonic testing method guide",
+   "href": "/methods/ultrasonic-testing"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  }
+ ]
+}

@@ -3,11 +3,13 @@ Usage: python3 scripts/city-hubs/validate.py [slug ...]"""
 import json, re, sys, glob, os
 D = os.environ.get('CITY_DIR') or os.path.join(os.path.dirname(__file__), '..', '..', 'lib', 'content', 'city-hubs', 'data')
 REQ_COMPARE = ['slug','methodA','methodB','shortA','shortB','updated','title','metaTitle','description','quickAnswer','keyFacts','matrix','chooseA','chooseB','sections','faqs','references','related']
+REQ_ARTICLE = ['slug','title','metaTitle','description','published','updated','category','author','quickAnswer','keyTakeaways','sections','faqs','references','related']
 REQ = ['slug','city','region','country','countrySlug','wave','updated','title','metaTitle','description','quickAnswer','keyFacts','industries','sections','faqs','references','nearby','related']
 def words(t): return len(re.findall(r"[A-Za-z0-9À-ÿ][\w'’\-./%]*", re.sub(r'\[\d+\]|\*\*', ' ', t)))
 def texts(c):
     yield c['quickAnswer']
-    for f in c['keyFacts']: yield f['value']
+    for f in c.get('keyFacts', []): yield f['value']
+    yield from c.get('keyTakeaways', [])
     for s in c['sections']:
         yield s['h2']; yield from s['paragraphs']; yield from s.get('bullets', [])
         if s.get('table'): yield from (x for r in s['table']['rows'] for x in r)
@@ -23,7 +25,7 @@ ok = True; seen = set()
 for p in files:
     c = json.load(open(p, encoding='utf-8'))
     if want and c['slug'] not in want: continue
-    errs = [k for k in (REQ_COMPARE if 'matrix' in c else REQ) if k not in c]
+    errs = [k for k in (REQ_COMPARE if 'matrix' in c else REQ_ARTICLE if 'author' in c else REQ) if k not in c]
     if c['slug'] in seen: errs.append('dup slug')
     seen.add(c['slug'])
     if os.path.basename(p) != c['slug'] + '.json': errs.append('filename != slug')

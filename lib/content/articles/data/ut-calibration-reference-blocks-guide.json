@@ -1,0 +1,265 @@
+{
+ "slug": "ut-calibration-reference-blocks-guide",
+ "published": "2026-12-02",
+ "updated": "2026-12-02",
+ "category": "Ultrasonic testing",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm operating in the USA, India and the Middle East, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "UT Calibration and Reference Blocks: IIW, DSC, Step Wedges, FBH and SDH Blocks Explained",
+ "metaTitle": "UT Calibration Blocks Explained: IIW, DSC, Step Wedge, FBH, SDH",
+ "description": "What each ultrasonic calibration and reference block is for — IIW-type, ISO 2400/7963, AWS DSC, step wedges, ASTM E127 FBH and SDH blocks — and how to use them.",
+ "quickAnswer": "Ultrasonic testing measures time and amplitude, so every UT set-up needs a known reference. **Calibration blocks** such as the IIW-type block (based on ISO 2400) and the miniature ISO 7963 block set the instrument's range, zero, probe exit point and refracted angle [1][3][4]. **Reference blocks** with side-drilled holes, flat-bottomed holes or notches set sensitivity and build distance-amplitude curves for the specific test [1][5]. **Step wedges** calibrate thickness gauges [8]. Use a block made from material acoustically similar to the part, and record which block, reflector and settings you used.",
+ "keyTakeaways": [
+  "Calibration blocks set the time base and probe parameters; reference blocks set sensitivity [1].",
+  "IIW-type blocks follow the basic ISO 2400 geometry but can differ in units, material and extra features [1].",
+  "ASTM E127 and E428 define flat-bottomed-hole blocks for area- and distance-amplitude work [5][6].",
+  "For welds, side-drilled holes are used for distance, amplitude, position and depth calibration [1].",
+  "Block material, temperature and surface finish must represent the part, or calibration is wrong."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why ultrasonic testing needs reference blocks",
+   "paragraphs": [
+    "A UT instrument measures two things: the time a pulse takes to return, and how strong it is. Neither means anything until it is related to a known distance and a known reflector. Calibration turns time into depth or beam path, and turns amplitude into a sensitivity level that can be repeated by another technician, on another day, with another instrument.",
+    "Practitioners often use 'calibration block' and 'reference block' loosely, but the distinction is useful. A calibration block has precise geometry for setting the time base, measuring probe characteristics and checking the instrument. A reference block contains artificial reflectors at known depths, in material like the test piece, for setting scanning and recording sensitivity. Most procedures need both."
+   ]
+  },
+  {
+   "id": "iiw",
+   "h2": "IIW-type blocks and ISO 2400 (calibration block No. 1)",
+   "paragraphs": [
+    "The block most technicians meet first is the IIW-type block. ASTM E164 describes IIW-type blocks as a class of reference blocks for checking and calibrating ultrasonic instruments that meet the basic geometrical configuration of ISO 2400, but may deviate in non-metric dimensioning, alternative materials, additional reflectors and scale details [1]. They are primarily intended for characterizing and calibrating angle-beam systems [1].",
+    "ISO 2400 itself specifies the dimensions, material and manufacture of a steel block for calibrating ultrasonic equipment used in manual testing; the current edition calls for steel grade S355J0 or equivalent [4]. Manufacturers supply IIW-type blocks in US customary or metric units and in several materials, checked dimensionally with measuring equipment traceable to NIST [2]. One commonly supplied IIW-type block is marketed as meeting AASHTO and AWS Type 1 block requirements, calibrating distance and sensitivity and measuring refracted angle and probe exit point [2].",
+    "Typical uses on an IIW-type block are setting angle-beam range from the 100 mm radius, finding the probe index (exit) point, measuring refracted angle against the engraved scales, checking straight-beam range and resolution, and verifying horizontal linearity. ASTM E164 recommends an equal-radius reflecting surface subtending an arc of 90° for distance calibration because it is equally responsive to all beam angles [1]."
+   ]
+  },
+  {
+   "id": "mini",
+   "h2": "Miniature blocks: ISO 7963 and the AWS DSC family",
+   "paragraphs": [
+    "Full-size IIW blocks are heavy for field work, so miniature blocks are common. ISO 7963 specifies calibration block No. 2 — its dimensions, material, manufacture and methods of use for setting and checking ultrasonic test equipment [3]. Its two radii let a technician set range and check the exit point and angle of small angle-beam probes in the field.",
+    "For structural welding to AWS and AASHTO requirements, a family of blocks is used: the DSC block for distance, sensitivity, refracted angle and beam index; the DC block for distance and beam index; the SC block for sensitivity and refracted angle; and resolution blocks for angle-beam resolution checks [2]. A miniature angle-beam (MAB) block, 25 mm thick, is also offered for distance, beam index, refracted angle and sensitivity calibration [2]. Which ones you need is set by the governing code and your procedure, not by the block catalogue."
+   ],
+   "table": {
+    "caption": "Common UT calibration blocks and what they are used for",
+    "head": [
+     "Block",
+     "Main uses",
+     "Basis"
+    ],
+    "rows": [
+     [
+      "IIW-type (No. 1)",
+      "Range, exit point, refracted angle, linearity, straight-beam resolution",
+      "ISO 2400 geometry [1][4]"
+     ],
+     [
+      "Calibration block No. 2 (V2)",
+      "Field range, exit point and angle for small probes",
+      "ISO 7963 [3]"
+     ],
+     [
+      "AWS DSC / DC / SC",
+      "Distance, sensitivity, angle and beam index for AWS/AASHTO work",
+      "Manufacturer to AWS/AASHTO [2]"
+     ],
+     [
+      "Step wedge",
+      "Thickness-gauge calibration at known thicknesses",
+      "Practice per ASTM E797 [8]"
+     ],
+     [
+      "FBH blocks (E127/E428)",
+      "Area-amplitude and distance-amplitude sensitivity",
+      "ASTM E127, E428 [5][6]"
+     ],
+     [
+      "SDH blocks",
+      "Weld scanning sensitivity, DAC/TCG, depth",
+      "Code/procedure, e.g. ASME V [1][10]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "thickness",
+   "h2": "Step wedges and thickness calibration",
+   "paragraphs": [
+    "Thickness gauging needs two settings: sound velocity and zero offset. A step wedge with known thicknesses lets the technician set both with a two-point calibration bracketing the expected range. ASTM E797 gives guidelines for measuring thickness by the manual contact pulse-echo method at temperatures not exceeding 93 °C (200 °F), for materials in which sound propagates at constant velocity and from which back-wall echoes can be resolved [8]. It is primarily intended for flat, parallel-surfaced components and has limited applicability to non-parallel or concentric surfaces [8].",
+    "Choose steps that bracket the thickness you expect to measure, in the same material. A step wedge in 1018 steel will not calibrate a gauge correctly for stainless or aluminium; the velocity differs. If the part is hot, apply a temperature correction — our [UT temperature correction tool](/tools/ut-temperature-correction) shows the size of the effect."
+   ]
+  },
+  {
+   "id": "fbh",
+   "h2": "Flat-bottomed-hole blocks: ASTM E127 and E428",
+   "paragraphs": [
+    "Flat-bottomed holes (FBH) present a flat, circular reflector of known area at a known depth, which makes them ideal for setting sensitivity and checking how amplitude changes with distance and reflector size. ASTM E127 covers the fabrication and control of FBH standard reference blocks, describing a Basic set, an Area-Amplitude set and a Distance-Amplitude set for flat-surface sound entry; such blocks can be used to check instrument and search-unit performance and to standardize ultrasonic examination of metal products [5]. NIST has offered a calibration service for E127-type blocks since the late 1970s [7].",
+    "ASTM E428 covers the fabrication and control of reference blocks in metals other than aluminium [6]. Both standards carry an important caution: blocks made to them exhibit the specified area-amplitude and distance-amplitude relationships only under the defined immersion test conditions at 5 MHz, and comparisons at other frequencies or with uncalibrated instruments will not necessarily match [6]. In other words, an FBH block is a controlled reference, not a universal truth — treat it as such in procedures."
+   ]
+  },
+  {
+   "id": "sdh",
+   "h2": "Side-drilled holes, notches and weld reference blocks",
+   "paragraphs": [
+    "For welds, the most common reflector is the side-drilled hole (SDH). ASTM E164 notes that a side-drilled hole may be used for distance, amplitude, position and depth calibration in weld testing, giving a distance-amplitude curve from which position and depth can be read directly [1]. Because an SDH is a cylinder, its response is largely independent of beam angle, which suits angle-beam work at several angles.",
+    "Construction codes usually specify their own basic calibration blocks for weld examination. ASME Section V, Article 4 sets requirements for ultrasonic examination of welds, including calibration blocks, when a construction code invokes it [10]. Notches — typically square or V-shaped and cut to a percentage of thickness — are used for surface-breaking flaw sensitivity, particularly for ID and OD of pipe. Always build the block from material with similar acoustic properties, product form and heat treatment to the part, and include the same curvature if the part is small-diameter pipe.",
+    "From SDH or notch responses the technician builds a distance-amplitude correction (DAC) curve or applies time-corrected gain (TCG) so that equal reflectors give equal screen heights at any depth. Our [DAC/TCG generator](/tools/dac-tcg) plots the curve from your reference readings."
+   ]
+  },
+  {
+   "id": "transfer-curved",
+   "h2": "Transfer correction, curved parts and phased array calibration",
+   "paragraphs": [
+    "A reference block rarely matches the part perfectly. Surface finish, coating, curvature and small differences in attenuation all change how much sound gets in and comes back. Many procedures therefore require a transfer correction: compare the response through the block and through the part using the same probe and path — commonly a pair of angle-beam probes in pitch-catch across a known distance — and add the measured gain difference to the scanning sensitivity. Skipping this step on rough or painted in-service welds is a frequent reason why reflectors that would exceed the recording level on the block go unreported on the job.",
+    "Curvature matters most on small-diameter pipe and nozzles. A flat wedge rocks on a curved surface, coupling poorly and changing the effective beam angle, and a flat reference block does not reproduce the geometry of the inside surface. Contoured wedges and reference blocks cut from the same pipe size and schedule as the job give far more reliable sensitivity and depth calibration than a flat block corrected by estimate.",
+    "Phased array systems add their own steps. Each focal law needs its wedge delay set so that depth reads correctly across all angles, then angle-corrected gain (ACG) to equalize amplitude across the sweep, and TCG to equalize it with depth. All three are normally done on side-drilled holes in a block like the part, and the results are saved with the set-up file. A PAUT scan with a valid-looking image but no recorded wedge-delay or ACG calibration is a common audit finding, and it can make depth and amplitude data unusable for sizing or acceptance."
+   ]
+  },
+  {
+   "id": "system",
+   "h2": "Instrument and probe checks are part of calibration",
+   "paragraphs": [
+    "A block only gives a meaningful result if the instrument and probe behave correctly. ASTM E317 describes evaluating the performance characteristics of ultrasonic pulse-echo instruments and systems — such as horizontal and vertical linearity and resolution — without electronic measurement instruments [9]. ASTM E1065 covers measuring a probe's characteristics as a component [11]. Procedures usually require linearity checks at set intervals and probe checks before use; record them with the calibration so the whole chain is traceable.",
+    "In audits I regularly see calibrations recorded against the right block but with no evidence of instrument linearity checks, or angle-beam calibrations made with a worn wedge whose real angle was several degrees off. The block was right; the system was not."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common calibration mistakes",
+   "paragraphs": [
+    "Most calibration errors are not exotic. They come from shortcuts that seem harmless on the day. The list below covers the ones that cause the most rework in my experience."
+   ],
+   "bullets": [
+    "**Wrong material:** calibrating on carbon steel and testing stainless, aluminium or a coarse-grained casting without a velocity and attenuation check.",
+    "**Temperature mismatch:** calibrating on a cold block and testing hot pipe, or vice versa.",
+    "**Surface mismatch:** a smooth block and a rough, painted or curved part give different coupling; apply transfer correction where the procedure requires.",
+    "**Not re-checking:** procedures typically require calibration checks at intervals during scanning and at the end; skipping them leaves results unsupported if the system drifted.",
+    "**Undocumented blocks:** record block serial number, material, reflector and settings, and keep the block's certificate.",
+    "**Damaged blocks:** dents, rust and worn radii change reflector geometry; inspect and replace blocks."
+   ]
+  },
+  {
+   "id": "buying",
+   "h2": "Buying and maintaining blocks",
+   "paragraphs": [
+    "Buy blocks with a certificate of conformance showing material, dimensions and traceability; reputable suppliers check dimensions with NIST-traceable equipment [2]. Specify the standard (ISO 2400, ISO 7963, ASTM E127 or code-specific drawings), units, material and any special reflectors. Store blocks clean and lightly oiled, protect engraved scales, and include them in your equipment register so damage or loss is noticed. Our [calibration due-date planner](/tools/calibration-due-date-planner) can track instrument and block checks alongside each other.",
+    "When a block is damaged or its certificate is lost, quarantine it until it can be re-verified; a calibration traced to a suspect block is a weak link in any report."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is an IIW block used for?",
+   "a": "Setting range, finding the probe exit point, measuring refracted angle and checking linearity and resolution, mainly for angle-beam systems [1]."
+  },
+  {
+   "q": "What is the difference between ISO 2400 and ISO 7963 blocks?",
+   "a": "ISO 2400 specifies the full-size calibration block No. 1 [4]; ISO 7963 specifies the smaller calibration block No. 2 for setting and checking equipment [3]."
+  },
+  {
+   "q": "What is a DSC block?",
+   "a": "An AWS-style block used for distance, sensitivity, refracted angle and beam index calibration of angle-beam probes [2]."
+  },
+  {
+   "q": "What are flat-bottomed-hole blocks for?",
+   "a": "Area-amplitude and distance-amplitude sensitivity standardization; ASTM E127 and E428 cover their fabrication [5][6]."
+  },
+  {
+   "q": "Why use side-drilled holes for weld calibration?",
+   "a": "They give distance, amplitude, position and depth calibration and respond similarly at different beam angles [1]."
+  },
+  {
+   "q": "How do I calibrate a UT thickness gauge?",
+   "a": "Set velocity and zero on a step wedge of the same material bracketing the expected thickness, following ASTM E797 or your procedure [8]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ASTM E164-03 — Contact ultrasonic examination of weldments (university copy)",
+   "url": "https://home.engineering.iastate.edu/~jdm/engr340-2011/E164.pdf"
+  },
+  {
+   "title": "Evident — Ultrasonic test and calibration blocks",
+   "url": "https://ims.evidentscientific.com/en/probes/single-and-dual-element/test-blocks"
+  },
+  {
+   "title": "ISO 7963:2022 — Specification for calibration block No. 2",
+   "url": "https://www.iso.org/standard/82822.html"
+  },
+  {
+   "title": "ISO 2400:2025 — Specification for standard block No. 1 (overview)",
+   "url": "https://standards.iteh.ai/catalog/standards/iso/f7d657a7-8ca6-441d-81c8-00058f6acf98/iso-2400-2025"
+  },
+  {
+   "title": "ASTM E127-20 — Flat-bottomed hole ultrasonic standard reference blocks",
+   "url": "https://store.astm.org/e0127-20.html"
+  },
+  {
+   "title": "ASTM E428-08 — Reference blocks of metals other than aluminium",
+   "url": "https://store.astm.org/e0428-08.html"
+  },
+  {
+   "title": "NIST IR 5430 — Calibration of ASTM E127-type ultrasonic reference blocks",
+   "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir5430.pdf"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "ASTM E317-21 — Evaluating performance of ultrasonic pulse-echo instruments and systems",
+   "url": "https://store.astm.org/e0317-21.html"
+  },
+  {
+   "title": "ASME BPVC Section V — Nondestructive Examination",
+   "url": "https://www.asme.org/codes-standards/find-codes-standards/bpvc-v-bpvc-section-v-nondestructive-examination/2023/print-book"
+  },
+  {
+   "title": "ASTM E1065/E1065M-20(2025) — Evaluating characteristics of ultrasonic search units",
+   "url": "https://store.astm.org/e1065_e1065m-20r25.html"
+  }
+ ],
+ "related": [
+  {
+   "label": "Ultrasonic transducers guide",
+   "href": "/blog/ultrasonic-transducers-guide"
+  },
+  {
+   "label": "DAC / TCG curve generator",
+   "href": "/tools/dac-tcg"
+  },
+  {
+   "label": "UT thickness calculator",
+   "href": "/tools/ut-thickness"
+  },
+  {
+   "label": "Calibration due-date planner",
+   "href": "/tools/calibration-due-date-planner"
+  },
+  {
+   "label": "How to calibrate a UT flaw detector",
+   "href": "/learn/how-to-calibrate-ut-flaw-detector"
+  },
+  {
+   "label": "UT vs PAUT",
+   "href": "/compare/ultrasonic-testing-vs-phased-array-ut"
+  }
+ ]
+}
