@@ -31,7 +31,7 @@ for p in files:
     seen.add(c['slug'])
     if os.path.basename(p) != c['slug'] + '.json': errs.append('filename != slug')
     n = sum(words(t) for t in texts(c))
-    floor = 1300 if 'term' in c else 2000
+    floor = 2000
     if n < floor: errs.append(f'only {n} words')
     refs = len(c['references'])
     cites = {int(x) for t in texts(c) for x in re.findall(r'\[(\d+)\]', t)}

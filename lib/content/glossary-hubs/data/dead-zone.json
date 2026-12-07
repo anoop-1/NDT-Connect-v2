@@ -110,6 +110,32 @@
    ]
   },
   {
+   "id": "thickness",
+   "h2": "Dead zone in thickness gauging and corrosion surveys",
+   "paragraphs": [
+    "In thickness gauging the dead zone sets the thinnest wall that can be measured, and it decides which transducer to use. A single-element contact transducer cannot receive an echo while its own element is still ringing after the transmit pulse, so very thin walls are lost inside that interval. Delay-line transducers solve this by placing a plastic or quartz delay between the element and the part, so the interface echo and the back-wall echo arrive after the ringing has died away [8].",
+    "Dual-element transducers take a different route: one element transmits and the other receives, separated by an acoustic barrier, so the receiver is not blinded by the transmit pulse and near-surface sensitivity improves. Evident describes duals as the usual choice for corroded surfaces and remaining-wall measurement [5]. Their trade-off is the V-path between the two elements, which introduces a non-linear error at small thicknesses that gauges correct for, and a need to align the acoustic barrier perpendicular to the pipe axis on small-diameter pipe.",
+    "For corrosion surveys the dead zone matters in a second way: deep, isolated pits leave only a thin ligament under the pit bottom. If that ligament falls inside the dead zone of the chosen probe, the gauge may lock onto a later multiple and report a thickness that is too large — the unsafe error. Procedures therefore specify a minimum measurable thickness for each probe and require verification on a step wedge that includes thicknesses near that limit."
+   ]
+  },
+  {
+   "id": "weld",
+   "h2": "Dead zone in weld inspection, phased array and TOFD",
+   "paragraphs": [
+    "In pulse-echo weld examination the near-surface dead zone and the wedge geometry together limit how close to the scanning surface a flaw can be found. Wedge echoes and the tail of the main bang occupy the start of the time base, so cap-region flaws are often better covered by inspecting from the opposite surface, by using skip (second-leg) paths, or by adding a surface method such as magnetic particle or penetrant testing for the cap and root faces.",
+    "Time-of-flight diffraction has a well-known version of the same problem. The lateral wave, which travels just beneath the scanning surface, masks diffracted signals from flaws very near that surface, and the back-wall echo masks signals from flaws just above the back wall [7]. TWI lists these near-surface limitations among the reasons TOFD is normally combined with pulse-echo techniques for full volumetric coverage [3]. Codes that accept TOFD in place of radiography generally expect the procedure to show how the dead zones are covered, typically by pulse-echo phased array scans or by a second TOFD set-up with different probe spacing.",
+    "Phased array instruments reduce the dead zone with focusing, higher frequencies and shorter pulses, but they do not eliminate it. When qualifying a phased array procedure, include reflectors near both the scanning surface and the back wall in the demonstration block so the near-surface and far-surface limits are measured rather than assumed."
+   ]
+  },
+  {
+   "id": "example",
+   "h2": "Worked example: checking near-surface resolution before a survey",
+   "paragraphs": [
+    "A simple, repeatable check uses a reference block containing small reflectors — side-drilled holes or flat-bottom holes — at increasing depths from the scanning surface. With the instrument set up exactly as it will be used on the job (probe, cable, couplant, gain and pulser settings), scan each reflector in turn and note the shallowest one whose echo is clearly separated from the initial pulse or interface echo. Record that depth as the demonstrated near-surface resolution for the set-up.",
+    "Repeat the check whenever the probe, cable, wedge or pulser settings change, because each affects ring-down time [4]. Write the demonstrated value into the report so the client knows the inspection did not examine material shallower than that depth. If the component's acceptance criteria call for detection of flaws shallower than the demonstrated dead zone, change the technique — a delay line, a dual element, a higher frequency or an additional surface method — rather than reporting coverage that was not achieved."
+   ]
+  },
+  {
    "id": "measure",
    "h2": "Measuring and recording the dead zone",
    "paragraphs": [
@@ -146,6 +172,14 @@
   {
    "q": "Does a delay line remove the dead zone completely?",
    "a": "It moves the excitation pulse ahead of the front-surface echo, which greatly improves near-surface resolution [8], but the interface echo still has its own ring-down, so very shallow reflectors can remain hard to resolve."
+  },
+  {
+   "q": "Can a dual-element probe eliminate the dead zone?",
+   "a": "It greatly reduces it because the receiver is not blinded by the transmit pulse, but some near-surface limit remains [5]."
+  },
+  {
+   "q": "How do TOFD procedures cover the dead zones?",
+   "a": "Usually by adding pulse-echo or phased array scans near the scanning surface and back wall [3][7]."
   }
  ],
  "references": [

@@ -125,6 +125,67 @@
    ]
   },
   {
+   "id": "schedules",
+   "h2": "Pipe schedules, NPS and where nominal thickness comes from",
+   "paragraphs": [
+    "For pipe, nominal thickness is not chosen freely: it is set by the combination of nominal pipe size (NPS) and schedule in the dimensional standard. ASTM A106 states that its pipe is furnished in nominal (average) wall thickness as given in ASME B36.10M [1], and B36.10M tabulates that wall for every NPS and schedule. The same schedule number therefore gives different walls at different sizes: Schedule 40 is a thin wall on large pipe and a comparatively thick one on small-bore pipe, so a technician cannot carry one nominal value from line to line.",
+    "Two older naming systems sit alongside schedules. Standard (STD), Extra Strong (XS) and Double Extra Strong (XXS) are weight classes that coincide with Schedule 40 and Schedule 80 for smaller sizes but diverge from them on larger pipe. NPS itself is only a size label: for NPS 1/8 to NPS 12 the outside diameter differs from the NPS number, while from NPS 14 upward the outside diameter equals the NPS in inches. Because the outside diameter for a given NPS is fixed and the wall changes with schedule, a heavier schedule reduces the bore rather than increasing the outside diameter.",
+    "Thickness survey sheets should therefore record NPS, schedule (or weight class) and the nominal wall taken from the dimensional standard, not a value remembered from another job. Where isometrics show only the line class, the piping specification for that class gives the schedule. Errors here propagate straight into the corrosion-rate and remaining-life numbers that follow."
+   ]
+  },
+  {
+   "id": "worked-example",
+   "h2": "Worked example: NPS 6 Schedule 40 A106 pipe",
+   "paragraphs": [
+    "Take an NPS 6 Schedule 40 ASTM A106 line. Its nominal wall in ASME B36.10M is 0.280 in (7.11 mm). A106 allows the minimum wall at any point to be no more than 12.5% under nominal [2][3], so new pipe can legitimately measure as thin as 0.875 × 0.280 = 0.245 in and still conform; this NPS 6 Schedule 40 case is a standard illustration of the clause [8]. A first reading of 0.250 in on a new spool is therefore not evidence of corrosion.",
+    "Now suppose the same line was measured at 0.262 in at installation and reads 0.238 in ten years later. The long-term corrosion rate is (0.262 − 0.238) / 10 = 0.0024 in per year. If the engineer's minimum required thickness for pressure and structural loads is 0.180 in, the remaining life in the API 570 form is (0.238 − 0.180) / 0.0024 ≈ 24 years [4][5]. Had the survey used nominal 0.280 in instead of the 0.262 in baseline, the calculated rate would have been 0.0042 in per year and the remaining life about 14 years — a very different inspection interval from the same pipe.",
+    "The example shows the two rules that matter: use the measured baseline, not nominal, for corrosion rate whenever a baseline exists, and never compare a reading with nominal to decide whether a component is acceptable. Acceptance is against the required or retirement thickness the engineer has set, which is a separate number [6][10]."
+   ],
+   "table": {
+    "caption": "NPS 6 Schedule 40 A106 — the thickness family in one place",
+    "head": [
+     "Term",
+     "Value",
+     "Source of the number"
+    ],
+    "rows": [
+     [
+      "Nominal wall",
+      "0.280 in (7.11 mm)",
+      "ASME B36.10M via A106 [1]"
+     ],
+     [
+      "Minimum permitted new wall",
+      "0.245 in (87.5% of nominal)",
+      "A106 under-tolerance [2][3]"
+     ],
+     [
+      "Baseline (example)",
+      "0.262 in",
+      "Measured at installation"
+     ],
+     [
+      "Current reading (example)",
+      "0.238 in",
+      "Measured after 10 years"
+     ],
+     [
+      "Required thickness (example)",
+      "0.180 in",
+      "Engineering calculation [10]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "baseline",
+   "h2": "Why baseline readings beat nominal for corrosion rates",
+   "paragraphs": [
+    "Using nominal as the starting thickness can push errors in either direction. If the pipe was supplied thicker than nominal, using nominal understates how much metal has been lost, which understates the corrosion rate and overstates remaining life — the unsafe direction. If the pipe was supplied near the bottom of its mill tolerance, using nominal overstates metal loss and shortens the calculated life, which is conservative but can trigger unnecessary replacements and shutdowns.",
+    "The practical answer is to take baseline readings at condition monitoring locations when equipment is new or first enters an inspection programme, and to record the exact location, probe and calibration used so later readings are comparable [9][11]. Where no baseline exists, document the assumption: many owners use nominal minus mill tolerance as a conservative starting point or rely on short-term rates from successive surveys rather than a long-term rate tied to an unknown original thickness."
+   ]
+  },
+  {
    "id": "mistakes",
    "h2": "Common mistakes with nominal thickness",
    "paragraphs": [
@@ -171,6 +232,14 @@
   {
    "q": "What is a corrosion allowance?",
    "a": "Extra wall added by the designer beyond the calculated requirement to allow for expected metal loss over the design life [9]."
+  },
+  {
+   "q": "What is the nominal wall thickness of NPS 6 Schedule 40 pipe?",
+   "a": "0.280 in (7.11 mm) per ASME B36.10M; A106 pipe may be as thin as 0.245 in when new [1][2]."
+  },
+  {
+   "q": "Should corrosion rate be calculated from nominal thickness?",
+   "a": "Use a measured baseline where one exists; nominal can over- or understate metal loss because of mill tolerance [2][5]."
   }
  ],
  "references": [

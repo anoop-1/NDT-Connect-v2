@@ -104,6 +104,39 @@
    ]
   },
   {
+   "id": "particles",
+   "h2": "Particles and viewing: wet, dry, visible and fluorescent",
+   "paragraphs": [
+    "A yoke only creates the leakage field; the particles make it visible. Dry powder is applied as a light dust cloud and suits rough, hot or field surfaces, with good mobility for near-surface flaws when used with half-wave DC. Wet particles are suspended in a water or oil carrier and sprayed over the area while the yoke is energized; their fine particle size gives better sensitivity to fine surface-breaking cracks. ASTM E709 describes both types and how they are applied [1].",
+    "Visible (colour-contrast) particles are viewed under white light, often against a thin white contrast paint that improves visibility on dark steel. Fluorescent particles are viewed in a darkened area under UV-A light and give the highest sensitivity, because a glowing indication stands out against a dark background. The choice is usually written into the procedure by the client or code, and each type has its own lighting requirements: white-light intensity for visible particles, and UV-A intensity plus limited ambient light for fluorescent ones.",
+    "Whichever particle type is used, check the bath or powder before work. Wet baths are checked for concentration and contamination, and fluorescent baths for brightness; dry powder should be dry and free-flowing. Poor particles defeat a good field."
+   ]
+  },
+  {
+   "id": "field-check",
+   "h2": "Checking field adequacy: lift test, pie gauge and shims",
+   "paragraphs": [
+    "The lift test proves that the yoke itself is working [2], but it does not prove that the field is adequate on a particular part, surface condition and pole spacing. Field indicators answer that second question. A pie gauge — a disc of eight low-carbon steel segments separated by thin non-magnetic gaps — is placed on the surface during magnetisation, and the particle lines that form along its gaps show the field direction and give a qualitative indication of strength. Artificial flaw shims, thin foils with slots or notches, are taped to the surface and give a more sensitive indication of whether fine flaws would be revealed in that direction.",
+    "Use these indicators when setting up a technique, when the part geometry or surface changes significantly, and wherever the procedure requires them. They are especially useful on curved surfaces, near edges and on thick sections, where the field between the poles can be weaker than the lift test suggests. Record which indicator was used and what it showed."
+   ]
+  },
+  {
+   "id": "sequence",
+   "h2": "Worked example: yoke inspection of a fillet weld",
+   "paragraphs": [
+    "Before starting, confirm the yoke passed its daily lift test at the pole spacing to be used [2], check the particles and lighting, and clean the weld and 25 mm or so of adjacent parent metal of scale, spatter and loose paint. Mark the weld into lengths slightly shorter than the yoke's pole spacing so placements overlap.",
+    "For each length, place the legs so the line between them crosses the weld at roughly right angles, energize, apply particles, gently remove excess and inspect while the field is on. Then rotate the yoke about 90° so the legs straddle along the weld and repeat, so flaws in both directions are covered [1]. Keep within the duty cycle — typically 50% with no more than about two minutes on [3] — and keep both legs fully in contact on the curved toe areas [3].",
+    "Evaluate indications against the acceptance criteria, mark and record relevant ones, and note non-relevant indications such as those at the abrupt section change of the weld toe. Finish by removing particles and contrast paint, demagnetising if the procedure requires it, and recording the yoke serial number, lift-test result, particle type and lighting on the report."
+   ]
+  },
+  {
+   "id": "demag",
+   "h2": "Residual magnetism and demagnetisation",
+   "paragraphs": [
+    "Because a yoke produces a relatively localised field and AC yokes leave little residual magnetism, demagnetisation after yoke testing is often unnecessary. It becomes necessary where residual magnetism could interfere with later welding (arc blow), machining (chips sticking to the part), instruments sensitive to magnetic fields, or a subsequent MT examination in a different direction. An AC yoke can demagnetise by energizing it on the part and slowly withdrawing it while still energized, so the field the part experiences falls away gradually. Check the result with a field indicator or gauss meter if the procedure sets a limit."
+   ]
+  },
+  {
    "id": "limits",
    "h2": "Limitations",
    "paragraphs": [
@@ -139,6 +172,14 @@
   {
    "q": "Can a yoke be used on painted surfaces?",
    "a": "Only if the procedure allows it and the coating is thin enough not to reduce sensitivity below what was demonstrated; thick coatings weaken the field at the surface."
+  },
+  {
+   "q": "Do I need to demagnetize after yoke testing?",
+   "a": "Often not with AC yokes, but yes where residual fields would affect welding, machining or instruments."
+  },
+  {
+   "q": "What is a pie gauge used for with a yoke?",
+   "a": "To show field direction and give a qualitative check of field adequacy on the actual part."
   }
  ],
  "references": [

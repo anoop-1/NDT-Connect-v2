@@ -31,7 +31,8 @@
    "h2": "Why ultrasonic testing needs a couplant",
    "paragraphs": [
     "Ultrasound travels well through solids and liquids but very poorly through air. At an interface between a transducer and a metal part with even a thin air gap, almost all of the sound energy reflects back instead of entering the part. A couplant fills that gap with a material that carries sound, so the pulse can enter the part and the echoes can return. Evident notes that couplants are used in virtually all contact testing applications to facilitate the transmission of sound energy between the transducer and the test piece [1], and that the use of couplant is almost always necessary [2].",
-    "The couplant layer should be thin, continuous and free of bubbles. Variations in its thickness or in contact pressure change the amplitude of echoes, which is why procedures require the same couplant and technique during calibration and examination. ASME Section VIII Division 2 examination requirements, for example, state that conditions such as surface finish, frequency, instrument settings, transducer type and couplant used during calibration shall be duplicated during the actual examination [6]."
+    "The couplant layer should be thin, continuous and free of bubbles. Variations in its thickness or in contact pressure change the amplitude of echoes, which is why procedures require the same couplant and technique during calibration and examination. ASME Section VIII Division 2 examination requirements, for example, state that conditions such as surface finish, frequency, instrument settings, transducer type and couplant used during calibration shall be duplicated during the actual examination [6].",
+    "It helps to think of couplant as part of the measurement system rather than a consumable. Probe, cable, instrument settings and couplant together define the sensitivity that the calibration established, and changing any one of them after calibration can change the result. That is why examination reports record the couplant used alongside the probe and instrument details, and why a change of couplant during a job is a reason to verify sensitivity again on the reference block."
    ]
   },
   {
@@ -113,6 +114,76 @@
    ]
   },
   {
+   "id": "immersion",
+   "h2": "Couplant in immersion, phased array and automated scanning",
+   "paragraphs": [
+    "In immersion testing the part and transducer sit in a water tank, and the water column itself is the couplant. Water is used because it is cheap, consistent and transparent to the operator, but it needs care: dissolved air comes out of solution as bubbles on the part and the probe face, each of which scatters sound and can mimic or mask small reflectors. Tanks are usually filled some hours before use or deaerated, and wetting agents and corrosion inhibitors are commonly added so the water wets the part evenly without rusting carbon steel.",
+    "Phased array and TOFD weld scanners typically use water fed through the wedges, either by gravity or by a small pump, so a thin film of water is maintained under each wedge as the scanner moves. Corrosion mapping scanners use the same approach or water boxes and bubblers. The couplant check then becomes part of the scan quality: a lost-coupling indication on the encoded data, such as a disappearing back-wall echo, marks the region as not examined and requires a rescan.",
+    "For manual contact work, gel remains the default on vertical and overhead surfaces because it stays in place [2], while thinner liquids are preferred for fast scanning on horizontal plate. Whatever the method, the transfer between calibration and examination conditions should be checked with the same couplant and probe [6]."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "Choosing a couplant: a practical decision guide",
+   "paragraphs": [
+    "Start with the surface temperature, because it rules out most couplants above about 100 °C [3]. Then consider the material, because nickel alloys and austenitic stainless steels need couplants with certified low sulfur and halide content under ASME Section V [5][8]. Next consider surface condition and orientation: rough, pitted or overhead surfaces favour gels and higher-viscosity glycerin, while smooth horizontal surfaces can use thinner liquids [1][2]. Finally, think about what happens after the test — coating, welding or penetrant testing — and choose a couplant that can be cleaned off easily."
+   ],
+   "table": {
+    "caption": "Couplant selection by condition",
+    "head": [
+     "Condition",
+     "Preferred couplant",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Smooth, horizontal, ambient",
+      "Propylene glycol or water-based liquid",
+      "Spreads fast, easy clean-up [1]"
+     ],
+     [
+      "Rough or pitted surface",
+      "Glycerin or gel",
+      "Higher impedance and viscosity fill texture [1][2]"
+     ],
+     [
+      "Vertical or overhead",
+      "Gel",
+      "Stays in place [2]"
+     ],
+     [
+      "Above ~100 °C",
+      "High-temperature paste",
+      "Common couplants vaporize [3]"
+     ],
+     [
+      "Nickel alloy, austenitic stainless",
+      "Certified low-sulfur, low-halide couplant",
+      "ASME Section V limits [5][8]"
+     ],
+     [
+      "Immersion or wedge irrigation",
+      "Water with wetting agent and inhibitor",
+      "Consistent film, no rust"
+     ],
+     [
+      "Normal-incidence shear wave",
+      "Shear wave couplant",
+      "High viscosity transmits shear [2]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hse",
+   "h2": "Health, safety and housekeeping",
+   "paragraphs": [
+    "Most commercial couplants are low hazard, but they are still chemicals and should be handled with their safety data sheets available on site. Spilled gel and glycerin make floors, ladders and scaffold boards slippery, which is a genuine fall risk on plant; clean spills immediately and keep containers closed when working at height. High-temperature pastes are applied to hot surfaces, so burns from the surface itself, not the couplant, are the main hazard.",
+    "Keep couplant containers labelled and traceable, particularly where batch certifications for sulfur and halide content are required, and record the couplant product and batch on the examination report. On nuclear and aerospace work, owners often maintain an approved consumables list that names permitted couplants by product.",
+    "Simple housekeeping also protects data quality. Couplant that dries on a probe face or wedge leaves a film that changes coupling from one reading to the next, and grit picked up from a dirty surface scratches wear faces and delay lines. Wipe probes and wedges at the end of each shift, store gels away from heat and frost, and discard containers that have separated, thickened or been contaminated, because a degraded couplant can give amplitude changes that look like real material variations."
+   ]
+  },
+  {
    "id": "code",
    "h2": "Code requirements and material compatibility",
    "paragraphs": [
@@ -156,6 +227,14 @@
   {
    "q": "Can couplant damage the part?",
    "a": "It can if it contains contaminants harmful to the material, which is why ASME limits sulfur and halides for certain alloys [5][8]."
+  },
+  {
+   "q": "What couplant is used for phased array weld scanning?",
+   "a": "Usually water fed through the wedges; loss of coupling shows in the encoded data and requires a rescan."
+  },
+  {
+   "q": "Why add wetting agent to immersion water?",
+   "a": "So water wets the part evenly and bubbles do not cling to surfaces and scatter sound."
   }
  ],
  "references": [

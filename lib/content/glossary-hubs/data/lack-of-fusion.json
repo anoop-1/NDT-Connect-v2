@@ -90,6 +90,32 @@
    ]
   },
   {
+   "id": "geometry",
+   "h2": "Where lack of fusion hides: joint geometry and beam angle",
+   "paragraphs": [
+    "Lack of sidewall fusion lies along the original bevel face, so its orientation is fixed by the joint preparation. In a single-V butt weld with a 30° bevel on each plate, the fusion face is inclined 30° from the vertical. An ultrasonic beam meets that plane head-on when it travels at 60° from the vertical, which is why a 60° shear-wave probe scanning from the opposite side of the weld is a common choice for sidewall fusion in that geometry, while a 45° probe intercepts the same plane obliquely and may receive a much weaker specular echo. Different bevel angles, J-preps and narrow-gap joints change the ideal angle, and procedures often combine two or more angles to cover all fusion faces.",
+    "Radiography responds to the same geometry in the opposite way. Lack of fusion is thin and planar, so it absorbs almost no extra radiation unless the beam runs nearly along its plane. Radiographs show sidewall lack of fusion clearly only when the beam is roughly parallel to the bevel face, which is why it can be missed on a normal perpendicular exposure, and why the NRC study of using UT in lieu of RT on carbon steel piping is relevant to this flaw type [5]. Inter-run lack of fusion between beads may lie at many angles and is harder still for both methods."
+   ]
+  },
+  {
+   "id": "process",
+   "h2": "Lack of fusion by welding process",
+   "paragraphs": [
+    "Some processes are more prone to lack of fusion than others. Gas metal arc welding in short-circuit transfer runs relatively cold and can leave cold lap at the toes or along sidewalls, particularly on thicker sections. Processes with a large, fluid pool can let molten metal roll ahead of the arc onto unmelted parent metal, a classic mechanism described by TWI for lack of sidewall fusion [1]. Mechanised and narrow-gap welding are sensitive to torch alignment, because a small offset directs the arc away from one sidewall for the full length of a run.",
+    "Root fusion problems follow the same logic at the bottom of the joint: too small a root gap, too large a root face, misalignment or too low a current for the root pass leave the root faces unmelted [3]. ESAB's remedies — correct current and travel speed, proper torch angle, adequate joint access and clean surfaces — address all of these mechanisms [2]. Procedure qualification records and welder qualification tests are where those parameters are proven before production welding starts."
+   ]
+  },
+  {
+   "id": "significance",
+   "h2": "Why codes treat lack of fusion so strictly",
+   "paragraphs": [
+    "Lack of fusion is a planar discontinuity with sharp edges, which makes it behave like a crack under load. It concentrates stress at its tips, it can grow under fatigue loading, and a long sidewall lack of fusion reduces the effective load-carrying section of the joint along its length. Volumetric flaws such as rounded porosity are far less severe for the same size, which is why workmanship standards treat the two very differently.",
+    "Radiographic acceptance criteria in pressure equipment codes reflect this. ASME Section VIII Division 1, for example, rejects any indication on a radiograph characterized as a crack or a zone of incomplete fusion or penetration, regardless of its length, while it accepts limited amounts of slag and porosity. Ultrasonic acceptance criteria in many codes also distinguish planar flaws from volumetric ones, either rejecting planar flaws outright or applying much tighter length limits.",
+    "Where a fitness-for-service assessment is performed instead of workmanship acceptance, lack of fusion is usually characterised as a planar flaw and assessed by fracture mechanics, which needs a reliable measurement of its through-wall height. That is a strength of ultrasonic sizing techniques such as TOFD and phased array, and one more reason the detection method should be chosen with this flaw type in mind [6].",
+    "For inspectors, the practical lesson is to report lack of fusion by name when the evidence supports it, rather than as a generic 'linear indication', because the classification drives the acceptance decision and the repair. Where the method cannot distinguish lack of fusion from slag or a crack, say so and recommend a supplementary technique."
+   ]
+  },
+  {
    "id": "acceptance",
    "h2": "Acceptance criteria and reporting",
    "paragraphs": [
@@ -131,6 +157,14 @@
   {
    "q": "How is lack of fusion prevented?",
    "a": "Adequate bevel angle, correct parameters and technique, clean surfaces, and retraining or procedure changes if it recurs [1][6]."
+  },
+  {
+   "q": "What probe angle finds sidewall lack of fusion?",
+   "a": "One whose beam strikes the bevel face near 90°; for a 30° bevel this is often a 60° probe from the opposite side."
+  },
+  {
+   "q": "Is any lack of fusion acceptable?",
+   "a": "Many codes reject it on radiographs regardless of length; check the governing code's planar-flaw criteria."
   }
  ],
  "references": [

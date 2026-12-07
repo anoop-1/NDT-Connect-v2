@@ -90,7 +90,8 @@
    "h2": "Selecting and placing the IQI",
    "paragraphs": [
     "The governing code selects the IQI by material group and the thickness being radiographed, and states where to place it. In general, IQIs are placed on the source side of the part so they represent the worst-case geometry, made of a material radiographically similar to the part, and positioned over the area of interest or on a shim of equivalent thickness beside a weld. Baker Hughes notes that at least three sides of a plaque penetrameter must be visible on the radiograph [9].",
-    "Film-side placement is allowed when the source side is inaccessible, usually with an 'F' marker and a more demanding IQI requirement. With double-wall techniques on pipe, codes set specific placement rules. Always follow the code edition named in the contract and record the IQI designation, placement and the feature seen on the radiograph report."
+    "Film-side placement is allowed when the source side is inaccessible, usually with an 'F' marker and a more demanding IQI requirement. With double-wall techniques on pipe, codes set specific placement rules. Always follow the code edition named in the contract and record the IQI designation, placement and the feature seen on the radiograph report.",
+    "Identification and location markers complete the set-up. Lead letters and numbers on the film or detector identify the weld, the position and the date, and location markers on the part allow each radiograph to be matched to the exact length of weld it covers, with overlap between adjacent exposures. When a radiograph is reviewed later, the IQI tells the reviewer the image was sensitive enough and the markers tell them which part of the weld it shows; both are needed for the radiograph to stand as a record. Where several IQIs are needed on a panoramic exposure of a circumferential weld, codes specify how many are required and where they go around the circumference."
    ],
    "bullets": [
     "Choose the IQI material group to match the part [4].",
@@ -98,6 +99,31 @@
     "Place on the source side where possible; mark film-side placement.",
     "For plaques, ensure the required hole and the plaque outline are visible [9].",
     "Record IQI type, designation and the essential feature seen."
+   ]
+  },
+  {
+   "id": "designation",
+   "h2": "Reading IQI designations",
+   "paragraphs": [
+    "Hole-type penetrameters under ASTM E1025 are identified by a number equal to the plaque thickness in thousandths of an inch, so a No. 10 plaque is 0.010 in thick and a No. 20 plaque is 0.020 in thick [3]. Each plaque carries three holes whose diameters are one, two and four times the plaque thickness (1T, 2T and 4T), with minimum hole sizes set by the standard for the thinnest plaques. Lead identification numbers on the plaque show the designation on the radiograph, and notches identify the material group [4].",
+    "Wire IQIs are supplied in sets of wires of graded diameter. ASTM E747 groups its wires into sets and gives each wire an identity number, and it references the ISO 19232 parts for the corresponding international designs [5]. ISO 19232-1 wires run from W1, the thickest, to W19, the thinnest, so a higher wire number on a radiograph means better sensitivity. The required wire is read from the code's tables for the material and penetrated thickness, and the report states the smallest wire seen."
+   ]
+  },
+  {
+   "id": "worked",
+   "h2": "Worked example: 2-2T on a half-inch weld",
+   "paragraphs": [
+    "Suppose a specification calls for 2-2T sensitivity on a 0.5 in (12.7 mm) thick steel section. Two percent of 0.5 in is 0.010 in, so the IQI is a No. 10 plaque of the correct material group, and the essential hole is the 2T hole, 0.020 in in diameter. If that hole is visible on the radiograph along with the outline of the plaque, the image meets 2-2T [2][9].",
+    "ASTM E1025 also shows how to express the result when a different plaque is used. Its equivalent penetrameter sensitivity is the plaque thickness, as a percentage of part thickness, in which the 2T hole would be visible; its own example is a 0.005 in plaque on a 0.5 in section, representing 1.0% [3]. In practice, codes such as ASME Section V do not ask the radiographer to choose freely: they list the required IQI designation and essential hole or wire for each thickness range, and the radiographer selects from that table [6].",
+    "Where a weld has reinforcement, the thickness used for IQI selection is normally the nominal wall plus the allowed reinforcement, and a shim of similar material may be placed under the IQI so that it sits at a thickness representative of the weld. Follow the code's definition exactly, because using the parent thickness alone selects too thin an IQI and gives a misleading sensitivity."
+   ]
+  },
+  {
+   "id": "history",
+   "h2": "Why the name 'penetrameter' persists",
+   "paragraphs": [
+    "The word penetrameter comes from early American industrial radiography, where the device was thought of as a measure of how well the radiation had penetrated the part. As international practice converged, standards adopted the broader term image quality indicator to cover hole plaques, step holes and wires alike [1]. ASTM E1025 and ASME Section V still describe hole-type IQIs in terms that will be familiar to anyone who learned the older word, so both terms appear on US procedures, reports and certification exams, and they mean the same device.",
+    "Whichever name a procedure uses, the principle is the same: the radiograph must carry objective proof of its own sensitivity. Auditors and clients reviewing film or digital images years later rely on the IQI, its designation and its placement to judge whether the examination was valid, so recording those details accurately is as important as interpreting the weld itself."
    ]
   },
   {
@@ -153,6 +179,14 @@
   {
    "q": "Does the IQI material matter?",
    "a": "Yes. IQIs are grouped by material so the plaque or wires absorb radiation like the part; ASTM E1025 sets the material grouping for hole-type IQIs [3][4]."
+  },
+  {
+   "q": "What does a No. 10 penetrameter mean?",
+   "a": "A hole-type IQI plaque 0.010 in thick under ASTM E1025 [3]."
+  },
+  {
+   "q": "Which wire number is better on an ISO wire IQI?",
+   "a": "A higher number: ISO 19232-1 wires run from W1 (thickest) to W19 (thinnest) [5]."
   }
  ],
  "references": [
