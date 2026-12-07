@@ -1,0 +1,222 @@
+{
+ "slug": "penetrameter",
+ "term": "Penetrameter (image quality indicator)",
+ "updated": "2026-12-07",
+ "category": "Radiographic testing",
+ "title": "Penetrameter (IQI) in Radiography: Hole-Type vs Wire-Type, 2-2T Sensitivity Explained",
+ "metaTitle": "Penetrameter (IQI) Explained: Hole vs Wire Type, 2-2T Sensitivity",
+ "description": "A penetrameter (IQI) proves radiographic image quality. Hole-type (ASTM E1025) vs wire-type (ASTM E747, ISO 19232), 2-2T sensitivity and placement rules.",
+ "shortDefinition": "A **penetrameter**, or **image quality indicator (IQI)**, is a small device of known thickness and features placed on the part during radiography to prove the image is sensitive enough [1][3]. Hole-type IQIs (ASTM E1025) show a plaque with holes; wire-type IQIs (ASTM E747, ISO 19232) show wires of decreasing diameter [1][4]. Seeing the 2T hole in a 2% plaque gives **2-2T** sensitivity [2].",
+ "keyFacts": [
+  {
+   "label": "Purpose",
+   "value": "Demonstrates the image quality achieved on each radiograph [1][3]"
+  },
+  {
+   "label": "Main types",
+   "value": "Wire, step-hole, drilled-hole (plaque) and duplex wire [1]"
+  },
+  {
+   "label": "Standards",
+   "value": "Hole: ASTM E1025; wire: ASTM E747, ISO 19232-1; duplex: ISO 19232-5 [1][4]"
+  },
+  {
+   "label": "2-2T",
+   "value": "Plaque thickness 2% of section, 2T hole visible [2][4]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What a penetrameter does",
+   "paragraphs": [
+    "A radiograph can look sharp and still be too insensitive to show the flaws a code cares about. A penetrameter — the older American term for an image quality indicator, or IQI — solves that by putting a feature of known size on the image. If that feature is visible on the finished radiograph, the image has reached a demonstrated level of sensitivity; if it is not, the exposure, film or detector, geometry or processing must be corrected.",
+    "Baker Hughes describes IQIs as used to determine the smallest detectable flaw size, and notes that step-hole and penetrameter IQIs evaluate both contrast sensitivity (through plaque thickness) and detail sensitivity (through the smallest visible hole) [1]. Codes such as ASME Section V Article 2 specify which IQI to use, where to place it and what must be visible [6].",
+    "Think of the IQI as the radiograph's own calibration check. Unlike an ultrasonic calibration done before scanning, the IQI is captured on every exposure, so each image carries its own proof of quality. That is why codes require at least one IQI per radiograph in most cases, and additional IQIs where a single exposure covers sections of very different thickness or several separate welds. An evaluator who cannot find the required IQI feature should reject the image for quality before looking at the weld at all."
+   ]
+  },
+  {
+   "id": "types",
+   "h2": "Types of IQI",
+   "paragraphs": [
+    "Baker Hughes identifies four main types in common use: wire-type IQIs, widely used in Europe; step-hole IQIs, common in France; drilled-hole penetrameters, used in ASME applications; and duplex wire IQIs for high-resolution digital imaging [1]. Their origins are in ISO 19232-1 (wire) and ISO 19232-5 (duplex wire), BS 3971 in Great Britain, and ASTM E747 and ASTM E1025 in the United States [1]."
+   ],
+   "table": {
+    "caption": "Image quality indicators compared",
+    "head": [
+     "Type",
+     "Standard",
+     "What you read",
+     "Typical use"
+    ],
+    "rows": [
+     [
+      "Hole-type (plaque) penetrameter",
+      "ASTM E1025 [4]",
+      "Plaque thickness and smallest hole (1T, 2T, 4T)",
+      "ASME and US practice [1]"
+     ],
+     [
+      "Wire-type IQI",
+      "ASTM E747; ISO 19232-1 [1][5]",
+      "Smallest visible wire diameter",
+      "Europe, ISO, and ASTM alternative"
+     ],
+     [
+      "Step-hole IQI",
+      "ISO 19232-2 [5]",
+      "Smallest visible hole on a stepped block",
+      "French and ISO practice [1]"
+     ],
+     [
+      "Duplex wire IQI",
+      "ISO 19232-5 [1]",
+      "Unsharpness from paired wires",
+      "Digital radiography"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2-2t",
+   "h2": "Understanding 2-2T and equivalent sensitivity",
+   "paragraphs": [
+    "Hole-type penetrameters are described by two numbers. The first is the plaque thickness T as a percentage of the section thickness; the second is the hole diameter in multiples of T. Baker Hughes explains that if T is 2% of the specimen thickness and the 2T hole can be seen on the radiograph, the attained sensitivity level is 2-2T [2]. A 1-2T level is more demanding (thinner plaque) and 2-4T less demanding (larger hole).",
+    "ASTM E1025 defines equivalent penetrameter sensitivity as the IQI thickness, expressed as a percentage of part thickness, in which the 2T hole would be visible under the same conditions, and gives a worked example: a 0.005 in plaque on a 0.5 in section represents 1.0% [4]. Wire IQIs cannot be converted to hole-type sensitivity by a fixed constant [7]; ASTM E747 states that the quality level required with wire IQIs is equivalent to the 2-2T level of E1025 unless otherwise agreed [8]."
+   ]
+  },
+  {
+   "id": "placement",
+   "h2": "Selecting and placing the IQI",
+   "paragraphs": [
+    "The governing code selects the IQI by material group and the thickness being radiographed, and states where to place it. In general, IQIs are placed on the source side of the part so they represent the worst-case geometry, made of a material radiographically similar to the part, and positioned over the area of interest or on a shim of equivalent thickness beside a weld. Baker Hughes notes that at least three sides of a plaque penetrameter must be visible on the radiograph [9].",
+    "Film-side placement is allowed when the source side is inaccessible, usually with an 'F' marker and a more demanding IQI requirement. With double-wall techniques on pipe, codes set specific placement rules. Always follow the code edition named in the contract and record the IQI designation, placement and the feature seen on the radiograph report."
+   ],
+   "bullets": [
+    "Choose the IQI material group to match the part [4].",
+    "Select by the thickness of material being radiographed, per the code.",
+    "Place on the source side where possible; mark film-side placement.",
+    "For plaques, ensure the required hole and the plaque outline are visible [9].",
+    "Record IQI type, designation and the essential feature seen."
+   ]
+  },
+  {
+   "id": "problems",
+   "h2": "Common penetrameter problems on radiographs",
+   "paragraphs": [
+    "Rejected radiographs often fail on the IQI rather than on the weld. The most frequent causes are an IQI of the wrong designation for the thickness, a plaque placed on the film side without the required marker, the IQI positioned outside the area of interest or off the shim, and an essential hole or wire that is simply not visible because exposure, film or processing was off. Each of these makes the radiograph unacceptable for evaluation, however good the weld looks.",
+    "Density and contrast problems are the underlying cause in many cases. If the film density at the IQI is outside the range the code requires, or the density through the weld varies too much from the density at the IQI, the IQI no longer represents the area being evaluated. Geometric unsharpness from too short a source-to-object distance or too large a focal spot blurs small holes and fine wires; our [geometric unsharpness calculator](/tools/rt-geometric-unsharpness) checks that set-up before exposure.",
+    "Reviewers should check the IQI first on every radiograph: correct designation, correct placement, the essential feature visible and, for plaques, the plaque outline visible as the code requires [9]. Recording those checks on the report makes the radiograph defensible years later when it is pulled for an audit or a failure investigation."
+   ]
+  },
+  {
+   "id": "digital",
+   "h2": "IQIs in digital radiography",
+   "paragraphs": [
+    "Computed and digital radiography still use IQIs, but they add a second check. Because digital images are processed and viewed on screens, unsharpness and resolution are assessed with duplex wire IQIs in addition to the contrast-sensitivity IQI [1]. ISO 17636-2 sets minimum requirements so that digital images achieve sensitivity equivalent to film for weld radiography [10]. When moving from film to digital, re-qualify techniques so both IQI requirements are met on the actual detector and software settings."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is a penetrameter in radiography?",
+   "a": "An image quality indicator placed on the part to prove the radiograph's sensitivity [1][3]."
+  },
+  {
+   "q": "What does 2-2T mean?",
+   "a": "A plaque 2% of the section thickness with the 2T hole visible on the radiograph [2]."
+  },
+  {
+   "q": "What is the difference between hole-type and wire-type IQIs?",
+   "a": "Hole-type plaques (ASTM E1025) show holes in a plate; wire IQIs (ASTM E747, ISO 19232-1) show wires of decreasing diameter [1][4]."
+  },
+  {
+   "q": "Can wire IQI results be converted to 2-2T?",
+   "a": "Not by a fixed constant [7]; ASTM E747 sets wire quality levels equivalent to 2-2T unless agreed otherwise [8]."
+  },
+  {
+   "q": "Where is the IQI placed?",
+   "a": "Usually on the source side over or beside the area of interest, as the code specifies; film-side placement is marked [9]."
+  },
+  {
+   "q": "Are IQIs used in digital radiography?",
+   "a": "Yes, plus duplex wire IQIs to assess unsharpness in digital images [1]."
+  },
+  {
+   "q": "Why is it called a penetrameter?",
+   "a": "It is the older American name for a hole-type image quality indicator; ASTM and ISO now use \"image quality indicator\" (IQI) for all types [1][3]."
+  },
+  {
+   "q": "What are 1T, 2T and 4T holes?",
+   "a": "Holes in a plaque penetrameter whose diameters are one, two and four times the plaque thickness T; the code states which hole must be visible for the required sensitivity [2][3]."
+  },
+  {
+   "q": "Does the IQI material matter?",
+   "a": "Yes. IQIs are grouped by material so the plaque or wires absorb radiation like the part; ASTM E1025 sets the material grouping for hole-type IQIs [3][4]."
+  }
+ ],
+ "references": [
+  {
+   "title": "Baker Hughes Waygate — What are common image quality indicators (IQIs)?",
+   "url": "https://www.bakerhughes.com/waygate-technologies/blog/what-are-common-image-quality-indicators-iqis"
+  },
+  {
+   "title": "Baker Hughes — Radiography handbook: penetrameter sensitivity (2-2T)",
+   "url": "https://bakerhughes.com/jp/node/140081"
+  },
+  {
+   "title": "ASTM E1025-05 — Design, manufacture and material grouping of hole-type IQIs (preview)",
+   "url": "https://cdn.standards.iteh.ai/samples/41485/1d1c782bba7c4bbf90c9ca1489234c66/ASTM-E1025-05.pdf"
+  },
+  {
+   "title": "ASTM E1025 — scope and material grouping",
+   "url": "https://www.scribd.com/doc/266310285/ASTM-E1025"
+  },
+  {
+   "title": "ASTM E747-18 — Wire IQIs, referenced ISO 19232 parts (preview)",
+   "url": "https://cdn.standards.iteh.ai/samples/101053/e95a4e9f4d3c46edb3b716f8a97d47c1/ASTM-E747-18.pdf"
+  },
+  {
+   "title": "ASME BPVC Section V — Nondestructive Examination",
+   "url": "https://www.asme.org/codes-standards/find-codes-standards/bpvc-v-bpvc-section-v-nondestructive-examination/2023/print-book"
+  },
+  {
+   "title": "ASTM E747-97 — wire and plaque sensitivities not related by a fixed constant",
+   "url": "https://www.scribd.com/doc/283730968/E747-97"
+  },
+  {
+   "title": "ASTM E747-97 — wire IQI quality level equivalent to 2-2T",
+   "url": "https://www.scribd.com/doc/237834977/e747-97-Wire-Iqi"
+  },
+  {
+   "title": "Baker Hughes — Radiography handbook: plaque penetrameter visibility",
+   "url": "https://bakerhughes.com/ru/node/140081"
+  },
+  {
+   "title": "ISO 17636-2:2022 — Radiographic testing of welds with digital detectors",
+   "url": "https://www.iso.org/standard/78320.html"
+  }
+ ],
+ "related": [
+  {
+   "label": "RT exposure time calculator",
+   "href": "/tools/rt-exposure-time"
+  },
+  {
+   "label": "RT geometric unsharpness calculator",
+   "href": "/tools/rt-geometric-unsharpness"
+  },
+  {
+   "label": "RT vs PAUT",
+   "href": "/compare/radiographic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "Iridium-192",
+   "href": "/glossary/iridium-192"
+  },
+  {
+   "label": "Radiographic testing method guide",
+   "href": "/methods/radiographic-testing"
+  }
+ ]
+}

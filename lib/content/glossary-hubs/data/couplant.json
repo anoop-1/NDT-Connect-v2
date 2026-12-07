@@ -1,0 +1,217 @@
+{
+ "slug": "couplant",
+ "term": "Couplant",
+ "updated": "2026-12-07",
+ "category": "Ultrasonic testing",
+ "title": "Couplant in Ultrasonic Testing: What It Is, Types, and How to Choose One",
+ "metaTitle": "Couplant Meaning in UT: Types, Glycerin vs Gel, High-Temp Choices",
+ "description": "Couplant is the gel, glycerin or liquid that carries ultrasound from probe to part. Types compared, acoustic impedance, high-temperature limits and code rules.",
+ "shortDefinition": "A **couplant** is the liquid, gel or paste placed between an ultrasonic transducer and the test piece so sound can pass into the part instead of reflecting at an air gap [1]. Water, glycerin, propylene glycol and gels are common; glycerin's higher acoustic impedance typically gives a stronger signal [1]. Codes require couplants that will not harm the material [5].",
+ "keyFacts": [
+  {
+   "label": "Why needed",
+   "value": "Air gaps reflect almost all ultrasound; couplant fills them [1][2]"
+  },
+  {
+   "label": "Acoustic impedance",
+   "value": "Glycerin 2.42, propylene glycol 1.61, motor oil ~1.5, water 1.48 (×10⁶ kg/m²s) [1]"
+  },
+  {
+   "label": "Temperature",
+   "value": "Common couplants vaporize above about 100 °C (212 °F); use high-temperature couplant [3]"
+  },
+  {
+   "label": "Code rule",
+   "value": "ASME Section V Article 4: couplant shall not be detrimental to the material [5]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why ultrasonic testing needs a couplant",
+   "paragraphs": [
+    "Ultrasound travels well through solids and liquids but very poorly through air. At an interface between a transducer and a metal part with even a thin air gap, almost all of the sound energy reflects back instead of entering the part. A couplant fills that gap with a material that carries sound, so the pulse can enter the part and the echoes can return. Evident notes that couplants are used in virtually all contact testing applications to facilitate the transmission of sound energy between the transducer and the test piece [1], and that the use of couplant is almost always necessary [2].",
+    "The couplant layer should be thin, continuous and free of bubbles. Variations in its thickness or in contact pressure change the amplitude of echoes, which is why procedures require the same couplant and technique during calibration and examination. ASME Section VIII Division 2 examination requirements, for example, state that conditions such as surface finish, frequency, instrument settings, transducer type and couplant used during calibration shall be duplicated during the actual examination [6]."
+   ]
+  },
+  {
+   "id": "types",
+   "h2": "Types of couplant and where each fits",
+   "paragraphs": [
+    "Almost any liquid that wets the surface will couple sound; Evident notes that water, motor oil, grease and even hair gel can work in many applications [1]. Commercial couplants are formulated for consistency, safety and specific conditions."
+   ],
+   "table": {
+    "caption": "Common ultrasonic couplants",
+    "head": [
+     "Couplant",
+     "Strengths",
+     "Typical use"
+    ],
+    "rows": [
+     [
+      "Glycerin",
+      "High acoustic impedance; often 3–6 dB stronger signal than propylene glycol [1]",
+      "Rough surfaces, attenuating materials [2]"
+     ],
+     [
+      "Propylene glycol",
+      "General purpose, low viscosity, easy to clean",
+      "Smooth surfaces, general flaw detection [1]"
+     ],
+     [
+      "Gel",
+      "Clings to vertical and overhead surfaces",
+      "Weld inspection, rough castings, overhead work [2]"
+     ],
+     [
+      "Water",
+      "Cheap, clean, available",
+      "Immersion, water-wedge and squirter systems"
+     ],
+     [
+      "High-temperature paste",
+      "Stays usable on hot surfaces",
+      "Surfaces up to several hundred °C per maker's procedure [2][3]"
+     ],
+     [
+      "Shear wave couplant",
+      "Very high viscosity to transmit shear at normal incidence",
+      "Normal-incidence shear wave probes [2]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "impedance",
+   "h2": "Acoustic impedance: why glycerin often gives a stronger signal",
+   "paragraphs": [
+    "How much sound crosses an interface depends on the difference in acoustic impedance between the materials on each side. Metals have far higher impedance than any couplant, so more sound crosses when the couplant's impedance is closer to the metal's. Evident gives glycerin an acoustic impedance of 2.42 × 10⁶ kg/m²s, compared with 1.61 for propylene glycol, about 1.5 for motor oil and 1.48 for water, and reports that in metal testing glycerin typically provides a 3 to 6 dB increase in signal strength compared with propylene glycol [1].",
+    "That gain matters most on rough surfaces and in attenuative materials, where every decibel helps the echo stand above the noise. Baker Hughes lists acoustic impedance, viscosity, temperature stability and chemical compatibility as the factors in couplant choice that directly affect signal-to-noise ratio and flaw detection [4]."
+   ]
+  },
+  {
+   "id": "temperature",
+   "h2": "High-temperature testing",
+   "paragraphs": [
+    "Testing hot pipes and vessels on-stream needs special couplants and probes. Evident notes that most common couplants, such as propylene glycol, glycerin and ultrasonic gels, quickly vaporize on surfaces hotter than about 100 °C (212 °F), so high-temperature testing requires specially formulated couplants that stay liquid or paste-like [3]. It also notes that conventional transducers tolerate only about 50 °C (122 °F) before risking damage, so high-temperature transducers and techniques are needed above that [7]. One manufacturer lists a high-temperature couplant usable from about −18 °C to 400 °C in many open-environment applications when used per its procedure [2].",
+    "On hot surfaces, keep contact times short, follow the probe's duty cycle and apply temperature correction to thickness readings. Our [UT temperature correction tool](/tools/ut-temperature-correction) estimates the velocity correction for steel."
+   ]
+  },
+  {
+   "id": "problems",
+   "h2": "Couplant problems and how to spot them",
+   "paragraphs": [
+    "Most couplant problems show up as unstable or missing signals rather than obvious errors, so technicians learn to recognise them. A back-wall echo that rises and falls as the probe is held still usually means the couplant layer is too thin, has bubbles or is draining away; on vertical and overhead surfaces, gel stays in place where thinner liquids run off [2]. A signal that drops sharply on rough or pitted areas often means couplant is not filling the surface texture, which is where higher-viscosity glycerin or gel helps [1][2].",
+    "On rough surfaces, couplant trapped in pits can also create its own problem: long, ringing echoes from the interface that mask near-surface reflectors with single-element probes, one reason duals are preferred for corrosion surveys. On hot surfaces, bubbling, smoking or a sudden loss of signal indicate the couplant is boiling off, and readings taken in that state are unreliable [3].",
+    "Amplitude changes caused by couplant are especially important in weld examination, where recording and acceptance decisions depend on echo height relative to a reference. A transfer correction — comparing the response on the reference block and on the part with the same couplant and probe — accounts for surface and coupling differences before scanning. Without it, the same reflector can read several decibels lower on a rough, painted weld than on a smooth block, and indications that should be recorded may be missed."
+   ],
+   "bullets": [
+    "Fluctuating back-wall echo: add couplant, remove bubbles, steady the pressure.",
+    "Weak signal on rough surfaces: switch to glycerin or gel [1][2].",
+    "Ringing interface echoes on pitted surfaces: use a dual probe.",
+    "Signal loss on hot surfaces: use high-temperature couplant and short contact [3]."
+   ]
+  },
+  {
+   "id": "code",
+   "h2": "Code requirements and material compatibility",
+   "paragraphs": [
+    "Couplant is a consumable that touches the part, so codes control it. ASME Section V Article 4 requires that the couplant, including additives, shall not be detrimental to the material being examined, and it sets limits on sulfur and halide content for couplants used on certain alloys, such as nickel-base alloys and austenitic stainless steels [5][8]. Procedures for those materials therefore name an approved couplant and keep its certification on file.",
+    "Clean-up is the other half of compatibility. Residual couplant can interfere with coatings, welding or later inspections, and some couplants left on surfaces can cause problems; Evident notes that glycerin should be removed from the test surface after use [1]. Write cleaning into the procedure, particularly before painting or before liquid penetrant testing on the same area."
+   ],
+   "bullets": [
+    "Use the same couplant for calibration and scanning [6].",
+    "Check sulfur and halide certification for nickel alloys and austenitic stainless [5][8].",
+    "Choose gel for vertical, overhead or rough surfaces [2].",
+    "Use high-temperature couplant above about 100 °C [3].",
+    "Remove couplant after testing, especially before coating or PT."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is couplant in ultrasonic testing?",
+   "a": "A liquid, gel or paste that fills the gap between the transducer and the part so ultrasound can pass into it [1]."
+  },
+  {
+   "q": "Can I use water as couplant?",
+   "a": "Yes, water works in many applications and is standard for immersion; gels and glycerin hold better on vertical or rough surfaces [1][2]."
+  },
+  {
+   "q": "Why is glycerin a better couplant?",
+   "a": "Its higher acoustic impedance typically gives a 3–6 dB stronger signal than propylene glycol in metal testing [1]."
+  },
+  {
+   "q": "What couplant is used on hot surfaces?",
+   "a": "Specially formulated high-temperature couplants; common couplants vaporize above about 100 °C [3]."
+  },
+  {
+   "q": "Does ASME regulate couplant?",
+   "a": "Yes. ASME Section V Article 4 requires couplant not be detrimental to the material and limits sulfur and halides for certain alloys [5][8]."
+  },
+  {
+   "q": "Does couplant affect UT readings?",
+   "a": "Yes. Couplant type and layer thickness change amplitude, so codes require the calibration couplant to be duplicated during examination [6]."
+  },
+  {
+   "q": "Can couplant damage the part?",
+   "a": "It can if it contains contaminants harmful to the material, which is why ASME limits sulfur and halides for certain alloys [5][8]."
+  }
+ ],
+ "references": [
+  {
+   "title": "Evident — Ultrasonic couplants (application note)",
+   "url": "https://ims.evidentscientific.com/en/applications/ultrasonic-couplant"
+  },
+  {
+   "title": "Evident — Couplant and adaptors",
+   "url": "https://ims.evidentscientific.com/en/probes/single-and-dual-element/couplant-and-adapters"
+  },
+  {
+   "title": "Evident — High-temperature ultrasonic testing (application note)",
+   "url": "https://ims.evidentscientific.com/en/applications/high-temperature-ultrasonic-testing"
+  },
+  {
+   "title": "Baker Hughes Waygate — The impact of couplant selection on UT accuracy",
+   "url": "https://www.bakerhughes.com/waygate-technologies/blog/impact-couplant-selection-ultrasonic-testing-accuracy"
+  },
+  {
+   "title": "ASME BPVC Section V (2019) Article 4 extract — T-433 couplant",
+   "url": "https://www.scribd.com/document/663989931/ASME-V-2019-CALIBRATION-BLOCKS"
+  },
+  {
+   "title": "ASME Section VIII Division 2 rewrite — examination conditions duplicated from calibration",
+   "url": "https://es.scribd.com/document/313218042/ASME-SE-446"
+  },
+  {
+   "title": "Evident — High-temperature ultrasonic testing (transducer temperature limits)",
+   "url": "https://ims.evidentscientific.com/fr/applications/high-temperature-ultrasonic-testing"
+  },
+  {
+   "title": "ASME BPVC Section V — Nondestructive Examination",
+   "url": "https://www.asme.org/codes-standards/find-codes-standards/bpvc-v-bpvc-section-v-nondestructive-examination/2023/print-book"
+  }
+ ],
+ "related": [
+  {
+   "label": "Ultrasonic transducers guide",
+   "href": "/blog/ultrasonic-transducers-guide"
+  },
+  {
+   "label": "UT temperature correction",
+   "href": "/tools/ut-temperature-correction"
+  },
+  {
+   "label": "Immersion testing",
+   "href": "/glossary/immersion-testing"
+  },
+  {
+   "label": "Transducer",
+   "href": "/glossary/transducer"
+  },
+  {
+   "label": "UT calibration blocks guide",
+   "href": "/blog/ut-calibration-reference-blocks-guide"
+  }
+ ]
+}

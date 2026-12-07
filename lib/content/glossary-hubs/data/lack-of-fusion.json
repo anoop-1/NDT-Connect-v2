@@ -1,0 +1,184 @@
+{
+ "slug": "lack-of-fusion",
+ "term": "Lack of fusion",
+ "updated": "2026-12-07",
+ "category": "Weld discontinuities",
+ "title": "Lack of Fusion in Welding: Types, Causes, Detection by UT and RT, and Prevention",
+ "metaTitle": "Lack of Fusion Weld Defect: Causes, Detection (UT vs RT) & Prevention",
+ "description": "Lack of fusion is a planar weld defect where weld metal fails to fuse with the side wall or previous pass. Types, causes, why UT finds it best, and fixes.",
+ "shortDefinition": "**Lack of fusion** is a weld imperfection in which weld metal does not fuse with the parent metal or with a previously deposited pass, leaving an unbonded interface [1][2]. It occurs at the side wall, between runs or at the root [1][3]. Because it is planar and often embedded, ultrasonic testing is generally the best way to detect it [4][5].",
+ "keyFacts": [
+  {
+   "label": "Forms",
+   "value": "Lack of sidewall fusion, inter-run fusion and root fusion [1][3]"
+  },
+  {
+   "label": "Main causes",
+   "value": "Narrow joint preparation, wrong parameters, poor technique, magnetic arc blow [1]"
+  },
+  {
+   "label": "Shape",
+   "value": "Generally planar; smooth on the parent-metal side [4]"
+  },
+  {
+   "label": "Best detection",
+   "value": "Ultrasonic testing, especially angle beam and PAUT [4][5]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What lack of fusion is",
+   "paragraphs": [
+    "In a sound weld, the molten weld pool melts and bonds with the joint faces and with the beads laid before it. Lack of fusion is what remains when that bond does not form: weld metal sits against the side wall or the previous run without fusing to it [2]. TWI's guidance prefers the word 'imperfection' to 'defect' because an imperfection only becomes a defect when it exceeds the acceptance criteria for the application [3]. Lack of fusion is one of the principal fabrication imperfections TWI lists, alongside incomplete penetration, cracks, porosity, inclusions and incorrect weld shape [3].",
+    "BINDT describes lack of sidewall fusion as generally a planar defect that is smooth on the parent-plate side, because that side is the original weld preparation, and smooth or rough on the weld side [4]. That shape is what makes it serious: a flat, sharp-edged unbonded area concentrates stress much like a crack."
+   ]
+  },
+  {
+   "id": "types",
+   "h2": "Types of lack of fusion",
+   "paragraphs": [
+    "TWI's Job Knowledge series identifies lack of sidewall fusion and lack of inter-run fusion as distinct forms [1], and treats incomplete root fusion alongside incomplete root penetration [3]."
+   ],
+   "table": {
+    "caption": "Lack of fusion by location",
+    "head": [
+     "Type",
+     "Where",
+     "Typical cause"
+    ],
+    "rows": [
+     [
+      "Lack of sidewall fusion",
+      "Between weld metal and the joint face",
+      "Arc attracted to one side wall in a narrow preparation [1]"
+     ],
+     [
+      "Lack of inter-run fusion",
+      "Between successive passes",
+      "Low heat input, poor bead placement, undercut or slag left from the previous pass [1]"
+     ],
+     [
+      "Lack of root fusion",
+      "At the root faces",
+      "Too low arc energy, too small a bevel angle, too large an electrode [3]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "causes",
+   "h2": "Causes",
+   "paragraphs": [
+    "TWI lists the principal causes of lack of sidewall and inter-run fusion as too narrow a joint preparation, incorrect welding parameter settings, poor welder technique and magnetic arc blow [1]. A narrow preparation often attracts the arc to one side wall, causing lack of fusion on the other side or inadequate penetration into the previous bead [1]. BINDT adds too little heat input, too fast a travel speed, restricted access to the joint and unclean base metal [4]. ESAB's welder guidance describes the same failure of weld metal to fuse with base metal or preceding passes, in forms including lack of root fusion [2].",
+    "Process matters too. Low-heat-input processes and modes, such as short-circuit transfer in GMAW, are particularly prone to lack of fusion on thick sections, which is why many fabricators qualify them carefully or restrict them on heavy wall."
+   ]
+  },
+  {
+   "id": "detect",
+   "h2": "Detecting lack of fusion: UT versus RT",
+   "paragraphs": [
+    "BINDT notes that because lack of sidewall fusion can be embedded, the best method of detection is ultrasonics, and that procedures aim the beam to maximise the signal from the fusion face [4]. Ultrasound reflects strongly from planar interfaces, particularly when the beam meets them near perpendicular — which is why angle-beam probes are chosen to suit the bevel angle.",
+    "Radiography detects flaws that change the amount of material in the beam path, so it is weaker on tight planar flaws that are not aligned with the beam. NRC-sponsored research on carbon steel piping found phased array UT much more capable than RT at detecting planar flaws, while RT may be better for characterizing volumetric flaws [5]. Surface-breaking lack of fusion at the cap can also be found by MT or PT. Our [RT vs PAUT comparison](/compare/radiographic-testing-vs-phased-array-ut) covers the trade-offs in detail.",
+    "In practice, a well-planned ultrasonic technique sets the probe angle so the beam strikes the expected fusion face as close to perpendicular as possible, and scans from both sides of the weld where access allows. For a single-V butt weld with a 30° bevel, for example, a 60° angle beam meets the side wall at roughly normal incidence on one skip, which is why that combination is so common. Phased array sweeps a range of angles from each probe position, which makes it more tolerant of variation in bevel angle and of lack of fusion that does not lie exactly on the planned fusion line. Encoded data also lets a second analyst confirm the call before repair."
+   ],
+   "bullets": [
+    "**Angle-beam UT / PAUT:** first choice for embedded sidewall and inter-run lack of fusion [4][5].",
+    "**TOFD:** good for sizing the height of embedded planar flaws.",
+    "**RT:** can miss tight planar lack of fusion not aligned with the beam [5].",
+    "**MT / PT:** only where the lack of fusion breaks the surface."
+   ]
+  },
+  {
+   "id": "acceptance",
+   "h2": "Acceptance criteria and reporting",
+   "paragraphs": [
+    "Whether a lack-of-fusion indication is acceptable depends on the governing code, the examination method and the weld. Pressure-equipment and piping codes generally treat lack of fusion as unacceptable on radiographs, while ultrasonic acceptance in many modern codes is based on the measured length and height of the indication against tables tied to wall thickness. Structural codes set their own limits. Always apply the edition and acceptance table named in the contract, and do not carry criteria from one code to another.",
+    "Reporting should give enough for the engineer to decide without another visit: weld identification, method and technique, the indication's location along the weld, its depth, length and — where the technique allows — through-wall height, the reference level used, and whether it is surface-breaking. Ultrasonic reports should state which probe angles and skips the indication was seen with, because a lack-of-fusion response typically peaks when the beam meets the fusion face near perpendicular [4].",
+    "For welding engineers, repeat findings at the same location or by the same welder are as important as the individual indication. TWI's advice to amend procedures or retrain welders when lack of fusion persists [6] is easier to act on when reports record welder identification and position, so trends become visible across a project rather than being repaired one weld at a time."
+   ]
+  },
+  {
+   "id": "prevent",
+   "h2": "Prevention and repair",
+   "paragraphs": [
+    "Prevention starts with joint design and procedure: a bevel angle wide enough for the process and electrode, parameters that put enough heat into the side walls, correct electrode or torch angle, clean surfaces and thorough interpass cleaning. TWI advises that if lack of fusion is a persistent problem and not caused by magnetic arc blow, welding procedures should be amended and/or welders retrained [6]. Where arc blow is the cause, demagnetising the pipe or changing the earthing arrangement helps [1].",
+    "Repair normally means excavating the flaw by grinding or gouging, confirming removal with MT or PT, re-welding to a qualified procedure and re-examining with the original method. Because lack of fusion is planar and often embedded, most acceptance criteria treat it severely, and many codes do not accept it at all in pressure welds."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is lack of fusion in welding?",
+   "a": "An imperfection where weld metal fails to fuse with the parent metal or a previous pass [1][2]."
+  },
+  {
+   "q": "What causes lack of fusion?",
+   "a": "Narrow joint preparation, wrong parameters, poor technique and magnetic arc blow are the principal causes [1]; low heat input and fast travel also contribute [4]."
+  },
+  {
+   "q": "Which NDT method detects lack of fusion best?",
+   "a": "Ultrasonic testing, because lack of fusion is planar and often embedded [4]; PAUT is much more capable than RT on planar flaws [5]."
+  },
+  {
+   "q": "Can radiography detect lack of fusion?",
+   "a": "Sometimes, when it is aligned with the beam or has volume, but RT can miss tight planar flaws [5]."
+  },
+  {
+   "q": "Is lack of fusion the same as incomplete penetration?",
+   "a": "No. Incomplete penetration is weld metal not reaching through the joint; lack of fusion is weld metal present but not bonded. TWI covers them as separate imperfections [3]."
+  },
+  {
+   "q": "How is lack of fusion prevented?",
+   "a": "Adequate bevel angle, correct parameters and technique, clean surfaces, and retraining or procedure changes if it recurs [1][6]."
+  }
+ ],
+ "references": [
+  {
+   "title": "TWI — Job Knowledge 41: Lack of sidewall and inter-run fusion",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/weld-defects-imperfections-in-welds-lack-of-sidewall-and-inter-run-fusion-041"
+  },
+  {
+   "title": "ESAB — The welder's guide to defects and remedies",
+   "url": "https://esab.com/bd/ind_en/esab-university/blogs/the-welders-guide-to-defects-and-remedies/"
+  },
+  {
+   "title": "TWI — Job Knowledge 40: Incomplete root fusion and penetration",
+   "url": "https://twi-global.com/technical-knowledge/job-knowledge/weld-defects-imperfections-incomplete-root-fusion-or-penetration-040"
+  },
+  {
+   "title": "BINDT — Index of acronyms: LOSWF (Lack of Side Wall Fusion)",
+   "url": "https://www.bindt.org/What-is-NDT/Index-of-acronyms/L/loswf/"
+  },
+  {
+   "title": "US NRC, NUREG/CR-7204 — Applying UT in lieu of radiography for carbon steel piping",
+   "url": "https://www.nrc.gov/docs/ml1525/ml15253a674.pdf"
+  },
+  {
+   "title": "TWI — FAQ: How can lack of fusion defects be detected and remedied?",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-how-can-lack-of-fusion-defects-be-detected-and-remedied"
+  }
+ ],
+ "related": [
+  {
+   "label": "RT vs PAUT for welds",
+   "href": "/compare/radiographic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "UT vs MT",
+   "href": "/compare/ultrasonic-testing-vs-magnetic-particle-testing"
+  },
+  {
+   "label": "Slag inclusion",
+   "href": "/glossary/slag-inclusion"
+  },
+  {
+   "label": "Undercut",
+   "href": "/glossary/undercut"
+  },
+  {
+   "label": "Weld NDE sampling planner",
+   "href": "/tools/weld-nde-sampling-planner"
+  }
+ ]
+}

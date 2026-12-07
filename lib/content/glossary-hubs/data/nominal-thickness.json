@@ -1,0 +1,248 @@
+{
+ "slug": "nominal-thickness",
+ "term": "Nominal thickness",
+ "updated": "2026-12-07",
+ "category": "Thickness & corrosion",
+ "title": "Nominal Thickness: Meaning, Mill Tolerance and How It Differs from Minimum Required Thickness",
+ "metaTitle": "Nominal Thickness Meaning: vs Actual, Minimum & Required Thickness",
+ "description": "Nominal thickness is the specified design wall, not the actual wall. See the 12.5% pipe mill tolerance, t-min, corrosion allowance and worked examples.",
+ "shortDefinition": "**Nominal thickness** is the specified or design wall thickness of a pipe, plate or component — for pipe, the schedule wall listed in ASME B36.10M [1]. It is a name for the size, not a guarantee: seamless carbon steel pipe may be up to 12.5% thinner than nominal at any point when new [2][3], and inspectors compare measured thickness against the minimum required thickness, not against nominal [5].",
+ "keyFacts": [
+  {
+   "label": "What it is",
+   "value": "The specified (design or catalogue) wall, e.g. the schedule wall of pipe per ASME B36.10M [1]"
+  },
+  {
+   "label": "Mill tolerance",
+   "value": "ASTM A106 pipe: minimum wall at any point not more than 12.5% under nominal [2][3]"
+  },
+  {
+   "label": "What inspection compares against",
+   "value": "Minimum required thickness (t-min) from design and structural calculations [5][6]"
+  },
+  {
+   "label": "Remaining life",
+   "value": "(t-actual − t-required) ÷ corrosion rate, per API 570 [4][5]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "meaning",
+   "h2": "What nominal thickness means",
+   "paragraphs": [
+    "Nominal thickness is the thickness a component is specified or sold as. For pipe it is the wall that goes with a size and schedule — for example the wall of NPS 6 Schedule 40 — as tabulated in ASME B36.10M; ASTM A106, for instance, covers seamless carbon steel pipe with nominal (average) wall thickness as given in that standard [1]. For plate it is the ordered thickness, and for vessels and fittings it is the thickness shown on drawings and data sheets.",
+    "The important word is 'nominal'. It names a size; it does not promise that every point on the part is that thick. Manufacturing tolerances, design margins and corrosion allowance all sit around it, and in service the actual wall drifts away from it as corrosion and erosion progress. Inspectors and integrity engineers therefore treat nominal thickness as a reference point, never as the acceptance limit."
+   ]
+  },
+  {
+   "id": "tolerance",
+   "h2": "Mill tolerance: why new pipe can be thinner than nominal",
+   "paragraphs": [
+    "Pipe specifications allow the wall of new pipe to vary from nominal. For ASTM A106 seamless carbon steel pipe, the minimum wall thickness at any point shall not be more than 12.5% under the nominal wall thickness specified [2][3]; specifications commonly tabulate the minimum wall on inspection as 0.875 times nominal [3]. A distributor's summary of A106 also lists the same 12.5% under-tolerance for wall thickness across sizes [7].",
+    "In practice that means a brand-new NPS 6 Schedule 40 pipe with a nominal wall of 0.280 in (7.11 mm) can legitimately measure as little as about 0.245 in (6.22 mm) at its thinnest point and still conform [8]. Designers account for this by adding the mill tolerance when they select a schedule, and inspectors must remember it when they see a 'low' first reading on new pipe. A baseline thickness survey at installation removes the guesswork: it records the actual starting wall at each monitoring location."
+   ],
+   "table": {
+    "caption": "Worked example — mill tolerance on ASTM A106 pipe",
+    "head": [
+     "Item",
+     "Value",
+     "Basis"
+    ],
+    "rows": [
+     [
+      "Nominal wall, NPS 6 Sch 40",
+      "0.280 in (7.11 mm)",
+      "Schedule wall, ASME B36.10M [1][8]"
+     ],
+     [
+      "Maximum under-tolerance",
+      "12.5% of nominal",
+      "ASTM A106 [2][3]"
+     ],
+     [
+      "Minimum wall allowed when new",
+      "0.875 × 0.280 = 0.245 in (6.22 mm)",
+      "[3][8]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "family",
+   "h2": "Nominal, actual, required and retirement thickness",
+   "paragraphs": [
+    "Several thickness terms are used around nominal, and they are easy to confuse because codes do not use identical words [6]. Design codes calculate a pressure design thickness; owners add a corrosion allowance; the designer then selects a standard schedule or plate whose nominal thickness, less mill tolerance, still covers the requirement. The designer's provided thickness therefore usually exceeds the bare requirement because of standard plate thicknesses and manufacturing tolerances [9].",
+    "In API 570 piping inspection, the key figure is the required thickness computed from design formulas — the pressure and structural minimum — before corrosion allowance and manufacturer's tolerance are added [4][5]. API RP 574 guidance takes the minimum required thickness as the greater of the pressure design thickness (for example B31.3 equation 3a) and a structural minimum, and uses it to decide when piping must be retired, replaced or repaired unless a fitness-for-service assessment shows more life [10]."
+   ],
+   "table": {
+    "caption": "Thickness terms you will see on inspection reports",
+    "head": [
+     "Term",
+     "Meaning",
+     "Used for"
+    ],
+    "rows": [
+     [
+      "Nominal thickness",
+      "Specified or schedule wall [1]",
+      "Ordering, drawings, baseline reference"
+     ],
+     [
+      "Actual (measured) thickness",
+      "Wall measured at a location by UT or another method [4]",
+      "Corrosion rate and remaining life"
+     ],
+     [
+      "Required thickness / t-min",
+      "Pressure or structural minimum from design formulas [5][10]",
+      "Retirement and repair decisions"
+     ],
+     [
+      "Corrosion allowance",
+      "Extra wall added for expected metal loss [9]",
+      "Design margin"
+     ],
+     [
+      "Retirement thickness",
+      "Common name for the minimum allowed wall [6]",
+      "Same role as t-min"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "inspection",
+   "h2": "How nominal thickness is used in thickness surveys",
+   "paragraphs": [
+    "During an ultrasonic thickness survey, the technician records the actual wall at each condition monitoring location. Nominal thickness is useful context — a reading far below nominal on new pipe may flag mill tolerance or a wrong schedule, and a reading far below nominal on old pipe suggests real metal loss — but it is not the pass or fail line. The engineer compares readings against the required thickness for that location.",
+    "Remaining life under API 570 is calculated as (t-actual − t-required) divided by the corrosion rate [4][5]. The calculation is performed for every monitoring location, and the location with the shortest remaining life governs the next inspection date [5]. Using nominal thickness in place of the measured baseline or the required thickness is a common error that makes corrosion rates and remaining life wrong in either direction. Our [corrosion rate and remaining life calculator](/tools/corrosion-rate-remaining-life) and [inspection interval tool](/tools/inspection-interval) do this arithmetic from your readings."
+   ],
+   "bullets": [
+    "Record a baseline actual thickness at installation; do not assume nominal.",
+    "Compare readings with the required thickness, not with nominal.",
+    "Note pipe schedule and specification on the report so tolerance can be checked.",
+    "Use the same probe, location marks and calibration on repeat surveys."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common mistakes with nominal thickness",
+   "paragraphs": [
+    "Most errors with nominal thickness come from treating it as a measured value. The first is calculating corrosion rates from nominal instead of a measured baseline: if new pipe was 10% thinner than nominal because of mill tolerance, the first survey shows an apparent loss that never happened, and the calculated rate and remaining life are wrong from day one. The second is the reverse: assuming wall has been lost because a reading is below nominal, when the reading is still inside the mill tolerance allowed for new pipe [2][3].",
+    "A third mistake is mixing units and schedules. Schedule numbers do not map to one wall thickness across sizes — the wall of Schedule 40 changes with pipe size — so always record the actual nominal value from the dimensional standard rather than the schedule name alone [1]. A fourth is forgetting that fittings, plate and tube follow their own specifications and tolerances, which can differ from pipe.",
+    "Finally, nominal thickness is sometimes used as the denominator for 'percent wall loss' on reports. That is acceptable as a description if it is labelled clearly, but the integrity decision still rests on remaining life against the required thickness, not on the percentage [4][5]."
+   ],
+   "bullets": [
+    "Use a measured baseline, not nominal, for corrosion rate.",
+    "Check readings below nominal against mill tolerance before calling them loss.",
+    "Record the nominal wall value, not just the schedule name.",
+    "Label 'percent wall loss' clearly and base decisions on t-min."
+   ]
+  },
+  {
+   "id": "measure",
+   "h2": "Measuring thickness accurately",
+   "paragraphs": [
+    "Thickness is most often measured with manual contact pulse-echo ultrasonic gauges; ASTM E797 covers that practice for temperatures not exceeding 93 °C (200 °F) [11]. For corroded surfaces, dual element probes are preferred because their crossed beams are more sensitive to pitting and minimum wall [12]. Calibrate velocity and zero on a step block of the same material, apply temperature correction on hot surfaces, and use echo-to-echo modes through coatings where the instrument allows. See our [UT thickness calculator](/tools/ut-thickness) and [corrosion mapping guide](/blog/corrosion-mapping-guide) for more."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What does nominal thickness mean?",
+   "a": "The specified or design wall of a component — for pipe, the schedule wall in ASME B36.10M [1]. It is a size reference, not the guaranteed actual wall."
+  },
+  {
+   "q": "How much thinner than nominal can new pipe be?",
+   "a": "For ASTM A106 seamless pipe, the wall at any point may be up to 12.5% under nominal [2][3]."
+  },
+  {
+   "q": "Is nominal thickness the same as minimum required thickness?",
+   "a": "No. Minimum required thickness comes from pressure and structural design calculations and is the retirement limit; nominal is the ordered size [5][10]."
+  },
+  {
+   "q": "How do you calculate remaining life?",
+   "a": "Under API 570, remaining life = (actual thickness − required thickness) ÷ corrosion rate [4][5]."
+  },
+  {
+   "q": "Why do codes use different thickness terms?",
+   "a": "Thickness terms are not standardized across codes, so pressure design thickness, required thickness and t-min can mean similar things in different documents [6]."
+  },
+  {
+   "q": "What is a corrosion allowance?",
+   "a": "Extra wall added by the designer beyond the calculated requirement to allow for expected metal loss over the design life [9]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ASTM A106/A106M-11 — scope: nominal (average) wall thickness per ASME B36.10M (preview)",
+   "url": "https://cdn.standards.iteh.ai/samples/78645/fb9efdaa56f64ce0895e61d72dd30779/ASTM-A106-A106M-11.pdf"
+  },
+  {
+   "title": "Totten Tubes / The SC Xchange — ASTM A106: minimum wall not more than 12.5% under nominal",
+   "url": "https://www.thescxchange.com/articles/3788-astm-a106-pipe-specification-material-a106-seamless-pipe-products"
+  },
+  {
+   "title": "Wermac — ASTM A106 pipe material specification (0.875 × nominal minimum wall)",
+   "url": "https://www.wermac.org/pipes/astm_a106.html"
+  },
+  {
+   "title": "CR4 / GlobalSpec — Pipe minimum allowable thickness and API 570 remaining life formula",
+   "url": "https://cr4.globalspec.com/thread/20148/Pipe-minimum-allowable-thickness"
+  },
+  {
+   "title": "API 570 study guide — remaining life and retirement thickness calculations",
+   "url": "https://open-exam-prep.com/study-guides/api-570/calculations-remaining-life/remaining-life-retirement"
+  },
+  {
+   "title": "API 570 certification module — thickness terms are not standardized across codes",
+   "url": "https://www.scribd.com/document/784064104/Module-2"
+  },
+  {
+   "title": "Russel Metals — pipe tolerances table (ASTM A106, A53)",
+   "url": "https://www.russelmetals.com/en/company/apex-distribution/product/pipe_ep/"
+  },
+  {
+   "title": "CR4 / GlobalSpec — ASTM A106 clause 16.3 example, NPS 6 Sch 40",
+   "url": "https://cr4.globalspec.com/thread/9650/Maximum-Wall-Thickness-for-Seamles-Pipe"
+  },
+  {
+   "title": "GE Vernova — Thickness monitoring: how to determine minimum thickness levels",
+   "url": "https://www.gevernova.com/software/blog/thickness-monitoring-how-to-determine-minimum-thickness-levels"
+  },
+  {
+   "title": "API RP 574 training module — minimum required thickness for piping",
+   "url": "https://www.scribd.com/document/671542062/74S-TPO-74S-221-574Module07"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "Evident — Precision ultrasonic gauging: corrosion (dual element transducers)",
+   "url": "https://ims.evidentscientific.com/en/applications/applications-precision-corrosion"
+  }
+ ],
+ "related": [
+  {
+   "label": "Corrosion rate & remaining life calculator",
+   "href": "/tools/corrosion-rate-remaining-life"
+  },
+  {
+   "label": "UT thickness calculator",
+   "href": "/tools/ut-thickness"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Wall thickness measurement",
+   "href": "/glossary/wall-thickness-measurement"
+  },
+  {
+   "label": "Fitness for service",
+   "href": "/glossary/fitness-for-service"
+  }
+ ]
+}

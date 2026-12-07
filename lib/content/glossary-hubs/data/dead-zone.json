@@ -1,0 +1,211 @@
+{
+ "slug": "dead-zone",
+ "term": "Dead zone",
+ "updated": "2026-12-07",
+ "category": "Ultrasonic testing",
+ "title": "Dead Zone in Ultrasonic Testing: What It Is, Why It Happens and How to Reduce It",
+ "metaTitle": "Dead Zone in UT: Near-Surface, TOFD and Back-Wall Dead Zones",
+ "description": "The UT dead zone is the near-surface region hidden by the initial pulse and probe ring-down. Learn the causes, TOFD dead zones and 6 ways to reduce it.",
+ "shortDefinition": "In ultrasonic testing, the **dead zone** is the region just below the scanning surface where flaws cannot be detected because the transmit pulse and the probe's ring-down are still on the screen [1][2]. Its size depends on probe damping and the instrument [2]. TOFD has two: a lateral-wave dead zone near the surface and a back-wall dead zone [1][3].",
+ "keyFacts": [
+  {
+   "label": "Where",
+   "value": "Immediately after the transmit pulse — the first part of the A-scan [1]"
+  },
+  {
+   "label": "Cause",
+   "value": "Transducer ringing after excitation; length set by probe damping [1][2]"
+  },
+  {
+   "label": "Standards",
+   "value": "Probe dead zone defined in EN 12668-2; TOFD back-wall dead zone in ISO 16828 [1]"
+  },
+  {
+   "label": "Reduce it with",
+   "value": "Highly damped or dual probes, delay lines, immersion, higher frequency [4][5]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What the dead zone is",
+   "paragraphs": [
+    "When an ultrasonic instrument fires, it applies a short high-voltage spike to the probe's crystal. BINDT's NDT acronym index defines the dead zone as the period immediately after that transmit spike, and notes that in single-crystal contact testing the transducer ringing, and hence the dead zone, is observed at the start of the A-scan display [1]. Any echo that returns while the crystal is still ringing is buried in that signal, so reflectors very close to the scanning surface cannot be seen.",
+    "A US patent on dead-zone inspection describes the same effect in signal terms: the probe continues to reverberate after the front-wall reflection, creating a near-surface dead zone that may last one, two or three cycles of the response depending on the probe's damping characteristics, and the nearest inspectable depth begins only after it [2]. Older Soviet-era patent literature on immersion testing describes the same limitation — a 'dead' zone near the surface that detracts from the reliability of flaw detection — and the need to minimise the duration of the surface echo [6]."
+   ]
+  },
+  {
+   "id": "types",
+   "h2": "Types of dead zone",
+   "paragraphs": [
+    "Practitioners meet several forms of dead zone, each with a different cause and a different fix.",
+    "Which dead zone matters depends on the job. For manual weld inspection with angle-beam probes, the wedge itself acts partly as a delay, so the near-surface problem is usually less severe than with straight-beam contact probes, but the root and cap regions still need checking with suitable skips and angles. For corrosion surveys, the single-element near-surface dead zone is the main limitation, which is why duals dominate [5]. For TOFD on welds, the lateral-wave and back-wall dead zones define how much of the wall the technique genuinely covers, and procedures add pulse-echo or extra probe sets to close the gap [3]. Writing the covered depth range into the technique sheet makes those limits explicit for the client and the auditor."
+   ],
+   "table": {
+    "caption": "Dead zones you will meet in practice",
+    "head": [
+     "Dead zone",
+     "Technique",
+     "Cause",
+     "Typical fix"
+    ],
+    "rows": [
+     [
+      "Near-surface (initial pulse) dead zone",
+      "Single-element contact pulse-echo",
+      "Transmit pulse and ring-down mask early echoes [1][2]",
+      "Dual or delay-line probe, more damping"
+     ],
+     [
+      "Interface dead zone",
+      "Delay line, immersion",
+      "Ring-down of the interface echo",
+      "Broadband probe, longer water path"
+     ],
+     [
+      "Lateral-wave dead zone",
+      "TOFD",
+      "Lateral wave duration hides near-surface tips [3][7]",
+      "Smaller probe separation, shorter pulse"
+     ],
+     [
+      "Back-wall dead zone",
+      "TOFD",
+      "Large back-wall echo obscures signals near the far surface [1]",
+      "Additional probe set or pulse-echo"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "size",
+   "h2": "What controls the size of the dead zone",
+   "paragraphs": [
+    "The dead zone is set mainly by how long the probe keeps ringing. Heavily damped, broadband probes produce short pulses and small dead zones; lightly damped, narrow-band probes ring longer. Evident notes that waveform duration — the number of cycles per pulse — is shorter for broader-bandwidth transducers [4]. Instrument settings such as pulse energy and receiver recovery also play a part, and so does gain: at high gain, the tail of the ring-down extends further across the screen.",
+    "In TOFD, guidance on lateral-wave dead zones explains that pulse ring time limits resolution of flaws immediately below the surface for a depth equivalent to that ring time for the probe configuration, and that the dead zone can be reduced by decreasing the probe centre separation or using probes with shorter pulse duration [7]. TWI also notes that flaws open to the scanned surface can be obscured by the lateral wave, so TOFD is often supplemented with another technique for near-surface work [3]."
+   ]
+  },
+  {
+   "id": "reduce",
+   "h2": "How to reduce the dead zone",
+   "paragraphs": [
+    "Six practical measures cover most situations. Use them together where near-surface flaws matter, and confirm the improvement on a block with shallow reflectors."
+   ],
+   "bullets": [
+    "**Dual element probes** separate transmitter and receiver, so the transmit pulse does not ring in the receiving element and near-surface resolution improves [5].",
+    "**Delay line probes** place a plastic or fused-silica delay between element and part so the excitation pulse is over before the front-surface echo arrives [8].",
+    "**Immersion or water-wedge** techniques use the water path as a delay.",
+    "**Highly damped, broadband probes** shorten the pulse [4].",
+    "**Higher frequency** shortens the pulse in time, at the cost of penetration.",
+    "**Scan from the other side** or use a second technique (angle beam, TOFD from a different separation, or a surface method)."
+   ]
+  },
+  {
+   "id": "vs-near-field",
+   "h2": "Dead zone versus near field: not the same thing",
+   "paragraphs": [
+    "Trainees often confuse the dead zone with the near field, because both affect what happens close to the probe. They are different effects. The dead zone is a time window at the start of the A-scan in which the probe is still ringing after the transmit pulse, so no echo can be received cleanly [1][2]. The near field is a region of the sound beam itself, ending at N = D²f/4c, in which interference between waves from different parts of the element makes sound pressure vary erratically [9]. A reflector can lie beyond the dead zone and still be inside the near field.",
+    "The practical consequences differ too. A flaw inside the dead zone is simply not detected by that set-up. A flaw inside the near field can be detected, but its amplitude does not follow distance-amplitude rules, so sizing it by amplitude is unreliable. Delay lines and immersion help with both: the delay material or water path takes up the ring-down time and much of the near field before the sound enters the part.",
+    "For thickness gauging, the dead zone sets the minimum measurable thickness of a set-up. If the back-wall echo of a thin section arrives while the probe is still ringing, the gauge cannot measure it reliably, which is why thin-wall gauging uses high-frequency delay-line or dual probes and echo-to-echo modes [5][8]. Always verify the minimum thickness on a step block of the same material before relying on readings from thin or heavily corroded walls."
+   ]
+  },
+  {
+   "id": "measure",
+   "h2": "Measuring and recording the dead zone",
+   "paragraphs": [
+    "The dead zone of a probe and instrument combination can be checked on a reference block containing reflectors at increasing small depths, such as a near-surface resolution block. BINDT notes that BS EN 12668-2 gives a definition of a probe's dead zone [1]. Record the smallest depth you can reliably detect with the chosen set-up on the technique sheet, and state on the report that the zone above it was not examined by that technique. Codes and clients increasingly expect that limitation to be stated rather than implied.",
+    "For corrosion work, the practical consequence is that very thin remaining walls or shallow pits can read incorrectly or not at all with a single-element probe. That is one reason dual element probes are the default for thickness surveys [5]."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the dead zone in ultrasonic testing?",
+   "a": "The period just after the transmit pulse, when transducer ringing hides echoes from reflectors near the surface [1][2]."
+  },
+  {
+   "q": "What causes the dead zone?",
+   "a": "Ring-down of the probe after excitation; its length depends on damping [2]."
+  },
+  {
+   "q": "How do you reduce the dead zone?",
+   "a": "Use dual element or delay-line probes, immersion, broadband highly damped probes or higher frequency [4][5][8]."
+  },
+  {
+   "q": "What is the TOFD dead zone?",
+   "a": "Near the surface, the lateral wave can obscure flaw tips; near the back wall, the back-wall echo can hide small signals [1][3]."
+  },
+  {
+   "q": "Which standard defines the probe dead zone?",
+   "a": "BS EN 12668-2 gives a definition of a probe's dead zone; BS EN ISO 16828 defines the TOFD back-wall dead zone [1]."
+  },
+  {
+   "q": "Does gain affect the dead zone?",
+   "a": "Yes. Higher gain makes the ring-down tail visible for longer, so the apparent dead zone grows."
+  },
+  {
+   "q": "Does a delay line remove the dead zone completely?",
+   "a": "It moves the excitation pulse ahead of the front-surface echo, which greatly improves near-surface resolution [8], but the interface echo still has its own ring-down, so very shallow reflectors can remain hard to resolve."
+  }
+ ],
+ "references": [
+  {
+   "title": "BINDT — Index of acronyms: DZ (Dead Zone)",
+   "url": "https://www.bindt.org/What-is-NDT/Index-of-acronyms/D/DZ/"
+  },
+  {
+   "title": "US Patent 11454613 — Dead zone inspection with ultrasonic testing using signal integration",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11454613"
+  },
+  {
+   "title": "TWI — FAQ: TOFD for rapid weld inspection and its limitations",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-i-understand-that-the-ultrasonic-time-of-flight-diffraction-tofd-technique-can-be-used-to-rapidly-inspect-welds"
+  },
+  {
+   "title": "Evident — A review of conventional beam characteristics (bandwidth, waveform duration)",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/transducers/characteristics"
+  },
+  {
+   "title": "Evident — Dual element transducers",
+   "url": "https://ims.evidentscientific.com/en/probes/single-and-dual-element/dual-element-transducers"
+  },
+  {
+   "title": "US Patent 4080839 — Testing method using ultrasonic energy (dead zone in immersion testing)",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4080839"
+  },
+  {
+   "title": "TOFD dead zone calculation note (lateral-wave and back-wall dead zones)",
+   "url": "https://www.scribd.com/document/585616434/TOFD-Dead-Zone-Calculator"
+  },
+  {
+   "title": "Evident — Thickness gauge tutorial: transducer types (delay line)",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/thickness-gauge/transducers"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial: beam characteristics and near field",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/beam-characteristics"
+  }
+ ],
+ "related": [
+  {
+   "label": "TOFD PCS & depth calculator",
+   "href": "/tools/tofd-pcs-calculator"
+  },
+  {
+   "label": "Ultrasonic transducers guide",
+   "href": "/blog/ultrasonic-transducers-guide"
+  },
+  {
+   "label": "PAUT vs TOFD",
+   "href": "/compare/phased-array-ut-vs-tofd-testing"
+  },
+  {
+   "label": "Transducer",
+   "href": "/glossary/transducer"
+  },
+  {
+   "label": "Pulse length",
+   "href": "/glossary/pulse-length"
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "slug": "yoke",
+ "term": "Yoke (magnetic particle testing)",
+ "updated": "2026-12-07",
+ "category": "Magnetic particle testing",
+ "title": "MT Yoke: How a Magnetic Particle Yoke Works, Lifting Power Checks and Best Practice",
+ "metaTitle": "Magnetic Particle Yoke: AC vs DC, 10 lb Lift Test, Daily Checks",
+ "description": "An MT yoke magnetizes steel between its poles to reveal cracks. AC vs DC yokes, the 10 lb / 40 lb lifting power check, daily verification and technique tips.",
+ "shortDefinition": "A **yoke** is a portable electromagnet or permanent magnet shaped like a 'U' whose legs are placed on a ferromagnetic part to magnetize the area between them for magnetic particle testing [1][4]. Under ASME Section V, an AC yoke must lift at least 10 lb (4.5 kg) and a DC or permanent-magnet yoke at least 40 lb (18 kg) at the maximum pole spacing used [2].",
+ "keyFacts": [
+  {
+   "label": "Field",
+   "value": "Longitudinal field between the poles; best at finding cracks across the line between legs [1]"
+  },
+  {
+   "label": "Lifting power",
+   "value": "AC ≥ 10 lb (4.5 kg); DC/permanent ≥ 40 lb (18 kg) at maximum pole spacing [2]"
+  },
+  {
+   "label": "Check frequency",
+   "value": "Prior to use each day the yoke is used, per ASME practice since 2015 [2][5]"
+  },
+  {
+   "label": "Duty cycle",
+   "value": "Typically 50%, maximum about 2 minutes on [3]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "how",
+   "h2": "How a yoke works",
+   "paragraphs": [
+    "A yoke drives magnetic flux from one leg, through the part, and back into the other leg. A crack lying across that flux path interrupts it and creates a leakage field at the surface, which gathers finely divided iron particles to form a visible indication. ASTM E709 describes magnetic particle testing as a method for detecting cracks and other discontinuities on or near the surface of ferromagnetic materials [6], and detection is best when the field crosses the discontinuity close to 90° [1].",
+    "Because the field runs between the legs, a yoke finds flaws lying roughly perpendicular to the line joining the poles and can miss flaws parallel to it. Procedures therefore require two examinations at about right angles at each location [1]. The field is strongest close to the poles and between them, and it weakens as pole spacing increases, so the usable inspection area per placement is limited."
+   ]
+  },
+  {
+   "id": "acdc",
+   "h2": "AC versus DC and permanent-magnet yokes",
+   "paragraphs": [
+    "Alternating-current yokes produce a field concentrated near the surface because of the skin effect, which makes them very good for surface-breaking cracks and gives the particles mobility as the field alternates. Direct-current and permanent-magnet yokes produce a field that penetrates deeper, which helps with slightly subsurface flaws, but their indications can be less crisp and permanent magnets cannot be switched off for repositioning.",
+    "Many modern yokes switch between AC and half-wave DC. Choose AC for weld toes, fatigue cracks and other surface-breaking flaws; choose DC where the procedure calls for sensitivity to near-surface flaws. Permanent-magnet yokes are useful where no power is available or in hazardous areas, subject to site rules."
+   ],
+   "table": {
+    "caption": "Yoke types compared",
+    "head": [
+     "Yoke",
+     "Field",
+     "Lift test (ASME)",
+     "Best for"
+    ],
+    "rows": [
+     [
+      "AC electromagnetic",
+      "Surface-concentrated, alternating",
+      "≥ 10 lb (4.5 kg) [2]",
+      "Surface-breaking cracks, weld toes"
+     ],
+     [
+      "DC / half-wave DC electromagnetic",
+      "Deeper penetration",
+      "≥ 40 lb (18 kg) [2]",
+      "Near-surface flaws"
+     ],
+     [
+      "Permanent magnet",
+      "Constant, cannot be switched off",
+      "≥ 40 lb (18 kg) [2]",
+      "No power available"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "lift",
+   "h2": "The lifting power check",
+   "paragraphs": [
+    "Because a yoke's field cannot easily be measured in the field, codes verify it indirectly by the dead-weight lifting test. A yoke calibration procedure based on ASME requirements states that each AC electromagnetic yoke shall have a lifting power of at least 10 lb (4.5 kg) at the maximum pole spacing, and each DC or permanent-magnet yoke at least 40 lb (18 kg), with leg contact similar to that used during examination [2]. Some manufacturers' guidance quotes a higher DC figure of 50 lb (22.7 kg) [3], reflecting the requirements of other specifications, so always use the figure in your governing code and procedure.",
+    "The check frequency matters. The same procedure states that the check is made prior to use each day the yoke is used [2], and practitioners note that ASME Section V moved from an annual to a daily verification in its 2015 edition [5]. Use a calibrated, certified test weight rather than an arbitrary piece of steel: Magnaflux warns that an unbalanced weight can slip off the yoke and drop, and sells serialized 10 lb test weights designed for AC yokes with a positioning guide [3][4]."
+   ],
+   "bullets": [
+    "Test at the maximum pole spacing you will use [2].",
+    "Use a certified, balanced test weight [3][4].",
+    "Check daily before use, and after any repair [2].",
+    "Test with the same power source and extension leads used on the job."
+   ]
+  },
+  {
+   "id": "practice",
+   "h2": "Technique and best practice",
+   "paragraphs": [
+    "Good yoke technique is mostly about contact and coverage. Keep both legs in full contact — Magnaflux notes that the more contact area, the better [3] — and articulate the legs to follow curved surfaces. Apply particles while the yoke is energized for continuous technique, remove excess gently and inspect before switching off. Overlap placements so the whole area is covered in two directions.",
+    "Respect the duty cycle: a typical yoke has a 50% duty cycle with a maximum on-time of about two minutes, then needs the same time to rest to avoid overheating [3]. Check cables and switches before each use, and keep a log of lift tests. TWI lists MT's advantages as speed and immediate indications, with limitations including surface preparation and the need for access for the yoke poles [7].",
+    "Surface condition affects results as much as the yoke itself. Remove loose scale, heavy rust, weld spatter and thick coatings from the contact points and the inspection area, because gaps under the legs weaken the field and coatings between the surface and the particles reduce sensitivity. Where a procedure allows inspection through thin coatings, it should state the maximum thickness and how that was demonstrated. Lighting completes the picture: adequate white light for visible particles, or a darkened area and UV-A lamp for fluorescent ones."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "Yokes compared with other magnetizing methods",
+   "paragraphs": [
+    "A yoke is only one way to magnetize a part for magnetic particle testing, and choosing it is a technique decision. Prods pass current directly through the part between two hand-held electrodes, producing a circular field around the current path; they can magnetize larger areas than a yoke but risk arc strikes and burns at the contact points, which is why some specifications restrict their use on finished or critical surfaces. Coils produce a longitudinal field along the axis of a part placed inside them, suiting shafts and bars. Central conductors pass current through a bar placed inside hollow parts such as tubes and rings, producing a circular field on both inner and outer surfaces.",
+    "Yokes win on portability and safety: no current passes through the part, so there are no arc strikes, and the equipment is light enough for field work on welds, structures and pressure equipment. Their limits are the small area covered per placement, the need for two directions at each location [1], and reduced field strength on thick sections or at wide pole spacing. ASTM E709 describes the range of techniques and the field directions each produces [1][6].",
+    "Our [MT coil amperage calculator](/tools/mt-coil-amperage) and [field strength calculator](/tools/mt-field-strength) help set up coil techniques, while the daily lift test remains the field check for yokes [2]."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "Limitations",
+   "paragraphs": [
+    "A yoke works only on ferromagnetic materials. It examines a limited area per placement, sensitivity drops with depth, and coatings between the legs and the surface reduce the field. Parts may need demagnetizing afterwards if residual magnetism would affect machining, welding or service. For austenitic stainless steel, aluminium and other non-magnetic materials, use penetrant testing instead; see our [MT vs PT comparison](/compare/magnetic-particle-testing-vs-penetrant-testing)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is a yoke in magnetic particle testing?",
+   "a": "A portable U-shaped electromagnet or permanent magnet that magnetizes the area between its legs [1][4]."
+  },
+  {
+   "q": "How much must an AC yoke lift?",
+   "a": "At least 10 lb (4.5 kg) at maximum pole spacing under ASME practice [2]."
+  },
+  {
+   "q": "How much must a DC yoke lift?",
+   "a": "At least 40 lb (18 kg) under ASME practice [2]; some specifications quote 50 lb (22.7 kg) [3]."
+  },
+  {
+   "q": "How often is the yoke lifting test done?",
+   "a": "Before use each day the yoke is used [2]; ASME changed from annual to daily in 2015 [5]."
+  },
+  {
+   "q": "Why inspect in two directions with a yoke?",
+   "a": "The field runs between the legs, so flaws parallel to it can be missed; two examinations at about 90° are required [1]."
+  },
+  {
+   "q": "AC or DC yoke — which is better?",
+   "a": "AC for surface-breaking cracks; DC where some near-surface sensitivity is needed."
+  },
+  {
+   "q": "Can a yoke be used on painted surfaces?",
+   "a": "Only if the procedure allows it and the coating is thin enough not to reduce sensitivity below what was demonstrated; thick coatings weaken the field at the surface."
+  }
+ ],
+ "references": [
+  {
+   "title": "ASTM E709-21 — Standard Guide for Magnetic Particle Testing",
+   "url": "https://store.astm.org/e0709-21.html"
+  },
+  {
+   "title": "Yoke calibration procedure — lifting power per ASME (10 lb AC, 40 lb DC, daily check)",
+   "url": "https://www.scribd.com/document/494719565/Calibration-of-the-yoke"
+  },
+  {
+   "title": "Magnaflux — 5-point guide to yoke best practices",
+   "url": "https://magnaflux.com/Magnaflux/Resources/Blog/Yoke-Best-Practices"
+  },
+  {
+   "title": "Magnaflux — Yoke test weight (10 lb / 4.5 kg, certified)",
+   "url": "https://magnaflux.com/Products/Yoke-Test-Weight.htm"
+  },
+  {
+   "title": "Eng-Tips — Lifting power of yokes: ASME Section V daily check since 2015",
+   "url": "https://www.eng-tips.com/threads/lifting-power-of-yokes-with-10lb.473738"
+  },
+  {
+   "title": "ASTM E709-15 — significance and use (ferromagnetic materials)",
+   "url": "https://store.astm.org/e0709-15.html"
+  },
+  {
+   "title": "TWI — Advantages and disadvantages of magnetic particle inspection",
+   "url": "https://twi-global.com/technical-knowledge/faqs/faq-what-are-the-advantages-and-disadvantages-of-magnetic-particle-inspection-mpi-in-non-destructive-examination-nde"
+  }
+ ],
+ "related": [
+  {
+   "label": "MT field strength calculator",
+   "href": "/tools/mt-field-strength"
+  },
+  {
+   "label": "MT coil amperage calculator",
+   "href": "/tools/mt-coil-amperage"
+  },
+  {
+   "label": "MT vs PT",
+   "href": "/compare/magnetic-particle-testing-vs-penetrant-testing"
+  },
+  {
+   "label": "Magnetic domain",
+   "href": "/glossary/magnetic-domain"
+  },
+  {
+   "label": "Calibration due-date planner",
+   "href": "/tools/calibration-due-date-planner"
+  }
+ ]
+}
