@@ -12,7 +12,9 @@ import zoughi from './reza-zoughi';
 import light from './glenn-light';
 import udpa from './lalita-udpa';
 import rose from './joseph-rose';
+import firestone from './floyd-firestone';
+import foerster from './friedrich-foerster';
 
-export const NDT_LEADERS: NdtLeader[] = [anoop, abufour, ajay, eddie, daniel, couture, bala, georgeson, garcia, zoughi, light, udpa, rose];
+export const NDT_LEADERS: NdtLeader[] = [anoop, abufour, ajay, eddie, daniel, couture, bala, georgeson, garcia, zoughi, light, udpa, rose, firestone, foerster];
 export const getLeader = (slug: string) => NDT_LEADERS.find(l => l.slug === slug);
 export type { NdtLeader } from './types';
