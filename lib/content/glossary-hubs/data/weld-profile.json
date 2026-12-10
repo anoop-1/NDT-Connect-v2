@@ -1,0 +1,237 @@
+{
+ "slug": "weld-profile",
+ "term": "Weld profile",
+ "updated": "2026-12-10",
+ "category": "Welding inspection",
+ "title": "Weld Profile: Acceptable vs Unacceptable Shapes, Convexity, Reinforcement and Undercut Limits",
+ "metaTitle": "Weld Profile Explained: Convexity, Reinforcement & Undercut Limits",
+ "description": "Weld profile is the shape of a weld's face and toes. Acceptable vs unacceptable profiles, AWS D1.1 convexity limits, reinforcement, undercut and overlap.",
+ "shortDefinition": "**Weld profile** is the cross-sectional shape of a completed weld — its face, toes and root — compared with the shape the code accepts [2][4]. Profile defects include excessive convexity or reinforcement, undercut, overlap, underfill and insufficient throat [2][5]. AWS D1.1, for example, limits fillet weld convexity to 1/16 in for face widths up to 5/16 in, 1/8 in up to 1 in and 3/16 in above [1].",
+ "keyFacts": [
+  {
+   "label": "Fillet convexity (D1.1)",
+   "value": "W ≤ 5/16 in: 1/16 in; 5/16–1 in: 1/8 in; W ≥ 1 in: 3/16 in [1]"
+  },
+  {
+   "label": "Groove welds",
+   "value": "Reinforcement limits by thickness, with a gradual transition to base metal [4]"
+  },
+  {
+   "label": "Common profile defects",
+   "value": "Excess metal, undercut, overlap, misalignment, underfill [2]"
+  },
+  {
+   "label": "Checked by",
+   "value": "Visual inspection with weld gauges, before NDT and acceptance"
+  }
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What weld profile means",
+   "paragraphs": [
+    "A weld's profile is the shape you would see if you cut across it: the contour of the face, how smoothly the toes blend into the base metal, how much metal sits above the surface on a groove weld, and on the far side, the shape of the root. Codes care about profile because shape controls how stress flows through the joint. A smooth, well-blended weld spreads load gradually; a sharp notch at a toe or an overlapping lip concentrates stress and can start fatigue cracks long before any internal flaw would.",
+    "TWI groups shape imperfections into categories including excess weld metal, undercut, overlap, linear misalignment and incompletely filled grooves, and notes that because these will always be present to some degree, codes have to separate the acceptable from the unacceptable [2]. Visual inspection of profile is therefore the first acceptance step on almost every weld, done with fillet gauges, bridge cam gauges and undercut gauges before any volumetric NDT."
+   ]
+  },
+  {
+   "id": "fillet",
+   "h2": "Fillet weld profiles and convexity",
+   "paragraphs": [
+    "A fillet weld's face may be flat, slightly convex or slightly concave. AWS A3.0 defines convexity as the maximum distance from the face of a convex fillet weld perpendicular to a line joining the weld toes [1]. Some convexity is normal, but too much adds metal without adding effective strength and creates a sharper angle at the toes. A concave face, on the other hand, can reduce the effective throat below the design size.",
+    "AWS D1.1 limits convexity by the width of the weld face. As summarised in an AWS Inspection Trends article, the limit is 1/16 in for face widths up to 5/16 in, 1/8 in for widths over 5/16 in and under 1 in, and 3/16 in for widths of 1 in or more [1]. Other AWS codes use formulas instead: D1.5 for bridges allows 0.07 times the face width plus 0.06 in, and D14.1 allows 0.1 times the actual fillet size plus 0.03 in [1]. Leg size and throat must also meet the drawing, and undersize is limited in both amount and extent."
+   ],
+   "table": {
+    "caption": "Fillet weld convexity limits in selected AWS codes [1]",
+    "head": [
+     "Code",
+     "Maximum convexity"
+    ],
+    "rows": [
+     [
+      "AWS D1.1 (W ≤ 5/16 in)",
+      "1/16 in"
+     ],
+     [
+      "AWS D1.1 (5/16 in < W < 1 in)",
+      "1/8 in"
+     ],
+     [
+      "AWS D1.1 (W ≥ 1 in)",
+      "3/16 in"
+     ],
+     [
+      "AWS D1.5 (bridges)",
+      "0.07 × face width + 0.06 in"
+     ],
+     [
+      "AWS D14.1 (machinery)",
+      "0.1 × actual fillet size + 0.03 in"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "groove",
+   "h2": "Groove weld profiles and reinforcement",
+   "paragraphs": [
+    "On groove (butt) welds, the metal above the surface is called reinforcement in AWS and ASME documents, or excess weld metal or cap height in European usage; TWI points out that Europe avoids the word reinforcement because the extra metal rarely adds strength [2]. Codes set maximum reinforcement heights, usually by base-metal thickness, and AWS D1.1 requires groove welds to have a gradual transition to the plane of the base metal surfaces [4]. Where different thicknesses are joined, the thicker member generally governs the allowed reinforcement [4].",
+    "Excess reinforcement is not only a cosmetic issue. A tall, peaked cap creates a sharp change of section at the toes, raising the stress concentration factor, and it can interfere with ultrasonic testing by limiting probe access. On welds that must be flush — for example where a fitting sits over the weld or where fatigue performance is critical — the drawing will call for grinding flush."
+   ]
+  },
+  {
+   "id": "undercut",
+   "h2": "Undercut, overlap and underfill",
+   "paragraphs": [
+    "Undercut is a groove melted into the base metal at the weld toe and left unfilled. TWI shows it at the surface toe and notes it can also occur at the root and between passes [2]. Common causes include excessive current, long arc length, wrong electrode angle and fast travel. Codes allow small amounts of undercut, limited in depth and length, with tighter limits for cyclically loaded structures, because undercut is a sharp notch at the most highly stressed location.",
+    "Overlap is the opposite: weld metal that flows onto the base metal surface without fusing to it, leaving a lip with an unfused crevice beneath. It is treated as a rejectable condition in most codes because the unfused edge behaves like a crack. Underfill, or an incompletely filled groove, leaves the weld face below the base metal surface, reducing the cross-section; AWS D1.1's figure of acceptable and unacceptable profiles shows underfill as unacceptable on butt joints [4]. Uneven profiles also make the next pass more likely to trap slag [6]."
+   ]
+  },
+  {
+   "id": "root",
+   "h2": "Root profile: concavity, excess penetration and misalignment",
+   "paragraphs": [
+    "On single-sided welds, the root profile matters as much as the cap. Excess penetration (a root bead that protrudes too far into the bore), root concavity or suck-back (a shallow groove in the root), and burn-through are all profile defects inspected visually where access allows, or by radiography where it does not. TWI describes root concavity as a shallow groove that may occur in the root of a butt weld [3].",
+    "Linear misalignment, or high-low, between the two members also affects the root and is limited by codes. Misalignment reduces the effective thickness at the root and can make full fusion on both root faces difficult. In piping, internal profile can also affect flow and erosion, and in process plants, excess penetration can trap deposits or interfere with cleaning pigs."
+   ]
+  },
+  {
+   "id": "why",
+   "h2": "Why profile matters for fatigue and NDT",
+   "paragraphs": [
+    "Many service failures start at weld toes rather than at internal flaws. A welding programme's quality standards note that statistics have shown weld profile to be the cause of more weld failures than internal flaws [5]. The reason is fatigue: under cyclic loading, cracks start where stress is highest, and the toe of a weld with a steep angle, undercut or overlap is exactly that place. This is why fatigue-critical designs sometimes call for toe grinding or other improvement techniques.",
+    "Profile also affects NDT. A rough or peaked cap reduces coupling and probe contact for ultrasonic testing and can generate geometric echoes that need careful interpretation; undercut and spatter make magnetic particle and penetrant testing harder to read. Agreeing the required profile — including any grinding — before welding saves time at the inspection stage."
+   ]
+  },
+  {
+   "id": "codes",
+   "h2": "Profile requirements across common codes",
+   "paragraphs": [
+    "Every major welding code has profile rules, but they differ in detail. AWS D1.1 for structural steel contains figures of acceptable and unacceptable fillet and groove weld profiles, convexity limits by face width, reinforcement limits and undercut limits that are tighter for cyclically loaded structures [1][4]. AWS D1.5 for bridges uses a convexity formula based on face width [1]. Pressure equipment and piping codes such as ASME Section VIII and B31.3 set maximum reinforcement heights by thickness and limit undercut and surface irregularities, and pipeline welds to API 1104 have their own limits on undercut and cap and root profile.",
+    "International work often uses ISO 5817, which grades imperfections, including shape imperfections such as excess weld metal, undercut and overlap, into quality levels B, C and D, with the design or contract choosing the level. Whichever code applies, the inspector should work from the edition named in the contract and record measured values, not just pass or fail, so borderline cases can be reviewed."
+   ]
+  },
+  {
+   "id": "example",
+   "h2": "Worked example: checking a 3/8 in fillet weld to AWS D1.1",
+   "paragraphs": [
+    "Consider a 3/8 in fillet weld on a statically loaded structural connection. The inspector measures both legs with a fillet gauge and finds 3/8 in and 7/16 in, so the size requirement is met. The face width, measured toe to toe, is about 9/16 in, which falls in AWS D1.1's band of over 5/16 in and under 1 in, so the maximum allowed convexity is 1/8 in [1]. A convexity gauge shows about 3/32 in, which is within the limit.",
+    "Next the toes are checked for undercut with an undercut gauge, and for overlap and cold lap by looking closely at whether the weld metal wets smoothly into the base metal. One toe shows a short length of undercut slightly deeper than allowed; it is marked for a small repair pass and re-inspection. The inspector records leg sizes, convexity and the repair on the report. Had the face measured more than 1 in wide, the convexity limit would have been 3/16 in [1]; had it been 5/16 in or less, the limit would have been 1/16 in."
+   ]
+  },
+  {
+   "id": "gauges",
+   "h2": "Gauges and measurement technique",
+   "paragraphs": [
+    "Profile inspection depends on a few simple tools used carefully. Fillet weld gauges check leg size and, on some designs, concave throat. Bridge cam gauges measure reinforcement height, undercut depth, misalignment and fillet throat in one tool. Dedicated undercut gauges with a fine pointer measure shallow grooves more precisely, and convexity can be read with a fillet gauge designed for it or with a bridge cam gauge.",
+    "Good technique matters as much as the tool: measure at the worst point, not the average; clean off spatter and slag first; use good lighting at a low angle to reveal undercut and overlap; and check both toes and, where accessible, the root. Photographs with a scale help when profile acceptance is disputed or when feedback is given to welders."
+   ]
+  },
+  {
+   "id": "inspect",
+   "h2": "How to inspect weld profile",
+   "paragraphs": [
+    "Profile inspection is visual, supported by simple gauges, and it should be done systematically before NDT."
+   ],
+   "bullets": [
+    "Check fillet leg size, throat and convexity with fillet gauges against the drawing and code [1].",
+    "Measure groove reinforcement height with a bridge cam or similar gauge.",
+    "Measure undercut depth with an undercut gauge, and record length where it approaches the limit.",
+    "Look for overlap, cold lap and underfill at both toes [2].",
+    "Check root profile where accessible, or flag it for radiographic review.",
+    "Record measurements on the inspection report, not just accept or reject."
+   ]
+  },
+  {
+   "id": "fix",
+   "h2": "Correcting profile problems",
+   "paragraphs": [
+    "Most profile defects can be corrected by light grinding or by adding weld metal. Excess convexity and reinforcement are ground to an acceptable contour, blending smoothly into the base metal without cutting into it; undercut and underfill are filled with additional passes made to an approved procedure; overlap is ground off and the toe re-examined to confirm there is no hidden lack of fusion. Any grinding should leave the surface suitable for the NDT that follows, and repairs should be re-inspected visually and, where required, by surface NDT.",
+    "Recurring profile problems point back to technique: current, voltage, travel speed, electrode angle and weaving. Feedback from inspection to the welders — with photographs and gauge readings — is usually the fastest fix.",
+    "Where profile problems keep recurring on the same joint type, it is also worth checking the joint design and fit-up. A bevel that is too narrow, a root gap that varies along the joint, or poor access for the electrode or torch makes a good profile much harder to achieve, however skilled the welder."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is weld profile?",
+   "a": "The cross-sectional shape of a weld's face, toes and root, judged against the code's acceptable profiles [2][4]."
+  },
+  {
+   "q": "What is the maximum convexity for a fillet weld under AWS D1.1?",
+   "a": "1/16 in for face widths up to 5/16 in, 1/8 in up to 1 in, and 3/16 in for 1 in or more [1]."
+  },
+  {
+   "q": "What is weld reinforcement?",
+   "a": "Weld metal above the base metal surface on a groove weld; codes limit its height and require a gradual transition [2][4]."
+  },
+  {
+   "q": "Is undercut acceptable?",
+   "a": "Small amounts within code limits on depth and length are usually allowed; tighter limits apply to cyclically loaded work [2]."
+  },
+  {
+   "q": "Why is overlap rejected?",
+   "a": "Because weld metal lies on the base metal without fusion, leaving a crack-like unfused edge."
+  },
+  {
+   "q": "Does weld profile affect fatigue life?",
+   "a": "Yes. Steep toes, undercut and overlap concentrate stress where fatigue cracks start [5]."
+  },
+  {
+   "q": "How is weld profile inspected?",
+   "a": "Visually, with fillet, bridge cam and undercut gauges, before volumetric NDT."
+  },
+  {
+   "q": "Does ISO 5817 cover weld profile?",
+   "a": "Yes. It grades shape imperfections such as excess weld metal, undercut and overlap into quality levels B, C and D."
+  }
+ ],
+ "references": [
+  {
+   "title": "AWS Inspection Trends — Determining the acceptability of convexity (Table 1)",
+   "url": "https://app.aws.org/itrends/2010/07/it201007/it0710-23.pdf"
+  },
+  {
+   "title": "TWI Job Knowledge 67 — Geometric shape imperfections, part 1",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/a-general-review-of-geometric-shape-imperfections-types-and-causes-part-1-067"
+  },
+  {
+   "title": "TWI Job Knowledge 68 — Causes and acceptance of shape imperfections, part 2",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/a-general-review-of-the-causes-and-acceptance-of-shape-imperfections-part-2-068"
+  },
+  {
+   "title": "AWS Forum — D1.1 weld profiles (5.24, Figure 5.4, Table 5.10)",
+   "url": "https://app.aws.org/forum/topic_show.pl?pid=42670"
+  },
+  {
+   "title": "Portland Community College — Weld quality standards",
+   "url": "https://spot.pcc.edu/welding/PDFs/Weld%20Quality%20Standards.pdf"
+  },
+  {
+   "title": "TWI Job Knowledge 43 — Slag inclusions (uneven profile traps slag)",
+   "url": "https://twi-global.com/technical-knowledge/job-knowledge/defects-imperfections-in-welds-slag-inclusions-043"
+  }
+ ],
+ "related": [
+  {
+   "label": "Slag inclusion",
+   "href": "/glossary/slag-inclusion"
+  },
+  {
+   "label": "Lack of fusion",
+   "href": "/glossary/lack-of-fusion"
+  },
+  {
+   "label": "Undercut",
+   "href": "/glossary/undercut"
+  },
+  {
+   "label": "Weld metal weight calculator",
+   "href": "/tools/weld-metal-weight"
+  },
+  {
+   "label": "VT vs MT",
+   "href": "/compare/magnetic-particle-testing-vs-visual-testing"
+  }
+ ]
+}

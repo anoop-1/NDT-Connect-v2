@@ -1,0 +1,255 @@
+{
+ "slug": "slag-inclusion",
+ "term": "Slag inclusion",
+ "updated": "2026-12-10",
+ "category": "Weld discontinuities",
+ "title": "Slag Inclusion in Welding: Causes, How It Looks on RT and UT, Acceptance and Prevention",
+ "metaTitle": "Slag Inclusion in Welding: Causes, RT/UT Detection & Prevention",
+ "description": "Slag inclusion is non-metallic flux trapped in a weld. Causes, how it appears on radiographs and UT, how codes judge it, and how welders prevent and repair it.",
+ "shortDefinition": "A **slag inclusion** is non-metallic solid material — usually solidified flux — trapped inside weld metal or between weld metal and base metal [1][3]. It is most common with flux-shielded processes such as SMAW (MMA), FCAW and submerged arc welding, and usually appears on a radiograph as dark elongated lines, continuous or broken, along the weld [1][3]. Most slag comes from poor interpass cleaning or welding over an uneven previous bead [1][4].",
+ "keyFacts": [
+  {
+   "label": "Processes",
+   "value": "Mainly SMAW, FCAW and SAW; can occur in MIG/MAG [1]"
+  },
+  {
+   "label": "Main cause",
+   "value": "Incomplete slag removal between passes, uneven bead profile, undercut [1][4]"
+  },
+  {
+   "label": "Best detected by",
+   "value": "Radiography (dark elongated or irregular indications) [1][3]"
+  },
+  {
+   "label": "Classification",
+   "value": "Volumetric, non-planar — usually judged less severely than lack of fusion or cracks"
+  }
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What a slag inclusion is",
+   "paragraphs": [
+    "Flux-shielded welding processes create slag on purpose. The flux coating on a stick electrode, the flux core of a tubular wire or the granular flux in submerged arc welding melts to protect the weld pool from the atmosphere, refine the weld metal and shape the bead. Because molten slag is lighter than molten steel, it normally floats to the surface and freezes as a crust on top of the bead, where the welder chips and brushes it off [2][3].",
+    "A slag inclusion forms when some of that slag does not reach the surface before the metal freezes, or when slag left on one pass is buried by the next. TWI notes that slag is normally seen as elongated lines, continuous or discontinuous, along the weld and that it is readily identified on a radiograph [1]. Inclusions may lie between passes, against the sidewall of the joint, or at the root, and they may be single isolated pieces or long lines that follow the edge of a bead.",
+    "Slag inclusions are one of the most common volumetric weld discontinuities found in construction NDT, alongside porosity. They matter both in their own right, because they reduce the load-bearing cross-section and can act as stress concentrators, and because they often occur together with lack of fusion, which is more serious."
+   ]
+  },
+  {
+   "id": "causes",
+   "h2": "Why slag gets trapped",
+   "paragraphs": [
+    "Most slag inclusions are workmanship problems that welders learn to avoid, and the causes are well understood. The table summarises the main ones."
+   ],
+   "table": {
+    "caption": "Common causes of slag inclusions",
+    "head": [
+     "Cause",
+     "How it traps slag",
+     "Prevention"
+    ],
+    "rows": [
+     [
+      "Poor interpass cleaning",
+      "Slag left on the previous pass is buried by the next one [3]",
+      "Chip and wire-brush or grind every pass before welding over it"
+     ],
+     [
+      "Uneven or convex bead profile",
+      "Slag lodges in the crevice between beads or at the toes [1][4]",
+      "Keep bead shape flat to slightly convex; grind humps"
+     ],
+     [
+      "Undercut at the weld toe",
+      "The groove holds slag that the next pass cannot melt out [1]",
+      "Correct current, travel speed and electrode angle"
+     ],
+     [
+      "Slag running ahead of the arc",
+      "Fluid slag floods the joint in front of the pool and is welded over",
+      "Adjust angle, travel speed and work position"
+     ],
+     [
+      "Narrow joint or poor access",
+      "Slag cannot be removed from deep, tight preparations",
+      "Use adequate bevel angle and root gap"
+     ],
+     [
+      "Low current or heat input",
+      "The pool is too cold and freezes before slag can float out",
+      "Weld within the procedure's parameter range"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "flux",
+   "h2": "The role of the flux type",
+   "paragraphs": [
+    "Not all fluxes behave the same. TWI explains that the flux composition plays an important role in the risk of slag inclusions, through its effect on bead shape and on how easily the slag can be removed [1]. Basic (low-hydrogen) fluxes tend to give a more convex bead and a slag that is harder to detach, so the risk of slag inclusions is significantly greater than with rutile fluxes, and the more fluid fluoride slags designed for positional welding are also less easily removed [1].",
+    "That matters because basic electrodes and fluxes are often required for their low hydrogen content on thick or high-strength steels. Welders using them need to pay particular attention to bead shape and interpass cleaning, and procedures sometimes specify light grinding between passes rather than relying on chipping alone."
+   ]
+  },
+  {
+   "id": "rt",
+   "h2": "How slag appears on a radiograph",
+   "paragraphs": [
+    "Radiography is the classic method for slag. Because slag is less dense than steel, it absorbs less radiation and shows as a darker area on film or a digital image. Inclusions are commonly described as dark lines, more or less interrupted, running parallel to the weld axis [3], often with irregular edges, which helps distinguish them from porosity (round dark spots) and from cracks (fine, sharp, often branching lines).",
+    "Position gives further clues. Elongated slag lines near the edges of the weld often sit along the fusion faces, where slag was trapped against the sidewall; isolated irregular pieces in the middle of the weld are typical of inter-run slag. Wagon tracks — two parallel lines along the root — are often slag trapped at the toes of the root pass. Interpreters should be cautious, because slag along a sidewall may be accompanied by lack of sidewall fusion, which can be faint on the same exposure."
+   ]
+  },
+  {
+   "id": "ut",
+   "h2": "How slag appears in ultrasonic testing",
+   "paragraphs": [
+    "Ultrasonic testing also detects slag, but the signals look different from planar flaws. Slag usually has irregular, rounded surfaces, so it reflects sound weakly and in many directions; echoes are typically of modest amplitude, broad or multi-faceted, and change only gradually as the probe is moved or the beam angle is changed. Planar flaws such as lack of fusion or cracks, by contrast, give strong, sharp echoes from favourable angles and weak ones from others.",
+    "With phased array, sectorial scans across several angles and encoded line scans help characterise indications: a slag line usually shows a similar, moderate response across the angle range, while lack of fusion peaks sharply at the angle that strikes the fusion face squarely. Codes that accept UT in place of RT usually require indications above a recording level to be characterised and sized, so knowing these patterns helps reduce unnecessary repairs."
+   ]
+  },
+  {
+   "id": "processes",
+   "h2": "Slag inclusions by welding process",
+   "paragraphs": [
+    "The risk and appearance of slag differ between processes. Shielded metal arc welding (stick or MMA) produces slag on every pass, so multi-pass stick welds depend entirely on the welder's interpass cleaning; slag lines along the toes of each bead are the classic result of skipping it. Flux-cored arc welding behaves similarly, and its fast deposition can roll molten slag ahead of the arc in out-of-position work [1].",
+    "Submerged arc welding uses granular flux and very high deposition rates. Slag is usually removed in large pieces and can be self-releasing, but deep, narrow joints and convex beads can trap slag against the sidewalls, and incorrect bead placement in multi-pass joints leaves crevices that hold it. Gas metal arc welding has no flux, yet TWI notes that slag-type inclusions can also occur in MIG welding [1], from silicon-manganese oxide islands that form on the bead surface and are not removed between passes.",
+    "Gas tungsten arc welding produces no slag, but it has its own inclusion type: tungsten inclusions from electrode contact, which appear light rather than dark on a radiograph because tungsten is denser than steel."
+   ]
+  },
+  {
+   "id": "undercut",
+   "h2": "How undercut and bead shape create slag traps",
+   "paragraphs": [
+    "Many slag inclusions start as a geometry problem. TWI explains that slag can become entrapped in cavities in multi-pass welds through excessive undercut at the weld toe or the uneven surface profile of preceding runs [1]. Undercut leaves a groove along the toe of a bead; if the next pass does not melt out that groove completely, any slag left in it is buried. Undercut itself is a shape imperfection that TWI shows both at the surface toe and between passes [5].",
+    "A steep, convex bead has the same effect at the junction with the next bead or with the sidewall. That is why good welders place beads so each new pass overlaps the previous one and wets cleanly into the sidewall, and why supervisors often ask for humps and toes to be ground before the next pass. Controlling bead shape is as important as chipping and brushing."
+   ]
+  },
+  {
+   "id": "example",
+   "h2": "Worked example: interpreting a slag indication",
+   "paragraphs": [
+    "Suppose a radiograph of a 3/4 in carbon steel butt weld made by SMAW shows a dark, irregular line about 3/8 in long, running parallel to the weld axis about a third of the way across the weld from one fusion line, with ragged edges and uneven density. The shape, orientation and irregular edges point to elongated slag rather than a crack, and its position away from the fusion face suggests inter-run slag rather than sidewall slag.",
+    "The interpreter measures the indication's length, checks the spacing to any neighbouring indications and compares the result with the acceptance criteria of the construction code named in the contract for that thickness. If the indication had been a straight, sharp-edged line right at the fusion boundary, the interpreter would consider lack of sidewall fusion and might ask for a supplementary exposure angle or an ultrasonic check before deciding. Whatever the result, the report records the indication type, location and length so the decision can be audited."
+   ]
+  },
+  {
+   "id": "acceptance",
+   "h2": "How codes judge slag",
+   "paragraphs": [
+    "Most construction codes treat slag more leniently than cracks, lack of fusion or incomplete penetration, because slag is volumetric rather than planar. Radiographic acceptance criteria in pressure equipment, piping and structural codes typically set maximum lengths for individual elongated indications, often linked to the weld thickness, plus limits on the total length of indications within a given length of weld and minimum spacing between them. Ultrasonic acceptance criteria may use amplitude and length limits instead.",
+    "Because the limits differ between codes and editions — and between radiographic and ultrasonic criteria in the same code — the interpreter must always apply the edition and acceptance standard named in the contract. ASME Section V sets out how the examination is performed [6], while the construction code (for example ASME Section VIII, B31.3 or AWS D1.1) sets what is acceptable. Reports should describe each relevant indication by type, location and length so the acceptance decision can be checked."
+   ]
+  },
+  {
+   "id": "repair",
+   "h2": "Repairing slag inclusions",
+   "paragraphs": [
+    "Rejectable slag is removed by grinding or air-arc gouging down to sound metal, confirming removal (often with magnetic particle or penetrant testing of the excavation), then rewelding to an approved repair procedure and re-examining with the original method. TWI notes that inclusions may require drilling or grinding to remove before the section is rewelded [2].",
+    "Because repairs add heat cycles, cost and schedule risk, it is far cheaper to prevent slag than to repair it. A cluster of slag rejects on one welder or one joint type is usually a signal to review technique, joint preparation or consumable handling rather than simply repairing and moving on."
+   ]
+  },
+  {
+   "id": "prevent",
+   "h2": "Prevention checklist for welders and supervisors",
+   "paragraphs": [
+    "Good practice for avoiding slag inclusions is straightforward, and most of it is about discipline between passes."
+   ],
+   "bullets": [
+    "Remove all slag from every pass, including at the toes and in corners, before welding the next [3].",
+    "Grind convex or humped beads and any undercut before laying the next pass [1][4].",
+    "Use joint preparations wide enough for access and slag removal.",
+    "Keep the arc ahead of the slag; adjust electrode angle and travel speed if slag floods forward.",
+    "Store and handle flux and electrodes correctly so the coating performs as designed [2].",
+    "Weld within the qualified procedure's current and travel speed range."
+   ]
+  },
+  {
+   "id": "vs",
+   "h2": "Slag versus other weld discontinuities",
+   "paragraphs": [
+    "Slag is often confused with neighbouring discontinuities, and the distinction matters for acceptance. Porosity is gas, not solid, and appears as rounded voids; tungsten inclusions from GTAW are denser than steel and appear light, not dark, on radiographs; lack of fusion is a planar unfused boundary that may contain slag but is assessed as a planar flaw. Where slag lies along a fusion face, interpreters should consider whether lack of sidewall fusion is also present and, if necessary, request a supplementary angle or technique. Our [lack of fusion guide](/glossary/lack-of-fusion) covers that distinction in detail."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is a slag inclusion in welding?",
+   "a": "Non-metallic solid material, usually flux, trapped in the weld metal or between weld and base metal [1][3]."
+  },
+  {
+   "q": "What causes slag inclusions?",
+   "a": "Mainly poor cleaning between passes, uneven or convex beads, undercut and slag flowing ahead of the arc [1][3][4]."
+  },
+  {
+   "q": "How does slag look on an X-ray?",
+   "a": "As dark, elongated lines, continuous or broken, along the weld, often with irregular edges [1][3]."
+  },
+  {
+   "q": "Which welding processes produce slag inclusions?",
+   "a": "Mostly flux-shielded processes — SMAW, FCAW and submerged arc — though they can occur in MIG welding [1]."
+  },
+  {
+   "q": "Is slag worse than porosity?",
+   "a": "Elongated slag is usually limited more tightly than scattered porosity, but both are less severe than planar flaws like lack of fusion."
+  },
+  {
+   "q": "Can UT find slag inclusions?",
+   "a": "Yes, as moderate, broad echoes that change gradually with angle, unlike the sharp echoes from planar flaws."
+  },
+  {
+   "q": "How are slag inclusions repaired?",
+   "a": "By grinding or gouging to sound metal, rewelding to an approved procedure and re-examining [2]."
+  },
+  {
+   "q": "Does MIG welding cause slag inclusions?",
+   "a": "It can: TWI notes slag inclusions can also occur in MIG welding, mainly from oxide islands not removed between passes [1]."
+  }
+ ],
+ "references": [
+  {
+   "title": "TWI Job Knowledge 43 — Defects/imperfections in welds: slag inclusions",
+   "url": "https://twi-global.com/technical-knowledge/job-knowledge/defects-imperfections-in-welds-slag-inclusions-043"
+  },
+  {
+   "title": "TWI — What is slag in welding?",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/what-is-slag-in-welding"
+  },
+  {
+   "title": "LWTech pipe welding open textbook — Slag inclusions",
+   "url": "https://openwa.pressbooks.pub/lwtechweldingpipe/?p=184"
+  },
+  {
+   "title": "Portland Community College — Weld quality standards (visual inspection criteria)",
+   "url": "https://spot.pcc.edu/welding/PDFs/Weld%20Quality%20Standards.pdf"
+  },
+  {
+   "title": "TWI Job Knowledge 67 — Geometric shape imperfections, part 1",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/a-general-review-of-geometric-shape-imperfections-types-and-causes-part-1-067"
+  },
+  {
+   "title": "ASME BPVC Section V — Nondestructive Examination",
+   "url": "https://www.asme.org/codes-standards/find-codes-standards/bpvc-v-bpvc-section-v-nondestructive-examination/2023/print-book"
+  }
+ ],
+ "related": [
+  {
+   "label": "Lack of fusion",
+   "href": "/glossary/lack-of-fusion"
+  },
+  {
+   "label": "Penetrameter (IQI)",
+   "href": "/glossary/penetrameter"
+  },
+  {
+   "label": "Weld profile",
+   "href": "/glossary/weld-profile"
+  },
+  {
+   "label": "UT vs RT",
+   "href": "/compare/ultrasonic-testing-vs-radiographic-testing"
+  },
+  {
+   "label": "RT exposure time calculator",
+   "href": "/tools/rt-exposure-time"
+  }
+ ]
+}

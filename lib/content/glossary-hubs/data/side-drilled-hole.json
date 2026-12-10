@@ -1,0 +1,232 @@
+{
+ "slug": "side-drilled-hole",
+ "term": "Side-drilled hole (SDH)",
+ "updated": "2026-12-10",
+ "category": "Ultrasonic testing",
+ "title": "Side-Drilled Hole (SDH) in UT: Why It Is Used, ASME Block Sizes, DAC and TCG Setup",
+ "metaTitle": "Side-Drilled Hole (SDH) in UT: ASME Block Sizes, DAC & TCG",
+ "description": "A side-drilled hole is the standard UT reference reflector. Why SDHs are used, ASME Section V block hole sizes, DAC and TCG setup, and SDH vs FBH vs notches.",
+ "shortDefinition": "A **side-drilled hole (SDH)** is a cylindrical hole drilled parallel to the scanning surface of a reference block, used as a known reflector to set ultrasonic sensitivity and build DAC or TCG curves [2][3]. ASME Section V Article 4's basic calibration block uses SDHs at 1/4T, 1/2T and 3/4T, with diameters from 3/32 in to 3/16 in depending on weld thickness [1][3]. Because a hole looks the same from any beam angle, the SDH is the standard reference for angle-beam weld examination.",
+ "keyFacts": [
+  {
+   "label": "ASME positions",
+   "value": "1/4T, 1/2T and 3/4T, at least 1.5 in deep [1][3]"
+  },
+  {
+   "label": "ASME diameters",
+   "value": "3/32 in (t ≤ 1 in), 1/8 in (1–2 in), 3/16 in (2–4 in) [1]"
+  },
+  {
+   "label": "Tolerances",
+   "value": "Diameter ±1/32 in; depth location ±1/8 in [1]"
+  },
+  {
+   "label": "Used for",
+   "value": "DAC, TCG, reference sensitivity and range checks"
+  }
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What a side-drilled hole is",
+   "paragraphs": [
+    "Ultrasonic testing measures echoes, but an echo's height means little without a reference. A side-drilled hole gives that reference: a smooth cylindrical hole of known diameter, drilled from the side of a block so its axis runs parallel to the scanning surface. When the beam strikes it, the hole returns an echo whose height depends on its size, its depth and the instrument settings, so it can be used to set gain and to correct for loss of sound with distance.",
+    "In ASME Section V Article 4, SDHs are the primary reflectors in the basic calibration block for weld examination. The block contains three side-drilled holes located at one quarter, one half and three quarters of the block thickness, drilled at least 1.5 in deep, plus surface notches on the scanning and opposite surfaces [1][3]. Calibration-block suppliers make these blocks to the figure in the code, often with a deliberately rough, media-blasted finish so they behave more like real components than a polished test block [3]."
+   ]
+  },
+  {
+   "id": "why",
+   "h2": "Why a side-drilled hole works so well",
+   "paragraphs": [
+    "The SDH's great advantage is that it is a cylinder. Seen end-on by an angle beam travelling across the block, it presents the same curved surface whatever the refracted angle, so a 45°, 60° or 70° probe — or every angle of a phased array sector scan — sees essentially the same target. That makes SDHs ideal for calibrating angle-beam weld examination and for building angle-corrected gain across a sectorial scan.",
+    "Because the holes sit at several depths, they also show how echo amplitude falls with sound path. Plotting the peak responses from the 1/4T, 1/2T and 3/4T holes, and from further holes reached on second and third legs, gives a distance amplitude correction (DAC) curve. Alternatively, the instrument can apply time-corrected gain (TCG) so that every hole appears at the same screen height. Procedures often set the reference level by bringing the response from a chosen hole to 80% of full screen height [6]. Our [DAC and TCG calculator](/tools/dac-tcg) helps check the arithmetic."
+   ]
+  },
+  {
+   "id": "sizes",
+   "h2": "ASME Section V basic block hole sizes",
+   "paragraphs": [
+    "ASME Section V sets the block thickness and hole diameter by the thickness of the weld being examined. For welds up to 1 in thick, the block is 3/4 in or t thick with 3/32 in holes; over 1 in through 2 in, 1-1/2 in or t with 1/8 in holes; over 2 in through 4 in, 3 in or t with 3/16 in holes; and over 4 in, t ± 1 in with larger holes [1]. For each additional 2 in of weld thickness over 4 in, or fraction thereof, the hole diameter increases by 1/16 in [2].",
+    "The code also sets tolerances: hole diameter ±1/32 in, and hole location through the thickness ±1/8 in [1]. For components 20 in or less in diameter, the code adds requirements for curved blocks [1], and for blocks less than 3/4 in thick, only the 1/2T side-drilled hole and the surface notches are required [1]."
+   ],
+   "table": {
+    "caption": "ASME Section V Article 4 basic calibration block (summary) [1]",
+    "head": [
+     "Weld thickness t",
+     "Block thickness",
+     "SDH diameter"
+    ],
+    "rows": [
+     [
+      "Up to 1 in (25 mm)",
+      "3/4 in (19 mm) or t",
+      "3/32 in (2.5 mm)"
+     ],
+     [
+      "Over 1 in through 2 in",
+      "1-1/2 in (38 mm) or t",
+      "1/8 in (3 mm)"
+     ],
+     [
+      "Over 2 in through 4 in",
+      "3 in (75 mm) or t",
+      "3/16 in (5 mm)"
+     ],
+     [
+      "Over 4 in (100 mm)",
+      "t ± 1 in (25 mm)",
+      "3/16 in + 1/16 in per 2 in over 4 in [2]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "procedure",
+   "h2": "Setting up with side-drilled holes",
+   "paragraphs": [
+    "A typical angle-beam calibration on an ASME basic block follows a sequence. First the range (time base) is set and the beam exit point and refracted angle are checked, usually on a general-purpose block. Then the probe is placed on the basic block and moved to maximise the echo from the 1/4T hole; gain is adjusted to bring that peak to the procedure's reference height; and the peaks from the 1/2T and 3/4T holes, and from the holes reached on later legs, are marked to build the DAC curve or entered into the instrument's TCG [6].",
+    "The block must be of a material similar to the component in acoustic properties, and transfer corrections may be needed if surface finish or curvature differ. ASME Section V Article 4 sets the requirements for calibration checks during and at the end of examination; if the response from the reference reflectors has changed beyond the permitted amount, examinations since the last good check must be repeated. Recording the block identity, hole used and reference gain on every report is essential for traceability."
+   ]
+  },
+  {
+   "id": "example",
+   "h2": "Worked example: calibrating for a 1-1/4 in weld",
+   "paragraphs": [
+    "Take a 1-1/4 in (32 mm) thick butt weld in carbon steel. Under the ASME Section V table, the weld falls in the over 1 in through 2 in band, so the basic calibration block is 1-1/2 in thick or the weld thickness, and the side-drilled holes are 1/8 in in diameter [1]. The holes sit at 1/4T, 1/2T and 3/4T of the block, drilled at least 1.5 in deep and parallel to the scanning surface [1][3].",
+    "With a 45° probe, the technician first verifies exit point and angle, sets the time base to cover at least the full second leg, then peaks the 1/4T hole and brings it to the reference screen height required by the procedure — 80% is common [6]. The 1/2T and 3/4T holes are peaked and marked on the first leg, then the 3/4T, 1/2T and 1/4T holes again on the second leg as the beam bounces off the far surface, giving six points that define the DAC curve across the whole weld volume. Scanning sensitivity is then set above the reference level as the procedure specifies, and indications are recorded relative to the curve.",
+    "The block identity, hole diameter, probe, couplant, reference gain and DAC points all go on the calibration record, so a reviewer can reproduce the set-up. If a calibration check during the shift shows the hole responses have drifted beyond the code's allowance, the examinations made since the last good check are repeated [5]."
+   ]
+  },
+  {
+   "id": "blocks",
+   "h2": "Making and checking SDH calibration blocks",
+   "paragraphs": [
+    "Because the whole examination is referenced to the block, its manufacture is controlled. The block material should be acoustically similar to the component — same product form and material specification, or one shown to be equivalent — and free of internal reflectors that could be confused with the holes. Holes are drilled and reamed to the code's diameter and depth, with the diameter within ±1/32 in and the depth location within ±1/8 in of nominal [1].",
+    "Suppliers provide dimensional certificates, and users should check blocks on receipt and periodically for damage, corrosion inside the holes and wear on the scanning surface. Blocks with rough, representative surfaces are useful for realistic calibration [3], but the surface condition then needs to be considered when comparing with the actual component; where the component surface is very different, a transfer correction measured on both surfaces compensates for the coupling difference.",
+    "Many organisations also keep a set of curved blocks for small-diameter pipe and vessels, since the code requires curvature to be addressed for components up to 20 in in diameter [1]."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common SDH calibration mistakes",
+   "paragraphs": [
+    "A handful of errors account for most calibration problems seen in audits. They are easy to avoid once known."
+   ],
+   "bullets": [
+    "Using a block with the wrong hole diameter for the weld thickness band [1].",
+    "Peaking the hole on a side lobe or a mode-converted signal instead of the true maximum.",
+    "Building the DAC on the first leg only when the scan uses the second leg.",
+    "Ignoring curvature on small-diameter components [1].",
+    "Changing probe, cable or couplant after calibration without re-checking.",
+    "Not recording the reference gain and block identity on the report [5]."
+   ]
+  },
+  {
+   "id": "vs",
+   "h2": "SDH versus flat-bottom holes and notches",
+   "paragraphs": [
+    "Side-drilled holes are not the only reference reflectors. Flat-bottom holes (FBH), drilled from the back of a block so the beam strikes a flat circular end, are the classic reference for straight-beam inspection of plate, forgings and bar, and are widely used in aerospace; their response depends strongly on the beam striking the flat end squarely. Notches, cut by EDM into the surface, represent surface-breaking cracks and are used for sensitivity on the near and far surfaces — the ASME basic block contains notches of 2% of thickness on both surfaces [3][4].",
+    "Each reflector answers a different question. SDHs give a robust, angle-independent volumetric reference; FBHs model a planar flaw facing the beam; notches model surface cracks. Procedures may combine them, for example SDHs for the DAC and notches to confirm sensitivity at the surfaces. European weld standards commonly use a 3 mm side-drilled hole as their reference for setting recording and acceptance levels."
+   ]
+  },
+  {
+   "id": "paut",
+   "h2": "Side-drilled holes in phased array and TOFD",
+   "paragraphs": [
+    "Phased array procedures lean heavily on SDHs. Because each focal law has its own angle and sound path, the instrument needs angle-corrected gain (ACG) and TCG across the whole sector, and an array of SDHs at several depths is the natural way to build both. Many PAUT calibration blocks therefore contain a column or staircase of SDHs, and encoded scans of the block are kept as part of the calibration record.",
+    "In TOFD, SDHs and notches in a reference block are used to confirm that the set-up detects diffraction signals at the depths of interest and to check the depth calibration. Because a hole has two diffracting edges — top and bottom — it also gives a useful visual check of the system's resolution."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "Limitations of SDH references",
+   "paragraphs": [
+    "An SDH is a convenient reference, not a model of a real flaw. A crack or lack of fusion of the same size can reflect much more or much less sound than a hole, depending on its orientation and roughness, so echo amplitude relative to an SDH is a recording and acceptance convention, not a direct measure of flaw size. That is why many modern codes add height-sizing techniques such as tip diffraction or TOFD for planar flaws.",
+    "SDH response also depends on hole diameter and length, the beam width and the material's attenuation. Blocks must be made and verified to the code's dimensions and tolerances [1], and damaged or corroded holes should be withdrawn from use.",
+    "In practice, the most useful habit is to treat the SDH as a measuring stick rather than a flaw model: it tells you how sensitive the system is and how amplitude changes with depth, while the decision about what an indication actually is comes from its echo dynamics, its position in the weld and, where needed, a sizing technique designed for planar flaws."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is a side-drilled hole in UT?",
+   "a": "A cylindrical hole drilled parallel to the scanning surface of a block, used as a reference reflector [2][3]."
+  },
+  {
+   "q": "Why are side-drilled holes used for angle-beam calibration?",
+   "a": "Because a cylinder presents the same reflecting surface at any beam angle."
+  },
+  {
+   "q": "What size side-drilled holes does ASME Section V use?",
+   "a": "3/32 in for welds up to 1 in, 1/8 in for 1–2 in, 3/16 in for 2–4 in, increasing above 4 in [1][2]."
+  },
+  {
+   "q": "Where are the holes located in the ASME basic block?",
+   "a": "At 1/4T, 1/2T and 3/4T, drilled at least 1.5 in deep [1][3]."
+  },
+  {
+   "q": "What is the difference between an SDH and an FBH?",
+   "a": "An SDH is a cylinder drilled from the side and is angle-independent; an FBH presents a flat end facing the beam."
+  },
+  {
+   "q": "How is a DAC curve made with side-drilled holes?",
+   "a": "By plotting peak echoes from holes at increasing sound paths after setting the reference hole to a set screen height [6]."
+  },
+  {
+   "q": "What tolerance applies to ASME side-drilled holes?",
+   "a": "Diameter ±1/32 in and location ±1/8 in [1]."
+  },
+  {
+   "q": "Can I use any block with side-drilled holes?",
+   "a": "No. The block must meet the governing code's material, thickness and hole size requirements for the weld being examined [1][5]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ASME Section V Article 4 — basic calibration block table (T-434.2.1 extract)",
+   "url": "https://www.scribd.com/document/619375479/Bloque-Patron-ASME-UT"
+  },
+  {
+   "title": "ASME Section V (2019) Article 4 extract — hole diameter increase over 4 in",
+   "url": "https://www.scribd.com/document/611216721/ASME-V-Art-4-UT"
+  },
+  {
+   "title": "PH Tool — ASME basic calibration block (T-434.2.1)",
+   "url": "https://store.phtool.com/all-products/asme-basic-cal-block-5-in-thick"
+  },
+  {
+   "title": "Sonatest — ASME V T-434.2.1 plate calibration block",
+   "url": "https://sonatest.com/products/calibration-blocks/asme-blocks/asme-plate"
+  },
+  {
+   "title": "ASME BPVC Section V — Nondestructive Examination",
+   "url": "https://www.asme.org/codes-standards/find-codes-standards/bpvc-v-bpvc-section-v-nondestructive-examination/2023/print-book"
+  },
+  {
+   "title": "Example UT procedure — DAC set-up on the basic calibration block",
+   "url": "https://www.scribd.com/document/704958239/k5"
+  }
+ ],
+ "related": [
+  {
+   "label": "DAC/TCG calculator",
+   "href": "/tools/dac-tcg"
+  },
+  {
+   "label": "UT calibration blocks guide",
+   "href": "/blog/ut-calibration-reference-blocks-guide"
+  },
+  {
+   "label": "Dead zone",
+   "href": "/glossary/dead-zone"
+  },
+  {
+   "label": "Couplant",
+   "href": "/glossary/couplant"
+  },
+  {
+   "label": "Skip distance calculator",
+   "href": "/tools/skip-distance"
+  }
+ ]
+}
