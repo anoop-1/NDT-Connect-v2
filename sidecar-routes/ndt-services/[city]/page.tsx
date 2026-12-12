@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button';
 import { CITY_HUBS, getCityHub } from '@/lib/content/city-hubs';
 import { RichText } from '@/components/buyers-guide/RichText';
 import ProviderToolsBlock from '@/components/seo/ProviderToolsBlock';
+import AtlantisHandoff from '@/components/seo/AtlantisHandoff';
 
 const BASE = 'https://ndt-connect.com';
 export const dynamicParams = false;
@@ -105,6 +106,8 @@ export default function CityHubPage({ params }: { params: { city: string } }) {
                 <Button asChild size="lg" variant="outline" className="border-white bg-transparent text-white hover:bg-white hover:text-brand"><Link href="/free-erp">Free NDT ERP for providers</Link></Button>
               </div>
             </section>
+
+            {c.country === 'United States' && <AtlantisHandoff kind="consulting" place={c.city} slug={c.slug} />}
 
             <ProviderToolsBlock place={c.city} />
 
