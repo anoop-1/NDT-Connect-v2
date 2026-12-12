@@ -5,6 +5,7 @@ import { ArrowRight, MapPin, CalendarDays, BookOpen, Building2, Factory, Graduat
 import { Button } from '@/components/ui/button';
 import { TRAINING_HUBS, getTrainingHub } from '@/lib/content/training-hubs';
 import { RichText } from '@/components/buyers-guide/RichText';
+import ProviderToolsBlock from '@/components/seo/ProviderToolsBlock';
 
 const BASE = 'https://ndt-connect.com';
 export const dynamicParams = false;
@@ -118,6 +119,8 @@ export default function TrainingHubPage({ params }: { params: { city: string } }
                 <Button asChild size="lg" variant="outline" className="border-white bg-transparent text-white hover:bg-white hover:text-brand"><Link href="/learn/ndt-inspector-salary-guide">NDT salary guide</Link></Button>
               </div>
             </section>
+
+            <ProviderToolsBlock place={c.city} />
 
             <section id="references" className="scroll-mt-24">
               <h2 className="mb-3 text-xl font-bold">References</h2>

@@ -5,6 +5,7 @@ import { ArrowRight, MapPin, CalendarDays, BookOpen, Building2, Factory } from '
 import { Button } from '@/components/ui/button';
 import { CITY_HUBS, getCityHub } from '@/lib/content/city-hubs';
 import { RichText } from '@/components/buyers-guide/RichText';
+import ProviderToolsBlock from '@/components/seo/ProviderToolsBlock';
 
 const BASE = 'https://ndt-connect.com';
 export const dynamicParams = false;
@@ -104,6 +105,8 @@ export default function CityHubPage({ params }: { params: { city: string } }) {
                 <Button asChild size="lg" variant="outline" className="border-white bg-transparent text-white hover:bg-white hover:text-brand"><Link href="/free-erp">Free NDT ERP for providers</Link></Button>
               </div>
             </section>
+
+            <ProviderToolsBlock place={c.city} />
 
             <section id="references" className="scroll-mt-24">
               <h2 className="mb-3 text-xl font-bold">References</h2>
