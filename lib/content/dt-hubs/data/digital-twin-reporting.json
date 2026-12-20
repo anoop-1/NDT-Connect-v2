@@ -1,0 +1,330 @@
+{
+ "slug": "digital-twin-reporting",
+ "kind": "hub",
+ "city": "Worldwide",
+ "region": "Global",
+ "country": "Worldwide",
+ "countrySlug": "worldwide",
+ "wave": 1,
+ "updated": "2026-12-20",
+ "title": "Free Digital Twin NDT Reporting: UT Thickness Data on a 3D Model",
+ "metaTitle": "Free Digital Twin NDT Reporting for Tanks, Pipes & Exchangers",
+ "description": "Upload UT thickness readings and see wall loss colour-coded on a 3D tank, pipeline or heat exchanger. Free to try for NDT providers and asset owners.",
+ "quickAnswer": "Digital Twin Reporting by Atlantis NDT turns a grid of ultrasonic thickness readings into a colour-coded 3D model of the asset. You upload a CSV (an Excel sheet saved as CSV), enter the nominal thickness, and every reading is painted by wall loss on a tank, heat exchanger, pipeline, boiler, condenser or your own GLB model. Twins are saved to your account and export as PDF, CSV, JSON or a GLB 3D file. It is free to try for NDT service providers and oil and gas asset owners.",
+ "keyFacts": [
+  {
+   "label": "Who it is for",
+   "value": "NDT inspection companies, UT technicians, Level IIIs and asset owners who receive thickness surveys"
+  },
+  {
+   "label": "Input",
+   "value": "CSV of UT readings: Location column (h1, h2 ...) and one column per position (S1, S2 ...)"
+  },
+  {
+   "label": "Asset types",
+   "value": "Storage tank, heat exchanger, pipeline, boiler, condenser, or a custom GLB model"
+  },
+  {
+   "label": "Output",
+   "value": "Colour-coded 3D twin, PDF report, CSV or JSON data, GLB 3D model download"
+  },
+  {
+   "label": "Where it runs",
+   "value": "In the browser at dt.atlantisndt.com; sign in with a free Atlantis account"
+  },
+  {
+   "label": "Price",
+   "value": "Free to try for service providers and oil and gas clients"
+  }
+ ],
+ "industries": [
+  "Storage tanks",
+  "Heat exchangers",
+  "Pipelines",
+  "Boilers",
+  "Condensers",
+  "Custom assets"
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why put thickness data on a 3D model",
+   "paragraphs": [
+    "A thickness survey usually reaches the client as a table: hundreds of numbers in rows and columns, with a few cells highlighted. The engineer reading it has to rebuild the asset in their head to see where the thin areas sit, whether they cluster near a weld, a nozzle or the bottom course, and whether they line up with the last survey. A digital twin does that work once. Each reading is placed where it was taken on a 3D model, and the colour shows how much wall has been lost.",
+    "That matters because the decisions that follow a survey are spatial. Under API 653, an inspector has to evaluate the shell for metal loss, work out corrosion rates and remaining life, and set the next inspection interval; the API exam body of knowledge lists exactly those calculations for tank inspectors [1]. Remaining life is the difference between the actual and minimum thickness divided by the corrosion rate, and the corrosion rate is the change in thickness between two surveys divided by the time between them [1]. Both depend on comparing the same locations over time, which is easier when the locations are fixed points on a model rather than cell references in a spreadsheet.",
+    "Plant owners in the United States also have a documentation duty. OSHA's process safety management standard requires inspection and testing of process equipment, including pressure vessels and storage tanks, and requires the employer to document each inspection with the date, the inspector, the equipment, a description of the test and its results [4]. A saved twin with the readings attached is a clear way to keep that record and hand it to the next inspector."
+   ]
+  },
+  {
+   "id": "how",
+   "h2": "How the reporting tool works",
+   "paragraphs": [
+    "The tool runs in the browser at dt.atlantisndt.com and keeps your twins in your Atlantis account. The workflow has four steps: choose the asset type, upload readings, review the colour map, and export.",
+    "**1. Choose the asset.** Built-in models cover storage tanks, heat exchangers, pipelines, boilers and condensers. If your asset does not fit any of these, upload a GLB model of it and use that as the twin.",
+    "**2. Upload readings.** Prepare the survey as a CSV. For a tank shell, the first column is the elevation (h1, h2, h3 and so on, from the bottom course upward) and the remaining columns are the circumferential positions (S1, S2 and so on). Each cell holds the measured thickness. Most technicians already record shell grids this way in Excel; saving the sheet as CSV is enough. Heat exchanger tube data uses one row per reading with the tube ID, axial position, clock position, nominal and measured thickness.",
+    "**3. Review the colour map.** Enter the nominal thickness and the tool works out wall loss for each reading as a percentage of nominal. Readings are coloured in four bands: minor, moderate, severe and critical. The band limits can be changed to match the client's acceptance rules, so a refinery that flags anything over 20% loss sees exactly that on the model.",
+    "**4. Export.** Download a PDF report for the client, the data as CSV or JSON for your own records, or the 3D model as a GLB file that opens in most 3D viewers. Saved twins stay in your account for the next survey."
+   ],
+   "table": {
+    "caption": "What goes in and what comes out",
+    "head": [
+     "Step",
+     "You provide",
+     "The tool returns"
+    ],
+    "rows": [
+     [
+      "Asset",
+      "Asset type, or a GLB model",
+      "3D model ready for readings"
+     ],
+     [
+      "Readings",
+      "CSV of UT thickness readings",
+      "Readings placed on the model"
+     ],
+     [
+      "Nominal",
+      "Nominal wall thickness",
+      "Wall loss % for every point"
+     ],
+     [
+      "Bands",
+      "Minor / moderate / severe / critical limits",
+      "Colour-coded twin"
+     ],
+     [
+      "Export",
+      "Choice of format",
+      "PDF, CSV, JSON or GLB file"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "data",
+   "h2": "Getting good data into the twin",
+   "paragraphs": [
+    "A twin is only as good as the readings behind it. The 3D view makes errors easy to spot, but it cannot fix them. The quality steps below are standard practice for contact UT thickness work and apply whether the data ends up in a spreadsheet or a model.",
+    "Manual pulse-echo contact thickness measurement is covered by ASTM E797, which sets out how to calibrate the instrument on reference blocks of known thickness and of the same material, how surface condition and temperature affect accuracy, and what the report should record [3]. Calibrating on the wrong material or ignoring a hot surface shifts every reading, and the twin will faithfully show the error.",
+    "For corrosion work, dual-element transducers are the usual choice because they handle rough, pitted back walls better than single-element probes and can resolve thin remaining walls [7]. Where the survey must find localised pitting rather than general thinning, spot readings can miss the worst point between grid nodes; encoded corrosion mapping with conventional or phased array automated UT scans the whole area instead [8]. Grid readings and mapping data can both be summarised into the CSV the tool reads, but the twin should say which was used."
+   ],
+   "bullets": [
+    "Record the probe, instrument and calibration block with every survey so the next survey can repeat the setup.",
+    "Keep the same grid labels from survey to survey. If h3-S5 was a thin spot last time, h3-S5 must be the same spot this time.",
+    "Note coatings. Through-coating echo-to-echo readings and readings on bare steel are not interchangeable.",
+    "Flag readings taken at temperature and the correction applied.",
+    "Keep the raw instrument file. The CSV is a summary, not the primary record."
+   ]
+  },
+  {
+   "id": "format",
+   "h2": "The CSV format, line by line",
+   "paragraphs": [
+    "The sample file is the quickest way to start: open it in Excel, replace the numbers with your own readings, and save it as CSV again. The layout below is what the tank shell model expects.",
+    "Row one holds the headers. The first header is Location; the others are S1, S2 and so on, one for each circumferential position around the shell. Every following row starts with an elevation label such as h1 for the lowest band of readings, then gives the measured thickness at each position in the same unit as the nominal thickness you will enter. Leave a cell empty if a reading could not be taken; do not type a zero, because a zero reads as 100% wall loss and will show as critical on the model."
+   ],
+   "table": {
+    "caption": "First rows of the sample shell grid (millimetres)",
+    "head": [
+     "Location",
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5"
+    ],
+    "rows": [
+     [
+      "h1",
+      "12.4",
+      "12.1",
+      "11.2",
+      "10.6",
+      "11.8"
+     ],
+     [
+      "h2",
+      "12.5",
+      "12.3",
+      "11.9",
+      "11.4",
+      "12.0"
+     ],
+     [
+      "h3",
+      "12.6",
+      "12.5",
+      "12.4",
+      "12.2",
+      "12.3"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "standards",
+   "h2": "Where the twin fits in API 653 and pipeline breakout tank work",
+   "paragraphs": [
+    "For aboveground storage tanks, the public 2003 edition of API 653 (the edition incorporated by reference in federal rules) sets the in-service ultrasonic thickness interval: when the corrosion rate is not known the maximum interval is five years, and when it is known the interval is the smaller of RCA/2N years or 15 years, where RCA is the remaining corrosion allowance and N the shell corrosion rate [2]. Check the edition your client's inspection programme follows, as later editions revise details. Whatever the edition, the inputs are the same: actual thickness, minimum thickness and a corrosion rate, all tied to locations on the shell.",
+    "Breakout tanks on hazardous liquid pipelines in the US fall under PHMSA. Federal rules at 49 CFR 195.432 require operators to inspect in-service breakout tanks according to API 653 for steel tanks within its scope [5]. In June 2026 PHMSA proposed a breakout tank inspection rule; it is a proposal, so check its status before relying on any change it describes [6].",
+    "The twin does not replace the inspector or the code. It does not decide whether a tank is fit for service. It shows the inspector, the engineer and the owner the same picture of where the metal is thin, and it keeps that picture with the asset from one survey to the next."
+   ]
+  },
+  {
+   "id": "who",
+   "h2": "Who uses it and how",
+   "paragraphs": [
+    "Most users fall into three groups. Each uses the same twin differently."
+   ],
+   "table": {
+    "caption": "Typical users",
+    "head": [
+     "User",
+     "What they do with it",
+     "Benefit"
+    ],
+    "rows": [
+     [
+      "NDT service companies",
+      "Upload the survey and send the client a PDF and 3D model with the report",
+      "A report that stands out from a spreadsheet and is quicker to review"
+     ],
+     [
+      "UT technicians and Level IIs",
+      "Check a grid for typos and odd readings before it leaves site",
+      "Outliers show up as a single bright cell on the model"
+     ],
+     [
+      "Level IIIs and inspectors",
+      "Compare the twin with the last survey and the minimum thickness",
+      "Faster corrosion-rate review by location"
+     ],
+     [
+      "Asset owners and integrity engineers",
+      "Keep one twin per tank or exchanger and load each new survey",
+      "A history of the asset in one place"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "assets",
+   "h2": "Assets you can model",
+   "paragraphs": [
+    "Each built-in model is set up for the way that asset is usually surveyed."
+   ],
+   "bullets": [
+    "**Storage tanks:** shell grids by course and position, and floor readings by location and angle.",
+    "**Heat exchangers:** tube readings by tube ID, axial position and clock position.",
+    "**Pipelines and piping:** readings along the line and around the circumference.",
+    "**Boilers and condensers:** tube and shell readings on their own models.",
+    "**Custom assets:** upload a GLB model when none of the above fit, such as a vessel with unusual nozzles or a structural member."
+   ]
+  },
+  {
+   "id": "free",
+   "h2": "Free for NDT providers and oil and gas clients",
+   "paragraphs": [
+    "Digital Twin Reporting is offered free to try for NDT service providers and for oil and gas asset owners. Sign up for a free Atlantis account and you go straight into the tool. There is nothing to install.",
+    "NDT-Connect lists the tool alongside its other free tools for inspection companies: the certificate manager for technician certifications, calibration reminders for instruments, the equipment tracker and the free NDT ERP for quotes, jobs and invoices. A provider who uses them can also list the company free on NDT-Connect so buyers searching for inspection in their city can find it.",
+    "Download the sample CSV on this page to see the exact format. It holds a six-elevation, eight-position tank shell grid with a few thin readings, so you can see how the colour bands work before you load your own data."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "Limits worth knowing",
+   "paragraphs": [
+    "The tool reads CSV files. An Excel workbook has to be saved as CSV first, one sheet per upload. Readings are placed on the model by their labels, so a grid with missing labels or merged cells will not load correctly; clean the sheet first.",
+    "Wall loss is worked out from the nominal thickness you enter. If the asset was built with a corrosion allowance or has been repaired with thicker plate, set the nominal for that section, or the colours will mislead. The model is a visual aid; minimum required thickness, corrosion rates, remaining life and inspection intervals are calculated and signed by the qualified inspector under the governing code [1][2]."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free?",
+   "a": "Yes. It is free to try for NDT service providers and oil and gas asset owners. Create a free Atlantis account and sign in at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I upload an Excel file?",
+   "a": "Save the Excel sheet as CSV and upload that. The first column holds the location (h1, h2 ...) and the other columns hold the readings (S1, S2 ...). The sample CSV on this page shows the format."
+  },
+  {
+   "q": "Which assets are supported?",
+   "a": "Storage tanks, heat exchangers, pipelines, boilers and condensers have built-in models. You can upload a GLB model for any other asset."
+  },
+  {
+   "q": "Can I download the 3D model?",
+   "a": "Yes. The twin can be downloaded as a GLB file, along with a PDF report and the data as CSV or JSON."
+  },
+  {
+   "q": "Are my twins saved?",
+   "a": "Yes. Twins are saved to your account, so you can load the next survey of the same asset and compare."
+  },
+  {
+   "q": "Does the tool calculate remaining life or the next inspection date?",
+   "a": "No. It shows wall loss against nominal thickness, colour-coded on the model. Remaining life and inspection intervals are set by the inspector under API 653 or the governing code [1][2]."
+  },
+  {
+   "q": "Who makes the tool?",
+   "a": "Atlantis NDT, an NDT inspection, training and consulting company. NDT-Connect lists it as a free tool for inspection companies."
+  }
+ ],
+ "references": [
+  {
+   "title": "API — API 653 Body of Knowledge, March/July/November 2025 exams (metal loss, corrosion rate, remaining life, interval calculations)",
+   "url": "https://api.org/-/media/Files/Certification/ICP/ICP-Certification-Programs/653/BOK_March 2025_653_final_20241111.pdf"
+  },
+  {
+   "title": "API Standard 653 (2003 edition, public copy incorporated by reference in 40 CFR) — tank shell evaluation and in-service UT intervals",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.653.2003.pdf"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "OSHA — Process Safety Management, 29 CFR 1910.119 (mechanical integrity, inspection documentation)",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "GovInfo — 49 CFR 195.432, inspection of in-service breakout tanks",
+   "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title49-vol3/pdf/CFR-2024-title49-vol3-sec195-432.pdf"
+  },
+  {
+   "title": "Federal Register — PHMSA Breakout Tank Inspection Rule (proposed, June 2, 2026)",
+   "url": "https://www.federalregister.gov/documents/2026/06/02/2026-10969/pipeline-safety-breakout-tank-inspection-rule"
+  },
+  {
+   "title": "Evident — Corrosion detection using dual element transducers",
+   "url": "https://ims.evidentscientific.com/en/applications/corrosion-gaging-dual-element-transducers"
+  },
+  {
+   "title": "Inspectioneering Journal — Comparing conventional AUT and phased array AUT corrosion mapping",
+   "url": "https://inspectioneering.com/journal/2022-10-27/10326/comparing-conventional-aut-and-phased-array-aut-corrosion-mapping"
+  }
+ ],
+ "nearby": [],
+ "related": [
+  {
+   "label": "Free NDT ERP for inspection companies",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

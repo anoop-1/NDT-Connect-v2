@@ -1,0 +1,335 @@
+{
+ "slug": "lake-charles-la",
+ "kind": "city",
+ "city": "Lake Charles",
+ "region": "Louisiana",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 1,
+ "updated": "2026-12-20",
+ "title": "Digital Twin NDT Reporting for Lake Charles and Calcasieu LNG Plants",
+ "metaTitle": "Digital Twin NDT Reports in Lake Charles, LA (LNG & Plants)",
+ "description": "Free digital twin reporting for Lake Charles and Cameron Parish piping, exchanger and tank surveys. Upload UT thickness data, get a colour-coded 3D model.",
+ "quickAnswer": "Southwest Louisiana around Lake Charles is the centre of US LNG exports: Sabine Pass, Cameron LNG and Calcasieu Pass operate nearby, and more terminals are approved [1][3]. Those plants, and the refineries and chemical units along the Calcasieu, run large inventories of ambient-temperature piping, heat exchangers and tanks that need periodic thickness surveys. Digital Twin Reporting by Atlantis NDT turns each survey into a colour-coded 3D model saved to your account. It is free to try for Lake Charles NDT providers and plant owners.",
+ "keyFacts": [
+  {
+   "label": "LNG share",
+   "value": "Louisiana exports over 60% of US LNG [2]"
+  },
+  {
+   "label": "Operating terminals nearby",
+   "value": "Sabine Pass 4.55 Bcf/d and Calcasieu Pass 1.76 Bcf/d [1]; Cameron LNG 2.1 Bcf/d [3]"
+  },
+  {
+   "label": "Approved, not built",
+   "value": "Lake Charles LNG 2.27 Bcf/d, Magnolia LNG 1.22 Bcf/d, Cameron LNG Train 4 0.93 Bcf/d [1]"
+  },
+  {
+   "label": "Regulation",
+   "value": "49 CFR Part 193 for LNG facilities [6]; OSHA PSM for covered process plants [8]"
+  },
+  {
+   "label": "Local training",
+   "value": "PHMSA LNG Center of Excellence at McNeese State University [5]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "LNG plant piping",
+  "Heat exchangers",
+  "Process tanks",
+  "Pipelines",
+  "Boilers"
+ ],
+ "sections": [
+  {
+   "id": "region",
+   "h2": "Why Lake Charles matters for inspection work",
+   "paragraphs": [
+    "Louisiana exports more than 60% of the country's LNG, more than every other state combined, according to the state economic development agency [2]. Most of that capacity sits within an hour of Lake Charles. Sabine Pass, the first LNG export terminal in the lower 48, runs six liquefaction trains [2]; FERC lists it at 4.55 billion cubic feet per day [1]. Cameron LNG sits at Hackberry on the west side of the Calcasieu Ship Channel [3][4], and Venture Global's Calcasieu Pass in Cameron Parish shipped its first cargoes in March 2022 [2].",
+    "More is coming. FERC lists Energy Transfer's Lake Charles LNG at 2.27 Bcf/d, Glenfarne's Magnolia LNG at 1.22 Bcf/d and Cameron LNG Train 4 at 0.93 Bcf/d as approved but not yet under construction, and Cheniere's Sabine Pass Stage 5 as a pending application [1]. Each terminal adds pipe, exchangers, compressors, tanks and pipelines that need inspection through their life.",
+    "Lake Charles is also where PHMSA set up its LNG Center of Excellence, through a 20-year lease with McNeese State University [5]. The region's inspection workforce is growing with the plants."
+   ],
+   "table": {
+    "caption": "LNG export terminals around Lake Charles (FERC and DOE figures)",
+    "head": [
+     "Terminal",
+     "Location",
+     "Status",
+     "Capacity"
+    ],
+    "rows": [
+     [
+      "Sabine Pass LNG (Cheniere)",
+      "Cameron Parish",
+      "Operating, trains 1-6",
+      "4.55 Bcf/d [1]"
+     ],
+     [
+      "Cameron LNG (Sempra)",
+      "Hackberry, Cameron/Calcasieu Parishes",
+      "Operating",
+      "2.1 Bcf/d [3]"
+     ],
+     [
+      "Calcasieu Pass (Venture Global)",
+      "Cameron Parish",
+      "Operating",
+      "1.76 Bcf/d [1]"
+     ],
+     [
+      "Lake Charles LNG (Energy Transfer)",
+      "Lake Charles",
+      "Approved, not under construction",
+      "2.27 Bcf/d [1]"
+     ],
+     [
+      "Magnolia LNG (Glenfarne)",
+      "Lake Charles",
+      "Approved, not under construction",
+      "1.22 Bcf/d [1]"
+     ],
+     [
+      "Cameron LNG Train 4",
+      "Hackberry",
+      "Approved, not under construction",
+      "0.93 Bcf/d [1]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "assets",
+   "h2": "Which assets a twin suits in an LNG plant",
+   "paragraphs": [
+    "An LNG terminal is not only cryogenic tanks. The liquefaction trains depend on pretreatment units that remove acid gas and water, on large heat exchangers and air coolers, on refrigerant and fuel gas piping, on utility boilers, and on the pipelines that bring feed gas to the site. FERC's review of Calcasieu Pass, for example, covered the terminal together with the TransCameron pipeline that supplies it [7]. Much of that equipment runs at ambient or moderate temperatures and corrodes in the same ways as refinery equipment, so it gets periodic ultrasonic thickness surveys.",
+    "Those are the assets the twin suits best. The tool has built-in models for pipelines, heat exchangers, boilers, condensers and storage tanks, and accepts a GLB model for anything else. The full-containment cryogenic LNG storage tanks themselves are a different case: their inner containers are not routinely surveyed by external UT in service, and their integrity is managed under the facility's own programme. Do not expect a thickness twin to stand in for that."
+   ],
+   "bullets": [
+    "**Feed gas and fuel gas piping:** circumferential readings at fixed points, loaded as a pipeline twin.",
+    "**Amine and dehydration units:** vessel and piping readings where wet acid gas can drive corrosion.",
+    "**Heat exchangers:** tube data by tube ID, axial position and clock position.",
+    "**Utility boilers and condensers:** tube and shell readings on their own models.",
+    "**Ambient tanks:** water, condensate, diesel and chemical tanks, shell grids by course."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "What the rules ask for",
+   "paragraphs": [
+    "LNG facilities are regulated under 49 CFR Part 193, the federal safety standards for liquefied natural gas facilities, which cover design, construction, operation and maintenance [6]. Process plants in the region handling highly hazardous chemicals above threshold quantities fall under OSHA's process safety management standard, which requires inspection and testing of process equipment and a written record of each inspection, including date, inspector, equipment, method and results [8].",
+    "Neither rule prescribes a report format, and neither is replaced by a twin. What a twin offers is a way to keep each survey's results with a model of the equipment, so the next inspector and the integrity engineer see where readings were taken and how they compare to the last time."
+   ]
+  },
+  {
+   "id": "storms",
+   "h2": "Hurricanes and the case for a saved baseline",
+   "paragraphs": [
+    "Southwest Louisiana knows what a hurricane season can do to a plant. In 2020 Hurricane Laura disrupted Sabine Pass and Cameron LNG, the Calcasieu Ship Channel was partly blocked and had to be dredged before large ships could pass, and a second storm, Delta, followed weeks later [4].",
+    "After a storm, owners need to know quickly whether equipment condition has changed. A saved twin with the last pre-storm survey gives a baseline: post-storm readings at the same points can be loaded and compared on the same model. That is faster than finding the right spreadsheet and matching cell references under time pressure, and it keeps the comparison on record for the insurer and the regulator."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From readings to twin on a Lake Charles job",
+   "paragraphs": [
+    "The field routine does not change. Technicians take thickness readings to the client's procedure, calibrated on a reference block of the same material as ASTM E797 sets out for contact pulse-echo work [9]. Where the scope calls for area coverage rather than spot readings, encoded corrosion mapping with conventional or phased array AUT gives far more data points [10]; summarise the map into the grid the twin reads and note that mapping was used."
+   ],
+   "bullets": [
+    "Record readings in Excel with a Location column and one column per reading position.",
+    "Save the sheet as CSV and upload it to the right asset model.",
+    "Enter the nominal thickness and set the wall loss bands to the client's limits.",
+    "Check the colour map for typos and missing points before leaving site.",
+    "Export the PDF and GLB model and attach them to the inspection report.",
+    "Save the twin under the client's equipment tag for the next survey."
+   ]
+  },
+  {
+   "id": "grids",
+   "h2": "Setting up reading points on piping and exchangers",
+   "paragraphs": [
+    "Tank shells have an obvious grid: courses up the side and positions around it. Piping and exchangers need a little more thought, because the twin can only compare surveys if the reading points stay the same. Most plants already define fixed thickness monitoring locations on each piping circuit, often at elbows, tees, reducers and injection points, where wall loss tends to concentrate. Use those locations as the rows of the CSV and the clock positions around the pipe (12, 3, 6 and 9 o'clock, or more) as the columns.",
+    "For exchangers, the tube sheet layout gives the grid. Tube data loads one reading per row with the tube ID, axial position along the tube, clock position, nominal and measured thickness. If the inspection method reports wall loss rather than thickness, convert it back to a remaining thickness before upload so the colour bands work from nominal.",
+    "Write the grid down once, in the plant's own equipment numbering, and reuse it every survey. A new contractor arriving in two years should be able to open the twin and see exactly where to put the probe."
+   ],
+   "table": {
+    "caption": "Suggested CSV layouts by asset",
+    "head": [
+     "Asset",
+     "Rows",
+     "Columns"
+    ],
+    "rows": [
+     [
+      "Piping circuit",
+      "Fixed monitoring locations (L1, L2 ...)",
+      "Clock positions around the pipe"
+     ],
+     [
+      "Heat exchanger tubes",
+      "One row per reading",
+      "Tube ID, axial position, clock position, nominal, measured"
+     ],
+     [
+      "Ambient storage tank",
+      "Elevations up the shell (h1, h2 ...)",
+      "Positions around the shell (S1, S2 ...)"
+     ],
+     [
+      "Boiler or condenser",
+      "Tube or zone",
+      "Reading positions"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bands",
+   "h2": "Choosing wall loss bands for Gulf Coast service",
+   "paragraphs": [
+    "The colour bands are set per twin, and the default split into minor, moderate, severe and critical is only a starting point. Match them to how the client acts on the results. A common approach is to tie the critical band to the point where the remaining wall approaches the minimum required thickness for that component, the severe band to the level that triggers a repair plan, and the minor band to normal variation between surveys.",
+    "Because the bands are percentages of nominal, components with a large corrosion allowance can lose a good deal of wall before they become a concern, while thin-wall tubing has little margin. Set the bands per asset rather than reusing one set across a whole plant, and record the band limits in the report so a reader knows what each colour means.",
+    "On the humid, salt-laden Louisiana coast, insulated lines and the underside of piping at supports deserve attention in any thickness programme. Where insulation is removed for readings, note which points were bare and which were read through jacketing, and keep that the same from one survey to the next."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Lake Charles NDT companies",
+   "paragraphs": [
+    "With large construction and turnaround programmes running at several terminals at once, inspection companies in Lake Charles, Sulphur, Westlake and Cameron Parish compete hard for the same clients. A clear, visual report is a way to stand out. Clients see a 3D model with problem areas in red rather than a page of numbers, and the provider keeps every survey in one account.",
+    "The tool is free to try with a free Atlantis account. NDT-Connect also lists other free tools for providers: certificate tracking for technicians, calibration reminders, an equipment register and a free NDT ERP for quotes, jobs and invoices. List your company free on NDT-Connect so plant owners searching for inspection around Lake Charles can find you."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For plant owners and integrity teams",
+   "paragraphs": [
+    "Owners who bring several contractors onto one site can ask each to deliver readings in the same CSV layout, or to load them onto shared twins. That gives one history per piece of equipment, whatever contractor did the work, and makes the next turnaround scope easier to plan because the worst areas are visible on the model.",
+    "The twin shows wall loss against nominal thickness. Acceptance, remaining life and interval decisions stay with the qualified inspector and engineer under the plant's programme and the governing code."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the digital twin tool free for Lake Charles contractors?",
+   "a": "Yes. Digital Twin Reporting by Atlantis NDT is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account."
+  },
+  {
+   "q": "Can I use it on LNG storage tanks?",
+   "a": "It suits ambient-temperature equipment that gets thickness surveys: piping, exchangers, boilers, condensers and ambient tanks. Full-containment cryogenic LNG tanks are managed under the facility's own integrity programme and are not routinely surveyed by external UT in service."
+  },
+  {
+   "q": "Which LNG terminals operate near Lake Charles?",
+   "a": "Sabine Pass, Cameron LNG and Calcasieu Pass operate in Cameron and Calcasieu Parishes; Lake Charles LNG, Magnolia LNG and Cameron Train 4 are approved but not yet under construction [1][3]."
+  },
+  {
+   "q": "Which rules cover LNG plants?",
+   "a": "LNG facilities follow 49 CFR Part 193 [6]. Process plants with highly hazardous chemicals above threshold quantities follow OSHA process safety management [8]."
+  },
+  {
+   "q": "Can I upload corrosion mapping data?",
+   "a": "Summarise the map into the CSV grid the tool reads (location rows and reading columns) and note in the report that mapping was used [10]."
+  },
+  {
+   "q": "Do I need special software to view the 3D model?",
+   "a": "No. The twin opens in the browser. The downloaded GLB file opens in most free 3D viewers, so a client can rotate it without an account."
+  },
+  {
+   "q": "How do I compare a post-hurricane survey with the last one?",
+   "a": "Open the saved twin, upload the new readings taken at the same points, and compare the colour maps. Keep the reading locations identical so the comparison is valid [4]."
+  },
+  {
+   "q": "Can several contractors use the same layout?",
+   "a": "Yes. Ask each contractor to deliver readings in the same CSV layout, keyed to the plant equipment numbers, so every survey lands on the same twin regardless of who took it."
+  },
+  {
+   "q": "Where can I find NDT companies near Lake Charles?",
+   "a": "See the Lake Charles NDT services page on NDT-Connect, or post your scope through Request an inspection."
+  }
+ ],
+ "references": [
+  {
+   "title": "FERC — North American LNG export terminals, existing and approved (map, November 17, 2026)",
+   "url": "https://www.ferc.gov/sites/default/files/2026-11/LNG%20Maps%20for%20the%20Web%20%282026-11-17%29%20-%20Exports.pdf"
+  },
+  {
+   "title": "Louisiana Economic Development — Liquefied natural gas",
+   "url": "https://www.opportunitylouisiana.gov/energy-diversity/liquefied-natural-gas/"
+  },
+  {
+   "title": "US DOE — LNG long-term contract information and registrations (Cameron LNG, Lake Charles projects)",
+   "url": "https://www.energy.gov/fe/downloads/long-term-contract-information-and-registrations"
+  },
+  {
+   "title": "US EIA — LNG exports resume from Sabine Pass and Cameron terminals as another hurricane approaches (Oct 2020)",
+   "url": "https://www.eia.gov/TodayinEnergy/detail.php?id=45397"
+  },
+  {
+   "title": "Industrial Info — PHMSA opens LNG Center of Excellence at McNeese State University",
+   "url": "https://www.industrialinfo.com/news/article/phmsa-opens-lng-center-of-excellence--344354"
+  },
+  {
+   "title": "eCFR — 49 CFR Part 193, Liquefied natural gas facilities: federal safety standards",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-193"
+  },
+  {
+   "title": "FERC — Final environmental impact statement, Venture Global Calcasieu Pass and TransCameron Pipeline",
+   "url": "https://www.ferc.gov/sites/default/files/2020-05/volume-I_7.pdf"
+  },
+  {
+   "title": "OSHA — Process Safety Management, 29 CFR 1910.119 (mechanical integrity, inspection documentation)",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "Inspectioneering Journal — Comparing conventional AUT and phased array AUT corrosion mapping",
+   "url": "https://inspectioneering.com/journal/2022-10-27/10326/comparing-conventional-aut-and-phased-array-aut-corrosion-mapping"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  },
+  {
+   "name": "Beaumont",
+   "href": "/ndt-services/beaumont-tx"
+  },
+  {
+   "name": "Baton Rouge",
+   "href": "/ndt-services/baton-rouge-la"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Lake Charles",
+   "href": "/ndt-services/lake-charles-la"
+  },
+  {
+   "label": "Free NDT ERP for inspection companies",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

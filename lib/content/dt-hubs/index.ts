@@ -1,0 +1,10 @@
+import type { DtHub } from './types';
+import { ALL_DT_HUBS } from './all';
+export const DT_ALL: DtHub[] = ALL_DT_HUBS;
+export const DT_HUB = DT_ALL.find(d => d.kind === 'hub');
+export const DT_PAGES = DT_ALL.filter(d => d.kind !== 'hub');
+export const getDtPage = (slug: string) => DT_PAGES.find(d => d.slug === slug);
+export const DT_APP_URL = 'https://dt.atlantisndt.com';
+export const DT_SIGNUP_URL = 'https://portal.atlantisndt.com/web/signup';
+export const DT_SAMPLE_CSV = '/digital-twin-reporting/sample-tank-shell-thickness.csv';
+export type { DtHub } from './types';

@@ -1,0 +1,306 @@
+{
+ "slug": "houston-tx",
+ "kind": "city",
+ "city": "Houston",
+ "region": "Texas",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 1,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Tank Inspection Reporting in Houston, TX",
+ "metaTitle": "Digital Twin Tank Inspection Reports in Houston, TX",
+ "description": "Free digital twin reporting for Houston Ship Channel tank, piping and exchanger surveys. Upload UT thickness data and get a colour-coded 3D model.",
+ "quickAnswer": "The Houston Ship Channel is lined with more than 200 public and private terminals [1], and several single terminals hold 14 to 27 million barrels in a hundred or more tanks [2][3]. Inspection companies working those terminals produce thousands of shell and floor thickness readings a year. Digital Twin Reporting by Atlantis NDT places each reading on a 3D tank, colours it by wall loss and saves the twin for the next survey. It is free to try for Houston NDT providers and tank owners.",
+ "keyFacts": [
+  {
+   "label": "Ship channel",
+   "value": "About 52 miles from the turning basin to the Gulf; the largest US petrochemical complex [2]"
+  },
+  {
+   "label": "Terminals",
+   "value": "More than 200 public and private terminals on the channel [1]"
+  },
+  {
+   "label": "Largest tank farms",
+   "value": "Enterprise Houston Ship Channel terminal about 27 million barrels in roughly 110 tanks [2]; ONEOK Galena Park 14 million barrels [3]"
+  },
+  {
+   "label": "Governing practice",
+   "value": "API 653 for aboveground tanks [6]; OSHA PSM mechanical integrity for covered processes [7]; 49 CFR 195.432 for pipeline breakout tanks [8]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  },
+  {
+   "label": "Input",
+   "value": "UT thickness grid saved as CSV from Excel"
+  }
+ ],
+ "industries": [
+  "Crude and product tanks",
+  "Chemical storage",
+  "Refinery piping",
+  "Heat exchangers",
+  "Breakout tanks"
+ ],
+ "sections": [
+  {
+   "id": "scale",
+   "h2": "The scale of tank inspection on the Houston Ship Channel",
+   "paragraphs": [
+    "Few places in the world hold as much aboveground storage as the 52-mile Houston Ship Channel, which Argus describes as the largest US petrochemical complex [2]. TxDOT counts more than 200 public and private terminals along the channel complex [1]. Individual sites are large enough to be inspection programmes on their own.",
+    "The Enterprise Houston Ship Channel terminal handles crude, refined products, petrochemicals and LPG with about 27 million barrels of aboveground storage in roughly 110 tanks [2]. ONEOK's Galena Park terminal holds 14 million barrels of refined products, crude, blendstocks and residual fuels [3]. Stolthaven Houston runs 189 tanks from 349 to 15,900 cubic metres [4]. Intercontinental Terminals Company reports just under 20 million barrels across its four sites, with more tanks under construction at Pasadena [5].",
+    "Every one of those tanks needs periodic thickness work. A terminal with 150 tanks on a five-year in-service UT cycle sees about 30 tank surveys a year, each with hundreds of shell readings and, at out-of-service inspections, a floor scan. Keeping track of where each reading was taken, and comparing it to the previous survey, is the hard part. That is the job a digital twin does well."
+   ],
+   "table": {
+    "caption": "Examples of Houston Ship Channel tank storage (published figures)",
+    "head": [
+     "Terminal",
+     "Published storage",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Enterprise Houston Ship Channel",
+      "About 27 million bbl, ~110 tanks [2]",
+      "Crude, products, petrochemicals, LPG"
+     ],
+     [
+      "ONEOK Galena Park",
+      "14 million bbl [3]",
+      "Refined products, crude, blendstocks, residual fuels"
+     ],
+     [
+      "Intercontinental Terminals Company (4 sites)",
+      "Just under 20 million bbl [5]",
+      "Petrochemicals including methanol and aromatics"
+     ],
+     [
+      "Stolthaven Houston",
+      "189 tanks, 349 to 15,900 m³ each [4]",
+      "Chemicals; marine, rail and truck"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rules",
+   "h2": "What the codes ask for in Houston",
+   "paragraphs": [
+    "Most steel aboveground tanks in Houston terminals and refineries are inspected to API 653. The public 2003 edition sets the in-service ultrasonic thickness interval at a maximum of five years when the shell corrosion rate is unknown, and at the smaller of RCA/2N years or 15 years when it is known [6]. The API 653 inspector exam expects candidates to calculate metal loss, corrosion rate, remaining life and the next interval from survey data [10]. Confirm which edition the owner's inspection programme uses, because later editions revise details.",
+    "Refineries and chemical plants covered by OSHA process safety management must inspect and test process equipment, including storage tanks, and keep a record of each inspection with its date, inspector, equipment identification, method and results [7]. Tanks that serve as breakout tanks on hazardous liquid pipelines fall under 49 CFR 195.432, which ties their in-service inspection to API 653 [8]. Houston is a pipeline hub, so a single terminal can hold tanks under both regimes.",
+    "None of these rules prescribes a report format. A digital twin is one way to meet the documentation duty while making the results easier to read: the readings, the date, the method and the inspector are stored with a 3D model that shows where the thin areas are."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A Houston tank survey, start to finish, with a twin",
+   "paragraphs": [
+    "Here is how a Houston inspection company can fit the tool into a normal API 653 in-service job without changing its field routine."
+   ],
+   "bullets": [
+    "**Before mobilising:** open the saved twin for the tank, if there is one, and print the last survey's grid labels so the crew reads the same points.",
+    "**On site:** take shell readings course by course with a calibrated gauge and dual-element probe, following ASTM E797 for calibration on a block of the same material [9]. Record readings in the usual Excel sheet: elevation rows (h1, h2 ...) and circumferential columns (S1, S2 ...).",
+    "**Same day:** save the sheet as CSV, upload it, enter the nominal thickness of each course and check the colour map. A reading typed as 1.2 instead of 12.1 shows up as a single red spot and can be re-checked before the crew leaves.",
+    "**Report:** export the PDF with the 3D views and attach it to the API 653 report. Send the client the GLB model if they want to rotate it themselves.",
+    "**Next survey:** load the saved twin, upload the new grid and compare. The corrosion rate at each point is the thickness change divided by the years between surveys [10]."
+   ]
+  },
+  {
+   "id": "beyond-tanks",
+   "h2": "Beyond tanks: exchangers, piping and boilers in Houston plants",
+   "paragraphs": [
+    "Houston's refineries and chemical plants run thousands of shell-and-tube heat exchangers and miles of process piping. The tool has built-in models for heat exchangers, pipelines, boilers and condensers as well as tanks. Heat exchanger tube data loads by tube ID, axial position and clock position, so eddy current or IRIS results summarised as wall thickness can be shown tube by tube. Piping readings load along the line and around the circumference.",
+    "For an inspection company this means one reporting tool across a whole turnaround scope instead of one format per asset type. For the owner it means a consistent record across the asset base, which helps when an integrity engineer has to compare similar units."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Houston NDT companies: why give clients a twin",
+   "paragraphs": [
+    "Houston has one of the densest concentrations of NDT inspection companies anywhere, and terminal and refinery clients receive reports from many of them. A colour-coded 3D model with the readings attached is easier for a busy integrity engineer to review than a spreadsheet, and it is harder to ignore a cluster of red near a shell-to-bottom weld than a few highlighted cells.",
+    "The tool is free to try, runs in the browser and needs only a free Atlantis account. It sits alongside the other free tools for providers on NDT-Connect: certificate tracking for technicians, calibration reminders, an equipment register and the free NDT ERP for quotes, jobs and invoices. A Houston provider can also list the company free on NDT-Connect, so terminal operators searching for tank inspection in Houston can find it on the Houston NDT services page."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For Houston tank owners: one twin per tank",
+   "paragraphs": [
+    "Owners who receive surveys from several contractors get several formats. Asking every contractor to deliver the same CSV layout, or to load the survey into a shared twin, gives the owner one history per tank regardless of who did the work. Over two or three survey cycles, that history shows which courses are losing metal and how fast.",
+    "The twin does not make fitness-for-service or interval decisions. Those stay with the API 653 inspector and, where needed, the owner's engineer [6][10]. What the twin adds is a shared picture: the inspector, the engineer and the operations manager look at the same model with the same colours."
+   ]
+  },
+  {
+   "id": "programme",
+   "h2": "Running a terminal-wide programme with twins",
+   "paragraphs": [
+    "On a terminal with a hundred or more tanks, the value of twins grows with the number of tanks loaded. A simple naming rule keeps the programme usable: one twin per tank, named with the terminal's own tank number, and one upload per survey date. When the integrity engineer opens the list, every tank shows its latest survey and the history behind it.",
+    "The interval rule in API 653 turns that history into a schedule. With a known corrosion rate, the next in-service UT survey falls at the smaller of RCA/2N years or 15 years; without one, at five years [6]. A tank whose twin shows a course losing metal quickly will therefore come round sooner than a tank whose readings have barely moved, and the twins make it obvious which tanks those are.",
+    "A practical way to start is to load the last two surveys for the twenty tanks with the most corrosion history. Two surveys give a rate at every point [10], and the colour map shows where the rate is highest. From there, add tanks as they come up for survey rather than back-loading the whole terminal at once."
+   ],
+   "table": {
+    "caption": "How survey history drives the next in-service UT interval (API 653, 2003 edition) [6]",
+    "head": [
+     "Situation",
+     "Maximum in-service UT interval",
+     "What the twin shows"
+    ],
+    "rows": [
+     [
+      "Corrosion rate not known",
+      "5 years",
+      "Readings from one survey only"
+     ],
+     [
+      "Corrosion rate known",
+      "Smaller of RCA/2N or 15 years",
+      "Thickness change per point between surveys"
+     ],
+     [
+      "High rate on one course",
+      "Set by that course",
+      "A band of moderate to severe colour on that course"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "floor",
+   "h2": "Floors and the shell-to-bottom zone",
+   "paragraphs": [
+    "Shell readings can be taken with the tank in service, but floor condition is assessed when the tank is out of service, usually by floor scanning and follow-up UT. Floors in Houston tanks often lose metal from the soil side, which cannot be seen from inside without measurement. The tank model in the tool takes floor readings by location and angle, so a floor survey can be shown on the same twin as the shell.",
+    "The zone where the shell meets the bottom deserves its own attention in any report, because corrosion there affects both the floor and the lowest shell course. Showing the lowest shell readings and the annular floor readings on one model makes that zone easy to review in a single view, instead of cross-referencing two tables."
+   ]
+  },
+  {
+   "id": "data-quality",
+   "h2": "Data checks before you upload",
+   "paragraphs": [
+    "Houston work brings a few recurring data problems. Coated shells read differently with echo-to-echo and standard pulse-echo modes, so record which mode was used. Summer shell temperatures on sun-facing courses can be high enough to need temperature correction; note the correction in the sheet. Insulated tanks need the insulation removed at reading points, and the points should be the same each survey.",
+    "Check the sheet for empty cells and zeros before saving it as CSV. An empty cell is skipped; a zero is read as a reading and shows as complete wall loss. Keep the instrument's own data file as the primary record and treat the CSV as the summary that drives the twin.",
+    "Finally, agree the nominal thickness for each course with the owner before the first upload. Many older Houston tanks have been re-shelled or had courses replaced, so the nameplate value may not match the steel in place. Wall loss on the twin is only as meaningful as the nominal it is measured against."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the digital twin tool free for Houston inspection companies?",
+   "a": "Yes. Digital Twin Reporting by Atlantis NDT is free to try for NDT service providers and tank owners. Sign up for a free Atlantis account and use it in the browser."
+  },
+  {
+   "q": "Does it work for API 653 tank inspections?",
+   "a": "It visualises the shell and floor thickness readings taken during API 653 work. The inspector still calculates corrosion rates, remaining life and the next interval under the code [6][10]."
+  },
+  {
+   "q": "Can I load readings from Excel?",
+   "a": "Save the Excel sheet as CSV with a Location column (h1, h2 ...) and reading columns (S1, S2 ...), then upload it."
+  },
+  {
+   "q": "Can the tool handle heat exchangers and piping too?",
+   "a": "Yes. It has built-in models for heat exchangers, pipelines, boilers and condensers as well as storage tanks."
+  },
+  {
+   "q": "Does it apply to pipeline breakout tanks?",
+   "a": "Breakout tanks are inspected to API 653 under 49 CFR 195.432 [8]. The twin can hold their thickness surveys the same way as any other tank."
+  },
+  {
+   "q": "How often should a Houston tank shell get a UT survey?",
+   "a": "Under the 2003 edition of API 653, at most every five years when the corrosion rate is unknown, and at the smaller of RCA/2N years or 15 years when it is known [6]. Check the edition your owner follows."
+  },
+  {
+   "q": "Can the twin show floor scan results?",
+   "a": "Yes. The tank model takes floor readings by location and angle, so floor and shell data can sit on one twin."
+  },
+  {
+   "q": "Where do I find NDT companies in Houston?",
+   "a": "See the Houston NDT services page on NDT-Connect, or post your scope through Request an inspection to get quotes."
+  }
+ ],
+ "references": [
+  {
+   "title": "TxDOT Maritime Division — Port Houston profile, 2024-2025 Texas Port Profiles",
+   "url": "https://ftp.txdot.gov/pub/txdot/mrd/port-profiles/port-houston-profile.pdf"
+  },
+  {
+   "title": "Argus Media — Gulf Coast ports guide (Houston Ship Channel, Enterprise Houston Ship Channel terminal)",
+   "url": "https://view.argusmedia.com/rs/584-BUW-606/images/CRU-guide-Argus_Media_Gulf_Coast_Ports_Guide.pdf"
+  },
+  {
+   "title": "ONEOK — Galena Park marine terminal (storage capacity)",
+   "url": "https://oneok.com/customers/rpco/marine-storage/galena-park"
+  },
+  {
+   "title": "Stolt-Nielsen — Stolthaven Houston terminal at a glance",
+   "url": "https://www.stolt-nielsen.com/our-businesses/stolthaven-terminals/terminal-network/stolthaven-houston/"
+  },
+  {
+   "title": "Energy, Oil & Gas — Intercontinental Terminals Company growing with sustainability and safety in mind",
+   "url": "https://energy-oil-gas.com/news/intercontinental-terminals-company-itc-is-growing-with-sustainability-and-safety-in-mind"
+  },
+  {
+   "title": "API Standard 653 (2003 edition, public copy incorporated by reference in 40 CFR) — tank shell evaluation and in-service UT intervals",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.653.2003.pdf"
+  },
+  {
+   "title": "OSHA — Process Safety Management, 29 CFR 1910.119 (mechanical integrity, inspection documentation)",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "GovInfo — 49 CFR 195.432, inspection of in-service breakout tanks",
+   "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title49-vol3/pdf/CFR-2024-title49-vol3-sec195-432.pdf"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "API — API 653 Body of Knowledge, March/July/November 2025 exams (metal loss, corrosion rate, remaining life, interval calculations)",
+   "url": "https://api.org/-/media/Files/Certification/ICP/ICP-Certification-Programs/653/BOK_March 2025_653_final_20241111.pdf"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Baytown",
+   "href": "/ndt-services/baytown-tx"
+  },
+  {
+   "name": "Freeport",
+   "href": "/ndt-services/freeport-tx"
+  },
+  {
+   "name": "Corpus Christi",
+   "href": "/ndt-services/corpus-christi-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Houston",
+   "href": "/ndt-services/houston-tx"
+  },
+  {
+   "label": "NDT schools in Houston",
+   "href": "/training/houston-tx"
+  },
+  {
+   "label": "Free NDT ERP for inspection companies",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowRight, BadgeCheck, BellRing, ClipboardList, FileText, Gauge, Wand2 } from 'lucide-react';
+import { ArrowRight, Box, BadgeCheck, BellRing, ClipboardList, FileText, Gauge, Wand2 } from 'lucide-react';
 
 // Free provider-tool showcase for city / training hubs. Converts NDT companies and technicians
 // reading local pages into users of the free tools (all links are live main-app routes).
@@ -12,6 +12,8 @@ const TOOLS = [
     desc: 'One register for every instrument: serial numbers, issuance and calibration dates.' },
   { href: '/free-tools/digital-ndt-reporting', icon: FileText, name: 'Digital NDT Reporting',
     desc: 'UT, RT, MT, PT and VT reports on your own letterhead, exported to Word or PDF.' },
+  { href: '/digital-twin-reporting', icon: Box, name: 'Digital Twin Reporting',
+    desc: 'Upload UT thickness data and see wall loss colour-coded on a 3D tank, exchanger or pipe. By Atlantis NDT.' },
   { href: '/free-erp', icon: ClipboardList, name: 'Free NDT ERP',
     desc: 'Quotes, jobs, timesheets and invoices for inspection companies. No licence fees.' },
   { href: '/free-tools/ai-procedure-generator', icon: Wand2, name: 'AI Procedure Generator',
