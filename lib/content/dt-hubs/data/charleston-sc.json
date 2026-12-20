@@ -1,0 +1,287 @@
+{
+ "slug": "charleston-sc",
+ "kind": "city",
+ "city": "Charleston",
+ "region": "South Carolina",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Tank Terminal and Plant Reporting in Charleston, South Carolina",
+ "metaTitle": "Digital Twin Tank Terminal Reports in Charleston, SC",
+ "description": "Load UT thickness surveys of Cooper River tank terminals, dock piping and boilers into colour-coded 3D twins. Free for Charleston NDT firms and owners.",
+ "quickAnswer": "Charleston's tank and piping survey work sits on the Cooper River. Kinder Morgan's Shipyard River South terminal has 18 tanks totalling 1.7 million barrels and its North Charleston terminal seven tanks totalling 430,000 barrels, both handling petroleum and chemicals [1][2]. Federal spill rules require each aboveground oil container to be tested or inspected on a regular schedule [8]. Digital Twin Reporting by Atlantis NDT turns each shell, piping or boiler survey into a colour-coded 3D model saved to your account. It is free to try for Charleston NDT providers and asset owners.",
+ "keyFacts": [
+  {
+   "label": "Shipyard River South",
+   "value": "18 tanks, 20,000 to 120,000 bbl each, 1.7 million bbl total; three Cooper River docks [2]"
+  },
+  {
+   "label": "North Charleston terminal",
+   "value": "7 tanks, 30,000 to 80,000 bbl each, 430,000 bbl total [1]"
+  },
+  {
+   "label": "Oil storage rule",
+   "value": "SPCC: test or inspect aboveground containers on a regular schedule and after material repairs [8]"
+  },
+  {
+   "label": "Boilers",
+   "value": "Power boilers inspected yearly; pressure vessels exempt from state boiler law [6]"
+  },
+  {
+   "label": "Harbor",
+   "value": "52 ft to Wando Welch and Leatherman terminals [3]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Bulk liquid storage tanks",
+  "Dock and transfer piping",
+  "Chemical process piping",
+  "Boilers and condensers",
+  "Heat exchangers"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "Where Charleston's thickness data comes from",
+   "paragraphs": [
+    "Charleston's largest industrial employer builds airplanes. Boeing South Carolina fabricates, assembles and delivers all three 787 models and employs more than 8,200 people [4]. Aircraft inspection is about cracks, disbonds and porosity in composites and fittings, not wall thinning, so it is not where a thickness twin helps. The port is similar: SC Ports deepened the harbor to 52 feet for the largest container ships [3], and the cranes that serve them are mostly inspected for fatigue cracking.",
+    "Repeat wall-thickness surveys come instead from the liquid terminals along the Cooper River, the boilers and exchangers in local plants, and the piping that connects tanks to docks and truck racks. Those assets are inspected on fixed grids year after year, and the owner needs to see change between surveys. That is the work this page covers.",
+    "Ship repair adds a third, occasional source. Detyens Shipyards in North Charleston offers drydocks, cranes and machine shops for repair work and describes regular special-survey and dry-docking jobs [5]. Hull gauging there follows class rules and frame and strake references; a custom GLB model can be uploaded where an owner wants a 3D view of a particular structure, but the built-in models are aimed at tanks, piping, exchangers, boilers and condensers."
+   ]
+  },
+  {
+   "id": "terminals",
+   "h2": "Cooper River tank terminals",
+   "paragraphs": [
+    "Kinder Morgan's Shipyard River South terminal at 1500 Greenleaf Street lists 18 tanks of 20,000 to 120,000 barrels each, 1.7 million barrels in total, for petroleum, chemicals, agricultural products and specialty chemicals, with two ship docks and a barge dock on the Cooper River [2]. Its North Charleston terminal on Virginia Avenue lists seven tanks of 30,000 to 80,000 barrels, 430,000 barrels in total, handling chemicals and petroleum, with one ship dock [1]. Both are served by CSX and Norfolk Southern [1][2].",
+    "That is 25 tanks across two sites, in a wide spread of sizes and services. A shell survey programme for a fleet like that produces a lot of data, and the questions owners ask are always the same: which tank is worst, which course on that tank, and has it changed since last time. A tank twin answers all three at a glance.",
+    "Mixed service matters for how the twins are set up. A tank that has stored petroleum, then a chemical, then an agricultural product may show loss in different places at different times, so record the product history in the inspection report, use the tank number in the twin's name, and keep one twin per tank for its whole life rather than starting fresh when the service changes. The colour history then shows the effect of each change of service on the same grid."
+   ],
+   "table": {
+    "caption": "Charleston assets and the built-in model to use",
+    "head": [
+     "Asset",
+     "What gets read",
+     "Model"
+    ],
+    "rows": [
+     [
+      "Petroleum and chemical tank shells",
+      "UT by course height and position around the shell",
+      "Storage tank"
+     ],
+     [
+      "Dock lines and tank-to-rack piping",
+      "Fixed monitoring locations by clock position",
+      "Pipeline"
+     ],
+     [
+      "Plant shell-and-tube exchangers",
+      "Tube ID, axial position, clock position, nominal, measured",
+      "Heat exchanger"
+     ],
+     [
+      "Power and process boilers",
+      "Tube or zone readings",
+      "Boiler"
+     ],
+     [
+      "Steam surface condensers",
+      "Tube or zone readings",
+      "Condenser"
+     ],
+     [
+      "Special structures",
+      "Owner-defined points",
+      "Custom GLB upload"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "grid",
+   "h2": "Building a shell grid that survives contractor changes",
+   "paragraphs": [
+    "The tank model expects a CSV with a Location column for heights up the shell (h1, h2 and so on) and reading columns for positions around it (S1, S2 and so on). Readings can be typed into Excel, but the file must be saved as CSV before upload; .xlsx files are not accepted.",
+    "With tanks ranging from 20,000 to 120,000 barrels at one terminal [2], a single fixed number of positions per tank does not work. Space positions by distance around the shell instead, so a large tank gets more columns than a small one, and keep the spacing the same every survey. Put h1 just above the bottom-course weld, where external corrosion from water trapped at the chime usually starts, and add rows at each course.",
+    "Write the grid into the terminal's inspection file and attach it to the contractor's scope. When a new contractor arrives, they read the same points in the same order, load them into the same saved twin, and the comparison holds. A twin built on a grid no one wrote down only shows one survey."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Rules that set the survey and the report",
+   "paragraphs": [
+    "For oil storage, 40 CFR 112.8 requires each aboveground container to be tested or inspected for integrity on a regular schedule and whenever material repairs are made, and requires checks of supports and foundations; records kept under usual business practices can satisfy the recordkeeping requirement [8]. The same rule requires regular inspection of aboveground valves, piping and appurtenances, and integrity and leak testing of buried piping when it is installed, modified or replaced [8]. In practice tank owners meet the integrity requirement with API 653 inspections, and the shell thickness readings in those inspections are exactly what the tank twin reads.",
+    "Chemical tanks and process units that hold highly hazardous chemicals above OSHA threshold quantities come under process safety management, which requires documented inspection and testing of pressure vessels, storage tanks, piping, relief systems and controls, recording the date, inspector, equipment identifier, description and results [7]. A twin exported as PDF, with the equipment tag in its name and the inspector's name in the report, fits that record directly.",
+    "The state boiler programme covers less equipment than most. The Department of Labor, Licensing and Regulation states that all pressure vessels are exempt from its boiler chapter, while power boilers and high-temperature water boilers are inspected every year by special inspectors who file through the state database [6]. Owners of exempt vessels still need thickness data for insurers and their own programmes, and a twin per vessel is a simple way to keep it."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Dock lines, rack piping and exchangers",
+   "paragraphs": [
+    "Terminal piping runs from tank nozzles to manifolds, docks and truck racks, and corrosion concentrates at the soil-to-air interface, at supports and under any insulation on heated lines. Set fixed monitoring locations on each line and number them on the terminal drawing. In the twin's pipeline model, each location is a row and each clock position (12, 3, 6, 9, or more on larger lines) is a column.",
+    "Exchangers in local plants load differently. The heat exchanger model takes one reading per row with tube ID, axial position along the tube, clock position, nominal thickness and measured thickness. If the inspection method reports percentage wall loss rather than thickness, convert to remaining thickness first so the colour bands work from nominal. Inspectors working on process piping under API 570 should agree the monitoring locations with the owner's [API 570 piping inspector](https://atlantisndt.com/api-570-training) so the twin and the piping inspection plan share one set of point numbers."
+   ],
+   "bullets": [
+    "Pipeline model: rows are monitoring locations, columns are clock positions.",
+    "Heat exchanger model: tube ID, axial position, clock position, nominal, measured.",
+    "Boiler and condenser models: rows are tubes or zones, columns are reading positions.",
+    "Same numbering on drawing, CSV and twin name, every survey."
+   ]
+  },
+  {
+   "id": "steps",
+   "h2": "From readings to report on a Charleston job",
+   "paragraphs": [
+    "Inspection method does not change. The technician calibrates and reads to the client's procedure; the twin changes what the client receives. A short sequence keeps the data clean."
+   ],
+   "bullets": [
+    "Confirm grid, asset numbering and nominal thicknesses with the owner before work starts.",
+    "Enter readings into the CSV layout for the chosen model.",
+    "Open the saved twin for that asset, or create one from the built-in model.",
+    "Upload the CSV, enter the nominal thickness and set the band limits.",
+    "Check the colour map for gaps and outliers before leaving the site.",
+    "Export the PDF report, CSV or JSON data and the GLB model for the client file."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Wall loss bands and what the twin will not do",
+   "paragraphs": [
+    "Every reading is compared with the nominal thickness you enter and coloured by percentage wall loss in minor, moderate, severe and critical bands that you can adjust. Use the owner's action levels. On a tank shell with a generous corrosion allowance, the severe band might start well into the allowance; on boiler or exchanger tubes, the bands need to be much tighter, because thin walls have little margin.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Those are code calculations made by the qualified inspector, under API 653 for tanks, API 570 for piping, API 510 for vessels, or the boiler code. Put the inspector's conclusions in the inspector's report and attach the twin export as the visual record of the readings.",
+    "Print the band limits on the report. A reader in an office, looking at red areas on a tank in a PDF, needs to know whether red means ten percent loss or forty."
+   ]
+  },
+  {
+   "id": "weather",
+   "h2": "Salt air, storms and a saved baseline",
+   "paragraphs": [
+    "The Cooper River terminals sit on tidal ground close to the harbor mouth. Salt-laden air attacks shell plate near the bottom course and pipe at supports, and coastal storms can flood low ground around tank farms and racks. A twin with a complete survey on file before the storm season gives the owner a baseline to compare against afterwards.",
+    "After a flood or long period of wet insulation, re-read the same low points and supports and load the results as a new survey on the same twin. The colour change from one survey to the next is easier for a manager or insurer to read than two columns of numbers."
+   ]
+  },
+  {
+   "id": "use",
+   "h2": "For Charleston NDT firms and owners",
+   "paragraphs": [
+    "For NDT companies, the twin is a way to hand over survey results that clients open and understand, and to keep the grid tied to the asset for the next job. It is free to try with a free Atlantis account. A firm building a thickness gauging service line should also check its personnel paperwork; [written practice development](https://atlantisndt.com/ndt-written-practice-development) covers how technicians are trained, examined and certified under the employer's programme.",
+    "For terminal and plant owners, the gain comes from writing the twin into the scope: the grid, the CSV layout, the nominal thicknesses, the band limits and the exports expected. Owners setting up a thickness programme across several sites can also use general [NDT consulting](https://atlantisndt.com/consulting) to review procedures and contractor reports. Any radiography used alongside gauging needs a South Carolina licence or reciprocity from the Department of Environmental Services [9]."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the digital twin tool free for Charleston companies?",
+   "a": "Yes. Digital Twin Reporting by Atlantis NDT is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account."
+  },
+  {
+   "q": "Which Charleston assets suit a twin?",
+   "a": "Tank shells at the Cooper River terminals, which together hold more than two million barrels in 25 tanks [1][2], plus dock and rack piping, plant exchangers, boilers and condensers."
+  },
+  {
+   "q": "What file format do I upload?",
+   "a": "CSV. Save your Excel sheet as CSV first; .xlsx files cannot be uploaded directly."
+  },
+  {
+   "q": "Does the twin give me a corrosion rate or next inspection date?",
+   "a": "No. It shows wall loss against nominal on a colour-coded 3D model. Corrosion rate, remaining life, minimum thickness and intervals come from the qualified inspector under the applicable code."
+  },
+  {
+   "q": "What does federal law require for oil tank inspections?",
+   "a": "40 CFR 112.8 requires each aboveground container to be tested or inspected for integrity on a regular schedule and after material repairs, and its supports and foundations checked [8]."
+  },
+  {
+   "q": "Are pressure vessels inspected by the state in South Carolina?",
+   "a": "No. South Carolina LLR states that all pressure vessels are exempt from its boiler chapter; power boilers are inspected yearly [6]."
+  },
+  {
+   "q": "Can I use it for aircraft parts at Boeing suppliers?",
+   "a": "It is built for wall thickness surveys of tanks, piping, exchangers, boilers and condensers, not for crack or disbond inspection of aircraft structure."
+  },
+  {
+   "q": "What can I export?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as a GLB file. The twin stays saved in your account for the next survey."
+  }
+ ],
+ "references": [
+  {
+   "title": "Kinder Morgan — Southeast terminals: North Charleston terminal fact sheet",
+   "url": "https://www.KinderMorgan.com/WWWKM/media/Terminals/Southeast-North-Charleston.pdf"
+  },
+  {
+   "title": "Kinder Morgan — Southeast terminals: Shipyard River South terminal fact sheet",
+   "url": "https://www.KinderMorgan.com/WWWKM/media/Terminals/Southeast-Shipyard-River-South.pdf"
+  },
+  {
+   "title": "SC Ports — Charleston has deepest harbor on East Coast at 52 feet",
+   "url": "https://scspa.com/news/charleston-has-deepest-harbor-on-east-coast-at-52-feet/"
+  },
+  {
+   "title": "Boeing — Boeing South Carolina breaks ground on 787 site expansion (November 2025)",
+   "url": "https://boeing.mediaroom.com/2025-11-07-Boeing-South-Carolina-Breaks-Ground-on-787-Site-Expansion"
+  },
+  {
+   "title": "Detyens Shipyards — One stop ship repairs",
+   "url": "https://www.detyens.com/"
+  },
+  {
+   "title": "South Carolina LLR — Boiler owners",
+   "url": "https://llr.sc.gov/boil/owners.aspx"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119 Process safety management of highly hazardous chemicals",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "eCFR — 40 CFR 112.8 Spill prevention, control and countermeasure plan requirements for onshore facilities",
+   "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-D/part-112/subpart-B/section-112.8"
+  },
+  {
+   "title": "South Carolina DES — Radioactive material licensing and compliance",
+   "url": "https://www.des.sc.gov/programs/bureau-land-waste-management/radiation-protection-program/radioactive-material-licensing-and-compliance"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Savannah",
+   "href": "/digital-twin-reporting/savannah-ga"
+  },
+  {
+   "name": "Norfolk",
+   "href": "/digital-twin-reporting/norfolk-va"
+  },
+  {
+   "name": "Jacksonville",
+   "href": "/digital-twin-reporting/jacksonville-fl"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Charleston",
+   "href": "/ndt-services/charleston-sc"
+  },
+  {
+   "label": "Digital twin reporting",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ]
+}

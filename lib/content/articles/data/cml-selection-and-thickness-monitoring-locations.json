@@ -1,0 +1,301 @@
+{
+ "slug": "cml-selection-and-thickness-monitoring-locations",
+ "published": "2026-12-20",
+ "updated": "2026-12-20",
+ "category": "Codes & calculations",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "CML Selection and Thickness Monitoring Locations: Where to Put CMLs, How Many, and How to Keep the Data Usable",
+ "metaTitle": "CML Selection: Condition Monitoring Locations Explained",
+ "description": "How to select condition monitoring locations (CMLs) for piping and vessels under API 510 and API 570, with injection point rules and a register.",
+ "quickAnswer": "A condition monitoring location (CML) is a marked area, usually a two- to three-inch circle, where thickness is measured again and again to track corrosion [1]. API 510 and API 570 base the number and position of CMLs on the expected damage, the consequence of a leak and earlier findings, with more CMLs where corrosion is localized or consequences are high [3][2]. Injection points, dead legs and soil-to-air interfaces need their own CMLs [2]. Mark every CML on the drawing and on the equipment so readings repeat [3][2].",
+ "keyTakeaways": [
+  "CMLs replaced the older term TML from the 9th edition of API 510 and the 3rd edition of API 570 [1].",
+  "More CMLs for high consequence, high or localized corrosion, complex piping and CUI risk; fewer for clean, low-consequence service [2][3].",
+  "Injection point circuits run from the greater of 12 in. or three diameters upstream to the lesser of the second direction change or 25 ft past the first [2].",
+  "Record the thinnest reading or an average within the examination point, and keep the convention constant [3][1].",
+  "Locate CMLs from a degradation assessment, take a baseline, and scan for localized loss rather than rely on spots [6].",
+  "Mark CMLs on drawings and on the equipment; repeat measurement at the same spot improves the rate [3]."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What a CML is and why it replaced the TML",
+   "paragraphs": [
+    "Condition monitoring locations are designated places on pressure vessels and piping where thickness is monitored to detect the presence and rate of damage and corrosion [1]. Most CMLs consist of at least one examination point, usually a two- to three-inch diameter circle, within which readings are taken [1]. Before the 9th edition of API 510 and the 3rd edition of API 570, a thickness measurement location (TML) meant a single examination point; a CML can include one or more such points, and the codes no longer use TML on its own [1].",
+    "The 2006 edition of API 510 also makes clear that CMLs are not only for wall thickness. Its examples include thickness measurement locations, stress cracking examination locations and high temperature hydrogen attack examination locations [3]. The idea is the same in every case: a fixed, recorded place where the same examination is repeated, so change over time can be measured.",
+    "This article quotes API 570 2nd edition (1998) [2] and API 510 9th edition (2006) [3], both publicly available. The current editions are API 570 5th edition (February 2024) [4] and API 510 11th edition (October 2022) [5]. The principles carry across, but clause numbers and some rules differ."
+   ]
+  },
+  {
+   "id": "howmany",
+   "h2": "How many CMLs, and where",
+   "paragraphs": [
+    "Neither code gives a fixed count. The number and location of CMLs need to be a sample that covers the whole population and reflects the confidence the user wants in the result; more CMLs give more data and higher confidence, and higher-risk equipment warrants more locations [1]. API 570 (1998) lists the factors that call for more CMLs: higher potential for an emergency, higher expected or experienced corrosion rates, higher potential for localized corrosion, more complex fittings and branches, and higher potential for corrosion under insulation [2]. Fewer are appropriate for low-consequence, non-corrosive or long straight-run piping, and CMLs may be eliminated only for extremely low consequence or non-corrosive systems [2].",
+    "API 510 (2006) says the same for vessels. CML decisions should consider earlier results, expected corrosion patterns and the consequence of loss of containment; CMLs should cover major components and nozzles; a small number is acceptable when rates are low and corrosion is not localized; and corrosion specialists should be consulted on placement for vessels subject to localized corrosion [3]. Where CMLs are to be substantially reduced or eliminated, for example in clean non-corrosive hydrocarbon service, a corrosion specialist should be consulted [3]."
+   ],
+   "table": {
+    "caption": "Factors that raise or lower CML density (API 570 1998, API 510 2006)",
+    "head": [
+     "More CMLs when",
+     "Fewer CMLs when"
+    ],
+    "rows": [
+     [
+      "Leak would cause an immediate emergency [2]",
+      "Consequence of failure is low [2]"
+     ],
+     [
+      "Corrosion rates are high or localized [2][3]",
+      "Service is clean and non-corrosive [3]"
+     ],
+     [
+      "Many fittings, branches and dead legs [2]",
+      "Long straight runs [2]"
+     ],
+     [
+      "Insulated piping with CUI potential [2]",
+      "Rates are established and low [3]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "special",
+   "h2": "Locations that always need attention",
+   "paragraphs": [
+    "Some places corrode differently from the rest of the circuit, and API 570 (1998) treats them specifically [2]:"
+   ],
+   "bullets": [
+    "**Injection points.** The circuit runs from the greater of 12 in. (300 mm) or three pipe diameters upstream of the injection point to the lesser of the second change in flow direction or 25 ft (7.6 m) past the first change. CMLs go at both limits. Periodic inspection covers from 12 in. upstream of the injection nozzle to at least ten pipe diameters downstream.",
+    "**Dead legs.** Monitor selected dead legs at the stagnant end and at the connection to the active line, and consider removing dead legs that serve no process purpose.",
+    "**Soil-to-air interfaces.** The zone runs from 12 in. below to 6 in. above the soil surface; establish CMLs where corrosion is found there.",
+    "**Elbows and tees.** Where appropriate, measure all four quadrants, with special attention to the inside and outside radius."
+   ]
+  },
+  {
+   "id": "example",
+   "h2": "Worked example: laying out an injection point circuit (invented numbers)",
+   "paragraphs": [
+    "**The line and dimensions below are invented for teaching.** An 8-in. process line has a chemical injection quill. Upstream limit: three diameters is 3 × 8 = 24 in., which is greater than 12 in., so the circuit starts 24 in. upstream. Downstream: the first elbow is 9 ft past the quill and the second change of direction is 40 ft past it. The lesser of the second change (40 ft) and 25 ft past the first change (9 + 25 = 34 ft) is 34 ft, so the circuit ends 34 ft downstream [2]. The periodic inspection zone runs from 12 in. upstream to at least ten diameters, 80 in., downstream [2]."
+   ],
+   "table": {
+    "caption": "Example CML register for the injection circuit (invented)",
+    "head": [
+     "CML",
+     "Location",
+     "Points",
+     "Method",
+     "Reason"
+    ],
+    "rows": [
+     [
+      "INJ-01",
+      "24 in. upstream of quill",
+      "4 quadrants",
+      "UT spot",
+      "Upstream limit of circuit"
+     ],
+     [
+      "INJ-02",
+      "At quill, 6 o’clock and 12 o’clock",
+      "2 + scan",
+      "UT scan",
+      "Mixing zone"
+     ],
+     [
+      "INJ-03",
+      "12 in. downstream",
+      "4 quadrants + scan",
+      "UT scan",
+      "Impingement of injected fluid"
+     ],
+     [
+      "INJ-04",
+      "80 in. downstream",
+      "4 quadrants",
+      "UT spot",
+      "End of ten-diameter zone"
+     ],
+     [
+      "INJ-05",
+      "First elbow, outside radius",
+      "Grid 1 in.",
+      "UT scan",
+      "Erosion-corrosion at change of direction"
+     ],
+     [
+      "INJ-06",
+      "34 ft downstream",
+      "4 quadrants",
+      "UT spot",
+      "Downstream limit of circuit"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "equipment",
+   "h2": "How CML practice differs for vessels and tanks",
+   "paragraphs": [
+    "On pressure vessels, the 2006 edition of API 510 asks for a representative number of CMLs to satisfy internal or on-stream inspection: for example, thickness for all major components (shells, heads, cone sections) and a representative sample of nozzles, with corrosion rates, remaining life and next intervals calculated to find the limiting component [3]. Vessels with high consequence of failure, higher corrosion rates or localized damage normally get more CMLs and more frequent monitoring [3]. A large vessel with zones of different corrosion rates can be handled zone by zone, each zone inspected at its own interval [3], so CMLs should be grouped by zone in the register.",
+    "On storage tanks, external UT of the shell can establish a uniform corrosion rate while the tank is in service, and API 653 leaves the extent of those measurements to the owner-operator; once used, the measurements are repeated at intervals set by the known corrosion rate [7]. Tank shell CMLs therefore follow the same logic as piping: place them where the shell is expected to corrode and keep the same points survey after survey. For tank bottoms, API 653 describes MFL scanning with UT follow-up, combined with extrapolation, to establish the probable condition of the whole bottom [7], so area methods take the place of point CMLs."
+   ]
+  },
+  {
+   "id": "reading",
+   "h2": "Reading and recording at a CML",
+   "paragraphs": [
+    "API 510 (2006) says the thinnest reading, or an average of several readings within the examination point, is recorded and used to calculate corrosion rates [3]. API 510 and API 570 both allow either convention [1], but switching between them from one survey to the next creates false corrosion rates. Pick one, write it in the procedure, and keep it.",
+    "For localized corrosion, single readings are not enough. The 2006 edition calls for scanning methods such as profile radiography, scanning ultrasonic techniques or other suitable NDE that show the extent of localized corrosion; with UT, scanning means taking several readings around the CML looking for the thin spot [3]. Electromagnetic techniques can find thin areas for follow-up UT or radiography [3]. For tank shells, API 653 asks for profile readings along the most affected vertical planes when evaluating corroded areas [7].",
+    "CMLs and examination points should be permanently recorded, for example marked on inspection drawings and on the equipment, so measurements repeat at the same location; repeating at the same place improves the accuracy of the damage rate [3]. API 570 (1998) asks for the same marking on drawings and on the piping [2]."
+   ]
+  },
+  {
+   "id": "pitfalls",
+   "h2": "Five pitfalls that make CML data useless",
+   "paragraphs": [
+    "A review of pressure vessel thickness monitoring programmes identified five recurring pitfalls [6]:"
+   ],
+   "bullets": [
+    "Locating CMLs without a degradation assessment, so they sit where it is easy to reach rather than where damage is expected.",
+    "Not collecting baseline data, so there is no starting point for a long-term rate.",
+    "Thickness monitoring using only a spot CML approach, which misses localized loss between points.",
+    "Not adjusting CML coverage after internal inspection findings.",
+    "Not performing localized corrosion thickness monitoring consistently."
+   ]
+  },
+  {
+   "id": "fix",
+   "h2": "Fixing a weak CML programme",
+   "paragraphs": [
+    "Start with the damage mechanisms for each circuit or vessel, then place CMLs where those mechanisms act: the inside and outside radius of elbows and tees, injection points, dead legs, soil-to-air interfaces and insulated areas with CUI risk [2]. Take a baseline at every new CML. Where internal inspection finds unexpected damage, add CMLs or switch to scanning at that spot. Where years of data show a CML is flat and the service is benign, discuss reduction with a corrosion specialist, as API 510 recommends [3].",
+    "Document the reasoning. OSHA PSM requires written procedures for mechanical integrity, inspections that follow recognized and generally accepted good engineering practice, and documentation of each inspection with date, person, equipment identifier, description and results [8]. A CML register with a reason column, like the example above, shows an auditor that the locations were chosen, not inherited. Plants building or reviewing a programme can get [NDT consulting](https://atlantisndt.com/consulting) support from Atlantis NDT."
+   ]
+  },
+  {
+   "id": "data",
+   "h2": "From CML readings to rates",
+   "paragraphs": [
+    "Once the CMLs exist, the calculations follow: long-term and short-term corrosion rates, remaining life and the half-life interval [2][3]. The worked examples in our articles on [API 570 corrosion rate and remaining life](/blog/api-570-piping-corrosion-rate-and-remaining-life) and the [API 510 inspection interval](/blog/api-510-inspection-interval-explained) use the same CML data structure. Keep gauge serials and calibration dates with every reading; the free [Equipment Tracker](/free-tools/equipment-tracker) and [Calibration Reminders](/free-tools/calibration-reminder) help, and the [Certificate Manager](/free-tools/certificate-manager) keeps technician certifications current."
+   ]
+  },
+  {
+   "id": "twin",
+   "h2": "Seeing CML coverage on a 3D model",
+   "paragraphs": [
+    "The free [Digital Twin Reporting](/digital-twin-reporting) tool has built-in pipeline, storage tank, heat exchanger, boiler and condenser models, plus upload of a custom GLB model. Upload thickness readings as CSV (save the Excel sheet as CSV; direct .xlsx upload is not supported), enter the nominal thickness, and wall loss is colour-coded in minor, moderate, severe and critical bands that you can adjust. Seeing readings on the model makes gaps in coverage obvious: a bend with no data, or a cluster of severe readings with no neighbouring CML. Twins save to your account and export as PDF, CSV or JSON, and the model downloads as GLB.",
+    "The tool does **not** choose CMLs or calculate corrosion rate, remaining life, minimum thickness or intervals; the inspector and corrosion specialist do that under the code. For the arithmetic, use the [corrosion rate and remaining life calculator](/tools/corrosion-rate-remaining-life) and the [inspection interval calculator](/tools/inspection-interval)."
+   ]
+  },
+  {
+   "id": "exam",
+   "h2": "Exam notes",
+   "paragraphs": [
+    "CML selection, injection point circuits and dead legs are standard material for the API 570 and API 510 exams. Candidates can use [API 570 exam preparation](https://atlantisndt.com/api-570-training) from Atlantis NDT for practice on these topics."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is a CML?",
+   "a": "A designated location on a vessel or pipe where thickness or other damage is monitored repeatedly, usually one or more examination points of two to three inches [1]."
+  },
+  {
+   "q": "What is the difference between a CML and a TML?",
+   "a": "A TML was a single thickness examination point; a CML can include one or more points, and since API 510 9th and API 570 3rd editions the codes use CML [1]."
+  },
+  {
+   "q": "How many CMLs does a piping circuit need?",
+   "a": "No fixed number; it depends on consequence, corrosion rate and type, complexity and CUI risk [2]."
+  },
+  {
+   "q": "Where do injection point CMLs go?",
+   "a": "At the upstream limit (greater of 12 in. or three diameters) and the downstream limit (lesser of the second direction change or 25 ft past the first) [2]."
+  },
+  {
+   "q": "Should I record the minimum or the average reading?",
+   "a": "Either is allowed; record the thinnest or an average of several within the examination point and keep the same convention [3][1]."
+  },
+  {
+   "q": "Can CMLs be removed?",
+   "a": "Yes, in low-consequence or non-corrosive service, after consulting a corrosion specialist [3][2]."
+  },
+  {
+   "q": "Does Digital Twin Reporting select CML locations?",
+   "a": "No. It displays wall loss on a model; CML selection stays with the inspector and corrosion specialist."
+  }
+ ],
+ "references": [
+  {
+   "title": "Inspectioneering — Condition Monitoring Locations (CMLs)",
+   "url": "https://inspectioneering.com/tag/condition+monitoring+locations"
+  },
+  {
+   "title": "API 570, Piping Inspection Code, 2nd ed. October 1998 (NRC ADAMS ML12090A781)",
+   "url": "https://www.nrc.gov/docs/ML1209/ML12090A781.pdf"
+  },
+  {
+   "title": "API 510, Pressure Vessel Inspection Code, 9th ed. June 2006 (public copy, law.resource.org)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.510.2006.pdf"
+  },
+  {
+   "title": "Inspectioneering — API 570 Piping Inspection Code (topic overview)",
+   "url": "https://inspectioneering.com/tag/api+570"
+  },
+  {
+   "title": "Inspectioneering — API 510 Pressure Vessel Inspection Code (topic overview)",
+   "url": "https://inspectioneering.com/tag/api+510"
+  },
+  {
+   "title": "Inspectioneering Journal — Avoiding 5 Common Pitfalls of Pressure Vessel Thickness Monitoring (Gysbers, 2014)",
+   "url": "https://inspectioneering.com/journal/2014-08-27/4121/avoiding-5-common-pitfalls-of-"
+  },
+  {
+   "title": "API Std 653, Tank Inspection, Repair, Alteration, and Reconstruction, 3rd ed. Dec 2001, Addendum 1 Sept 2003 (public copy, law.resource.org)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.653.2003.pdf"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119, Process safety management (mechanical integrity, paragraph j)",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  }
+ ],
+ "related": [
+  {
+   "label": "API 570 corrosion rate and remaining life",
+   "href": "/blog/api-570-piping-corrosion-rate-and-remaining-life"
+  },
+  {
+   "label": "API 510 inspection interval explained",
+   "href": "/blog/api-510-inspection-interval-explained"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Digital Twin Reporting",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Equipment Tracker",
+   "href": "/free-tools/equipment-tracker"
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "slug": "storage-tank-digital-twin",
+ "kind": "asset",
+ "asset": "Storage tanks",
+ "city": "Storage tanks",
+ "region": "Global",
+ "country": "Worldwide",
+ "countrySlug": "worldwide",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Storage Tank Reporting: UT Shell and Floor Surveys in 3D",
+ "metaTitle": "Storage Tank Digital Twin for UT Thickness Surveys",
+ "description": "Load API 653 tank shell and floor thickness readings as CSV and see wall loss colour-coded on a 3D tank model. Free to try for NDT providers and owners.",
+ "quickAnswer": "A storage tank digital twin is a 3D tank model that carries the readings from a thickness survey, so wall loss is seen by course and position instead of in a spreadsheet. Tanks built to API 650 are inspected in service under API 653 [1], and the damage that drives wall loss is described in API RP 571 [2]. Digital Twin Reporting by Atlantis NDT takes shell readings as a CSV, colours each point against the nominal thickness you enter, and saves the twin for the next survey. Remaining life and intervals stay with the tank inspector.",
+ "keyFacts": [
+  {
+   "label": "In-service code",
+   "value": "API 653 covers steel tanks built to API 650 and API 12C [1]"
+  },
+  {
+   "label": "Guidance outside the US",
+   "value": "EEMUA 159, Edition 6 published April 2025 [3]"
+  },
+  {
+   "label": "US breakout tanks",
+   "value": "49 CFR 195.432 calls up API 653 for in-service breakout tanks [5]"
+  },
+  {
+   "label": "Built-in model",
+   "value": "Storage tank, with shell grid by Location (h1, h2 ...) and readings S1, S2 ..."
+  },
+  {
+   "label": "Input",
+   "value": "UT readings as CSV (Excel saved as CSV; .xlsx not accepted)"
+  },
+  {
+   "label": "Outputs",
+   "value": "PDF report, CSV, JSON and the 3D model as GLB"
+  }
+ ],
+ "industries": [
+  "Tank farms",
+  "Crude terminals",
+  "Refinery tankage",
+  "Chemical storage",
+  "Pipeline breakout tanks"
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why put a tank survey on a 3D model",
+   "paragraphs": [
+    "A tank thickness survey produces hundreds of numbers: readings at fixed heights on each shell course, repeated around the circumference, plus spot checks on nozzles, the roof and the floor. In a spreadsheet those numbers sit in rows. The person reading the report has to rebuild the tank in their head to see that the thin readings cluster near the bottom course on the north side, or along a weld seam, or under a stair landing where water collects.",
+    "A twin does that rebuilding once. Each reading is placed on the model at its height and position and coloured by how much wall has been lost against the nominal thickness. The pattern is visible at a glance, and it stays attached to the tank. When the next survey comes in, it lands on the same model, so the inspector compares like with like instead of matching cell references from two different contractors.",
+    "None of this changes the inspection itself. API 653 sets the minimum requirements for keeping API 650 tanks intact once in service, covering the foundation, bottom, shell, roof, structure, appurtenances and nozzles up to the first flange [1]. The twin is a way of presenting and keeping the shell data that inspection produces."
+   ]
+  },
+  {
+   "id": "damage",
+   "h2": "Where tank walls lose metal",
+   "paragraphs": [
+    "API RP 571 is the reference most US inspectors use for damage mechanisms in refinery equipment, and much of it carries over to petrochemical and other industrial plants [2]. For a tank, the useful exercise is to think about each surface separately, because each one thins for different reasons and each needs a different way of collecting data.",
+    "The floor is usually the first concern. Tank bottoms are often uncoated on the underside and sit on a pad in contact with soil and moisture, and sand pads can support microbiologically influenced corrosion; one Cushing, Oklahoma case found 115 corrosion indications in a floor that already had cathodic protection [4]. The upper side of the floor sees whatever settles out of the stored product, and the bottom course of the shell shares much of the same exposure.",
+    "Shell courses thin from the outside where water is trapped by insulation, coatings that have failed, or details that hold water. Insulated tanks add corrosion under insulation, which Inspectioneering defines as corrosion caused by moisture on the external surface of insulated equipment, in ambient, low and heated service [8]. The roof and the vapour space have their own patterns, and fixed roofs in particular can corrode from the inside where condensation forms."
+   ],
+   "bullets": [
+    "**Floor, soil side:** pitting and general loss from the pad; often invisible until the tank is out of service [4].",
+    "**Floor and bottom course, product side:** loss under water and sludge that collect at the low point.",
+    "**Shell, external:** corrosion at coating breaks and under insulation [8].",
+    "**Roof and upper shell:** loss in the vapour space and at water-holding details."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Codes and rules that frame the data",
+   "paragraphs": [
+    "In the United States, API 653 is the governing practice for in-service API 650 tanks [1]. Outside the US, and alongside API 653 in many plants, EEMUA 159 is the users' guide to inspection, maintenance and repair of above-ground vertical cylindrical steel tanks. Edition 6, published in April 2025, added three integrity assessment levels of increasing complexity and new guidance on settlement assessment, robotics and drones, and stainless and duplex steel tanks [3].",
+    "Two US federal rules bring tank inspection records into scope for regulators. Pipeline operators must inspect in-service atmospheric and low-pressure steel breakout tanks under API 653, excluding its alternative internal inspection interval, and risk-based procedures may not be used to set the internal interval [5]. Process plants covered by OSHA process safety management must keep written mechanical integrity procedures for storage tanks and document each inspection with the date, the equipment identifier, the inspector, a description of the test and the results [6].",
+    "Neither rule tells you what a report must look like. A twin export can carry the fields the PSM standard names, but the inspection record is still the inspector's report under the code. Use the twin as an attachment and a working view, not as a substitute for the signed record."
+   ]
+  },
+  {
+   "id": "collect",
+   "h2": "How tank thickness data is collected",
+   "paragraphs": [
+    "Shell readings are normally taken with a contact ultrasonic thickness gauge. ASTM E797 covers manual pulse-echo contact thickness measurement at temperatures not exceeding 93 °C (200 °F), in materials where the sound velocity is constant and a back-wall echo can be resolved [7]. Hotter tanks need a procedure and probes qualified for the temperature, and readings taken that way should be flagged in the remarks.",
+    "The floor is a different job. When the tank is out of service, floors are usually scanned with magnetic flux leakage to find where the loss is, and the indications are then sized with UT; in the Cushing example, MFL covered 88% of the floor [4]. That produces an indication list, not a regular grid. For the twin, summarise the floor results into the readings you can place, and keep the full MFL map with the inspection report.",
+    "Procedures matter more than software here. A written UT procedure, reviewed by a Level III, sets the probe, couplant, calibration and recording rules that make readings comparable from one survey to the next. Owners who do not have one can get help with [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) before the first baseline survey, so the twin starts from data that can be repeated."
+   ]
+  },
+  {
+   "id": "csv",
+   "h2": "Laying out the CSV for a tank shell",
+   "paragraphs": [
+    "The tank model reads a simple grid. Each row is a height on the shell, named in a Location column as h1, h2 and so on from the bottom up. Each reading column is a position around the circumference, named S1, S2 and onwards. Build the sheet in Excel and save it as CSV; the tool does not accept .xlsx files directly.",
+    "Keep the grid stable. If the baseline survey has 12 positions around the shell, the next one should use the same 12 positions, starting from the same reference point (a nameplate, a manway or a compass bearing) and running in the same direction. Record that convention on the first page of the report so a different crew can follow it. Leave a cell empty rather than typing 0 where a reading could not be taken."
+   ],
+   "table": {
+    "caption": "Example shell grid for one tank (values in inches, illustrative only)",
+    "head": [
+     "Location",
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "S6"
+    ],
+    "rows": [
+     [
+      "h1",
+      "0.482",
+      "0.477",
+      "0.469",
+      "0.481",
+      "0.474",
+      "0.479"
+     ],
+     [
+      "h2",
+      "0.488",
+      "0.486",
+      "0.483",
+      "0.487",
+      "0.485",
+      "0.488"
+     ],
+     [
+      "h3",
+      "0.371",
+      "0.369",
+      "0.372",
+      "0.370",
+      "0.368",
+      "0.371"
+     ],
+     [
+      "h4",
+      "0.312",
+      "0.311",
+      "0.309",
+      "0.312",
+      "0.310",
+      "0.311"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bands",
+   "h2": "Setting wall-loss bands for tanks",
+   "paragraphs": [
+    "The twin colours each reading by its loss against the nominal thickness you enter, in minor, moderate, severe and critical bands that you can adjust. The defaults are a starting point. For a tank, set them with the inspector who will assess the shell, because the number that matters is how close each course is to the minimum thickness the inspector calculates under the code, and that varies course by course with fill height and product.",
+    "Tank shells thin toward the top by design, so a single nominal for the whole tank would make the upper courses look badly corroded. Enter nominal thickness per course, or run a separate twin per course group, so each band is measured against the right original plate. Where the original plate thickness is not known, use the thickness measured at the baseline survey and say so in the report.",
+    "A practical approach is to tie the critical band to the point where the inspector would want a closer look, and the severe band to the point that triggers a planned repair review. The tool only colours the readings. The judgement about what those colours mean for the tank belongs to the API 653 inspector."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "Comparing surveys over time",
+   "paragraphs": [
+    "Because twins are saved to the account, the baseline stays available. When the next survey is done, load the new CSV against the same tank and compare the two colour maps. Points that moved up a band are where the inspector should look first. Points that appear to have gained thickness are usually reading errors, coating included in the reading, or a different position, and they are a reason to check the grid convention before the report goes out.",
+    "The comparison is visual and descriptive. It shows where the metal has changed. It does not convert that change into a rate or a date, and it should not be presented to a client as if it did."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "What the tank twin does not do",
+   "paragraphs": [
+    "Digital Twin Reporting does not calculate remaining life, corrosion rate, minimum required thickness or the next inspection interval. Under API 653 those are the tank inspector's calculations, and for pipeline breakout tanks the interval rules come from 49 CFR 195.432 [5]. The twin does not evaluate settlement, brittle fracture risk or floor remaining thickness from MFL data either.",
+    "Treat the twin as a clear way to show and keep thickness data. The engineering assessment, the repair decision and the next due date stay in the inspector's report."
+   ]
+  },
+  {
+   "id": "users",
+   "h2": "Who uses a tank twin",
+   "paragraphs": [
+    "**NDT service companies** use it to deliver tank surveys that clients can read: a PDF with the colour map for the report, the CSV and JSON for the client's data system, and the GLB model that opens in free 3D viewers. Technicians preparing for the inspector role can study the code side through [API 653 exam preparation](https://atlantisndt.com/api-653-training).",
+    "**Terminal and plant owners** use it to keep every survey of a tank on one model, whichever contractor took the readings. Asking each contractor to deliver the same CSV layout is the simplest way to make that work.",
+    "**Integrity engineers and inspectors** use the colour map to decide where to focus close visual checks and additional readings, then do their calculations in their own tools under the code."
+   ]
+  },
+  {
+   "id": "start",
+   "h2": "Getting started",
+   "paragraphs": [
+    "Create a free Atlantis account at dt.atlantisndt.com, choose the storage tank model, enter the nominal thickness, upload the shell CSV and check the colour map for typing errors before leaving site. Export the PDF and attach it to the inspection report, and save the twin under the client's tank number. For tank surveys near you, post the scope through Request an inspection on NDT-Connect."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the storage tank twin free?",
+   "a": "Yes. Digital Twin Reporting by Atlantis NDT is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account."
+  },
+  {
+   "q": "Can I upload my Excel survey sheet directly?",
+   "a": "Save it as CSV first. The tool reads CSV files; .xlsx files are not accepted directly. Use a Location column (h1, h2 ...) and reading columns (S1, S2 ...)."
+  },
+  {
+   "q": "Does the twin calculate API 653 minimum thickness or remaining life?",
+   "a": "No. Minimum thickness, corrosion rate, remaining life and inspection intervals are calculated by the tank inspector under API 653 [1]. The twin shows wall loss against the nominal you enter."
+  },
+  {
+   "q": "How do I handle courses with different plate thicknesses?",
+   "a": "Enter the nominal for each course group, or build separate twins per course group, so the upper courses are not measured against the thicker bottom plate."
+  },
+  {
+   "q": "Can MFL floor scan results go on the twin?",
+   "a": "Summarise the floor results into readings you can place and keep the full MFL map in the report. MFL finds where floor loss is and UT then sizes it [4]."
+  },
+  {
+   "q": "Which rules apply to pipeline breakout tanks?",
+   "a": "49 CFR 195.432 requires in-service breakout tanks to be inspected under API 653, without its alternative internal inspection interval [5]."
+  },
+  {
+   "q": "Does it work for tanks outside the US?",
+   "a": "Yes. The CSV layout is the same. Many operators outside the US follow EEMUA 159 alongside API 653 [3]."
+  },
+  {
+   "q": "What can I give the client?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as a GLB file that opens in most free 3D viewers."
+  }
+ ],
+ "references": [
+  {
+   "title": "API Std 653 — Tank Inspection, Repair, Alteration, and Reconstruction (November 2014), GlobalSpec record",
+   "url": "https://standards.globalspec.com/std/14639101/std-653"
+  },
+  {
+   "title": "API RP 571 — Damage Mechanisms Affecting Fixed Equipment in the Refining Industry (March 2020), GlobalSpec record",
+   "url": "https://standards.globalspec.com/std/14212974/api-rp-571"
+  },
+  {
+   "title": "EEMUA — New edition (Edition 6) of EEMUA 159 on above ground storage tanks (April 2025)",
+   "url": "https://eemua.org/news/eemua-releases-new-edition-of-its-globally-renowned-guidance-on-above-ground-storage-tanks-–-eemua-1"
+  },
+  {
+   "title": "Chemical Engineering — Reducing soil-side corrosion in aboveground storage tanks (January 2023)",
+   "url": "https://www.chemengonline.com/reducing-soil-side-corrosion-in-abovegound-storage-tanks"
+  },
+  {
+   "title": "49 CFR 195.432 — Inspection of in-service breakout tanks (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.432"
+  },
+  {
+   "title": "OSHA — Process Safety Management, 29 CFR 1910.119",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "Inspectioneering — Corrosion under insulation (CUI) topic page",
+   "url": "https://inspectioneering.com/tag/corrosion+under+insulation"
+  }
+ ],
+ "nearby": [],
+ "related": [
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Digital twin reporting in Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  },
+  {
+   "label": "Digital twin reporting in Lake Charles",
+   "href": "/digital-twin-reporting/lake-charles-la"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

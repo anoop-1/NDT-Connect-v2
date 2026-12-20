@@ -1,0 +1,290 @@
+{
+ "slug": "ndt-job-quoting-guide",
+ "title": "How to Quote an NDT Job: Scoping, Pricing Build-Up and the Assumptions That Protect Your Margin",
+ "metaTitle": "How to Quote an NDT Job: Scope, Price and Assumptions",
+ "description": "How to scope and price an NDT inspection job: RFQ questions, crew rules, labour, overtime, travel, equipment and report time, and the assumptions to write in.",
+ "published": "2026-12-20",
+ "updated": "2026-12-20",
+ "category": "Running an NDT company",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Quote an NDT job by fixing the scope first, then building the price from its parts. Pin down the components, methods, codes, acceptance criteria, access and reporting the client expects. Size the crew by the rules: field radiography needs at least two qualified people [1], and the interpreting technician must be certified at the level your written practice requires [2]. Then add labour at your real cost including overtime beyond 40 hours a week [3], travel at a documented basis such as GSA per diem [4] and the IRS mileage rate [5], equipment, consumables, safety orientation and report time. Finish with written assumptions and exclusions.",
+ "keyTakeaways": [
+  "Most losses on NDT jobs come from scope that was assumed, not priced: access, surface preparation, standby and report revisions.",
+  "Crew size is partly set by regulation; field radiography cannot be quoted as a one-person job [1].",
+  "Overtime is calculated per workweek and cannot be averaged across weeks [3], so long turnaround shifts change your labour cost sharply.",
+  "Use published travel references such as GSA per diem [4] and IRS mileage [5] so travel lines are easy for the client to accept.",
+  "Every quote should end with assumptions, exclusions and validity; they are what you point to when the job changes."
+ ],
+ "sections": [
+  {
+   "id": "scope",
+   "h2": "Start with scope, not with your day rate",
+   "paragraphs": [
+    "The fastest way to lose money in NDT is to answer an email that says \"need UT on some piping next week, send price\" with a day rate. A day rate hides every question that decides whether the job is profitable: how many items, how much access work, what surface condition, which acceptance code, how many reports and who reviews them. Before you price anything, turn the client's request into a written scope that both sides can read the same way.",
+    "A good scope names the assets, the methods and techniques, the extent of examination, the governing code and acceptance criteria, the procedure that will be used, the deliverables and the schedule. If the client cannot answer some of those, that is useful information: you are being asked to help define the job, and that time has value too."
+   ]
+  },
+  {
+   "id": "rfq",
+   "h2": "The questions to ask before pricing",
+   "paragraphs": [
+    "Send these as a short list rather than a long form. Clients answer five clear questions faster than one vague one."
+   ],
+   "bullets": [
+    "**What and how many:** equipment IDs, line numbers, number of welds, CMLs, nozzles or square metres.",
+    "**Method and technique:** for example UT thickness at CMLs, UT shear wave on welds, MT with AC yoke, PT solvent-removable, VT, RT with a specific source or X-ray.",
+    "**Code and acceptance:** the construction or in-service code and the acceptance criteria the client expects you to apply.",
+    "**Procedure:** will you use your procedure or theirs, and does it need client approval before work starts?",
+    "**Access and preparation:** scaffolding, rope access, insulation removal, coating removal and who provides each.",
+    "**Site conditions:** shift pattern, permits, confined space entry, hot surfaces, plant safety orientation and badging.",
+    "**Deliverables:** report format, turnaround time for reports, data files, sketches, photos and who signs.",
+    "**Commercials:** standby terms, minimum charges, overtime basis, travel basis, payment terms and purchase order details."
+   ]
+  },
+  {
+   "id": "buildup",
+   "h2": "Build the price from its parts",
+   "paragraphs": [
+    "Once scope is clear, build cost line by line. Do this even if you finally present a single lump sum or a day rate; the build-up is how you know the number is right. The table lists the elements most small NDT companies need. It deliberately contains no rates: those depend on your region, your people and your market, and any number printed in a generic article would be wrong for half its readers."
+   ],
+   "table": {
+    "caption": "Cost elements in an NDT quote",
+    "head": [
+     "Element",
+     "How to estimate it",
+     "Common miss"
+    ],
+    "rows": [
+     [
+      "Field labour",
+      "Crew size × hours per shift × shifts, at loaded cost (wages, taxes, insurance)",
+      "Travel and orientation hours not counted"
+     ],
+     [
+      "Overtime",
+      "Hours over 40 in each workweek at no less than 1.5 times the regular rate for non-exempt staff [3]",
+      "Averaging long and short weeks"
+     ],
+     [
+      "Per diem and lodging",
+      "Days on site × a stated basis, such as the GSA rate for that location [4]",
+      "Rates differ sharply between cities"
+     ],
+     [
+      "Mileage",
+      "Round-trip distance × the IRS business rate in force [5]",
+      "Daily site-to-hotel driving left out"
+     ],
+     [
+      "Equipment",
+      "Instrument day charge or amortisation, probes, blocks, yokes, sources",
+      "Calibration downtime and spares"
+     ],
+     [
+      "Consumables",
+      "Couplant, penetrant kits, MT particles, film or plates, PPE",
+      "Extra kits for rework and second shifts"
+     ],
+     [
+      "Reporting",
+      "Hours per report × number of reports, plus review time",
+      "Revisions requested after the client review"
+     ],
+     [
+      "Site entry",
+      "Safety orientation, badging, drug testing, credentials such as TWIC where required [6]",
+      "Hours spent waiting at the gate"
+     ],
+     [
+      "Overhead and margin",
+      "Office, prequalification fees, insurance, profit",
+      "Treating margin as optional on small jobs"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "crew",
+   "h2": "Crew size and certification rules you cannot price around",
+   "paragraphs": [
+    "Some crew decisions are not commercial. For radiography at a location other than a permanent radiographic installation, the radiographer must be accompanied by at least one other qualified radiographer or a trained assistant, and radiography may not proceed with only one qualified person present [1]. Radiographers must also be certified through a recognised certification program and assistants must have passed written and practical tests [7]. A one-person RT quote is therefore not a cheaper quote; it is an illegal one.",
+    "For other methods, the written practice decides who may calibrate, examine, interpret and report at each level [2]. If the job needs acceptance decisions against a code, price a certified Level II for that work, not a trainee with a phone line to the office. Where the client asks for a Level III to review procedures or reports, price that time explicitly. Small companies without one in-house often bring in an [outsourced ASNT NDT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) for the review hours and show it as its own line."
+   ]
+  },
+  {
+   "id": "hours",
+   "h2": "Shift length, fatigue limits and what they do to labour cost",
+   "paragraphs": [
+    "Turnaround and outage work runs long shifts, and owners at process safety management sites increasingly apply fatigue limits to contractors as well as their own staff. API RP 755 sets hours-of-service limits for covered facilities; during outages the limit is 14 hours per shift and 182 hours per work-set, and a work-set ends after 34 hours off [8]. The fact sheet also says on-site contractors performing process safety sensitive actions must have equivalent fatigue risk management systems [8].",
+    "That matters for pricing in two ways. First, a client cannot simply ask one technician to cover twenty-hour days, so a 24-hour job needs two crews. Second, nearly every hour beyond the first 40 in a workweek is overtime for non-exempt employees, and hours cannot be averaged over two weeks [3]. Model the whole schedule week by week before you set a day rate for a turnaround."
+   ]
+  },
+  {
+   "id": "labour",
+   "h2": "Setting your labour baseline",
+   "paragraphs": [
+    "Price labour from what you actually pay, not from a competitor's rumoured rate. If you are building a cost model from scratch, public data gives a sanity check: O*NET reports a 2025 median wage of $37.67 per hour for the broader occupational group that includes non-destructive testing specialists [9]. Your loaded cost per hour will be higher once payroll taxes, insurance, training, certification renewals and unbilled time are added.",
+    "Track utilisation honestly. A technician paid for 2,000 hours a year who bills 1,400 means each billed hour must recover the cost of the other 600. Many small companies discover their real margin only after logging timesheets against jobs for a few months, which is why quoting and timekeeping should live in the same system."
+   ]
+  },
+  {
+   "id": "models",
+   "h2": "Day rate, unit rate or lump sum",
+   "paragraphs": [
+    "Each pricing model moves risk to one side. A **day rate** puts productivity risk on the client: if access is poor, they pay for the time. It suits poorly defined scopes and emergency call-outs. A **unit rate** (per weld, per CML, per nozzle, per square metre of scan) shares risk: you carry productivity, the client carries quantity. It suits repeatable work once you know your production rate. A **lump sum** puts nearly all risk on you and should only be offered when scope, access and quantities are fixed in writing.",
+    "Many quotes combine them: a lump sum for mobilisation, unit rates for the examination itself, a day rate for standby and extra work, and reimbursable travel at stated rates. Whatever you choose, state what triggers each line so invoicing is mechanical later."
+   ]
+  },
+  {
+   "id": "assumptions",
+   "h2": "Assumptions and exclusions that protect you",
+   "paragraphs": [
+    "The assumptions section is where you write down everything you priced but cannot control. It turns an argument into a change order. Keep it short, specific and tied to the scope."
+   ],
+   "bullets": [
+    "Scaffolding, insulation removal and surface preparation by others unless listed.",
+    "Access to all items on the agreed dates; standby billed at the stated rate when work is delayed by the client.",
+    "Acceptance against the named code and edition only; other criteria are a change in scope.",
+    "Procedure as submitted; client-requested procedure changes or demonstrations priced separately.",
+    "One round of report comments included; further revisions charged at the reporting rate.",
+    "Site safety orientation, permits and badging hours charged as labour.",
+    "Quote valid for a stated period; travel rates follow the published basis at the time of travel."
+   ]
+  },
+  {
+   "id": "document",
+   "h2": "What the quotation document should look like",
+   "paragraphs": [
+    "A clean quote has a header with your company details and the client's request reference, a one-paragraph scope summary, a price table that mirrors the build-up lines the client will see on the invoice, the assumptions and exclusions, payment terms, validity and a signature block. Attach or reference the procedures you will use and the certifications of the people you plan to send. If the client has a safety programme requirement, note that your company is prequalified or say when it will be; at OSHA process safety management sites the host employer has to evaluate contractor safety performance before selecting you [10].",
+    "If the client needs a procedure written before the job can start, quote it separately rather than burying it. [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) is a distinct deliverable with its own review cycle."
+   ]
+  },
+  {
+   "id": "followup",
+   "h2": "After you send it: follow-up and closing the loop",
+   "paragraphs": [
+    "Send the quote to a named person, confirm it arrived and ask when a decision is expected. Most NDT buyers compare two or three suppliers, and the supplier who answers technical questions quickly often wins at a slightly higher price. If you lose, ask why. A short answer such as \"price\", \"schedule\" or \"we needed RT in-house\" tells you more about your market than any survey.",
+    "When you win, compare the finished job with the build-up. Did the crew hit the production rate you assumed? Were report hours higher than planned? Did standby occur, and was it billed? Two or three of these reviews a quarter will tighten your next quotes more than any pricing formula, because they are based on your own crews and clients rather than averages."
+   ]
+  },
+  {
+   "id": "tools",
+   "h2": "From quote to job to invoice without retyping",
+   "paragraphs": [
+    "Most small NDT companies retype the same information three times: once in the quote, once in the job sheet and again on the invoice. Every retype is a chance to drop a line item. The [free NDT ERP](/free-erp) on NDT-Connect handles quotes, jobs, timesheets and invoices in one place, so the lines you priced become the lines you bill. Reports from the job can be produced with [Digital NDT Reporting](/free-tools/digital-ndt-reporting) on your letterhead.",
+    "Quotes win more often when buyers already know your name. [List your company free on NDT-Connect](/claim) so owners searching the [provider directory](/find-providers) can find your methods and service area before they send an RFQ."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How do I price an NDT inspection job?",
+   "a": "Fix the scope, build cost from labour, overtime, travel, equipment, consumables, site entry and reporting, add overhead and margin, then present it with written assumptions and exclusions."
+  },
+  {
+   "q": "What are typical NDT day rates?",
+   "a": "They vary by region, method, certification level and market, so no single figure is reliable. Build your own from loaded labour cost and utilisation; public wage data such as O*NET gives a baseline [9]."
+  },
+  {
+   "q": "Can one radiographer do field RT alone?",
+   "a": "No. Field radiography requires at least one other qualified radiographer or trained assistant present [1]."
+  },
+  {
+   "q": "How should I charge overtime on an NDT quote?",
+   "a": "State the overtime basis. For non-exempt employees, hours over 40 in a workweek must be paid at no less than 1.5 times the regular rate, with no averaging across weeks [3]."
+  },
+  {
+   "q": "What travel rates should I use?",
+   "a": "Use a published basis the client recognises, such as GSA per diem for lodging and meals [4] and the IRS standard mileage rate [5], or the client's own travel policy."
+  },
+  {
+   "q": "Should I quote a lump sum or a day rate?",
+   "a": "Lump sum only when scope, quantities and access are fixed. Day rates suit undefined or emergency work; unit rates suit repeatable examinations."
+  },
+  {
+   "q": "What should be in the assumptions section?",
+   "a": "Access and preparation by others, standby terms, acceptance code and edition, procedure basis, report revisions included, site entry hours and validity."
+  }
+ ],
+ "references": [
+  {
+   "title": "eCFR — 10 CFR 34.41 Conducting industrial radiographic operations",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34/subpart-D/section-34.41"
+  },
+  {
+   "title": "ASNT — 10 Key \"Shalls\" of SNT-TC-1A",
+   "url": "https://www.asnt.org/standards-publications/blog/10-key-shalls-of-snt-tc-1a"
+  },
+  {
+   "title": "U.S. DOL — Fact Sheet #23: Overtime pay requirements of the FLSA",
+   "url": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay"
+  },
+  {
+   "title": "GSA — Per diem rates",
+   "url": "https://www.gsa.gov/travel/plan-book/per-diem-rates"
+  },
+  {
+   "title": "IRS — Standard mileage rates",
+   "url": "https://www.irs.gov/tax-professionals/standard-mileage-rates"
+  },
+  {
+   "title": "TSA — Transportation Worker Identification Credential (TWIC)",
+   "url": "https://www.tsa.gov/for-industry/twic"
+  },
+  {
+   "title": "eCFR — 10 CFR 34.43 Training (industrial radiography)",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34/subpart-D/section-34.43"
+  },
+  {
+   "title": "API — RP 755 fact sheet (fatigue risk management)",
+   "url": "https://API.org/-/media/Files/Oil-and-Natural-Gas/Refining/Process Safety/RP-755-Fact-Sheet.pdf"
+  },
+  {
+   "title": "O*NET OnLine — 17-3029.01 Non-Destructive Testing Specialists",
+   "url": "https://www.onetonline.org/link/summary/17-3029.01"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119 Process safety management",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  }
+ ],
+ "related": [
+  {
+   "label": "Free NDT ERP (quotes to invoices)",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Digital NDT Reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request NDT services",
+   "href": "/request-service"
+  }
+ ]
+}

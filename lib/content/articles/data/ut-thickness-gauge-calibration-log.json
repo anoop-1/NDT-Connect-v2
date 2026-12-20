@@ -1,0 +1,307 @@
+{
+ "slug": "ut-thickness-gauge-calibration-log",
+ "title": "UT Thickness Gauge Calibration Log: ASTM E797 Set-Up, Daily Checks and What to Record",
+ "metaTitle": "UT Thickness Gauge Calibration Log: E797 Daily Checks",
+ "description": "How to calibrate a UT thickness gauge to ASTM E797 practice, what daily and periodic checks to run, and the calibration log fields an auditor expects to see.",
+ "published": "2026-12-20",
+ "updated": "2026-12-20",
+ "category": "Equipment & reporting",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "A UT thickness gauge needs two kinds of control. **Field calibration** sets sound velocity and zero on reference pieces of the same material before the survey, normally a two-point set-up on a thick and a thin standard [2], within the scope of ASTM E797, which covers contact pulse-echo readings up to 93 °C (200 °F) [1]. **Periodic certification** confirms the gauge and transducer together still meet the maker's tolerance against traceable standards [4]. A good log records both, plus the transducer, blocks, couplant, temperature and every verification reading.",
+ "keyTakeaways": [
+  "ASTM E797 covers manual contact pulse-echo thickness readings up to 93 °C (200 °F) on materials with constant sound velocity [1].",
+  "Two-point calibration on thick and thin samples of the same material fixes both velocity and zero [2].",
+  "Certification applies to the gauge and transducer as a pair; a different probe needs its own check [4].",
+  "ISO 9001 asks for equipment calibrated or verified at specified intervals, identified and safeguarded [5].",
+  "Log the set-up and every verification reading so a later reader can trust or reject the survey data."
+ ],
+ "sections": [
+  {
+   "id": "scope",
+   "h2": "What ASTM E797 covers, and what it leaves to your procedure",
+   "paragraphs": [
+    "ASTM E797/E797M is a practice for measuring thickness with the manual ultrasonic pulse-echo contact method at temperatures not exceeding 93 °C (200 °F) [1]. It applies to any material in which sound travels at a constant velocity and gives a resolvable back-wall echo, and it is written primarily for flat components with parallel surfaces, with limited applicability to non-parallel or concentric surfaces such as small-bore pipe [1]. Its stated use is indirect thickness measurement from one side, including detection of wall thinning in process equipment caused by corrosion and erosion [1].",
+    "What E797 does not do is set a calibration interval or a log format for your company. Those belong in your written procedure, your quality system and, where the work is for a process plant, the owner's mechanical integrity programme. This article gives a practical layout that satisfies all three: the set-up record taken before every survey, the in-shift verification checks, and the periodic certification of the instrument itself.",
+    "Keep one distinction clear from the start. **Calibration** in the field sense means adjusting the instrument (velocity and zero) so it reads correctly on known standards. **Certification** means documenting that the gauge and probe, as a system, measure within tolerance under stated conditions [4]. Auditors ask for both, and a gauge with a valid certificate but no recorded field set-up still produces readings nobody can defend."
+   ]
+  },
+  {
+   "id": "twopoint",
+   "h2": "Field calibration: the two-point set-up",
+   "paragraphs": [
+    "Sound velocity varies between alloys and with temperature, and the instrument also has a zero offset that covers delays in the probe, cable and couplant. The practical way to fix both is a two-point calibration. Use two samples of the same material as the part, ideally with the same surface finish, whose thicknesses are precisely known; they do not need to be commercial blocks [2]. Their thickness ratio should be at least 2:1, with 5:1 being better, and both must sit inside the gauge's range [2].",
+    "Calibrate velocity on the thick sample by entering its known thickness, then calibrate zero on the thin sample the same way; the gauge solves for velocity and zero from the two thicknesses and their transit times, and the values can be stored as a set-up [2]. After that, check one or more standards of intermediate thickness. If the error grows with thickness, suspect velocity; if it is a constant offset, suspect zero [2]. Poor coupling, a typing error or a standard outside the valid range are the usual causes, and the fix is to repeat the two-point calibration [2].",
+    "Zero offset depends on transducer type, cable length and measurement mode and must be reset whenever the transducer type changes [3]. Where velocity is unknown, two standards of different known thickness establish both values [3]."
+   ],
+   "bullets": [
+    "Record both block thicknesses, their serial numbers and the material they are made from.",
+    "Record the velocity and zero values the gauge calculated, or the stored set-up name.",
+    "Record at least one intermediate verification reading and its deviation from the known value.",
+    "Record the transducer model, frequency and serial number and the cable used."
+   ]
+  },
+  {
+   "id": "errors",
+   "h2": "The error sources your log has to capture",
+   "paragraphs": [
+    "Temperature changes sound velocity, far more in plastics than in metals [3]. Measuring hot steel with a room-temperature velocity setting introduces error, so the log needs the surface temperature at calibration and at the readings. Above about 50 °C (125 °F) standard contact probes can be damaged and delay-line or high-temperature probes are used, and above about 100 °C (200 °F) special couplants are recommended [3]. Remember the E797 ceiling of 93 °C (200 °F) [1]; work above it falls outside that practice and your procedure has to say what governs instead.",
+    "Surface condition matters. Rough or corroded contact surfaces raise the minimum measurable thickness, add variation in couplant thickness and distort echoes, and severe roughness can rule out echo-to-echo measurement [3]. On curved parts the probe should sit on the centreline as close to normal as possible, smaller probes suit smaller radii, and excess couplant can form a fillet that produces false echoes [3]. Inconsistent couplant layers and tilted probes degrade repeatability [3].",
+    "Coatings need a stated mode. In multiple-echo mode on painted surfaces the echoes come from the metal, so the paint layer is effectively excluded [3]. If the technician switches modes during a survey, the log must say so, because single-echo readings through paint include the coating.",
+    "Probe type affects precision. Dual-element transducers are mainly for corrosion surveys and are generally not recommended for precision gauging because of possible zero drift and timing errors tied to V-path correction [3]. That is acceptable for wall-loss surveys, but it is a reason to verify zero more often during a long shift with a dual probe."
+   ]
+  },
+  {
+   "id": "daily",
+   "h2": "A daily and in-shift verification routine",
+   "paragraphs": [
+    "Nothing in E797 as summarised on the ASTM page fixes a check frequency [1], and manufacturer guidance is to verify calibration periodically according to the instructions for the instrument [3]. Most written procedures therefore set a routine. The schedule below is a sensible default for a corrosion survey crew; adopt or tighten it in your own procedure, and follow the client's specification where it is stricter."
+   ],
+   "table": {
+    "caption": "Example verification schedule for a UT thickness survey (procedure-defined, not quoted from a standard)",
+    "head": [
+     "When",
+     "Check",
+     "Record"
+    ],
+    "rows": [
+     [
+      "Start of shift",
+      "Two-point calibration on thick and thin standards of the part material",
+      "Block IDs, thicknesses, velocity, zero, probe serial"
+     ],
+     [
+      "After calibration",
+      "Read an intermediate standard",
+      "Known value, reading, deviation"
+     ],
+     [
+      "Probe, cable or battery change",
+      "Repeat calibration",
+      "Time, reason, new values"
+     ],
+     [
+      "Surface temperature changes noticeably",
+      "Recalibrate at the new temperature",
+      "Temperature, new velocity"
+     ],
+     [
+      "Every few hours and at end of shift",
+      "Re-read the verification standard",
+      "Reading and deviation; pass or fail"
+     ],
+     [
+      "Any failed verification",
+      "Quarantine readings since the last good check",
+      "Locations to re-measure, cause found"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cert",
+   "h2": "Periodic certification and traceability",
+   "paragraphs": [
+    "Field calibration proves the set-up on the day. Certification proves the instrument. A calibration certificate documents measurement accuracy under specific test conditions; manufacturers usually calibrate with reference standards traceable to NIST and compare results with their tolerance for gauge, transducer, set-up and material [4]. Accuracy depends on the gauge and transducer together, so the system is certified as a pair, and a certificate only describes performance under the stated conditions with the transducer tested; worn or overheated transducers may behave differently [4]. The user remains responsible for verifying accuracy to the level the job needs, which is normally done by checking readings on standards of known thickness [4].",
+    "ISO 9001 clause 7.1.5.2 asks that measuring equipment be calibrated or verified, or both, at specified intervals or before use, against standards traceable to international or national standards, or that the basis for calibration be retained as documented information where none exists [5]. The equipment must be identified so its status can be determined and safeguarded from adjustment, damage or deterioration that would invalidate the calibration [5]. When equipment is found unfit, the organisation must determine whether previous results were affected and act accordingly [5]. IAEA quality guidance makes the same points: identify equipment so its calibration status can be monitored, calibrate or verify it at specified intervals against traceable standards, and protect it from adjustments that would breach that status [8].",
+    "If you work inside an accredited laboratory, ISO/IEC 17025 goes further. It requires a calibration programme that is reviewed and adjusted as necessary, labelling of calibration status, intermediate checks where needed to maintain confidence, and equipment records that include identity and software or firmware version, manufacturer and serial number, location, calibration dates and results, acceptance criteria, due date, maintenance and any damage or repair [6]."
+   ]
+  },
+  {
+   "id": "log",
+   "h2": "Calibration log layout: the fields that matter",
+   "paragraphs": [
+    "A thickness log has two layers: a header that describes the instrument system and set-up, and a running table of verifications. The header should be filled once per survey or per shift; the running table grows as checks are made. Keep raw entries; do not overwrite a failed check with a later pass."
+   ],
+   "table": {
+    "caption": "Suggested fields for a UT thickness gauge calibration log",
+    "head": [
+     "Field",
+     "Why it is needed"
+    ],
+    "rows": [
+     [
+      "Gauge make, model, serial, firmware",
+      "Ties readings to a certified instrument; firmware is part of equipment identity under ISO/IEC 17025 [6]"
+     ],
+     [
+      "Certificate number and due date",
+      "Shows the instrument was in calibration on the day [5]"
+     ],
+     [
+      "Transducer model, frequency, serial",
+      "Certification is for the gauge-probe pair [4]"
+     ],
+     [
+      "Calibration blocks: IDs, material, thicknesses",
+      "Evidence of a two-point set-up on the right material [2]"
+     ],
+     [
+      "Velocity and zero values or set-up name",
+      "Lets a reviewer repeat the calculation [2]"
+     ],
+     [
+      "Measurement mode and couplant",
+      "Mode decides whether coating is included [3]"
+     ],
+     [
+      "Surface temperature at calibration and survey",
+      "Temperature changes velocity [3]"
+     ],
+     [
+      "Verification readings, time, deviation, pass/fail",
+      "Shows control during the shift"
+     ],
+     [
+      "Technician name and certification level",
+      "Identity of the person who performed the work"
+     ],
+     [
+      "Actions after any failed check",
+      "Required review of earlier results [5]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cml",
+   "h2": "Linking the log to thickness data at CMLs",
+   "paragraphs": [
+    "For refineries and chemical plants under OSHA process safety management, inspections and tests on process equipment must be documented with the date, the name of the person who did the work, the serial number or other identifier of the equipment inspected, a description of the inspection and the results [7]. Thickness readings at condition monitoring locations feed that record. A reviewer who sees a sudden drop at one CML will ask which gauge, probe and calibration produced it, and the answer must be one lookup away.",
+    "The simplest control is a calibration ID on every page of readings: the survey sheet carries the set-up reference and the time of the last good verification, and the calibration log carries the same reference. When a verification fails, the readings taken since the last pass are flagged for re-measurement rather than silently corrected.",
+    "Procedures for thickness surveys are usually written or approved by a Level III. If your crew lacks one, [procedure writing support](https://atlantisndt.com/consulting/ndt-technical-procedure-development) can set the calibration and verification steps in a form auditors accept."
+   ]
+  },
+  {
+   "id": "findings",
+   "h2": "Common audit findings on thickness gauge records",
+   "paragraphs": [
+    "The same handful of findings recur in client and registrar audits of thickness work. Each is cheap to prevent and expensive to defend after the fact."
+   ],
+   "bullets": [
+    "Gauge certificate valid, but the transducer used on the job was not the one certified with it [4].",
+    "Calibration done on a carbon steel step wedge while the survey was on stainless or another alloy, with no velocity adjustment [2].",
+    "No intermediate verification reading after the two-point set-up, so a zero error went unnoticed [2].",
+    "Hot surfaces surveyed with a room-temperature velocity, and no temperature recorded [3].",
+    "Mode changes on coated areas not recorded, so some readings include paint thickness [3].",
+    "Instrument past its certification due date with no tag or status label on the case [5].",
+    "Failed end-of-shift check with no review of the readings taken earlier in the day [5]."
+   ]
+  },
+  {
+   "id": "tools",
+   "h2": "Keeping the log and the due dates without spreadsheets",
+   "paragraphs": [
+    "Paper logs fail at the handover: the certificate due date lives on one sheet, the probe serial on another, and the reminder lives in someone's head. NDT-Connect offers free tools that cover the routine parts. [Calibration Reminders](/free-tools/calibration-reminder) sends email reminders before an instrument falls out of calibration. The [Equipment Tracker](/free-tools/equipment-tracker) keeps a register of gauges, probes and blocks with serials, issuance and calibration dates, so the gauge-probe pairing and the block IDs are recorded once and reused.",
+    "For the readings themselves, [Digital NDT Reporting](/free-tools/digital-ndt-reporting) produces UT reports on your letterhead with Word and PDF export, so the instrument, probe and calibration reference print on every report. Where thickness data is collected over a tank shell, exchanger tubes or a pipeline, [Digital Twin Reporting](/digital-twin-reporting) displays wall loss against the nominal thickness you enter on a 3D model; the qualified inspector still determines corrosion rate and remaining life under the governing code.",
+    "Technicians who need to refresh the theory behind velocity, zero and mode selection can work through [online UT Level I and II courses](https://atlantisndt.com/ndt-training-online) before the next survey season."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does ASTM E797 say how often to calibrate a thickness gauge?",
+   "a": "The ASTM summary of E797 gives scope and use, including the 93 °C (200 °F) limit, but no check interval [1]. Set the frequency in your written procedure and follow any stricter client specification."
+  },
+  {
+   "q": "What is a two-point calibration?",
+   "a": "Velocity is set on a thick sample and zero on a thin sample of the same material, ideally at a thickness ratio of at least 2:1, so the gauge can solve for both values [2]."
+  },
+  {
+   "q": "Can I use a carbon steel step wedge for a stainless steel survey?",
+   "a": "Only if velocity is then set for stainless. Measuring a material other than the calibration reference requires a velocity recalibration [4]."
+  },
+  {
+   "q": "Do I need a new calibration when I change transducers?",
+   "a": "Yes. Zero offset depends on transducer type, cable and mode and must be reset when the transducer type changes [3], and certification covers the gauge-probe pair [4]."
+  },
+  {
+   "q": "What should happen when an end-of-shift check fails?",
+   "a": "Treat readings since the last passing check as suspect, determine whether they were affected and re-measure as needed; ISO 9001 requires this review when equipment is found unfit [5]."
+  },
+  {
+   "q": "What equipment details does ISO/IEC 17025 require in records?",
+   "a": "Identity including firmware, maker, type and serial, location, calibration dates and results, acceptance criteria, next due date, maintenance and any damage or repair [6]."
+  },
+  {
+   "q": "Is ultrasonic thickness gauging covered by OSHA PSM?",
+   "a": "PSM requires inspections and tests on covered process equipment to be documented with date, inspector, equipment identifier, description and results [7]; thickness surveys are part of that record."
+  }
+ ],
+ "references": [
+  {
+   "title": "ASTM International — E797/E797M-21 Standard Practice for Measuring Thickness by Manual Ultrasonic Pulse-Echo Contact Method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "Evident — Velocity and zero calibration (thickness gauge tutorial)",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/thickness-gauge/zero-calibration"
+  },
+  {
+   "title": "Evident — Theory and application of precision ultrasonic thickness gaging (white paper)",
+   "url": "https://ims.evidentscientific.com/en/learn/white-papers/theory-and-application-of-precious-ultrasonic-thickness-gaging"
+  },
+  {
+   "title": "Evident — Calibration certification of ultrasonic thickness gauges",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/thickness-gauge/calibration-certification"
+  },
+  {
+   "title": "Auditor Training Online — ISO 9001 clause 7.1.5.2 measurement traceability",
+   "url": "https://blog.auditortrainingonline.com/blog/iso-9001-7-1-5-2-measurement-traceability"
+  },
+  {
+   "title": "ISO/IEC 17025:2017 General requirements for the competence of testing and calibration laboratories (text incorporated by reference, law.resource.org)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.17025.2017.pdf"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119 Process safety management of highly hazardous chemicals",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "IAEA — Control of monitoring and measuring devices (TCS-33 guidance)",
+   "url": "https://www-pub.iaea.org/mtcd/publications/pdf/tcs-33_cd_web/hmtl/_pur/content/41.html"
+  }
+ ],
+ "related": [
+  {
+   "label": "Calibration Reminders (free)",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Equipment Tracker (free)",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Digital NDT Reporting (free)",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Digital Twin Reporting",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Flaw detector performance checks (ASTM E317)",
+   "href": "/blog/ut-flaw-detector-performance-checks-astm-e317"
+  }
+ ]
+}

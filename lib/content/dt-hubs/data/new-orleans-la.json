@@ -1,0 +1,329 @@
+{
+ "slug": "new-orleans-la",
+ "kind": "city",
+ "city": "New Orleans",
+ "region": "Louisiana",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery, LNG and Crude Storage Reporting in New Orleans, Louisiana",
+ "metaTitle": "Digital Twin NDT Reports in New Orleans, LA (River & LNG)",
+ "description": "Free digital twin reporting for New Orleans area refineries, LNG plants and crude tank farms. Upload UT thickness CSVs and see wall loss on a 3D model.",
+ "quickAnswer": "The lower Mississippi around New Orleans holds five refineries with more than 1.3 million barrels per calendar day of crude capacity between them [1], the Plaquemines LNG export plant [2], and LOOP's crude storage hub at Clovelly [4]. Their piping, exchangers, boilers and above-ground tanks all get ultrasonic thickness surveys. Digital Twin Reporting by Atlantis NDT loads each survey from a CSV, colours wall loss on a 3D model of the asset and saves it to your account. It is free to try for New Orleans area NDT companies and asset owners.",
+ "keyFacts": [
+  {
+   "label": "River refineries",
+   "value": "Garyville 617,000, Norco (Shell) 231,153, Norco (Valero) 215,000, Chalmette 190,000, Meraux 125,000 b/cd [1]"
+  },
+  {
+   "label": "LNG",
+   "value": "Plaquemines Phase 1 operating at 1.88 Bcf/d; Phase 2 under construction [2]"
+  },
+  {
+   "label": "Crude storage",
+   "value": "LOOP: over 80 million barrels in salt caverns and above-ground tanks [4]"
+  },
+  {
+   "label": "Petrochemicals",
+   "value": "Union Carbide (Dow) St. Charles Operations, 2,000 acres at Hahnville [5]"
+  },
+  {
+   "label": "Key rules",
+   "value": "49 CFR 193 for LNG [6]; 49 CFR 195 breakout tanks to API 653 [7]; OSHA PSM [8]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "River refineries",
+  "LNG export",
+  "Crude tank farms",
+  "Petrochemicals",
+  "Pipelines"
+ ],
+ "sections": [
+  {
+   "id": "region",
+   "h2": "The New Orleans industrial river",
+   "paragraphs": [
+    "From Garyville down to Plaquemines Parish, the Mississippi is lined with plants that need regular thickness surveys. EIA's 2026 refinery survey lists Marathon's Garyville refinery at 617,000 barrels per calendar day, Shell's Norco refinery at 231,153, Valero's New Orleans refinery at Norco at 215,000, the Chalmette refinery at 190,000 and Valero's Meraux refinery at 125,000 [1].",
+    "Below the city, Venture Global's Plaquemines LNG shipped its first cargo on December 26, 2024 [3]. FERC lists Phase 1 as operating at 1.88 Bcf/d and Phase 2, also 1.88 Bcf/d, as under construction [2]. Upriver at Hahnville, Union Carbide, a Dow subsidiary, has run the 2,000-acre St. Charles Operations petrochemical complex since 1966 [5].",
+    "To the south-west, LOOP operates what Louisiana's transport department calls the largest privately owned crude oil storage facility in the country, with capacity over 80 million barrels at Galliano, in salt caverns at the Clovelly Dome Storage Terminal and in above-ground tanks at the Clovelly Tank Facility [4]."
+   ],
+   "table": {
+    "caption": "Selected New Orleans area plants and terminals",
+    "head": [
+     "Site",
+     "Location",
+     "Capacity or size",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Garyville refinery (Marathon)",
+      "Garyville",
+      "617,000 b/cd",
+      "[1]"
+     ],
+     [
+      "Norco refinery (Shell)",
+      "Norco",
+      "231,153 b/cd",
+      "[1]"
+     ],
+     [
+      "New Orleans refinery (Valero)",
+      "Norco",
+      "215,000 b/cd",
+      "[1]"
+     ],
+     [
+      "Chalmette refinery",
+      "Chalmette",
+      "190,000 b/cd",
+      "[1]"
+     ],
+     [
+      "Meraux refinery (Valero)",
+      "Meraux",
+      "125,000 b/cd",
+      "[1]"
+     ],
+     [
+      "Plaquemines LNG Phase 1 / Phase 2",
+      "Plaquemines Parish",
+      "1.88 Bcf/d operating / 1.88 Bcf/d under construction",
+      "[2]"
+     ],
+     [
+      "LOOP Clovelly storage",
+      "Galliano",
+      "Over 80 million barrels",
+      "[4]"
+     ],
+     [
+      "St. Charles Operations (Union Carbide)",
+      "Hahnville",
+      "2,000 acres",
+      "[5]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "refineries",
+   "h2": "Refinery piping and exchangers along the river",
+   "paragraphs": [
+    "Five refineries mean thousands of piping circuits and hundreds of exchanger bundles, most of them inspected on fixed monitoring locations and at turnarounds. Those two asset types carry most of the thickness data a New Orleans contractor produces. Utility boilers and steam condensers in the same plants add more, and both have their own built-in models.",
+    "For piping, the circuit's monitoring locations become the Location rows in the CSV and the readings around each location become the S columns. A straight run fits the built-in pipeline model; a complex circuit is better shown on a GLB model of the isometric. For exchangers, the twin reads one row per measurement with tube ID, axial position, clock position, nominal and measured wall, which is the natural output of a tube inspection.",
+    "The value comes on the second and third survey. With the twin saved under the equipment tag, the inspector opens the last map before the turnaround and sees which bundle rows or which elbows were already in the severe band."
+   ]
+  },
+  {
+   "id": "lng",
+   "h2": "Plaquemines LNG: which equipment a twin fits",
+   "paragraphs": [
+    "Plaquemines is built in blocks. EIA describes each phase as nine blocks of two liquefaction trains, 18 trains per phase [3]. Each block repeats the same pretreatment, exchangers, piping and utilities, which makes it a good fit for saved twins: the same equipment tag pattern, the same monitoring locations, and a direct comparison between blocks.",
+    "The twin suits ambient-temperature equipment that gets external ultrasonic thickness work: feed and fuel gas piping, amine and dehydration units, air coolers and exchangers, utility boilers and ambient tanks. The cryogenic LNG storage tanks are a different case and are managed under the facility's own integrity programme. Federal safety standards for LNG facilities that serve pipeline transport are in 49 CFR Part 193 [6]; the twin does not change what that rule requires."
+   ]
+  },
+  {
+   "id": "loop",
+   "h2": "Crude tank farms at Clovelly and on the river",
+   "paragraphs": [
+    "Salt caverns are not surveyed with a thickness gauge, but the Clovelly Tank Facility and the tank farms inside the river refineries are [4]. Shell thickness readings fit the built-in tank model with a Location column for each course (h1, h2 ...) and reading columns for positions around the shell (S1, S2 ...).",
+    "Where a tank is a PHMSA-regulated breakout tank, 49 CFR 195.432 requires inspection of in-service atmospheric steel breakout tanks to API Std 653 and does not allow API 653's risk-based alternative internal interval to set the internal inspection date [7]. The twin keeps the shell picture from each inspection; the inspection itself, and the decision on the next one, stay with the API 653 inspector.",
+    "LOOP's 48-inch bi-directional Main Oil Line links the offshore terminal to shore [4]. Onshore pipeline segments and station piping with fixed readings can be shown on the pipeline model in the same way."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Rules that apply to New Orleans plants",
+   "paragraphs": [
+    "Refineries and chemical plants handling highly hazardous chemicals above threshold quantities follow OSHA's process safety management standard. It requires inspection and testing of process equipment to recognized and generally accepted good engineering practice and a record of each inspection with the date, inspector, equipment identifier, description and results [8]. A twin export attached to the report is a convenient way to show the results; it does not replace the record.",
+    "LNG facilities covered by pipeline safety law follow 49 CFR Part 193 [6]. Hazardous liquid pipelines and breakout tanks follow 49 CFR Part 195 [7]. LOOP's offshore and onshore operations are regulated at state level by the Louisiana Offshore Terminal Authority, created by statute in 1972 [4]."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From the gauge to the saved twin",
+   "paragraphs": [
+    "Field work does not change. Readings are taken to the client's procedure; ASTM E797 sets out manual contact pulse-echo thickness measurement from one side and applies to material not above 93 °C (200 °F) [10], so hot lines need a high-temperature procedure."
+   ],
+   "bullets": [
+    "Record readings in Excel using the plant's monitoring location names.",
+    "Save as CSV; direct .xlsx upload is not supported.",
+    "Pick the asset model (tank, exchanger, pipeline, boiler, condenser) or upload a GLB.",
+    "Enter the nominal thickness from the data sheet and confirm the bands.",
+    "Review the colour map for missing points and keying errors before leaving site.",
+    "Export the PDF report, CSV or JSON data and the GLB model for the report pack.",
+    "Save the twin under the equipment tag for the next survey."
+   ]
+  },
+  {
+   "id": "storms",
+   "h2": "Hurricanes and the post-storm comparison",
+   "paragraphs": [
+    "Hurricane Ida came ashore near Port Fourchon as a Category 4 storm on August 29, 2021. At least nine refineries shut down or cut production, and Gulf Coast refinery inputs fell by 1.6 million barrels per day between the weeks ending August 27 and September 3 [9]. Port Fourchon is also where LOOP's onshore booster station sits [4].",
+    "After a storm, owners need a fast answer on whether exposed piping and tank shells have changed. A twin that holds the last pre-storm survey is a ready baseline: readings taken at the same points after the storm load onto the same model, and the comparison is on file for the insurer and the regulator."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "What the twin calculates, and how to set its bands",
+   "paragraphs": [
+    "The twin compares each reading with the nominal thickness you enter and colours the result in minor, moderate, severe and critical bands that you can adjust to the client's limits. It does not calculate corrosion rate, remaining life, minimum required thickness or inspection intervals. Those belong to the qualified inspector under API 570, API 510 or API 653 and the owner's procedures.",
+    "The twin's four bands are percentages of wall lost against nominal. The right thresholds depend on the asset and the owner's integrity limits, so agree them before the first upload. A common approach is to align the severe and critical bands with the points at which the owner's procedure calls for an engineering review or a repair evaluation, and to keep minor and moderate as early warnings.",
+    "Service matters. Crude and sour water piping in a river refinery, insulated lines exposed to humid coastal air, and tank bottoms and lower shell courses where water settles out tend to show localised loss rather than uniform thinning. A few readings in the severe band on one elbow can matter more than a moderate average across a circuit. The model makes that pattern visible; the inspector decides what it means.",
+    "Write the band limits on the PDF export so a reader months later knows what the colours meant on the day."
+   ]
+  },
+  {
+   "id": "blocks",
+   "h2": "Comparing repeated units with saved twins",
+   "paragraphs": [
+    "Repetition is common on the river. Plaquemines repeats the same liquefaction block layout across each phase [3], and the refineries run parallel trains of exchangers and pumps. Saving one twin per equipment tag, with the same Location and S labels on each, lets an inspector put two blocks or two parallel bundles side by side.",
+    "That comparison is often the quickest way to spot a process problem. If one exchanger in a parallel pair shows severe loss in the same rows while its twin is still minor, the difference is usually in flow, temperature or chemistry rather than in the metal. The finding goes to the process engineer with the two models attached."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For New Orleans NDT companies",
+   "paragraphs": [
+    "Contractors working the river plants, the LNG site and the terminals can add a colour-coded 3D model to every thickness report at no cost with a free Atlantis account. Saved twins make repeat work faster: the next crew opens the last survey, sees the layout and takes readings at the same points.",
+    "Clients will still ask for qualified people and written procedures. Companies tightening their programme can look at [outsourced ASNT Level III support](https://atlantisndt.com/consulting/ndt-consulting-level-iii), [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) and [API 653 tank inspector exam preparation](https://atlantisndt.com/api-653-training). NDT-Connect's free certificate manager, calibration reminders and equipment tracker cover the paperwork behind each job."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For refinery, terminal and LNG owners",
+   "paragraphs": [
+    "Owners can ask contractors to deliver the CSV and GLB with each report, or load the data themselves. Over several turnarounds the saved twins become a quick visual history of each circuit, bundle and tank. They sit alongside the inspection data management system, not in place of it, and they leave rate, life and interval decisions where the code puts them.",
+    "A simple rule helps: one equipment tag, one saved twin, the same reading labels every time. When a contractor changes, the new crew inherits the layout and the history instead of starting a fresh spreadsheet, and the comparison across years survives the change."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for New Orleans contractors?",
+   "a": "Yes. It is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I use it on the LNG storage tanks at Plaquemines?",
+   "a": "It is meant for equipment that gets external thickness surveys, such as piping, exchangers, boilers and ambient tanks. Cryogenic LNG tanks are managed under the facility’s own integrity programme under 49 CFR Part 193 [6]."
+  },
+  {
+   "q": "Does the twin work for breakout tanks at a crude terminal?",
+   "a": "Yes, for showing shell readings by course and position. The inspection still follows API Std 653 as 49 CFR 195.432 requires [7]."
+  },
+  {
+   "q": "Does it calculate corrosion rate or remaining life?",
+   "a": "No. It shows wall loss against the nominal thickness you enter. Rates, remaining life, minimum thickness and intervals are the inspector’s calculations under the code."
+  },
+  {
+   "q": "Can I upload my Excel sheet as it is?",
+   "a": "Save it as CSV first. Direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Can one twin hold a whole refinery unit?",
+   "a": "Use one twin per asset, saved under its equipment tag. For a whole circuit with many fittings, upload a GLB model of the isometric so readings sit at their real locations."
+  },
+  {
+   "q": "How do I choose the wall loss bands?",
+   "a": "Agree them with the owner before the first survey, usually aligned with the points where the owner’s procedure calls for engineering review, and keep them fixed between surveys."
+  },
+  {
+   "q": "What files can I hand to the client?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as a GLB file."
+  },
+  {
+   "q": "Can I compare a pre-storm and post-storm survey?",
+   "a": "Yes. Save the pre-storm twin, take post-storm readings at the same locations and load them on the same model."
+  }
+ ],
+ "references": [
+  {
+   "title": "US EIA — Refinery Capacity Report 2026, refinery-level capacity data (as of January 1, 2026)",
+   "url": "https://www.eia.gov/petroleum/refinerycapacity/refcap26.xlsx"
+  },
+  {
+   "title": "FERC — North American LNG export terminals, existing and approved (map, November 17, 2026)",
+   "url": "https://www.ferc.gov/sites/default/files/2026-11/LNG%20Maps%20for%20the%20Web%20%282026-11-17%29%20-%20Exports.pdf"
+  },
+  {
+   "title": "US EIA — The eighth U.S. LNG export terminal, Plaquemines LNG, ships first cargo (January 2025)",
+   "url": "https://www.eia.gov/todayinEnergy/detail.php?id=64224"
+  },
+  {
+   "title": "Louisiana DOTD — Louisiana Offshore Oil Port (LOOP) and the Louisiana Offshore Terminal Authority",
+   "url": "https://www.dotd.la.gov/about/office-of-multimodal-commerce/loop"
+  },
+  {
+   "title": "Dow — Louisiana operations (including St. Charles Operations)",
+   "url": "https://corporate.dow.com/en-us/locations/louisiana"
+  },
+  {
+   "title": "eCFR — 49 CFR Part 193, Liquefied natural gas facilities: federal safety standards",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-193"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "OSHA — 29 CFR 1910.119, Process safety management of highly hazardous chemicals",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "US EIA — Hurricane Ida disrupted crude oil production and refining activity (September 2021)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=49576"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Baton Rouge",
+   "href": "/digital-twin-reporting/baton-rouge-la"
+  },
+  {
+   "name": "Pascagoula",
+   "href": "/digital-twin-reporting/pascagoula-ms"
+  },
+  {
+   "name": "Lake Charles",
+   "href": "/digital-twin-reporting/lake-charles-la"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in New Orleans",
+   "href": "/ndt-services/new-orleans-la"
+  },
+  {
+   "label": "Digital twin reporting",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free NDT ERP for inspection companies",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Free certificate manager",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

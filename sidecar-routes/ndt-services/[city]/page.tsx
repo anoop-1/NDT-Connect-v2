@@ -107,7 +107,8 @@ export default function CityHubPage({ params }: { params: { city: string } }) {
               </div>
             </section>
 
-            {c.country === 'United States' && <AtlantisHandoff kind="consulting" place={c.city} slug={c.slug} />}
+            <AtlantisHandoff kind="consulting" place={c.city} slug={c.slug} />
+            <AtlantisHandoff kind="training" place={c.city} slug={c.slug} />
 
             <ProviderToolsBlock place={c.city} />
 

@@ -1,0 +1,306 @@
+{
+ "slug": "freeport-tx",
+ "kind": "city",
+ "city": "Freeport",
+ "region": "Texas",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin LNG, Chemical and Pipeline Reporting in Freeport, Texas",
+ "metaTitle": "Digital Twin NDT Reporting in Freeport, TX (LNG & Chemicals)",
+ "description": "Free digital twin reporting for Freeport LNG, chemical plant and pipeline thickness surveys. Upload UT readings as CSV and get a colour-coded 3D model.",
+ "quickAnswer": "Freeport packs an LNG export terminal, Dow's largest integrated site, a Strategic Petroleum Reserve storage site and a deep-draft port into one corner of Brazoria County. FERC lists Freeport LNG at 2.38 Bcf/d [1], Dow says its Texas Operations cover 7,000 acres [4], and DOE lists Bryan Mound at 247.1 million barrels of authorized capacity [5]. Their exchangers, boilers, piping and pipelines run on thickness survey programs. Digital Twin Reporting by Atlantis NDT puts each survey on a colour-coded 3D model, free to try.",
+ "keyFacts": [
+  {
+   "label": "LNG export",
+   "value": "Freeport LNG Trains 1-3, 2.38 Bcf/d; Train 4 approved, 0.74 Bcf/d [1]"
+  },
+  {
+   "label": "LNG storage",
+   "value": "Three 160,000 m³ tanks on Quintana Island [2]"
+  },
+  {
+   "label": "Chemicals",
+   "value": "Dow Texas Operations, 7,000 acres [4]"
+  },
+  {
+   "label": "Crude storage",
+   "value": "SPR Bryan Mound, 247.1 million bbl authorized, 19 caverns [5]"
+  },
+  {
+   "label": "Port",
+   "value": "18 operating berths, 56 ft channel, 9 pipelines on property [6]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "LNG plant piping",
+  "Chemical plant exchangers",
+  "Pipelines",
+  "Utility boilers",
+  "Crude storage"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "What Freeport's plants and terminals are",
+   "paragraphs": [
+    "Freeport LNG on Quintana Island has three liquefaction trains; FERC's November 2026 map lists them at 2.38 Bcf/d and shows a fourth train approved but not under construction at 0.74 Bcf/d [1]. Oil & Gas Journal reports 17 million tonnes per year of capacity, all-electric drive motors and three 160,000 cubic metre LNG storage tanks; the third tank returned to service in May 2025 with PHMSA and FERC approval [2].",
+    "Dow's Texas Operations site in Freeport is the company's largest integrated site at 7,000 acres, and Dow says it makes 44% of Dow products sold in the United States [4]. A chemical site that size runs thousands of heat exchangers, process lines and utility boilers.",
+    "Crude storage is the third pillar. DOE's Bryan Mound site, about three miles southwest of Freeport, holds 247.1 million barrels of authorized capacity in 19 salt caverns [5]. Inland at Sweeny, EIA lists Phillips 66's refinery at 264,500 barrels per calendar day [7]. Port Freeport ties them together: TxDOT counts 18 operating berths, a 56-foot channel and nine pipelines carrying crude oil and natural gas on port property [6]."
+   ],
+   "table": {
+    "caption": "Freeport-area assets that generate thickness data",
+    "head": [
+     "Facility",
+     "Figure",
+     "Equipment on survey programs",
+     "Built-in twin model"
+    ],
+    "rows": [
+     [
+      "Freeport LNG, Quintana Island",
+      "2.38 Bcf/d, three trains [1]",
+      "Pretreatment piping, exchangers, feed gas lines",
+      "Pipeline, heat exchanger"
+     ],
+     [
+      "Dow Texas Operations",
+      "7,000 acres [4]",
+      "Process exchangers, piping, boilers",
+      "Heat exchanger, pipeline, boiler"
+     ],
+     [
+      "SPR Bryan Mound",
+      "247.1 million bbl, 19 caverns [5]",
+      "Surface piping, site tanks",
+      "Pipeline, storage tank"
+     ],
+     [
+      "Phillips 66 Sweeny",
+      "264,500 b/cd [7]",
+      "Unit piping, tanks, exchangers",
+      "Pipeline, storage tank, heat exchanger"
+     ],
+     [
+      "Port Freeport",
+      "18 berths, 9 pipelines [6]",
+      "Dock lines",
+      "Pipeline"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "lng",
+   "h2": "LNG plants are not only cryogenic",
+   "paragraphs": [
+    "An LNG terminal's storage tanks get the attention, but much of the plant runs warm. Feed gas pipelines, acid gas removal, dehydration, regeneration heaters, cooling water and utility systems all operate near ambient temperature and corrode in the usual ways. Those systems get periodic ultrasonic thickness readings like any gas plant.",
+    "The insulated cryogenic tanks and lines are a different job. Outer tank shells and the foundations around them can be gridded and measured, but inner containment is inspected by other means. For the warm side of the plant, the twin's pipeline and heat exchanger models fit directly, and odd items such as regeneration heaters or knock-out drums can be loaded as custom GLB models.",
+    "LNG facilities fall under 49 CFR Part 193. Its maintenance subpart asks operators to keep a record of the date and type of each maintenance activity for at least five years, and to keep corrosion-related maps and test or inspection records for as long as the facility is in service [3]. Ultrasonic examination records under section 193.2321 are also kept for the life of the facility [3]. A saved twin with its exported CSV is a convenient way to keep those readings retrievable."
+   ]
+  },
+  {
+   "id": "chem",
+   "h2": "Chemical plant exchangers and process lines",
+   "paragraphs": [
+    "Chemical units differ from refinery units in one way that matters for thickness data: more alloy variety. Carbon steel, stainless grades and higher alloys sit side by side, and each has its own nominal thickness and its own expected damage. Enter the correct nominal for each twin; the colour bands mean nothing if the nominal is wrong.",
+    "Heat exchanger readings load as rows of tube ID, axial position, clock position, nominal and measured thickness. For a chemical site with hundreds of bundles, one twin per exchanger tag, saved under the plant's equipment number, keeps the record searchable. When the bundle is pulled again, load the new CSV on the same layout to see where loss changed.",
+    "Covered chemical processes fall under OSHA's process safety management standard, which requires inspections that follow recognized and generally accepted good engineering practice and a record of each one with the date, the inspector's name, the equipment identifier, a description and the results [8]. Add the inspector and procedure in the twin's report notes so the export carries the full list."
+   ]
+  },
+  {
+   "id": "storage",
+   "h2": "Crude storage, breakout tanks and pipelines",
+   "paragraphs": [
+    "Crude moves through the Freeport area by pipeline and ship. Tanks that act as breakout tanks in a hazardous liquid pipeline system fall under 49 CFR 195.432, which calls for an inspection each calendar year at intervals not exceeding 15 months and integrity checks to API Std 653, without that standard's risk-based internal interval option [9].",
+    "For an above-ground tank, the CSV uses a Location column for heights (h1, h2 and so on) and reading columns S1, S2 and onward for stations around the shell. Fix S1 to a permanent feature, such as the main manway, so the next survey lands on the same points. Pipeline runs between tanks, docks and plants load into the pipeline model with readings in the same order every time.",
+    "The SPR stores crude in underground caverns, so the surface piping and site equipment are where thickness data applies, not the caverns themselves [5]."
+   ]
+  },
+  {
+   "id": "utilities",
+   "h2": "Boilers and steam at chemical and refining sites",
+   "paragraphs": [
+    "Large chemical sites and refineries generate their own steam. Boiler tubes and drums thin from the water side and the fire side, and steam and condensate lines often thin faster than the boilers they serve. The built-in boiler model takes tube readings, and steam lines can go into the same project as pipeline runs.",
+    "Texas boilers need a certificate of operation from the Texas Department of Licensing and Regulation. Certificate inspections fall every 12, 24 or 36 months depending on boiler type, and are carried out by TDLR inspectors or by an authorized inspection agency [10]. Thickness surveys support those inspections; they are not a substitute for them."
+   ]
+  },
+  {
+   "id": "program",
+   "h2": "Organising twins across a large integrated site",
+   "paragraphs": [
+    "A 7,000-acre chemical site [4] or a three-train LNG plant cannot be handled one survey at a time. Decide the folder logic before the first upload: by unit, then by equipment tag, matching the owner's maintenance system. A twin named with the tag and the survey date is easy to find; a twin named after a crew or a work order number is not.",
+    "Next, fix the reading layout for each equipment type. Every exchanger of one design should use the same tube numbering convention, every tank the same S1 reference, every pipeline the same direction of travel. When the layout is standard, a different contractor can load the next survey onto the same twin without rearranging the spreadsheet, and the comparison works on day one.",
+    "Third, decide what goes in the report notes. The tool exports readings, the model and the colour map; the owner's records also need the inspector's name, certification, procedure number, gauge serial and calibration check. Put those in the notes on every twin so the PDF stands on its own in an audit.",
+    "Finally, keep the exports. A PDF is for people, the CSV and JSON are for systems, and the GLB is the shape the readings were mapped to. Store all three with the equipment record so the data can be reloaded even if the original account changes hands."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "Loading a Freeport survey into the twin",
+   "paragraphs": [
+    "Whether the asset is a dock line, an exchanger at a chemical unit or a tank at a crude terminal, the steps are the same:"
+   ],
+   "bullets": [
+    "Measure with a calibrated UT gauge to the site procedure. ASTM E797 covers manual pulse-echo contact thickness measurement on parts up to 93 °C (200 °F) [11].",
+    "Arrange the readings in Excel in the layout for the asset, then save the sheet as CSV. Direct .xlsx upload is not supported.",
+    "Sign in at dt.atlantisndt.com with a free Atlantis account and pick a built-in model (storage tank, heat exchanger, pipeline, boiler or condenser) or upload a custom GLB.",
+    "Enter the nominal thickness, upload the CSV and check the minor, moderate, severe and critical bands, which you can adjust.",
+    "Save the twin to your account and export a PDF report, CSV or JSON data, or the GLB model."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "What the colours do and do not tell you",
+   "paragraphs": [
+    "Wall loss is shown against the nominal thickness you enter, in bands you set. Agree the bands with the owner before the first survey and keep them for every later survey of the same asset, so a colour change means a change in the wall.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Those come from the qualified inspector under API 510, API 570, API 653, Part 193 procedures or the owner's own program. The twin is the display and the record; the engineering judgment stays with people."
+   ]
+  },
+  {
+   "id": "weather",
+   "h2": "Coastal exposure and storm baselines",
+   "paragraphs": [
+    "Quintana Island, the port and the plants behind the levee all sit close to the Gulf. Salt air drives external corrosion at supports, under insulation and on tank chimes, and a tropical storm can put water where it does not normally sit. The practical answer is a baseline survey of critical lines and tanks taken before storm season and saved as a twin, so that any post-storm survey can be loaded on the same layout and compared point by point.",
+    "Port Freeport's own expansion adds more of the same exposure. TxDOT lists a 600-foot extension of the Velasco Container Terminal among its waterfront projects and counts nine pipelines within port property [6]. Each new dock line is a new baseline to take while the steel is still at its as-built thickness."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For NDT companies working Freeport sites",
+   "paragraphs": [
+    "Contractors on LNG, chemical and terminal work in Freeport often move between owners with different reporting formats. Loading the same CSV into a twin gives every client a consistent PDF and keeps the raw data reusable. Crews new to thickness work can build theory through [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online), inspectors heading for tank work can use [API 653 exam prep](https://atlantisndt.com/api-653-training) (API runs the exam), and companies needing help with procedures or programs can look at [NDT consulting](https://atlantisndt.com/consulting) from Atlantis NDT.",
+    "Owners should ask for the CSV and GLB with every report and keep them with the equipment file. NDT-Connect also offers a free certificate manager, calibration reminders, an equipment tracker, digital NDT reporting and a free NDT ERP, and Freeport NDT companies can claim a free listing."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Freeport contractors and owners?",
+   "a": "Yes. It is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I use it at an LNG plant?",
+   "a": "Yes, for the warm-side piping, exchangers and pipelines that get UT thickness surveys. Part 193 sets the LNG plant's own inspection and record rules [3]."
+  },
+  {
+   "q": "How long must LNG inspection records be kept?",
+   "a": "Part 193 requires maintenance records for at least five years and keeps corrosion-related maps and inspection records for as long as the facility is in service [3]."
+  },
+  {
+   "q": "Can I load chemical plant exchanger data?",
+   "a": "Yes. Use the heat exchanger model with a CSV of tube ID, axial position, clock position, nominal and measured thickness."
+  },
+  {
+   "q": "Does it calculate remaining life or corrosion rate?",
+   "a": "No. It shows wall loss against the nominal you enter. Remaining life, corrosion rate, minimum thickness and intervals are set by the qualified inspector."
+  },
+  {
+   "q": "What is at Bryan Mound?",
+   "a": "A Strategic Petroleum Reserve site about three miles southwest of Freeport with 247.1 million barrels of authorized capacity in 19 caverns [5]."
+  },
+  {
+   "q": "Can I model a regeneration heater or knock-out drum?",
+   "a": "Yes. Equipment without a built-in model can be loaded as a custom GLB file, and the thickness readings are then mapped to that shape. Keep the GLB with the equipment record so later surveys use the same model."
+  },
+  {
+   "q": "Which refinery is near Freeport?",
+   "a": "EIA lists Phillips 66's Sweeny refinery at 264,500 barrels per calendar day as of January 1, 2025 [7]."
+  },
+  {
+   "q": "Can I upload an .xlsx file?",
+   "a": "No. Save the sheet as CSV first."
+  },
+  {
+   "q": "What can I export?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "FERC — North American LNG export terminals, existing and approved (map, November 17, 2026)",
+   "url": "https://www.ferc.gov/sites/default/files/2026-11/LNG%20Maps%20for%20the%20Web%20%282026-11-17%29%20-%20Exports.pdf"
+  },
+  {
+   "title": "Oil & Gas Journal — In final recovery phase, Freeport LNG returns third LNG storage tank to service (2025)",
+   "url": "https://www.ogj.com/pipelines-transportation/lng/article/55291843/in-final-recovery-phase-freeport-lng-returns-third-lng-storage-tank-to-service"
+  },
+  {
+   "title": "eCFR — 49 CFR Part 193, Liquefied natural gas facilities: federal safety standards",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-193"
+  },
+  {
+   "title": "Dow — Freeport, Texas Operations location page",
+   "url": "https://corporate.dow.com/en-us/locations/freeport"
+  },
+  {
+   "title": "US DOE — Strategic Petroleum Reserve storage sites (Bryan Mound, Big Hill)",
+   "url": "https://www.energy.gov/hgeo/opr/spr-storage-sites"
+  },
+  {
+   "title": "TxDOT — 2026 Port Mission Plan, Port Freeport profile",
+   "url": "https://www.txdot.gov/content/dam/docs/division/mrd/port-profiles/2026/2026-pmp-port-freeport-profile.pdf"
+  },
+  {
+   "title": "US EIA — Refinery Capacity Report 2025, capacity of operable refineries as of January 1, 2025",
+   "url": "https://www.eia.gov/petroleum/refinerycapacity/refcap25.pdf"
+  },
+  {
+   "title": "OSHA — Process Safety Management, 29 CFR 1910.119 (mechanical integrity, inspection and testing)",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "Texas Department of Licensing and Regulation — Boilers frequently asked questions",
+   "url": "https://www.tdlr.texas.gov/boilers/blrfaq.htm"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Galveston",
+   "href": "/digital-twin-reporting/galveston-tx"
+  },
+  {
+   "name": "Texas City",
+   "href": "/digital-twin-reporting/texas-city-tx"
+  },
+  {
+   "name": "Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Freeport",
+   "href": "/ndt-services/freeport-tx"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

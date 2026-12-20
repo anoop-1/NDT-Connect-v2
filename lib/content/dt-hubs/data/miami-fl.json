@@ -1,0 +1,297 @@
+{
+ "slug": "miami-fl",
+ "kind": "city",
+ "city": "Miami",
+ "region": "Florida",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Airport Fuel, Tank and Boiler Reporting in Miami, Florida",
+ "metaTitle": "Digital Twin Fuel Tank & Boiler Reports in Miami, FL",
+ "description": "Load UT thickness surveys of South Florida fuel tanks, hydrant piping and hotel and hospital boilers into colour-coded 3D twins. Free for Miami NDT firms.",
+ "quickAnswer": "Miami has no refineries, so its thickness surveys follow the fuel and steam systems. Almost all of Florida's gasoline arrives by sea, and a short pipeline runs from Port Everglades to the Miami and Fort Lauderdale airports [2]. Port Everglades handled 131.9 million barrels of petroleum in FY2025 and supplies five international airports [1]. Florida requires field-erected tanks to be repaired to API 653 and soil-contact hydrant piping to be evaluated under API 570 [3]. Digital Twin Reporting by Atlantis NDT turns each survey into a colour-coded 3D model. It is free to try.",
+ "keyFacts": [
+  {
+   "label": "Fuel supply",
+   "value": "Port Everglades: 131,855,261 barrels in FY2025; supplies 12 counties and five international airports [1]"
+  },
+  {
+   "label": "Airport pipeline",
+   "value": "Short pipeline from Port Everglades to Miami and Fort Lauderdale airports [2]"
+  },
+  {
+   "label": "Florida tank rule",
+   "value": "62-762.702: API 653 repairs; API 570 evaluation of soil-contact bulk and hydrant piping [3]"
+  },
+  {
+   "label": "Boilers",
+   "value": "Florida Chapter 554: biennial certificate inspection of heating boilers in public assembly locations [8]"
+  },
+  {
+   "label": "Nuclear",
+   "value": "Turkey Point, Homestead, about 25 miles south, licensed to 2052 [7]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Airport fuel farms",
+  "Hydrant and transfer piping",
+  "Bulk fuel storage tanks",
+  "Hotel and hospital boilers",
+  "Heat exchangers and chillers"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "Thickness surveys in a city without refineries",
+   "paragraphs": [
+    "Miami's best-known industries generate very little wall-thickness work. Aviation maintenance is the largest NDT market: AAR added more than 100,000 square feet and three heavy maintenance lines at Miami International Airport in 2026 [6], and airframe inspection looks for cracks and corrosion in thin structure. PortMiami handled about 10.5 million cruise passengers in fiscal year 2026 [5], and cruise ships are surveyed by their class societies, mostly in drydocks elsewhere.",
+    "The equipment that is read on fixed points survey after survey is the fuel system and the steam and heating plant behind a dense city. Aviation fuel reaches the airports from Port Everglades through a pipeline [2], airport fuel farms store it in tanks, and hydrant piping carries it to the aircraft stands. Hotels, hospitals, universities and government buildings run boilers and heat exchangers under the state boiler programme. These are the assets a thickness twin suits."
+   ],
+   "table": {
+    "caption": "Miami-area assets and the twin model to use",
+    "head": [
+     "Asset",
+     "What is read",
+     "Model"
+    ],
+    "rows": [
+     [
+      "Airport fuel farm and terminal tanks",
+      "Shell UT by height and position",
+      "Storage tank"
+     ],
+     [
+      "Hydrant and transfer piping",
+      "Fixed monitoring locations by clock position",
+      "Pipeline"
+     ],
+     [
+      "Port Everglades to airport pipeline, accessible points",
+      "Readings at fixed stations",
+      "Pipeline"
+     ],
+     [
+      "Hotel and hospital boilers",
+      "Tube or zone readings",
+      "Boiler"
+     ],
+     [
+      "Shell-and-tube exchangers",
+      "Tube ID, axial position, clock position, nominal, measured",
+      "Heat exchanger"
+     ],
+     [
+      "Steam surface condensers",
+      "Tube or zone readings",
+      "Condenser"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "fuel",
+   "h2": "The fuel chain: Port Everglades to the airport",
+   "paragraphs": [
+    "EIA reports that almost all gasoline supplied to Florida arrives as waterborne cargo, and that a short pipeline runs from Port Everglades to the Miami and Fort Lauderdale airports, carrying products other than gasoline [2]. Port Everglades calls itself Florida's number one petroleum port, and says it handled 131,855,261 barrels in fiscal year 2025 and supplies 12 counties and five international airports [1].",
+    "Bulk terminal tank work is therefore concentrated at Port Everglades in Broward County, while Miami's share of the chain is the airport fuel farm, the hydrant system and the pipeline that feeds them. Each link is a different twin: a storage tank twin per tank, a pipeline twin per hydrant loop or transfer line, and a pipeline twin for the readings taken at accessible points along the supply line. Keep the operator's own asset numbers in the twin names so a search pulls up every survey of the same item."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Florida's rule for tanks and hydrant piping",
+   "paragraphs": [
+    "Florida writes industry standards directly into its storage tank rule. Under Fla. Admin. Code 62-762.702, field-erected tanks must be repaired in accordance with API 653, evaluations must be certified by a Florida professional engineer or approved by an API 653 certified inspector, and nondestructive testing must be performed by qualified personnel as API 650 specifies [3]. Single-walled metallic bulk product and hydrant piping in contact with soil must be evaluated under API 570, with retesting frequency set accordingly, by a Florida professional engineer or an API 570 certified inspector [3].",
+    "Federal spill rules add a general duty. 40 CFR 112.8 requires each aboveground oil container to be tested or inspected for integrity on a regular schedule and after material repairs, with supports and foundations checked, and requires regular inspection of aboveground valves and piping and integrity and leak testing of buried piping when it is installed, modified or replaced [4].",
+    "The twin fits beside those inspections, not in place of them. Tank shell readings collected for the [API 653 inspector](https://atlantisndt.com/api-653-training) load straight into a tank twin, and hydrant piping readings collected for the [API 570 inspector](https://atlantisndt.com/api-570-training) load into a pipeline twin. The inspector's evaluation, signed and certified as the rule requires, stays the governing document."
+   ]
+  },
+  {
+   "id": "layouts",
+   "h2": "CSV layouts for tanks and hydrant loops",
+   "paragraphs": [
+    "The tank model reads a CSV with a Location column for heights up the shell (h1, h2 ...) and reading columns for positions around it (S1, S2 ...). The pipeline model takes fixed monitoring locations as rows and clock positions as columns. Readings can be typed into Excel, but the file must be saved as CSV before upload; .xlsx files are not accepted.",
+    "Hydrant piping is mostly buried, so readings come from accessible points: pits, valve chambers, risers and excavations. Number each access point on the hydrant drawing and use those numbers as the pipeline rows. When an excavation exposes pipe that is not normally reachable, add it as a new row with a clear label rather than reusing an old number, so the comparison stays honest. Note in the report whether each reading was taken through coating or on bare metal."
+   ],
+   "bullets": [
+    "Tank shell: rows h1, h2 ... up the shell; columns S1, S2 ... around it, starting at a fixed landmark.",
+    "Hydrant loop: rows are numbered access points; columns are clock positions.",
+    "Supply pipeline: rows are fixed stations at accessible points.",
+    "One twin per asset for its whole life, the same nominal value every survey."
+   ]
+  },
+  {
+   "id": "boilers",
+   "h2": "Boilers, exchangers and building plant",
+   "paragraphs": [
+    "Florida's Boiler Safety chapter covers boilers in public assembly locations, which in Miami means hotels, hospitals, schools and similar buildings. The chapter puts heating boilers on a two-year certificate inspection cycle, and calls for an internal look at hot water boilers once every four years when their construction permits it [8]. Thickness readings support those inspections and the owner's own maintenance planning.",
+    "A twin per boiler gives the certificate inspector and the facility manager the same picture. Use the boiler model with rows by tube or zone, and keep the zone map with the boiler file. Large buildings also run shell-and-tube heat exchangers in their heating and cooling plant; tube data loads into the heat exchanger model one reading per row with tube ID, axial position, clock position, nominal and measured thickness. If the inspection method reports percentage wall loss, convert it to remaining thickness first.",
+    "Plant rooms in coastal buildings are often below grade or close to the water, and their piping and vessels see humid, salty air all year. Thickness points on boiler feed lines, condensate returns and exchanger shells are worth reading on the same schedule as the boiler itself. Loading them as separate pipeline and exchanger twins, named with the building and plant room, keeps a whole facility's steam and hot water system in one place for the manager to review."
+   ]
+  },
+  {
+   "id": "marine",
+   "h2": "Marine yards and Turkey Point",
+   "paragraphs": [
+    "South Florida's recreational marine industry is large: a study of Broward, Miami-Dade and Palm Beach counties put economic output at $18.5 billion in 2022 [10]. Yacht refit work includes ultrasonic gauging of steel and aluminium hulls. Hulls are not one of the built-in models; where an owner wants a 3D view of gauging results on a particular structure, a custom GLB model can be uploaded.",
+    "Turkey Point Nuclear Generating Unit 3, in Homestead about 25 miles south of Miami, holds an NRC operating licence renewed to July 2052 [7]. Nuclear plants run their own in-service inspection programmes under NRC licence with specialist vendors and strict qualification rules. Any use of a thickness twin there would be the licensee's decision within its own programme, and this page makes no claim about it."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From readings to a Miami twin report",
+   "paragraphs": [
+    "Field methods stay the same. The technician calibrates and reads to the client's procedure; the twin changes what the client receives. Companies without a Level III to approve their thickness gauging procedure can use an [outsourced ASNT NDT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) before the first twin goes to a client."
+   ],
+   "bullets": [
+    "Agree the grid, asset numbering and nominal thicknesses with the owner at kickoff.",
+    "Record readings in the CSV layout for the chosen model.",
+    "Open the saved twin for the asset, or create one from a built-in model or a GLB upload.",
+    "Enter the nominal thickness and adjust the minor, moderate, severe and critical bands.",
+    "Check the colour map for gaps and typing errors before leaving site.",
+    "Export the PDF report, CSV or JSON data and the GLB model for the client file."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Bands and the limits of the tool",
+   "paragraphs": [
+    "Each reading is compared with the nominal thickness you enter and coloured by percentage wall loss in four adjustable bands: minor, moderate, severe and critical. Set them per asset to the owner's action levels. Boiler and exchanger tubes have thin walls and little margin; tank shells and larger pipe have more. Print the band limits in the report.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Those come from the API 653 or API 570 inspector, or the boiler inspector, working to the code and the Florida rule. The twin shows where the wall is thin and by how much; the inspector says what it means."
+   ]
+  },
+  {
+   "id": "storms",
+   "h2": "Hurricane season and a saved baseline",
+   "paragraphs": [
+    "Storms reach the fuel chain quickly. When Hurricane Milton approached in October 2024, vessel movements at both PortMiami and Port Everglades were put under conditional restrictions [9]. Salt air, storm surge and flooded pits all speed up external corrosion on tanks, hydrant chambers and exposed piping.",
+    "Have a complete survey on file for each critical tank and hydrant loop before the season. After flooding, pump out pits, re-read the same access points and load the readings as a new survey on the same twin. The colour comparison shows the owner and insurer where water has begun to cost wall, using the same grid as before the storm."
+   ]
+  },
+  {
+   "id": "who",
+   "h2": "For Miami NDT companies and owners",
+   "paragraphs": [
+    "For NDT companies, the twin is a free way to deliver fuel system and boiler surveys in a form that facility managers, airport engineers and insurers can read, and to keep the grid tied to each asset for the next visit. It is free to try with a free Atlantis account.",
+    "For owners, write the twin into the scope: the grid, the CSV layout, the nominal thicknesses, the band limits and the files expected. Then any qualified contractor can add the next survey to the same asset history, and the inspector's report, the twin and the raw data all line up.",
+    "Plan access early. Airside work at an airport needs badging and escorts, and hydrant pits sit in active ramp areas, so survey windows are short. A written grid that tells the crew exactly which pits and points to read lets them finish inside the window, and the saved twin shows the airport engineer at once whether anything has changed since the last visit."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Miami companies?",
+   "a": "Yes. It is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Which Miami assets suit a twin?",
+   "a": "Airport fuel farm tanks, hydrant and transfer piping, accessible points on the supply pipeline from Port Everglades [2], and boilers and exchangers in hotels, hospitals and other buildings."
+  },
+  {
+   "q": "What does Florida require for hydrant piping?",
+   "a": "Under rule 62-762.702, single-walled metallic bulk product and hydrant piping in contact with soil is evaluated under API 570 by a Florida PE or an API 570 certified inspector [3]."
+  },
+  {
+   "q": "Can I upload my Excel sheet?",
+   "a": "Save it as CSV first. Direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Does the twin calculate corrosion rate or remaining life?",
+   "a": "No. It shows wall loss against the nominal thickness you enter. Code calculations are made by the qualified inspector."
+  },
+  {
+   "q": "Can I use it for aircraft or cruise ship inspection?",
+   "a": "It is built for wall thickness surveys of tanks, piping, exchangers, boilers and condensers. Airframe crack inspection is not a fit; for a hull or other structure, a custom GLB model can be uploaded."
+  },
+  {
+   "q": "How much petroleum moves through Port Everglades?",
+   "a": "The port reports 131,855,261 barrels in fiscal year 2025 [1]."
+  },
+  {
+   "q": "What files can I export?",
+   "a": "A PDF report, the data as CSV or JSON, and the 3D model as a GLB file. The twin stays saved in your account."
+  }
+ ],
+ "references": [
+  {
+   "title": "Port Everglades — Port Everglades shatters its own records (FY2025)",
+   "url": "https://www.porteverglades.net/articles/post/port-everglades-shatters-its-own-records/"
+  },
+  {
+   "title": "US EIA Today in Energy — Florida relies on waterborne deliveries of gasoline (2014)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=15651"
+  },
+  {
+   "title": "Fla. Admin. Code R. 62-762.702 — Repairs, operation and maintenance of field erected storage tank systems (Cornell LII)",
+   "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-62-762-702"
+  },
+  {
+   "title": "eCFR — 40 CFR 112.8 Spill prevention, control and countermeasure plan requirements for onshore facilities",
+   "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-D/part-112/subpart-B/section-112.8"
+  },
+  {
+   "title": "The Maritime Executive — PortMiami sets global cruise record reaching 10.5 million passengers",
+   "url": "https://maritime-executive.com/article/portmiami-sets-global-cruise-record-reaching-10-5-million-passengers"
+  },
+  {
+   "title": "Miami International Airport — AAR celebrates maintenance facility expansion at MIA (2026)",
+   "url": "https://news.miami-airport.com/aar-celebrates-maintenance-facility-expansion-at-mia/"
+  },
+  {
+   "title": "US NRC — Turkey Point Nuclear Generating Unit 3",
+   "url": "https://www.nrc.gov/info-finder/reactors/tp3.html"
+  },
+  {
+   "title": "Florida Statutes Chapter 554 — Boiler Safety (2025)",
+   "url": "https://www.flsenate.gov/Laws/Statutes/2025/Chapter554/All"
+  },
+  {
+   "title": "S&P Global — Kinder Morgan shuts Tampa refined products terminals and pipelines ahead of Hurricane Milton",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/100824-kinder-morgan-shuts-tampa-florida-refined-products-terminals-pipelines-ahead-of-hurricane-milton"
+  },
+  {
+   "title": "Boating Industry — MIASF reports new data from industry impact study",
+   "url": "https://boatingindustry.com/?p=68970"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Tampa",
+   "href": "/digital-twin-reporting/tampa-fl"
+  },
+  {
+   "name": "Jacksonville",
+   "href": "/digital-twin-reporting/jacksonville-fl"
+  },
+  {
+   "name": "Pensacola",
+   "href": "/digital-twin-reporting/pensacola-fl"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Miami",
+   "href": "/ndt-services/miami-fl"
+  },
+  {
+   "label": "Digital twin reporting",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Free NDT ERP",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

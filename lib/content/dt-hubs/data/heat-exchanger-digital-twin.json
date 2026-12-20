@@ -1,0 +1,303 @@
+{
+ "slug": "heat-exchanger-digital-twin",
+ "kind": "asset",
+ "asset": "Heat exchangers",
+ "city": "Heat exchangers",
+ "region": "Global",
+ "country": "Worldwide",
+ "countrySlug": "worldwide",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Heat Exchanger Reporting: Tube Wall Loss from ECT, RFT and IRIS",
+ "metaTitle": "Heat Exchanger Digital Twin for Tube Inspection Data",
+ "description": "Turn ECT, RFT and IRIS tube results into a colour-coded 3D heat exchanger model. Upload tube ID, axial and clock positions as CSV. Free to try.",
+ "quickAnswer": "A heat exchanger digital twin places tube inspection results on a 3D model of the bundle, so loss patterns by row, pass and baffle zone are visible instead of buried in a tube list. Tube data usually comes from eddy current on nonferromagnetic tubes, remote field testing on ferromagnetic tubes, or IRIS where wall thickness must be measured directly [2][3][1]. Digital Twin Reporting by Atlantis NDT reads each tube's ID, axial position, clock position, nominal and measured wall from a CSV and colours the loss. Remaining life and retubing decisions stay with the inspector and engineer.",
+ "keyFacts": [
+  {
+   "label": "ECT",
+   "value": "Nonmagnetic tubes such as 304/316 stainless, brass, copper-nickel and titanium [1]"
+  },
+  {
+   "label": "RFT",
+   "value": "Ferromagnetic tubes 0.500 to 2.000 in. OD, 0.028 to 0.134 in. wall under ASTM E2096 [3]"
+  },
+  {
+   "label": "IRIS",
+   "value": "Ultrasonic wall measurement, about 50 mm/s scan speed [1]"
+  },
+  {
+   "label": "Inspection practice",
+   "value": "API RP 572, 5th edition, with revised exchanger annex [5]"
+  },
+  {
+   "label": "Tube CSV columns",
+   "value": "Tube ID, axial position, clock position, nominal, measured"
+  },
+  {
+   "label": "Outputs",
+   "value": "PDF report, CSV, JSON and GLB 3D model"
+  }
+ ],
+ "industries": [
+  "Refinery exchangers",
+  "Petrochemical plants",
+  "Gas processing",
+  "Power plant feedwater heaters",
+  "Chemical plants"
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why tube data needs a model",
+   "paragraphs": [
+    "A shell-and-tube exchanger can hold hundreds or thousands of tubes, and a full tube inspection reports a result for every one of them. The usual deliverable is a tubesheet map plus a long table: tube number, indication type, depth, location along the tube. That is enough to plug tubes, but it is hard to see patterns. Is the loss concentrated in the inlet pass? At the baffles? In the top rows where vapour collects? Along one side where flow is uneven?",
+    "A twin answers those questions visually. Each reading is placed at its tube, at its distance along the tube, and at its clock position, then coloured by loss against the nominal wall. Patterns that point to a cause, such as loss lined up at baffle locations or concentrated at one end, show up without anyone rebuilding the bundle from a spreadsheet. The model is saved, so the next outage's data lands on the same bundle for comparison."
+   ]
+  },
+  {
+   "id": "damage",
+   "h2": "What thins exchanger tubes",
+   "paragraphs": [
+    "API RP 571 describes the damage mechanisms that affect fixed equipment in refineries, and much of it applies to petrochemical and other plants [4]. Exchanger tubes sit between two fluids, so they can lose wall from either side, and a single bundle can show more than one mechanism. Tube inspection reports describe what they find as corrosion, erosion, wear, pitting, baffle cuts, wall loss and cracks [1].",
+    "Cooling-water service is a common source of trouble. Writing about condenser tubing, which faces the same water, Janikowski describes chloride pitting, crevice corrosion under deposits, microbiologically influenced corrosion, ammonia attack on copper-based alloys and erosion where velocity strips the protective film [7]. Process-side mechanisms depend on the fluid: sour water, amine, acids and high-temperature hydrocarbons each have their own patterns, and API RP 571 is the place to look them up for a given unit [4]."
+   ],
+   "bullets": [
+    "**Baffle wear:** mechanical loss where tubes rub at baffle holes, appearing at regular axial positions.",
+    "**Inlet-end loss:** erosion and turbulence near the tubesheet on the inlet pass.",
+    "**Under-deposit pitting:** localised loss on the cooling-water side where flow is low [7].",
+    "**General thinning:** uniform loss from process-side corrosion, best measured by IRIS [1].",
+    "**Cracking:** reported by tube inspections alongside wall loss [1], but a crack is not a thickness reading and should be listed separately in the report rather than forced into a wall-loss band."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Codes and practices around exchanger inspection",
+   "paragraphs": [
+    "Most process exchangers are pressure vessels, so their in-service inspection follows the owner's pressure vessel programme. API RP 572, Inspection Practices for Pressure Vessels, supplements API 510 and its 5th edition revised the annexes covering exchangers and towers [5]. Design and fabrication of many shell-and-tube exchangers follow the TEMA Standards, whose Tenth Edition was published on April 8, 2019, with Class R for severe petroleum and related processing service, Class C for commercial and general process service and Class B for chemical process service [6].",
+    "In plants covered by OSHA process safety management, exchangers fall under the mechanical integrity element as pressure vessels and piping components. Each inspection must be documented with the date, the equipment identifier, the person who did it, a description of the test and the results [8]. ASTM practices for tube examination do not set acceptance criteria; ASTM E690 and E2096 both leave those to the parties involved [2][3]."
+   ]
+  },
+  {
+   "id": "methods",
+   "h2": "How tube thickness data is collected",
+   "paragraphs": [
+    "Three methods supply most tube data, and the twin can take results from any of them as long as they are summarised into wall measurements by position.",
+    "Choosing the method is usually a question of tube material and how precise the wall figure needs to be. Many plants screen a bundle with an electromagnetic method and then confirm a sample of tubes with IRIS. Written procedures for each method, approved by a Level III, keep the calibration tubes and reporting thresholds the same from one outage to the next; owners without that support can use an [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) to review them."
+   ],
+   "table": {
+    "caption": "Tube inspection methods and what they give the twin",
+    "head": [
+     "Method",
+     "Tube material",
+     "What it reports",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Eddy current (ECT)",
+      "Nonferromagnetic: stainless, brass, copper-nickel, titanium [1]",
+      "Indications with estimated depth and axial location",
+      "Fast, up to 2 m/s pull speed [1]; ASTM E690 for installed tubes [2]"
+     ],
+     [
+      "Remote field (RFT)",
+      "Ferromagnetic carbon steel tubes [3]",
+      "Wall loss indications, near-equal ID and OD sensitivity [3]",
+      "ASTM E2096 covers 0.500-2.000 in. OD [3]"
+     ],
+     [
+      "IRIS (ultrasonic)",
+      "Most metals; tubes about 11.4-76.2 mm [1]",
+      "Measured wall thickness around the circumference",
+      "Slower, about 50 mm/s [1]; gives clock position"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "csv",
+   "h2": "Laying out the CSV for an exchanger",
+   "paragraphs": [
+    "The heat exchanger model reads one row per measurement with five fields: the tube ID, the axial position along the tube, the clock position around the tube, the nominal wall and the measured wall. Build the sheet in Excel and save it as CSV, because .xlsx files are not accepted directly.",
+    "Use the plant's tube numbering, not the inspection system's internal index, so the twin matches the tubesheet map and the plugging list. Give axial positions from a stated reference, normally the inlet tubesheet face, and keep the unit the same for the whole file. ECT and RFT results often do not give a clock position; enter the best available value and say in the report that the circumferential position is not measured. IRIS results can supply the minimum wall and its clock position directly."
+   ],
+   "table": {
+    "caption": "Example rows (illustrative only)",
+    "head": [
+     "Tube ID",
+     "Axial position (in.)",
+     "Clock position",
+     "Nominal (in.)",
+     "Measured (in.)"
+    ],
+    "rows": [
+     [
+      "R12-T07",
+      "6",
+      "12",
+      "0.083",
+      "0.079"
+     ],
+     [
+      "R12-T07",
+      "48",
+      "3",
+      "0.083",
+      "0.061"
+     ],
+     [
+      "R14-T22",
+      "96",
+      "6",
+      "0.083",
+      "0.054"
+     ],
+     [
+      "R30-T15",
+      "2",
+      "9",
+      "0.083",
+      "0.072"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "scope",
+   "h2": "Planning the tube inspection scope",
+   "paragraphs": [
+    "The value of a twin depends on how much of the bundle was inspected and how consistently. Before an outage, agree with the client what percentage of tubes will be tested, which rows and passes are included, and whether the same tubes will be tested again next time. A full-bundle survey gives the clearest picture. A sample survey is cheaper, but the sample has to be chosen with the likely damage in mind: inlet pass tubes, the rows nearest the shell inlet nozzle, and tubes that showed indications last time.",
+    "Agree the reporting threshold too. If the analyst reports only indications above a set depth, tubes below it will appear as nominal on the twin, which is not the same as clean. Say in the report what threshold was used, and keep the raw data with the inspection record. Where the method cannot see a region, such as the first inches inside the tubesheet or U-bends that a probe cannot pass, record that as not inspected rather than leaving it blank on the model.",
+    "Cleaning is part of the scope. Electromagnetic probes and IRIS both need tubes clear enough for the probe to pass and, for IRIS, for the ultrasound to couple through water, so the cleaning method and standard should be agreed before the inspection crew mobilises."
+   ]
+  },
+  {
+   "id": "report",
+   "h2": "Reporting tube results with the twin",
+   "paragraphs": [
+    "A good tube report still starts with the basics: exchanger tag, tube material and gauge, method and procedure, calibration standard, percentage inspected, and a list of tubes with indications and their depths. The twin adds three things to that. The PDF export gives a 3D view with the colour bands for the report body. The CSV and JSON exports give the client a clean data file for their inspection database. The GLB model lets the reliability engineer rotate the bundle in a free 3D viewer without an account.",
+    "Keep the tubesheet map in the report. The twin shows where loss is along and around each tube; the map remains the working document for the plugging crew, and the two should use the same tube numbers."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Setting wall-loss bands for tubes",
+   "paragraphs": [
+    "The tool colours each measurement by its loss against the nominal you enter, in minor, moderate, severe and critical bands you can adjust. For tubes, align the bands with the plant's tube plugging criterion so the colours mean something to the person reading the report. If the owner plugs at a given percentage of wall loss, the critical band should start there, and the severe band should start where the owner wants tubes listed for the next outage.",
+    "Tube walls are thin, so a small absolute loss is a large percentage. Gauge correction matters too: enter the actual nominal wall of the tube gauge, not a rounded figure, or every tube will sit one band too high or too low. Where a bundle has mixed tube gauges, split them into separate twins rather than averaging the nominal."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "Comparing bundles between outages",
+   "paragraphs": [
+    "Saving the twin lets the next inspection land on the same bundle. Compare the colour maps tube by tube: tubes that moved up a band show where damage is active, and tubes that were plugged since the last outage should be marked so they are not read as new results. A pattern that repeats at the same axial positions over two outages points to a mechanical cause such as baffle wear rather than corrosion. The tool shows those changes; it does not turn them into a rate.",
+    "Comparisons are only fair when the method is the same. An ECT depth estimate and an IRIS wall measurement on the same tube will rarely agree exactly, so when the method changes between outages, say so on the report and treat the first survey with the new method as a fresh baseline rather than reading the difference as growth."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "What the exchanger twin does not do",
+   "paragraphs": [
+    "The twin does not calculate remaining life, corrosion rate, minimum required tube wall or the next inspection date, and it does not decide which tubes to plug or when to retube. Those judgements sit with the qualified inspector and the owner's engineer under the plant's pressure vessel programme [5]. It also does not interpret raw ECT or RFT signals; the analyst does that, and the twin shows the analyst's results."
+   ]
+  },
+  {
+   "id": "users",
+   "h2": "Who uses an exchanger twin",
+   "paragraphs": [
+    "**Tube inspection contractors** use it to deliver a model the client can rotate, alongside the tubesheet map and the PDF report. Technicians building the method knowledge behind that work can find [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online).",
+    "**Refinery and plant reliability teams** use it to see bundle-level patterns, plan plugging and retubing, and keep each outage's results on the same model.",
+    "**Inspectors and engineers** use the CSV and JSON exports to feed their own assessment tools, keeping the twin as the visual record.",
+    "To start, sign up for a free Atlantis account at dt.atlantisndt.com, pick the heat exchanger model, enter the tube nominal wall, and upload the tube CSV. Check that tube IDs match the tubesheet map before you issue the report. For tube inspection services, describe the bundle, tube material and method through Request an inspection on NDT-Connect."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which tube inspection method should feed the twin?",
+   "a": "Any of them. ECT suits nonferromagnetic tubes, RFT suits ferromagnetic tubes, and IRIS measures wall thickness directly [1][3]. Summarise results into wall measurements by tube and position."
+  },
+  {
+   "q": "What columns does the exchanger CSV need?",
+   "a": "Tube ID, axial position, clock position, nominal and measured wall, saved from Excel as CSV."
+  },
+  {
+   "q": "Can it decide which tubes to plug?",
+   "a": "No. It colours loss against the nominal you enter. Plugging, retubing and remaining life are decisions for the inspector and the owner's engineer."
+  },
+  {
+   "q": "Do ASTM tube standards set acceptance limits?",
+   "a": "No. ASTM E690 and E2096 both state that acceptance criteria are set by the parties involved [2][3]."
+  },
+  {
+   "q": "Does it work for air coolers and condensers?",
+   "a": "The tool has a separate condenser model. Air coolers and other geometries can be handled with a custom GLB model."
+  },
+  {
+   "q": "Which TEMA edition is current?",
+   "a": "The TEMA Standards Tenth Edition, published April 8, 2019 [6]."
+  },
+  {
+   "q": "Is it free?",
+   "a": "Yes, free to try for NDT providers and oil and gas asset owners with a free Atlantis account."
+  }
+ ],
+ "references": [
+  {
+   "title": "Evident — 3 methods to inspect heat exchanger tubes (ECT, IRIS, videoscope)",
+   "url": "https://ims.evidentscientific.com/en/insights/a-faster-way-to-inspect-heat-exchanger-tubes"
+  },
+  {
+   "title": "ASTM E690-25 — In situ electromagnetic (eddy current) examination of nonmagnetic heat exchanger tubes",
+   "url": "https://store.astm.org/e0690-25.html"
+  },
+  {
+   "title": "ASTM E2096/E2096M-22 — In situ examination of ferromagnetic heat-exchanger tubes using remote field testing",
+   "url": "https://store.astm.org/e2096_e2096m-22.html"
+  },
+  {
+   "title": "API RP 571 — Damage Mechanisms Affecting Fixed Equipment in the Refining Industry (March 2020), GlobalSpec record",
+   "url": "https://standards.globalspec.com/std/14212974/api-rp-571"
+  },
+  {
+   "title": "API — RP 572, Inspection Practices for Pressure Vessels, 5th edition announcement",
+   "url": "https://www.api.org/products-and-services/standards/important-standards-announcements/rp572-tradepress"
+  },
+  {
+   "title": "TEMA — Standards FAQ (Tenth Edition, published April 8, 2019)",
+   "url": "https://tema.org/wp-content/uploads/2020/05/TEMA_StandardsFAQ_2020.pdf"
+  },
+  {
+   "title": "POWER — Condenser tube failure mechanisms (D. Janikowski, November 2011)",
+   "url": "https://www.powermag.com/condenser-tube-failure-mechanisms/"
+  },
+  {
+   "title": "OSHA — Process Safety Management, 29 CFR 1910.119",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  }
+ ],
+ "nearby": [],
+ "related": [
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Digital twin reporting in Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  },
+  {
+   "label": "Digital twin reporting in Lake Charles",
+   "href": "/digital-twin-reporting/lake-charles-la"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

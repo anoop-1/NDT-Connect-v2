@@ -1,0 +1,305 @@
+{
+ "slug": "marseille-fr",
+ "kind": "city",
+ "city": "Marseille–Fos",
+ "region": "Provence-Alpes-Côte d'Azur",
+ "country": "France",
+ "countrySlug": "france",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery, LNG and Tank Reporting in Marseille–Fos, France",
+ "metaTitle": "Digital Twin NDT Reporting in Marseille–Fos, France",
+ "description": "Put UT thickness data from Lavéra, Fos-sur-Mer, the Fos LNG terminals and Étang de Berre tank farms onto 3D twins. Free for NDT firms and asset owners.",
+ "quickAnswer": "Marseille–Fos is France's main Mediterranean energy port: 74.0 million tonnes in 2025 [1], with 44.3 million tonnes of liquid bulk in 2024 [2]. It hosts the Lavéra refinery at 210,000 b/d [3], the Fos-sur-Mer refinery at 140,000 b/d [4] and Elengy's Fos Tonkin and Fos Cavaou LNG terminals [5]. Digital Twin Reporting by Atlantis NDT places repeat thickness readings from their tanks, piping and exchangers on a 3D model, colours wall loss against nominal and exports PDF, CSV or JSON. Interval decisions under the arrêté of 20 November 2017 stay with the inspector [6].",
+ "keyFacts": [
+  {
+   "label": "Port",
+   "value": "74.0 million t in 2025, up 4.9% [1]"
+  },
+  {
+   "label": "Liquid bulk",
+   "value": "44.3 million t of 70.5 million t in 2024 [2]"
+  },
+  {
+   "label": "Lavéra refinery",
+   "value": "Petroineos, 210,000 b/d, about 10 Mt/yr [3]"
+  },
+  {
+   "label": "Fos-sur-Mer refinery",
+   "value": "140,000 b/d, sold by ExxonMobil to Rhône Energies [4]"
+  },
+  {
+   "label": "LNG",
+   "value": "Fos Tonkin and Fos Cavaou, operated by Elengy [5]"
+  },
+  {
+   "label": "Twin models",
+   "value": "Tank, heat exchanger, pipeline, boiler, condenser, or custom GLB"
+  }
+ ],
+ "industries": [
+  "Refining",
+  "Petrochemicals",
+  "LNG import",
+  "Tank storage",
+  "Crude and product pipelines",
+  "Ship repair"
+ ],
+ "sections": [
+  {
+   "id": "scale",
+   "h2": "A port where thickness surveys never stop",
+   "paragraphs": [
+    "France's transport statistics service reports 74.0 million tonnes of freight through Marseille–Fos in 2025, up 4.9% on the year [1]. The port authority's own figures for 2024 give 70.5 million tonnes, of which 44.3 million tonnes was liquid bulk, on a port estate of about 10,400 hectares that includes some 10,000 hectares in the Fos-sur-Mer industrial-port zone [2]. Liquid bulk on that scale means crude and product tanks, jetty lines, refinery piping and LNG send-out systems, all of them surveyed for wall loss on a cycle.",
+    "Around the Étang de Berre, the port describes a petrochemical complex of close to 2,000 small and mid-sized firms [2]. Many of them are contractors and fabricators, and many of the thickness readings on the big sites are taken by them. When the same circuit is measured by three firms over ten years, the hardest part of the next review is not taking readings but comparing them. That is what a twin is for."
+   ]
+  },
+  {
+   "id": "tool",
+   "h2": "What the twin does with your readings",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT runs at dt.atlantisndt.com. NDT providers and oil and gas asset owners can try it free with an Atlantis account. Choose a built-in model, a storage tank, heat exchanger, pipeline, boiler or condenser, or upload a GLB model for anything else, from a column to a jetty platform.",
+    "Readings are uploaded as CSV; spreadsheets must be saved in that format because .xlsx is not accepted directly. Enter the nominal thickness, and the model is coloured by wall loss in minor, moderate, severe and critical bands whose limits you set. Twins are saved in your account and can be exported as a PDF report, CSV or JSON data, or a GLB model.",
+    "The twin does not calculate remaining life, corrosion rate, minimum required thickness or the next inspection date. Those remain the work of the site inspection service and the authorised body under French rules."
+   ]
+  },
+  {
+   "id": "refineries",
+   "h2": "Lavéra and Fos-sur-Mer",
+   "paragraphs": [
+    "Petroineos' Lavéra refinery has a capacity of 210,000 barrels a day, about 10 million tonnes a year, and makes products from LPG and naphtha to jet fuel, bunker fuel and bitumen [3]. Its naphtha feeds the local petrochemical industry, and pipelines carry its products to markets in France, Switzerland and southern Germany [3]. Petroineos counts around 650 staff in manufacturing and maintenance roles at the site [3].",
+    "Across the gulf, ExxonMobil's former 140,000 b/d refinery at Fos-sur-Mer passed to Rhône Energies, a Trafigura-backed venture [4]. New owners usually want a clear view of equipment condition early, which makes an ownership change a good time to load the last full thickness campaign of each major circuit, vessel and exchanger into twins. The result is a baseline the new team can read without learning the previous owner's spreadsheets.",
+    "On both sites the main candidates are process piping circuits with fixed monitoring locations, exchanger bundles inspected at turnaround, and product tanks. Columns, reactors and drums with unusual geometry can be added as GLB models exported from the plant's design files."
+   ]
+  },
+  {
+   "id": "lng",
+   "h2": "Fos Tonkin and Fos Cavaou LNG terminals",
+   "paragraphs": [
+    "Both Fos LNG terminals, Tonkin and Cavaou, are run by Elengy, whose three French sites including Montoir-de-Bretagne can regasify about 21.5 billion cubic metres a year between them [5]. LNG terminals are only partly a thickness problem. Cryogenic stainless and nickel steel piping is examined mainly for weld quality, and LNG tank inner containers are not surveyed for wall loss in the way a crude tank shell is.",
+    "Where twins do fit is the carbon steel side: send-out gas piping after the vaporisers, jetty steelwork and pipe supports, utility systems, and seawater lines where they are steel. Those lines sit by the Mediterranean in salt air, and external wall loss at supports and coating defects is the usual finding. A pipeline twin for each send-out or seawater line, updated at each survey, shows whether loss is staying at the known supports or appearing somewhere new.",
+    "Work close to LNG equipment needs permits, gas testing and coordination with ship arrivals. Survey windows are short, so the twin layout and location list should be in the work pack before the crew mobilises."
+   ]
+  },
+  {
+   "id": "plan",
+   "h2": "Inspection plans and the arrêté of 20 November 2017",
+   "paragraphs": [
+    "In service, French pressure equipment follows the arrêté of 20 November 2017. In the general case most equipment needs periodic inspection at least every 4 years, steam generators and quick-opening equipment every 2 years, and periodic requalification at least every 10 years under the responsibility of an authorised body [6]. An approved inspection plan can extend intervals to no more than 6 years for inspection and 12 for requalification, or 7 and 14 years for equipment in catalyst units [6].",
+    "The extended intervals assume that degradation is known and tracked. A set of twins, one per circuit and saved per campaign, is a plain way to show what the readings say. It does not replace the inspection service's interpretation, and it does not compute the interval; it shows where wall loss sits, in colour, so the plan review spends time where the data says it should."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank farms around Fos and the Étang de Berre",
+   "paragraphs": [
+    "Crude, product and chemical tank farms across the zone carry out shell thickness surveys during out-of-service inspections. EEMUA 159, the guide to inspection, maintenance and repair of above ground flat bottomed tanks, has sections on shell measurement, bottom measurement and evaluating shell data [10]. API 653, the basis of API's aboveground storage tank inspector certification [12], is also used by some owners. The twin works with either, because it only holds the readings.",
+    "Lay out the shell CSV with a Location column for height bands, h1 at the bottom and upwards, and reading columns S1, S2, S3 for stations around the shell. Fix the S1 datum, usually a nozzle or manway, and keep it for every campaign. Floor scan results stay in the floor report; the tank twin is for shell and roof grids."
+   ],
+   "table": {
+    "caption": "Which twin model suits which Marseille–Fos asset",
+    "head": [
+     "Asset",
+     "Model",
+     "Data loaded"
+    ],
+    "rows": [
+     [
+      "Crude and product tank shells",
+      "Storage tank",
+      "Location h1, h2...; readings S1, S2..."
+     ],
+     [
+      "Refinery process piping circuits",
+      "Pipeline",
+      "Readings by monitoring location"
+     ],
+     [
+      "Exchanger bundles",
+      "Heat exchanger",
+      "Tube ID, axial and clock position, nominal, measured"
+     ],
+     [
+      "LNG send-out and seawater lines (carbon steel)",
+      "Pipeline",
+      "Readings by location and support"
+     ],
+     [
+      "Columns, reactors, jetty platforms",
+      "Custom GLB",
+      "Readings placed on the uploaded model"
+     ],
+     [
+      "Utility boilers and surface condensers",
+      "Boiler or condenser",
+      "Readings by location on the model"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exchangers",
+   "h2": "Exchangers at turnaround",
+   "paragraphs": [
+    "Refinery and petrochemical turnarounds in the area compete for the same specialists, so exchanger data needs to be usable fast. Load tube results into the exchanger model one row per reading with tube ID, axial position, clock position, nominal and measured. The model shows which tubes have lost wall and where along the bundle, which helps the process and maintenance teams agree on plugging or retubing while the bundle is still out.",
+    "Saving each turnaround's results as a separate twin builds a history for the bundle. A pattern that keeps growing from the inlet end, for example, points the discussion towards operating conditions rather than one-off repairs.",
+    "Number tubes the same way every time. If one contractor counts rows from the top and the next from the bottom, the twin will show loss jumping around the bundle when nothing has changed. Put the tubesheet map, with row and tube numbering, in the work pack and ask for it back with the CSV."
+   ]
+  },
+  {
+   "id": "climate",
+   "h2": "Sea air, insulation and reading quality",
+   "paragraphs": [
+    "Fos and Lavéra sit on the Mediterranean shore and the Étang de Berre, so steel is exposed to salt air, strong winds and hot summers. Corrosion under insulation on warm carbon steel lines is a leading damage mechanism, especially at supports and damaged cladding. Readings after insulation removal should be recorded with a note that the location was measured bare, so later through-window readings are not compared blindly.",
+    "Manual contact gauging follows ASTM E797/E797M, which applies to materials with constant sound velocity at temperatures up to 93 °C (200 °F) [11]. On a hot summer day, surface temperature on sun-exposed steel and on warm process lines can matter; readings taken with high-temperature probes and corrections belong in their own column or twin."
+   ]
+  },
+  {
+   "id": "routine",
+   "h2": "Building a twin library for a Fos site",
+   "paragraphs": [
+    "Sites with hundreds of circuits do not need to twin everything at once. Start where the data is already rich and the decisions are expensive: circuits under an approved inspection plan [6], the exchangers that are opened every turnaround, and tanks that are due out of service in the next two years. Add more as each new survey is delivered in the right format.",
+    "A twin library stays useful only if naming is disciplined. Use the site's existing equipment and circuit numbers as twin names, add the survey date, and never overwrite an earlier twin. Agree band limits with the inspection service once and keep them; if they change, note the date on the PDF exports."
+   ],
+   "bullets": [
+    "Write the CSV layout into contracts so contractors deliver it with the report.",
+    "Save Excel sheets as CSV before upload; .xlsx files are not accepted.",
+    "Record the nominal used and whether it came from the drawing or an agreed baseline.",
+    "Keep gauge, probe, calibration and certificate details with each campaign [7].",
+    "Export the PDF for the inspection file; archive CSV or JSON for comparison."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Who stands behind the readings",
+   "paragraphs": [
+    "French technicians are certified to EN ISO 9712 [8]. COFREND, a registered certifier, lists certificates valid for 5 years [7]. Twins are only as reliable as the people and procedures behind the gauge, so certificate checks and a written thickness procedure belong in every scope.",
+    "Where plants or licensors work to US codes, [NDT consulting](https://atlantisndt.com/consulting) can align specifications, and [written practice development](https://atlantisndt.com/ndt-written-practice-development) can help contractors that also certify staff to an employer-based scheme for US-code work. French certification still follows EN ISO 9712 [7]. Refineries, LNG terminals and large chemical sites are Seveso III establishments, visited at least yearly if upper-tier and at least every three years if lower-tier, unless a risk-based programme applies [9]; a clear twin export makes the inspection record easier to follow."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For contractors and owners in the Fos zone",
+   "paragraphs": [
+    "Contractors can deliver surveys that the client's engineer reads in minutes, and owners can keep every contractor's campaigns in one account. The port also describes itself as the first ship repair hub in the Mediterranean [2]; hull gauging for class purposes follows the classification society's rules, but owners' own condition records can also be held on a custom model.",
+    "NDT-Connect also offers free [digital NDT reporting](/free-tools/digital-ndt-reporting), a [certificate manager](/free-tools/certificate-manager), [calibration reminders](/free-tools/calibration-reminder) and a [free NDT ERP](/free-erp). Local firms can [list their company free](/claim), and owners can [request a service](/request-service)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the tool free for Marseille–Fos refineries, terminals and NDT firms?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try Digital Twin Reporting free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can it be used on LNG terminal assets?",
+   "a": "Yes, for carbon steel send-out, seawater and jetty piping using the pipeline model or a GLB. Cryogenic piping is mainly examined for weld quality rather than wall loss."
+  },
+  {
+   "q": "Does it set inspection plan intervals?",
+   "a": "No. Intervals follow the arrêté of 20 November 2017 and the approved plan [6]. The twin does not calculate intervals, corrosion rate, remaining life or minimum thickness."
+  },
+  {
+   "q": "Can I upload Excel files?",
+   "a": "Save them as CSV first. Direct .xlsx upload is not supported."
+  },
+  {
+   "q": "How is a tank shell CSV laid out?",
+   "a": "A Location column (h1, h2 ...) and reading columns (S1, S2 ...) for each station."
+  },
+  {
+   "q": "Which refineries operate here?",
+   "a": "Lavéra (Petroineos, 210,000 b/d) [3] and Fos-sur-Mer (140,000 b/d, sold by ExxonMobil to Rhône Energies) [4]."
+  },
+  {
+   "q": "What can I export?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Genoa",
+   "href": "/digital-twin-reporting/genoa-it"
+  },
+  {
+   "name": "Le Havre",
+   "href": "/digital-twin-reporting/le-havre-fr"
+  },
+  {
+   "name": "Trieste",
+   "href": "/digital-twin-reporting/trieste-it"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Marseille–Fos",
+   "href": "/ndt-services/marseille-fr"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free calibration reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ],
+ "references": [
+  {
+   "title": "SDES (French Ministry for Ecological Transition) — Rebond du trafic maritime de fret en France en 2025",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/rebond-du-trafic-maritime-de-fret-en-france-en-2025"
+  },
+  {
+   "title": "Port de Marseille Fos — Presentation 2025 (Aix-Marseille-Provence Métropole)",
+   "url": "https://ampmetropole.fr/wp-content/uploads/2025/03/Presentation-Port-Marseille-Fos_2025_BD_15.pdf"
+  },
+  {
+   "title": "Petroineos — Lavéra refinery",
+   "url": "https://www.petroineos.com/refining/lavera/"
+  },
+  {
+   "title": "S&P Global — ExxonMobil completes sale of French refinery, chemicals business to North Atlantic",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/refined-products/112825-exxonmobil-completes-sale-of-french-refinery-chemicals-business-to-north-atlantic"
+  },
+  {
+   "title": "LNG Prime — France's Elengy offers Fos Cavaou regas capacity",
+   "url": "https://lngprime.com/lng-terminals/frances-elengy-offers-fos-cavaou-regas-capacity/82686/"
+  },
+  {
+   "title": "AIDA (INERIS) — Arrêté du 20/11/17 relatif au suivi en service des équipements sous pression",
+   "url": "https://aida.ineris.fr/reglementation/arrete-201117-relatif-suivi-service-equipements-sous-pression-recipients-a-pression"
+  },
+  {
+   "title": "France Compétences — RS6833 COFREND Émission acoustique niveau 3 (EN ISO 9712)",
+   "url": "https://www.francecompetences.fr/recherche/rs/6833"
+  },
+  {
+   "title": "ISO 9712:2021 Non-destructive testing — Qualification and certification of NDT personnel (ISO)",
+   "url": "https://www.iso.org/standard/75614.html"
+  },
+  {
+   "title": "Directive 2012/18/EU (Seveso III), Article 20 Inspections",
+   "url": "https://www.legislation.gov.uk/eudr/2012/18/article/20/data.htm?view=plain"
+  },
+  {
+   "title": "EEMUA Publication 159 — Above ground flat bottomed storage tanks: a guide to inspection, maintenance and repair (2025 contents)",
+   "url": "https://eemua.org/getattachment/fd947871-3ac5-40cc-86d8-28f00a82d9fe/Contents-EEMUA-Publication-159-Edition6-April-2025.pdf"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "API — API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "slug": "hamburg-de",
+ "kind": "city",
+ "city": "Hamburg",
+ "region": "Hamburg",
+ "country": "Germany",
+ "countrySlug": "germany",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery, Tank and Port Steel Reporting in Hamburg, Germany",
+ "metaTitle": "Digital Twin NDT Reporting in Hamburg, Germany",
+ "description": "Turn UT thickness surveys from Hamburg's refinery, tank storage and port steel into colour-coded 3D twins for ZÜS reviews. Free for NDT firms and owners.",
+ "quickAnswer": "Hamburg is Germany's largest seaport, with 114.6 million tonnes handled in 2025 [1], a crude oil import role [2] and the Holborn refinery in Harburg, which runs 5 million tonnes of crude a year [3]. Its tanks, refinery piping, exchangers and pipe runs are measured by ultrasonic thickness gauging again and again. Digital Twin Reporting by Atlantis NDT puts those readings on a 3D model, shows wall loss against nominal in colour, and exports a PDF, CSV or JSON. The ZÜS inspector still judges fitness for service under the BetrSichV [4].",
+ "keyFacts": [
+  {
+   "label": "Port volume",
+   "value": "114.6 million t and 8.3 million TEU in 2025 [1]"
+  },
+  {
+   "label": "Crude import role",
+   "value": "One of four German ports through which crude oil enters the country [2]"
+  },
+  {
+   "label": "Refinery",
+   "value": "Holborn Europa Raffinerie, Harburg: 5 million t/yr on almost 100 ha [3]"
+  },
+  {
+   "label": "Recurring tests",
+   "value": "Pressure vessels: internal test 5 years, strength test 10 years (max.) [4]"
+  },
+  {
+   "label": "Tank guidance",
+   "value": "EEMUA 159 covers shell and bottom measurement and shell data evaluation [9]"
+  },
+  {
+   "label": "Twin models",
+   "value": "Tank, heat exchanger, pipeline, boiler, condenser, or your own GLB"
+  }
+ ],
+ "industries": [
+  "Refining",
+  "Tank storage",
+  "Heat exchangers",
+  "Port steel structures",
+  "Pipelines",
+  "Power and utilities"
+ ],
+ "sections": [
+  {
+   "id": "data",
+   "h2": "Where Hamburg's thickness data comes from",
+   "paragraphs": [
+    "Most digital twin work in Hamburg starts on the south bank of the Elbe. The Holborn Europa Raffinerie in Harburg processes 5 million tonnes of crude oil a year on refining facilities covering almost 100 hectares, making gasoline, middle distillates and products such as propylene and cyclohexane [3]. Between 150 and 300 people from partner companies work on the site alongside more than 300 employees [3], and much of the recurring ultrasonic thickness work is done by those contractors.",
+    "The port adds volume of a different kind. Hamburg handled 114.6 million tonnes of seaborne cargo in 2025, including 32.4 million tonnes of bulk [1], and the federal economics ministry names Hamburg with Wilhelmshaven, Brunsbüttel and Rostock as the ports through which crude oil reaches Germany [2]. Liquid bulk means tanks, jetty lines and pipe racks; container traffic means cranes and quay steel. Every one of those asset groups produces thickness readings that are usually filed as spreadsheets and PDF tables, then hard to compare three years later.",
+    "A twin does not replace that survey work. It gives each reading a place on a model, so the next crew, the owner's engineer and the inspection body look at the same picture."
+   ]
+  },
+  {
+   "id": "tool",
+   "h2": "What Digital Twin Reporting does and does not do",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT runs at dt.atlantisndt.com and is free to try for NDT providers and oil and gas asset owners with a free Atlantis account. Pick a built-in model, which can be a storage tank, a heat exchanger, a pipeline, a boiler or a condenser, or upload your own GLB file for equipment the library does not cover.",
+    "Thickness readings go in as a CSV file. An Excel workbook has to be saved as CSV first, because .xlsx files cannot be uploaded directly. Enter the nominal thickness and the tool shows the wall loss against it on the model, coloured as minor, moderate, severe or critical. You set the band limits yourself. Twins stay in your account, and you can export a PDF report, the data as CSV or JSON, and the model as GLB.",
+    "The tool does not work out remaining life, corrosion rate, minimum required thickness or the next inspection date. In Hamburg those judgements sit with the ZÜS inspector, the qualified person where the BetrSichV allows one, and the operator's integrity engineers [4]."
+   ]
+  },
+  {
+   "id": "betrsichv",
+   "h2": "Recurring tests under the BetrSichV and what the twin feeds",
+   "paragraphs": [
+    "Germany's Industrial Safety Regulation sets maximum intervals for recurring tests of pressure installations in Annex 2. For pressure vessels tested by an approved inspection body (ZÜS) the external test is due every 2 years with exceptions, the internal test every 5 years and the strength test every 10 years; for piping the external and strength tests are each due every 5 years [4]. Steam boilers run on 1, 3 and 9 years [4].",
+    "Thickness data matters most at the internal and strength tests. A vessel shell surveyed in a 2021 internal test, again in 2026, and loaded as two twins of the same model gives the ZÜS inspector a direct visual comparison of the same monitoring points. The inspector still decides what the change means. The twin simply removes the work of lining up two tables taken by two contractors with different grid names.",
+    "New equipment comes in under the Pressure Equipment Directive, which covers equipment with a maximum allowable pressure above 0.5 bar [5]. For category III and IV equipment, NDT personnel on permanent joints must be approved by a third-party organisation recognised by a Member State [6]. Baseline thickness readings taken at commissioning are worth loading as the first twin, because every later survey is compared with them."
+   ],
+   "table": {
+    "caption": "BetrSichV Annex 2 maximum intervals for ZÜS-tested parts, and the role of thickness data",
+    "head": [
+     "Equipment",
+     "External",
+     "Internal",
+     "Strength",
+     "Typical twin use"
+    ],
+    "rows": [
+     [
+      "Pressure vessels",
+      "2 years (with exceptions) [4]",
+      "5 years [4]",
+      "10 years [4]",
+      "Shell and head UT grids compared between internal tests"
+     ],
+     [
+      "Piping",
+      "5 years [4]",
+      "Not required [4]",
+      "5 years [4]",
+      "Thickness monitoring locations on a pipeline model"
+     ],
+     [
+      "Steam boilers",
+      "1 year [4]",
+      "3 years [4]",
+      "9 years [4]",
+      "Drum and tube readings on the boiler model"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank shell surveys in Harburg and the port",
+   "paragraphs": [
+    "Crude and product tanks around the refinery and in the port are the most natural fit for the tank model. EEMUA Publication 159, the guide many European operators follow for above ground flat bottomed tanks, has sections on tank shell measurement, tank bottom measurement and evaluation of shell inspection data [9]. A twin does not do the evaluation, but it puts the shell measurements in the shape EEMUA's evaluation step expects: course by course, around the circumference.",
+    "The CSV layout for a shell is simple. The first column, Location, holds the height bands h1, h2, h3 and so on, from the bottom course up. The following columns, S1, S2, S3 and onwards, hold the readings taken at each circumferential station. A tank surveyed at eight stations on six courses becomes a six-row, nine-column sheet. If the station numbering starts at the same datum every time, such as the inlet nozzle or a fixed north mark, the twins from successive campaigns line up exactly.",
+    "Floor results from magnetic flux leakage scanning are a different data type and do not belong in the shell grid. Keep the floor report as it is and use the twin for shell and, where it suits, roof plate thickness. Where a tank owner also works to API 653, the US standard behind API's aboveground storage tank inspector certification [11], the same shell grid serves both approaches."
+   ],
+   "bullets": [
+    "**Location column:** h1 for the bottom course band, then h2, h3 up the shell.",
+    "**Reading columns:** S1, S2, S3 for circumferential stations from a fixed datum.",
+    "**Nominal:** enter the course nominal so wall loss is shown against the right plate.",
+    "**Bands:** set minor to critical limits to suit the owner's plan, not a code acceptance value."
+   ]
+  },
+  {
+   "id": "refinery",
+   "h2": "Refinery vessels, piping and heat exchangers",
+   "paragraphs": [
+    "Inside the refinery fence, the twin is most useful on exchangers and on piping circuits that have fixed thickness monitoring locations. Exchanger tube data from eddy current or internal rotary inspection can be loaded tube by tube with five fields: tube ID, axial position, clock position, nominal and measured. The exchanger model then shows which tubes have lost wall and where along the bundle, which is the question planners ask before ordering a retube or plugging tubes during a shutdown.",
+    "Piping circuits go on the pipeline model, with each monitoring location carrying its readings. API 570, the US piping inspector certification, covers inspection and repair of in-service metallic piping [12], and some licensed units in German refineries keep US-style circuit numbering; the twin accepts whatever location naming the site already uses. Equipment that does not match a built-in shape, such as a column with several diameters or a drum with a boot, can be loaded as a GLB model drawn from the plant's 3D design data.",
+    "Readings taken with a manual contact pulse-echo gauge follow ASTM E797/E797M, which applies to materials with a constant sound velocity and resolvable back-wall echoes, at temperatures up to 93 °C (200 °F) [10]. Hot readings above that range need a different technique and temperature correction, so they should be flagged in the CSV or kept in a separate twin rather than mixed with ambient readings."
+   ]
+  },
+  {
+   "id": "port",
+   "h2": "Quay walls, jetty lines and port steel",
+   "paragraphs": [
+    "Port steel ages differently from process plant. Sheet pile walls, jetty decks and pipe supports lose wall in the splash and tidal zones of the Elbe, and the readings are often taken by rope access or from boats in short windows between vessel calls. Container traffic was up 7.3% in 2025 [1], so berths are busy and repeat access is expensive. Getting a survey right the first time, and storing it so it can be compared next time, saves money.",
+    "For a jetty line or a transfer pipe, the pipeline model holds the readings by location along the run. For a quay wall or a sheet pile section, a simple GLB model of the wall face works better than any of the built-in shapes, with readings placed by pile number and elevation. Either way, the colour bands show at a glance where wall loss is concentrated, which is the first thing a port engineer wants before deciding on coating, cathodic protection or replacement.",
+    "Crane structures and pins are a crack-detection problem, not a thickness problem, and their magnetic particle and ultrasonic results stay in the normal NDT report."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A practical routine for Hamburg survey data",
+   "paragraphs": [
+    "A few habits make twins comparable across years and contractors. Most of them are agreed at the start of the first contract and cost nothing afterwards."
+   ],
+   "bullets": [
+    "Fix the asset ID, the datum for station S1 and the height bands before the first survey.",
+    "Ask the contractor to deliver a CSV in the twin layout as part of the report, not as an extra.",
+    "Record the gauge, probe, calibration block and technician on the report, so each reading can be traced; ISO 9712 certificates should show method, level and sector [8].",
+    "Enter the nominal from the drawing or the previous corroded baseline agreed with the inspector, and say which in the report.",
+    "Export the PDF for the inspection file and keep the CSV or JSON for later comparison.",
+    "Save each campaign as a new twin with the date in its name, rather than overwriting the last one."
+   ]
+  },
+  {
+   "id": "certification",
+   "h2": "Who takes the readings and who signs them off",
+   "paragraphs": [
+    "Technicians in Germany are certified to DIN EN ISO 9712, which covers ultrasonic and other methods [8]. The DGZfP certification body DPZ runs the examinations, and DGZfP material describes certificate renewal for Levels 1 and 2 on a credit system of documented reports and testing days [13]. A twin is only as good as the person behind the gauge, so checking certificates before mobilisation is part of a sound data routine.",
+    "Hamburg sites that also run equipment to ASME or API practice sometimes need thickness procedures written to those codes and reviewed by a Level III. That gap can be covered with [NDT procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development) or an [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii), while German certification of technicians still follows ISO 9712 [8]. Engineers who interpret tank data to the US standard can prepare through [API 653 exam preparation](https://atlantisndt.com/api-653-training)."
+   ]
+  },
+  {
+   "id": "seveso",
+   "h2": "Seveso sites and audit-ready records",
+   "paragraphs": [
+    "Refineries and large tank farms that fall under the Seveso III Directive are visited by the competent authority at least once a year for upper-tier sites and at least every three years for lower-tier sites, unless a risk-based programme sets other intervals [7]. Inspection records are part of what those visits review.",
+    "A twin export does not prove compliance on its own. What it does is make the evidence easy to follow: the PDF shows which readings were taken where, against which nominal, and which areas were coloured severe or critical. Paired with the inspection body's report and the operator's integrity assessment, that is a clear record for an auditor who did not attend the survey."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For NDT firms and asset owners in Hamburg",
+   "paragraphs": [
+    "NDT contractors can use twins to deliver a clearer survey: the same readings, placed on the asset, with a PDF the client's engineer can open without a spreadsheet. Asset owners can keep twins from successive contractors in one account and compare campaigns side by side.",
+    "NDT-Connect also offers free [digital NDT reporting](/free-tools/digital-ndt-reporting), a [certificate manager](/free-tools/certificate-manager) for ISO 9712 and other certificates, [calibration reminders](/free-tools/calibration-reminder) for gauges and probes, and a [free NDT ERP](/free-erp). Hamburg inspection companies can [list their company free](/claim), and owners can [request a service](/request-service)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Hamburg contractors and owners?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I upload my Excel thickness sheet?",
+   "a": "Save it as CSV first. Direct .xlsx upload is not supported. For tank shells, use a Location column (h1, h2 ...) and reading columns (S1, S2 ...)."
+  },
+  {
+   "q": "Does the twin decide whether a vessel passes its BetrSichV internal test?",
+   "a": "No. It shows wall loss against the nominal you enter. The ZÜS inspector or other authorised person makes the judgement [4]."
+  },
+  {
+   "q": "Does it calculate corrosion rate or remaining life?",
+   "a": "No. It does not calculate remaining life, corrosion rate, minimum thickness or inspection intervals."
+  },
+  {
+   "q": "Can I model a quay wall or a column?",
+   "a": "Yes, by uploading a custom GLB model. Built-in models cover a storage tank, heat exchanger, pipeline, boiler and condenser."
+  },
+  {
+   "q": "Which tank guide do Hamburg operators use?",
+   "a": "Many follow EEMUA 159, which covers shell and bottom measurement and evaluation of shell data [9]. Some also work to API 653 [11]."
+  },
+  {
+   "q": "What can I export?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as GLB."
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Wilhelmshaven",
+   "href": "/digital-twin-reporting/wilhelmshaven-de"
+  },
+  {
+   "name": "Rotterdam",
+   "href": "/digital-twin-reporting/rotterdam-nl"
+  },
+  {
+   "name": "Antwerp",
+   "href": "/digital-twin-reporting/antwerp-be"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Hamburg",
+   "href": "/ndt-services/hamburg-de"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ],
+ "references": [
+  {
+   "title": "Hafen Hamburg — Port of Hamburg throughput figures 2025 at a glance",
+   "url": "https://www.hafen-hamburg.de/en/press1/news/hamburger-hafen-umschlagszahlen-2025-auf-einen-blick/"
+  },
+  {
+   "title": "Federal Ministry for Economic Affairs — Petroleum transport, storage and refining",
+   "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Artikel/Energy/petroleum-transport-storage-and-refining.html"
+  },
+  {
+   "title": "Holborn Europa Raffinerie — Facts and figures",
+   "url": "https://www.holborn.de/en/about-us/facts-figures/"
+  },
+  {
+   "title": "Betriebssicherheitsverordnung (BetrSichV), Anhang 2 — gesetze-im-internet.de",
+   "url": "https://www.gesetze-im-internet.de/betrsichv_2015/anhang_2.html"
+  },
+  {
+   "title": "Directive 2014/68/EU (Pressure Equipment Directive), Article 1 Scope (legislation.gov.uk copy of EU text)",
+   "url": "https://www.legislation.gov.uk/eudr/2014/68/article/1"
+  },
+  {
+   "title": "Directive 2014/68/EU, Annex I essential safety requirements, points 3.1.2 and 3.1.3 (as adopted)",
+   "url": "https://www.legislation.gov.uk/eudr/2014/68/annex/I/adopted"
+  },
+  {
+   "title": "Directive 2012/18/EU (Seveso III), Article 20 Inspections",
+   "url": "https://www.legislation.gov.uk/eudr/2012/18/article/20/data.htm?view=plain"
+  },
+  {
+   "title": "ISO 9712:2021 Non-destructive testing — Qualification and certification of NDT personnel (ISO)",
+   "url": "https://www.iso.org/standard/75614.html"
+  },
+  {
+   "title": "EEMUA Publication 159 — Above ground flat bottomed storage tanks: a guide to inspection, maintenance and repair (2025 contents)",
+   "url": "https://eemua.org/getattachment/fd947871-3ac5-40cc-86d8-28f00a82d9fe/Contents-EEMUA-Publication-159-Edition6-April-2025.pdf"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "API — API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  },
+  {
+   "title": "API — API 570 Piping Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api570"
+  },
+  {
+   "title": "DGZfP — Ausbildung und Zertifizierung nach ISO 9712 (presentation, Kiwa)",
+   "url": "https://www.kiwa.com/globalassets/germany/training/2023/dgzfp-ausbildung-und-zertifizierung-nach-iso-9712-danne.pdf"
+  }
+ ]
+}

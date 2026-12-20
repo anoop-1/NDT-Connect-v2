@@ -1,0 +1,328 @@
+{
+ "slug": "heat-exchanger-tube-wall-loss-and-plugging-decisions",
+ "published": "2026-12-20",
+ "updated": "2026-12-20",
+ "category": "Codes & calculations",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "Heat Exchanger Tube Wall Loss and Plugging Decisions: Retirement Thickness, Sampling and a Worked Example",
+ "metaTitle": "Heat Exchanger Tube Wall Loss & Plugging Decisions",
+ "description": "How inspectors turn IRIS, eddy current and MFL tube data into plug, retube or run decisions: retirement thickness, sampling, EVA and a worked example.",
+ "quickAnswer": "Tube plugging decisions start with a **retirement thickness** set by the owner before inspection, higher where a leak would be dangerous [1]. Choose the NDE method for the data needed: IRIS for quantitative wall thickness and pit depth, eddy current for non-ferromagnetic tubes, MFL or remote field as faster screens [1][2]. Bundles hold too many tubes to test all with IRIS, so samples and statistics such as extreme value analysis estimate the worst tube [7][6]. Tubes at or projected below retirement before the next run are plugged, or the bundle is retubed.",
+ "keyTakeaways": [
+  "Set the retirement thickness first, based on the consequence of a tube leak [1].",
+  "IRIS sizes ID and OD loss and remaining wall; eddy current suits non-ferromagnetic tubes; MFL screens ferromagnetic tubes [1].",
+  "Clean tubes to the level the method needs; IRIS needs extensive cleaning [4].",
+  "Sample data understate the worst tube; extreme value analysis estimates the maximum loss from a representative sample [6][7].",
+  "Project each tube to the end of the next run, not just today’s reading, before deciding to plug.",
+  "Exchangers are pressure vessels under API 510, and PSM requires documented inspection [9][10]."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why tube decisions need a method",
+   "paragraphs": [
+    "Shell-and-tube exchangers and air coolers are built to keep two fluids apart. A tube leak can be a safety problem, for example high-pressure hydrocarbon or acid leaking into a cooling water system, or a business problem such as off-spec product [3]. Tubes are thin, there are hundreds or thousands of them, and the inspection window during a turnaround is short. The decision for each bundle is usually one of four: return to service as is, plug some tubes, retube or replace the bundle, or shorten the next run.",
+    "API 510 counts heat exchangers and air coolers as pressure vessels [9], and OSHA PSM mechanical integrity applies to pressure vessels in covered processes, requiring inspections that follow good engineering practice and are documented [10]. Neither sets a universal tube plugging criterion for refinery or chemical exchangers. The criterion is the owner’s, and it has to be written down before the probe goes in the first tube."
+   ]
+  },
+  {
+   "id": "retire",
+   "h2": "Step 1: set the retirement thickness",
+   "paragraphs": [
+    "Inspectioneering’s summary of the Reynolds and Wang paper gives practical advice: when calculating corrosion rates, establish a retirement thickness first, because it signals when to replace tubes or the bundle [1]. The retirement thickness depends on the risk or consequence of a tube leak; where a bundle failure would be hazardous to safety or the environment, a higher retirement thickness reduces the chance of a leak before retubing, while lower-risk bundles can use lower values [1].",
+    "In practice the retirement thickness is often written as a minimum wall in inches or as a maximum percentage of wall loss against nominal. Either works if it is fixed in advance and applied the same way to every tube. Regulated industries set their own figures: for nuclear steam generators, the NRC notes that the original wall thickness limit for most pressurized water reactors was 60% of the original tube wall, with thinner tubes removed from service or repaired, and that alternate repair criteria have since been approved for some tube portions [8]. That figure belongs to nuclear steam generators under plant technical specifications [8]; do not copy it into a refinery procedure without an engineering basis."
+   ]
+  },
+  {
+   "id": "method",
+   "h2": "Step 2: pick the NDE method for the decision",
+   "paragraphs": [
+    "The choice of technique should follow how the data will be used. Qualitative screening of how thin tubes are getting suits remote field eddy current (RFEC) or MFL; reasonably accurate corrosion rates and remaining life call for a quantitative method such as IRIS [2]."
+   ],
+   "table": {
+    "caption": "Tube inspection methods and what they give the decision",
+    "head": [
+     "Method",
+     "Tubes",
+     "Strength",
+     "Limitation"
+    ],
+    "rows": [
+     [
+      "IRIS (internal rotating inspection system)",
+      "Exchanger, condenser, air fin and boiler tubing [4]",
+      "Detects and sizes ID and OD corrosion including pit depth; measures remaining wall fairly accurately [1]",
+      "Needs extensive cleaning; slow probe speed; skilled technicians [4]"
+     ],
+     [
+      "Eddy current (EC)",
+      "Non-ferromagnetic only",
+      "Detects and sizes thinning, cracking, de-alloying and voids; faster than IRIS [1]",
+      "Generally less accurate for general thinning; needs highly skilled technicians [1]"
+     ],
+     [
+      "MFL",
+      "Ferromagnetic",
+      "Faster and needs less cleanliness than IRIS [1]",
+      "Less accurate sizing; best as a screen [1]"
+     ],
+     [
+      "RFEC",
+      "Screening use",
+      "Qualitative screening of thinning [2]",
+      "Not a sizing method for rate calculations [2]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "clean",
+   "h2": "Cleaning and technician quality",
+   "paragraphs": [
+    "IRIS requires extensive cleaning; a tube that is not fully clean can jam the probe and cause delays, and the probe must move slowly for good results [4]. Cleaning methods fall broadly into hydro-blasting, abrasive blasting, chemical cleaning and others, chosen mainly by the cleanliness the inspection method needs, then by cost, availability, safety, speed and the degree of fouling [1]. Agree the cleanliness standard in the work order; a bundle that is half cleaned produces half the data.",
+    "The same source stresses qualified technicians with the best available equipment and recommends a performance demonstration programme that tests technicians with their equipment and procedures [1]. That means a written procedure for each technique, calibration standards matched to tube material and gauge, and a demonstration before the turnaround. Atlantis NDT supports [procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) for tube inspection techniques."
+   ]
+  },
+  {
+   "id": "sample",
+   "h2": "Step 3: decide what to inspect, and how to handle samples",
+   "paragraphs": [
+    "Thickness data for exchanger tubes are often semi-quantitative and cover only a sample of tubes, because of cleaning, cost and time [3]. A materials and corrosion specialist reviewing plant data before RBI assessments found that bundle thickness data and rates are not assessed as critically as piping or vessel data, which is a concern for air fins that leak to atmosphere and for bundles where a leak has serious safety or business consequences [3]. The same article notes that the decision to inspect should rest on safety and business risk, and that an inexpensive carbon steel bundle with high margin loss might be replaced proactively rather than inspected [3].",
+    "Because bundles hold hundreds or thousands of tubes, 100% IRIS inspection is usually impractical during an outage [7]. Extreme value analysis (EVA) is a statistical method that estimates the maximum tube wall loss from a representative sample by fitting the data to a distribution, so fewer tubes need to be inspected while the worst case is still estimated [6]. Recent work links the statistics to API RBI inspection effectiveness [7]. The practical rule: the worst tube found in a sample is not the worst tube in the bundle, so either inspect more tubes or use a statistical estimate of the maximum."
+   ]
+  },
+  {
+   "id": "example",
+   "h2": "Worked example: a 400-tube cooler bundle (invented numbers)",
+   "paragraphs": [
+    "**All numbers are invented to show the method.** Carbon steel tubes, nominal wall 0.083 in. The owner’s written retirement thickness is 0.042 in. (about 49% loss). The planned run to the next turnaround is six years. Eighty tubes (20%) were cleaned and tested with IRIS; five significant results are shown, with the previous inspection six years earlier where available."
+   ],
+   "table": {
+    "caption": "Selected IRIS results (invented numbers)",
+    "head": [
+     "Tube ID",
+     "Axial position",
+     "Clock",
+     "Nominal (in.)",
+     "Measured (in.)",
+     "Wall loss",
+     "Previous (in.)",
+     "Decision"
+    ],
+    "rows": [
+     [
+      "R01-T09",
+      "8.0 ft",
+      "3",
+      "0.083",
+      "0.040",
+      "51.8%",
+      "—",
+      "Below retirement: plug"
+     ],
+     [
+      "R07-T14",
+      "0.5 ft",
+      "12",
+      "0.083",
+      "0.049",
+      "41.0%",
+      "0.061",
+      "Projects below 0.042 in 3.5 yr: plug"
+     ],
+     [
+      "R03-T22",
+      "3.0 ft",
+      "6",
+      "0.083",
+      "0.058",
+      "30.1%",
+      "0.066",
+      "12 yr to retirement: keep"
+     ],
+     [
+      "R15-T30",
+      "12.0 ft",
+      "9",
+      "0.083",
+      "0.066",
+      "20.5%",
+      "—",
+      "Keep, trend"
+     ],
+     [
+      "R12-T05",
+      "1.5 ft",
+      "6",
+      "0.083",
+      "0.071",
+      "14.5%",
+      "—",
+      "Keep"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "workings",
+   "h2": "Workings and the bundle decision",
+   "paragraphs": [
+    "**R07-T14:** rate = (0.061 − 0.049) / 6 = 0.0020 in./yr. Years to retirement = (0.049 − 0.042) / 0.0020 = 3.5 years, less than the six-year run, so it is plugged even though it passes today.",
+    "**R03-T22:** rate = (0.066 − 0.058) / 6 = 0.0013 in./yr. Years to retirement = 0.016 / 0.0013 = 12 years. Keep and re-test next turnaround.",
+    "**Bundle:** two plugs out of eighty tested. But the sample is 20% of the bundle, and R07-T14 sits 0.5 ft from the inlet tubesheet, a pattern worth checking in neighbouring tubes. Before signing off, the inspector would extend testing around the inlet end and the rows near R01-T09, or estimate the worst-case loss for the untested tubes statistically [6]. If the estimated worst tube would breach retirement within the run, the honest options are more inspection now, a shorter run, or a retube.",
+    "The arithmetic for one tube is the same remaining-life logic used for vessels under API 510, where remaining life equals actual thickness minus required thickness divided by the corrosion rate [9]. What makes exchangers different is scale and sampling."
+   ]
+  },
+  {
+   "id": "sheet",
+   "h2": "A tube inspection record that supports the decision",
+   "paragraphs": [
+    "Most disputes after a turnaround are not about the readings but about what they mean: which end is the inlet, which tube is R07-T14, whether 41% is loss against nominal or against the last reading. A clear record removes that argument. Heat exchangers move heat between a hot and a cold fluid in parallel-flow, counter-flow or cross-flow arrangements [5], so the record should state the flow direction and which end is the inlet. The checklist below is a practical minimum for each bundle."
+   ],
+   "bullets": [
+    "**Tube map and numbering convention:** row and tube numbering from a fixed corner, viewed from a stated end, with a photograph of the tubesheet.",
+    "**Axial reference:** distance measured from the inlet tubesheet face, in the same units on every survey.",
+    "**Clock reference:** 12 o’clock defined (for example, top of the bundle as installed).",
+    "**Method and settings:** IRIS, EC, MFL or RFEC, probe size, calibration standard, and the sizing tolerance stated in the procedure.",
+    "**Coverage:** tubes tested out of total, how they were selected, and which tubes could not be tested and why (blocked, already plugged, probe jam).",
+    "**Results:** for every tube tested, minimum wall, position, wall loss against nominal, and the previous value where available.",
+    "**Decision:** retirement thickness used, plug list, tubes flagged for re-test, and the person who approved the decision.",
+    "**PSM fields:** date, the person who performed the inspection, equipment identifier, description and results [10]."
+   ]
+  },
+  {
+   "id": "schedule",
+   "h2": "Scheduling the next tube inspection",
+   "paragraphs": [
+    "There are at least four common ways to schedule bundle inspections: time-based, tied to turnarounds and the oldest and simplest; condition-based, from deterioration rates; risk-based, inspecting higher-risk bundles more often; and consequence-based, an offshoot of risk-based scheduling that focuses on the business impact of a tube failure [1]. Whichever is used, write the basis into the bundle file with the retirement thickness, the method, the percentage inspected, the tube map and the plug list. That record is what a PSM auditor expects to see for each inspection [10].",
+    "Damage other than thinning needs its own plan. Fatigue, de-alloying and environmentally assisted cracking such as chloride stress corrosion cracking can also fail exchangers, and the inspection strategy should target the mechanisms expected [3]. A thickness-only IRIS survey will not find a crack."
+   ]
+  },
+  {
+   "id": "twin",
+   "h2": "Mapping tube data in Digital Twin Reporting",
+   "paragraphs": [
+    "The free [Digital Twin Reporting](/digital-twin-reporting) tool has built-in heat exchanger and condenser models. Tube data upload as CSV (save the Excel sheet as CSV; .xlsx is not accepted) with the columns tube ID, axial position, clock position, nominal and measured, which is the layout of the example table above. Wall loss against the nominal you enter is colour-coded on the 3D bundle in minor, moderate, severe and critical bands you can adjust, so a cluster near the inlet tubesheet or one quadrant of the bundle shows up at once. Twins save to your account and export as PDF, CSV or JSON, and the model downloads as GLB.",
+    "The tool does **not** calculate corrosion rates, remaining life, retirement thickness or inspection intervals, and it does not decide which tubes to plug. The inspector does that, as in the example. Use the [corrosion rate and remaining life calculator](/tools/corrosion-rate-remaining-life) to check projections and [Digital NDT Reporting](/free-tools/digital-ndt-reporting) for the report on your letterhead. Probes and reference standards can be logged in the [Equipment Tracker](/free-tools/equipment-tracker)."
+   ]
+  },
+  {
+   "id": "training",
+   "h2": "Training and exam notes",
+   "paragraphs": [
+    "Exchanger shells and channels fall under the pressure vessel rules that the API 510 exam covers, including corrosion rates and inspection intervals [9]. Inspectors preparing for that exam can use [API 510 exam preparation](https://atlantisndt.com/api-510-training) from Atlantis NDT. Owners planning a tube inspection campaign can post the scope on [request service](/request-service) or browse [NDT providers](/find-providers)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is a tube retirement thickness?",
+   "a": "The minimum wall, set by the owner before inspection, at which a tube is plugged or the bundle retubed; higher where a leak would be hazardous [1]."
+  },
+  {
+   "q": "Which method is best for measuring tube wall thickness?",
+   "a": "IRIS gives quantitative remaining wall and pit depth [1][2], but needs thorough cleaning [4]."
+  },
+  {
+   "q": "Can eddy current inspect carbon steel tubes?",
+   "a": "Conventional eddy current is applicable only to non-ferromagnetic tubes; MFL inspects ferromagnetic tubes for thinning [1], and RFEC or MFL serve as qualitative screens [2]."
+  },
+  {
+   "q": "Do I have to inspect every tube?",
+   "a": "Usually not practical; sampling with statistical methods such as EVA estimates the worst tube from a representative sample [6][7]."
+  },
+  {
+   "q": "Is there a standard plugging limit like 40% wall loss?",
+   "a": "Not a universal one for process exchangers. The NRC cites 60% of original wall as the original limit for most PWR steam generator tubes [8]; process plants set their own basis."
+  },
+  {
+   "q": "Are heat exchangers covered by API 510?",
+   "a": "The 2006 edition’s pressure vessel definition includes heat exchangers and air-coolers [9]."
+  },
+  {
+   "q": "Does Digital Twin Reporting decide which tubes to plug?",
+   "a": "No. It colour-codes wall loss on the bundle model; the inspector makes the plugging decision."
+  }
+ ],
+ "references": [
+  {
+   "title": "Inspectioneering blog — The Inspection Process for Heat Exchanger Tubulars (2015)",
+   "url": "https://inspectioneering.com/blog/2015-04-20/4548/the-inspection-process-for-hea"
+  },
+  {
+   "title": "Inspectioneering Journal — Heat Exchanger Tubular Inspection: A User's Perspective (Reynolds and Wang, 2008)",
+   "url": "https://inspectioneering.com/journal/2008-07-01/216/heat-exchanger-tubular-inspect"
+  },
+  {
+   "title": "Inspectioneering Journal — Gathering and Analysis of Heat Exchanger Tube Inspection Thickness Data (Gysbers, 2015)",
+   "url": "https://inspectioneering.com/journal/2015-04-21/4542/gathering-and-analysis-of-heat"
+  },
+  {
+   "title": "Inspectioneering — Internal Rotating Inspection System (IRIS)",
+   "url": "https://inspectioneering.com/tag/iris"
+  },
+  {
+   "title": "Inspectioneering — Heat Exchangers (topic overview)",
+   "url": "https://inspectioneering.com/tag/heat+exchangers"
+  },
+  {
+   "title": "Inspectioneering / Cenosco — Extreme Value Analysis (EVA) for Heat Exchanger Tube Wall Thickness Calculations (2025)",
+   "url": "https://inspectioneering.com/content/2025-01-17/11413/extreme-value-analysis-eva-for-heat-exchanger-tube-wall-thickness-calculations"
+  },
+  {
+   "title": "Inspectioneering Journal — Extreme Value Analysis, Part 2: Heat Exchanger Tube Inspection (Wang, 2026)",
+   "url": "https://inspectioneering.com/journal/2026-10-29/12206/extreme-value-analysis---part-2-heat-exchanger-tube-inspection-"
+  },
+  {
+   "title": "U.S. NRC — Backgrounder on Steam Generator Tube Issues",
+   "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/steam-gen.html"
+  },
+  {
+   "title": "API 510, Pressure Vessel Inspection Code, 9th ed. June 2006 (public copy, law.resource.org)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.510.2006.pdf"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119, Process safety management (mechanical integrity, paragraph j)",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  }
+ ],
+ "related": [
+  {
+   "label": "API 510 inspection interval explained",
+   "href": "/blog/api-510-inspection-interval-explained"
+  },
+  {
+   "label": "CML selection and thickness monitoring",
+   "href": "/blog/cml-selection-and-thickness-monitoring-locations"
+  },
+  {
+   "label": "Corrosion rate & remaining life calculator",
+   "href": "/tools/corrosion-rate-remaining-life"
+  },
+  {
+   "label": "Digital Twin Reporting",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Digital NDT Reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  }
+ ]
+}

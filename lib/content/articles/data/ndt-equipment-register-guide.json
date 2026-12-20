@@ -1,0 +1,372 @@
+{
+ "slug": "ndt-equipment-register-guide",
+ "title": "How to Build an NDT Equipment Register: Serials, Calibration Dates, Issuance and ISO 9001 / ISO 17025 Expectations",
+ "metaTitle": "NDT Equipment Register Guide: Fields, Calibration, ISO",
+ "description": "Build an NDT equipment register: what to include, the fields ISO 9001 and ISO/IEC 17025 expect, issuance tracking and out-of-calibration control.",
+ "published": "2026-12-20",
+ "updated": "2026-12-20",
+ "category": "Equipment & reporting",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "An NDT equipment register is a single list of every instrument and reference standard that affects a result: flaw detectors, thickness gauges, probes, blocks, yokes, test weights, UV and light meters, survey meters and dosimeters. ISO 9001 expects such equipment to be calibrated or verified at specified intervals, identified by status and safeguarded [1]; ISO/IEC 17025 lists record fields such as identity, serial, location, calibration dates, results and next due date [2]. Add who holds each item and when, and you can answer any auditor in minutes.",
+ "keyTakeaways": [
+  "Register every item that can influence a result, including reference blocks and test weights, not only electronic instruments [2].",
+  "ISO 9001: calibrate or verify at specified intervals, identify status, safeguard, and review results when equipment is found unfit [1].",
+  "ISO/IEC 17025 gives a ready-made field list for equipment records [2].",
+  "Some intervals are fixed by regulation, such as 6 months for RT survey meters [5].",
+  "Issuance tracking links each report to the exact instrument used."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What an equipment register is for",
+   "paragraphs": [
+    "Every NDT result depends on equipment: the instrument that produced the signal, the probe or source, the reference standard used to set it up, and the meters that confirmed the conditions. An equipment register is the single list that ties all of them to their identity, calibration status and current holder. Without it, a company can have valid certificates in a drawer and still be unable to prove which instrument produced a disputed reading.",
+    "Three groups of people use the register. Technicians use it to pick equipment that is in calibration. Quality staff use it to schedule calibrations and respond to audits. Clients and registrars use it as evidence that results were produced with controlled equipment. Under process safety management, inspection and test records must include the date, the person who performed the work, the identifier of the equipment inspected, a description of the work and the results [4]; a register makes the instrument side of that trail reliable."
+   ]
+  },
+  {
+   "id": "iso9001",
+   "h2": "What ISO 9001 expects",
+   "paragraphs": [
+    "ISO 9001 clause 7.1.5.2 covers measurement traceability. Where traceability is required, measuring equipment must be calibrated or verified, or both, at specified intervals or prior to use, against standards traceable to international or national standards; where no such standard exists, the basis used for calibration or verification must be retained as documented information [1]. Equipment must be identified so its status can be determined and safeguarded from adjustments, damage or deterioration that would invalidate the calibration status [1].",
+    "The clause ends with the requirement most often missed: when equipment is found unfit for its intended purpose, the organisation must determine whether the validity of previous measurement results has been adversely affected and take appropriate action [1]. A register that records when each item was issued and to which job is what makes that determination possible. IAEA quality guidance states the same core ideas: identify equipment so calibration status can be monitored, calibrate or verify it at specified intervals against traceable standards, and safeguard it against adjustments that would breach that status [3]."
+   ]
+  },
+  {
+   "id": "iso17025",
+   "h2": "What ISO/IEC 17025 adds for accredited laboratories",
+   "paragraphs": [
+    "Accredited testing laboratories, including NDT laboratories, work to ISO/IEC 17025, which is more prescriptive. It requires a calibration programme that is reviewed and adjusted as necessary, labelling or coding of calibration status, and intermediate checks where needed to maintain confidence in equipment performance [2]. Clause 6.4.13 lists the records to retain for equipment that can influence laboratory activities [2]. Even if you are not accredited, that list is the best available template for an NDT register."
+   ],
+   "table": {
+    "caption": "ISO/IEC 17025 clause 6.4.13 equipment record items and their NDT meaning",
+    "head": [
+     "17025 item",
+     "NDT example"
+    ],
+    "rows": [
+     [
+      "Identity, including software and firmware version [2]",
+      "Flaw detector model and firmware; PAUT software version"
+     ],
+     [
+      "Manufacturer, type, serial or unique ID [2]",
+      "Gauge serial; probe serial; block number"
+     ],
+     [
+      "Evidence of verification against requirements [2]",
+      "Incoming check of a new probe or block"
+     ],
+     [
+      "Current location [2]",
+      "Crew, field station, client site or store"
+     ],
+     [
+      "Calibration dates, results, adjustments, acceptance criteria, next due date [2]",
+      "Certificate number, linearity results, due date"
+     ],
+     [
+      "Reference materials, results, criteria, validity [2]",
+      "Step wedge, IIW-type block, test weight certificate"
+     ],
+     [
+      "Maintenance plan and maintenance done [2]",
+      "Cable replacements, battery service, firmware updates"
+     ],
+     [
+      "Damage, malfunction, modification or repair [2]",
+      "Dropped yoke; repaired meter; re-machined block"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "scope",
+   "h2": "Which items belong in an NDT register",
+   "paragraphs": [
+    "Register anything that could change a result if it were wrong. Electronic instruments are obvious; reference standards and simple accessories are the items most often missing."
+   ],
+   "bullets": [
+    "UT: flaw detectors, thickness gauges, PAUT and TOFD units, transducers and wedges, calibration and reference blocks, external attenuators.",
+    "MT: yokes, bench units, ammeters, gaussmeters or field indicators, test weights, centrifuge tubes for settling tests.",
+    "PT and fluorescent MT: UV-A lamps, UV-A radiometers, visible light meters, comparator blocks.",
+    "RT: exposure devices, survey meters, dosimeters and alarm ratemeters, densitometers and step tablets, image quality indicators.",
+    "VT and general: borescopes, gauges, rulers, weld gauges, thermometers used for temperature limits.",
+    "Software where it influences results, recorded with version [2]."
+   ]
+  },
+  {
+   "id": "intervals",
+   "h2": "Setting calibration intervals item by item",
+   "paragraphs": [
+    "Intervals come from four places, in this order: regulation, code or contract, manufacturer recommendation, and your own history. Regulation overrides everything; for industrial radiography, survey meters must be calibrated at intervals not exceeding 6 months and after servicing other than battery changes [5], pocket or electronic dosimeters checked within 12 months, and alarm ratemeters calibrated within 12 months and checked for alarm function at the start of each shift [6]. Some standards leave the interval to the user: ASTM E317, for example, recommends no frequency for flaw detector performance checks and leaves it to the using parties [8].",
+    "Older code-based guidance for MT called for ammeter-equipped equipment to be calibrated at least once a year and yokes checked at least annually or after damage [9], while ISO 3059 calls for UV-A and light meters to be calibrated at least every 12 months [10]. Record the source of each interval in the register so the reason for it survives staff changes."
+   ],
+   "table": {
+    "caption": "Examples of interval sources for common NDT items",
+    "head": [
+     "Item",
+     "Example interval",
+     "Source of interval"
+    ],
+    "rows": [
+     [
+      "RT survey meter",
+      "Not over 6 months, and after servicing",
+      "10 CFR 34.25 [5]"
+     ],
+     [
+      "Alarm ratemeter",
+      "Calibrate within 12 months; alarm check each shift",
+      "10 CFR 34.47 [6]"
+     ],
+     [
+      "UV-A and visible light meters",
+      "At least every 12 months",
+      "ISO 3059 [10]"
+     ],
+     [
+      "MT ammeter",
+      "At least annually (older ASME-based guidance)",
+      "NRC MT manual [9]"
+     ],
+     [
+      "UT flaw detector (E317)",
+      "Set by user",
+      "ASTM E317 [8]"
+     ],
+     [
+      "Thickness gauge and probe",
+      "Per manufacturer and procedure; certified as a pair",
+      "Manufacturer guidance [7]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "issuance",
+   "h2": "Issuance and return: the column most registers lack",
+   "paragraphs": [
+    "Calibration status says an instrument was fit on certain dates. Issuance says where it was and who used it. The two together answer the question ISO 9001 forces on you when equipment fails: which results might be affected [1]. Record each issue with date, person, job or client, and the return date and condition. When a yoke fails its lift test or a gauge fails a verification, the register then lists the jobs to review rather than leaving it to memory.",
+    "Issuance also controls pairing. Thickness gauge accuracy is certified for the gauge with its transducer [7], so issuing a gauge with a different, unrecorded probe breaks the link between the certificate and the readings. Issue pairs, not loose parts, and record both serials."
+   ]
+  },
+  {
+   "id": "status",
+   "h2": "Status labelling and out-of-calibration control",
+   "paragraphs": [
+    "Status must be visible on the item as well as in the register: ISO 9001 requires identification to determine calibration status [1], and ISO/IEC 17025 requires equipment to be labelled, coded or otherwise identified [2]. A sticker with the due date works if it matches the register. Items past due, failed or damaged need a clear quarantine label and a physical separation from serviceable stock.",
+    "Write the out-of-calibration routine into the quality manual: remove from service, record the failure and cause, identify jobs since the last good check from the issuance history, decide on re-inspection or client notification, repair, recalibrate, verify and return. API's guidance for auditing magnetic particle inspection, for instance, asks whether equipment is calibrated or checked at the required frequency and lists the meters and dead-weight checks an auditor will look for [11]."
+   ]
+  },
+  {
+   "id": "layout",
+   "h2": "A register layout you can start with tomorrow",
+   "paragraphs": [
+    "Keep one row per item and one table for calibration events and one for issuance. A spreadsheet works for a small company if it has an owner and is reviewed monthly; beyond a few dozen items, purpose-built tools save time and errors."
+   ],
+   "table": {
+    "caption": "Minimum register columns for an NDT company",
+    "head": [
+     "Column",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Asset ID",
+      "Your own number, marked on the item"
+     ],
+     [
+      "Category and method",
+      "UT gauge, MT yoke, RT survey meter, block, weight"
+     ],
+     [
+      "Make, model, serial, firmware",
+      "Identity [2]"
+     ],
+     [
+      "Paired items",
+      "Probe for a gauge, cable for a yoke"
+     ],
+     [
+      "Interval and source",
+      "Regulation, code, manufacturer or procedure"
+     ],
+     [
+      "Last calibration, certificate no., result",
+      "Results and criteria [2]"
+     ],
+     [
+      "Next due date and status",
+      "In service, due, quarantined, retired"
+     ],
+     [
+      "Current holder and location",
+      "Issuance and location [2]"
+     ],
+     [
+      "Damage and repair history",
+      "Required item in 17025 [2]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "start",
+   "h2": "Building the register from scratch: a one-week plan",
+   "paragraphs": [
+    "Most small NDT companies already own a register in pieces: certificates in email, stickers on cases, a spreadsheet nobody updates. Pulling it together is a short project if it is done in order."
+   ],
+   "bullets": [
+    "Day 1: physical count. Open every case and store, photograph nameplates and record make, model and serial for every instrument, probe, block, weight and meter, including items on client sites.",
+    "Day 2: assign asset IDs and mark them on the items, so the register and the equipment can be matched without reading tiny serial plates in the field.",
+    "Day 3: gather certificates. Match each to a serial; anything without a valid certificate or verification record is quarantined until checked [1].",
+    "Day 4: set intervals and record their source, starting with regulatory items such as RT survey meters [5] and dosimetry [6].",
+    "Day 5: record current holders and locations, and start logging issue and return from that day [2].",
+    "Day 6: write the out-of-calibration routine and the monthly review into the quality manual.",
+    "Day 7: send overdue items for calibration and set reminders for everything due in the next quarter."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Mistakes that make a register useless",
+   "paragraphs": [
+    "Registers fail for predictable reasons. Listing instruments but not reference standards leaves the setup side of every result unsupported, even though ISO/IEC 17025 treats reference materials as part of the equipment record [2]. Recording a due date without the certificate result means nobody can tell whether the item passed with margin or barely. Updating the spreadsheet only at audit time means issuance history is reconstructed from memory, which defeats the purpose of reviewing affected results when an item fails [1]. Keep entries current, keep the history, and never delete a retired item; mark it retired so old reports still trace to it."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Ownership and review",
+   "paragraphs": [
+    "A register decays without an owner. Name one person responsible for it, set a monthly review of upcoming due dates and quarantined items, and include it in internal audits. Level III oversight is useful here because interval choices and out-of-calibration impact decisions are technical judgements; if you do not have one in-house, [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) support can set intervals and review the register, and broader [NDT consulting](https://atlantisndt.com/consulting) can align it with your quality system."
+   ]
+  },
+  {
+   "id": "tools",
+   "h2": "Running the register with free tools",
+   "paragraphs": [
+    "NDT-Connect's free [Equipment Tracker](/free-tools/equipment-tracker) is a register of instruments with serials, issuance and calibration dates, so the core columns above are built in. [Calibration Reminders](/free-tools/calibration-reminder) sends email reminders before instruments fall out of calibration, which handles the monthly review of due dates for you. Personnel records sit naturally beside equipment records: the [Certificate Manager](/free-tools/certificate-manager) tracks ASNT, PCN, ISO 9712, API and CWI certificates with expiry email alerts.",
+    "When equipment produces results, [Digital NDT Reporting](/free-tools/digital-ndt-reporting) creates UT, RT, MT, PT and VT reports on your letterhead with Word and PDF export, and the [free NDT ERP](/free-erp) covers quotes, jobs, timesheets and invoices, so equipment issued to a job can be tied back to that job's records."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does ISO 9001 require an equipment register?",
+   "a": "It requires measuring equipment to be calibrated or verified at specified intervals, identified by status and safeguarded, and results reviewed when equipment is found unfit [1]. A register is the practical way to meet that."
+  },
+  {
+   "q": "What fields does ISO/IEC 17025 require?",
+   "a": "Identity and firmware, maker, type and serial, verification evidence, location, calibration dates and results, criteria, next due date, maintenance and damage or repair [2]."
+  },
+  {
+   "q": "Should calibration blocks be in the register?",
+   "a": "Yes. Reference materials with their results, criteria and validity are listed in ISO/IEC 17025 records [2]."
+  },
+  {
+   "q": "Who sets the calibration interval?",
+   "a": "Regulation first, then code or contract, then the manufacturer and your history. Some standards, like ASTM E317, leave the interval to the user [8]."
+  },
+  {
+   "q": "What is the RT survey meter calibration interval?",
+   "a": "Not to exceed 6 months and after servicing other than battery changes [5]."
+  },
+  {
+   "q": "Why track issuance?",
+   "a": "When an item fails you must determine which earlier results may be affected [1]; issuance history shows exactly which jobs used it."
+  },
+  {
+   "q": "Can a gauge and probe be registered separately?",
+   "a": "Register both, but record them as a pair, because certification applies to the gauge with its transducer [7]."
+  }
+ ],
+ "references": [
+  {
+   "title": "Auditor Training Online — ISO 9001 clause 7.1.5.2 measurement traceability",
+   "url": "https://blog.auditortrainingonline.com/blog/iso-9001-7-1-5-2-measurement-traceability"
+  },
+  {
+   "title": "ISO/IEC 17025:2017 General requirements for the competence of testing and calibration laboratories (text incorporated by reference, law.resource.org)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.17025.2017.pdf"
+  },
+  {
+   "title": "IAEA — Control of monitoring and measuring devices (TCS-33 guidance)",
+   "url": "https://www-pub.iaea.org/mtcd/publications/pdf/tcs-33_cd_web/hmtl/_pur/content/41.html"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119 Process safety management of highly hazardous chemicals",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "eCFR — 10 CFR 34.25 Radiation survey instruments",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34/subpart-C/section-34.25"
+  },
+  {
+   "title": "eCFR — 10 CFR Part 34 Licenses for industrial radiography (incl. 34.47, 34.49, 34.65)",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34"
+  },
+  {
+   "title": "Evident — Calibration certification of ultrasonic thickness gauges",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/thickness-gauge/calibration-certification"
+  },
+  {
+   "title": "ASTM International — E317-21 Standard Practice for Evaluating Performance Characteristics of Ultrasonic Pulse-Echo Testing Instruments and Systems",
+   "url": "https://store.astm.org/e0317-21.html"
+  },
+  {
+   "title": "US NRC Technical Training Center — NDE Technology and Codes Student Manual, Chapter 7: Magnetic particle examination (ML12146A182)",
+   "url": "https://www.nrc.gov/docs/ml1214/ml12146a182.pdf"
+  },
+  {
+   "title": "Gossen Metrawatt — MAVOLUX 5032 B UV measuring guide (ISO 3059 and ASTM E2297 values)",
+   "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Gossen-Metrawatt_MAVOLUX_5032_B_-_Kit_-_UV_Measuring_Guide.pdf"
+  },
+  {
+   "title": "API Monogram/APIQR — Guidance on Auditing Magnetic Particle Inspection (WI-2022)",
+   "url": "https://www.api.org:443/-/media/Files/Certification/Monogram-APIQR/0_API-Monogram-APIQR/Resources/WI-2022_Guidance_on_Auditing_Magnetic_Particle_Inspection_20231222.pdf"
+  }
+ ],
+ "related": [
+  {
+   "label": "Equipment Tracker (free)",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Calibration Reminders (free)",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Certificate Manager (free)",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "Free NDT ERP",
+   "href": "/free-erp"
+  },
+  {
+   "label": "RT survey meter calibration records",
+   "href": "/blog/rt-survey-meter-calibration-records"
+  },
+  {
+   "label": "UT thickness gauge calibration log",
+   "href": "/blog/ut-thickness-gauge-calibration-log"
+  }
+ ]
+}

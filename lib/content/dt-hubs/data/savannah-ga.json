@@ -1,0 +1,289 @@
+{
+ "slug": "savannah-ga",
+ "kind": "city",
+ "city": "Savannah",
+ "region": "Georgia",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Tank, LNG Plant and Boiler Reporting in Savannah, Georgia",
+ "metaTitle": "Digital Twin Tank & LNG Plant Reports in Savannah, GA",
+ "description": "Turn UT thickness surveys of Savannah River bulk tanks, Elba Island LNG piping and plant boilers into colour-coded 3D twins. Free for NDT firms and owners.",
+ "quickAnswer": "Savannah's thickness-survey work sits along the Savannah River. Colonial Group bought IMTT's Savannah North and South terminals in 2022, adding about two million barrels of bulk liquid storage [4], and Elba Island downstream liquefies and exports LNG through ten modular units [2]. Plant boilers and pressure vessels add Georgia certificate inspections [7]. Digital Twin Reporting by Atlantis NDT loads each survey as a CSV and shows wall loss on a colour-coded 3D model saved to your account. It is free to try for Savannah NDT providers and asset owners.",
+ "keyFacts": [
+  {
+   "label": "Bulk liquid storage",
+   "value": "Savannah North and South terminals, about 2 million barrels, sold to Colonial Group in 2022 [4]"
+  },
+  {
+   "label": "LNG",
+   "value": "Elba Island: 10 modular liquefaction units, about 2.5 mtpa [2]"
+  },
+  {
+   "label": "LNG rules",
+   "value": "49 CFR Part 193 Subpart G: maintenance, corrosion control, tank inspection, records [5]"
+  },
+  {
+   "label": "Boilers and vessels",
+   "value": "Power boilers yearly, pressure vessels every three years in Georgia [7]"
+  },
+  {
+   "label": "Oil storage",
+   "value": "SPCC: test or inspect each aboveground container on a regular schedule [8]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Bulk liquid storage tanks",
+  "LNG plant piping",
+  "Heat exchangers",
+  "Boilers and pressure vessels",
+  "Terminal transfer piping"
+ ],
+ "sections": [
+  {
+   "id": "river",
+   "h2": "What gets thickness-surveyed along the Savannah River",
+   "paragraphs": [
+    "Most people know Savannah for containers. Garden City Terminal covers 1,345 acres and the Georgia Ports Authority calls it the largest single-operator container terminal in the nation [1]. Cranes and wharf steel there are inspected mostly for fatigue cracks, which is crack-mapping work rather than wall-thickness work. The assets that generate repeat ultrasonic thickness surveys sit elsewhere on the river: bulk liquid terminals, the LNG plant at Elba Island, and the boilers and pressure vessels spread across the city's plants, hospitals and warehouses.",
+    "In November 2022 IMTT announced it had sold its Savannah North and Savannah South terminals, both on the Savannah River, to Savannah-based Colonial Group; the pair hold about two million barrels of storage with truck, rail and deep-draft marine access [4]. Downriver, Kinder Morgan converted Elba Island from an LNG import terminal into a bi-directional facility that can also liquefy gas for export, and it has been in full commercial service since 2020 [3]. Ten liquefaction units give about 2.5 million tonnes a year of capacity [2].",
+    "Each of these owners runs a different inspection programme, under a different rule, often with different contractors. What they share is a need to compare this year's readings with the last set, on the same points, and to show the result to people who will never open a spreadsheet. That is the job a digital twin report does."
+   ],
+   "table": {
+    "caption": "Savannah assets and the twin model that fits",
+    "head": [
+     "Asset group",
+     "Typical survey",
+     "Built-in model"
+    ],
+    "rows": [
+     [
+      "Bulk liquid tanks, Savannah River terminals",
+      "Shell UT by course; floor and roof scans by other methods",
+      "Storage tank"
+     ],
+     [
+      "Terminal transfer and dock lines",
+      "Fixed monitoring points on each line",
+      "Pipeline"
+     ],
+     [
+      "Ambient piping at Elba Island",
+      "Thickness at fixed locations on warm-side lines",
+      "Pipeline"
+     ],
+     [
+      "Shell-and-tube exchangers",
+      "Tube wall readings by tube ID and position",
+      "Heat exchanger"
+     ],
+     [
+      "Plant and hospital boilers",
+      "Tube and shell readings at numbered zones",
+      "Boiler"
+     ],
+     [
+      "Surface condensers in utility plants",
+      "Tube readings by zone",
+      "Condenser"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tanks",
+   "h2": "Bulk liquid terminals and tank shell grids",
+   "paragraphs": [
+    "A terminal with two million barrels of capacity has many tanks, and every one of them gets shell readings at some point in its life [4]. Federal spill rules make that routine for oil storage: 40 CFR 112.8 says each aboveground container must be tested or inspected for integrity on a regular schedule and whenever material repairs are made, with supports and foundations checked as well [8]. The rule leaves the method to industry standards, which in practice means API 653 inspections for field-erected tanks and ultrasonic thickness readings on the shell courses.",
+    "The twin's tank model reads a shell survey laid out the way most inspectors already record it. Each row is a height on the shell, labelled h1, h2 and so on from the bottom course up; each column is a position around the circumference, labelled S1, S2 and so on. Build the grid once in Excel, save it as CSV, and upload it. Excel files cannot be uploaded directly, so a CSV save is a required step, not an option.",
+    "Pick shell positions that a different technician can find again: start S1 at the manway or a stairway landing and go clockwise viewed from above, and set heights relative to course seams rather than to whatever the tape showed that day. A twin can only show change if the same point is read twice. For a terminal with several similar tanks, use the terminal's own tank numbers in the twin name so a search for one tank brings up every survey of it.",
+    "Floor scanning and roof checks are separate inspections with their own reports. The tank model in the twin is for shell thickness readings; keep the floor scan results in their own report, and reference both from the API 653 inspector's file. The [API 653 tank inspector](https://atlantisndt.com/api-653-training) remains the person who decides what the readings mean for the tank's next inspection date."
+   ]
+  },
+  {
+   "id": "elba",
+   "h2": "Elba Island: which LNG equipment suits a twin",
+   "paragraphs": [
+    "Elba Island liquefies gas with small modular trains built on Shell technology rather than a few large ones [3], and each of the ten units has its own set of process piping and heat transfer equipment [2]. LNG facilities that serve a regulated pipeline fall under 49 CFR Part 193, and Subpart G requires written maintenance procedures, corrosion control and monitoring, inspection of LNG storage tanks and maintenance records [5].",
+    "Thickness surveys at an LNG plant concentrate on the ambient and warm side: inlet gas piping, utility lines, pipe at supports and insulation breaks, and the shell-and-tube or air-cooled exchangers in treatment and utility systems. Those are the components where a twin earns its place, because the same monitoring points are read at each survey and the colour map shows clearly where loss has grown. The cryogenic storage tanks are a different case; they are managed under the facility's own integrity programme and are not routinely surveyed by external ultrasonic readings in service.",
+    "Elba sits on a marsh island in a tidal river, so external corrosion at supports and under insulation is the usual finding on warm piping. When insulation is opened for readings, record which points were read on bare metal and which through jacketing, and keep that the same each survey. The twin will show a change in colour either way; the note tells the reader whether the change is real."
+   ],
+   "bullets": [
+    "Warm-side process and utility piping: pipeline model, rows as monitoring locations, columns as clock positions.",
+    "Shell-and-tube exchangers: heat exchanger model, one row per reading with tube ID, axial position, clock position, nominal and measured.",
+    "Utility boilers: boiler model, rows as tube or zone.",
+    "Unusual equipment shapes: upload a custom GLB model where no built-in model fits."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A Savannah survey from field sheet to 3D report",
+   "paragraphs": [
+    "The field method stays the same. Technicians calibrate and take readings to the client's procedure, then the data goes into the twin instead of only into a table at the back of the report. Using the twin changes the deliverable, not the inspection. Companies that do not yet have a written thickness gauging procedure can get help with [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) so the grid, calibration and recording rules are fixed before the first twin is built."
+   ],
+   "bullets": [
+    "Agree the grid and the asset numbering with the owner before mobilising.",
+    "Record readings in Excel in the layout the model expects, then save as CSV.",
+    "Create the twin from the matching built-in model, or upload a GLB for unusual equipment.",
+    "Enter the nominal thickness and adjust the minor, moderate, severe and critical bands to the owner's limits.",
+    "Review the colour map on site for missing points and typing errors.",
+    "Export the PDF report, plus the CSV or JSON data and the GLB model, for the client file.",
+    "Save the twin to the account under the owner's tag so the next survey can be compared."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Setting the colour bands",
+   "paragraphs": [
+    "The twin compares each reading with the nominal thickness you enter and colours it by percentage wall loss. The default split into minor, moderate, severe and critical is a starting point. Owners on the Savannah River tend to run different programmes, so set the bands to each owner's own action levels instead of one company standard: a terminal may want the critical colour at the loss that prompts an engineering review of a tank course, while a plant may tie it to the point where a piping circuit goes onto a shorter survey interval.",
+    "Thin components have little margin. A boiler tube or exchanger tube can be in trouble at a loss that would hardly register on a thick tank course, so set bands per asset and print the band limits in the report. A reader seeing red on a tube bundle and red on a tank shell should know the two reds mean different things.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or the next inspection date. Those come from the qualified inspector working to API 653, API 510, API 570 or the boiler code, and they belong in the inspector's report alongside the twin. The twin shows where the wall is thin and by how much; the code calculation says what that means."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Rules behind each Savannah survey",
+   "paragraphs": [
+    "Different assets in the same city answer to different rules, and the twin report should name the one that applies. Oil storage tanks fall under the SPCC integrity testing requirement [8]. Elba Island's LNG facilities fall under 49 CFR Part 193 maintenance and inspection rules [5]. Process units that hold highly hazardous chemicals above OSHA thresholds must document each inspection and test with the date, the inspector's name, the equipment identifier, a description of the work and the results [6].",
+    "Georgia adds its own boiler and pressure vessel programme. Under the state rule, each power boiler is certificate-inspected annually, though the state may approve stretching the internal inspection to 24 months, while each pressure vessel is due once every three years [7]. A twin saved for each vessel or boiler gives the certificate inspector a quick view of the owner's latest thickness data at those visits.",
+    "Where radiography is used alongside thickness gauging, for example to profile corroded small-bore piping, the radiography company works under a Georgia EPD licence or reciprocity; Georgia has been an Agreement State since 1969 [9]. Profile radiography results can be summarised as remaining wall at the same monitoring points and loaded into the same pipeline twin, provided the report says which method produced each reading."
+   ]
+  },
+  {
+   "id": "storms",
+   "h2": "Storms, salt air and the case for a baseline",
+   "paragraphs": [
+    "Savannah's terminals and Elba Island sit on tidal river ground close to the Atlantic. Salt air and humidity drive external corrosion on tank shells near the bottom course, on pipe at supports and on insulated lines, and storm surge can wet insulation that then holds water against the steel for months. A saved twin from before hurricane season gives a reference to compare against if a storm floods a tank farm or a pipe rack.",
+    "The practical step is simple. Make sure every critical tank and piping circuit has a twin with a complete, recent survey before late summer. After a storm, re-read the low points, supports and insulation breaks on the same grid and load the readings as a new survey of the same asset. The colour comparison shows where wetting has started to cost wall, and the exported PDF goes straight to the owner and the insurer."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Savannah NDT companies",
+   "paragraphs": [
+    "Most local providers already hand over thickness data in a table. The twin adds a picture the client can read in a minute, and a saved model the client can open again next year. It also keeps the provider's grid and numbering attached to the asset, which makes the provider the obvious choice when the next survey is due.",
+    "The tool is free to try with a free Atlantis account. Start with one tank or one piping circuit for a regular client, export the PDF next to the usual report, and ask the client which they read first. Companies without their own Level III can use an [outsourced ASNT NDT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) to approve the gauging procedure and review results before the twin goes to the client."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For terminal, plant and building owners",
+   "paragraphs": [
+    "Owners gain most when every contractor loads data the same way. Put the twin requirement in the scope: the grid, the CSV layout, the nominal thickness to use, the band limits and the export files expected. Then the next contractor can load a survey into the same asset history even if the first contractor has moved on.",
+    "Keep the exports. The PDF goes in the inspection file, the CSV or JSON goes in the data archive, and the GLB model can be opened by anyone who needs to see the asset in 3D. The inspector's code calculations, the repair decisions and the regulator's records stay exactly where they are today; the twin is an addition to the record, not a replacement for it."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Savannah contractors and owners?",
+   "a": "Yes. It is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I upload my Excel thickness sheet directly?",
+   "a": "No. Save the sheet as CSV first. For tanks, use a Location column for heights (h1, h2 ...) and reading columns for positions around the shell (S1, S2 ...)."
+  },
+  {
+   "q": "Which Savannah assets suit a twin?",
+   "a": "Bulk liquid tank shells at the river terminals, which hold about two million barrels [4], warm-side piping and exchangers at Elba Island [2], plant boilers and condensers, and transfer piping."
+  },
+  {
+   "q": "Does the twin calculate remaining life or the next inspection date?",
+   "a": "No. It shows wall loss against the nominal thickness you enter. Remaining life, corrosion rate, minimum thickness and intervals are set by the qualified inspector under API 653, 510, 570 or the boiler code."
+  },
+  {
+   "q": "Which rule covers inspection at Elba Island?",
+   "a": "LNG facilities serving a regulated pipeline fall under 49 CFR Part 193, whose Subpart G covers maintenance, corrosion control, storage tank inspection and records [5]."
+  },
+  {
+   "q": "How often are boilers and pressure vessels inspected in Georgia?",
+   "a": "Power boilers get a certificate inspection every year, and pressure vessels every three years [7]."
+  },
+  {
+   "q": "Can I use the twin for cranes at Garden City Terminal?",
+   "a": "Crane inspection is mainly crack detection, which the twin does not map. The twin is for wall thickness surveys of tanks, piping, exchangers, boilers and condensers, or a custom GLB model."
+  },
+  {
+   "q": "What files do I get?",
+   "a": "A PDF report, the data as CSV or JSON, and the 3D model as a GLB file. The twin also stays saved in your account."
+  }
+ ],
+ "references": [
+  {
+   "title": "Georgia Ports Authority — Garden City Terminal",
+   "url": "https://gaports.com/facilities/port-of-savannah/garden-city-terminal/"
+  },
+  {
+   "title": "Business Wire — Kinder Morgan places final Elba Liquefaction unit in service (August 2020)",
+   "url": "https://www.businesswire.com/news/home/20200827005686/en"
+  },
+  {
+   "title": "Kinder Morgan — Liquefied natural gas",
+   "url": "https://www.kindermorgan.com/getmedia/7f9a2ccb-3e10-4990-9603-216ce376ce6d/Liquefied-Natural-Gas.pdf"
+  },
+  {
+   "title": "Business Wire — IMTT announces sale of Savannah, Georgia terminals (November 2022)",
+   "url": "https://www.businesswire.com/news/home/20221101006274/en/IMTT-Announces-Sale-of-Savannah-Georgia-Terminals"
+  },
+  {
+   "title": "eCFR — 49 CFR Part 193 Liquefied natural gas facilities: federal safety standards",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-193"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119 Process safety management of highly hazardous chemicals",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "Ga. Comp. R. & Regs. R. 120-3-26-.08 — Boiler and pressure vessel inspection requirements",
+   "url": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-3-26-.08"
+  },
+  {
+   "title": "eCFR — 40 CFR 112.8 Spill prevention, control and countermeasure plan requirements for onshore facilities",
+   "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-D/part-112/subpart-B/section-112.8"
+  },
+  {
+   "title": "Georgia EPD — Radioactive Materials Program",
+   "url": "https://epd.georgia.gov/node/3931"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Charleston",
+   "href": "/digital-twin-reporting/charleston-sc"
+  },
+  {
+   "name": "Jacksonville",
+   "href": "/digital-twin-reporting/jacksonville-fl"
+  },
+  {
+   "name": "Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Savannah",
+   "href": "/ndt-services/savannah-ga"
+  },
+  {
+   "label": "Digital twin reporting",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

@@ -1,0 +1,331 @@
+{
+ "slug": "singapore-sg",
+ "kind": "city",
+ "city": "Singapore",
+ "region": "Jurong Island",
+ "country": "Singapore",
+ "countrySlug": "singapore",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery and Petrochemical Reporting in Singapore",
+ "metaTitle": "Digital Twin NDT Reporting in Singapore (Jurong Island)",
+ "description": "Turn UT thickness surveys from Jurong Island refineries, crackers, tanks and pressure vessels into colour-coded 3D twins. Free for NDT providers and owners.",
+ "quickAnswer": "Jurong Island is a 3,000-hectare energy and chemicals complex home to more than 100 companies, linked by over 100 km of pipelines [1]. Its refineries, crackers, tank farms and pressure vessels need repeat thickness data, and the Ministry of Manpower requires registered pressure vessels to be examined by an Authorised Examiner, with thickness gauging at least every ten years [5]. Digital Twin Reporting by Atlantis NDT loads each survey as a CSV and shows wall loss on a saved, exportable 3D model.",
+ "keyFacts": [
+  {
+   "label": "Jurong Island",
+   "value": "3,000 ha, 100+ energy and chemicals companies, 100+ km of pipelines [1]"
+  },
+  {
+   "label": "Sector weight",
+   "value": "About 3% of GDP and a quarter of manufacturing output in 2024 [1]"
+  },
+  {
+   "label": "Export ranking",
+   "value": "World's top 6 refinery export hub and top 9 by chemical export volume [3]"
+  },
+  {
+   "label": "Underground storage",
+   "value": "Jurong Rock Caverns store up to 1.47 million m³ of liquid hydrocarbons [4]"
+  },
+  {
+   "label": "Pressure vessel rule",
+   "value": "Authorised Examiner; hydrostatic test and thickness gauging at least every 10 years [5]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refineries",
+  "Crackers and petrochemicals",
+  "Tank terminals",
+  "Pressure vessels",
+  "Heat exchangers",
+  "Pipelines"
+ ],
+ "sections": [
+  {
+   "id": "island",
+   "h2": "Jurong Island as an inspection market",
+   "paragraphs": [
+    "Jurong Island started as a project to join seven small islands south of Singapore into one 3,000-hectare landmass, and is now one of the world's major integrated energy and chemicals complexes [1]. JTC says it is home to more than 100 global energy and chemicals companies, including ExxonMobil, BASF, Chevron Oronite, Mitsui Chemicals and Sumitomo, sharing over 100 km of pipelines [1]. JTC ranks the island as the world's top 6 refinery export hub and top 9 hub by chemical export volume [3].",
+    "Energy and chemicals is the second-largest sector in Singapore's manufacturing, at around 3% of GDP and about a quarter of manufacturing output in 2024 [1]. EDB puts sector employment at 27,000 and investment over the last three decades at more than S$50 billion, with companies operating across both Jurong Island and the mainland [2].",
+    "Integrated sites like these run thousands of pressure vessels, exchangers, piping circuits and tanks. Turnarounds and on-stream surveys produce a steady flow of ultrasonic thickness readings, and the same assets are measured cycle after cycle. Because sites often change contractors between turnarounds, the thickness record has to survive the handover. A saved twin in the owner's account, built from a CSV in an agreed layout, does that better than a folder of differently formatted spreadsheets."
+   ],
+   "table": {
+    "caption": "Singapore energy and chemicals assets and twin fit",
+    "head": [
+     "Asset",
+     "What the source says",
+     "Typical twin model"
+    ],
+    "rows": [
+     [
+      "Refineries",
+      "Upgrading projects such as ExxonMobil's Singapore Resid Upgrade [1]",
+      "Pipeline, heat exchanger, boiler, condenser"
+     ],
+     [
+      "Crackers and petrochemicals",
+      "100+ companies on Jurong Island [1]",
+      "Heat exchanger, custom GLB vessel"
+     ],
+     [
+      "Shared pipelines",
+      "100+ km linking sites on the island [1]",
+      "Pipeline"
+     ],
+     [
+      "Underground storage",
+      "Jurong Rock Caverns, 1.47 million m³ [4]",
+      "Not modelled (caverns)"
+     ],
+     [
+      "Pressure vessels",
+      "Registered with MOM, examined by an Authorised Examiner [5]",
+      "Boiler, custom GLB"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "mom",
+   "h2": "What the Ministry of Manpower requires",
+   "paragraphs": [
+    "Under the Workplace Safety and Health (General Provisions) Regulations, a registered pressure vessel must be examined at regular intervals by an Authorised Examiner or an MOM-authorised boiler inspector [5]. MOM's table sets steam boilers at yearly visual examination and running tests, air and steam receivers at every two years, external shell examination with insulation fully removed at six or ten years depending on type, and, for all listed types, at least one hydrostatic test and thickness gauging every ten years [5].",
+    "Since 5 August 2023 owners no longer receive reminders from MOM, so they must track due dates from their Reports of Examination and engage an Authorised Examiner before the dates fall due [5]. That puts the record-keeping squarely on the owner, which is where a saved, dated twin of each thickness survey helps."
+   ],
+   "table": {
+    "caption": "MOM examination intervals for pressure vessels (summary)",
+    "head": [
+     "Vessel type",
+     "Interval",
+     "Examination"
+    ],
+    "rows": [
+     [
+      "Steam boiler",
+      "Every year [5]",
+      "Visual examination and running tests [5]"
+     ],
+     [
+      "Air receiver, steam receiver, autoclave",
+      "Every 2 years [5]",
+      "Visual examination and running tests [5]"
+     ],
+     [
+      "Autoclaves",
+      "Every 6 years [5]",
+      "External shell visual with insulation removed [5]"
+     ],
+     [
+      "Steam receiver, packaged fire-tube boiler",
+      "Every 10 years [5]",
+      "External shell visual with insulation removed [5]"
+     ],
+     [
+      "All listed types",
+      "Every 10 years [5]",
+      "At least one hydrostatic test and thickness gauging [5]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tool",
+   "h2": "What Digital Twin Reporting by Atlantis NDT does",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT is a web tool at dt.atlantisndt.com, free to try for NDT providers and oil and gas asset owners with a free Atlantis account. Pick a built-in model, storage tank, heat exchanger, pipeline, boiler or condenser, or upload a GLB model of your own vessel, column or skid.",
+    "Upload UT thickness readings as a CSV and enter the nominal thickness. The tool shows wall loss against nominal on the model in minor, moderate, severe and critical bands you can adjust. Twins are saved to your account, and you can export a PDF report, CSV or JSON data, and the 3D model as GLB.",
+    "It does not calculate remaining life, corrosion rate, minimum required thickness or the next examination date. For registered vessels those calls belong to the Authorised Examiner; for refinery equipment run to API 510 or API 653, to the certified inspector [7][8]."
+   ]
+  },
+  {
+   "id": "vessels",
+   "h2": "Ten-yearly thickness gauging on registered vessels",
+   "paragraphs": [
+    "The ten-yearly thickness gauging in MOM's table [5] is a natural use for a twin. Load the readings against a boiler model or a GLB of the vessel, enter the design thickness as nominal, and the model shows where the shell or heads have lost wall. Saved, the twin becomes the baseline for the next ten-year gauging and for any thickness checks the Authorised Examiner asks for in between.",
+    "Keep the twin name tied to the vessel's registration and the date of the Report of Examination, so anyone can match the two. The twin supports the examiner's work; it is not a Report of Examination.",
+    "Where an owner has several identical receivers or boilers, using the same model and grid for each makes them easy to compare. A vessel that shows more loss than its siblings in the same service is a prompt for the examiner to look more closely at its operating history, its insulation or its drains. The tool presents the comparison; the conclusion belongs to the examiner."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank farms on the island and mainland",
+   "paragraphs": [
+    "Above-ground tanks for crude, products and chemicals sit across Jurong Island and the mainland. EEMUA 159, the guide to inspection, maintenance and repair of above ground flat bottomed tanks, treats shell, bottom and roof corrosion, corrosion under insulation and the evaluation of shell inspection data as separate topics in its sixth edition of April 2025 [6]. API's aboveground storage tank inspector certification under API 653 is also widely recognised [8].",
+    "For the storage tank model, use a Location column (h1, h2 and so on for each height or course) and reading columns S1, S2 and onward around the shell. Use the same grid each time so twins can be compared. Jurong Rock Caverns, which store up to 1.47 million m³ of liquid hydrocarbons 150 m below ground [4], are outside the scope of a tank twin, as are floor scan maps."
+   ]
+  },
+  {
+   "id": "exchangers",
+   "h2": "Exchangers and process piping",
+   "paragraphs": [
+    "Refinery and cracker exchangers in tropical cooling-water service see tube thinning that drives plugging and retubing. Load tube readings with tube ID, axial position, clock position, nominal and measured thickness, and the bundle view shows whether loss sits at the inlet, at baffles or in one pass.",
+    "Process and utility piping, including the shared pipelines on the island, fit the pipeline model: one row per location and one column per circumferential point. Owners who follow API 570 for in-service piping will expect a certified inspector to review the data [10].",
+    "Long piping circuits read better split into several twins, one per circuit or corrosion loop, named to match the owner's inspection database. Where an automated corrosion map exists for a section, reduce it to the fixed-location grid the tool takes and keep the full map in the inspection report."
+   ]
+  },
+  {
+   "id": "climate",
+   "h2": "Humidity, insulation and coatings",
+   "paragraphs": [
+    "Singapore's hot, humid, coastal conditions favour corrosion under insulation, which EEMUA 159 covers as its own topic for tanks [6] and which affects insulated piping and vessels too. On a twin, CUI usually shows as scattered spots at supports, low points and damaged cladding. Seeing those spots on a model helps decide where to remove insulation next time, and the MOM table already expects insulation to be removed for some shell examinations [5].",
+    "Record coating and insulation condition with each reading so the colour map can be read in context, and state in the procedure how readings through coatings were taken. Readings at the same spot with and without coating can differ, so mixing the two between surveys can make a location look thinner or thicker than it is."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Choosing and fixing the colour bands",
+   "paragraphs": [
+    "The tool shows wall loss in four bands, minor, moderate, severe and critical, and you set where each starts. Agree the limits with the owner's integrity engineer before the first upload. Percentage loss from nominal is the simplest basis, tightened for thin-walled chemical service or equipment with a small corrosion allowance.",
+    "Once agreed, keep the limits fixed across surveys and print them on every PDF. Different contractors on Jurong Island often survey the same equipment in different years; fixed bands mean a change of colour reflects a change in the steel rather than a change in settings. Save each survey as a new twin, so the baseline and every later survey remain available side by side for the examiner or inspector to review."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From gauge to twin",
+   "paragraphs": [
+    "Take readings to a written procedure based on a recognised practice such as ASTM E797 for manual pulse-echo contact thickness measurement [9]. Most crews tidy data in Excel; save it as CSV before upload, as .xlsx is not supported. Check headers, upload, look for single points that stand out as typing errors, fix the CSV, and save.",
+    "Export the PDF for the job file and the examiner, keep the CSV or JSON as the raw record, and download the GLB if the owner wants the model in another viewer."
+   ],
+   "bullets": [
+    "Agree reading locations and nominal values with the owner before the shutdown.",
+    "Keep location names identical between surveys.",
+    "Fix the band limits and print them on every PDF.",
+    "Save each survey as a new twin; never overwrite the baseline."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For NDT companies in Singapore",
+   "paragraphs": [
+    "Inspection work on Jurong Island is often subcontracted, and a clear, consistent deliverable helps a smaller firm. Technicians building UT skills can use [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online), inspectors preparing for the pressure vessel certification can look at [API 510 exam preparation](https://atlantisndt.com/api-510-training) [7], and firms that need a structured certification scheme can look at [written practice development](https://atlantisndt.com/ndt-written-practice-development).",
+    "Keep the twin to facts: readings, locations, nominal values and band limits. Assessments go in the Authorised Examiner's or inspector's report.",
+    "The twin also saves office time. Instead of building a new chart for each client, the crew uploads the CSV it already has and exports a report the same day, in the same format every time."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For plant owners and integrity teams",
+   "paragraphs": [
+    "With MOM no longer sending reminders [5], owners carry the job of tracking what was measured and when. Ask every contractor to deliver thickness data in one CSV layout, keep all twins in a single account, and name them by registration number or asset tag plus date. Over a few cycles that becomes a visual history of each vessel, bundle and line.",
+    "Use the NDT-Connect directory to find providers, and the free tools to track contractor certificates and gauge calibrations. A short internal standard that fixes model choice, CSV headers, nominal values, band limits and naming lets any new contractor deliver a usable twin on the first job, without rework by the integrity team before the turnaround review."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the tool free for Singapore contractors and plant owners?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try Digital Twin Reporting free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Does a twin replace the Authorised Examiner's report?",
+   "a": "No. MOM requires examination by an Authorised Examiner or MOM-authorised boiler inspector [5]. The twin only presents the thickness data."
+  },
+  {
+   "q": "How often must pressure vessels be thickness gauged?",
+   "a": "MOM's table requires at least one hydrostatic test and thickness gauging every 10 years for the listed vessel types, alongside shorter-interval examinations [5]."
+  },
+  {
+   "q": "Can I upload Excel files?",
+   "a": "No. Save the sheet as CSV first."
+  },
+  {
+   "q": "Does it calculate remaining life or corrosion rate?",
+   "a": "No. It shows wall loss against the nominal thickness you enter. Rates, remaining life and intervals are for the examiner or certified inspector."
+  },
+  {
+   "q": "How many companies are on Jurong Island?",
+   "a": "JTC says more than 100 global energy and chemicals companies [1]."
+  },
+  {
+   "q": "Can I model a column or reactor?",
+   "a": "Yes, by uploading a GLB model."
+  },
+  {
+   "q": "What can I export?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "JTC — Jurong Island celebrates 25 years with new focus on powering the future of low-carbon innovation",
+   "url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/press-releases/jurong-island-celebrates-25-years"
+  },
+  {
+   "title": "Singapore EDB — How Singapore's Jurong Island is powering the future of low-carbon innovation in energy and chemicals",
+   "url": "https://www.edb.gov.sg/en/news-and-insights/insights/how-singapores-jurong-island-is-powering-the-future-of-low-carbon-innovation-in-energy-and-chemicals"
+  },
+  {
+   "title": "JTC — Jurong Island: Singapore's energy and chemicals hub",
+   "url": "https://www.jtc.gov.sg/jurongisland"
+  },
+  {
+   "title": "JTC — Jurong Rock Caverns",
+   "url": "https://www.jtc.gov.sg/find-space/jurong-rock-caverns"
+  },
+  {
+   "title": "Ministry of Manpower — Regular examinations and tests for pressure vessels",
+   "url": "https://mom.gov.sg/workplace-safety-and-health/pressure-vessels/regular-inspections"
+  },
+  {
+   "title": "EEMUA Publication 159, sixth edition (April 2025) — Contents",
+   "url": "https://eemua.org/getattachment/fd947871-3ac5-40cc-86d8-28f00a82d9fe/Contents-EEMUA-Publication-159-Edition6-April-2025.pdf"
+  },
+  {
+   "title": "API — API 510 Pressure Vessel Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api510"
+  },
+  {
+   "title": "API — API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "API — API 570 Piping Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api570"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Perth",
+   "href": "/ndt-services/perth-au"
+  },
+  {
+   "name": "Melbourne",
+   "href": "/ndt-services/melbourne-au"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Singapore",
+   "href": "/ndt-services/singapore-sg"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free calibration reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

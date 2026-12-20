@@ -1,0 +1,348 @@
+{
+ "slug": "api-570-piping-corrosion-rate-and-remaining-life",
+ "published": "2026-12-20",
+ "updated": "2026-12-20",
+ "category": "Codes & calculations",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "API 570 Piping Corrosion Rate and Remaining Life: Long-Term vs Short-Term Rates, Half-Life Intervals and a Worked Example",
+ "metaTitle": "API 570 Corrosion Rate & Remaining Life Explained",
+ "description": "How API 570 calculates piping corrosion rates and remaining life, picks the governing rate and sets thickness intervals, with a worked CML example.",
+ "quickAnswer": "API 570 trends thickness at condition monitoring locations. The **long-term rate** compares the latest reading with the initial one; the **short-term rate** compares it with the previous one [1]. **Remaining life = (t actual − t minimum) / corrosion rate**, and the next thickness measurement is due at no more than half the remaining life or the maximum in the piping class table, whichever is shorter [1]. These formulas come from the public 1998 edition; the current API 570 is the 5th edition of February 2024 [2], where the exam body of knowledge places them in 7.1.2, 7.2 and 6.3.3 with Table 1 [3].",
+ "keyTakeaways": [
+  "Long-term rate = (t initial − t last) / years; short-term rate = (t previous − t last) / years [1].",
+  "Compare both; the 1998 edition says generally use the higher rate, the one that gives the shorter remaining life [1].",
+  "Remaining life = (t actual − t minimum) / rate, per CML; the worst CML in the circuit governs [1].",
+  "Schedule thickness readings at no more than half the remaining life or the class maximum, whichever is shorter [1].",
+  "Piping class (1, 2 or 3) sets the maximum interval: 5, 10 and 10 years for thickness in the 1998 table [1].",
+  "Check your edition: the current 5th edition (2024) renumbered the clauses [2][3]."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why piping rates need care",
+   "paragraphs": [
+    "A process unit can contain thousands of condition monitoring locations (CMLs). Each one produces a small set of thickness readings over the years, and from those readings the inspector must decide how fast the pipe is thinning, how long it has left, and when to come back. The arithmetic is easy. The judgement is in choosing which readings to trust and which rate to use.",
+    "This guide quotes the formulas and interval rules from API 570 2nd edition (October 1998), which is publicly available through the NRC document library [1]. The current edition is the 5th, released in February 2024 [2]. The API 570 exam body of knowledge for 2026 still requires candidates to calculate corrosion rates (7.1.2), remaining life (7.2) and inspection intervals (6.3.3 and Table 1), and notes that those formulas and interval rules may be closed-book [3]. The principles below carry across editions, but clause numbers and some details have changed. Always work to the edition your owner-user has adopted."
+   ]
+  },
+  {
+   "id": "rates",
+   "h2": "Long-term and short-term corrosion rates",
+   "paragraphs": [
+    "The 1998 edition defines two rates for each CML [1]:",
+    "**Long-term rate** = (t initial − t last) / (time between the initial and last inspections, years). The initial value is the first reading or the nominal thickness.",
+    "**Short-term rate** = (t previous − t last) / (time between the previous and last inspections, years). It uses the two most recent inspections.",
+    "The long-term rate smooths out measurement scatter and describes the average behaviour since the line was new. The short-term rate reacts to recent change, such as a new crude slate, a chemical injection rate change or the loss of an inhibitor. The 1998 edition tells the inspector to compare the two and says that, generally, the higher rate is used to estimate remaining life and set the next interval, because it gives the shorter remaining life [1]. If later data show that an assumed rate was wrong, the rate for the next period is adjusted to the actual rate found [1].",
+    "API 510 for pressure vessels uses the same two definitions, and its 2006 edition puts the choice more explicitly: the inspector, in consultation with a corrosion specialist, selects the rate that best reflects current conditions [4]. In piping the same thinking applies. A short-term rate driven by one suspicious reading may need a re-measurement before it is allowed to cut the interval in half."
+   ]
+  },
+  {
+   "id": "rl",
+   "h2": "Remaining life and the half-life interval",
+   "paragraphs": [
+    "Remaining life in the 1998 edition is (t actual − t minimum) / corrosion rate, in years [1]. t minimum is the required thickness for the circuit: the pressure design thickness from the construction code, or a structural minimum where that is larger. The exam body of knowledge expects candidates to work out pressure design thickness of straight pipe from ASME B31.3 304.1.1 and 304.1.2, and the MAWP of corroded pipe compensating for corrosion expected by the next inspection [3].",
+    "The 1998 edition then says thickness measurements should be scheduled at not more than half the remaining life, or at the maximum interval in its recommended interval table, whichever is shorter; shorter intervals may be appropriate [1]. Corrosion rates are calculated first and then compared with the table [1]. The half-life rule leaves room for rate uncertainty: if the rate doubles without anyone noticing, the pipe still reaches minimum thickness around the time of the next survey rather than well before it.",
+    "Intervals are also shaped by the piping service class, jurisdictional requirements and the judgement of the inspector or piping engineer [1]. OSHA PSM adds that inspection frequency must be consistent with manufacturers’ recommendations and good engineering practice, and more frequent if operating experience shows the need [5]."
+   ]
+  },
+  {
+   "id": "classes",
+   "h2": "Piping classes and maximum intervals",
+   "paragraphs": [
+    "API 570 groups piping by the consequence of a leak. In the 1998 edition [1]:"
+   ],
+   "bullets": [
+    "**Class 1** — services with the highest potential for an immediate emergency if a leak occurs, such as flammable services that may auto-refrigerate, pressurized services that vaporize rapidly, high-H2S gas, anhydrous HCl, HF, and piping over water or public throughways.",
+    "**Class 2** — services not in another class, which covers most unit process piping, such as on-site hydrocarbons that vaporize slowly, hydrogen, fuel gas, natural gas and on-site strong acids and caustics.",
+    "**Class 3** — flammable services that do not vaporize significantly and are not in high-activity areas, such as distillate and product lines to storage and loading, and off-site acids and caustics."
+   ]
+  },
+  {
+   "id": "classtable",
+   "h2": "The 1998 recommended maximum intervals",
+   "paragraphs": [
+    "The 1998 table gives recommended maxima for thickness measurements and external visual inspection by class [1]. Later editions revised this table, so treat these values as a historical reference and read Table 1 of your own edition."
+   ],
+   "table": {
+    "caption": "Recommended maximum inspection intervals, API 570 2nd edition (1998)",
+    "head": [
+     "Piping class",
+     "Thickness measurements",
+     "External visual"
+    ],
+    "rows": [
+     [
+      "Class 1",
+      "5 years",
+      "5 years"
+     ],
+     [
+      "Class 2",
+      "10 years",
+      "5 years"
+     ],
+     [
+      "Class 3",
+      "10 years",
+      "10 years"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "example",
+   "h2": "Worked example: one circuit, three CMLs (invented numbers)",
+   "paragraphs": [
+    "**Every value in this example is invented for teaching.** A Class 2 process line, 6-in. carbon steel, nominal 0.280 in. Required thickness for the circuit, t minimum, is 0.150 in. Readings were taken in 2012 (baseline), 2020 and 2026."
+   ],
+   "table": {
+    "caption": "CML readings and rates (invented numbers)",
+    "head": [
+     "CML",
+     "2012",
+     "2020",
+     "2026",
+     "Long-term rate",
+     "Short-term rate",
+     "Remaining life"
+    ],
+    "rows": [
+     [
+      "CML-01 elbow outside radius",
+      "0.280",
+      "0.262",
+      "0.226",
+      "0.0039 in./yr",
+      "0.0060 in./yr",
+      "12.7 yr (ST)"
+     ],
+     [
+      "CML-02 straight run",
+      "0.280",
+      "0.268",
+      "0.256",
+      "0.0017 in./yr",
+      "0.0020 in./yr",
+      "53 yr (ST)"
+     ],
+     [
+      "CML-03 downstream of control valve",
+      "0.280",
+      "0.250",
+      "0.212",
+      "0.0049 in./yr",
+      "0.0063 in./yr",
+      "9.8 yr (ST)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "workings",
+   "h2": "Workings for the example",
+   "paragraphs": [
+    "**CML-01:** long-term = (0.280 − 0.226) / 14 = 0.0039 in./yr; short-term = (0.262 − 0.226) / 6 = 0.0060 in./yr. Using the higher rate, remaining life = (0.226 − 0.150) / 0.0060 = 12.7 years.",
+    "**CML-03:** long-term = (0.280 − 0.212) / 14 = 0.0049 in./yr; short-term = (0.250 − 0.212) / 6 = 0.0063 in./yr. Using the higher rate, remaining life = (0.212 − 0.150) / 0.0063 = 9.8 years. CML-02 thins slowly by either rate and does not govern.",
+    "**Interval:** half of the shortest remaining life is 9.8 / 2 = 4.9 years. The 1998 Class 2 maximum for thickness is 10 years [1], so half-life governs: the circuit’s next thickness survey is due within about 4.9 years, and the inspector would round down. External visual for Class 2 remains 5 years in that table [1].",
+    "**What to check before accepting it:** CML-03 and CML-01 both show a recent acceleration. That is a signal to ask operations what changed around 2020, to scan around both CMLs for localized loss rather than rely on single points, and perhaps to add CMLs. If the line were Class 1, the class cap of 5 years would sit just above the half-life figure, and the inspector might shorten the interval further on judgement."
+   ],
+   "bullets": [
+    "Record the governing CML and the rate used, not just the interval.",
+    "Store both rates for every CML so the next inspector sees the trend.",
+    "Flag any reading that is thicker than the previous one; it is a measurement problem, not metal growth."
+   ]
+  },
+  {
+   "id": "pitfalls",
+   "h2": "Common errors that distort piping rates",
+   "paragraphs": [
+    "Most bad rates come from bad locations or bad readings, not bad arithmetic. The 1998 edition asks for CMLs to be marked on inspection drawings and on the piping so readings repeat at the same point, and for at least the thinnest reading and its location to be recorded; where appropriate, all four quadrants are measured, with attention to the inside and outside radius of elbows and tees [1]. A typical CML is one or more examination points, usually a two- to three-inch circle, and API 510 and API 570 allow recording either the lowest reading or an average of several readings within it [6]. Mixing those two conventions between surveys creates a false rate.",
+    "Industry reviews of plant thickness data list related pitfalls: locating CMLs without a degradation assessment, not collecting baseline data, relying only on spot CMLs, not adjusting coverage after findings, and inconsistent monitoring of localized corrosion [7]. Each one feeds the remaining life formula with numbers that look precise and are not. If your team needs to tighten its UT thickness practice, Atlantis NDT runs [online NDT Level I/II courses](https://atlantisndt.com/ndt-training-online)."
+   ]
+  },
+  {
+   "id": "log",
+   "h2": "A thickness log layout that supports the calculation",
+   "paragraphs": [
+    "A remaining life figure is only defensible if someone can trace it back to the readings. OSHA PSM requires each inspection to be documented with the date, the name of the person who performed it, the equipment identifier, a description of the inspection and the results [5]. For piping, the practical unit of record is the CML, so build the log around it. The layout below works in a spreadsheet and imports cleanly into most inspection databases."
+   ],
+   "table": {
+    "caption": "Suggested CML thickness log columns",
+    "head": [
+     "Column",
+     "What to record",
+     "Why it matters"
+    ],
+    "rows": [
+     [
+      "Circuit and CML ID",
+      "Unique tag, same on drawing and pipe",
+      "Repeat readings at the same point [1]"
+     ],
+     [
+      "Component and position",
+      "Elbow outside radius, tee, straight run, quadrant",
+      "Inside and outside radius of elbows and tees need attention [1]"
+     ],
+     [
+      "Nominal and t minimum",
+      "Inches, with the basis for t minimum",
+      "Remaining life uses t minimum [1]"
+     ],
+     [
+      "Reading convention",
+      "Minimum or average within the examination point",
+      "Changing convention creates false rates [6]"
+     ],
+     [
+      "Date, inspector, gauge serial",
+      "One row per survey",
+      "PSM documentation fields [5]"
+     ],
+     [
+      "Readings",
+      "Thinnest value and its location",
+      "The 1998 edition asks for at least the thinnest reading [1]"
+     ],
+     [
+      "LT rate, ST rate, governing rate",
+      "Calculated per survey",
+      "Shows which rate drove the interval"
+     ],
+     [
+      "Remaining life and next due date",
+      "Years and calendar date",
+      "Half-life or class maximum, whichever is shorter [1]"
+     ]
+    ]
+   },
+   "bullets": [
+    "Keep the baseline reading even when the line was installed long before the first survey; without it there is no long-term rate.",
+    "Never overwrite a previous reading. Add a row, so the history stays intact for audit.",
+    "Add a comments column for coating removal, temperature and surface condition at the time of reading."
+   ]
+  },
+  {
+   "id": "twin",
+   "h2": "Seeing piping thickness in Digital Twin Reporting",
+   "paragraphs": [
+    "The free [Digital Twin Reporting](/digital-twin-reporting) tool has a built-in pipeline model and also accepts a custom GLB model of your own piping. Upload UT thickness readings as CSV (save the Excel sheet as CSV; .xlsx upload is not supported), enter the nominal thickness, and the model colour-codes wall loss in minor, moderate, severe and critical bands that you set. Elbows and spools that are losing wall faster than the straight runs become obvious, which helps when deciding where to add CMLs. Twins save to your account and export as PDF, CSV or JSON, and the model downloads as GLB.",
+    "The tool does **not** calculate corrosion rates, remaining life, required thickness or inspection intervals; the inspector does that under API 570, as in the example. For quick checks of the arithmetic, use the [corrosion rate and remaining life calculator](/tools/corrosion-rate-remaining-life) and the [inspection interval calculator](/tools/inspection-interval). Keep gauges in calibration with the free [Equipment Tracker](/free-tools/equipment-tracker)."
+   ]
+  },
+  {
+   "id": "exam",
+   "h2": "API 570 exam preparation",
+   "paragraphs": [
+    "Corrosion rate, remaining life and interval problems are a standard part of the API 570 Piping Inspector certification run through API’s Individual Certification Program [8]. For structured practice with these calculations, see [API 570 exam preparation](https://atlantisndt.com/api-570-training) from Atlantis NDT."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between long-term and short-term corrosion rate?",
+   "a": "Long-term compares the last reading with the initial or nominal thickness; short-term compares it with the previous reading [1]."
+  },
+  {
+   "q": "Which corrosion rate should be used?",
+   "a": "The 1998 edition says generally the higher rate, which gives the shorter remaining life; adjust if later data show the assumed rate was wrong [1]."
+  },
+  {
+   "q": "How is remaining life calculated in API 570?",
+   "a": "(t actual − t minimum) / corrosion rate, in years [1]."
+  },
+  {
+   "q": "When are the next thickness measurements due?",
+   "a": "At no more than half the remaining life or the class maximum, whichever is shorter [1]."
+  },
+  {
+   "q": "What are the maximum intervals by piping class?",
+   "a": "In the 1998 table: thickness 5, 10 and 10 years and external visual 5, 5 and 10 years for Classes 1, 2 and 3 [1]. Check Table 1 in your edition."
+  },
+  {
+   "q": "Should I record the minimum or the average reading at a CML?",
+   "a": "API 510 and API 570 allow either the lowest reading or an average of several readings within the examination point [6]; pick one convention and keep it, or the calculated rate will be wrong."
+  },
+  {
+   "q": "What is the current edition of API 570?",
+   "a": "The 5th edition, released February 2024 [2]."
+  },
+  {
+   "q": "Does Digital Twin Reporting calculate remaining life?",
+   "a": "No. It colour-codes wall loss against the nominal thickness. The inspector calculates rates and intervals."
+  }
+ ],
+ "references": [
+  {
+   "title": "API 570, Piping Inspection Code, 2nd ed. October 1998 (NRC ADAMS ML12090A781)",
+   "url": "https://www.nrc.gov/docs/ML1209/ML12090A781.pdf"
+  },
+  {
+   "title": "Inspectioneering — API 570 Piping Inspection Code (topic overview)",
+   "url": "https://inspectioneering.com/tag/api+570"
+  },
+  {
+   "title": "API ICP — Body of Knowledge, API 570 Piping Inspector exam, February/June/October 2026",
+   "url": "https://www.api.org/-/media/Files/Certification/ICP/ICP-Certification-Programs/570/2026%20Files/Feburary%202026_570_BOK_final.pdf"
+  },
+  {
+   "title": "API 510, Pressure Vessel Inspection Code, 9th ed. June 2006 (public copy, law.resource.org)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.510.2006.pdf"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119, Process safety management (mechanical integrity, paragraph j)",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "Inspectioneering — Condition Monitoring Locations (CMLs)",
+   "url": "https://inspectioneering.com/tag/condition+monitoring+locations"
+  },
+  {
+   "title": "Inspectioneering Journal — Avoiding 5 Common Pitfalls of Pressure Vessel Thickness Monitoring (Gysbers, 2014)",
+   "url": "https://inspectioneering.com/journal/2014-08-27/4121/avoiding-5-common-pitfalls-of-"
+  },
+  {
+   "title": "API — API 570 Piping Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api570"
+  }
+ ],
+ "related": [
+  {
+   "label": "CML selection and thickness monitoring locations",
+   "href": "/blog/cml-selection-and-thickness-monitoring-locations"
+  },
+  {
+   "label": "API 510 inspection interval explained",
+   "href": "/blog/api-510-inspection-interval-explained"
+  },
+  {
+   "label": "Corrosion rate & remaining life calculator",
+   "href": "/tools/corrosion-rate-remaining-life"
+  },
+  {
+   "label": "Inspection interval calculator",
+   "href": "/tools/inspection-interval"
+  },
+  {
+   "label": "Digital Twin Reporting",
+   "href": "/digital-twin-reporting"
+  }
+ ]
+}

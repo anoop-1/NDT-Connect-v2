@@ -1,0 +1,344 @@
+{
+ "slug": "el-paso-tx",
+ "kind": "city",
+ "city": "El Paso",
+ "region": "Texas",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery and Pipeline Reporting in El Paso, Texas",
+ "metaTitle": "Digital Twin Refinery & Pipeline Reports in El Paso, TX",
+ "description": "Digital twin reporting for El Paso refinery piping, exchangers and tanks, gas pipelines and power plant boilers. Upload UT thickness CSVs, see wall loss in 3D.",
+ "quickAnswer": "El Paso's thickness survey work starts at Marathon's El Paso refinery, about 133,000 barrels per calendar day of capacity on a site that began as two refineries built in 1928 and 1931 [1]. The El Paso Natural Gas system, about 10,140 miles, carries Permian and San Juan gas west [3], and El Paso Electric runs the region's power plants [2]. Refinery records fall under OSHA PSM [8], breakout tanks under 49 CFR 195.432 [9]. Digital Twin Reporting by Atlantis NDT lets El Paso crews load those surveys as CSV and see wall loss color-coded in 3D, free to try.",
+ "keyFacts": [
+  {
+   "label": "Refinery",
+   "value": "Marathon El Paso: ~133,000 b/cd, sweet and sour crude, Permian access [1]"
+  },
+  {
+   "label": "Plant age",
+   "value": "North portion built 1928, south 1931, combined 1993 [1]"
+  },
+  {
+   "label": "Gas pipelines",
+   "value": "El Paso Natural Gas: 10,140 miles, Permian and San Juan to the West [3]"
+  },
+  {
+   "label": "Tank rule",
+   "value": "Breakout tanks inspected yearly, max 15 months; API Std 653 [9]"
+  },
+  {
+   "label": "Climate",
+   "value": "Hot desert, about 118 days at 90 °F or more, spring dust storms [2]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery piping",
+  "Heat exchangers",
+  "Storage tanks",
+  "Gas transmission",
+  "Power plant boilers"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "El Paso's thickness survey assets",
+   "paragraphs": [
+    "El Paso's industrial base is narrow but well suited to digital thickness records. The anchor is Marathon Petroleum's plant on N. Clark Drive east of downtown. Marathon puts its crude capacity near 133,000 barrels per calendar day and its full-time staff near 400; the plant draws Permian crude, both sweet and sour, and sends out fuels, asphalt, NGLs and petrochemicals by road, rail and pipe [1].",
+    "The city's name is also carried by a major western gas network. El Paso Natural Gas, owned by Kinder Morgan, runs about 10,140 miles of pipeline carrying gas from the Permian and San Juan basins to West Texas, New Mexico, Arizona, Nevada and California, with some exports to Mexico [3]. Power comes from El Paso Electric, whose territory covers West Texas and southern New Mexico [2]; the utility also holds a 15.8% share of Arizona's Palo Verde nuclear station [4].",
+    "No employer in the city is larger than Fort Bliss, at 47,628 people [2]. Military central plants and fuel storage use the same boilers and tanks found anywhere, and those are the parts of a federal site where a twin fits."
+   ],
+   "table": {
+    "caption": "El Paso assets and twin models",
+    "head": [
+     "Asset",
+     "Context",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Marathon El Paso refinery",
+      "~133,000 b/cd, units dating from 1928 and 1931 [1]",
+      "Pipeline, heat exchanger, storage tank, boiler"
+     ],
+     [
+      "Gas transmission",
+      "El Paso Natural Gas, 10,140 miles [3]",
+      "Pipeline"
+     ],
+     [
+      "Power generation",
+      "El Paso Electric plants; 15.8% of Palo Verde [2][4]",
+      "Boiler, condenser, heat exchanger"
+     ],
+     [
+      "Products and breakout tanks",
+      "Lines and terminals serving the region [9]",
+      "Storage tank"
+     ],
+     [
+      "Fort Bliss central plants",
+      "47,628 employees on the installation [2]",
+      "Boiler, storage tank"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "age",
+   "h2": "An old refinery and why history matters",
+   "paragraphs": [
+    "Two separate plants, Chevron's from 1928 and Texaco's from 1931, were joined into one refinery in 1993 [1]. A site with that history carries equipment of many ages, and its thickness records have passed through several owners, contractors and file formats.",
+    "A site like that gains most from putting each piece of equipment's history in one place. A twin per circuit, vessel, bundle or tank, with every new survey uploaded to the same reading layout, turns scattered tables into a picture the inspection group can read at a glance. The plant runs sour as well as sweet crude [1], and sour service adds wet H2S damage and sulfidation to the mechanisms to watch. Both can produce loss concentrated in particular spots that is easy to miss in a table and hard to miss on a model.",
+    "The twin will not tell the plant how fast metal is going or when to inspect next. Corrosion rate, remaining life, minimum required thickness and intervals are calculated by the qualified inspector under API 510, 570 or 653. Inspectors preparing to take on that role at a refinery can study for [API 510 pressure vessel inspector certification](https://atlantisndt.com/api-510-training)."
+   ]
+  },
+  {
+   "id": "psm",
+   "h2": "Process safety records",
+   "paragraphs": [
+    "A refinery of this size is covered by OSHA's process safety management rule, which reaches any process with 10,000 pounds or more of flammable liquid or gas in one place, less listed exclusions [8]. Under its mechanical integrity paragraph, vessels, tanks, piping, relief devices, shutdown systems, controls and pumps are inspected to recognized engineering practice, and every inspection record must show when it was done, who did it, which equipment, what was done and what was found [8].",
+    "A twin report supports that record but does not replace it. Name every twin with the plant's equipment number, record the survey date and technician in the exported PDF, and keep the instrument serial and calibration reference in the signed NDT report that travels with it. A complete record with a clear picture beats a clear picture with a missing tag."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Piping circuits and condition monitoring locations",
+   "paragraphs": [
+    "Refinery piping is inspected by circuit, with condition monitoring locations marked on isometrics. The pipeline model in the twin holds one circuit's readings along its length. Keep CSV rows in the same order as the condition monitoring locations so anyone can match model to drawing.",
+    "Give each circuit its own twin and name it as the plant does. When spools are replaced during a turnaround, note it clearly or start a new twin; readings on new pipe compared against an old nominal look like no loss and can hide where the problem was. For complex headers or nozzle arrangements, a custom GLB model made from the drawing can carry the readings instead of a generic shape."
+   ]
+  },
+  {
+   "id": "exchangers",
+   "h2": "Exchanger bundles at turnaround",
+   "paragraphs": [
+    "Turnarounds bring exchanger bundles out for cleaning and tube inspection by eddy current, remote field or IRIS. The heat exchanger model takes the results as a CSV with tube ID, axial position, clock position, nominal and measured columns. Use one twin per bundle and keep tube IDs identical to the tubesheet map.",
+    "At the next turnaround, the new survey on the same model shows whether damage is concentrating in one pass, at the inlet or at baffles, and whether new problem tubes sit beside ones plugged last time. That comparison is quick to brief to the plant's inspection and maintenance leads during a busy shutdown."
+   ],
+   "table": {
+    "caption": "Exchanger tube CSV columns",
+    "head": [
+     "Column",
+     "Content"
+    ],
+    "rows": [
+     [
+      "Tube ID",
+      "Tube number from the tubesheet map"
+     ],
+     [
+      "Axial position",
+      "Distance from the reference tubesheet"
+     ],
+     [
+      "Clock position",
+      "Orientation of the reading"
+     ],
+     [
+      "Nominal",
+      "Design tube wall thickness"
+     ],
+     [
+      "Measured",
+      "Recorded thickness"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tanks",
+   "h2": "Refinery, terminal and breakout tanks",
+   "paragraphs": [
+    "Where a tank serves as a breakout tank on a federally regulated liquid line, the operator checks it every calendar year, at most 15 months apart, and inspects atmospheric and low-pressure tanks to API Std 653 [9]. Tanks inside the refinery fall under its mechanical integrity program [8].",
+    "The storage tank model takes shell data as a Location column (h1, h2 and onward) by reading columns S1, S2 and onward. Fix what h and S mean on the first survey, such as shell course and bearing from a marked nozzle, and keep it for every survey after. Enter the nominal thickness for each course you report. Save the Excel sheet as CSV before upload; .xlsx files are not accepted directly."
+   ],
+   "bullets": [
+    "**Location column:** h1, h2, h3 for courses or fixed height bands.",
+    "**Reading columns:** S1, S2, S3 for bearings from a marked datum.",
+    "**Nominal:** design thickness for the course reported.",
+    "**Notes:** surface temperature, gauge serial and any unreachable points in the report."
+   ]
+  },
+  {
+   "id": "pipelines",
+   "h2": "Gas transmission and the Permian supply",
+   "paragraphs": [
+    "Supply behind those lines is still rising. In 2024 just ten Permian counties pumped 4.8 million barrels of crude a day, more than a third of national output [5], and gas comes up with that oil. Federal regulator PHMSA covers interstate systems like El Paso Natural Gas; in-state gathering, transmission and distribution lines answer to the Railroad Commission of Texas [7].",
+    "Integrity digs, compressor station piping and meter stations produce grids of wall thickness readings. In the pipeline model, name each twin by line and station or milepost and keep reading order consistent along the pipe. The resulting report shows measured loss at that location; repair decisions remain with the operator's engineers under its procedures and the applicable rules."
+   ]
+  },
+  {
+   "id": "power",
+   "h2": "Power plant boilers and condensers",
+   "paragraphs": [
+    "El Paso Electric's gas-fired plants have boilers or heat recovery steam generators, condensers and feedwater heaters that thin with service [2]. The twin has both a boiler model and a condenser model. Boiler tube readings should be recorded by wall, elevation and tube number; condenser tubes use the same five-column tube CSV as exchangers.",
+    "Boilers in Texas need a certificate of operation from TDLR, with certificate inspections every 12, 24 or 36 months depending on type, performed by inspectors commissioned by TDLR or a registered authorized inspection agency [6]. Thickness surveys between those inspections, loaded onto a saved twin, give the plant and the inspector a running picture of tube condition."
+   ]
+  },
+  {
+   "id": "desert",
+   "h2": "Heat, dust and repeatable readings",
+   "paragraphs": [
+    "In an average year El Paso sees about 118 days reaching 90 °F and about 42 nights at or below freezing; the record range runs from −8 °F to 114 °F, and spring brings regular sand and dust storms [2]. A summer afternoon shell and a winter morning shell can be far apart in temperature, and ultrasonic readings change with it.",
+    "Because a twin's value lies in comparing surveys, record surface temperature, follow the procedure's temperature range and correction, and survey at a similar time of day where possible. Dust on a prepared test point can cost coupling and give a scattered reading; note any point re-read after cleaning. If wind or dust stops work, upload what is complete to the same twin layout and finish later."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Choosing the bands",
+   "paragraphs": [
+    "Readings are colored by wall loss against nominal in four adjustable bands: minor, moderate, severe and critical. Set them with the refinery or pipeline inspection group, record them in the report and keep them fixed for that asset. A critical color is a prompt for the inspector to look first, not an acceptance decision."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From gauge to twin on an El Paso job",
+   "paragraphs": [
+    "A survey that ends in a twin usually follows the same steps, whether it is a refinery circuit, a bundle or a dig:"
+   ],
+   "bullets": [
+    "Get the equipment or line identifiers and nominal thicknesses from the owner, with the reading layout used last time.",
+    "Agree band thresholds and reading positions before mobilizing, and attach them to the work order.",
+    "Take readings with a calibrated gauge, record surface temperature, and leave unreachable points blank rather than copying old values.",
+    "Save the field sheet as CSV and upload it to the named twin.",
+    "Check the color map for entry errors, such as a misplaced decimal point, before sharing.",
+    "Export the PDF report, the CSV or JSON data and the GLB model, and send them with the signed NDT report.",
+    "Keep the twin saved so the next survey or turnaround lands on the same model."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For El Paso NDT companies and owners",
+   "paragraphs": [
+    "El Paso contractors who deliver a twin-ready CSV, a PDF report and a GLB model with each survey give the refinery and pipeline operators a record they can keep comparing. The GLB opens in common free viewers, and the data exports as CSV or JSON for the owner's own systems.",
+    "Under SNT-TC-1A the employer certifies its NDT personnel through a written practice approved with its Level III [10]. Companies setting up or growing an inspection department can get [written practice development](https://atlantisndt.com/ndt-written-practice-development) support. Owners can see [NDT services in El Paso](/ndt-services/el-paso-tx), [find providers](/find-providers) or [request an inspection](/request-service), and El Paso NDT firms can [list themselves free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the twin free for El Paso contractors and owners?",
+   "a": "Yes. Digital Twin Reporting by Atlantis NDT is free to try with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Which refinery operates in El Paso?",
+   "a": "Marathon Petroleum's El Paso refinery, about 133,000 barrels per calendar day, three miles east of downtown [1]."
+  },
+  {
+   "q": "Who regulates pipelines around El Paso?",
+   "a": "Interstate systems answer to PHMSA; in-state gathering, transmission and distribution lines answer to the Railroad Commission of Texas [7]."
+  },
+  {
+   "q": "Can the tool calculate remaining life for API 510 or 570?",
+   "a": "No. It shows wall loss against nominal. Remaining life, corrosion rate, minimum thickness and intervals are the qualified inspector's calculations."
+  },
+  {
+   "q": "Can I upload an Excel file?",
+   "a": "Save it as CSV first; direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Does desert heat affect the comparison?",
+   "a": "Yes, readings change with surface temperature. Record it and follow the procedure's correction before comparing surveys [2]."
+  },
+  {
+   "q": "Who inspects boilers in Texas?",
+   "a": "Inspectors commissioned by TDLR or a registered authorized inspection agency, every 12, 24 or 36 months depending on boiler type [6]."
+  },
+  {
+   "q": "Where do I find NDT providers in El Paso?",
+   "a": "See the El Paso NDT services page on NDT-Connect, use Find providers, or post your scope through Request an inspection."
+  }
+ ],
+ "references": [
+  {
+   "title": "Marathon Petroleum — El Paso Refinery",
+   "url": "https://www.marathonpetroleum.com/Operations/Refining/El-Paso-Refinery/"
+  },
+  {
+   "title": "Wikipedia — El Paso, Texas (economy and climate)",
+   "url": "https://en.wikipedia.org/wiki/El_Paso,_Texas"
+  },
+  {
+   "title": "Wikipedia — El Paso Natural Gas",
+   "url": "https://en.wikipedia.org/wiki/El_Paso_Natural_Gas"
+  },
+  {
+   "title": "Wikipedia — Palo Verde Nuclear Generating Station (ownership)",
+   "url": "https://en.wikipedia.org/wiki/Palo_Verde_Nuclear_Generating_Station"
+  },
+  {
+   "title": "US EIA — Ten counties in the Permian Basin account for 93% of U.S. oil production growth since 2020 (September 2025)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=66025"
+  },
+  {
+   "title": "Texas Department of Licensing and Regulation — Boilers frequently asked questions",
+   "url": "https://www.tdlr.texas.gov/boilers/blrfaq.htm"
+  },
+  {
+   "title": "Railroad Commission of Texas — Pipeline Safety",
+   "url": "https://www.rrc.texas.gov/pipeline-safety/"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119, Process safety management of highly hazardous chemicals",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "ASNT — Employer-based certification programs",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Midland",
+   "href": "/digital-twin-reporting/midland-tx"
+  },
+  {
+   "name": "Phoenix",
+   "href": "/digital-twin-reporting/phoenix-az"
+  },
+  {
+   "name": "Denver",
+   "href": "/digital-twin-reporting/denver-co"
+  },
+  {
+   "name": "Oklahoma City",
+   "href": "/digital-twin-reporting/oklahoma-city-ok"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in El Paso",
+   "href": "/ndt-services/el-paso-tx"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

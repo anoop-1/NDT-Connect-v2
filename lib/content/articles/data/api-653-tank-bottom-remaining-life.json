@@ -1,0 +1,299 @@
+{
+ "slug": "api-653-tank-bottom-remaining-life",
+ "published": "2026-12-20",
+ "updated": "2026-12-20",
+ "category": "Codes & calculations",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "API 653 Tank Bottom Remaining Life: The MRT Formula, Table 6-1 Minimums and a Worked Example",
+ "metaTitle": "API 653 Tank Bottom Remaining Life (MRT) Explained",
+ "description": "How API 653 projects tank bottom thickness to the next internal inspection with the MRT formula, Table 6-1 minimums and a worked example.",
+ "quickAnswer": "API 653 sets the next internal inspection so the tank bottom is not too thin when the tank is opened again. The public 2003 copy uses **MRT = (minimum of RTbc or RTip) − Or (StPr + UPr)**: the thinnest remaining plate after repairs, minus the topside and soil-side corrosion expected over the interval Or [1]. MRT must meet Table 6-1: 0.10 in. without leak detection and containment, 0.05 in. with it or with a reinforced lining over 0.05 in. [1]. The interval normally may not exceed 20 years [1]. Confirm values in your edition.",
+ "keyTakeaways": [
+  "MRT projects the thinnest bottom plate to the end of the planned run Or [1].",
+  "Coated areas take StPr = 0 only if the coating will last the full interval; effective cathodic protection sets UPr = 0 [1].",
+  "Where MFL screened the bottom without effective CP, UPr uses the lesser of the MFL threshold or the thinnest unrepaired area [1].",
+  "Table 6-1 minimum is 0.10 in., or 0.05 in. with leak detection and containment or a reinforced lining [1].",
+  "Internal intervals stop at 20 years, or 10 years if no rate is known, unless an RBI assessment supports a change [1].",
+  "PHMSA breakout tanks cannot use the API 653 RBI interval clause [3]."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why the bottom usually sets the internal interval",
+   "paragraphs": [
+    "The bottom of an aboveground storage tank is the one part nobody can see in service. Product sits on the topside; soil, water and sometimes poor cathodic protection attack the underside. A hole lets product into the ground before anyone notices. API 653 says bottom inspection strategies must provide data that, used with the standard, determine the bottom integrity needed to prevent leakage that could cause environmental damage [1].",
+    "The standard is explicit that bottom corrosion rates normally control: intervals between internal inspections are set from corrosion rates measured at earlier inspections, or anticipated from tanks in similar service, together with the minimum bottom thickness calculation [1]. The interval must ensure the bottom plate minimum thickness at the next inspection is not below Table 6-1 [1].",
+    "This article uses the public 2003 copy of API 653 (3rd edition, Addendum 1) [1]. The current edition is the 5th, released November 2014 [2]. Clause numbers and some rules differ between editions, so check the one your owner-user has adopted before applying any value below."
+   ]
+  },
+  {
+   "id": "formula",
+   "h2": "The MRT formula term by term",
+   "paragraphs": [
+    "In the 2003 copy, clause 4.4.7.1 gives an acceptable method for the minimum remaining bottom thickness [1]:",
+    "**MRT = (Minimum of RTbc or RTip) − Or × (StPr + UPr)**",
+    "Each term has a specific meaning, and most mistakes come from feeding the wrong thickness or rate into one of them."
+   ],
+   "table": {
+    "caption": "MRT terms (API 653, public 2003 copy, 4.4.7.1)",
+    "head": [
+     "Term",
+     "Meaning",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "MRT",
+      "Minimum remaining thickness at the end of interval Or",
+      "Must meet Table 6-1 and the critical-zone and annular-plate rules [1]"
+     ],
+     [
+      "Or",
+      "In-service interval to the next internal inspection, years",
+      "Not to exceed the 6.4.2 limit [1]"
+     ],
+     [
+      "RTbc",
+      "Minimum remaining thickness from bottom-side (soil-side) corrosion after repairs",
+      "From MFL and UT data [1]"
+     ],
+     [
+      "RTip",
+      "Minimum remaining thickness from internal (product-side) corrosion after repairs",
+      "From visual, pit gauge and UT data [1]"
+     ],
+     [
+      "StPr",
+      "Maximum rate of topside corrosion not repaired",
+      "0 for coated areas if coating life ≥ Or [1]"
+     ],
+     [
+      "UPr",
+      "Maximum soil-side corrosion rate",
+      "Use thickness after repairs, linear over the tank age; 0 where CP is effective [1]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rates",
+   "h2": "Getting the corrosion rates right",
+   "paragraphs": [
+    "The 2003 copy tells the inspector to calculate UPr from the minimum remaining thickness after repairs and to assume a linear rate based on the age of the tank [1]. For a bottom that has never been replaced, that means original thickness minus remaining thickness, divided by years in service. For a replaced bottom, age starts at the replacement.",
+    "Two rules catch people out. First, for areas scanned by magnetic flux leakage that do not have effective cathodic protection, the thickness used for UPr must be the lesser of the MFL threshold or the minimum thickness of corrosion areas that are not repaired [1]. The MFL threshold is the minimum remaining thickness the scan is set to detect, which the owner should fix in advance based on the desired interval [1]. A scan set to flag only deep loss therefore produces a pessimistic rate, by design.",
+    "Second, repaired underside corrosion. Areas of bottom-side corrosion that were repaired should be evaluated with the corrosion rate of the repaired area unless the cause of corrosion has been removed; the patch plate thickness, if used, is added to the minimum of RTbc or RTip [1]. An API interpretation in the same document confirms that patched areas use the repaired-area rate unless the cause is removed [1].",
+    "Topside rates can be set to zero only where a coating protects the bottom and its expected life equals or exceeds the planned interval [1]. Non-welded repairs such as coatings or caulking cannot be used to increase RTip when calculating MRT [1]; pits that are to count as repaired must be repaired by pit welding, overlay welding or lap patching, followed by inspection and testing [1]."
+   ]
+  },
+  {
+   "id": "minimums",
+   "h2": "Table 6-1, the critical zone and annular plates",
+   "paragraphs": [
+    "The projected MRT is compared with the minimum bottom plate thickness at the next inspection. In the 2003 copy, Table 6-1 gives [1]:"
+   ],
+   "bullets": [
+    "**0.10 in.** for a tank bottom and foundation with no means to detect and contain a bottom leak.",
+    "**0.05 in.** for a design that provides detection and containment of a bottom leak.",
+    "**0.05 in.** where an applied reinforced bottom lining thicker than 0.05 in. is installed per API RP 652.",
+    "In the **critical zone**, within 3 in. of the inside edge of the shell, the minimum is the smaller of half the original bottom thickness (excluding corrosion allowance) or 50% of t-min of the lower shell course, but not less than 0.1 in., unless a stress analysis is done.",
+    "The bottom projection beyond the shell at the toe of the outside fillet weld shall not be less than 0.1 in.",
+    "Annular plates in tanks with product specific gravity below 1.0 follow the annular plate thickness table, plus any corrosion allowance; specific gravity of 1.0 or more defers to API 650."
+   ]
+  },
+  {
+   "id": "intervals",
+   "h2": "Interval limits and the RBI alternative",
+   "paragraphs": [
+    "The 2003 copy caps the internal inspection interval at 20 years in all cases under 6.4.2, and at 10 years when corrosion rates are not known and similar service experience is not available [1]. As an alternative, an owner-operator may set the interval with a risk-based inspection assessment, which may increase or decrease intervals and the 20-year cap; the initial assessment must be approved by an authorized inspector and an engineer knowledgeable in tank design and corrosion, and reviewed again at intervals not exceeding 10 years [1].",
+    "Regulated tanks may not get that choice. PHMSA rules require operators of in-service atmospheric and low-pressure steel breakout tanks to inspect to API Std 653 except section 6.4.3, and state that the risk-based internal inspection procedures cannot be used to set the interval [3]. SPCC rules for onshore oil facilities require each aboveground container to be tested or inspected for integrity on a regular schedule, with frequency and type set by industry standards and comparison records kept [4]. For process tanks covered by OSHA PSM, inspection frequency must follow good engineering practice and each inspection must be documented [5]."
+   ]
+  },
+  {
+   "id": "example",
+   "h2": "Worked example: projecting a 20-year-old bottom (invented numbers)",
+   "paragraphs": [
+    "**All numbers below are invented to show the arithmetic.** Tank: original bottom 0.250 in., 20 years in service, no cathodic protection, uncoated topside, no leak detection under the bottom. The MFL scan was set with a threshold of 0.170 in. and follow-up UT found the thinnest unrepaired soil-side area at 0.175 in. Topside pits not repaired leave 0.200 in. at the deepest.",
+    "**RTbc:** use the lesser of the MFL threshold and the thinnest unrepaired area, 0.170 in. **UPr** = (0.250 − 0.170) / 20 = **0.0040 in./yr**.",
+    "**RTip** = 0.200 in. **StPr** = (0.250 − 0.200) / 20 = **0.0025 in./yr**.",
+    "**Minimum of RTbc or RTip** = 0.170 in. Combined rate = 0.0065 in./yr.",
+    "**Or = 10 years:** MRT = 0.170 − 10 × 0.0065 = **0.105 in.** ≥ 0.10 in. Acceptable against Table 6-1.",
+    "**Or = 12 years:** MRT = 0.170 − 12 × 0.0065 = **0.092 in.** Below 0.10 in. Not acceptable.",
+    "The longest interval that still meets 0.10 in. is (0.170 − 0.100) / 0.0065 = **10.8 years**. The inspector would round down."
+   ],
+   "table": {
+    "caption": "How design choices change the allowable interval (same invented data)",
+    "head": [
+     "Scenario",
+     "Rate used",
+     "Table 6-1 minimum",
+     "Max Or by MRT"
+    ],
+    "rows": [
+     [
+      "As found",
+      "0.0065 in./yr",
+      "0.10 in.",
+      "10.8 years"
+     ],
+     [
+      "Topside coated, coating life ≥ Or",
+      "0.0040 in./yr (StPr = 0)",
+      "0.10 in.",
+      "17.5 years"
+     ],
+     [
+      "Leak detection and containment added",
+      "0.0065 in./yr",
+      "0.05 in.",
+      "18.5 years"
+     ],
+     [
+      "Effective CP and coated topside",
+      "0 in./yr",
+      "0.10 in.",
+      "20 years (6.4.2 cap)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "reading",
+   "h2": "Reading the example",
+   "paragraphs": [
+    "The table shows why owners spend money on bottoms: a coating, a release prevention barrier or effective cathodic protection can roughly double the time between costly tank openings. The 2003 copy also reminds owners that API supports a Release Prevention System, the suite of measures including inspection frequency, bottom linings, release prevention barriers and cathodic protection [1].",
+    "Two cautions apply. The coating credit holds only if the coating is expected to last the full interval [1]; a coating that fails at year eight leaves the topside rate running for the rest of the period. And the CP credit applies only to areas with effective protection [1], which needs survey data per API RP 651 reviewed by the owner [1]. Write the evidence for each credit into the inspection file.",
+    "Also check the critical zone separately. With a 0.250 in. original bottom, half the original thickness is 0.125 in.; if the lower shell course t-min were 0.464 in., 50% of it would be 0.232 in., so the smaller value, 0.125 in., governs near the shell [1]. A projected 0.105 in. in the critical zone would fail even though it passes Table 6-1 elsewhere."
+   ]
+  },
+  {
+   "id": "data",
+   "h2": "Bottom data that supports the calculation",
+   "paragraphs": [
+    "The 2003 copy notes that MFL tools are commonly used with UT thickness tools to examine bottoms, that UT often confirms and quantifies MFL indications, and that data quality depends on personnel, equipment and procedures [1]. Its Appendix G may be used to qualify personnel and procedures for collecting bottom thickness data [1]. If your company runs MFL floor scanning, the written procedure should state the threshold, the calibration plate, the UT follow-up rule and the qualification test; [procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) support is available from Atlantis NDT.",
+    "Record findings by plate number on a floor plan with a fixed datum, and keep the threshold, the scanner serial number and calibration date with the data. Spot UT readings taken at a handful of points cannot describe a floor; relying only on spot locations is a recognized thickness monitoring pitfall [6]. Each reading area should be repeatable, in the same way a condition monitoring location defines a small examination circle that is measured again later [7]."
+   ]
+  },
+  {
+   "id": "twin",
+   "h2": "Showing bottom and shell data in Digital Twin Reporting",
+   "paragraphs": [
+    "The free [Digital Twin Reporting](/digital-twin-reporting) tool includes a storage tank model. Shell readings upload as CSV (save the Excel sheet as CSV; .xlsx is not accepted) with a Location column (h1, h2 ...) and reading columns S1, S2 .... Enter the nominal thickness and the model colour-codes wall loss in adjustable minor, moderate, severe and critical bands, which helps an owner see where the tank stands before the turnaround meeting. Twins are saved to your account and export as PDF, CSV or JSON, with the model as GLB.",
+    "The twin does **not** calculate MRT, corrosion rates, remaining life or the internal inspection interval. The inspector does that under API 653, as in the example. To check arithmetic, use the [corrosion rate and remaining life calculator](/tools/corrosion-rate-remaining-life) and the [inspection interval calculator](/tools/inspection-interval). Keep MFL scanners and UT gauges in calibration with [Calibration Reminders](/free-tools/calibration-reminder)."
+   ]
+  },
+  {
+   "id": "exam",
+   "h2": "Exam and career notes",
+   "paragraphs": [
+    "Bottom MRT, Table 6-1 and the interval rules are central to the API 653 Aboveground Storage Tank Inspector certification [8]. For guided practice with worked bottom problems, see [API 653 exam preparation](https://atlantisndt.com/api-653-training). Tank owners looking for MFL floor scanning or a full API 653 internal inspection can post the scope on [request service](/request-service)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What does MRT stand for in API 653?",
+   "a": "Minimum remaining thickness of the bottom at the end of the planned in-service interval Or, calculated from the thinnest plate after repairs minus projected topside and soil-side loss [1]."
+  },
+  {
+   "q": "What is the minimum tank bottom thickness at the next inspection?",
+   "a": "In the 2003 copy, 0.10 in. without leak detection and containment, or 0.05 in. with it or with a reinforced lining thicker than 0.05 in. [1]."
+  },
+  {
+   "q": "Can I use a zero soil-side corrosion rate?",
+   "a": "Only for areas with effective cathodic protection [1]."
+  },
+  {
+   "q": "What is the MFL threshold?",
+   "a": "The minimum remaining thickness the MFL scan is set to detect, predetermined by the owner based on the desired interval [1]."
+  },
+  {
+   "q": "What is the longest internal inspection interval?",
+   "a": "In the 2003 copy, 20 years under 6.4.2, or 10 years where rates are unknown, unless an approved RBI assessment supports a change [1]."
+  },
+  {
+   "q": "Can breakout tanks use RBI to extend the interval?",
+   "a": "No. 49 CFR 195.432 excludes API 653 section 6.4.3 for breakout tanks [3]."
+  },
+  {
+   "q": "Does Digital Twin Reporting calculate tank bottom remaining life?",
+   "a": "No. It shows wall loss against the nominal you enter. The inspector calculates MRT and intervals."
+  },
+  {
+   "q": "Which edition is current?",
+   "a": "The 5th edition of November 2014 [2]. Confirm clause numbers and values in your edition."
+  }
+ ],
+ "references": [
+  {
+   "title": "API Std 653, Tank Inspection, Repair, Alteration, and Reconstruction, 3rd ed. Dec 2001, Addendum 1 Sept 2003 (public copy, law.resource.org)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.653.2003.pdf"
+  },
+  {
+   "title": "Inspectioneering — API 653: Tank Inspection, Repair, Alteration, and Reconstruction (topic overview)",
+   "url": "https://inspectioneering.com/tag/api+653"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "eCFR — 40 CFR 112.8, SPCC Plan requirements for onshore facilities",
+   "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-D/part-112/subpart-B/section-112.8"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119, Process safety management (mechanical integrity, paragraph j)",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "Inspectioneering Journal — Avoiding 5 Common Pitfalls of Pressure Vessel Thickness Monitoring (Gysbers, 2014)",
+   "url": "https://inspectioneering.com/journal/2014-08-27/4121/avoiding-5-common-pitfalls-of-"
+  },
+  {
+   "title": "Inspectioneering — Condition Monitoring Locations (CMLs)",
+   "url": "https://inspectioneering.com/tag/condition+monitoring+locations"
+  },
+  {
+   "title": "API — API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  }
+ ],
+ "related": [
+  {
+   "label": "API 653 shell minimum thickness",
+   "href": "/blog/api-653-shell-minimum-thickness-explained"
+  },
+  {
+   "label": "Tank shell settlement (API 653 Annex B)",
+   "href": "/blog/tank-shell-settlement-api-653-annex-b"
+  },
+  {
+   "label": "Inspection interval calculator",
+   "href": "/tools/inspection-interval"
+  },
+  {
+   "label": "Digital Twin Reporting",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ]
+}

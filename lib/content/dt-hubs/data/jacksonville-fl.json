@@ -1,0 +1,312 @@
+{
+ "slug": "jacksonville-fl",
+ "kind": "city",
+ "city": "Jacksonville",
+ "region": "Florida",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Terminal, LNG and Power Plant Reporting in Jacksonville, Florida",
+ "metaTitle": "Digital Twin NDT Reports in Jacksonville, FL (Tanks & LNG)",
+ "description": "Free digital twin reporting for Jacksonville fuel and bulk liquid terminals, LNG fuel plants and CFB boilers. Upload UT thickness CSVs, see wall loss in 3D.",
+ "quickAnswer": "Northeast Florida runs on fuel shipped into the Port of Jacksonville, because Florida has no refineries [1]. That means terminal tanks at Talleyrand and along the St. Johns River, LNG fuel plants serving ships at JAXPORT [3], and JEA's circulating fluidized bed boilers at Northside [5]. Florida requires field-erected tanks to be evaluated under API 653 [6]. Digital Twin Reporting by Atlantis NDT turns each tank, pipeline or boiler thickness survey into a colour-coded 3D model saved to your account. It is free to try for Jacksonville NDT companies and asset owners.",
+ "keyFacts": [
+  {
+   "label": "Fuel supply",
+   "value": "Northeast Florida is supplied by truck from Port of Jacksonville terminals [1]"
+  },
+  {
+   "label": "Bulk liquids",
+   "value": "BWC Terminals, Talleyrand: more than 336,000 barrels of bulk liquid capacity [2]"
+  },
+  {
+   "label": "LNG fuel",
+   "value": "JAX LNG at Dames Point and Eagle LNG in West Jacksonville supply ship fuel [3]"
+  },
+  {
+   "label": "Approved LNG export",
+   "value": "Eagle LNG Jacksonville, 0.13 Bcf/d, approved, not under construction [4]"
+  },
+  {
+   "label": "Power",
+   "value": "JEA Northside: two 300 MW circulating fluidized bed units [5]"
+  },
+  {
+   "label": "State tank rule",
+   "value": "Fla. Admin. Code 62-762.702: field-erected tanks evaluated under API 653 [6]"
+  }
+ ],
+ "industries": [
+  "Fuel terminals",
+  "Bulk liquid storage",
+  "LNG fuel plants",
+  "CFB boilers",
+  "Port piping"
+ ],
+ "sections": [
+  {
+   "id": "region",
+   "h2": "What Jacksonville’s tanks and boilers do",
+   "paragraphs": [
+    "Florida has no refineries and no gasoline pipelines connecting it to states with surplus supply, so gasoline arrives by ship. EIA notes that Northeastern Florida is supplied by truck from terminals in the Port of Jacksonville [1]. Those terminals, and the bulk liquid tank farms around them, are the core of Jacksonville's thickness survey work.",
+    "One example is BWC Terminals at JAXPORT's Talleyrand Marine Terminal, which started with a single tank in 1948 and now has more than 336,000 barrels of bulk liquid capacity in above-ground tanks. It stores cooking oil, molasses, caustic soda, acids, fertilizer, petroleum products, base oils, biodiesel and wax, and is reached by barge, ship and rail [2].",
+    "Jacksonville is also a centre for LNG as a ship fuel. JAXPORT lists JAX LNG's liquefaction and storage facility at Dames Point, with capacity of more than 120,000 gallons of LNG a day, and Eagle LNG's West Jacksonville plant producing 200,000 gallons a day with a holding facility at Talleyrand [3]. On the power side, JEA's Northside Generating Station runs circulating fluidized bed units, a 300 MW demonstration unit and a twin, 600 MW in total, burning coal and petroleum coke [5]."
+   ],
+   "table": {
+    "caption": "Jacksonville assets that generate thickness data",
+    "head": [
+     "Asset",
+     "Location",
+     "Detail",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Fuel terminals",
+      "Port of Jacksonville",
+      "Supply Northeast Florida by truck",
+      "[1]"
+     ],
+     [
+      "BWC Terminals",
+      "Talleyrand Marine Terminal",
+      "More than 336,000 bbl of bulk liquids",
+      "[2]"
+     ],
+     [
+      "JAX LNG",
+      "Dames Point",
+      "More than 120,000 gallons of LNG a day",
+      "[3]"
+     ],
+     [
+      "Eagle LNG",
+      "West Jacksonville and Talleyrand",
+      "200,000 gallons a day; holding facility at Talleyrand",
+      "[3]"
+     ],
+     [
+      "Eagle LNG Jacksonville (export)",
+      "Jacksonville",
+      "0.13 Bcf/d, approved, not under construction",
+      "[4]"
+     ],
+     [
+      "Northside Generating Station (JEA)",
+      "Jacksonville",
+      "Two 300 MW CFB units, coal and petroleum coke",
+      "[5]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tankrule",
+   "h2": "Florida’s API 653 rule for terminal tanks",
+   "paragraphs": [
+    "Florida's Chapter 62-762 governs petroleum storage tanks. Rule 62-762.702(6) requires field-erected tanks to be evaluated, and their re-testing frequency set and carried out, under API Std 653. The evaluation must be certified by a Florida-licensed professional engineer or an API 653 certified inspector, NDT must be done by qualified personnel per API 650, repairs follow API 653, and tanks under 250,000 gallons may follow STI SP001 instead [6].",
+    "Where a terminal tank is a breakout tank on a PHMSA-regulated pipeline, 49 CFR 195.432 requires inspection to API Std 653 and bars API 653's risk-based alternative internal interval from setting the internal inspection date [8]. In both cases the twin is a way to present and keep the shell readings, not a substitute for the evaluation."
+   ]
+  },
+  {
+   "id": "mixed",
+   "h2": "Mixed-product tank farms",
+   "paragraphs": [
+    "A Jacksonville bulk liquid terminal can hold petroleum, base oil, biodiesel, caustic soda and acids in neighbouring tanks [2]. Each product attacks steel differently, and a tank that changes service brings a new corrosion pattern. Keeping one saved twin per tank, rather than one per tank farm, means each shell is compared against its own history.",
+    "When a tank changes product, save the last survey on the old service as its own twin and start a new one on the new service with the same course and position labels. The two models side by side show whether the new service is changing the shell. Record any lining or coating on the PDF export and enter the steel thickness, not the coating build, as nominal.",
+    "Chemical tanks such as caustic soda storage are not always within the petroleum tank rule, but owners still want to know how their shells are holding up. The twin treats every tank the same way, so a terminal can keep one consistent record across petroleum and chemical service."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Loading a tank survey",
+   "paragraphs": [
+    "Shell readings fit the built-in tank model. Save the field sheet as CSV (direct .xlsx upload is not supported) with a Location column for each course (h1, h2 ...) and one column for each reading position around the shell (S1, S2 ...). Number positions clockwise from a fixed datum such as the shell manway and keep the convention on every survey.",
+    "Enter nominal thickness for each course from the tank record and confirm the wall loss bands with the owner. The model then colours each reading minor, moderate, severe or critical against nominal."
+   ],
+   "bullets": [
+    "One twin per tank, named with the terminal's tank number.",
+    "Readings at fixed positions on the lower courses, where water and sediment collect.",
+    "Gauge, probe, calibration block and couplant recorded on the report.",
+    "PDF, CSV or JSON and GLB exports attached to the API 653 evaluation.",
+    "Band limits and datum written on the PDF."
+   ]
+  },
+  {
+   "id": "lng",
+   "h2": "LNG fuel plants",
+   "paragraphs": [
+    "Small-scale LNG plants have the same two-part inspection picture as large terminals. The cryogenic storage tanks and cold piping are managed under the facility's own integrity programme and are not candidates for routine external thickness twins. The ambient-temperature systems are: feed gas piping, pretreatment, utility boilers, exchangers and the transfer lines to the dock.",
+    "Which federal rules apply depends on what the plant serves. Part 193 sets safety standards for LNG facilities used to transport gas by pipeline, with exclusions for some marine transfer equipment and for facilities in navigable waters [7]. FERC lists a 0.13 Bcf/d Eagle LNG export project in Jacksonville as approved but not under construction [4]. If it is built, its ambient equipment would suit twins from the first baseline survey.",
+    "For the systems that do suit a twin, the pipeline model covers feed gas and transfer lines, the exchanger model covers bundles with tube ID, axial position, clock position, nominal and measured wall per row, and the boiler model covers utility steam. A GLB model handles anything that does not fit those shapes, such as a skid or a dock loading arm support."
+   ]
+  },
+  {
+   "id": "boilers",
+   "h2": "Northside’s fluidized bed boilers",
+   "paragraphs": [
+    "DOE's 2005 report on the Northside demonstration describes a 300 MW Foster Wheeler circulating fluidized bed unit and a twin unit, 600 MW in total, tested on coal and on blends with 50 and 80 percent petroleum coke [5]. Tube wall surveys at outages are routine work in any steam plant, and a fluidized bed unit is no exception.",
+    "The boiler model suits those surveys. Organise readings by wall, elevation and tube number, keep the labels identical between outages, and save one twin per outage. The next outage team opens the last twin, reads the same tubes and sees the change on the same model.",
+    "Fuel blends matter to the comparison. If the unit's fuel mix changes between outages, note it on the PDF export, so whoever reads the twins later knows the operating conditions were not the same."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "What the twin leaves to the inspector and engineer",
+   "paragraphs": [
+    "The twin compares each reading with the nominal thickness you enter and shows the result in adjustable minor, moderate, severe and critical bands. It does not calculate corrosion rate, remaining life, minimum thickness or the next inspection date. For Florida terminal tanks those are part of the API 653 evaluation certified by the engineer or inspector [6]; for boilers they sit with the owner's engineer and insurer.",
+    "Agree the band limits before the first survey, usually lining up severe and critical with the points where the owner's procedure asks for engineering review, and keep them fixed. If they change, a colour change stops meaning a change in the steel."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "Field routine",
+   "paragraphs": [
+    "Readings are taken to the client's procedure. ASTM E797 sets out manual contact pulse-echo thickness measurement from one side of the part and covers material not above 93 °C (200 °F) [9]. Heated tanks and hot boiler surfaces need a procedure written for the temperature, stated on the report.",
+    "Where an owner wants area coverage on tank bottoms, lower courses or boiler panels, an encoded scan gives far more data than spot readings. Summarise it to the grid the twin reads and note on the report that mapping was used. NDT-Connect's [corrosion mapping guide](/blog/corrosion-mapping-guide) explains the options."
+   ]
+  },
+  {
+   "id": "storms",
+   "h2": "Storms and the supply chain",
+   "paragraphs": [
+    "EIA's account of Hurricane Ian in 2022 shows how Florida's fuel supply depends on ships reaching terminals at Tampa, Port Everglades and Jacksonville [1]. After a storm, terminal owners need to know quickly whether tanks and dock lines can receive product. A saved twin of each tank's last routine survey is a ready baseline: readings at the same labels after the storm load onto the same model for a direct comparison that can go to the insurer.",
+    "A thickness comparison does not show foundation, roof or seal damage. Treat it as one part of the post-storm check, alongside the visual inspection and whatever the API 653 inspector requires."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Jacksonville NDT companies",
+   "paragraphs": [
+    "Contractors covering JAXPORT terminals, LNG plants and power stations can add a colour-coded 3D model to every report at no cost with a free Atlantis account. Saved twins make repeat work faster and help a client's engineer review the results.",
+    "Florida's rule asks for qualified NDT personnel and evaluations certified by an engineer or an API 653 inspector [6]. Companies building that capability can look at [API 653 tank inspector exam preparation](https://atlantisndt.com/api-653-training), [NDT training courses](https://atlantisndt.com/training) and [outsourced ASNT Level III support](https://atlantisndt.com/consulting/ndt-consulting-level-iii). NDT-Connect's free certificate manager, calibration reminders and equipment tracker cover the records behind each job."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For terminal, LNG and utility owners",
+   "paragraphs": [
+    "Owners can ask contractors to deliver the CSV and GLB with every API 653 report or boiler survey, or load the data themselves. Over several inspections the saved twins build a visual history of each tank, transfer line and boiler wall that is quick to review before budget meetings and outage planning.",
+    "Keep one rule: one equipment tag, one twin, the same labels every time. When a terminal changes contractors or changes hands, the new team inherits the layout and the history instead of starting again from a spreadsheet. The CSV and JSON exports carry the readings, and the GLB and PDF carry the picture.",
+    "The twins sit beside the evaluations and records that Florida and federal rules require. They do not replace them, and they leave rate, life and interval decisions with the qualified inspector or engineer."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Jacksonville contractors and owners?",
+   "a": "Yes. It is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Does a twin meet Florida’s API 653 evaluation rule?",
+   "a": "No. Rule 62-762.702 requires an evaluation certified by a Florida-licensed PE or an API 653 certified inspector [6]. The twin presents and keeps the readings."
+  },
+  {
+   "q": "Can I use it on a tank that has changed product?",
+   "a": "Yes. Save the last survey on the old service as one twin and start a new twin on the new service with the same labels, then compare them."
+  },
+  {
+   "q": "Is it suitable for cryogenic LNG tanks?",
+   "a": "No. It is meant for equipment that gets external thickness surveys, such as ambient piping, exchangers, boilers and tanks."
+  },
+  {
+   "q": "Can I use it for fluidized bed boiler tubes?",
+   "a": "Yes. Use the boiler model with readings organised by wall, elevation and tube number, and keep the labels the same between outages."
+  },
+  {
+   "q": "Does it calculate corrosion rate or remaining life?",
+   "a": "No. It shows wall loss against nominal. Rates, remaining life and intervals are decided by the qualified inspector or engineer."
+  },
+  {
+   "q": "How do I lay out boiler tube readings?",
+   "a": "One row per reading location, labelled by wall, elevation and tube number, with the same labels used at every outage."
+  },
+  {
+   "q": "Can I use a custom model of a dock manifold or pump station?",
+   "a": "Yes. Upload a GLB model and map the readings to its fittings. Straight transfer lines can use the built-in pipeline model."
+  },
+  {
+   "q": "What can I export?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as a GLB file."
+  }
+ ],
+ "references": [
+  {
+   "title": "US EIA — Hurricane Ian temporarily disrupts Florida's gasoline supply chain (October 2022)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=54099"
+  },
+  {
+   "title": "JAXPORT — Port partner spotlight: BWC Terminals (July 2026)",
+   "url": "https://www.jaxport.com/?p=22795"
+  },
+  {
+   "title": "JAXPORT — LNG fact sheet 2025",
+   "url": "https://www.jaxport.com/wp-content/uploads/2025/07/LNG-Fact-sheet-2025.pdf"
+  },
+  {
+   "title": "FERC — North American LNG export terminals, existing and approved (map, November 17, 2026)",
+   "url": "https://www.ferc.gov/sites/default/files/2026-11/LNG%20Maps%20for%20the%20Web%20%282026-11-17%29%20-%20Exports.pdf"
+  },
+  {
+   "title": "US DOE Fossil Energy Techline — JEA circulating fluidized bed demonstration at Northside (March 2005)",
+   "url": "https://fossil.energy.gov/techline/techlines/2005/tl_jea_demo.html"
+  },
+  {
+   "title": "Fla. Admin. Code R. 62-762.702 — Repairs, operation and maintenance of field erected storage tank systems",
+   "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-62-762-702"
+  },
+  {
+   "title": "eCFR — 49 CFR Part 193, Liquefied natural gas facilities: federal safety standards",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-193"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Tampa",
+   "href": "/digital-twin-reporting/tampa-fl"
+  },
+  {
+   "name": "Mobile",
+   "href": "/digital-twin-reporting/mobile-al"
+  },
+  {
+   "name": "Pascagoula",
+   "href": "/digital-twin-reporting/pascagoula-ms"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Jacksonville",
+   "href": "/ndt-services/jacksonville-fl"
+  },
+  {
+   "label": "Digital twin reporting",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free certificate manager",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

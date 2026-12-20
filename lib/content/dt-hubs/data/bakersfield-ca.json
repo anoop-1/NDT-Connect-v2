@@ -1,0 +1,301 @@
+{
+ "slug": "bakersfield-ca",
+ "kind": "city",
+ "city": "Bakersfield",
+ "region": "California",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Oilfield Tank and Refinery Reporting in Bakersfield, California",
+ "metaTitle": "Digital Twin Oilfield Tank Reports in Bakersfield, CA",
+ "description": "Load Kern County tank shell, oilfield pipeline and refinery UT thickness surveys into a color-coded 3D twin. Free for Bakersfield NDT firms and operators.",
+ "quickAnswer": "Kern County produces most of California's oil, from heavy-oil fields such as Midway-Sunset, Elk Hills and Kern River [1], and Bakersfield hosts three small refineries [3]. State rules make tank wall thickness testing a recurring job: CalGEM requires in-service metallic production tanks to be tested every five years [6]. Digital Twin Reporting by Atlantis NDT turns each tank, line or exchanger survey into a color-coded 3D model saved to your account, with PDF, CSV, JSON and GLB exports. It is free to try for Bakersfield NDT providers and operators.",
+ "keyFacts": [
+  {
+   "label": "Oil production",
+   "value": "Kern County produced more than 70% of California oil (Resources for the Future, 2015) [1]"
+  },
+  {
+   "label": "Major fields",
+   "value": "Four of the nation's top seven producing oil fields are in Kern County [2]"
+  },
+  {
+   "label": "Local refineries",
+   "value": "Kern Energy 26,000 b/d, San Joaquin Refining 15,000 b/d, Talley Asphalt 1,700 b/d [3]"
+  },
+  {
+   "label": "Tank thickness rule",
+   "value": "CalGEM: in-service metallic tank walls tested every 5 years; internal and bottom every 20 years [6]"
+  },
+  {
+   "label": "Refinery rule",
+   "value": "Cal/OSHA §5189.1 damage mechanism reviews, revalidated at least every five years [7]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Oilfield production tanks",
+  "Steamflood and gathering lines",
+  "Small refineries",
+  "Heat exchangers",
+  "Steam generators and boilers"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "The oil base around Bakersfield",
+   "paragraphs": [
+    "Bakersfield sits at the center of California's largest oil county. Resources for the Future reported in 2015 that Kern County was responsible for more than 70 percent of California's oil production, from giant reservoirs such as Midway-Sunset, Elk Hills and Kern River, and that oil and gas property still made up over 30 percent of the county's assessed property value [1]. The Bureau of Land Management notes that four of the nation's top seven producing oil fields are in Kern County [2].",
+    "Much of that oil is heavy. Operators use steam flooding, water flooding and carbon dioxide injection to move it, which means large numbers of wells, pump jacks, steam lines and surface facilities [1]. For an inspection crew, that translates into tanks, separators, steam distribution lines, produced water systems and gathering lines spread across leases, each with its own corrosion story.",
+    "California crude is a shrinking share of what the state refines. The California Energy Commission reports that in-state oil supplied 22.9 percent of refinery receipts in 2025, down from 61.8 percent in 1985 [5]. Production has fallen, but the installed equipment has not gone away, and ageing tanks and lines still need their thickness checked on schedule."
+   ],
+   "table": {
+    "caption": "Bakersfield-area assets that generate thickness data",
+    "head": [
+     "Asset group",
+     "What is there (cited)",
+     "Typical twin model"
+    ],
+    "rows": [
+     [
+      "Heavy-oil fields",
+      "Midway-Sunset, Elk Hills, Kern River and others [1]",
+      "Storage tank, pipeline"
+     ],
+     [
+      "Refineries",
+      "Kern Energy, San Joaquin Refining, Talley Asphalt Kern [3]",
+      "Heat exchanger, pipeline, storage tank"
+     ],
+     [
+      "Enhanced recovery",
+      "Steam, water and CO2 injection infrastructure [1]",
+      "Pipeline, boiler, custom GLB"
+     ],
+     [
+      "Production facilities",
+      "Tanks, separators, manifolds and lease pipelines under CalGEM [6]",
+      "Storage tank, pipeline"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "refining",
+   "h2": "Three refineries, three different inspection profiles",
+   "paragraphs": [
+    "The Energy Commission's refinery list, current as of July 2026, shows three plants in the Bakersfield area: Kern Energy at 26,000 barrels per day, San Joaquin Refining at 15,000 barrels per day, and Talley Asphalt's Kern refinery at 1,700 barrels per day [3]. Kern Energy makes CARB gasoline and diesel; San Joaquin Refining makes CARB diesel but not CARB gasoline; Talley makes neither, which points to asphalt and specialty products [3].",
+    "Kern Energy describes itself as the only refiner between the Bay Area and Los Angeles producing transportation fuels for California's southern Central Valley [4]. Small refineries carry the same kinds of equipment as the large coastal plants, only fewer of each: crude and vacuum heaters, exchanger trains, product tanks, rack piping. A small integrity team cannot afford to lose survey history when a contractor changes, which is where a saved twin helps.",
+    "California refineries also work under their own process safety rule. Title 8 §5189.1 requires each refinery to carry out damage mechanism reviews, revalidate them at least every five years, and staff the review team with people expert in equipment and pipe inspection [7]. Thickness data organized by asset feeds that review directly."
+   ]
+  },
+  {
+   "id": "calgem",
+   "h2": "CalGEM tank and pipeline rules: why surveys repeat",
+   "paragraphs": [
+    "Production equipment from the wellhead to the sales meter falls under the California Geologic Energy Management Division (CalGEM), which covers tanks, separators, manifolds and pipelines; the Office of the State Fire Marshal handles certain crude pipelines, mostly outside field boundaries [6]. The tank rules are unusually specific. In-service metallic tank walls must be tested for thickness every five years, with at least two days' notice to the local district office [6].",
+    "Operators can ask CalGEM to extend that interval based on measured corrosion rate, but testing must still happen at least every 15 years [6]. The minimum tank shell thickness is 0.06 inch. Metallic tanks also need an internal inspection and bottom plate test at least every 20 years unless exempt, with minimum bottom thickness of 0.10 inch without leak detection and 0.05 inch with adequate leak detection or a reinforced lining [6]. External visual inspections are monthly [6].",
+    "For lease pipelines, CalGEM requires annual inspection of aboveground lines for leaks and corrosion, testing before new, repaired or modified lines go into service, and biennial testing after age 10 for lines in high-risk areas; ultrasonic testing is one of the accepted methods [6]."
+   ],
+   "bullets": [
+    "**Every 5 years:** tank wall thickness test, extendable on corrosion-rate grounds to no more than 15 years [6].",
+    "**Every 20 years:** internal inspection and bottom plate testing for metallic tanks [6].",
+    "**Shell floor value:** 0.06 inch minimum tank shell thickness [6].",
+    "**Pipelines:** annual inspection; biennial testing after 10 years in high-risk areas [6]."
+   ]
+  },
+  {
+   "id": "what",
+   "h2": "What the twin does with a Kern County survey",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT is a free web tool at dt.atlantisndt.com for NDT providers and oil and gas asset owners. With a free Atlantis account you choose a built-in model (storage tank, heat exchanger, pipeline, boiler or condenser) or upload a custom GLB model, then attach the ultrasonic thickness readings as a CSV file.",
+    "The tool compares every reading with the nominal thickness you enter and paints the wall loss on the 3D model in minor, moderate, severe and critical bands. You choose where each band starts. Twins stay in your account, and you can export a PDF report, the data as CSV or JSON, and the model as a GLB file.",
+    "The twin does not tell you whether a tank passes CalGEM's rules. It does not compute remaining life, corrosion rate, minimum thickness or the next test date. Comparing a reading with the 0.06 inch shell floor, or justifying a longer interval to CalGEM, is the qualified inspector's and the operator's work. What the twin gives them is a clear picture of where the thin spots are."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Loading a lease tank shell survey",
+   "paragraphs": [
+    "Production tanks in Kern County fields hold crude, emulsion and produced water, and the five-year wall test means many are surveyed again and again. The tank model expects a CSV with a Location column (h1, h2 and so on for each height or course) and reading columns S1, S2 and onward around the circumference. Agree the heights and the number of circumferential points with the operator, mark them on a sketch, and keep the same layout at every test.",
+    "Excel is fine for field entry, but the tool takes CSV only; save the sheet as CSV before upload, because .xlsx files are not accepted. Enter nominal thickness from the tank data sheet. On old lease tanks where nobody has the drawing, record how the nominal was chosen in the report so the next crew does not guess differently.",
+    "Measurements should follow a written procedure based on a recognized practice. ASTM E797 gives guidelines for contact pulse-echo thickness measurement on materials up to 93 °C (200 °F) [10]; hotter surfaces need a procedure written for high-temperature work."
+   ],
+   "bullets": [
+    "Shell grid: Location column h1, h2 ...; reading columns S1, S2 ...",
+    "Nominal thickness from the data sheet, recorded on the report.",
+    "Same grid at every five-year test so twins can be compared.",
+    "Bottom plate and floor-scan data are separate data sets; this tool takes UT thickness readings in its CSV layouts."
+   ]
+  },
+  {
+   "id": "steam",
+   "h2": "Steamflood lines, generators and hot surfaces",
+   "paragraphs": [
+    "Steam flooding is central to heavy-oil production in Kern County [1]. Steam distribution and injection lines, produced fluid lines and the steam generators that feed them are natural candidates for repeat thickness readings at fixed points. Pipe and line readings load as a pipeline twin: one row per location, one column per circumferential point.",
+    "Steam generators and utility boilers have their own built-in model. Readings taken at the same tube locations each shutdown, loaded against the right nominal, show where loss is concentrated. Temperature is the practical trap: surfaces above the ASTM E797 range need a written high-temperature procedure and couplant, and the report should state the procedure used [10]. If you need help writing one, see [NDT procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development)."
+   ]
+  },
+  {
+   "id": "refinery-data",
+   "h2": "Refinery exchangers and piping in the twin",
+   "paragraphs": [
+    "For Bakersfield refinery work, the heat exchanger model takes rows with tube ID, axial position, clock position, nominal and measured thickness. Loaded that way, the twin shows whether thinning sits near the inlet, at baffles or in one pass, which is the question a turnaround planner usually asks first.",
+    "Refinery piping surveys follow API 570 practice at many plants; API describes its certified piping inspectors as needing knowledge of the maintenance, inspection, alteration and repair of in-service metallic piping [9]. Tank work follows API 653, the standard behind API's aboveground storage tank inspector certification [8]. Neither code is satisfied by a color map. The map is the communication layer on top of the inspector's assessment."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Choosing wall loss bands for oilfield service",
+   "paragraphs": [
+    "Band limits are adjustable, and in oilfield service it is worth setting them on purpose. A common start is percentage loss from nominal. For production tanks where CalGEM sets a hard shell floor [6], an operator may want the critical band to start well before that value so that tanks approaching it stand out on the model. Write the limits on every report so colors mean the same thing year to year.",
+    "Produced water and emulsion tanks often thin near the bottom course and at the water line. A consistent grid and fixed bands make that pattern visible across a whole field when several tank twins are opened together.",
+    "When a tank comes up for its next five-year test, open the previous twin before the crew mobilises. The old color map shows which courses and quadrants to read more densely this time, and it tells the operator in advance whether a repair crew may be needed. After the new survey, save it as a separate twin so both cycles stay on record; the comparison is visual, and any rate the operator puts to CalGEM comes from the inspector's calculation, not from the tool."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Bakersfield NDT contractors",
+   "paragraphs": [
+    "A twin lets a small Kern County contractor hand an operator the same kind of 3D deliverable a large firm would, at no cost. Technicians preparing for tank inspector certification can look at [API 653 exam preparation](https://atlantisndt.com/api-653-training) [8].",
+    "Keep the report factual: locations, readings, nominal values, procedure and band limits. Leave corrosion rates, remaining life and interval decisions to the inspector and the operator."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For operators and refinery integrity teams",
+   "paragraphs": [
+    "Ask each contractor to deliver surveys as CSV in an agreed layout and load them into one account. Over two or three test cycles the twins become a field-wide visual history that makes interval extension requests and damage mechanism reviews easier to support with evidence. For help setting up the program around that data, see [NDT consulting](https://atlantisndt.com/consulting).",
+    "To find local contractors or request a quote, use the NDT-Connect directory, and track crew certificates, gauge calibration and equipment with the free tools linked below."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Bakersfield operators and NDT companies?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "How often must Kern County production tanks be thickness tested?",
+   "a": "CalGEM requires in-service metallic tank walls to be tested every five years, extendable on corrosion-rate grounds to no more than 15 years, with internal and bottom plate testing at least every 20 years [6]."
+  },
+  {
+   "q": "Does the twin check readings against CalGEM's 0.06 inch shell minimum?",
+   "a": "No. It shows wall loss against the nominal thickness you enter. Comparing readings with regulatory minimums, and calculating remaining life or corrosion rate, is done by the qualified inspector."
+  },
+  {
+   "q": "Can I upload my Excel survey sheet directly?",
+   "a": "No. Save it as CSV first; .xlsx upload is not supported."
+  },
+  {
+   "q": "Which refineries operate in Bakersfield?",
+   "a": "The California Energy Commission lists Kern Energy (26,000 b/d), San Joaquin Refining (15,000 b/d) and Talley Asphalt's Kern refinery (1,700 b/d) [3]."
+  },
+  {
+   "q": "Can steam lines and steam generators be modeled?",
+   "a": "Yes. Lines load as a pipeline twin and generators or boilers on the boiler model. Hot surfaces need a written high-temperature UT procedure, as ASTM E797 covers measurement up to 93 °C [10]."
+  },
+  {
+   "q": "Can I use a model of a separator or other vessel?",
+   "a": "Yes. Upload a GLB model if the built-in tank, exchanger, pipeline, boiler and condenser models do not fit."
+  },
+  {
+   "q": "Who regulates crude pipelines outside the oil fields?",
+   "a": "CalGEM covers production equipment from the wellhead to the sales meter; the Office of the State Fire Marshal handles certain crude oil pipelines, mostly outside field boundaries [6]."
+  },
+  {
+   "q": "What can I export?",
+   "a": "A PDF report, the data as CSV or JSON, and the 3D model as a GLB file."
+  }
+ ],
+ "references": [
+  {
+   "title": "Resources for the Future — Oil, gas play key role for Kern County public finances (March 2015)",
+   "url": "https://resources.org/common-resources/oil-gas-play-key-role-for-kern-county-public-finances"
+  },
+  {
+   "title": "Bureau of Land Management — California oil and gas",
+   "url": "https://www.blm.gov/programs/energy-and-minerals/oil-and-gas/about/california"
+  },
+  {
+   "title": "California Energy Commission — California's oil refineries (data current as of July 8, 2026)",
+   "url": "https://www.energy.ca.gov/data-reports/energy-almanac/californias-petroleum-market/californias-oil-refineries"
+  },
+  {
+   "title": "Kern Energy — Home page",
+   "url": "https://www.kernenergy.com/"
+  },
+  {
+   "title": "California Energy Commission — Annual oil supply sources to California refineries",
+   "url": "https://www.energy.ca.gov/data-reports/energy-almanac/californias-petroleum-market/annual-oil-supply-sources-california"
+  },
+  {
+   "title": "CalGEM — Pipelines and facilities (production facility, tank and pipeline requirements)",
+   "url": "https://conservation.ca.gov/calgem/for_operators/Pages/Facilities.aspx"
+  },
+  {
+   "title": "Cal/OSHA — Title 8 §5189.1, Process Safety Management for Petroleum Refineries",
+   "url": "https://www.dir.ca.gov/title8/5189_1.html"
+  },
+  {
+   "title": "API — API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  },
+  {
+   "title": "API — API 570 Piping Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api570"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Los Angeles",
+   "href": "/digital-twin-reporting/los-angeles-ca"
+  },
+  {
+   "name": "Long Beach",
+   "href": "/digital-twin-reporting/long-beach-ca"
+  },
+  {
+   "name": "Martinez",
+   "href": "/digital-twin-reporting/martinez-ca"
+  },
+  {
+   "name": "Odessa",
+   "href": "/digital-twin-reporting/odessa-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Free calibration reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

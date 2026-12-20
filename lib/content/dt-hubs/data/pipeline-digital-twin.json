@@ -1,0 +1,287 @@
+{
+ "slug": "pipeline-digital-twin",
+ "kind": "asset",
+ "asset": "Pipelines and piping",
+ "city": "Pipelines and piping",
+ "region": "Global",
+ "country": "Worldwide",
+ "countrySlug": "worldwide",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Pipeline and Piping Reporting: UT Thickness at CMLs in 3D",
+ "metaTitle": "Pipeline and Piping Digital Twin for UT Wall Loss",
+ "description": "Show plant piping and pipeline UT thickness readings as colour-coded wall loss on a 3D model. API 570, 49 CFR 192/195 context. Free to try.",
+ "quickAnswer": "A pipeline or piping digital twin puts each wall-thickness reading on a 3D model of the line, so thin spots are seen by location and clock position rather than read from a list. In-plant piping is inspected under API 570 and RP 574 [1]; transmission pipelines fall under the PHMSA integrity management rules in 49 CFR 195.452 and Part 192 Subpart O [5]. Digital Twin Reporting by Atlantis NDT colours each reading against the nominal wall you enter and saves the twin for the next survey. Corrosion rates, remaining strength and intervals stay with the inspector and engineer.",
+ "keyFacts": [
+  {
+   "label": "Plant piping code",
+   "value": "API 570 and API RP 574, both 5th editions [1]"
+  },
+  {
+   "label": "Liquid pipelines",
+   "value": "Integrity management under 49 CFR 195.452 [6]"
+  },
+  {
+   "label": "Gas transmission",
+   "value": "Integrity management under 49 CFR 192 Subpart O [5]"
+  },
+  {
+   "label": "Immediate repair (liquid)",
+   "value": "Metal loss over 80% of nominal wall [6]"
+  },
+  {
+   "label": "Corroded pipe assessment",
+   "value": "ASME B31G-2023 for B31.4, B31.8, B31.11 and B31.12 lines [8]"
+  },
+  {
+   "label": "Built-in model",
+   "value": "Pipeline, plus custom GLB upload for other routings"
+  }
+ ],
+ "industries": [
+  "Refinery piping",
+  "Petrochemical piping",
+  "Liquid pipelines",
+  "Gas transmission",
+  "Terminal manifolds",
+  "Gathering lines"
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why piping data belongs on a model",
+   "paragraphs": [
+    "Piping thickness programmes generate more readings than almost any other inspection. A refinery circuit can have dozens of condition monitoring locations, each read at four or more positions around the pipe, repeated every few years. Pipeline dig programmes add field readings at anomalies found by other methods. The data usually lives in a database or a set of spreadsheets keyed to isometric drawings, and the pattern of where wall is being lost is hard to see.",
+    "A twin places each reading on a model of the line at its point and clock position, coloured by loss against the nominal wall. Thinning on the outside of a bend, at the bottom of a dead leg, or downstream of an injection point becomes obvious. Because the twin is saved to the account, the next survey can be loaded on the same model and compared without rebuilding the picture."
+   ]
+  },
+  {
+   "id": "damage",
+   "h2": "What thins pipe walls",
+   "paragraphs": [
+    "API RP 571 is the standard reference for damage mechanisms in refinery equipment, and much of it applies to petrochemical and other plants [2]. For piping, the mechanisms that matter most to a thickness programme are the ones that remove metal, either evenly or in local patches, from the inside or the outside.",
+    "Outside, the main concern in many plants is corrosion under insulation, which Inspectioneering describes as corrosion caused by moisture on the external surface of insulated equipment in ambient, low and heated service [3]. Uninsulated lines corrode at supports, at soil-to-air interfaces and where coatings fail. Inside, loss depends on the fluid and the flow: water and acid gas condensing at low points, erosion at bends and reducers, and mixing zones near injection points."
+   ],
+   "bullets": [
+    "**Corrosion under insulation:** patchy external loss hidden by insulation [3].",
+    "**Erosion and erosion-corrosion:** loss on the outside of bends and downstream of reducers and valves.",
+    "**Dead legs and low points:** internal loss where water and deposits collect.",
+    "**Injection and mixing points:** local internal loss near where fluids meet.",
+    "**External corrosion on buried lines:** coating damage and loss of cathodic protection."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Codes and rules for piping and pipelines",
+   "paragraphs": [
+    "Plant piping and pipelines sit under different regimes, and a twin is useful in both. API 570 covers in-service metallic piping systems and their pressure relieving devices, including inspection, rating, repair and alteration; its 5th edition defines the Inspection Supervisor role and adds requirements for reviewing and deferring repair recommendations [1]. Its companion RP 574 covers inspection of pipe, valves other than control valves, and fittings, and the 5th edition adds guidance on choosing inspection activities and locations [1]. In plants under OSHA process safety management, piping systems are named in the mechanical integrity element, and each inspection must be documented with date, equipment identifier, inspector, test description and results [4].",
+    "Transmission pipelines in the US follow PHMSA's integrity management rules: 49 CFR 195.452 for hazardous liquids and Part 192 Subpart O for gas, with assessments by in-line inspection, pressure testing, direct assessment or equivalent technology in high consequence areas [5]. For liquid lines, metal loss greater than 80% of nominal wall is an immediate repair condition that requires a pressure reduction or shutdown until repaired [6]. For gas lines, an anomaly whose predicted failure pressure is at or below 1.1 times MAOP is an immediate repair condition [7]."
+   ]
+  },
+  {
+   "id": "collect",
+   "h2": "How thickness data is collected on piping",
+   "paragraphs": [
+    "Most plant piping readings come from contact UT thickness gauges at fixed condition monitoring locations. ASTM E797 covers manual pulse-echo contact measurement up to 93 °C (200 °F), and notes that its use on parts with curved or non-parallel surfaces is limited, which is why pipe readings need probes and procedures suited to the diameter [9]. Hot lines need high-temperature probes and a qualified procedure; flag such readings in the remarks.",
+    "Profile radiography, guided wave screening and automated corrosion mapping are also used, especially for insulated lines and at dig sites. Their results can feed the twin once they are summarised into wall measurements at defined points. On transmission pipelines, field UT at excavations typically confirms and sizes anomalies reported by an in-line inspection tool; place those field readings on the twin and keep the ILI report alongside it.",
+    "Consistency is the whole point of a thickness programme. The location of each point, the number of readings around it, and the way they are numbered should be fixed in the owner's procedures. Where a site's written practice or procedures need work, [written practice development](https://atlantisndt.com/ndt-written-practice-development) and procedure review by a Level III are the place to start."
+   ]
+  },
+  {
+   "id": "csv",
+   "h2": "Laying out the CSV for piping",
+   "paragraphs": [
+    "Upload readings as a CSV built in Excel and saved as CSV; .xlsx files are not accepted directly. Arrange them as a grid, with one row per measurement point along the line and one column per circumferential position, and follow the column names that the upload screen shows for the pipeline model. Use the plant's CML or TML numbers in the point names so the twin matches the isometric and the inspection database.",
+    "Fix the clock convention before the first survey: say where 12 o'clock is (usually top of pipe) and whether positions run clockwise looking with flow. Leave cells empty where a reading was not taken, and never enter 0 as a placeholder. Where a line changes diameter or schedule, split it into separate twins so each has the right nominal."
+   ],
+   "table": {
+    "caption": "Example readings at four CMLs (inches, illustrative only)",
+    "head": [
+     "Point",
+     "12 o'clock",
+     "3 o'clock",
+     "6 o'clock",
+     "9 o'clock"
+    ],
+    "rows": [
+     [
+      "CML-101",
+      "0.318",
+      "0.316",
+      "0.298",
+      "0.317"
+     ],
+     [
+      "CML-102 (elbow)",
+      "0.309",
+      "0.271",
+      "0.294",
+      "0.312"
+     ],
+     [
+      "CML-103",
+      "0.320",
+      "0.319",
+      "0.281",
+      "0.318"
+     ],
+     [
+      "CML-104 (dead leg)",
+      "0.317",
+      "0.312",
+      "0.242",
+      "0.315"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "plan",
+   "h2": "Planning a piping survey for the twin",
+   "paragraphs": [
+    "A twin is only as useful as the points behind it. Before a baseline survey, walk each circuit with the isometric and confirm that every monitoring location can be reached, marked and found again. Paint or tag the points, photograph them, and note insulation plugs or inspection ports. RP 574 gives guidance on choosing inspection activities and locations [1], and the owner's inspection plan decides how many points each circuit needs.",
+    "Group the readings the way the plant thinks about its piping. A circuit with the same material, service and expected damage should be one twin, so its colour map tells a single story. Mixing an overhead line with a bottoms line on one model will hide both patterns. For long pipelines, split the twin by segment, using the operator's own segment boundaries, so dig results from one segment do not crowd another.",
+    "Decide in advance how the crew will handle points they cannot read: a blank cell with a remark, never a guessed value. Decide too whether readings will be the minimum at each position or an average of several, and keep that the same in every later survey."
+   ]
+  },
+  {
+   "id": "report",
+   "h2": "Reporting to owners and regulators",
+   "paragraphs": [
+    "The twin exports a PDF with the colour map, the readings as CSV or JSON, and the 3D model as GLB. In a plant under process safety management, the inspection record must still identify the date, the equipment, the person who did the work, the test and the results [4]; put those on the report cover and attach the twin as the visual summary. Pipeline operators keep integrity records under their own procedures; the CSV export is a clean way to move field readings into the operator's system without retyping.",
+    "Give the client the GLB file as well. It opens in most free 3D viewers, so an engineer reviewing a dig or a circuit can rotate the line without logging in."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Setting wall-loss bands for pipe",
+   "paragraphs": [
+    "The twin colours each reading by its loss against the nominal wall you enter, in minor, moderate, severe and critical bands you can adjust. For plant piping, set them with the inspector who will calculate retirement thickness under API 570, so the critical band begins at a point that prompts a closer look before the line reaches its minimum. For transmission lines, align the top band with the operator's own response criteria, keeping in mind the 80% metal-loss immediate repair condition for liquid lines [6].",
+    "Remember that pipe is supplied with a manufacturing tolerance. A reading below nominal on a new line is not necessarily loss. Many owners use a baseline survey, rather than the catalogue nominal, as the reference for the first band, and the report should say which was used."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "Comparing surveys over time",
+   "paragraphs": [
+    "Saved twins make survey-to-survey comparison straightforward: load the new readings against the same line and look for points that moved up a band. On piping, the points worth checking first are usually the same ones each time: elbows, tees, dead legs, injection points and low spots. A point that appears to have gained thickness is almost always a different position or a gauge problem, and it should be rechecked before the report is issued.",
+    "The comparison is visual. It does not calculate a short-term or long-term corrosion rate, which the inspector works out under API 570 from the recorded readings and dates."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "What the pipeline twin does not do",
+   "paragraphs": [
+    "Digital Twin Reporting does not calculate corrosion rate, remaining life, retirement thickness, remaining strength or the next inspection date. Remaining strength of corroded pipelines is assessed by the engineer with methods such as ASME B31G, which applies to B31.4, B31.8, B31.11 and B31.12 Part PL lines [8], and gas pipeline failure pressure calculations follow the rules the regulation calls up [7]. The twin does not analyse ILI data or replace an integrity management plan. It shows readings and keeps them."
+   ]
+  },
+  {
+   "id": "users",
+   "h2": "Who uses a piping twin",
+   "paragraphs": [
+    "**NDT contractors** running piping thickness surveys use it to give the client a 3D view of each circuit along with the usual tables. Technicians moving toward the inspector role can prepare through [API 570 exam preparation](https://atlantisndt.com/api-570-training).",
+    "**Plant inspection groups** use it to review circuits before a turnaround and decide where to add readings. **Pipeline operators** use it to keep field dig readings with a model of the segment. In every case, asking contractors to deliver the same CSV layout keyed to the same point numbers is what lets each survey land on the same twin.",
+    "To start, open a free Atlantis account at dt.atlantisndt.com, choose the pipeline model or upload a GLB of the routing, enter the nominal wall, and upload the CSV. Export the PDF, CSV, JSON or GLB for the report, and post inspection scopes through Request an inspection on NDT-Connect."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does the twin work for both plant piping and transmission pipelines?",
+   "a": "Yes. It shows thickness readings on a model either way. Plant piping is inspected under API 570 [1]; US transmission pipelines follow 49 CFR 195.452 or Part 192 Subpart O [5]."
+  },
+  {
+   "q": "Can it calculate corrosion rates or remaining strength?",
+   "a": "No. Corrosion rate, remaining life and remaining strength (for example by ASME B31G) are the inspector's and engineer's calculations [8]."
+  },
+  {
+   "q": "How should I name the points?",
+   "a": "Use the plant's CML or TML numbers, so the twin matches the isometrics and the inspection database."
+  },
+  {
+   "q": "What if a line changes diameter?",
+   "a": "Split it into separate twins so each section is compared with its own nominal wall."
+  },
+  {
+   "q": "Can I upload in-line inspection results?",
+   "a": "Summarise field-verified readings into points on the model and keep the ILI report with the record. The twin does not analyse ILI data."
+  },
+  {
+   "q": "What is the liquid pipeline immediate repair threshold for metal loss?",
+   "a": "Under 49 CFR 195.452, metal loss greater than 80% of nominal wall is an immediate repair condition [6]."
+  },
+  {
+   "q": "Can I use a model of my own routing?",
+   "a": "Yes. Upload a custom GLB model and place readings on it."
+  },
+  {
+   "q": "Why does a new line read below nominal?",
+   "a": "Pipe is made to a manufacturing tolerance, so a reading below nominal on new pipe is not necessarily loss. Many owners use a baseline survey as the reference for the first band and say so in the report."
+  },
+  {
+   "q": "Is it free?",
+   "a": "Free to try for NDT providers and oil and gas asset owners with a free Atlantis account."
+  }
+ ],
+ "references": [
+  {
+   "title": "API — API 570 and RP 574, 5th editions announcement",
+   "url": "https://www.api.org/products-and-services/standards/important-standards-announcements/570-574-tradepress"
+  },
+  {
+   "title": "API RP 571 — Damage Mechanisms Affecting Fixed Equipment in the Refining Industry (March 2020), GlobalSpec record",
+   "url": "https://standards.globalspec.com/std/14212974/api-rp-571"
+  },
+  {
+   "title": "Inspectioneering — Corrosion under insulation (CUI) topic page",
+   "url": "https://inspectioneering.com/tag/corrosion+under+insulation"
+  },
+  {
+   "title": "OSHA — Process Safety Management, 29 CFR 1910.119",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "PHMSA — Integrity management overview (49 CFR 195.452 and Part 192 Subpart O)",
+   "url": "https://primis.phmsa.dot.gov/stakeholder-comms/im"
+  },
+  {
+   "title": "49 CFR 195.452 — Pipeline integrity management in high consequence areas (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.452"
+  },
+  {
+   "title": "49 CFR 192.933 — Addressing integrity issues, gas transmission (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/49/192.933"
+  },
+  {
+   "title": "ASME — B31G-2023, Manual for Determining the Remaining Strength of Corroded Pipelines",
+   "url": "https://www.asme.org/codes-standards/find-codes-standards/b31g-manual-determining-remaining-strength-corroded-pipelines/2023"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [],
+ "related": [
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Digital twin reporting in Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  },
+  {
+   "label": "Digital twin reporting in Lake Charles",
+   "href": "/digital-twin-reporting/lake-charles-la"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "slug": "fort-lauderdale-fl",
+ "kind": "city",
+ "city": "Fort Lauderdale",
+ "region": "Florida",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Fuel Terminal and Power Plant Reporting in Fort Lauderdale, Florida",
+ "metaTitle": "Digital Twin Tank Reports in Fort Lauderdale, FL",
+ "description": "Load UT thickness of Port Everglades fuel tanks, dock lines, boiler tubes and yacht hulls onto colour-coded 3D twins. Free for NDT firms and asset owners.",
+ "quickAnswer": "Fort Lauderdale's thickness work centres on Port Everglades, Florida's No. 1 petroleum port, which moved about 131.9 million barrels in FY2025 and supplies 12 counties and five airports [1]. The port also hosts FPL's 1,277 MW gas-fired plant [4], and the region's marine industry produced $18.5 billion of output in 2022 [8]. Digital Twin Reporting by Atlantis NDT puts ultrasonic readings from terminal tanks, dock and airport lines, boiler tubes and yacht hulls onto 3D models coloured by wall loss. It is free to try.",
+ "keyFacts": [
+  {
+   "label": "Petroleum",
+   "value": "131,855,261 barrels in FY2025; 12 counties, five airports [1]"
+  },
+  {
+   "label": "Fuel supply",
+   "value": "Almost all Florida gasoline arrives as waterborne cargo [3]"
+  },
+  {
+   "label": "Airport line",
+   "value": "Short pipeline to Miami and Fort Lauderdale airports [3]"
+  },
+  {
+   "label": "Power",
+   "value": "FPL Port Everglades Clean Energy Center, about 1,277 MW [4]"
+  },
+  {
+   "label": "Breakout tanks",
+   "value": "49 CFR 195.432: API 653, no risk-based interval option [5]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Petroleum terminals",
+  "Transfer and airport piping",
+  "Gas-fired power",
+  "Yacht refit",
+  "Marine terminals"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "Fuel in, fuel out: the core of Fort Lauderdale thickness work",
+   "paragraphs": [
+    "South Florida has no refinery, so its fuel arrives by sea. EIA explains that almost all gasoline supplied to Florida comes in as waterborne cargo, is unloaded into port storage terminals and is trucked to local markets, and it names Port Everglades as one of the main receiving ports [3]. In FY2025 the port moved 131,855,261 barrels of petroleum products, serving a dozen counties and five international airports [1].",
+    "That flow passes through steel that corrodes in a hot, salty climate: terminal tanks, dock lines, manifolds, transfer piping and the short pipeline to the airports. Each of those assets is gauged again and again over its life. Digital Twin Reporting by Atlantis NDT gives terminal owners and the NDT companies that serve them a way to keep those surveys on a 3D model, colour-coded by wall loss, so one year can be compared with the next.",
+    "The same port also hosts a large gas-fired power plant and sits beside one of the country's biggest yacht service industries. Both create thickness data that can be shown the same way. Port Everglades is busy on the cargo and cruise side too: it reported 4,773,873 cruise guests and a record 1,167,552 TEUs in FY2025, and it plans more than $3 billion of long-term capital improvements [1]. Wharf steel, fenders and sheet piling on those terminals are gauged as well, and a custom GLB of a berth can hold that data in the same way."
+   ]
+  },
+  {
+   "id": "tool",
+   "h2": "What Digital Twin Reporting does",
+   "paragraphs": [
+    "The tool runs at dt.atlantisndt.com and is free to try with an Atlantis account. It is meant for NDT providers and oil and gas asset owners. Users choose a built-in model, storage tank, heat exchanger, pipeline, boiler or condenser, or upload a custom GLB model.",
+    "Readings come in as CSV. Gauge data kept in Excel needs to be saved as CSV first; direct .xlsx upload is not supported. A tank shell file uses a Location column for each height (h1, h2 and so on) and reading columns for points around the shell (S1, S2 and so on). A heat exchanger tube file lists tube ID, axial position, clock position, nominal and measured thickness.",
+    "Each reading is compared with the nominal entered, and the model is coloured in minor, moderate, severe and critical bands whose limits the user can change. Twins are saved to the account and export as PDF, CSV, JSON or GLB. The tool does not calculate corrosion rate, remaining life, minimum thickness or inspection intervals. A qualified inspector does that under the governing code."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Petroleum terminal tanks at Port Everglades",
+   "paragraphs": [
+    "Volumes have grown from 106.9 million barrels in FY2020 to around 129 million barrels a year in FY2023 and FY2024 [2], and the port reported more than 131.8 million in FY2025 [1]. In FY2022 gasoline was the largest product at 62.9 million barrels and jet fuel reached 35.1 million barrels [2]. Storage for those volumes means a large tank population, each tank with its own inspection history.",
+    "Shell thickness readings fit the built-in storage tank model directly. Out-of-service floor prove-up readings after magnetic flux leakage scanning can be uploaded to the same tank record, so a single tank's shell and floor results from one outage sit together. Over several outages, a terminal manager can open saved twins for the same tank and see whether loss is concentrated in one course, one quadrant of the floor or around the sump.",
+    "Where a tank is a breakout tank on a regulated hazardous liquid pipeline, 49 CFR 195.432 requires it to be inspected under API Std 653 and bars the standard's risk-based interval option [5]. Tank inspection decisions belong to the owner's inspector; API certifies API 653 inspectors for in-service aboveground storage tanks [6]. The twin is the record those inspectors read, not a substitute for their judgment.",
+    "Naming matters more than it seems. Use the terminal's own tank numbers as twin names, keep the shell course and orientation conventions from the original drawings, and note on each PDF which side is north or which nozzle is at zero degrees. When a different contractor gauges the same tank five years later, those conventions are what let the two surveys line up."
+   ]
+  },
+  {
+   "id": "planning",
+   "h2": "Using twins to plan tank outages",
+   "paragraphs": [
+    "A busy fuel port cannot take many tanks out of service at once, because every empty tank reduces supply to a dozen counties and several airports [1]. Owners therefore sequence internal inspections years ahead. Saved twins help with that sequencing: tanks whose last shell or floor surveys showed more loss in the severe or critical bands are obvious candidates to bring forward, and tanks with clean histories can be discussed with the inspector for later slots.",
+    "The same twins speed up the outage itself. Handing the provider the previous model and CSV before mobilisation lets the crew focus readings where loss was worst and use the same grid, so the new survey can be compared point by point."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Dock lines and the airport pipeline",
+   "paragraphs": [
+    "According to EIA, non-gasoline products also leave Port Everglades by a short pipeline serving the Fort Lauderdale and Miami airports [3]. Dock lines, manifolds and transfer piping link ships to tanks and tanks to trucks and that pipeline. All of it runs in salt air, and loss tends to start at pipe supports, splash zones and coating defects.",
+    "The built-in pipeline model takes one row per location along the line and one column per point around the circumference. Use the line list or isometric numbers as location names, keep the grid fixed and load each survey under the same line ID. Where readings are taken by lifting the pipe at a support or by profile methods, record the support number as the location so that the worst spots are easy to find on the next visit. Piping inspection decisions sit with qualified piping inspectors; API certifies API 570 inspectors for in-service metallic piping on a three-year term [13]."
+   ]
+  },
+  {
+   "id": "power",
+   "h2": "FPL's Port Everglades Clean Energy Center",
+   "paragraphs": [
+    "Florida Power & Light commissioned its Port Everglades Next Generation Clean Energy Center in April 2016; it produces about 1,277 MW from natural gas and replaced an older oil-fired plant on the same site [4]. A gas-fired steam plant of this type relies on boiler tubes and other pressure parts that are gauged during outages.",
+    "Tube thickness readings fit the built-in boiler model, and condenser or heat exchanger tube readings fit those built-in models, with tube ID, axial position and clock position on each row. Loading each outage's readings into the same twins lets the plant see where loss is growing without paging through old spreadsheets. Boilers in Florida fall under the state Boiler Safety chapter where it applies [7], and the plant's inspector, not the tool, decides on repairs and replacement.",
+    "Plants usually gauge a sample of tubes each outage rather than every tube. If the same tube IDs and elevations are read each time, the twin builds a true trend for those points. If the sample moves, say so on the report, because a colour change on a new tube is not the same as loss on a tube already measured."
+   ]
+  },
+  {
+   "id": "yachts",
+   "h2": "Yachts and boatyards",
+   "paragraphs": [
+    "The Marine Industries Association of South Florida put the tri-county marine industry's economic output at $18.5 billion in 2022, with an estimated 141,860 jobs [8]. Fort Lauderdale's refit yards work on steel and aluminium yachts that are gauged before refits and purchases.",
+    "A yacht hull has no built-in model, but a custom GLB of the hull, with readings labelled by frame and side, gives an owner and a buyer a clear picture of where loss is concentrated. Saved twins from successive refits become part of the yacht's condition history. Where a yacht is classed, its class society decides how much gauging is needed and who is allowed to do it.",
+    "Aluminium and steel need their own nominal values and, often, their own band limits, because owners judge loss on thin aluminium plating differently from heavier steel. Set the bands for each hull before uploading, and state them on the PDF so a buyer reading the report understands what each colour means."
+   ]
+  },
+  {
+   "id": "models",
+   "h2": "Which model for which asset",
+   "paragraphs": [
+    "The table pairs local asset groups with a suggested model."
+   ],
+   "table": {
+    "caption": "Fort Lauderdale asset groups and suggested twin models",
+    "head": [
+     "Asset group",
+     "Local context (cited)",
+     "Model"
+    ],
+    "rows": [
+     [
+      "Petroleum storage tanks",
+      "131.9 million barrels in FY2025 [1]",
+      "Built-in storage tank"
+     ],
+     [
+      "Dock and transfer piping",
+      "Waterborne receipt into port terminals [3]",
+      "Built-in pipeline"
+     ],
+     [
+      "Airport product pipeline",
+      "Line to Miami and Fort Lauderdale airports [3]",
+      "Built-in pipeline"
+     ],
+     [
+      "Power plant boiler tubes",
+      "FPL plant, about 1,277 MW [4]",
+      "Built-in boiler"
+     ],
+     [
+      "Plant exchangers and condensers",
+      "Gas-fired steam plant [4]",
+      "Built-in heat exchanger or condenser"
+     ],
+     [
+      "Steel and aluminium yachts",
+      "$18.5 billion marine industry output [8]",
+      "Custom GLB per hull"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "storms",
+   "h2": "Storm season and baselines",
+   "paragraphs": [
+    "Port Everglades was placed under conditional restrictions limiting vessel traffic ahead of Hurricane Milton in October 2024 [11]. Terminals and the power plant plan post-storm visual checks of tanks, floating roofs and dock piping. A twin saved before the season gives a reference: readings taken after a storm on the same grid can be loaded and compared with the pre-season model to show quickly whether anything has changed.",
+    "Florida is an NRC Agreement State, and the Department of Health's Bureau of Radiation Control issues industrial radiography licences [9]. Florida rule 64E-5.434 requires radiographers to complete 40 hours of formal instruction and on-the-job training, pass exams and take annual refresher training [10]. Thickness gauging is ultrasonic and avoids those permits, which helps when terminals are busy."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A routine for terminal and plant data",
+   "paragraphs": [
+    "Consistent data is what makes a twin useful over time."
+   ],
+   "bullets": [
+    "Fix the reading grid and location names for each tank, line and tube bundle, and reuse them every survey.",
+    "Record nominal thickness and its source: drawing, data sheet or original construction records.",
+    "Measure to a written procedure based on ASTM E797, which covers contact pulse-echo thickness measurement up to 93 °C (200 °F) [12].",
+    "Save the sheet as CSV, upload under the tank or line ID and check the colours against the raw values.",
+    "Keep one set of band limits per asset class and state them on every PDF.",
+    "Give the owner the PDF plus the CSV or JSON as the raw record."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Fort Lauderdale NDT companies",
+   "paragraphs": [
+    "Local inspection companies can give terminal and plant owners a clearer deliverable without buying software. Staff preparing to lead tank inspections can look at [API 653 exam preparation](https://atlantisndt.com/api-653-training), and firms that need a corrosion mapping or thickness gauging procedure can use [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development). Technicians building classroom hours can see [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online). Fort Lauderdale providers can also list themselves free on NDT-Connect."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Port Everglades terminals and NDT firms?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can it show tank floor and shell readings?",
+   "a": "Yes. Use the built-in storage tank model; shell readings use a Location column (h1, h2 ...) and reading columns (S1, S2 ...)."
+  },
+  {
+   "q": "Does it set API 653 inspection intervals?",
+   "a": "No. It does not calculate intervals, corrosion rate, remaining life or minimum thickness. The tank inspector does that under API 653 and, for breakout tanks, 49 CFR 195.432 [5]."
+  },
+  {
+   "q": "Can it model a yacht hull?",
+   "a": "Yes, by uploading a custom GLB model of the hull and loading readings against it."
+  },
+  {
+   "q": "Can I upload boiler or condenser tube readings?",
+   "a": "Yes. Boiler, condenser and heat exchanger models are built in. Tube files list tube ID, axial position, clock position, nominal and measured thickness."
+  },
+  {
+   "q": "What formats can I export?",
+   "a": "PDF reports, CSV or JSON data, and the 3D model as GLB."
+  },
+  {
+   "q": "Can I upload an Excel file?",
+   "a": "Save it as CSV first; direct .xlsx upload is not supported."
+  }
+ ],
+ "references": [
+  {
+   "title": "Port Everglades — Port Everglades shatters its own records (FY2025)",
+   "url": "https://www.porteverglades.net/articles/post/port-everglades-shatters-its-own-records/"
+  },
+  {
+   "title": "Port Everglades — Energy facts and statistics",
+   "url": "https://www.porteverglades.net/energy/facts-and-statistics/"
+  },
+  {
+   "title": "US EIA Today in Energy — Florida relies on waterborne deliveries of gasoline (2014)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=15651"
+  },
+  {
+   "title": "NextEra Energy — FPL commissions Port Everglades Next Generation Clean Energy Center (2016)",
+   "url": "https://www.investor.nexteraenergy.com/news-and-events/news-releases/2016/04-11-2016-201956198"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432 Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "API — API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  },
+  {
+   "title": "Florida Statutes Chapter 554 — Boiler Safety (2025)",
+   "url": "https://www.flsenate.gov/Laws/Statutes/2025/Chapter554/All"
+  },
+  {
+   "title": "Boating Industry — MIASF reports new data from industry impact study",
+   "url": "https://boatingindustry.com/?p=68970"
+  },
+  {
+   "title": "US NRC — Florida: Agreement State information",
+   "url": "https://www.nrc.gov/agreement-states/florida.html"
+  },
+  {
+   "title": "Fla. Admin. Code R. 64E-5.434 — Radiographer training, testing, certification and audits (Cornell LII)",
+   "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-64E-5-434"
+  },
+  {
+   "title": "S&P Global — Kinder Morgan shuts Tampa refined products terminals and pipelines ahead of Hurricane Milton",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/100824-kinder-morgan-shuts-tampa-florida-refined-products-terminals-pipelines-ahead-of-hurricane-milton"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "API — API 570 Piping Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api570"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Miami",
+   "href": "/digital-twin-reporting/miami-fl"
+  },
+  {
+   "name": "Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Fort Lauderdale",
+   "href": "/ndt-services/fort-lauderdale-fl"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ]
+}

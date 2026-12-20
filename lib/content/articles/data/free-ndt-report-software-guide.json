@@ -1,0 +1,289 @@
+{
+ "slug": "free-ndt-report-software-guide",
+ "title": "Free NDT Report Software: What a Small Inspection Company Actually Needs",
+ "metaTitle": "Free NDT Report Software: What to Look For in 2026",
+ "description": "What an NDT report must contain, where Word templates fail, and how to choose free NDT report software for UT, RT, MT, PT and VT reports on your letterhead.",
+ "published": "2026-12-20",
+ "updated": "2026-12-20",
+ "category": "Running an NDT company",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Free NDT report software is worth using when it produces a complete, traceable record, not just a pretty page. Every report should identify the equipment examined, the date, the person who did the work, what was done and the results, because process plants must document exactly that for each inspection and test [1]. It should also tie back to a written procedure [4] and to certified personnel under the employer's written practice [2]. Free options range from Word templates to purpose-built tools such as NDT-Connect's Digital NDT Reporting; paid inspection platforms exist for larger fleets.",
+ "keyTakeaways": [
+  "A report is only as good as its traceability: who, what, when, which instrument, which procedure and what result [1].",
+  "Word and Excel templates are free but drift: logos, numbering and revision control break first.",
+  "Electronic reports and signatures are legally valid in the US, provided the records can be retained and reproduced [8].",
+  "NDT-Connect Digital NDT Reporting creates UT, RT, MT, PT and VT reports on your letterhead and exports PDF at no cost.",
+  "Pair the report tool with certificate, calibration and equipment records so an auditor can follow the chain from report to person to instrument."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why the report is the product you actually sell",
+   "paragraphs": [
+    "A client who hires an NDT company for a day of thickness gauging or weld inspection rarely sees the work being done. What they keep, file and show their regulator is the report. For facilities covered by OSHA process safety management, the employer must document each inspection and test performed on process equipment, and the record must include the date, the name of the person who performed it, the serial number or other identifier of the equipment, a description of the inspection or test and its results [1]. If your report cannot supply those five things cleanly, the client has to fix it, and that is the last job you get from them.",
+    "The report also carries your certification story. Under SNT-TC-1A the employer establishes a written practice for training, examining and certifying NDT personnel, and that written practice must be reviewed and approved by the employer's NDT Level III and kept on file [2]. The certification belongs to the employer, not to ASNT [3]. So the name and level printed on a report are a claim that your written practice backs. Good report software makes that claim easy to check rather than easy to fake."
+   ]
+  },
+  {
+   "id": "contents",
+   "h2": "What every NDT report should carry, by method",
+   "paragraphs": [
+    "Field requirements come from the code or specification in the contract, the client's procedure and your own written procedure. ASTM E1444 for magnetic particle testing, for example, states that it must be supplemented by a detailed written procedure that conforms to the practice [4]. ASME Section V, now in its 2025 edition [5], is the usual reference for pressure equipment work. The table below is a practical minimum that most clients accept; your contract may add more.",
+    "Treat it as a template design brief. Every field that appears here should exist as a structured field in whatever tool you choose, not as free text typed differently by each technician."
+   ],
+   "table": {
+    "caption": "Practical minimum report fields by method (check against your contract and procedure)",
+    "head": [
+     "Method",
+     "Fields beyond the common header",
+     "Why it matters"
+    ],
+    "rows": [
+     [
+      "All methods",
+      "Client, site, equipment ID, report number and revision, date, procedure number, technician name, level and certificate reference, acceptance code",
+      "Matches the documentation elements process plants must keep [1]"
+     ],
+     [
+      "UT thickness",
+      "Instrument and probe serials, calibration block, velocity, temperature, CML or grid locations, nominal and measured thickness",
+      "ASTM E797 covers contact pulse-echo measurement up to 93 °C (200 °F) from one side [6]"
+     ],
+     [
+      "MT",
+      "Technique (yoke, prods, coil), current type, particle type and colour, field check, indications and disposition",
+      "ASTM E1444 requires a detailed written procedure behind the work [4]"
+     ],
+     [
+      "PT",
+      "Penetrant system, dwell times, developer, surface temperature, indications and disposition",
+      "Dwell and temperature are the usual audit questions"
+     ],
+     [
+      "VT",
+      "Lighting, access, aids used, conditions found, photographs referenced by number",
+      "Photos without IDs are hard to defend later"
+     ],
+     [
+      "RT",
+      "Source or tube, technique, film or detector, IQI, density or image quality, film interpretation, radiographer and assistant",
+      "Licensees also keep source utilization logs showing the radiographer and site and dates of use [7]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "templates",
+   "h2": "Where Word and Excel templates break down",
+   "paragraphs": [
+    "Most small NDT companies start with a Word template and an Excel thickness sheet. That works for the first hundred reports. The failures appear slowly. Two technicians save their own copies and the logo, address or disclaimer drifts. Report numbers are typed by hand and duplicated, or skipped, and nobody notices until a client asks for report 214 and there are two of them. A corrected report overwrites the original, so there is no record of what changed. Someone edits a formula in the thickness sheet and the minimum-reading column stops updating.",
+    "None of these are dramatic, but each one is a finding in a client audit and a credibility problem in a dispute. The fix is not expensive software; it is a tool that keeps the header, numbering and layout controlled while letting technicians fill in only the fields they should."
+   ]
+  },
+  {
+   "id": "checklist",
+   "h2": "A buyer's checklist for free NDT report software",
+   "paragraphs": [
+    "Use this list when you compare any free option, including spreadsheets you build yourself. If a tool fails more than two of these, the time you save on day one will be spent later on corrections."
+   ],
+   "bullets": [
+    "**Method coverage:** at least UT, RT, MT, PT and VT layouts, with tables suited to each method rather than one generic form.",
+    "**Your letterhead:** company logo and details that stay fixed across every report, so field staff cannot alter them.",
+    "**Controlled header fields:** client, site, equipment ID, procedure, acceptance code and technician level as fields, not free text.",
+    "**Revision handling:** a corrected report should be a new revision, with the old one still retrievable.",
+    "**Clean export:** a PDF the client can file without reformatting.",
+    "**Traceability hooks:** a place to reference instrument serials and certificate numbers that match your registers.",
+    "**Data ownership:** you can get your reports out again in a standard format; nothing is locked in.",
+    "**Low friction on site:** quick enough that technicians actually finish the report the same day."
+   ]
+  },
+  {
+   "id": "legal",
+   "h2": "Electronic reports and signatures are valid, if you keep them properly",
+   "paragraphs": [
+    "Some older clients still ask for wet-ink signatures. Under the federal E-SIGN Act, a signature, contract or other record relating to a covered transaction may not be denied legal effect, validity or enforceability solely because it is in electronic form [8]. Contracts and client specifications can still ask for a particular signing method, so read them, but a PDF report with an electronic signature is not second-class by default.",
+    "Retention is the harder part. Radiography licensees, for instance, may keep required records on electronic media, but they must be legible and protected against loss and tampering, and they must be available at field stations and temporary jobsites where the rules require [7]. Apply the same thinking to every method: a report that lives only on one technician's laptop is not a retained record."
+   ]
+  },
+  {
+   "id": "options",
+   "h2": "Free options compared honestly",
+   "paragraphs": [
+    "There is no single right answer. A one-person company doing occasional VT can live with a well-locked Word template. A five-technician company doing daily UT and MT for refinery clients usually cannot. Paid inspection management platforms also exist and suit companies that need deep integration with client systems, multi-site scheduling or customer portals; they are a sensible purchase once volume justifies them. The table describes the free end of the market."
+   ],
+   "table": {
+    "caption": "Free ways to produce NDT reports",
+    "head": [
+     "Option",
+     "Good for",
+     "Watch out for"
+    ],
+    "rows": [
+     [
+      "Locked Word template",
+      "Very low volume, one or two report types",
+      "Manual numbering, copies drifting, no revision history"
+     ],
+     [
+      "Excel workbook",
+      "UT thickness grids and calculations",
+      "Broken formulas, inconsistent layouts between technicians"
+     ],
+     [
+      "Generic online form builders",
+      "Simple checklists, site photos",
+      "Not designed for NDT tables, procedures or acceptance codes"
+     ],
+     [
+      "NDT-Connect Digital NDT Reporting",
+      "UT, RT, MT, PT and VT reports on your letterhead with PDF export",
+      "Still needs your own procedure, acceptance criteria and qualified signatory"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ndtconnect",
+   "h2": "How NDT-Connect Digital NDT Reporting fits in",
+   "paragraphs": [
+    "[Digital NDT Reporting](/free-tools/digital-ndt-reporting) is a free tool for producing UT, RT, MT, PT and VT reports on your own letterhead and exporting them as PDF. It is built for exactly the gap described above: technicians fill in method-appropriate fields, and the company header stays consistent. It does not decide acceptance for you. The acceptance criteria, the procedure and the interpretation stay with your certified Level II or Level III, as your written practice requires.",
+    "If your reports need procedure numbers that do not yet exist, fix that first. A report that cites \"company standard\" instead of a written procedure is weak whatever software produced it. Companies without an in-house Level III often use [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) support to get method procedures in place, then build report templates around them."
+   ]
+  },
+  {
+   "id": "chain",
+   "h2": "Connect the report to people and instruments",
+   "paragraphs": [
+    "An auditor or client quality engineer reads a report backwards. They pick a technician name and ask for the certificate. They pick a gauge serial and ask for the calibration record. They pick a procedure number and ask for the approved revision. The report software only does half the job if those records live in a drawer.",
+    "NDT-Connect's free [Certificate Manager](/free-tools/certificate-manager) tracks ASNT, PCN, ISO 9712, API and CWI certificates with expiry email alerts, so the name on a report is backed by a current certificate. [Calibration Reminders](/free-tools/calibration-reminder) send email before instruments fall out of calibration, and the [Equipment Tracker](/free-tools/equipment-tracker) keeps a register of instruments, serials, issuance and calibration dates. Together they answer the three questions an auditor asks most often about any report.",
+    "For thickness data you want to see on an asset rather than in a table, [Digital Twin Reporting](/digital-twin-reporting) maps UT readings onto a 3D model of a tank, exchanger, pipeline or boiler. It shows wall loss against the nominal thickness you enter; the inspector still does the code calculations."
+   ]
+  },
+  {
+   "id": "signoff",
+   "h2": "Review and sign-off: who should sign what",
+   "paragraphs": [
+    "Under SNT-TC-1A the employer decides, in its written practice, who may interpret and evaluate results at each level, and the Level III approves the written practice itself [2]. In practice most clients expect a Level II to sign the examination report and a Level III to have approved the procedure behind it. Build that into the template: a technician signature block, a reviewer block, and a field for the procedure revision.",
+    "Small companies often lack a Level III on staff. Using an [outsourced ASNT NDT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) to approve procedures and periodically review a sample of reports is common and is a legitimate arrangement when your written practice describes it. What it cannot do is certify your people for you; certification stays with the employer [3]."
+   ]
+  },
+  {
+   "id": "rollout",
+   "h2": "A one-week rollout plan",
+   "paragraphs": [
+    "Day one: pick the three report types you issue most and list the fields from the table above that each needs. Day two: set up those layouts in your chosen tool with your letterhead and test them on last month's jobs. Day three: load every technician certificate and instrument calibration date into your registers. Day four: run one live job end to end and have someone who did not do the work check the report against the registers. Day five: retire the old templates so nobody slips back.",
+    "Keep a short change log for the templates themselves. When a client asks why reports from March look different from reports in June, the answer should be a dated decision, not a shrug."
+   ]
+  },
+  {
+   "id": "listing",
+   "h2": "Make your reports part of how clients find you",
+   "paragraphs": [
+    "Clean, consistent reports are a sales asset. Buyers comparing NDT providers look for evidence that a small company runs like a professional one. Once your reporting is under control, [list your company free on NDT-Connect](/claim) with the methods and codes you work to, so plant owners searching the [provider directory](/find-providers) can find you. If you also want quotes, jobs, timesheets and invoices in one place, the [free NDT ERP](/free-erp) covers those alongside reporting."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is there free software for NDT reports?",
+   "a": "Yes. Locked Word or Excel templates cost nothing, and NDT-Connect Digital NDT Reporting is a free tool for UT, RT, MT, PT and VT reports on your letterhead with PDF export."
+  },
+  {
+   "q": "What must an NDT inspection report include?",
+   "a": "At minimum the date, the person who did the work, the equipment identifier, a description of the inspection and the results, which is what OSHA PSM requires plants to document [1], plus the procedure, acceptance code and certification level."
+  },
+  {
+   "q": "Are electronic signatures acceptable on NDT reports?",
+   "a": "Under the E-SIGN Act an electronic record or signature cannot be denied legal effect solely because it is electronic [8]. Check the contract in case the client specifies a signing method."
+  },
+  {
+   "q": "Can I keep NDT records only in digital form?",
+   "a": "Generally yes, if they are legible, protected from loss and tampering, and available where needed. Radiography licensees have explicit rules on electronic records [7]."
+  },
+  {
+   "q": "Who should sign an NDT report?",
+   "a": "Whoever your written practice authorizes to interpret and evaluate results, usually a Level II, with a Level III-approved procedure behind the work [2]."
+  },
+  {
+   "q": "Does report software make my technicians certified?",
+   "a": "No. Certification under SNT-TC-1A is issued by the employer under its written practice; software only records it [3]."
+  },
+  {
+   "q": "When should a small company pay for inspection software?",
+   "a": "When volume, multi-site scheduling or client integration needs outgrow free tools. Until then, a controlled free tool plus good registers covers most audits."
+  }
+ ],
+ "references": [
+  {
+   "title": "eCFR — 29 CFR 1910.119 Process safety management",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "ASNT — 10 Key \"Shalls\" of SNT-TC-1A",
+   "url": "https://www.asnt.org/standards-publications/blog/10-key-shalls-of-snt-tc-1a"
+  },
+  {
+   "title": "ASNT — Explaining employer-based certification programs",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  },
+  {
+   "title": "ASTM E1444/E1444M-22a — Magnetic particle testing",
+   "url": "https://www.astm.org/e1444_e1444m-22a.html"
+  },
+  {
+   "title": "ASME — BPVC Section V, Nondestructive Examination (2025)",
+   "url": "https://www.asme.org/codes-standards/find-codes-standards/bpvc-v-bpvc-section-v-nondestructive-examination"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Ultrasonic thickness measurement by manual contact pulse-echo",
+   "url": "https://www.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "eCFR — 10 CFR Part 34, Licenses for industrial radiography",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34"
+  },
+  {
+   "title": "15 U.S.C. 7001 — Electronic signatures and records (Cornell LII)",
+   "url": "https://www.law.cornell.edu/uscode/text/15/7001"
+  }
+ ],
+ "related": [
+  {
+   "label": "Free Digital NDT Reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free Certificate Manager",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "Calibration Reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Free NDT ERP",
+   "href": "/free-erp"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  }
+ ]
+}

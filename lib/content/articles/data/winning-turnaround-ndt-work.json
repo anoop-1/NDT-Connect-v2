@@ -1,0 +1,310 @@
+{
+ "slug": "winning-turnaround-ndt-work",
+ "title": "Winning Refinery Turnaround NDT Work: Manpower, Shifts, Records and the Plan Owners Want to See",
+ "metaTitle": "Winning Turnaround NDT Work: Manpower and Records Plan",
+ "description": "How small NDT companies win and deliver refinery turnaround work: manpower plans, fatigue limits, radiography crews, confined space and daily records.",
+ "published": "2026-12-20",
+ "updated": "2026-12-20",
+ "category": "Running an NDT company",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Refinery turnaround NDT is won months before the unit shuts down, by showing the owner a credible plan for people, shifts and records. Owners at OSHA process safety management sites must evaluate contractor safety programs and document every inspection and test with date, performer, equipment identifier, description and results [1], so they favour vendors whose daily records already look like that. Plan crews around fatigue limits: API RP 755 caps outage work at 14 hours per shift and 182 hours per work-set [2]. Field radiography needs at least two qualified people per crew [3]. Get prequalified early, confirm certifications and site credentials, and agree the daily turnover format before mobilisation.",
+ "keyTakeaways": [
+  "Turnaround work is awarded on preparation: prequalification, a manpower plan and sample records, often months before shutdown.",
+  "Fatigue limits shape crew numbers; RP 755 outage limits are 14 hours per shift and 182 hours per work-set [2].",
+  "Every RT crew needs at least two qualified people in the field [3], and radiography is often scheduled at night, so plan separate crews.",
+  "Vessel internals mean confined space entry; your technicians need training the site accepts [11].",
+  "Daily turnover of results, in the owner's format, is what gets a small company invited back."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What a turnaround inspection scope looks like from the owner's side",
+   "paragraphs": [
+    "A turnaround compresses months of inspection into a few weeks while a unit is shut down, opened, cleaned and rebuilt. The owner's inspection group has a list of equipment to examine, usually drawn from its mechanical integrity and risk-based inspection programmes: vessel internals, exchanger bundles and shells, piping circuits, furnace tubes, tanks and new welds from repairs and replacements. NDT contractors supply the hands: UT thickness and shear wave, MT, PT, VT, radiography and advanced techniques, plus reports that feed straight into the owner's records.",
+    "Those records are not optional. At facilities covered by OSHA process safety management, the employer must document each inspection and test on process equipment, with the date, the name of the person who did it, the equipment serial number or other identifier, a description of the work and the results [1]. A contractor whose reports already carry those fields saves the owner's inspectors hours every day of the outage. That is a selling point, not a detail."
+   ]
+  },
+  {
+   "id": "timeline",
+   "h2": "The timeline: when turnaround work is really won",
+   "paragraphs": [
+    "By the time a unit shuts down, the inspection contractors were chosen long ago. Owners typically settle scope, award contracts and approve procedures in the months before, and they need vendors already prequalified. ISNetworld, one of the platforms many owners use, collects contractor health, safety, insurance, financial and training information and lets clients track worker-level qualifications [4]. If your company is not approved on the owner's platform, you are unlikely to be on the bid list.",
+    "Work backwards from the shutdown date. Prequalification first, then a capability presentation to the inspection lead, then procedure submission and approval, then crew names and certifications, then site training and badging, then mobilisation. A small company that asks to be considered three weeks before shutdown is asking the owner to take a risk it has no reason to take."
+   ],
+   "table": {
+    "caption": "Working back from the shutdown date (indicative order, owner schedules vary)",
+    "head": [
+     "Stage",
+     "What the owner needs from you"
+    ],
+    "rows": [
+     [
+      "Prequalification",
+      "Platform profile complete and graded, insurance and safety records current [4]"
+     ],
+     [
+      "Capability review",
+      "Methods, techniques, equipment, certified head count and similar outage experience"
+     ],
+     [
+      "Procedure approval",
+      "Method procedures approved by your Level III, matching the owner's codes and editions"
+     ],
+     [
+      "Crew nomination",
+      "Named technicians with certifications, expiry dates and site training status"
+     ],
+     [
+      "Site onboarding",
+      "Orientation, badging, credentials such as TWIC where the site is MTSA-regulated [5]"
+     ],
+     [
+      "Mobilisation",
+      "Equipment with calibration evidence, reporting templates agreed, shift roster issued"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "manpower",
+   "h2": "Building a manpower plan the owner will believe",
+   "paragraphs": [
+    "The owner's question is simple: can you put the right certified people on the right shifts for the whole outage without burning them out? Answer it with a table, not a paragraph. List every role you will supply, the certifications each needs, the number on days and on nights, the start and end dates and your relief plan. Include a non-working lead who reviews reports and handles the owner's inspectors; on a busy outage that role pays for itself.",
+    "Be honest about depth. If you have four certified UT Level IIs, do not promise six. Owners would rather approve a smaller scope delivered well than discover mid-outage that half your crew are trainees. Where you need extra hands, agree in advance how contract technicians will be certified under your written practice, because SNT-TC-1A makes the employer responsible for the certification it issues and requires recertification at set intervals [6]."
+   ],
+   "table": {
+    "caption": "Example turnaround manpower plan layout (illustrative roles only)",
+    "head": [
+     "Role",
+     "Certification needed",
+     "Days",
+     "Nights",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "NDT supervisor / report reviewer",
+      "Level II or III in the main methods",
+      "1",
+      "1",
+      "Interfaces with owner inspectors"
+     ],
+     [
+      "UT technicians (thickness, shear wave)",
+      "UT Level II under written practice",
+      "As scoped",
+      "As scoped",
+      "Calibrated gauges and flaw detectors per person"
+     ],
+     [
+      "MT/PT technicians",
+      "MT and PT Level II",
+      "As scoped",
+      "As scoped",
+      "Often shared with UT crews"
+     ],
+     [
+      "Radiography crews",
+      "Certified radiographer plus assistant [7]",
+      "Usually none",
+      "As scoped",
+      "Two qualified people per crew [3]"
+     ],
+     [
+      "API inspector (if offered)",
+      "Current API 510 or 570 card [8]",
+      "As scoped",
+      "Rarely",
+      "Only where your contract includes inspector services"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "fatigue",
+   "h2": "Shifts and fatigue limits",
+   "paragraphs": [
+    "Turnarounds run around the clock, and owners increasingly apply fatigue limits to contractors. API RP 755 applies to refineries, petrochemical and chemical operations and similar facilities covered by OSHA process safety management; during outages its hours-of-service limits are 14 hours per shift and 182 hours per work-set, and a work-set ends after 34 hours off [2]. Exceeding the limits needs management approval and a documented risk assessment, and the fact sheet says on-site contractors involved in process safety sensitive actions must have equivalent fatigue risk management systems [2].",
+    "In practice this means you cannot staff a 24-hour job with one crew working doubles, and a long outage needs relief built into the roster. It also drives labour cost: for non-exempt employees every hour over 40 in a workweek is paid at no less than 1.5 times the regular rate, and weeks cannot be averaged [9]. Show the owner a roster that respects their limits; it proves you have thought about the people as well as the price."
+   ]
+  },
+  {
+   "id": "rt",
+   "h2": "Radiography during a turnaround",
+   "paragraphs": [
+    "Radiography on an outage is usually scheduled at night or in restricted windows so the radiation boundary does not stop other crafts working. Each field crew must have at least one other qualified radiographer or a trained assistant present with the radiographer [3], and every radiographer must be certified through a recognised program and kept current with annual refresher safety training [7]. Check where the site is: in Agreement States the state licenses radioactive materials and applications go to state officials, while elsewhere the NRC is the regulator [10]. Confirm early that your licence allows work at temporary jobsites in that state.",
+    "Coordinate shot schedules with the owner's permit system and the other contractors. A radiography crew that waits three hours for a boundary to clear is billing standby, and the owner notices who causes it."
+   ]
+  },
+  {
+   "id": "confined",
+   "h2": "Confined spaces, permits and site rules",
+   "paragraphs": [
+    "Much turnaround NDT happens inside equipment. OSHA lists tanks and vessels among confined spaces, and a space becomes permit-required when it has hazards such as a hazardous atmosphere, engulfment risk or other serious hazards [11]. Your technicians will enter under the owner's permit system, but you remain responsible for training your own people. Under process safety management, the contract employer must train each employee in the safe work practices needed for the job and document that training [1].",
+    "Send the owner a training matrix showing each technician's confined space, gas testing, fall protection and site-specific training, with dates. If a technician's training expires mid-outage, plan the refresher before mobilisation rather than losing them from the roster."
+   ]
+  },
+  {
+   "id": "records",
+   "h2": "Daily records and turnover: what makes owners invite you back",
+   "paragraphs": [
+    "The quality of daily turnover is the single biggest reason small NDT contractors are invited back to the next outage. Agree the format before mobilisation: which fields, which file type, which reference numbers and when results are due each shift. Most owners want preliminary results the same shift for anything rejectable, and formal reports within an agreed time."
+   ],
+   "bullets": [
+    "**Use the owner's equipment and CML numbering** exactly, so results drop into their system without translation.",
+    "**Report rejectable indications immediately** by phone or message to the owner's inspector, then in writing.",
+    "**Carry the core fields on every record:** date, technician, instrument serial, equipment ID, description and results [1].",
+    "**Keep a running log** of items examined, items outstanding and items blocked by access, shared at each shift handover.",
+    "**Track report revisions** so a corrected result never overwrites the original.",
+    "**Hand over a closeout package** with all reports, a master index and any open items at the end."
+   ]
+  },
+  {
+   "id": "closeout",
+   "h2": "Demobilisation and the post-outage review",
+   "paragraphs": [
+    "The outage is not finished when the last technician leaves site. Close every open item on your running log, deliver the final report index, return site badges and owner-issued equipment, and submit invoices against each purchase order with signed timesheets attached. Owners remember contractors whose closeout package arrives complete within days, and those whose reports are still trickling in a month later.",
+    "Ask for a short review meeting with the owner's inspection lead. What went well, what slowed the crews down, what would they change next time? Write the answers down and use them in your proposal for the next outage. Few small contractors do this, and it is one of the cheapest ways to move from occasional overflow supplier to a named contractor on the next turnaround."
+   ]
+  },
+  {
+   "id": "inspectors",
+   "h2": "Certified inspectors and Level III support",
+   "paragraphs": [
+    "Some owners want more than technicians. If your contract includes API inspector services, every inspector must hold a current card: API 510 certification runs for three years, and recertification needs evidence of at least 20% of time on pressure vessel inspection over the period, 24 continuing professional development hours and, every six years, an online quiz [8]. Technicians aiming for that credential can prepare through [API 510 exam preparation](https://atlantisndt.com/api-510-training) between outages.",
+    "Owners also value a Level III who can answer procedure questions, review disputed indications and sign off technique changes during the outage. Small companies without one on staff often name an [outsourced ASNT NDT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) in their written practice and agree response arrangements before shutdown."
+   ]
+  },
+  {
+   "id": "equipment",
+   "h2": "Equipment, calibration and spares",
+   "paragraphs": [
+    "Turnarounds punish equipment shortages. Plan one calibrated instrument per technician per method, plus spares for the items that fail most often: probes, cables, batteries and yokes. Every instrument needs current calibration that will not expire during the outage; check due dates against the demobilisation date, not the mobilisation date. Owners commonly ask for calibration certificates at the gate and will refuse instruments without them.",
+    "Register every instrument with serial, issuance to the technician and calibration dates, so you can answer at once which instrument produced which reading. The free [Equipment Tracker](/free-tools/equipment-tracker) and [Calibration Reminders](/free-tools/calibration-reminder) on NDT-Connect cover that, and the [Certificate Manager](/free-tools/certificate-manager) alerts you before any technician's ASNT, API or CWI certificate expires mid-outage."
+   ]
+  },
+  {
+   "id": "tools",
+   "h2": "Systems that scale for a three-week surge",
+   "paragraphs": [
+    "An outage can triple a small company's workload overnight, and the back office feels it first. Timesheets for twice the usual head count, reports on every shift and invoices against several purchase orders all arrive together. The [free NDT ERP](/free-erp) on NDT-Connect handles quotes, jobs, timesheets and invoices in one place, and [Digital NDT Reporting](/free-tools/digital-ndt-reporting) produces UT, RT, MT, PT and VT reports on your letterhead with PDF export. For thickness data owners want to see on the asset, [Digital Twin Reporting](/digital-twin-reporting) shows readings on a 3D model of a tank, exchanger, pipeline or boiler.",
+    "Turnaround planners shortlist from vendors they can find and check. [List your company free on NDT-Connect](/claim) with your methods, certifications, crew capacity and service area so planners searching the [provider directory](/find-providers) can see you before the bid list is fixed."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How far ahead do refineries choose turnaround NDT contractors?",
+   "a": "Typically months ahead, after prequalification, capability review and procedure approval. Asking a few weeks before shutdown is usually too late."
+  },
+  {
+   "q": "What fatigue limits apply on turnarounds?",
+   "a": "Under API RP 755, outage hours-of-service limits are 14 hours per shift and 182 hours per work-set, with a work-set ending after 34 hours off [2]."
+  },
+  {
+   "q": "How many people does a turnaround RT crew need?",
+   "a": "At least two qualified people in the field: a radiographer plus another radiographer or trained assistant [3]."
+  },
+  {
+   "q": "What records do owners expect from turnaround NDT?",
+   "a": "For each inspection, the date, the performer, the equipment identifier, a description and the results, matching OSHA PSM documentation requirements [1], delivered in the owner's format."
+  },
+  {
+   "q": "Do NDT technicians need confined space training for turnarounds?",
+   "a": "Usually yes, because tanks and vessels are confined spaces and many are permit-required [11]. The contractor must train and document its own employees [1]."
+  },
+  {
+   "q": "Do turnaround NDT contractors need TWIC?",
+   "a": "At sites with MTSA-regulated secure areas, workers needing access require TWIC [5]. Ask the owner early."
+  },
+  {
+   "q": "How can a small NDT company compete for turnaround work?",
+   "a": "Get prequalified early, offer a realistic manpower plan, show sample records in the owner's format and deliver clean daily turnover."
+  }
+ ],
+ "references": [
+  {
+   "title": "eCFR — 29 CFR 1910.119 Process safety management",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "API — RP 755 fact sheet (fatigue risk management)",
+   "url": "https://API.org/-/media/Files/Oil-and-Natural-Gas/Refining/Process Safety/RP-755-Fact-Sheet.pdf"
+  },
+  {
+   "title": "eCFR — 10 CFR 34.41 Conducting industrial radiographic operations",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34/subpart-D/section-34.41"
+  },
+  {
+   "title": "ISNetworld — Contractor and supplier management",
+   "url": "https://www.isnetworld.com/"
+  },
+  {
+   "title": "TSA — Transportation Worker Identification Credential (TWIC)",
+   "url": "https://www.tsa.gov/for-industry/twic"
+  },
+  {
+   "title": "ASNT — 10 Key \"Shalls\" of SNT-TC-1A",
+   "url": "https://www.asnt.org/standards-publications/blog/10-key-shalls-of-snt-tc-1a"
+  },
+  {
+   "title": "eCFR — 10 CFR 34.43 Training (industrial radiography)",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34/subpart-D/section-34.43"
+  },
+  {
+   "title": "API — API 510 Pressure Vessel Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api510"
+  },
+  {
+   "title": "U.S. DOL — Fact Sheet #23: Overtime pay requirements of the FLSA",
+   "url": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay"
+  },
+  {
+   "title": "U.S. NRC — Agreement States",
+   "url": "https://www.nrc.gov/agreement-states"
+  },
+  {
+   "title": "OSHA — Confined spaces",
+   "url": "https://www.osha.gov/confined-spaces"
+  }
+ ],
+ "related": [
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Free NDT ERP",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Digital NDT Reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Equipment Tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Digital Twin Reporting",
+   "href": "/digital-twin-reporting"
+  }
+ ]
+}

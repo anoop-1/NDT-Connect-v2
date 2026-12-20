@@ -1,0 +1,332 @@
+{
+ "slug": "tulsa-ok",
+ "kind": "city",
+ "city": "Tulsa",
+ "region": "Oklahoma",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery and Exchanger Reporting in Tulsa, Oklahoma",
+ "metaTitle": "Digital Twin Refinery & Exchanger Reports in Tulsa, OK",
+ "description": "Digital twin reporting for Tulsa refinery exchangers, piping and tanks and Port of Catoosa terminals. Upload UT thickness CSVs, see wall loss in 3D.",
+ "quickAnswer": "Tulsa has an operating refinery inside the city: HF Sinclair's Tulsa refinery runs 125,000 barrels a day and is integrated with base oil and lubricant production [1]. Its exchangers, process piping and tanks get regular ultrasonic thickness surveys under API 570 and API 653 [6][7]. Digital Twin Reporting by Atlantis NDT loads those readings as CSV onto 3D exchanger, pipeline, boiler, condenser or tank models and colours wall loss against the nominal you enter. It is free to try for Tulsa NDT providers and asset owners.",
+ "keyFacts": [
+  {
+   "label": "Refinery",
+   "value": "HF Sinclair Tulsa, 125,000 b/d crude capacity [1]"
+  },
+  {
+   "label": "Specialty products",
+   "value": "Base oils, process oils, horticultural oils, asphalt modifiers and wax [1]"
+  },
+  {
+   "label": "Inland port",
+   "value": "Tulsa Port of Catoosa, head of navigation on the McClellan-Kerr Arkansas River system [3]"
+  },
+  {
+   "label": "Aviation",
+   "value": "American Airlines' Tulsa base, described as the world's largest commercial aircraft maintenance base [2]"
+  },
+  {
+   "label": "Pipeline regulator",
+   "value": "Oklahoma Corporation Commission for intrastate lines [4]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery exchangers",
+  "Process piping",
+  "Lube oil units",
+  "Storage tanks",
+  "Port terminals"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "Tulsa's industrial assets that need thickness data",
+   "paragraphs": [
+    "Tulsa is one of the few US cities with a refinery inside its limits. HF Sinclair's Tulsa refinery, at 1700 South Union Avenue, has a crude capacity of 125,000 barrels a day [1]. It runs mostly sweet crude, with up to 10,000 barrels a day of sour Canadian crude, and sells gasoline, diesel and other fuels into Mid-Continent states [1]. It is also tied into base oil and lubricant production, making base oils, specialty process oils, horticultural oils, asphalt modifiers and wax for markets worldwide [1].",
+    "Northeast of the city, the Tulsa Port of Catoosa sits at the head of navigation of the McClellan-Kerr Arkansas River Navigation System, with about 500 acres of waterfront terminal area and more than 1,500 acres of general industrial land in its industrial park [3]. Port sites host bulk liquid terminals, tanks and process plants of many kinds.",
+    "Tulsa is also an aviation city. American Airlines' base at Tulsa International Airport has 3.3 million square feet of hangar and shop space on 330 acres, nearly 5,000 team members and more than 400 aircraft visits a year, and the airline calls it the world's largest commercial aircraft maintenance base [2]. Aircraft NDT is a separate discipline with its own rules; the thickness twin described here is aimed at industrial equipment, not airframes or engines."
+   ],
+   "table": {
+    "caption": "Tulsa assets referenced on this page",
+    "head": [
+     "Asset",
+     "What is there",
+     "Twin fit"
+    ],
+    "rows": [
+     [
+      "HF Sinclair Tulsa refinery",
+      "125,000 b/d crude plus lube and specialty units [1]",
+      "Exchangers, piping, tanks, boilers"
+     ],
+     [
+      "Tulsa Port of Catoosa",
+      "About 500 acres of waterfront terminals and 1,500+ acres of industrial land [3]",
+      "Terminal tanks and transfer lines"
+     ],
+     [
+      "American Airlines Tulsa base",
+      "3.3 million sq ft, 330 acres [2]",
+      "Not an airframe tool; facility plant only"
+     ],
+     [
+      "Intrastate pipelines",
+      "Regulated by the Oklahoma Corporation Commission [4]",
+      "Pipeline model"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exchangers",
+   "h2": "Heat exchangers: the main twin use in a refinery",
+   "paragraphs": [
+    "A refinery the size of Tulsa's runs hundreds of shell-and-tube heat exchangers: crude preheat trains, overhead condensers, product coolers and, in lube service, exchangers on solvent and hydrotreating units. Tube bundles thin from the inside through corrosion and erosion and from the outside through fouling and process attack. When a bundle is pulled during a turnaround, tube thickness readings or tube inspection results decide whether it is retubed, plugged or returned to service.",
+    "The heat exchanger model reads one row per reading with five columns: tube ID, axial position, clock position, nominal thickness and measured thickness. That structure lets the twin place each reading on the right tube at the right distance from the tubesheet and the right position around the tube. The colours then show whether loss is general across the bundle or grouped near the inlet, at the baffles or in one pass.",
+    "Shell and channel readings are usually taken with a contact gauge from outside; ASTM E797 covers that method up to 93 °C (200 °F) [8]. Exchangers that are hotter than that during an on-stream survey need high-temperature probes and an adjusted procedure."
+   ],
+   "table": {
+    "caption": "Example exchanger tube CSV",
+    "head": [
+     "Tube ID",
+     "Axial position",
+     "Clock position",
+     "Nominal",
+     "Measured"
+    ],
+    "rows": [
+     [
+      "R4-T12",
+      "150 mm from inlet tubesheet",
+      "6",
+      "2.11",
+      "measured value"
+     ],
+     [
+      "R4-T12",
+      "600 mm",
+      "6",
+      "2.11",
+      "measured value"
+     ],
+     [
+      "R7-T03",
+      "150 mm",
+      "12",
+      "2.11",
+      "measured value"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "piping",
+   "h2": "Process piping and circuits",
+   "paragraphs": [
+    "API 570 covers the inspection, rating, repair and alteration of in-service metallic process piping, mainly hydrocarbon and chemical piping, and excludes exchanger tubes, instruments and control valves [6]. Refinery piping is divided into circuits with thickness measurement locations; the inspector compares readings over time to work out corrosion rates.",
+    "The pipeline model suits a circuit or a run of piping. Record readings at each measurement location around the pipe, usually at four or eight clock positions, with extra points at elbows, tees and injection points. The twin shows the loss pattern on the model; the corrosion rate, remaining life and next inspection date stay with the API 570 inspector."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Refinery and terminal tanks",
+   "paragraphs": [
+    "Crude, intermediate and product tanks at the refinery and the bulk liquid terminals around the port are steel tanks of the kind covered by API Std 653, which applies to tanks built to API 650 or API 12C, from foundation and bottom to shell, roof and nozzles [7]. Shell thickness surveys load on the storage tank model, using a Location column (h1, h2...) for heights or courses and reading columns (S1, S2...) for stations around the shell.",
+    "Crude for Tulsa and much of the Mid-Continent passes through Cushing, where EIA reported 76.6 million barrels of working capacity and pipelines such as the Keystone system and Diamond Pipeline [9]. Contractors working both locations can use the same tank grid conventions in each, which keeps their data consistent."
+   ]
+  },
+  {
+   "id": "utilities",
+   "h2": "Boilers, condensers and plant utilities",
+   "paragraphs": [
+    "Behind every refinery process unit sits a utility system: steam boilers, waste heat boilers, steam condensers, cooling water exchangers and the piping that ties them together. These assets thin in their own ways. Boiler tubes suffer from water-side corrosion and fire-side wastage; condenser tubes from cooling water attack and erosion at inlets; condensate lines from carbonic acid attack where condensate is not treated.",
+    "The twin has a boiler model and a condenser model as well as the exchanger and pipeline models, so the utility side of a Tulsa plant can be surveyed and reported in the same format as the process side. Boiler tube readings are usually taken by elevation and tube number on each wall; set the CSV up so each reading can be traced back to that position.",
+    "Lube oil and specialty units add their own equipment, including solvent recovery exchangers and hot oil systems. Where a unit has an unusual exchanger or vessel shape, a custom GLB model built from the drawing can carry the readings instead of a generic model."
+   ]
+  },
+  {
+   "id": "quality",
+   "h2": "Keeping survey data comparable",
+   "paragraphs": [
+    "A twin is only as good as the readings behind it. The most common problems in plant survey data are a grid that changes from one survey to the next, nominal thickness copied from the wrong line class, and readings taken through paint without a through-coating technique. Each makes the colours misleading.",
+    "Agree the grid, the nominal values and the gauge set-up before the survey and keep them in the work pack. Name each file by unit, equipment tag and survey date. When a reading looks out of place, recheck it in the field rather than deleting it in the office."
+   ],
+   "bullets": [
+    "One file per equipment tag, named unit-tag-date.",
+    "Nominal thickness taken from the data sheet or line class.",
+    "Gauge, probe and calibration block recorded with the readings.",
+    "Through-coating mode noted where paint was not removed."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Rules that shape Tulsa inspection records",
+   "paragraphs": [
+    "Process units that hold more than threshold quantities of flammable liquids fall under OSHA's Process Safety Management standard. Its mechanical integrity element requires inspection and testing that follows recognized and generally accepted good engineering practices, at frequencies consistent with manufacturers' recommendations and good practice, and a record of each inspection showing the date, the person, the equipment identifier, the work done and the results [5].",
+    "Intrastate pipelines feeding refineries and terminals are regulated by the Oklahoma Corporation Commission's Pipeline Safety Department, which covers gathering, transmission, storage and distribution operators across more than 50,381 miles of pipe [4]. A twin report can carry the equipment identifier and survey date so it fits beside the record each of these regimes asks for."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From the gauge to a Tulsa twin",
+   "bullets": [
+    "**Choose the model:** storage tank, heat exchanger, pipeline, boiler or condenser, or upload a custom GLB.",
+    "**Prepare the CSV:** save the Excel sheet as CSV; .xlsx is not read directly.",
+    "**Enter nominal thickness:** from the data sheet or the last report.",
+    "**Load and check:** confirm every reading has landed in the right place on the model.",
+    "**Set bands:** adjust minor, moderate, severe and critical limits for the service.",
+    "**Save and export:** PDF report, CSV or JSON data, GLB model."
+   ],
+   "paragraphs": [
+    "The steps are the same for every asset type. Most of the work is in the field: a consistent grid, clear naming and nominal values taken from records rather than guessed."
+   ]
+  },
+  {
+   "id": "turnaround",
+   "h2": "Using twins during a turnaround",
+   "paragraphs": [
+    "Turnarounds compress a year of inspection into a few weeks. Bundles are pulled, vessels opened and piping exposed at the same time, and decisions on repair have to be made quickly. A twin built the same day as the readings gives the inspector and the unit engineer a picture to discuss over the bundle, rather than a column of numbers.",
+    "Twins are saved to the account, so the bundle twin from this turnaround can be opened beside the one from the last turnaround. Keeping the same tube IDs and axial positions makes that comparison meaningful. The twin does not decide whether to retube; it makes the evidence easier to read."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Bands and what they are not",
+   "paragraphs": [
+    "Wall loss is shown against the nominal thickness you enter, in four adjustable bands: minor, moderate, severe and critical. Lube units in clean service may warrant wider bands than crude unit overheads, where corrosion can be fast. Agree the bands with the inspector before the survey so the colours mean the same thing to everyone.",
+    "The twin does not calculate remaining life, corrosion rate, minimum thickness or inspection interval. Those are the qualified inspector's work under API 570, API 653 or the applicable vessel code [6][7]."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Tulsa NDT companies and plant owners",
+   "paragraphs": [
+    "Contractors can try the tool free with an Atlantis account and send a twin PDF, CSV or JSON data and a GLB model with each survey. Owners can ask all contractors for readings in the twin's CSV layout so data from different vendors lines up.",
+    "Teams building up piping and tank work can prepare inspectors through [API 570 exam prep](https://atlantisndt.com/api-570-training), and contractors that need a written practice for certifying their UT technicians under SNT-TC-1A can get [written practice development](https://atlantisndt.com/ndt-written-practice-development). The free NDT-Connect tools, certificate manager, calibration reminders, equipment tracker, digital NDT reporting and a free NDT ERP, are open to any company, and Tulsa inspection firms can list themselves free."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is there a refinery in Tulsa?",
+   "a": "Yes. HF Sinclair's Tulsa refinery has 125,000 barrels a day of crude capacity and is integrated with base oil and lubricant production [1]."
+  },
+  {
+   "q": "How do I load exchanger tube readings?",
+   "a": "Use a CSV with tube ID, axial position, clock position, nominal and measured thickness. Save Excel files as CSV first; .xlsx is not read directly."
+  },
+  {
+   "q": "Can the twin be used for aircraft inspection at the Tulsa maintenance base?",
+   "a": "No. It is built for industrial equipment such as tanks, exchangers, pipelines, boilers and condensers. Aircraft NDT follows its own rules and records."
+  },
+  {
+   "q": "Does the twin give an API 570 corrosion rate?",
+   "a": "No. It shows wall loss against nominal. Corrosion rates, remaining life and inspection intervals are set by the qualified inspector [6]."
+  },
+  {
+   "q": "What records does OSHA PSM require for inspections?",
+   "a": "Each inspection or test must be documented with the date, the person who did it, the equipment identifier, a description of the work and the results [5]."
+  },
+  {
+   "q": "Can I model a piece of equipment that is not in the built-in list?",
+   "a": "Yes, by uploading a custom GLB model."
+  },
+  {
+   "q": "Is it free?",
+   "a": "It is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account."
+  },
+  {
+   "q": "Can boiler and condenser readings from the refinery utilities be loaded?",
+   "a": "Yes. The twin has built-in boiler and condenser models alongside the storage tank, heat exchanger and pipeline models. Set up the CSV so each reading can be traced to its tube and elevation."
+  },
+  {
+   "q": "What files can I send the client after a Tulsa survey?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as a GLB file. Twins stay saved in your account for comparison with later surveys."
+  }
+ ],
+ "references": [
+  {
+   "title": "HF Sinclair: Tulsa, OK refinery",
+   "url": "https://www.hfsinclair.com/operations/facilities/us/tulsa-ok/default.aspx"
+  },
+  {
+   "title": "American Airlines Newsroom: Tulsa base maintenance facility celebrates 80 years (Jun 2026)",
+   "url": "https://news.aa.com/news/news-details/2026/American-Airlines-Tulsa-base-maintenance-facility-celebrates-80-years-of-excellence-OPS-OTH-06/default.aspx"
+  },
+  {
+   "title": "Oklahoma Department of Commerce: Global Logistics Center, Tulsa Port of Catoosa",
+   "url": "https://www.okcommerce.gov/global-logistics-center-tulsa-port-of-catoosa"
+  },
+  {
+   "title": "Oklahoma Corporation Commission: Pipeline Safety Department",
+   "url": "https://oklahoma.gov/occ/divisions/transportation/pipeline-safety.html"
+  },
+  {
+   "title": "OSHA: 29 CFR 1910.119, Process safety management of highly hazardous chemicals",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "GlobalSpec: API 570, Piping Inspection Code (scope)",
+   "url": "https://standards.globalspec.com/std/9991000/api-570"
+  },
+  {
+   "title": "GlobalSpec: API Std 653, Tank Inspection, Repair, Alteration, and Reconstruction (scope)",
+   "url": "https://standards.globalspec.com/std/14639101/std-653"
+  },
+  {
+   "title": "ASTM E797/E797M-21: Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "US EIA, Today in Energy: Cushing crude oil inventories and working capacity (Sep 2021)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=49636"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Cushing",
+   "href": "/digital-twin-reporting/cushing-ok"
+  },
+  {
+   "name": "Midland",
+   "href": "/digital-twin-reporting/midland-tx"
+  },
+  {
+   "name": "Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Tulsa",
+   "href": "/ndt-services/tulsa-ok"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free certificate manager",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "Free calibration reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "slug": "esbjerg-dk",
+ "city": "Esbjerg",
+ "region": "Region of Southern Denmark",
+ "country": "Denmark",
+ "countrySlug": "denmark",
+ "title": "Digital Twin Offshore Wind and North Sea Reporting in Esbjerg, Denmark",
+ "metaTitle": "Digital Twin NDT Reporting in Esbjerg, Denmark",
+ "description": "Present Tyra topsides piping, offshore wind structure and port steelwork UT thickness surveys from Esbjerg as colour-coded 3D twins. Free to try.",
+ "quickAnswer": "Esbjerg supports two North Sea markets at once: offshore wind, through what Port Esbjerg calls the world's largest base port for offshore wind [1], and Danish oil and gas, including the Tyra field that restarted in 2024 [3]. Both produce repeat ultrasonic thickness readings. Digital Twin Reporting by Atlantis NDT loads those readings from a CSV, shows wall loss against nominal on built-in pipeline, tank, exchanger, boiler or condenser models or on an uploaded GLB model, and exports PDF, CSV, JSON and GLB. It does not calculate remaining life.",
+ "keyFacts": [
+  {
+   "label": "Offshore wind port",
+   "value": "Components shipped for 65+ offshore wind projects [1]"
+  },
+  {
+   "label": "Port size",
+   "value": "Roughly 3.5 million m² of land behind 10 km of quayside [5]"
+  },
+  {
+   "label": "Nearby wind farms",
+   "value": "Horns Rev phases total about 776 MW (160 + 209 + 406.7) [6]"
+  },
+  {
+   "label": "Oil and gas",
+   "value": "Tyra handled nine-tenths of Danish North Sea gas pre-2019 and came back in 2024 [3]"
+  },
+  {
+   "label": "Structure standard",
+   "value": "DNV-ST-0126 covers design through in-service inspection [8]"
+  },
+  {
+   "label": "Tool input",
+   "value": "UT readings as CSV; custom GLB models for non-standard assets"
+  }
+ ],
+ "industries": [
+  "Offshore wind",
+  "Offshore oil and gas",
+  "Port structures",
+  "Vessels",
+  "Decommissioning",
+  "Pipelines"
+ ],
+ "sections": [
+  {
+   "id": "context",
+   "h2": "Two offshore markets, one thickness record problem",
+   "paragraphs": [
+    "Esbjerg has served Denmark's offshore oil and gas industry since North Sea production began in the early 1970s, and its port is the country's second-largest harbour [2]. Wind came later: by Port Esbjerg's own figures, components for 65-plus offshore wind projects have left its quays [1], and the port handles about 65% of Danish wind turbines [2].",
+    "The two markets inspect very different steel. Oil and gas topsides carry process piping, vessels and exchangers in hydrocarbon service. Wind farms carry foundations, transition pieces and towers in seawater and splash zones. What they share is repeat ultrasonic thickness readings that must be compared from one campaign to the next, often years apart and taken by different crews.",
+    "A digital twin is one way to keep those comparisons readable. It places each survey's readings on a 3D model, shades the loss against nominal, and keeps each campaign as a saved twin. The engineering judgement stays where it belongs, with the owner's inspection engineers and certifying bodies."
+   ],
+   "table": {
+    "caption": "Esbjerg-area assets and how they fit the twin",
+    "head": [
+     "Asset",
+     "Thickness data",
+     "Model route"
+    ],
+    "rows": [
+     [
+      "Tyra and other Danish topsides [3]",
+      "Process piping at fixed monitoring points",
+      "Built-in pipeline model"
+     ],
+     [
+      "Topside exchangers and utilities",
+      "Tube data from bundle inspections",
+      "Heat exchanger, boiler, condenser models"
+     ],
+     [
+      "Wind foundations and transition pieces [6]",
+      "Splash-zone and secondary steel readings",
+      "Custom GLB model"
+     ],
+     [
+      "Port cradles, quays and crane structures [5]",
+      "Thickness at corroded members",
+      "Custom GLB model"
+     ],
+     [
+      "Fuel and service tanks at the port",
+      "Shell readings",
+      "Built-in storage tank model"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tool",
+   "h2": "What Digital Twin Reporting by Atlantis NDT does",
+   "paragraphs": [
+    "The tool runs at dt.atlantisndt.com and is free to try for NDT providers and oil and gas asset owners with a free Atlantis account. It includes built-in models of a storage tank, heat exchanger, pipeline, boiler and condenser, and accepts a custom GLB model for any other structure.",
+    "Readings are uploaded as CSV; an Excel workbook has to be saved as CSV because .xlsx is not supported directly. After the nominal thickness is entered, wall loss against nominal is shown on the model in minor, moderate, severe and critical bands that can be adjusted. Twins are saved to the account, and each can be exported as a PDF report, as CSV or JSON data, and as a GLB 3D model.",
+    "It does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. For wind structures those assessments are made by the owner's engineers and certifying bodies under the applicable standard; for oil and gas, by the operator's integrity team."
+   ]
+  },
+  {
+   "id": "tyra",
+   "h2": "Tyra and Danish North Sea topsides",
+   "paragraphs": [
+    "The Tyra field, operated by TotalEnergies for the Danish Underground Consortium, processed 90% of the gas produced in the Danish North Sea before its temporary shutdown in September 2019; the redeveloped platform started up in 2024 [3]. A rebuilt installation leaves new plant beside older equipment that has stayed in service.",
+    "That mix calls for two kinds of thickness record. New pipework needs a baseline survey at marked locations, which becomes the reference for every later campaign. Older retained pipework needs continued monitoring at its existing points. Both fit the pipeline model, and saving them as separate twins keeps the new baseline clean.",
+    "Exchanger bundles inspected during topside maintenance go on the heat exchanger model, with tube ID, axial position, clock position, nominal and measured in the CSV. Separators and other vessels without a built-in model can be shown with a custom GLB if the operator has a suitable model."
+   ]
+  },
+  {
+   "id": "wind",
+   "h2": "Offshore wind foundations and the custom GLB route",
+   "paragraphs": [
+    "The closest farms sit on the Horns Rev reef, built in three phases: 160 MW in December 2002, 209 MW in 2009 and 406.7 MW in 2019, with the second phase roughly 60 km out from the harbour [6]. Foundations and towers are commonly specified to DNV-ST-0126, a standard whose scope runs from design and fabrication through installation to inspection in service [8].",
+    "None of the five built-in models is a monopile or transition piece, so wind owners who want thickness readings shown in 3D upload a custom GLB model of the structure. Before committing a campaign to that route, check in the tool how readings are positioned on an uploaded model, and set up the location naming to match.",
+    "Plate thickness on a foundation is a design value, so the nominal is known. In-service readings in the splash zone, on boat landings and on secondary steel are where loss shows first. Consistent locations between campaigns matter more than the number of readings: a small set of points read every time is more useful than a large set read once."
+   ]
+  },
+  {
+   "id": "aging",
+   "h2": "Ageing farms, life extension and decommissioning",
+   "paragraphs": [
+    "Horns Rev 1 has been generating since December 2002 [6], and Port Esbjerg has set aside 100,000 m² of land for decommissioned wind turbines [5]. Owners of the first-generation farms now face a choice between life extension and removal.",
+    "Life extension needs evidence, and part of that evidence is a long, consistent thickness history. Twins from successive campaigns, kept in one account with CSV or JSON exports, give engineers and certifying bodies a clear visual record to review alongside the original design assumptions. Decommissioning needs different records: surveys of members and lifting points before heavy lifts, which usually belong in structural inspection reports rather than in a thickness twin.",
+    "Repowering sits between the two: new turbines on existing or new foundations. Where foundations are reused, the existing thickness history becomes part of the case for reuse, and a baseline twin of any new steel added during repowering starts the next record."
+   ]
+  },
+  {
+   "id": "port",
+   "h2": "Port Esbjerg steelwork, vessels and tanks",
+   "paragraphs": [
+    "Behind roughly 10 km of quays the port holds some 3.5 million m² of land [5]. Heavy-lift cranes, storage cradles and quay steel carry high loads in a marine atmosphere. Thickness surveys of corroded members on cradles or crane structures can be shown on a custom GLB model; fuel and service tanks at the port fit the built-in storage tank model with a Location column (h1, h2 ...) and reading columns S1, S2 ....",
+    "Installation vessels, jack-ups and service boats based at the port also need hull thickness gauging. Where those results go to a classification society survey, the society's own reporting format and approval requirements apply, and the twin is at most a supplementary view for the owner.",
+    "Port work is often spread across many short visits between vessel calls and component storage. Uploading each visit to the same twin with fixed location names lets the port's engineers watch coverage build up and see which cradles or crane members have the lowest readings, so repair and recoating can be planned around the shipping schedule rather than in response to a surprise."
+   ]
+  },
+  {
+   "id": "readings",
+   "h2": "Taking readings that can be compared",
+   "paragraphs": [
+    "A twin is only as good as the readings behind it. Thickness measurement should follow a written procedure based on a recognised practice; ASTM E797, the standard practice for manual ultrasonic pulse-echo contact thickness measurement [9], is a common basis. Record the probe, calibration block and whether readings were taken through coating, because coated splash-zone steel and bare topside pipe need different techniques.",
+    "Technicians doing the work are generally certified to ISO 9712 through an accredited body; PCN, run by BINDT and accredited to ISO/IEC 17024, is one widely recognised scheme [4]. Wind work adds rope access and offshore safety qualifications, which are separate from NDT certification."
+   ],
+   "bullets": [
+    "Fix location names before the first campaign and never renumber them.",
+    "Save gauge data as CSV; .xlsx upload is not supported.",
+    "Use design nominal thickness, not the lowest reading, as the reference.",
+    "Leave unread locations empty instead of entering zero.",
+    "Keep band limits the same between campaigns of the same asset.",
+    "Export the PDF for the engineer and keep the CSV or JSON as the raw record."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Colour bands and who decides",
+   "paragraphs": [
+    "The minor, moderate, severe and critical bands are adjustable display settings, not acceptance criteria. A band that suits a thin topside line is wrong for a thick foundation plate. Ask the owner's engineer which alert levels apply, set the bands to match, and state the limits on the exported PDF.",
+    "In Denmark, the Danish Working Environment Authority, part of the Ministry of Employment, is responsible for occupational safety and health [7], and offshore installations have their own safety regime. Neither the twin nor the contractor takes over the owner's duty to judge integrity. The twin's job is to make the readings easy to see so that judgement is quicker and better informed."
+   ]
+  },
+  {
+   "id": "planning",
+   "h2": "Using twins to plan offshore campaigns",
+   "paragraphs": [
+    "Offshore time is expensive and weather-limited. Every reading that has to be repeated because a location was missed or mislabelled costs vessel or helicopter time. Opening last campaign's twin onshore, before mobilisation, lets the crew lead and the owner's engineer agree exactly which points will be read, in what order, and where access by rope or scaffold is needed.",
+    "After the campaign, the new readings go into a fresh twin rather than overwriting the old one. Viewing the two side by side shows which locations have moved and which are stable, and gives the engineer a short list of points to look at in the numbers. Coverage gaps are also obvious on the model, so they can be added to the next weather window instead of discovered at the end of the season.",
+    "The same discipline helps on the oil and gas side, where campaigns are tied to maintenance windows on installations such as Tyra [3]. A clear picture of the last survey shortens the scope meeting and reduces the chance of crews arriving offshore with the wrong probes or calibration blocks."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For NDT companies working from Esbjerg",
+   "paragraphs": [
+    "Crews in Esbjerg move between wind campaigns, topside maintenance and port work. Delivering a twin with the thickness report gives each client a reusable record, whichever market the job was in. Technicians adding thickness and corrosion skills can study theory through [online NDT Level 1 and 2 courses](https://atlantisndt.com/ndt-training-online) before certification examinations.",
+    "Small firms supplying wind owners often need repeat-survey procedures that satisfy demanding project specifications. Remote [NDT technical procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development) is available from Atlantis NDT, the owner of NDT-Connect; European clients usually expect an ISO 9712 Level 3 to approve procedures, so confirm what each client accepts."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For wind farm and installation owners",
+   "paragraphs": [
+    "Owners should hold the twins themselves. Open a free account, require the CSV and nominal thickness with every thickness report, and keep each campaign as a saved twin. That history stays with the asset through contractor changes and supports later life-extension reviews.",
+    "Esbjerg NDT companies can [list their company free](/claim), and owners can [find NDT providers](/find-providers) or [request a service](/request-service)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free in Esbjerg?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Is there a built-in monopile model?",
+   "a": "No. The built-in models are storage tank, heat exchanger, pipeline, boiler and condenser. Wind structures can be shown by uploading a custom GLB model."
+  },
+  {
+   "q": "Can the twin support a life-extension case for Horns Rev 1?",
+   "a": "It can present a consistent thickness history from successive campaigns [6]. Whether a structure may run longer is for the owner's engineers and the certifying body to decide under the governing standard [8]."
+  },
+  {
+   "q": "Does the tool calculate remaining life or corrosion rate?",
+   "a": "No. It shows wall loss against the nominal you enter."
+  },
+  {
+   "q": "Which model suits Tyra topside piping?",
+   "a": "The built-in pipeline model, read at the same monitoring points each campaign [3]."
+  },
+  {
+   "q": "Should each campaign be a new twin?",
+   "a": "Yes. Saving each campaign separately keeps earlier results intact and lets surveys be compared side by side."
+  },
+  {
+   "q": "Can I upload .xlsx files?",
+   "a": "No. Save the workbook as CSV first."
+  },
+  {
+   "q": "What can be exported?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "Port Esbjerg — Home",
+   "url": "https://portesbjerg.dk/en"
+  },
+  {
+   "title": "Wikipedia — Esbjerg",
+   "url": "https://en.wikipedia.org/wiki/Esbjerg"
+  },
+  {
+   "title": "Wikipedia — Tyra field",
+   "url": "https://en.wikipedia.org/wiki/Tyra_field"
+  },
+  {
+   "title": "BINDT — Personnel certification (PCN)",
+   "url": "https://www.bindt.org/Certification/general-information/Personnel-Certification/"
+  },
+  {
+   "title": "Wikipedia — Port of Esbjerg",
+   "url": "https://en.wikipedia.org/wiki/Port_of_Esbjerg"
+  },
+  {
+   "title": "Wikipedia — Horns Rev Offshore Wind Farm",
+   "url": "https://en.wikipedia.org/wiki/Horns_Rev_Offshore_Wind_Farm"
+  },
+  {
+   "title": "Wikipedia — Danish Working Environment Authority",
+   "url": "https://en.wikipedia.org/wiki/Danish_Working_Environment_Authority"
+  },
+  {
+   "title": "DNV — DNV-ST-0126 Support structures for wind turbines",
+   "url": "https://www.dnv.com/energy/standards-guidelines/dnv-st-0126-support-structures-for-wind-turbines/"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Stavanger",
+   "href": "/digital-twin-reporting/stavanger-no"
+  },
+  {
+   "name": "Bergen",
+   "href": "/digital-twin-reporting/bergen-no"
+  },
+  {
+   "name": "Aberdeen",
+   "href": "/digital-twin-reporting/aberdeen-uk"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Esbjerg",
+   "href": "/ndt-services/esbjerg-dk"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Free certificate manager",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ],
+ "wave": 2,
+ "updated": "2026-12-20",
+ "kind": "city"
+}

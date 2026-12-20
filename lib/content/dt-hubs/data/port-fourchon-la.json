@@ -1,0 +1,304 @@
+{
+ "slug": "port-fourchon-la",
+ "kind": "city",
+ "city": "Port Fourchon",
+ "region": "Louisiana",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Tank, Pipeline and Vessel Reporting in Port Fourchon, Louisiana",
+ "metaTitle": "Digital Twin Tank & Vessel Reports in Port Fourchon, LA",
+ "description": "Map UT thickness of LOOP breakout tanks, crude lines, supply vessel tanks and dock steel at Port Fourchon on 3D twins. Free for NDT firms and owners.",
+ "quickAnswer": "Port Fourchon is the shore base for Gulf deepwater oil, servicing more than 90% of deepwater production with over 400 supply vessels a day [1]. It is also the land base of LOOP, whose Clovelly tank facility and Galliano storage hold crude ashore [2]. Digital Twin Reporting by Atlantis NDT loads ultrasonic thickness readings from breakout tanks, crude and dock piping, vessel tanks and bulkheads onto 3D models, colour-coded by wall loss. Twins are saved and export as PDF, CSV, JSON or GLB. It is free to try.",
+ "keyFacts": [
+  {
+   "label": "Deepwater share",
+   "value": "Services 90%+ of Gulf deepwater oil production [1]"
+  },
+  {
+   "label": "Vessel traffic",
+   "value": "400+ large supply vessels a day; 250+ companies [1]"
+  },
+  {
+   "label": "Crude flow",
+   "value": "1.5 million+ barrels a day through port pipelines [1]"
+  },
+  {
+   "label": "LOOP",
+   "value": "48-inch main oil line; Galliano storage above 80 million barrels [2]"
+  },
+  {
+   "label": "Breakout tank rule",
+   "value": "49 CFR 195.432: API 653, no risk-based interval option [4]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Crude breakout tanks",
+  "Crude pipelines",
+  "Supply vessels",
+  "Docks and bulkheads",
+  "Offshore equipment"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "A supply base and a crude gateway",
+   "paragraphs": [
+    "Port Fourchon is not a refinery town or a fabrication town. It is a shore base. More than 250 companies operate there, more than 400 large supply vessels use its channels every day, and up to 1,200 trucks a day move in and out [1]. The port says it services more than 90% of Gulf of Mexico deepwater oil production and that more than 1.5 million barrels of crude a day move through its pipelines [1].",
+    "Two kinds of steel matter most for thickness work. The first is crude infrastructure: the Louisiana Offshore Oil Port, its pipelines and its storage. The second is the marine fleet and the docks that serve it. Both corrode quickly in salt marsh conditions, and both are surveyed again and again over their lives. That repetition is what makes a digital twin useful: each new survey can be laid over the last one on the same 3D model.",
+    "Digital Twin Reporting by Atlantis NDT does that job. It is free to try for NDT providers and oil and gas asset owners, and it turns a CSV of ultrasonic thickness readings into a colour-coded model saved to the user's account."
+   ]
+  },
+  {
+   "id": "tool",
+   "h2": "What the tool does with a Fourchon survey",
+   "paragraphs": [
+    "Digital Twin Reporting runs in a browser at dt.atlantisndt.com. After signing in with a free Atlantis account, a user chooses a built-in model, a storage tank, heat exchanger, pipeline, boiler or condenser, or uploads a custom GLB model of anything else, such as a vessel section, a bulkhead or a skid.",
+    "Readings are uploaded as CSV. A tank shell file has a Location column (h1, h2 and so on) and reading columns (S1, S2 and so on). A heat exchanger tube file lists tube ID, axial position, clock position, nominal and measured thickness. Pipeline files follow the same row-and-column idea along and around the line.",
+    "The tool compares each reading with the nominal thickness entered and colours the model in minor, moderate, severe and critical wall-loss bands. The limits for each band can be adjusted to suit the asset class. Twins stay in the user's account and can be exported as a PDF report, as CSV or JSON data, or as a GLB file of the 3D model. It does not work out corrosion rate, remaining life, minimum required thickness or inspection intervals; a qualified inspector makes those calls under the governing code."
+   ]
+  },
+  {
+   "id": "loop",
+   "h2": "LOOP storage and crude lines",
+   "paragraphs": [
+    "LOOP is the only US deepwater port able to offload the largest crude tankers, VLCCs and ULCCs, and the port says it is connected to 50% of US refining capacity [1]. Louisiana DOTD describes single point mooring buoys about 18 miles off Grand Isle in about 115 feet of water, a bi-directional 48-inch main oil line, the Clovelly Dome storage terminal, which stores crude in salt caverns and has above-ground breakout tanks at the Clovelly tank facility, and Galliano storage with capacities above 80 million barrels [2].",
+    "Above-ground breakout tanks are a natural fit for the built-in storage tank model. Shell readings go in with a Location column for each course or height (h1, h2 and so on) and reading columns for points around the shell (S1, S2 and so on). Floor prove-up readings taken after a magnetic flux leakage scan can be held in the same twin record as separate uploads, so the shell and floor surveys from one outage sit together.",
+    "Where a tank is a breakout tank on a PHMSA-regulated hazardous liquid pipeline, 49 CFR 195.432 requires its physical integrity to be inspected under API Std 653, and the standard's risk-based interval option in section 6.4.3 may not be used [4]. The same section requires in-service breakout tanks to be inspected at intervals not exceeding 15 months and at least once each calendar year [4]. A twin does not set or check any of those intervals; it gives the inspector a clean, comparable record of what the steel measured."
+   ]
+  },
+  {
+   "id": "pipe",
+   "h2": "Crude, product and dock piping",
+   "paragraphs": [
+    "With large crude volumes moving through the port's pipelines [1], above-ground pipe at stations, manifolds, dock headers and tie-ins is surveyed for external corrosion, especially at supports and splash zones. The built-in pipeline model takes one row per location along the line and one column per point around the circumference. Name the locations after the station drawings or line list so that a reading on the twin can be found on the ground.",
+    "Phased array corrosion mapping and guided wave screening produce data in their own formats. For the twin, take the thickness values the inspector reports for each location, minimum or grid readings as the owner prefers, and save them in the CSV layout. The raw scan files stay with the inspection report as the primary record.",
+    "Inspection decisions on process and terminal piping belong to qualified inspectors. API certifies API 570 piping inspectors for the maintenance, inspection, alteration and repair of in-service metallic piping, on a three-year term [12]."
+   ]
+  },
+  {
+   "id": "fleet",
+   "h2": "Supply vessels at the C-Ports",
+   "paragraphs": [
+    "At Port Fourchon, Edison Chouest Offshore runs three C-Port facilities with 24 specialised slips that operate day and night, and calls them the centre of its port operations [3]. Supply vessels, crew boats and liftboats spend short spells alongside between charters, and thickness gauging of hull plating, ballast and fuel tanks is part of their upkeep.",
+    "There is no built-in vessel model, so an owner with a class of sister ships can build one GLB model per class and reuse it for every hull in the fleet. Readings labelled by frame and tank go in as CSV and land on the same shape each time. A fleet manager can then compare tanks across sister vessels as well as across years, and pick out the hull whose ballast tanks are losing steel fastest.",
+    "Class rules or the owner's procedure set the extent of gauging and who may carry it out. The twin presents results; it does not replace a class surveyor's acceptance."
+   ]
+  },
+  {
+   "id": "docks",
+   "h2": "Bulkheads, docks and shore tanks",
+   "paragraphs": [
+    "Bulkheads, dock piling, fuel and water tanks and pipe racks all sit in brackish water, salt air and heat. Coating breakdown at the splash zone and at pipe supports is where wall loss usually starts. Shore fuel tanks fit the storage tank model. Sheet pile bulkheads and dock structures need a custom GLB model of the frontage, with readings grouped by panel or bay.",
+    "The value comes from fixed locations. Mark the reading points, survey the same points each time and keep the location names stable. After two or three surveys, the saved twins show which bays or courses are trending worse, which is the information an owner needs to plan coating work or repairs before a structure becomes a problem."
+   ]
+  },
+  {
+   "id": "offshore",
+   "h2": "Equipment bound for the Outer Continental Shelf",
+   "paragraphs": [
+    "Much of what crosses the Fourchon docks goes to platforms and drilling units regulated under 30 CFR Part 250, which covers oil, gas and sulphur operations on the Outer Continental Shelf and includes in-service inspection requirements for platforms and structures [5]. BSEE's Houma District, which moved 35 engineers, inspectors and support staff into a new office in 2013, works close by [9].",
+    "Tanks, separators and process skids staged at the docks can be gauged before load-out and again when they return. A twin under each item's tag gives the operator a dispatch-and-return record in one place. For an operator's vendor audit, the PDF exports from each survey are a simple package to hand over."
+   ]
+  },
+  {
+   "id": "table",
+   "h2": "Which model for which Fourchon asset",
+   "paragraphs": [
+    "The table pairs common asset groups at the port with the model type that suits them. Built-in models are a storage tank, heat exchanger, pipeline, boiler and condenser; anything else needs a GLB upload."
+   ],
+   "table": {
+    "caption": "Port Fourchon asset groups and suggested twin models",
+    "head": [
+     "Asset group",
+     "Local context (cited)",
+     "Model"
+    ],
+    "rows": [
+     [
+      "Crude breakout tanks",
+      "Clovelly tank facility and Galliano storage [2]",
+      "Built-in storage tank"
+     ],
+     [
+      "Crude and dock pipelines",
+      "1.5 million+ barrels a day through port pipelines [1]",
+      "Built-in pipeline"
+     ],
+     [
+      "Supply vessel tanks and hulls",
+      "24 slips at the C-Port facilities [3]",
+      "Custom GLB per vessel class"
+     ],
+     [
+      "Shore fuel and water tanks",
+      "More than 250 companies on port land [1]",
+      "Built-in storage tank"
+     ],
+     [
+      "Bulkheads and dock structures",
+      "400+ supply vessels a day on the channels [1]",
+      "Custom GLB of the frontage"
+     ],
+     [
+      "Process skids going offshore",
+      "OCS operations under 30 CFR Part 250 [5]",
+      "Storage tank model or custom GLB"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "storms",
+   "h2": "Hurricane baselines",
+   "paragraphs": [
+    "Port Fourchon sits on the open coast. Hurricane Ida came ashore near the port on August 29, 2021 as a Category 4 storm, and the National Weather Service recorded an 8.30 foot surge at Port Fourchon [7]. World Oil reported that the port faced weeks of recovery with extensive damage, at a time when about 95% of Gulf oil production was shut in [8].",
+    "Owners who saved a thickness twin of their tanks, dock lines and bulkheads before the season can load post-storm readings on the same grid and compare the two models directly. That shows at a glance whether a struck or submerged structure has lost steel, and points the follow-up inspection at the right place. The fitness-for-service decision still belongs to the qualified inspector or engineer."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A routine for short vessel and dock windows",
+   "paragraphs": [
+    "Time alongside is short and access windows close fast, so prepare the data side before the crew arrives.",
+    "A consistent package makes surveys easy to file and compare. For each asset, send the PDF report with the colour-coded model and reading table, the CSV or JSON data, and the GLB if the owner wants it. The report should state the nominal used for each component, the band limits, the gauge, the calibration block, the procedure and the survey date, and it should name the technician and level. With those details on every report, a survey from one contractor can be compared with a survey from another a year later."
+   ],
+   "bullets": [
+    "Build the CSV template for each asset in advance, with location names and nominal thickness filled in.",
+    "Take readings to a written procedure based on a recognised practice such as ASTM E797, which covers contact pulse-echo measurement up to 93 °C (200 °F) [11].",
+    "Fill in the measured column on site, save the sheet as CSV (not .xlsx) and upload it before the vessel sails.",
+    "Use one set of band limits per asset class and print them on the PDF.",
+    "Send the owner the PDF, plus the CSV or JSON file as the raw record and the GLB if they want to view the model in their own software."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Radiography, personnel and records",
+   "paragraphs": [
+    "Thickness gauging is ultrasonic and needs no radiation licence. Where weld examination by radiography is called for, Louisiana DEQ licenses radioactive material use, registers industrial X-ray equipment and certifies industrial radiographers, and out-of-state firms must file for reciprocity before working in the state [6]. On crowded docks, that is one more reason owners favour ultrasonic methods where the code allows.",
+    "Offshore operators often audit their NDT vendors' certification systems. Under SNT-TC-1A, the employer's written practice governs how technicians are trained, qualified and certified [10]. Small Fourchon providers that need a written practice can look at [written practice development](https://atlantisndt.com/ndt-written-practice-development), and technicians adding methods can use [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online) for classroom hours. Those preparing to sign off piping inspections can review [API 570 exam preparation](https://atlantisndt.com/api-570-training)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Port Fourchon operators and NDT firms?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can it hold breakout tank shell readings?",
+   "a": "Yes. Use the built-in storage tank model with a Location column (h1, h2 ...) and reading columns (S1, S2 ...). Inspection of PHMSA-regulated breakout tanks still follows 49 CFR 195.432 and API 653 [4]."
+  },
+  {
+   "q": "Is there a supply vessel model?",
+   "a": "No built-in one. Upload a custom GLB model per vessel class and reuse it for every sister ship."
+  },
+  {
+   "q": "Can I load phased array corrosion maps directly?",
+   "a": "The tool reads thickness values from CSV. Export the reported thickness per location from the mapping software into the CSV layout; keep the raw scan files with the inspection report."
+  },
+  {
+   "q": "Does the tool tell me when the next inspection is due?",
+   "a": "No. It does not calculate inspection intervals, corrosion rate, remaining life or minimum thickness. The qualified inspector sets those under the code."
+  },
+  {
+   "q": "Which file formats can I export?",
+   "a": "PDF reports, CSV or JSON data, and the 3D model as GLB."
+  },
+  {
+   "q": "Can I upload my Excel file?",
+   "a": "Save it as CSV first; direct .xlsx upload is not supported."
+  }
+ ],
+ "references": [
+  {
+   "title": "Port Fourchon — Port facts",
+   "url": "https://portfourchon.com/seaport/port-facts"
+  },
+  {
+   "title": "Louisiana DOTD — Louisiana Offshore Oil Port (LOOP)",
+   "url": "https://www.dotd.la.gov/about/office-of-multimodal-commerce/loop"
+  },
+  {
+   "title": "Edison Chouest Offshore — Ports (C-Port facilities)",
+   "url": "https://chouest.com/ports.html"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432 Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "eCFR — 30 CFR Part 250 Oil and gas and sulphur operations in the Outer Continental Shelf",
+   "url": "https://www.ecfr.gov/current/title-30/chapter-II/subchapter-B/part-250"
+  },
+  {
+   "title": "Louisiana DEQ — Radiation registrations and licensing",
+   "url": "https://www.deq.louisiana.gov/radiation"
+  },
+  {
+   "title": "National Weather Service New Orleans/Baton Rouge — Hurricane Ida 2021",
+   "url": "https://www.weather.gov/lix/hurricaneida2021"
+  },
+  {
+   "title": "World Oil — Port Fourchon, other Gulf oil facilities likely offline for weeks after Ida",
+   "url": "https://worldoil.com/news/2021/8/31/port-fourchon-other-gulf-oil-facilities-likely-offline-for-weeks-after-ida/"
+  },
+  {
+   "title": "BSEE — Houma District hosts open house to showcase new office building",
+   "url": "https://www.bsee.gov/site-page/bsee-houma-district-hosts-open-house-to-showcase-new-office-building"
+  },
+  {
+   "title": "ASNT — Explaining employer-based certification programs",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "API — API 570 Piping Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api570"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Houma",
+   "href": "/digital-twin-reporting/houma-la"
+  },
+  {
+   "name": "Morgan City",
+   "href": "/digital-twin-reporting/morgan-city-la"
+  },
+  {
+   "name": "New Orleans",
+   "href": "/digital-twin-reporting/new-orleans-la"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Port Fourchon",
+   "href": "/ndt-services/port-fourchon-la"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free certificate manager",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "Request an NDT service",
+   "href": "/request-service"
+  }
+ ]
+}

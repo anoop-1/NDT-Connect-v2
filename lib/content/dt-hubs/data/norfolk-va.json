@@ -1,0 +1,306 @@
+{
+ "slug": "norfolk-va",
+ "kind": "city",
+ "city": "Norfolk",
+ "region": "Virginia",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Fuel Terminal and Tank Reporting in Norfolk, Virginia",
+ "metaTitle": "Digital Twin Fuel Tank Reports in Norfolk, VA",
+ "description": "Load UT thickness surveys of Hampton Roads fuel tanks, pier piping and terminal pipelines into color-coded 3D twins. Free for Norfolk NDT firms and owners.",
+ "quickAnswer": "Hampton Roads holds the Navy's busiest fuel complex: NAVSUP FLC Norfolk handles about 34% of Navy global fuel throughput, and Craney Island alone issues over 750 million gallons a year from three fuel piers [1][4]. Virginia also sets hard dates for large oil tanks, with external inspections every five years and internal every ten under API 653 [6]. Digital Twin Reporting by Atlantis NDT turns each tank, pier line or pipeline survey into a color-coded 3D model saved to your account. It is free to try for Norfolk NDT providers and asset owners.",
+ "keyFacts": [
+  {
+   "label": "Navy fuel share",
+   "value": "About 34% of Navy global fuel throughput through NAVSUP FLC Norfolk [4]"
+  },
+  {
+   "label": "Craney Island",
+   "value": "735-acre fuel depot in Portsmouth, primary fuel site for Naval Station Norfolk [2]"
+  },
+  {
+   "label": "Throughput",
+   "value": "Over 750 million gallons of military fuel a year; three fuel piers, two truck fill stands [1]"
+  },
+  {
+   "label": "State tank rule",
+   "value": "9VAC25-91-130: 1 million gallon facilities, external every 5 years, internal every 10 [6]"
+  },
+  {
+   "label": "Inspection standard",
+   "value": "API 653 or STI-SP001, by a certified inspector [6]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Bulk fuel storage tanks",
+  "Pier and transfer piping",
+  "Terminal pipelines",
+  "Truck rack piping",
+  "Boilers and utility plant"
+ ],
+ "sections": [
+  {
+   "id": "fuel",
+   "h2": "The fuel system behind the fleet",
+   "paragraphs": [
+    "Norfolk's waterfront is shaped by the Navy, and so is its fuel infrastructure. NAVSUP Fleet Logistics Center Norfolk's fuel department describes itself as the highest-volume Department of Defense fuel complex, processing about 34% of the Navy's global fuel throughput across sites at Craney Island, Sewell's Point, NAS Oceana, Chambers Field and Little Creek/Fort Story [4]. It says it is the only strategic-level East Coast fuel support point with enough JP5 and F76 storage to supply aircraft carriers, large-deck amphibious ships and the combat logistics fleet [4].",
+    "Defense Fuel Support Point Craney Island, across the Elizabeth River in Portsmouth, covers 735 acres and has been a major fuel depot since the 1940s; DLA describes it as the primary fuel installation for Naval Station Norfolk [2][3]. In 2021 DLA reported that it issues over 750 million gallons of military specification fuel a year through three fueling piers and two truck fill stands [1].",
+    "That much product moving through tanks, piers and pipelines means a steady inspection load: shell and floor surveys, pier piping, transfer lines and rack piping, all of it in a salt-air environment beside the water."
+   ],
+   "table": {
+    "caption": "Hampton Roads fuel assets that generate thickness data",
+    "head": [
+     "Asset group",
+     "What is there (cited)",
+     "Typical twin model"
+    ],
+    "rows": [
+     [
+      "Bulk fuel tanks",
+      "Strategic JP5 and F76 storage across the complex [4]",
+      "Storage tank"
+     ],
+     [
+      "Fuel piers",
+      "Three fueling piers at Craney Island; one slated for replacement [1][2]",
+      "Pipeline, custom GLB"
+     ],
+     [
+      "Transfer pipelines",
+      "Upgraded under DLA sustainment projects since 2015 [1]",
+      "Pipeline"
+     ],
+     [
+      "Truck fill stands",
+      "Two at Craney Island [1]",
+      "Pipeline"
+     ],
+     [
+      "Commercial oil tanks",
+      "Facilities of 1 million gallons or more under 9VAC25-91 [6]",
+      "Storage tank"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "investment",
+   "h2": "Upgrades mean baselines",
+   "paragraphs": [
+    "Fuel infrastructure in Hampton Roads is being renewed. DLA reported that since 2015 its sustainment, restoration and modernization program had funded 22 projects worth $16 million at Craney Island for fuel tanks, piers, pipelines and loading systems [1]. A later DLA article says one of the oldest and most degraded piers there is slated for a military construction upgrade to handle the largest Military Sealift Command tankers, three at a time, with the project scheduled for fiscal 2029 [2].",
+    "Every repair and replacement is a chance to capture a baseline. Thickness readings on new tank shell plate, new pier piping and new pipeline sections, taken at handover and saved as a twin, give every later survey something to compare against. That is cheaper than reconstructing a baseline years later from drawings."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Virginia tank rules and the codes behind them",
+   "paragraphs": [
+    "Virginia's Facility and Aboveground Storage Tank Regulation, 9VAC25-91, sets pollution prevention standards, record-keeping rules and oil discharge contingency plan requirements for oil storage [5]. Section 130 goes further for existing tanks at facilities with one million gallons or more of oil, or any single tank of one million gallons or more [6].",
+    "Those tanks must have formal external and internal inspections. Inspections follow API Standard 653, STI-SP001 or a procedure the state approves; external reinspection is due every five years and internal reinspection every ten years for tanks of 12,000 gallons or more, sooner if the corrosion rate has increased [6]. All formal inspections must be done by a person certified under API 653, STI-SP001 or an approved procedure, with proof of certification and results kept for the life of the tank [6].",
+    "API's aboveground storage tank inspector certification is built on API 653, Tank Inspection, Repair, Alteration and Reconstruction [7]. Pier and terminal piping is commonly managed to API 570 practice, the code behind API's piping inspector certification for in-service metallic piping [8]."
+   ],
+   "bullets": [
+    "**Applies to:** facilities with 1 million gallons or more of oil, or any single AST of 1 million gallons or more [6].",
+    "**External:** every five years [6].",
+    "**Internal:** every ten years for tanks of 12,000 gallons or more [6].",
+    "**Inspector:** certified under API 653, STI-SP001 or an approved procedure [6].",
+    "**Records:** kept for the life of the tank [6]."
+   ]
+  },
+  {
+   "id": "what",
+   "h2": "What Digital Twin Reporting does",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT is a free web tool at dt.atlantisndt.com for NDT providers and oil and gas asset owners. With a free Atlantis account you choose a built-in model (storage tank, heat exchanger, pipeline, boiler or condenser) or upload a custom GLB model, then attach the UT thickness readings as a CSV file.",
+    "The tool compares each reading with the nominal thickness you enter and colors wall loss on the 3D model in minor, moderate, severe and critical bands whose limits you set. Twins are saved to your account. You can export a PDF report, the data as CSV or JSON, and the 3D model as a GLB file.",
+    "It does not calculate remaining life, corrosion rate, minimum thickness or inspection intervals. Virginia's rule leaves room to shorten an interval when corrosion rates rise [6]; that rate, and the decision, belong to the certified inspector, not to the tool."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank shell surveys for five-year externals",
+   "paragraphs": [
+    "A five-year external inspection usually includes shell thickness readings. The tank model takes a CSV with a Location column (h1, h2 and so on for each course or height) and reading columns S1, S2 and onward around the circumference. Agree the grid with the owner and the API 653 inspector, keep it identical at every external, and the twins line up visit after visit.",
+    "Coastal fuel tanks tend to show loss in predictable places: the bottom course near the chime, under wind girders, around nozzles and wherever coating has failed. A color map from a fixed grid makes those patterns obvious, and it helps the inspector decide where to add readings. Floor scans are a separate data set; this tool takes UT thickness readings in its CSV layouts."
+   ]
+  },
+  {
+   "id": "piers",
+   "h2": "Pier piping and transfer lines",
+   "paragraphs": [
+    "Pier piping lives in the splash zone and under decks where access is hard and corrosion is fast. Load it as a pipeline twin: one row per location, one column per circumferential point (12, 3, 6 and 9 o'clock is a common start). Bottom-of-pipe readings at supports matter most on many pier lines, so include them in the grid even where access is awkward.",
+    "When a pier is rebuilt, as Craney Island's oldest pier is planned to be [2], record new piping at handover. Transfer pipelines between tank areas and loading points load the same way, and the twin shows the whole run in one view."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From gauge to twin in Hampton Roads",
+   "paragraphs": [
+    "Most crews log readings on a gauge or data logger and tidy them in Excel. The tool accepts CSV only, so save the sheet as CSV before uploading; .xlsx files are not supported. Measurements should follow a written procedure based on a recognized practice such as ASTM E797, which covers contact pulse-echo thickness measurement on materials up to 93 °C (200 °F) [9]."
+   ],
+   "bullets": [
+    "Agree the grid and nominal values with the owner and the inspector.",
+    "Record the source of each nominal value on the report.",
+    "Upload, check the model for obvious entry errors, then set the bands.",
+    "Export the PDF for the file and keep the CSV or JSON for the life-of-tank record."
+   ]
+  },
+  {
+   "id": "intervals",
+   "h2": "Longer intervals, new tanks and elevated bottoms",
+   "paragraphs": [
+    "Section 130 has several details that shape how a survey is planned. Newly installed tanks get their initial formal inspections within five years of installation. Tanks under 12,000 gallons are not subject to the formal internal inspection unless the department considers it necessary because the tank's integrity is in question. Where the construction allows external access to the tank bottom, a formal external inspection using accepted nondestructive testing may replace the internal inspection [6].",
+    "An operator can also ask for a longer interval, with supporting documentation submitted at least six months before the reinspection is due [6]. That request lives or dies on the quality of the thickness history behind it. A series of twins built on the same grid, with the CSV files behind them and the certified inspector's calculations alongside, is a much stronger package than a stack of unrelated survey sheets."
+   ],
+   "bullets": [
+    "**New tanks:** initial formal inspections within five years of installation [6].",
+    "**Small tanks:** under 12,000 gallons, no formal internal unless integrity is in question [6].",
+    "**Accessible bottoms:** external NDT may replace the internal inspection [6].",
+    "**Extensions:** request with documentation at least six months before the due date [6]."
+   ]
+  },
+  {
+   "id": "deliver",
+   "h2": "The client package and life-of-tank records",
+   "paragraphs": [
+    "A consistent package makes the five-year cycle easier for everyone. It contains the PDF report with the color-coded model and the reading table, the CSV or JSON file as the raw record, and the GLB model if the owner wants to view it elsewhere. The report states the nominal thickness used for each course or line, the band limits, the gauge, the procedure and the survey date.",
+    "It does not contain a tool-generated corrosion rate, remaining life or next inspection date, because the twin does not produce them. Those come from the certified inspector's own assessment under API 653 or STI-SP001, written into the inspection report by that inspector.",
+    "Virginia requires inspection results to be kept for the life of the tank and no less than five years [6]. A saved twin with its CSV and PDF exports is a tidy way to meet the spirit of that rule, because each survey stays attached to the asset it describes. Download the exports into the owner's document system as well, so the record does not depend on any one person's account."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Bands for salt-air service",
+   "paragraphs": [
+    "Band limits are adjustable. Start with percentage loss from nominal and tighten the moderate band for pier piping and tank bottoms where corrosion moves faster. Print the limits on every report so colors mean the same thing at the next five-year external.",
+    "Where one owner runs several sites around the harbor, keep one band set for the whole portfolio. A tank in Portsmouth and a tank on the Norfolk side should turn the same color for the same loss, or the comparison between sites means nothing."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Norfolk NDT companies and terminal owners",
+   "paragraphs": [
+    "A twin gives a contractor a clear deliverable for tank and pier work at no cost. Inspectors who want the certification Virginia names can review [API 653 exam preparation](https://atlantisndt.com/api-653-training) [7], and companies needing written UT procedures for tank and pier work can look at [procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development). Owners setting up a program around the data can see [NDT consulting](https://atlantisndt.com/consulting).",
+    "Find or brief local providers through the NDT-Connect directory, and use the free tools below to track certificates and gauge calibration."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Norfolk contractors and terminal owners?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "How often must large oil tanks in Virginia be inspected?",
+   "a": "For facilities with 1 million gallons or more, or any single tank that size, 9VAC25-91-130 requires external reinspection every five years and internal every ten years for tanks of 12,000 gallons or more [6]."
+  },
+  {
+   "q": "Who may perform those inspections?",
+   "a": "A person certified under API 653, STI-SP001 or a procedure the state approves [6]."
+  },
+  {
+   "q": "Does the twin calculate the corrosion rate Virginia asks about?",
+   "a": "No. It shows wall loss against the nominal you enter. Corrosion rate, remaining life and intervals are calculated by the certified inspector."
+  },
+  {
+   "q": "Can pier piping be modeled?",
+   "a": "Yes. Load it as a pipeline twin with one row per location and one column per circumferential point."
+  },
+  {
+   "q": "Can I upload an Excel file?",
+   "a": "Save it as CSV first; .xlsx upload is not supported."
+  },
+  {
+   "q": "Can an external NDT survey replace an internal tank inspection in Virginia?",
+   "a": "Where the tank construction allows external access to the bottom, a formal external inspection using accepted NDT may replace the internal inspection [6]."
+  },
+  {
+   "q": "What exports are available?",
+   "a": "A PDF report, the data as CSV or JSON, and the 3D model as a GLB file."
+  }
+ ],
+ "references": [
+  {
+   "title": "Defense Logistics Agency — Defense fuel support at Craney Island (April 2021)",
+   "url": "https://www.dla.mil/About-DLA/News/News-Article-View/Article/2582935/defense-fuel-support-at-craney-island/"
+  },
+  {
+   "title": "Defense Logistics Agency — Defense fuel support at Craney Island fostering partnership",
+   "url": "https://www.dla.mil/About-DLA/News/News-Article-View/Article/3933540/defense-fuel-support-at-craney-island-fostering-partnership/"
+  },
+  {
+   "title": "NAVFAC — Craney Island DFSP environmental restoration",
+   "url": "https://www.navfac.navy.mil/Divisions/Environmental/Products-and-Services/Environmental-Restoration/Mid-Atlantic/Craney-Island-DFSP"
+  },
+  {
+   "title": "NAVSUP FLC Norfolk — Fuels",
+   "url": "https://www.navsup.navy.mil/NAVSUP-Enterprise/NAVSUP-FLC-Norfolk/Fuels/"
+  },
+  {
+   "title": "Virginia Administrative Code — 9VAC25-91, Facility and Aboveground Storage Tank Regulation",
+   "url": "https://law.lis.virginia.gov/admincode/title9/agency25/chapter91/"
+  },
+  {
+   "title": "Virginia Administrative Code — 9VAC25-91-130, Pollution prevention standards and procedures",
+   "url": "https://law.lis.virginia.gov/admincode/title9/agency25/chapter91/section130/"
+  },
+  {
+   "title": "API — API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  },
+  {
+   "title": "API — API 570 Piping Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api570"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  },
+  {
+   "name": "Lake Charles",
+   "href": "/digital-twin-reporting/lake-charles-la"
+  },
+  {
+   "name": "Long Beach",
+   "href": "/digital-twin-reporting/long-beach-ca"
+  }
+ ],
+ "related": [
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free certificate manager",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "Free calibration reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

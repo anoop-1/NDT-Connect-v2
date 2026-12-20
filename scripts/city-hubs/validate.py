@@ -6,7 +6,7 @@ REQ_COMPARE = ['slug','methodA','methodB','shortA','shortB','updated','title','m
 REQ_GLOSSARY = ['slug','term','title','metaTitle','description','updated','category','shortDefinition','keyFacts','sections','faqs','references','related']
 REQ_ARTICLE = ['slug','title','metaTitle','description','published','updated','category','author','quickAnswer','keyTakeaways','sections','faqs','references','related']
 REQ = ['slug','city','region','country','countrySlug','wave','updated','title','metaTitle','description','quickAnswer','keyFacts','industries','sections','faqs','references','nearby','related']
-def words(t): return len(re.findall(r"[A-Za-z0-9À-ÿ][\w'’\-./%]*", re.sub(r'\[\d+\]|\*\*', ' ', t)))
+def words(t): return len(re.findall(r"[A-Za-z0-9À-ÿ][\w'’\-./%]*", re.sub(r'\]\([^)]*\)|\[\d+\]|\*\*|\[', ' ', t)))
 def texts(c):
     yield c.get('quickAnswer') or c.get('shortDefinition','')
     for f in c.get('keyFacts', []): yield f['value']

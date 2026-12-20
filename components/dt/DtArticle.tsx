@@ -3,6 +3,7 @@ import { BookOpen, CalendarDays, Factory, MapPin, Box } from 'lucide-react';
 import { RichText } from '@/components/buyers-guide/RichText';
 import ProviderToolsBlock from '@/components/seo/ProviderToolsBlock';
 import DtTryBlock from './DtTryBlock';
+import AtlantisHandoff from '@/components/seo/AtlantisHandoff';
 import { DT_APP_URL, DT_PAGES, type DtHub } from '@/lib/content/dt-hubs';
 
 const BASE = 'https://ndt-connect.com';
@@ -75,6 +76,8 @@ export default function DtArticle({ c }: { c: DtHub }) {
               <h2 className="mb-3 text-2xl font-bold">Frequently asked questions</h2>
               <div className="space-y-3">{c.faqs.map(f => (<details key={f.q} className="rounded-lg border p-4"><summary className="cursor-pointer font-medium">{f.q}</summary><p className="mt-2 leading-relaxed text-slate-700"><RichText text={f.a} /></p></details>))}</div>
             </section>
+            <AtlantisHandoff kind="consulting" place={place || 'oil and gas'} slug={`dt-${c.slug}`} />
+            <AtlantisHandoff kind="training" place={place || 'you'} slug={`dt-${c.slug}`} />
             <ProviderToolsBlock place={place || 'your region'} />
             <section id="references" className="scroll-mt-24">
               <h2 className="mb-3 text-xl font-bold">References</h2>

@@ -1,0 +1,276 @@
+{
+ "slug": "ndt-timesheets-and-invoicing-for-inspection-companies",
+ "title": "NDT Timesheets and Invoicing: How Inspection Companies Get Paid Faster and Stay Compliant",
+ "metaTitle": "NDT Timesheets and Invoicing for Inspection Companies",
+ "description": "How NDT companies should record field hours, overtime, travel and standby on timesheets, keep payroll records compliant and turn them into invoices clients pay.",
+ "published": "2026-12-20",
+ "updated": "2026-12-20",
+ "category": "Running an NDT company",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "An NDT timesheet does two jobs: it is a payroll record the law requires, and it is the evidence behind every invoice line. For non-exempt employees, record hours worked each day and each workweek [1], pay hours over 40 in a workweek at no less than 1.5 times the regular rate without averaging weeks [2], and keep payroll records at least three years and time cards two years [1]. For the client, have the timesheet show job, shift, task, standby and travel, signed by their representative daily. Then build the invoice directly from the approved timesheet and the quoted rates, with travel billed on a stated basis such as GSA per diem [3].",
+ "keyTakeaways": [
+  "Record daily hours per person per job; the FLSA requires hours each day and total hours each workweek for non-exempt staff [1].",
+  "Overtime is per workweek and cannot be averaged across two weeks [2].",
+  "A timesheet signed daily by the client representative removes most invoice disputes before they start.",
+  "Electronic timesheets and signatures are legally valid in the US [4]; paper is not required.",
+  "Build invoices from approved timesheets and quoted rates, never from memory at month end."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why NDT companies lose money between the job and the invoice",
+   "paragraphs": [
+    "Field inspection businesses earn their money in hours: technician hours on site, report hours in the office, standby hours waiting for a permit, travel hours on the highway. When those hours are written on scraps of paper, typed into a spreadsheet days later and then summarised on an invoice at month end, some of them disappear. Others appear on the invoice without enough detail for the client's accounts team, who then hold payment until someone explains them.",
+    "The cure is not complicated software. It is one daily record per technician per job, approved on the day, and an invoice that is a mechanical sum of those records at the rates in the accepted quote.",
+    "Timesheets also tell you whether your quotes were right. When task splits are recorded consistently, you can see how many hours a hundred CMLs or a set of nozzle welds really took, how much standby each client causes and how long reports take to write. That information is worth more than any industry benchmark, because it describes your own crews, equipment and clients."
+   ]
+  },
+  {
+   "id": "law",
+   "h2": "What payroll law requires you to record",
+   "paragraphs": [
+    "Under the Fair Labor Standards Act, employers must keep accurate records for each non-exempt worker, including the day and time the workweek begins, hours worked each day, total hours each workweek, the basis of pay and regular hourly rate, straight-time and overtime earnings, and total wages each pay period [1]. The Department of Labor says any timekeeping plan is acceptable as long as it is complete and accurate [1].",
+    "Retention matters too. Payroll records must be preserved for at least three years, and records on which wage computations are based, including time cards, should be retained for two years [1]. For tax purposes the IRS says to keep employment tax records for at least four years after the tax becomes due or is paid, whichever is later [5]. The simplest policy for a small NDT company is to keep timesheets and payroll records for at least four years and not to purge anything still in dispute."
+   ]
+  },
+  {
+   "id": "overtime",
+   "h2": "Overtime on long shifts and turnarounds",
+   "paragraphs": [
+    "NDT work is lumpy. A technician may work 30 hours one week and 84 the next during a refinery outage. Unless an employee is exempt, hours over 40 in a workweek must be paid at not less than one and a half times the regular rate; the workweek is a fixed, recurring period of 168 hours, and hours cannot be averaged over two or more weeks [2]. Overtime earned in a workweek is normally due on the regular payday for that period [2].",
+    "Set your workweek once, write it into your employee handbook and use the same boundary on every timesheet. Mixing calendar weeks and client weeks is a common source of under- or over-paid overtime. At process safety management sites, owners may also enforce fatigue limits; API RP 755 caps outage work at 14 hours per shift and 182 hours per work-set [6]. Your timesheet should make it easy to see both the pay week and the client's fatigue counts."
+   ]
+  },
+  {
+   "id": "contractors",
+   "h2": "Employees, subcontractors and the paperwork for each",
+   "paragraphs": [
+    "Many NDT companies use contract technicians for peaks. The Department of Labor says employers are responsible for determining whether a worker is an employee under the FLSA, and that misclassification occurs when an employee is treated as an independent contractor [7]. Misclassified workers can lose minimum wage and overtime protections [7], and the employer carries the liability. Take advice before treating long-term, full-time field staff as contractors.",
+    "For genuine subcontractors, collect Form W-9 before the first payment; the IRS describes it as the form used to provide a correct taxpayer identification number to payers who must file information returns [8]. Ask subcontractors for their own daily timesheets on your format so you can bill the client from the same evidence. Remember that a technician certified under your written practice loses that certification when employment ends unless they hold third-party certification, so contract staff need certification under the arrangement your written practice describes."
+   ]
+  },
+  {
+   "id": "layout",
+   "h2": "A daily timesheet layout that works for NDT",
+   "paragraphs": [
+    "One line per technician per day per job is the right granularity. The columns below cover what payroll needs and what clients query most. Keep task codes short and consistent so you can analyse them later."
+   ],
+   "table": {
+    "caption": "Suggested daily NDT timesheet columns",
+    "head": [
+     "Column",
+     "Example entry",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Date and workweek",
+      "2026-03-11, week starting Sunday",
+      "FLSA records hours per day and per workweek [1]"
+     ],
+     [
+      "Technician and level",
+      "J. Smith, UT Level II",
+      "Matches the report signature and certification file"
+     ],
+     [
+      "Client job and PO",
+      "Job 1042, PO 4500123",
+      "Lets accounts match the invoice to the purchase order"
+     ],
+     [
+      "Start, breaks, finish",
+      "06:00 to 18:00, 0.5 h break",
+      "Total hours and fatigue tracking"
+     ],
+     [
+      "Task split",
+      "Inspection 9.0 h, reporting 1.0 h, standby 1.5 h",
+      "Different rates and dispute evidence"
+     ],
+     [
+      "Travel",
+      "Mileage 64, per diem day 3 of 10",
+      "Reimbursables billed on the quoted basis"
+     ],
+     [
+      "Equipment used",
+      "UT gauge serial 12345, probe serial 678",
+      "Ties to calibration records and equipment charges"
+     ],
+     [
+      "Client sign-off",
+      "Name, signature, time",
+      "Removes most invoice disputes"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "signoff",
+   "h2": "Getting the client to sign every day",
+   "paragraphs": [
+    "The best time to agree hours is the same evening, when the client representative still remembers the permit delay at 10 a.m. A month later nobody does. Make daily sign-off a standard condition in your quote and a habit for your lead technician. On multi-crew jobs, nominate one person per shift to collect signatures so nobody assumes someone else did it. If the representative will not sign, note the reason and email a copy the same day; the email is evidence too.",
+    "Electronic sign-off is fine. Under the E-SIGN Act, a signature or record cannot be denied legal effect solely because it is electronic [4]. A tablet signature on a digital timesheet, or an email approval, is far easier to retrieve than a carbon copy in a truck."
+   ]
+  },
+  {
+   "id": "travel",
+   "h2": "Billing travel, per diem and mileage without arguments",
+   "paragraphs": [
+    "Travel lines cause disproportionate friction because each company calculates them differently. Use a public reference and name it in the quote. The GSA publishes per diem rates for lodging, meals and incidental expenses for travel within the continental United States, with a standard rate for most areas and specific rates for about 300 non-standard areas [3]. For vehicle use, the IRS publishes a standard business mileage rate; for 2026 it lists 72.5 cents a mile for January to June and 76 cents a mile for July to December [9].",
+    "If the client has its own travel policy, quote to that instead and attach it. Either way, the timesheet should show the days and miles, and the invoice should multiply them by the stated rate. Nothing else. Keep fuel receipts and hotel folios on file even when you bill a flat rate, because some clients audit reimbursables after the job and ask to see the underlying costs."
+   ]
+  },
+  {
+   "id": "invoice",
+   "h2": "Anatomy of an NDT invoice that gets paid",
+   "paragraphs": [
+    "Accounts payable teams at large owners process thousands of invoices. They pay quickly when an invoice matches a purchase order and the supporting documents are attached, and they hold it when anything does not match. Structure your invoice to mirror the quote line by line."
+   ],
+   "bullets": [
+    "**Header:** your company details, invoice number, date, client name, purchase order number and job reference.",
+    "**Period:** the dates covered, matching the attached timesheets.",
+    "**Labour lines:** straight time and overtime hours per role at the quoted rates.",
+    "**Unit lines:** welds, CMLs or reports completed, if the quote used unit rates.",
+    "**Standby and extras:** each with the change order or client approval reference.",
+    "**Reimbursables:** per diem days, mileage and consumables on the quoted basis.",
+    "**Attachments:** signed timesheets and a report list with report numbers.",
+    "**Terms:** payment terms from the quote and remittance details."
+   ]
+  },
+  {
+   "id": "disputes",
+   "h2": "The five most common reasons NDT invoices are disputed",
+   "paragraphs": [
+    "In order of frequency in most small companies: hours not signed by the client; standby charged without a record of who caused the delay; overtime billed when the quote did not mention it; travel calculated on a different basis from the quote; and report revisions charged when the quote included a round of comments. Every one of these is solved before the invoice, at the timesheet and quotation stage. If a dispute does happen, respond with the signed timesheet and the quote clause, not a general explanation.",
+    "Level III review time is another grey area. If a client asks for procedure approval or report review by a Level III, show it as its own line with its own approval. Companies that use an [outsourced ASNT NDT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) for that work should pass the same detail through so the client sees what was reviewed and when."
+   ]
+  },
+  {
+   "id": "close",
+   "h2": "A weekly billing routine for a small NDT company",
+   "paragraphs": [
+    "Monthly invoicing is too slow for most small inspection businesses, because payroll goes out every week or two while client payment terms run 30 days or longer. A weekly routine keeps cash moving and catches problems while memories are fresh."
+   ],
+   "bullets": [
+    "**Monday:** collect every signed timesheet from the previous workweek; chase any missing signatures the same day.",
+    "**Tuesday:** check each line against the quote: right rates, overtime on the agreed basis, standby supported by a note or change order.",
+    "**Wednesday:** run payroll from the same approved timesheets, so pay and billing use identical hours.",
+    "**Thursday:** issue invoices per purchase order with timesheets and the report list attached.",
+    "**Friday:** review the aged receivables list and call about anything past terms; a polite call at day 35 beats a letter at day 90."
+   ]
+  },
+  {
+   "id": "system",
+   "h2": "From quote to timesheet to invoice in one system",
+   "paragraphs": [
+    "The free [NDT ERP](/free-erp) on NDT-Connect covers quotes, jobs, timesheets and invoices, so the rates you quoted are the rates the invoice uses, and daily hours roll up to the job without retyping. Reports for the same job can be produced in [Digital NDT Reporting](/free-tools/digital-ndt-reporting) on your letterhead, and the report list attached to the invoice matches what the client already received. If you are reorganising your back office more broadly, general [NDT consulting](https://atlantisndt.com/consulting) can help align procedures, records and client requirements.",
+    "Getting paid starts with getting hired. [List your company free on NDT-Connect](/claim) so owners and engineering contractors searching the [provider directory](/find-providers) can find your methods and service area."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What must an NDT timesheet record?",
+   "a": "For non-exempt employees, hours worked each day and total hours each workweek, plus pay basis and earnings in payroll [1]. Clients also need job, PO, task split, travel and a daily sign-off."
+  },
+  {
+   "q": "How long should timesheets be kept?",
+   "a": "The DOL says payroll records at least three years and time cards two years [1]; the IRS says employment tax records at least four years [5]. Four years is a safe minimum."
+  },
+  {
+   "q": "Can overtime be averaged over a two-week turnaround?",
+   "a": "No. Overtime is calculated per fixed workweek and hours cannot be averaged across weeks [2]."
+  },
+  {
+   "q": "Are digital timesheets and e-signatures valid?",
+   "a": "Yes. Under the E-SIGN Act an electronic signature or record cannot be denied legal effect solely because it is electronic [4]."
+  },
+  {
+   "q": "How should NDT companies bill travel?",
+   "a": "On a stated basis such as GSA per diem rates [3] and the IRS standard mileage rate [9], or the client's own travel policy."
+  },
+  {
+   "q": "What paperwork do I need from subcontract technicians?",
+   "a": "A Form W-9 for tax reporting [8], their own daily timesheets, and evidence of certification under your written practice. Check classification carefully [7]."
+  },
+  {
+   "q": "Why do refinery clients reject NDT invoices?",
+   "a": "Most often because the invoice does not match the purchase order or lacks signed timesheets for the hours billed."
+  }
+ ],
+ "references": [
+  {
+   "title": "U.S. DOL — Fact Sheet #21: Recordkeeping requirements under the FLSA",
+   "url": "https://www.dol.gov/agencies/whd/fact-sheets/21-flsa-recordkeeping"
+  },
+  {
+   "title": "U.S. DOL — Fact Sheet #23: Overtime pay requirements of the FLSA",
+   "url": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay"
+  },
+  {
+   "title": "GSA — Per diem rates",
+   "url": "https://www.gsa.gov/travel/plan-book/per-diem-rates"
+  },
+  {
+   "title": "15 U.S.C. 7001 — Electronic signatures and records (Cornell LII)",
+   "url": "https://www.law.cornell.edu/uscode/text/15/7001"
+  },
+  {
+   "title": "IRS — How long should I keep records?",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records"
+  },
+  {
+   "title": "API — RP 755 fact sheet (fatigue risk management)",
+   "url": "https://API.org/-/media/Files/Oil-and-Natural-Gas/Refining/Process Safety/RP-755-Fact-Sheet.pdf"
+  },
+  {
+   "title": "U.S. DOL — Misclassification of employees as independent contractors",
+   "url": "https://www.dol.gov/agencies/whd/flsa/misclassification"
+  },
+  {
+   "title": "IRS — About Form W-9",
+   "url": "https://www.irs.gov/forms-pubs/about-form-w-9"
+  },
+  {
+   "title": "IRS — Standard mileage rates",
+   "url": "https://www.irs.gov/tax-professionals/standard-mileage-rates"
+  }
+ ],
+ "related": [
+  {
+   "label": "Free NDT ERP (quotes, jobs, timesheets, invoices)",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Digital NDT Reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free Certificate Manager",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  }
+ ]
+}

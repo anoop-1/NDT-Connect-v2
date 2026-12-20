@@ -1,0 +1,349 @@
+{
+ "slug": "everett-wa",
+ "kind": "city",
+ "city": "Everett",
+ "region": "Washington",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Pipeline, Tank and Plant Equipment Reporting in Everett, Washington",
+ "metaTitle": "Digital Twin Pipeline & Tank Reports in Everett, WA",
+ "description": "Show UT thickness from Everett-area pipeline digs, terminal tanks, boilers and plant vessels on colour-coded 3D twins. Free for NDT providers and asset owners.",
+ "quickAnswer": "Everett's NDT market is led by Boeing's 1,025-acre site [1], but aircraft parts are not a thickness-twin job. The twin fits the area's industrial steel: the 400-mile Olympic Pipeline corridor from Puget Sound refineries to Portland [4], tanks inspected under API 653 [7], and plant boilers under Washington L&I [8]. Digital Twin Reporting by Atlantis NDT loads ultrasonic readings from those assets onto 3D models coloured by wall loss, saved to your account and exportable as PDF, CSV, JSON or GLB. It is free to try.",
+ "keyFacts": [
+  {
+   "label": "Boeing Everett site",
+   "value": "1,025 acres; 472 million cubic foot main building [1]"
+  },
+  {
+   "label": "Fuel corridor",
+   "value": "Olympic Pipeline, 400 miles, Puget Sound refineries to Portland [4]"
+  },
+  {
+   "label": "Pipeline inspection",
+   "value": "UTC inspects 710 miles of interstate hazardous liquid lines in Washington [5]"
+  },
+  {
+   "label": "Boilers",
+   "value": "Washington L&I issues Certificates of Inspection [8]"
+  },
+  {
+   "label": "Radiographer rules",
+   "value": "WAC 246-243-130: certification plus two months OJT [11]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Products pipeline",
+  "Terminal tanks",
+  "Plant boilers",
+  "Pressure vessels and autoclaves",
+  "Heat exchangers"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "Where thickness twins fit in an aerospace city",
+   "paragraphs": [
+    "Everett is known for aircraft. Boeing's main assembly building there encloses 472 million cubic feet on a 1,025-acre site [1], Boeing planned to open a 737 MAX North Line at the site in summer 2026 [2], and the 767 Freighter is due to end in 2027 while KC-46A tanker production continues [3]. Most NDT in the city is production and supplier inspection of new parts, which is about cracks, bonds and defects, not wall loss.",
+    "A thickness twin is not the tool for that work, and this page does not suggest otherwise. Its place in Everett is with the industrial steel that keeps the region running: the fuel pipeline corridor that passes through Snohomish County, the terminal tanks along it, and the boilers, pressure vessels and heat exchangers in plants and utilities across the county. Those assets are gauged again and again, and the readings are worth more when each survey can be laid over the last.",
+    "Digital Twin Reporting by Atlantis NDT does exactly that. It is free to try for NDT providers and oil and gas asset owners, and it shows ultrasonic thickness readings as wall loss on a 3D model."
+   ]
+  },
+  {
+   "id": "tool",
+   "h2": "What the tool does",
+   "paragraphs": [
+    "The tool runs at dt.atlantisndt.com and needs a free Atlantis account. Five models are built in: storage tank, heat exchanger, pipeline, boiler and condenser. A user can also upload a custom GLB model.",
+    "Readings are uploaded as CSV. Spreadsheets kept in Excel must be saved as CSV first, because .xlsx files are not accepted. For a tank shell, a Location column holds heights (h1, h2 and so on) and reading columns hold points around the shell (S1, S2 and so on). For exchanger tubes, each row has a tube ID, axial position, clock position, nominal and measured thickness.",
+    "The tool calculates wall loss against the nominal and colours the model in minor, moderate, severe and critical bands that the user can adjust. Twins are saved to the account and export as a PDF report, CSV or JSON data, or a GLB model. It does not calculate corrosion rate, remaining life, minimum thickness or inspection intervals. Those calls belong to the qualified inspector under the governing code."
+   ]
+  },
+  {
+   "id": "pipeline",
+   "h2": "The Olympic Pipeline corridor",
+   "paragraphs": [
+    "According to EIA, Puget Sound's five refineries have roughly 650,000 barrels per calendar day of distillation capacity, and the 400-mile Olympic Pipeline carries their products from Ferndale and Anacortes down the Sound to Portland, with deliveries to Seattle, Tacoma and Sea-Tac airport along the way [4]. That corridor passes Everett, and pump stations, valve sites and integrity digs along it create steady thickness work.",
+    "Washington's Utilities and Transportation Commission inspects the Washington portions of interstate hazardous liquid pipelines, while federal pipeline safety officials set the standards and take enforcement action [5]. The UTC counts 710 miles of interstate hazardous liquid pipeline in the state and says major pipelines are scheduled for inspection at least annually [5].",
+    "Above-ground pipe at stations and readings from excavated sections can be loaded to the built-in pipeline model, one row per location and one column per clock position. Name locations by the operator's stationing or dig number so the twin ties back to pipeline records. The raw in-line inspection data and the operator's assessment stay where they belong; the twin shows the field readings clearly.",
+    "Dig sites are short-lived. Once the pipe is recoated and backfilled, nobody will see that steel again until the next excavation. Loading the readings the same day, with the dig number and stationing as the twin name, means the operator gets a picture of the exposed section that can be filed with the dig report and found again years later."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Terminal and breakout tanks along the corridor",
+   "paragraphs": [
+    "Tanks that store product along the corridor are inspected under API 653. Where a tank is a breakout tank on a regulated hazardous liquid pipeline, 49 CFR 195.432 requires inspection under API Std 653 and bars the standard's risk-based interval option [6]. API certifies API 653 inspectors for in-service aboveground storage tanks [7].",
+    "Shell readings fit the built-in storage tank model with the h1/S1 layout. Floor prove-up readings after an MFL scan can be uploaded to the same tank record. Using the terminal's tank numbers as twin names and keeping the reading grid fixed lets an inspector compare outages directly."
+   ]
+  },
+  {
+   "id": "plants",
+   "h2": "Boilers, pressure vessels and exchangers in Snohomish County plants",
+   "paragraphs": [
+    "In Snohomish County, as elsewhere in the state, boilers and pressure vessels answer to the Labor and Industries boiler program; L&I issues a Certificate of Inspection once the final inspection is done, and owners deal with the inspector named on their permit [8]. Thickness surveys of boiler tubes and drums support those inspections, and the built-in boiler model is made for them.",
+    "Pressure vessels, including the curing autoclaves used in composite manufacturing, air receivers and process vessels, can use a custom GLB model, or the storage tank model where the shape is a plain cylinder. Heat exchangers and condensers in utilities and process plants fit their own built-in models with tube-by-tube files. API certifies API 510 inspectors for the maintenance, inspection, repair and alteration of pressure vessels on a three-year term [9]; an inspector of that kind, or the jurisdiction's inspector, makes the fitness decisions, not the twin.",
+    "Many of these owners do not employ an inspector. A twin that a small NDT provider hands over as a PDF, with the CSV kept as the raw record, gives such an owner something readable and something the next provider can compare against."
+   ]
+  },
+  {
+   "id": "aero",
+   "h2": "What about aircraft and supplier parts?",
+   "paragraphs": [
+    "Aerospace production and supplier NDT is governed by customer specifications, and maintenance NDT runs through repair stations certificated under 14 CFR Part 145, where nondestructive inspection, testing and processing is a limited rating [13]. That work is mostly about cracks, disbonds and inclusions in new or in-service parts, and its records follow the customer's or the approved data's format.",
+    "Digital Twin Reporting is not designed for that and should not be presented as an aerospace inspection record. Where an aerospace site does have industrial assets, such as boilers, compressed air receivers, cooling water piping or fuel tanks, those can be gauged and twinned like any other plant equipment. Production changes, such as the North Line opening and the end of 767 Freighter production [2][3], may change which plant assets are busiest, but the thickness approach stays the same."
+   ]
+  },
+  {
+   "id": "models",
+   "h2": "Choosing a model for Everett assets",
+   "paragraphs": [
+    "The table matches asset groups in and around Everett with a suggested model."
+   ],
+   "table": {
+    "caption": "Everett asset groups and suggested twin models",
+    "head": [
+     "Asset group",
+     "Local context (cited)",
+     "Model"
+    ],
+    "rows": [
+     [
+      "Products pipeline at stations and digs",
+      "Olympic Pipeline, 400 miles from Puget Sound refineries to Portland [4]",
+      "Built-in pipeline"
+     ],
+     [
+      "Terminal and breakout tanks",
+      "API 653 and 49 CFR 195.432 [6]",
+      "Built-in storage tank"
+     ],
+     [
+      "Plant boilers",
+      "Washington L&I boiler program [8]",
+      "Built-in boiler"
+     ],
+     [
+      "Pressure vessels and autoclaves",
+      "API 510-type inspection [9]",
+      "Custom GLB or storage tank model"
+     ],
+     [
+      "Exchangers and condensers",
+      "Utility and process plant equipment",
+      "Built-in heat exchanger or condenser"
+     ],
+     [
+      "Aircraft parts",
+      "Customer specifications and Part 145 [13]",
+      "Not a thickness twin use"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "example",
+   "h2": "A worked example: a small terminal tank",
+   "paragraphs": [
+    "Suppose an NDT provider gauges a vertical product tank at a terminal north of Seattle. The shell has four courses, and the owner wants eight readings around each course at fixed compass points. The CSV then has a Location column with h1 to h4, one per course from the bottom, and eight reading columns, S1 to S8, starting at the north mark and going clockwise. The nominal thickness for each course comes from the original tank data sheet.",
+    "After upload, the model shows each reading in its band. If two adjacent readings on the bottom course near the water draw-off fall into the severe band, the owner sees that at a glance and can ask the tank inspector to look closely at that area during the next out-of-service inspection. The provider exports the PDF for the owner's file and keeps the CSV.",
+    "Two years later, another provider gauges the same points. Because the location names and compass start are written on the earlier PDF, the new survey lines up point for point, and the two saved twins can be compared. The inspector, not the tool, then works out the corrosion rate and the next interval under API 653."
+   ],
+   "table": {
+    "caption": "Example CSV layout for a four-course tank shell (illustrative values)",
+    "head": [
+     "Location",
+     "S1",
+     "S2",
+     "S3",
+     "...",
+     "S8"
+    ],
+    "rows": [
+     [
+      "h1",
+      "0.312",
+      "0.305",
+      "0.298",
+      "...",
+      "0.309"
+     ],
+     [
+      "h2",
+      "0.262",
+      "0.260",
+      "0.258",
+      "...",
+      "0.261"
+     ],
+     [
+      "h3",
+      "0.251",
+      "0.249",
+      "0.250",
+      "...",
+      "0.252"
+     ],
+     [
+      "h4",
+      "0.248",
+      "0.247",
+      "0.249",
+      "...",
+      "0.250"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rules",
+   "h2": "Radiography and personnel",
+   "paragraphs": [
+    "Thickness gauging is ultrasonic and needs no radiation licence. Washington is an NRC Agreement State [10], and under WAC 246-243-130 a licensee may not let anyone act as a radiographer until that person is certified, trained in the required subjects, has completed at least two months of on-the-job training and has passed written or oral and practical examinations [11]. That matters when weld radiography is part of a plant or pipeline scope.",
+    "Readings for a twin should be taken to a written procedure based on a recognised practice. ASTM E797 covers manual contact pulse-echo thickness measurement at temperatures up to 93 °C (200 °F) [12]; hot equipment needs a procedure and probes suited to the temperature."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A routine that keeps surveys comparable",
+   "paragraphs": [
+    "The tool is only as good as the data loaded into it. Most problems with comparing surveys come from small inconsistencies: a different start point around the shell, a renamed location, a nominal taken from a different document or a band limit changed between surveys. Each one makes colours shift for reasons that have nothing to do with the steel. A short checklist, used every time, removes most of that noise."
+   ],
+   "bullets": [
+    "Fix reading locations and names with the owner before the first survey, and keep them.",
+    "Record the nominal thickness and its source for every component.",
+    "Note the gauge, calibration block, procedure and technician on each survey.",
+    "Save the sheet as CSV (not .xlsx) and upload it under the asset tag.",
+    "Use one set of band limits per asset class and print them on the PDF.",
+    "Give the owner the PDF and keep the CSV or JSON as the raw record."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Everett NDT companies",
+   "paragraphs": [
+    "Everett firms that split their time between aerospace suppliers and industrial clients can use the tool for the industrial side at no cost. Technicians building hours for new methods can look at [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online), and experienced staff aiming for a Level III role can see [ASNT Level III exam preparation](https://atlantisndt.com/asnt-level-iii-training). Inspectors preparing for pressure vessel work can review [API 510 exam preparation](https://atlantisndt.com/api-510-training). Everett providers can list their company free on NDT-Connect, and owners looking for a gauging crew can request one through the site."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Everett NDT providers?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I use it for aircraft part inspection records?",
+   "a": "No. It is built for ultrasonic thickness surveys of industrial assets. Aerospace NDT records follow the customer's specification or approved data."
+  },
+  {
+   "q": "Which Everett assets suit it best?",
+   "a": "Pipeline stations and digs on the products corridor, terminal tanks, plant boilers, pressure vessels, heat exchangers and condensers."
+  },
+  {
+   "q": "Does it calculate remaining life or inspection intervals?",
+   "a": "No. It does not calculate corrosion rate, remaining life, minimum thickness or intervals. The qualified inspector does that under the code."
+  },
+  {
+   "q": "What file format do readings need?",
+   "a": "CSV. Save Excel sheets as CSV first; direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Can I upload a model of an autoclave or receiver?",
+   "a": "Yes. Upload a custom GLB model, or use the storage tank model for a plain cylinder."
+  },
+  {
+   "q": "What can I export?",
+   "a": "PDF reports, CSV or JSON data and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "Boeing — Boeing's largest site located in Everett, Wash.",
+   "url": "https://boeing.mediaroom.com/2007-05-01-Boeings-Largest-Site-Located-in-Everett-Wash."
+  },
+  {
+   "title": "Boeing — North Line team readies Everett for 737 MAX production",
+   "url": "https://www.boeing.com/features/2026/04/north-line-team-readies-everett-for-737-max-production"
+  },
+  {
+   "title": "The Daily Herald — Boeing will stop production of the Everett-built 767 in 2027",
+   "url": "https://www.heraldnet.com/news/boeing-will-stop-production-of-the-everett-built-767-in-2027"
+  },
+  {
+   "title": "US EIA — Pacific Northwest refineries supply transportation fuel across the West Coast",
+   "url": "https://eia.gov/todayinenergy/detail.php?id=68584"
+  },
+  {
+   "title": "Washington UTC — Pipeline safety in Washington State",
+   "url": "https://www.utc.wa.gov/pipeline-safety-washington-state"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432 Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "API — API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  },
+  {
+   "title": "Washington L&I — Boiler permits, fees and inspections",
+   "url": "https://lni.wa.gov/licensing-permits/boilers/permits-fees-inspections"
+  },
+  {
+   "title": "API — API 510 Pressure Vessel Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api510"
+  },
+  {
+   "title": "US NRC — Agreement States",
+   "url": "https://www.nrc.gov/agreement-states"
+  },
+  {
+   "title": "Washington State Legislature — WAC 246-243-130, Training and certification of radiographers",
+   "url": "https://lawfilesext.leg.wa.gov/Law/WAC/WAC%20246%20%20TITLE/WAC%20246%20-243%20%20CHAPTER/WAC%20246%20-243%20-130.htm"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "eCFR — 14 CFR Part 145, Repair Stations",
+   "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-H/part-145"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Anacortes",
+   "href": "/digital-twin-reporting/anacortes-wa"
+  },
+  {
+   "name": "Portland",
+   "href": "/digital-twin-reporting/portland-or"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Everett",
+   "href": "/ndt-services/everett-wa"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free calibration reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Free certificate manager",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  }
+ ]
+}

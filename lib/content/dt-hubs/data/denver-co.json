@@ -1,0 +1,327 @@
+{
+ "slug": "denver-co",
+ "kind": "city",
+ "city": "Denver",
+ "region": "Colorado",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery and Tank Reporting in Denver, Colorado",
+ "metaTitle": "Digital Twin Refinery & Tank Reports in Denver, CO",
+ "description": "Digital twin reporting for Commerce City refinery piping, exchangers and tanks and Front Range terminals. Upload UT thickness CSVs and see wall loss in 3D.",
+ "quickAnswer": "Denver's thickness survey work centers on one site: Suncor's two Commerce City plants, which hold all of Colorado's operable refining capacity at 103,000 barrels per calendar day [1] and run heavy Canadian crude [2]. Their piping, exchangers and tanks fall under OSHA process safety management [7], and breakout tanks on regulated liquid lines under 49 CFR 195.432 and API Std 653 [8]. Digital Twin Reporting by Atlantis NDT lets Denver contractors and owners load those surveys as CSV files and see wall loss color-coded on a 3D model, free to try with an Atlantis account.",
+ "keyFacts": [
+  {
+   "label": "Refining",
+   "value": "Suncor Commerce City East 36,000 + West 67,000 b/cd = 103,000 b/cd [1]"
+  },
+  {
+   "label": "Crude slate",
+   "value": "Upgraded in 2006 to process Canadian oil sands crude [2]"
+  },
+  {
+   "label": "Process safety",
+   "value": "OSHA 29 CFR 1910.119 mechanical integrity [7]"
+  },
+  {
+   "label": "Tanks",
+   "value": "Breakout tanks inspected yearly, max 15 months; API Std 653 [8]"
+  },
+  {
+   "label": "Climate",
+   "value": "10th most hail-prone US city; large daily temperature swings [3]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery piping",
+  "Heat exchangers",
+  "Storage tanks",
+  "Gas pipelines",
+  "Boilers"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "The Denver assets that need thickness surveys",
+   "paragraphs": [
+    "Colorado has one refining site, and it sits on the north edge of Denver. Of the 103,000 barrels per calendar day of refining capacity EIA counted in Colorado at the start of 2026, Suncor's West plant accounts for 67,000 and its East plant for 36,000; no third refinery appears [1]. Suncor bought the west plant from ConocoPhillips in 2003 and the east plant from Valero in 2005, then completed the $445 million Project Odyssey in 2006 so the combined site could meet diesel sulfur limits and run Canadian oil sands crude [2].",
+    "Around that refinery are the terminals, tank farms and pipelines that move crude in and products out, and further afield the gas transmission systems that cross the state. El Paso Natural Gas, a Kinder Morgan company based in Colorado Springs, runs a 10,140-mile network that draws on the San Juan Basin, which extends into Colorado [6]. Those are the assets whose thickness data fits a twin.",
+    "Denver's other big inspection customers, the space companies in the southern suburbs [5] and the aircraft at Denver International Airport [4], use NDT on parts and airframes. The twin's built-in models are for fixed equipment, so their link to this tool is the plant that keeps those sites running, not the hardware they build or fly."
+   ],
+   "table": {
+    "caption": "Denver assets and twin fit",
+    "head": [
+     "Asset",
+     "What is there",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Suncor Commerce City West",
+      "67,000 b/cd [1]",
+      "Pipeline, heat exchanger, storage tank, boiler"
+     ],
+     [
+      "Suncor Commerce City East",
+      "36,000 b/cd [1]",
+      "Pipeline, heat exchanger, storage tank, boiler"
+     ],
+     [
+      "Products terminals and tank farms",
+      "Serving the refinery and Front Range market",
+      "Storage tank"
+     ],
+     [
+      "Gas transmission",
+      "El Paso Natural Gas, 10,140 miles, San Juan supply [6]",
+      "Pipeline"
+     ],
+     [
+      "Aerospace and airport",
+      "Lockheed Martin Space, DEN [4][5]",
+      "Facility plant only"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "crude",
+   "h2": "Why a heavy, sour crude slate makes trending matter",
+   "paragraphs": [
+    "A refinery built to process oil sands crude [2] sees sulfur and naphthenic acids in its hot crude and vacuum circuits, high-temperature hydrogen in hydroprocessing, and wet H2S in sour water and amine systems. Some of those mechanisms thin metal steadily; others thin it fast in narrow zones, such as an elbow downstream of an injection point. A single survey shows where metal is thin today. Several surveys on the same grid show where it is thinning, which is what an inspection group plans around.",
+    "That is the practical case for a twin at a site like Commerce City. Each circuit or vessel keeps its own model, each survey is uploaded to the same reading layout, and the color map shows whether the low readings are spreading, staying put or appearing somewhere new. The twin does not calculate the corrosion rate; the inspector does that from the readings and dates under the applicable code. The model simply makes the pattern hard to miss."
+   ]
+  },
+  {
+   "id": "psm",
+   "h2": "What process safety rules ask of the records",
+   "paragraphs": [
+    "Because Commerce City units hold far more than 10,000 pounds of flammable liquid, the plant is covered by OSHA's process safety management rule [7]. Its mechanical integrity paragraph covers pressure vessels, storage tanks, piping, relief and vent systems, emergency shutdown systems, controls and pumps, and requires inspections and tests to follow recognized and generally accepted good engineering practice [7]. Each inspection must be documented with its date, the inspector's name, the equipment identifier, a description of the work and the results [7].",
+    "Those five items are the minimum a twin-based report should carry. Name each twin with the plant equipment number, record the survey date and the technician in the PDF, and keep the gauge serial and calibration reference in the signed NDT report that goes with it. A 3D picture with no equipment tag or inspector name does not help an owner show compliance; the same picture inside a complete record does.",
+    "In refinery practice the recognized codes are API 510 for vessels, API 570 for piping and API 653 for tanks. Technicians moving into inspector roles at the plant can prepare for [API 570 piping inspector certification](https://atlantisndt.com/api-570-training)."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Process piping circuits on the pipeline model",
+   "paragraphs": [
+    "Refinery piping is inspected by circuit, with condition monitoring locations fixed on isometric drawings. The pipeline model in the twin suits a single circuit: readings run along the line, and each upload shows where wall loss sits relative to nominal. Keep the CSV rows in the same order as the condition monitoring locations so a reader can match the model to the isometric.",
+    "Use one twin per circuit and name it the way the plant names the circuit. When a section is replaced during a turnaround, start a new twin or record the replacement clearly, because readings on new pipe compared with the old nominal will look like no loss at all and can hide the history.",
+    "Where a circuit has an odd geometry, such as a complex header or a vessel nozzle arrangement, a custom GLB model built from the drawing can carry the readings instead of a generic shape. That keeps the picture recognizable to the plant inspector."
+   ]
+  },
+  {
+   "id": "exchangers",
+   "h2": "Exchanger bundles at turnaround",
+   "paragraphs": [
+    "Turnarounds at Commerce City bring exchanger bundles out for cleaning and tube inspection. Eddy current, remote field and IRIS methods each produce wall thickness or wall loss values by tube. The heat exchanger model takes those as a CSV with tube ID, axial position, clock position, nominal and measured columns, so each tube can be followed along its length and around its wall.",
+    "Load each bundle into its own twin and keep the tube numbering identical to the tubesheet map used on site. At the next turnaround, the new survey on the same model shows at once whether damage is concentrated in a pass, near the inlet or at baffle supports, and whether tubes that were plugged last time sit next to new problem tubes."
+   ],
+   "table": {
+    "caption": "Exchanger CSV layout",
+    "head": [
+     "Column",
+     "Content"
+    ],
+    "rows": [
+     [
+      "Tube ID",
+      "Tube number from the tubesheet map"
+     ],
+     [
+      "Axial position",
+      "Distance from the reference tubesheet"
+     ],
+     [
+      "Clock position",
+      "Orientation around the tube"
+     ],
+     [
+      "Nominal",
+      "Design tube wall"
+     ],
+     [
+      "Measured",
+      "Recorded thickness"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tanks",
+   "h2": "Terminal and refinery tanks",
+   "paragraphs": [
+    "Federal liquid pipeline rules call for a yearly integrity check of every in-service steel breakout tank, with a ceiling of 15 months between checks, and point to API Std 653 for atmospheric and low-pressure tanks [8]. Refinery tanks inside the plant fence fall under the site's mechanical integrity program instead [7]. Either way, the data is shell thickness by height and bearing, plus floor data when a tank is out of service.",
+    "The storage tank model reads shell data as a Location column (h1, h2 and so on) with reading columns S1, S2 and onward. Decide whether h means a shell course or a fixed height band, fix the S bearings to a marked datum, and enter the nominal thickness for each course you report. Save the Excel sheet as CSV before upload; direct .xlsx upload is not supported."
+   ]
+  },
+  {
+   "id": "hail",
+   "h2": "Hail, cold mornings and surveys you have to repeat",
+   "paragraphs": [
+    "Hail is a real risk here: three of the ten most expensive hailstorms in US history hit Denver, and the city is tenth on the national list for hail exposure. Its recorded temperatures span −29 °F to 105 °F, with wide swings in a single day [3]. Hail damages tank roofs, insulation jacketing and coatings. Damaged jacketing lets water in, and wet insulation is where corrosion under insulation starts.",
+    "After a severe hail event an owner often adds thickness checks on exposed piping and tank shells to the next round. With a saved twin, those readings go onto the same model as last year's and the comparison is immediate. Cold mornings bring a second issue: ultrasonic velocity changes with temperature, so readings on a cold shell and a calibration block at truck-cab temperature can disagree. Note the surface temperature in the report so the inspector reading the twin knows how the data was taken."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Choosing the color bands",
+   "paragraphs": [
+    "Each reading is colored by wall loss against the nominal in four adjustable bands: minor, moderate, severe and critical. Agree the thresholds with the refinery inspection group, write them into the report, and keep them fixed for every survey of the same equipment.",
+    "The bands are a display choice, not an acceptance criterion. The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Under API 510, 570 and 653 those calculations belong to the qualified inspector. A reading in the critical band means the inspector should look at it first, not that the component has failed."
+   ]
+  },
+  {
+   "id": "gas",
+   "h2": "Gas transmission digs on the Front Range",
+   "paragraphs": [
+    "Integrity digs on gas transmission lines produce a different kind of thickness data: a short exposed length of pipe, measured in a grid around and along the excavation, often alongside crack checks and coating assessment. El Paso Natural Gas, headquartered in Colorado Springs, carries gas from the Permian and San Juan basins to markets across the Southwest and California [6], and lines like it are where much of the region's pipeline NDE happens.",
+    "The pipeline model can hold a dig's readings if the crew records them in a consistent order along the pipe. Name each twin by line and station or milepost so a later dig on the same line is easy to find. A dig report from the twin is a picture of measured wall loss at that site; whether the pipe needs repair is decided by the operator's engineers under its own procedures and the federal rules that apply."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "Twin workflow on a Commerce City job",
+   "paragraphs": [
+    "A survey that ends in a twin usually follows these steps:"
+   ],
+   "bullets": [
+    "Get the circuit, vessel, bundle or tank list with equipment numbers and nominal thicknesses from the owner.",
+    "Fix the reading grid and band thresholds before the crew mobilizes.",
+    "Record readings in a sheet in the tool's layout and save it as CSV.",
+    "Upload to the named twin, check the map for entry errors, and compare with the previous survey.",
+    "Export the PDF report, the data as CSV or JSON and the model as GLB, and send them with the signed NDT report.",
+    "Leave the twin saved in the account for the next turnaround."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Denver contractors and plant owners",
+   "paragraphs": [
+    "Denver contractors often move between refinery work and other sectors, which means procedures and data formats differ from client to client. Delivering thickness data in one twin-ready CSV layout is a simple way to make refinery deliverables consistent. Companies short of procedure-writing capacity can get [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) support, with the employer's own Level III approving and controlling the result. Under SNT-TC-1A the employer certifies its own personnel through a written practice [9].",
+    "Owners gain most by asking every contractor for the same layout, so surveys by different crews land on the same model year after year. To find local capacity, see [NDT services in Denver](/ndt-services/denver-co), use [find providers](/find-providers) or [request an inspection](/request-service). Denver NDT firms can [list themselves free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Denver users?",
+   "a": "Yes. It is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Which refinery is in the Denver area?",
+   "a": "Suncor's Commerce City East and West plants, 36,000 and 67,000 barrels per calendar day, the only operable refining capacity in Colorado [1]."
+  },
+  {
+   "q": "Can the twin calculate corrosion rates for PSM records?",
+   "a": "No. It shows wall loss against nominal. Corrosion rate, remaining life, minimum thickness and intervals are the qualified inspector's calculations. PSM requires each inspection to be documented with date, inspector, equipment, work and results [7]."
+  },
+  {
+   "q": "How do I load exchanger tube data?",
+   "a": "Use a CSV with tube ID, axial position, clock position, nominal and measured columns, one twin per bundle."
+  },
+  {
+   "q": "Can I upload an .xlsx file?",
+   "a": "No. Save the sheet as CSV first."
+  },
+  {
+   "q": "Does it help after a hail storm?",
+   "a": "Yes, as a comparison. Reload readings at the same points onto the saved twin and compare with the last survey. Denver is among the most hail-prone US cities [3]."
+  },
+  {
+   "q": "Can I model the aerospace parts made in Denver?",
+   "a": "No. The built-in models are storage tank, heat exchanger, pipeline, boiler and condenser, plus a custom GLB upload for fixed equipment."
+  },
+  {
+   "q": "What does the client receive?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as GLB, which opens in common free viewers."
+  }
+ ],
+ "references": [
+  {
+   "title": "US EIA — Refinery Capacity 2026, Table 3: Capacity of operable petroleum refineries by state as of January 1, 2026",
+   "url": "https://www.eia.gov/petroleum/refinerycapacity/table3.pdf"
+  },
+  {
+   "title": "Wikipedia — Commerce City, Colorado (Suncor refinery history)",
+   "url": "https://en.wikipedia.org/wiki/Commerce_City,_Colorado"
+  },
+  {
+   "title": "Wikipedia — Denver (economy and climate)",
+   "url": "https://en.wikipedia.org/wiki/Denver"
+  },
+  {
+   "title": "Wikipedia — Denver International Airport",
+   "url": "https://en.wikipedia.org/wiki/Denver_International_Airport"
+  },
+  {
+   "title": "Wikipedia — Lockheed Martin Space",
+   "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_Space"
+  },
+  {
+   "title": "Wikipedia — El Paso Natural Gas",
+   "url": "https://en.wikipedia.org/wiki/El_Paso_Natural_Gas"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119, Process safety management of highly hazardous chemicals",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "ASNT — Employer-based certification programs",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Phoenix",
+   "href": "/digital-twin-reporting/phoenix-az"
+  },
+  {
+   "name": "Oklahoma City",
+   "href": "/digital-twin-reporting/oklahoma-city-ok"
+  },
+  {
+   "name": "El Paso",
+   "href": "/digital-twin-reporting/el-paso-tx"
+  },
+  {
+   "name": "Midland",
+   "href": "/digital-twin-reporting/midland-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Denver",
+   "href": "/ndt-services/denver-co"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

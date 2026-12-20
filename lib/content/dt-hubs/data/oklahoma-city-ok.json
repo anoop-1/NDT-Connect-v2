@@ -1,0 +1,326 @@
+{
+ "slug": "oklahoma-city-ok",
+ "kind": "city",
+ "city": "Oklahoma City",
+ "region": "Oklahoma",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Oilfield Tank and Pipeline Reporting in Oklahoma City, Oklahoma",
+ "metaTitle": "Digital Twin Tank & Pipeline Reports in Oklahoma City, OK",
+ "description": "Digital twin reporting for Oklahoma City oilfield tanks, gathering lines, boilers and refinery exchangers. Upload UT thickness CSVs and see wall loss in 3D.",
+ "quickAnswer": "Oklahoma City sits on an active oil field [2], and the state's intrastate pipeline network is large: the Corporation Commission oversees more than 258 gas and 33 hazardous liquid operators and over 50,381 miles of line [4]. Federal rules added an estimated 425,000 miles of onshore gas gathering under oversight in 2021 [8], and five refineries within driving distance hold 543,800 barrels per calendar day [3]. Digital Twin Reporting by Atlantis NDT lets Oklahoma City crews load tank, pipeline, boiler and exchanger thickness surveys as CSV and see wall loss color-coded in 3D, free to try.",
+ "keyFacts": [
+  {
+   "label": "Oil field",
+   "value": "Oil found inside city limits in 1928; still an active field [2]"
+  },
+  {
+   "label": "Intrastate pipelines",
+   "value": "OCC: 258+ gas and 33 liquid operators, 50,381+ miles [4]"
+  },
+  {
+   "label": "Gathering lines",
+   "value": "About 425,000 miles of onshore gas gathering under federal oversight since 2021 [8]"
+  },
+  {
+   "label": "Refineries in reach",
+   "value": "Five Oklahoma refineries, 543,800 b/cd in total [3]"
+  },
+  {
+   "label": "Boilers",
+   "value": "Inspected yearly; high-pressure boilers twice a year [5]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Production tanks",
+  "Gathering lines",
+  "Intrastate pipelines",
+  "Refinery exchangers",
+  "Boilers"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "The Oklahoma City assets that fill a thickness database",
+   "paragraphs": [
+    "Oil was discovered inside Oklahoma City's limits in 1928, the city still sits in an active field with derricks on the State Capitol grounds, and oil, gas and petroleum products remain its largest economic sector [2]. That means wellsite equipment, separators, production tanks, flowlines, gathering systems and compressor stations are spread through and around the metro. All of it corrodes from the inside, and all of it gets measured with an ultrasonic gauge sooner or later.",
+    "Beyond the field, the city is a base for crews who work the state's refineries and transmission lines. EIA lists five operable Oklahoma refineries: Phillips 66 at Ponca City (228,000 barrels per calendar day), Valero at Ardmore (86,000), HF Sinclair's Tulsa West and East plants (85,000 and 70,300) and CVR at Wynnewood (74,500), a total of 543,800 [3]. Each turnaround at those sites produces exchanger, piping and vessel data on a large scale.",
+    "The metro's best-known employer, Tinker Air Force Base, overhauls KC-135, B-52, E-3, E-6 and B-1 aircraft [1]. Airframe and engine NDT runs under military technical data and, at civil repair stations, under 14 CFR Part 145 [6]. The twin does not model aircraft; at sites like these it fits only the facility plant, such as boilers and fuel storage."
+   ],
+   "table": {
+    "caption": "Where Oklahoma City thickness data comes from",
+    "head": [
+     "Asset group",
+     "Context",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Production tanks and separators",
+      "Active field inside and around the city [2]",
+      "Storage tank, custom GLB"
+     ],
+     [
+      "Gathering and intrastate lines",
+      "50,381+ miles under OCC oversight [4]",
+      "Pipeline"
+     ],
+     [
+      "Refinery turnarounds",
+      "Five refineries, 543,800 b/cd [3]",
+      "Heat exchanger, pipeline, storage tank"
+     ],
+     [
+      "Boilers and pressure vessels",
+      "Oklahoma Department of Labor program [5]",
+      "Boiler"
+     ],
+     [
+      "Military depot",
+      "Tinker AFB aircraft overhaul [1]",
+      "Facility plant only"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tanks",
+   "h2": "Production and storage tanks",
+   "paragraphs": [
+    "Lease tanks, water tanks and larger crude storage are the most common thickness survey targets in the field. Internal corrosion from produced water collects on floors and the lower shell, and vapor space corrosion attacks the upper courses and roof. A shell survey shows where loss is concentrated, but only if it is taken at the same positions each time.",
+    "The storage tank model reads shell data in a simple grid: a Location column holding h1, h2, h3 and onward, and reading columns S1, S2, S3 and onward. On a battery of identical lease tanks, fix the convention once: h for height bands from the bottom, S for bearings clockwise from the inlet nozzle, for example. Enter the nominal thickness for the shell, then upload. Save the field sheet as CSV first; the tool does not take .xlsx files.",
+    "Much bigger crude tanks sit an hour or so away at the [Cushing](/ndt-services/cushing-ok) hub, which many metro crews also serve. Where tanks are breakout tanks on a federally regulated line, inspection still follows the operator's program and API Std 653; the twin holds the measured data, not the inspector's conclusions."
+   ]
+  },
+  {
+   "id": "gathering",
+   "h2": "Gathering lines under new federal rules",
+   "paragraphs": [
+    "Since PHMSA's November 2021 gathering rule, roughly 425,000 miles of onshore gas gathering pipe fall under federal oversight; larger rural lines became a newly regulated class, and every onshore gathering operator now files annual and incident reports [8]. Lines that were once lightly documented now need records an auditor can follow.",
+    "That shift is a good reason to start a digital record of wall thickness. The pipeline model takes readings along a run. For gathering systems, a practical approach is one twin per line segment between two fixed points, such as a well pad and a compressor station, with readings at marked locations at low spots, bends and road crossings where water and solids collect. Each survey is uploaded to the same twin, and the color map shows whether loss is spreading.",
+    "The twin does not decide whether a segment must be repaired, replaced or pressure-reduced. That is the operator's decision under its own procedures and the applicable federal and state rules."
+   ]
+  },
+  {
+   "id": "occ",
+   "h2": "Intrastate pipelines and the Corporation Commission",
+   "paragraphs": [
+    "Inside the state, pipeline safety is the job of the Corporation Commission. Its pipeline department oversees upward of 50,381 miles operated by over 258 gas companies and 33 hazardous liquid companies [4]. Its rules span a line's life from design and testing through operation, maintenance and emergencies, and since 2014 it has also policed excavation damage near oil and gas lines [4].",
+    "Operators under that oversight expect contractors to follow the operator's procedures and to produce complete records. A twin-based report can sit alongside the signed NDT report: the PDF shows the readings on the model, and the CSV or JSON export gives the operator raw data for its own integrity system. Name each twin with the operator's line identifier and station or milepost so it can be found again."
+   ]
+  },
+  {
+   "id": "refinery",
+   "h2": "Turnaround crews and exchanger bundles",
+   "paragraphs": [
+    "Oklahoma City sits between the southern refineries at Wynnewood and Ardmore and the northern ones at Ponca City and [Tulsa](/digital-twin-reporting/tulsa-ok) [3]. Turnarounds at those plants bring exchanger bundles out for tube inspection, and tube wall data is where the heat exchanger model is most useful.",
+    "The exchanger CSV has five columns: tube ID, axial position, clock position, nominal and measured. Keep tube IDs identical to the site's tubesheet map and give each bundle its own twin. When the plant asks after the next turnaround whether a bundle is getting worse, the answer is a side-by-side look at two color maps on the same model, rather than a search through two contractors' spreadsheets.",
+    "Refinery piping and vessels at those sites follow API 570 and API 510 inspection practice. Technicians from the metro who want to move from data collection into inspector roles can prepare with [API 510 pressure vessel inspector training](https://atlantisndt.com/api-510-training)."
+   ],
+   "table": {
+    "caption": "Exchanger tube CSV layout",
+    "head": [
+     "Column",
+     "What goes in it"
+    ],
+    "rows": [
+     [
+      "Tube ID",
+      "Tube number from the tubesheet map"
+     ],
+     [
+      "Axial position",
+      "Distance from the reference tubesheet"
+     ],
+     [
+      "Clock position",
+      "Angular position of the reading"
+     ],
+     [
+      "Nominal",
+      "Design tube wall"
+     ],
+     [
+      "Measured",
+      "Recorded wall thickness"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "boilers",
+   "h2": "Boilers and pressure vessels",
+   "paragraphs": [
+    "Boilers in Oklahoma come under the Department of Labor. A standard boiler is inspected yearly and a high-pressure one every six months, while some pressure vessels go three years; the work is done by state or insurance company inspectors holding National Board commissions, and a permit comes before any new or replacement unit [5].",
+    "Field operations, gas plants and facilities such as hospitals and the depot run boilers that fit the twin's boiler model. Record tube readings by wall, elevation and tube number, enter the nominal, and upload. The commissioned inspector still makes the call on the boiler; the twin gives that inspector a clearer view of where the measured loss sits."
+   ]
+  },
+  {
+   "id": "storms",
+   "h2": "Tornado season and post-storm comparisons",
+   "paragraphs": [
+    "Oklahoma City lies in Tornado Alley, with 13 violent tornadoes recorded since 1890, and severe weather peaks from March through June; the city also sees hail, derechos, flooding and ice storms [2]. Storms damage tank roofs, coatings and insulation and can shift lines at crossings. After a damaging storm, the owner's first question is usually whether anything has changed since the last survey.",
+    "A saved twin answers that quickly. Re-take readings at the same positions, upload them to the existing model and compare the maps. Spring storms also break surveys into several visits; upload each completed part as it is finished so the record builds up in one place. In winter, ice can close lease roads for days and cold surfaces push ultrasonic procedures toward their temperature limits, so record surface temperature in the report whenever readings are compared across seasons."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Setting the four bands",
+   "paragraphs": [
+    "Wall loss against the nominal you enter is shown in minor, moderate, severe and critical bands, and the thresholds can be adjusted. Choose them with the owner, write them into the report and keep them fixed for that asset. Thin-walled gathering pipe and thick refinery vessels rarely suit the same thresholds.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Those are the qualified inspector's and engineer's calculations under the governing code or the operator's procedures."
+   ]
+  },
+  {
+   "id": "comparable",
+   "h2": "Making field data from many crews comparable",
+   "paragraphs": [
+    "Oilfield thickness data in Oklahoma is often collected by small crews working for several operators, sometimes on equipment that changes hands when leases are sold. Each change of crew or owner is a chance to lose the thread: readings taken from a different datum, tanks renumbered, segments renamed. A twin is only useful if the same position on the asset has the same label every time.",
+    "Write the conventions down once and attach them to every work order: tank numbering, the datum for shell bearings, the direction of travel along each line, the names of marked reading locations and the nominal thickness for each item. Ask contractors to return the CSV in the tool's layout as well as the signed report. When equipment is sold, the exported CSV, JSON and GLB files go with it, so the new owner starts with a history rather than a blank page.",
+    "Mark what could not be measured. A blank cell for a location under a stuck valve or in standing water is better than a value copied from last year, because a copied number makes the map look complete when it is not."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "Field workflow for an Oklahoma City crew",
+   "paragraphs": [
+    "A survey that ends in a twin usually runs like this:"
+   ],
+   "bullets": [
+    "Get the asset list, line or equipment identifiers and nominal thicknesses from the operator.",
+    "Agree the reading positions and band thresholds before the crew leaves the yard.",
+    "Record readings in the field sheet in the tool's layout, then save as CSV.",
+    "Upload to the named twin and check for obvious entry errors.",
+    "Export the PDF report, the CSV or JSON data and the GLB model, and send them with the signed report.",
+    "Keep the twin saved in the account for the next survey or turnaround."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Oklahoma City NDT companies and operators",
+   "paragraphs": [
+    "For contractors, a twin-ready CSV is an easy addition to the standard deliverable and a clear way to show an operator the result of a survey. The GLB model opens in common free viewers, so the client can review it without signing up.",
+    "Behind every reading is a certified technician. Under SNT-TC-1A the employer certifies its own personnel through a written practice approved with its Level III [7]. Oklahoma City firms setting up that system, or adding methods, can buy [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) support.",
+    "Operators can see [NDT services in Oklahoma City](/ndt-services/oklahoma-city-ok), [find providers](/find-providers) or [request an inspection](/request-service). Local NDT companies can [list themselves free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the tool free for Oklahoma City operators and contractors?",
+   "a": "Yes. Digital Twin Reporting by Atlantis NDT is free to try with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I use it on gathering lines?",
+   "a": "Yes. Use the pipeline model, one twin per segment, with readings at fixed marked locations. Many onshore gathering lines came under federal oversight in 2021 [8]."
+  },
+  {
+   "q": "Who regulates intrastate pipelines in Oklahoma?",
+   "a": "The Oklahoma Corporation Commission Pipeline Safety Department, covering 258+ gas and 33 liquid intrastate operators [4]."
+  },
+  {
+   "q": "Can I upload my field spreadsheet directly?",
+   "a": "Save it as CSV first. Direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Does the twin tell me when a tank or line must be repaired?",
+   "a": "No. It shows wall loss against nominal. Repair decisions, remaining life and intervals belong to the qualified inspector or the operator's engineers."
+  },
+  {
+   "q": "Can I model aircraft parts for Tinker work?",
+   "a": "No. The built-in models are storage tank, heat exchanger, pipeline, boiler and condenser, plus a custom GLB upload for fixed equipment."
+  },
+  {
+   "q": "How often are Oklahoma boilers inspected?",
+   "a": "Yearly for most boilers, every six months for high-pressure boilers, and every three years for some pressure vessels [5]."
+  },
+  {
+   "q": "Where can I find NDT providers near Oklahoma City?",
+   "a": "See the Oklahoma City NDT services page on NDT-Connect, use Find providers, or post your scope through Request an inspection."
+  }
+ ],
+ "references": [
+  {
+   "title": "Wikipedia — Tinker Air Force Base",
+   "url": "https://en.wikipedia.org/wiki/Tinker_Air_Force_Base"
+  },
+  {
+   "title": "Wikipedia — Oklahoma City (economy and climate)",
+   "url": "https://en.wikipedia.org/wiki/Oklahoma_City"
+  },
+  {
+   "title": "US EIA — Refinery Capacity 2026, Table 3: Capacity of operable petroleum refineries by state as of January 1, 2026",
+   "url": "https://www.eia.gov/petroleum/refinerycapacity/table3.pdf"
+  },
+  {
+   "title": "Oklahoma Corporation Commission — Pipeline Safety Department",
+   "url": "https://oklahoma.gov/occ/divisions/transportation/pipeline-safety.html"
+  },
+  {
+   "title": "Oklahoma Department of Labor — Boilers, pressure vessels and hot water heaters",
+   "url": "https://oklahoma.gov/labor/safety-and-health/safety-standards/boiler-pressure-vessels.html"
+  },
+  {
+   "title": "eCFR — 14 CFR Part 145, Repair stations",
+   "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-H/part-145"
+  },
+  {
+   "title": "ASNT — Employer-based certification programs",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  },
+  {
+   "title": "PHMSA — New federal regulations add more than 400,000 miles of gas gathering pipelines under federal oversight (November 2021)",
+   "url": "https://www.phmsa.dot.gov/news/new-federal-regulations-add-more-400000-miles-gas-gathering-pipelines-under-federal-oversight"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Tulsa",
+   "href": "/digital-twin-reporting/tulsa-ok"
+  },
+  {
+   "name": "Denver",
+   "href": "/digital-twin-reporting/denver-co"
+  },
+  {
+   "name": "El Paso",
+   "href": "/digital-twin-reporting/el-paso-tx"
+  },
+  {
+   "name": "Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Oklahoma City",
+   "href": "/ndt-services/oklahoma-city-ok"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

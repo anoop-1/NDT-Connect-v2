@@ -1,0 +1,320 @@
+{
+ "slug": "long-beach-ca",
+ "kind": "city",
+ "city": "Long Beach",
+ "region": "California",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Oil Field, Terminal and Tank Reporting in Long Beach, California",
+ "metaTitle": "Digital Twin Tank & Pipeline Reports in Long Beach, CA",
+ "description": "Load UT thickness surveys from Long Beach oil islands, harbor pipelines, tank farms and refineries into a color-coded 3D twin. Free for NDT firms and owners.",
+ "quickAnswer": "Long Beach runs one of the largest urban oil fields in the US, producing nearly 8 million barrels a year from the Wilmington field beneath the harbor and four THUMS islands [1][2]. Subsea pipelines, production tanks, refinery units next door and marine terminals under MOTEMS all need repeat thickness surveys [3][5][7]. Digital Twin Reporting by Atlantis NDT loads each survey as a CSV, shows wall loss against nominal on a 3D model, and keeps the twin in your account. It is free to try for Long Beach NDT providers and asset owners.",
+ "keyFacts": [
+  {
+   "label": "Oil field",
+   "value": "Wilmington field under the city and harbor; nearly 8 million barrels of oil a year [1][2]"
+  },
+  {
+   "label": "Offshore islands",
+   "value": "Four THUMS islands (Freeman, White, Chaffee, Grissom), operated by CRC for the City [3]"
+  },
+  {
+   "label": "Subsea lines",
+   "value": "Island pipelines in service since 1966, flowing to the Pier J processing facility [3]"
+  },
+  {
+   "label": "Neighboring refineries",
+   "value": "Marathon Los Angeles 365,000 b/d; Valero Wilmington 85,000 b/d [5]"
+  },
+  {
+   "label": "Marine terminals",
+   "value": "MOTEMS audits and inspections, typically every four years [7]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Offshore island facilities",
+  "Subsea and harbor pipelines",
+  "Production and product tanks",
+  "Refinery exchangers",
+  "Marine oil terminals"
+ ],
+ "sections": [
+  {
+   "id": "field",
+   "h2": "An oil field under a working port",
+   "paragraphs": [
+    "Long Beach is unusual among port cities: the city itself is the operator of a major oil field. Its Energy and Environmental Services Department says it oversees one of the nation's largest urban oil fields, producing nearly 8 million barrels of oil each year [1]. The Wilmington Oil Field lies beneath the harbor, beneath the port and beneath four artificial islands, and the City has run it for nearly a century [2].",
+    "The operation is split in two. The Long Beach Unit is anchored by the four THUMS islands, Freeman, White, Chaffee and Grissom, run by California Resources Corporation on the City's behalf; the West Wilmington operation is run by Tidelands Oil Production Company from dozens of sites in and around the Port of Long Beach [3]. On the islands, rigs are camouflaged and soundproofed, and wellheads and pipelines sit below ground level [3].",
+    "Waterflooding keeps the ground from sinking. The City injects slightly more fluid than it produces, and most of the injected water is produced water separated at surface [4]. That makes produced water handling, injection piping and separation equipment a large share of the field's surface plant, and a large share of its corrosion exposure."
+   ],
+   "table": {
+    "caption": "Long Beach assets that generate thickness data",
+    "head": [
+     "Asset group",
+     "What is there (cited)",
+     "Typical twin model"
+    ],
+    "rows": [
+     [
+      "THUMS island facilities",
+      "Four islands with production and a gas turbine power plant built in 2001 [3]",
+      "Pipeline, storage tank, custom GLB"
+     ],
+     [
+      "Subsea pipelines",
+      "Chaffee and Freeman to White, White to Grissom, Grissom to Pier J [3]",
+      "Pipeline"
+     ],
+     [
+      "West Wilmington sites",
+      "Tidelands wells and facilities across the Harbor District [3]",
+      "Storage tank, pipeline"
+     ],
+     [
+      "Neighboring refineries",
+      "Marathon Los Angeles, Valero Wilmington and Valero asphalt [5]",
+      "Heat exchanger, pipeline, storage tank"
+     ],
+     [
+      "Marine oil terminals",
+      "Berths regulated under MOTEMS [7]",
+      "Pipeline, custom GLB"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pipelines",
+   "h2": "Island and harbor pipelines",
+   "paragraphs": [
+    "Oil and gas from the THUMS islands reaches shore through miles of subsea pipeline. Production from Chaffee and Freeman flows to White, combines there, moves to Grissom and then runs from Grissom to the Pier J onshore processing facility; the City says the system has operated since 1966 and is maintained under U.S. Department of Transportation regulations [3].",
+    "Lines of that age, carrying wet crude and produced water, are exactly where a fixed-point thickness history matters. Accessible sections at island risers, onshore landings and plant piping can be read at the same clock positions each survey and loaded as a pipeline twin, one row per location and one column per circumferential point. The subsea runs themselves are normally assessed by other methods; a twin built from external UT covers only what the crew can reach."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Which rules apply on which side of the fence",
+   "paragraphs": [
+    "Long Beach equipment sits under several regimes at once. Oil field production equipment from wellhead to sales meter is regulated by CalGEM, whose rules require in-service metallic tank walls to be thickness tested every five years and aboveground lease pipelines to be inspected annually for leaks and corrosion [9]. Lines in high-risk areas need biennial testing after age 10, and ultrasonic testing is an accepted method [9].",
+    "Petroleum storage at facilities with 1,320 gallons or more of aboveground capacity falls under California's Aboveground Petroleum Storage Act, administered locally by the Long Beach CUPA, which requires a Spill Prevention, Control and Countermeasure plan under 40 CFR 112 [8]. Marine oil terminals are covered by MOTEMS, the State Lands Commission's engineering and maintenance standards in Chapter 31F of the California Building Code, with audits and inspections typically every four years and a post-event inspection after an earthquake, vessel impact or similar event [7].",
+    "Across the harbor boundary, refineries follow Cal/OSHA's refinery process safety rule, §5189.1, which requires damage mechanism reviews revalidated at least every five years and inspections performed to procedures that meet or exceed recognized and generally accepted good engineering practice [10]."
+   ],
+   "bullets": [
+    "**CalGEM:** production tanks and lease pipelines in the Wilmington field [9].",
+    "**APSA / Long Beach CUPA:** aboveground petroleum storage of 1,320 gallons or more, with SPCC plans [8].",
+    "**MOTEMS:** marine oil terminals, audits typically every four years [7].",
+    "**Cal/OSHA §5189.1:** processes inside petroleum refineries [10]."
+   ]
+  },
+  {
+   "id": "what",
+   "h2": "What Digital Twin Reporting does",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT is a free web tool at dt.atlantisndt.com for NDT providers and oil and gas asset owners. After signing in with a free Atlantis account, you pick a built-in model (storage tank, heat exchanger, pipeline, boiler or condenser) or upload a custom GLB model, and attach UT thickness readings as a CSV file.",
+    "Each reading is compared with the nominal thickness you enter, and the wall loss is colored on the 3D model in minor, moderate, severe and critical bands whose limits you control. Twins are saved to your account. You can export a PDF report, the data as CSV or JSON, and the model itself as a GLB file.",
+    "The tool reports and visualizes. It does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals; under CalGEM, APSA, MOTEMS or a refinery's mechanical integrity program, those judgements stay with the qualified inspector and the owner's engineer."
+   ]
+  },
+  {
+   "id": "islands",
+   "h2": "Surveying on the islands",
+   "paragraphs": [
+    "Island work is compact and access-controlled. Equipment is packed into small footprints, some below grade, and every task runs under a permit-to-work system [11]. That argues for planning the reading grid before the boat ride: mark the locations on a sketch or photo, agree nominal values from the drawings, and set up the CSV columns before the crew goes out.",
+    "Where the built-in models do not fit an island vessel or manifold, upload a GLB model of it once and reuse it each survey. Because the twin stays in the account, the next crew can see exactly where the last readings were taken."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From the gauge to the twin",
+   "paragraphs": [
+    "Most crews log readings in a gauge or data logger, then tidy them in Excel. The tool takes CSV only, so save the sheet as CSV before upload; .xlsx files are not supported. Measurements themselves should follow a written procedure based on a recognized practice; ASTM E797 covers contact pulse-echo thickness measurement on materials up to 93 °C (200 °F) [13].",
+    "For a tank shell, use a Location column (h1, h2 and so on by height or course) and reading columns S1, S2 and onward around the circumference. For an exchanger bundle at a Wilmington refinery, each row carries tube ID, axial position, clock position, nominal and measured thickness. Piping follows the same pattern as a tank shell: one row per location, one column per circumferential point."
+   ],
+   "bullets": [
+    "Agree the grid with the owner before mobilising so it can be repeated.",
+    "Enter nominal thickness from design data, not from the thickest reading.",
+    "Upload, scan the model for transcription errors, then set the bands.",
+    "Export the PDF for the job file; keep the CSV or JSON as the raw record."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank farms in the harbor district",
+   "paragraphs": [
+    "Production tanks in the field, product tanks at refineries and storage at terminals around the harbor all fit the storage tank model. API 653 is the standard behind API's aboveground storage tank inspector certification, which covers tank inspection, repair, alteration and reconstruction [12]. A shell color map from repeated surveys helps the inspector decide where to look harder; it does not replace the inspector's evaluation or a floor examination.",
+    "Coastal air and marine exposure mean external corrosion at the bottom course, at wind girders and under insulation is common. A fixed grid read at every survey makes those patterns visible over time."
+   ]
+  },
+  {
+   "id": "refinery",
+   "h2": "Refinery exchangers and piping across the harbor line",
+   "paragraphs": [
+    "The harbor district shares its shoreline with some of California's largest refining capacity. The Energy Commission lists Marathon's Los Angeles refinery, the combined Carson and Wilmington sites, at 365,000 barrels per day, Valero's Wilmington refinery at 85,000 barrels per day and Valero's Wilmington asphalt plant at 6,300 barrels per day [5]. Next door, the Port of Los Angeles counts seven liquid bulk terminals on 114 acres, operated by firms including Kinder Morgan, NuStar, PBF Energy, Phillips 66, Shell, Valero and Vopak [6].",
+    "Contractors based in Long Beach work across all of it. Refinery exchanger surveys load on the heat exchanger model with tube ID, axial position, clock position, nominal and measured values, so a planner can see at a glance whether loss is clustered at the inlet, at baffles or in one pass. Process and transfer piping load as pipeline twins. Keeping refinery, terminal and field twins in separate accounts or clearly named folders avoids mixing one owner's data with another's."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Wall loss bands and post-earthquake baselines",
+   "paragraphs": [
+    "Band limits are yours to set. Tie them to percentage loss from nominal to begin with, then tighten them for lines and vessels with a small corrosion allowance. Produced water service can thin equipment quickly, so many owners prefer an early moderate band. Print the limits on every report so a contractor three years later reads the colors the same way.",
+    "Different owners in the harbor may want different bands for similar equipment. That is fine as long as each owner keeps one set for its own assets. Changing limits between surveys makes a stable line look worse or better than it is, and the visual comparison between saved twins stops meaning anything.",
+    "MOTEMS requires a post-event notification and inspection after a significant, potentially damaging event such as an earthquake, storm, vessel impact, fire, explosion or tsunami [7]. When that happens, the first question is what the equipment looked like before. A saved twin from the last routine survey gives the post-event crew a baseline grid to repeat and a picture to compare against, which speeds up the report the owner has to produce."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Long Beach NDT companies",
+   "paragraphs": [
+    "A twin gives a contractor a clear 3D deliverable for island, terminal and refinery clients at no cost. Inspectors moving into refinery piping can review [API 570 exam preparation](https://atlantisndt.com/api-570-training), and companies formalizing how they certify UT technicians can look at [written practice development](https://atlantisndt.com/ndt-written-practice-development).",
+    "Keep reports to the facts: readings, locations, nominal values, procedure and band limits."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For field operators, terminals and refineries",
+   "paragraphs": [
+    "Ask every contractor for CSV in one agreed layout and load the surveys into a single account, so island, field and terminal twins sit side by side. Over a few cycles that becomes a visual record that supports CalGEM tests, MOTEMS audits and refinery damage mechanism reviews. For help structuring the program, see [outsourced ASNT Level III consulting](https://atlantisndt.com/consulting/ndt-consulting-level-iii).",
+    "Use the NDT-Connect directory to find local providers or request a quote, and the free tools below to track crew certificates, gauge calibration and equipment."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Long Beach operators and contractors?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Who operates the Long Beach oil islands?",
+   "a": "California Resources Corporation runs the four THUMS islands on behalf of the City; Tidelands Oil Production Company runs the West Wilmington operation [3]."
+  },
+  {
+   "q": "Can I model the island-to-shore pipelines?",
+   "a": "Accessible sections can be loaded as a pipeline twin using external UT readings. The twin covers only the locations actually read."
+  },
+  {
+   "q": "Does the twin decide whether a tank meets CalGEM or APSA requirements?",
+   "a": "No. It shows wall loss against the nominal you enter. Compliance, corrosion rate, remaining life and intervals are decided by the qualified inspector and the owner."
+  },
+  {
+   "q": "How often are marine oil terminals audited under MOTEMS?",
+   "a": "The State Lands Commission says audits and inspections are typically every four years, with a post-event inspection after a significant event [7]."
+  },
+  {
+   "q": "Can I upload an .xlsx file?",
+   "a": "No. Save the sheet as CSV first."
+  },
+  {
+   "q": "Can I use my own model of an island vessel or manifold?",
+   "a": "Yes. Upload a GLB model and reuse it for later surveys."
+  },
+  {
+   "q": "How much aboveground petroleum storage brings a Long Beach site under APSA?",
+   "a": "Facilities with cumulative aboveground petroleum storage of 1,320 gallons or more are subject to APSA and need an SPCC plan [8]."
+  },
+  {
+   "q": "What exports are available?",
+   "a": "PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "City of Long Beach — Energy Resources",
+   "url": "https://www.longbeach.gov/energyresources/"
+  },
+  {
+   "title": "City of Long Beach — Oil Operations overview",
+   "url": "https://www.longbeach.gov/energyresources/oil-operations/"
+  },
+  {
+   "title": "City of Long Beach — Oil Operations: Islands and Facilities",
+   "url": "https://www.longbeach.gov/ees/oil-operations/how-we-operate/islands-and-facilities/"
+  },
+  {
+   "title": "City of Long Beach — Oil Operations: Keeping Ground Stable",
+   "url": "https://www.longbeach.gov/ees/oil-operations/how-we-operate/keeping-ground-stable/"
+  },
+  {
+   "title": "California Energy Commission — California's oil refineries (data current as of July 8, 2026)",
+   "url": "https://www.energy.ca.gov/data-reports/energy-almanac/californias-petroleum-market/californias-oil-refineries"
+  },
+  {
+   "title": "Port of Los Angeles — Liquid bulk terminals",
+   "url": "https://portoflosangeles.org/business/terminals/liquid-bulk"
+  },
+  {
+   "title": "California State Lands Commission — Marine Oil Terminal Engineering and Maintenance Standards (MOTEMS)",
+   "url": "https://www.slc.ca.gov/motems/"
+  },
+  {
+   "title": "City of Long Beach — Aboveground Petroleum Storage Act (APSA) program",
+   "url": "https://www.longbeach.gov/health/inspections-and-reporting/inspections/hazardous-materials-management/aboveground-petroleum-storage-act-apsa/"
+  },
+  {
+   "title": "CalGEM — Pipelines and facilities (production facility, tank and pipeline requirements)",
+   "url": "https://conservation.ca.gov/calgem/for_operators/Pages/Facilities.aspx"
+  },
+  {
+   "title": "Cal/OSHA — Title 8 §5189.1, Process Safety Management for Petroleum Refineries",
+   "url": "https://www.dir.ca.gov/title8/5189_1.html"
+  },
+  {
+   "title": "City of Long Beach — Oil Operations: Safety and Environment",
+   "url": "https://www.longbeach.gov/ees/oil-operations/how-we-operate/safety-and-environment/"
+  },
+  {
+   "title": "API — API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Los Angeles",
+   "href": "/digital-twin-reporting/los-angeles-ca"
+  },
+  {
+   "name": "Bakersfield",
+   "href": "/digital-twin-reporting/bakersfield-ca"
+  },
+  {
+   "name": "Martinez",
+   "href": "/digital-twin-reporting/martinez-ca"
+  }
+ ],
+ "related": [
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free NDT ERP for inspection companies",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Free certificate manager",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

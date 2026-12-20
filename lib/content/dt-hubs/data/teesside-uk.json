@@ -1,0 +1,299 @@
+{
+ "slug": "teesside-uk",
+ "city": "Teesside",
+ "region": "England",
+ "country": "United Kingdom",
+ "countrySlug": "united-kingdom",
+ "title": "Digital Twin Terminal and Chemical Plant Reporting in Teesside, England",
+ "metaTitle": "Digital Twin NDT Reporting in Teesside, England",
+ "description": "Load Seal Sands tank, NGL plant and Wilton chemical plant UT thickness surveys onto colour-coded 3D twins. Free to try for Teesside NDT firms and operators.",
+ "quickAnswer": "Teesside's inspection work centres on the Seal Sands oil terminal, with nine stabilised crude tanks, NGL fractionation columns and refrigerated LPG storage [7], and on multi-occupier chemical sites such as Wilton International [1]. Thickness surveys on these assets are required through PSSR written schemes [4]. Digital Twin Reporting by Atlantis NDT takes the UT readings as a CSV, places them on a built-in tank, pipeline, exchanger, boiler or condenser model, and shades loss against nominal. The competent person, not the tool, decides remaining life and intervals.",
+ "keyFacts": [
+  {
+   "label": "Process cluster",
+   "value": "North East cluster: over 4,000 firms, over half a million jobs [1]"
+  },
+  {
+   "label": "Oil terminal",
+   "value": "Seal Sands, first oil 19 October 1975 via the 354 km Norpipe line [2]"
+  },
+  {
+   "label": "Terminal storage",
+   "value": "Nine stabilised crude tanks plus insulated LPG storage [7]"
+  },
+  {
+   "label": "Operator change",
+   "value": "Operator stake (40.25%) being sold to Vår Energi; completion targeted Q1 2027 [8]"
+  },
+  {
+   "label": "Pressure law",
+   "value": "PSSR written scheme; competent person's report normally within 28 days [4][5]"
+  },
+  {
+   "label": "Tool input",
+   "value": "UT readings as CSV; .xlsx not accepted"
+  }
+ ],
+ "industries": [
+  "Oil and NGL terminal",
+  "Chemicals",
+  "Storage tanks",
+  "Heat exchangers",
+  "Offshore wind fabrication",
+  "Port structures"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "Why thickness reporting matters on Teesside",
+   "paragraphs": [
+    "By NEPIC's count the North East process sector spans over 4,000 firms and upwards of half a million jobs, and Wilton International and Teesport anchor its Teesside end [1]. Much of the equipment on those sites is decades old, and the routine inspection that keeps it running is repeat ultrasonic thickness measurement at fixed locations.",
+    "Repeat data is only useful if each survey can be compared with the last one. On a multi-occupier chemical site that is harder than it sounds: different operators, different contractors and different report templates all feed the same estuary. A digital twin gives one visual format for thickness findings, whatever the source.",
+    "The cluster's plan to become the world's first net zero industrial cluster by 2040, developed with the Tees Valley Combined Authority and bp [1], adds new plant over the coming years. Every new tank, vessel and pipe run needs a baseline survey recorded in a way later inspections can follow."
+   ]
+  },
+  {
+   "id": "tool",
+   "h2": "What the tool does, and what it leaves to the inspector",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT runs at dt.atlantisndt.com and is free to try for NDT providers and oil and gas asset owners with a free Atlantis account. Built-in models cover a storage tank, heat exchanger, pipeline, boiler and condenser. A custom GLB model can be uploaded for anything outside those five.",
+    "You upload UT thickness readings as a CSV, enter the nominal thickness, and the model is shaded by wall loss against nominal in minor, moderate, severe and critical bands that you can adjust. Twins are saved to the account, and each can be exported as a PDF report, as CSV or JSON data, and as a GLB 3D model.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Under PSSR the competent person examines the parts in the written scheme and reports on their condition and any repairs needed [5]; the twin is a way of presenting the readings to that person."
+   ]
+  },
+  {
+   "id": "terminal",
+   "h2": "The Seal Sands terminal: tanks, columns and spheres",
+   "paragraphs": [
+    "ConocoPhillips' Teesside terminal received its first oil in October 1975 through the 354 km Norpipe line from the Ekofisk area and receives, processes, stores and exports crude and natural gas liquids [2]. The 285-acre site was designed for 1 million barrels a day and received about 800,000 barrels a day in 2020; it has crude reception spheres, nine stabilised crude tanks, six stabiliser trains, an NGL fractionation plant from 1979 with four distillation columns, insulated LPG storage, and four crude and four LPG loading quays [7].",
+    "The nine crude tanks are the clearest fit for the storage tank model. Shell readings by course and position load with a Location column (h1, h2 and so on) and reading columns S1, S2 and onward. With the nominal plate thickness entered for each survey, the model shows whether loss is concentrated in the bottom course, near the roof, or on one side of the tank.",
+    "Columns and stabiliser vessels have no dedicated built-in model. Owners who want them in 3D can upload a custom GLB of the column. Loading quay pipework and the lines between tank farm and plant suit the pipeline model, read at the same monitoring points each campaign.",
+    "ConocoPhillips' 40.25% operator stake in the terminal is part of the Norway business Vår Energi agreed to buy in November 2026; the sale needs approvals and is due to complete by the end of March 2027 [8]. Operator changes often bring new inspection contractors, new databases and new report templates.",
+    "Inspection history is easily lost in that kind of transition. Twins saved in an account, with the raw CSV and JSON exports kept alongside, give the incoming team a visual record of previous shell and pipework surveys that does not depend on any one contractor's system. The 3D model can be downloaded as GLB and the data as CSV, so nothing is locked into the viewer."
+   ],
+   "table": {
+    "caption": "Seal Sands terminal equipment and the twin model that suits it",
+    "head": [
+     "Equipment [7]",
+     "Typical thickness data",
+     "Model"
+    ],
+    "rows": [
+     [
+      "Nine stabilised crude tanks",
+      "Shell readings by course and circumferential position",
+      "Storage tank"
+     ],
+     [
+      "Insulated LPG storage",
+      "Readings at insulation inspection ports",
+      "Storage tank or custom GLB"
+     ],
+     [
+      "NGL fractionation columns",
+      "Shell and nozzle readings",
+      "Custom GLB"
+     ],
+     [
+      "Process and quay pipework",
+      "Fixed monitoring locations",
+      "Pipeline"
+     ],
+     [
+      "Plant heat exchangers",
+      "Tube data from bundle inspection",
+      "Heat exchanger"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "chemicals",
+   "h2": "Wilton and the chemical sites",
+   "paragraphs": [
+    "Wilton International is one of the multi-occupier sites NEPIC places at the core of the cluster [1]. Shared sites mean shared contractors: an NDT crew may survey a carbon steel vessel for one operator in the morning and a stainless exchanger for another in the afternoon, each with its own acceptance levels.",
+    "That is where adjustable bands earn their place. The colour bands should be set per twin to the operator's own alert thresholds, and the band limits written on the exported PDF. A red zone on one operator's report should mean the same as a red zone on the next operator's report only if both have agreed the same limits.",
+    "Exchanger bundles pulled during a chemical plant outage suit the heat exchanger model, with tube ID, axial position, clock position, nominal and measured values in the CSV. Steam boilers and condensers on the utility systems that serve these sites can use the boiler and condenser models."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank shell data under EEMUA 159",
+   "paragraphs": [
+    "UK tank inspection is commonly guided by EEMUA Publication 159 on above-ground flat-bottomed storage tanks, whose contents cover shell measurement, bottom measurement, evaluation of shell inspection data and corrosion under insulation [9]. Shell readings taken under that guidance map straight onto the tank model.",
+    "Floor scanning results stay in their own floor maps. The twin is best kept to shell and nozzle readings that follow the agreed Location and S-column layout. For readings, a written procedure following ASTM E797, the standard practice for manual ultrasonic pulse-echo contact thickness measurement [10], with probe, calibration block and coating technique recorded, keeps repeat surveys comparable."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From gauge to twin: a Teesside workflow",
+   "paragraphs": [
+    "A simple sequence works on most jobs. The steps below assume readings come off a gauge or logger into a spreadsheet at the end of the shift."
+   ],
+   "bullets": [
+    "Agree location names and the S-column numbering with the client's inspection engineer before the first survey.",
+    "Record readings, then save the spreadsheet as CSV; .xlsx upload is not supported.",
+    "Enter the nominal thickness from the design data for each asset.",
+    "Set the minor, moderate, severe and critical bands to the operator's alert levels.",
+    "Upload, check for values far from their neighbours that suggest a typing error, correct and save.",
+    "Export the PDF for the competent person and keep the CSV or JSON as the raw record."
+   ]
+  },
+  {
+   "id": "wind",
+   "h2": "Teesworks monopiles: where twins fit and where they do not",
+   "paragraphs": [
+    "SeAH Wind started commercial production at its Teesworks monopile factory on 30 July 2025, making foundations that in some cases exceed 100 metres and 2,000 tonnes, beginning with Ørsted's Hornsea 3 [3]. Its process includes rolling, welding, non-destructive testing and coating [3].",
+    "Fabrication NDT is mainly weld examination, and weld indication data does not belong in a thickness twin. Where the twin can help is later: an owner wanting a visual record of in-service thickness readings on a foundation can upload a custom GLB model of the structure. Plate thickness on new monopiles is a design value, so nominal is known from the start."
+   ]
+  },
+  {
+   "id": "estuary",
+   "h2": "Insulated lines, cold service and the estuary climate",
+   "paragraphs": [
+    "The terminal's insulated LPG storage and refrigerated systems [7] bring a familiar problem: corrosion hidden under insulation. EEMUA 159 treats corrosion under insulation and tank insulation as topics in their own right [9]. Thickness readings taken at inspection ports or after strip-back can go onto the model like any other readings, but the CSV should note which locations were read through a port and which were fully exposed, because the confidence in each is different.",
+    "The quays and the pipework along them sit in a salt-laden estuary atmosphere. External loss at pipe supports and on the underside of lines is common, and it tends to be patchy rather than uniform. Patchy loss is exactly what a colour map shows well: a pipeline twin with consistent monitoring points makes it obvious whether the worst readings sit at supports, at low points or along an exposed run.",
+    "Where readings could not be taken, for example because a location was under scaffold or the surface could not be prepared, leave the cell empty rather than entering a placeholder number. A zero or a guessed value will be shaded as loss and distort the picture that the competent person sees."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For terminal and chemical plant owners",
+   "paragraphs": [
+    "Owners get the most out of a twin when they hold it, not the contractor. Open a free account, ask each contractor to deliver the CSV and the nominal thickness used with every thickness report, and build or check the twin in-house. Over several campaigns the account becomes a visual history of each tank and circuit that survives changes of contractor or operator.",
+    "It also shortens outage planning meetings. Opening last campaign's twin of a crude tank or an exchanger bundle shows the planning team where readings were worst and where scaffold, insulation removal or extra coverage should go next time, before the scope is fixed."
+   ]
+  },
+  {
+   "id": "regulation",
+   "h2": "COMAH and the written scheme",
+   "paragraphs": [
+    "Many Teesside sites are COMAH establishments. In England HSE and the Environment Agency act as the competent authority, and upper-tier operators keep a safety report reviewed at least every five years [6]. Thickness monitoring is one of the measures such operators rely on to prevent loss of containment.",
+    "Under PSSR, an installed pressure system must not be operated without a written scheme for periodic examination by a competent person [4]. The competent person then issues a signed report, normally within 28 days of the examination [5]. A twin export can sit in that report as an appendix that shows where readings were taken and where loss is greatest."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Teesside NDT companies",
+   "paragraphs": [
+    "Clients increasingly expect inspection data they can reuse, not just a signed PDF. Delivering a twin alongside the thickness report is a simple way for a local NDT firm to show that. Technicians doing the readings are usually certified under PCN to EN ISO 9712, run by BINDT with UKAS accreditation [11]; new starters can build method theory through [NDT training courses](https://atlantisndt.com/training) before scheme examinations.",
+    "Firms that need a repeat-survey procedure, or a review of how their thickness work is documented, can use [outsourced ASNT Level III consulting](https://atlantisndt.com/consulting/ndt-consulting-level-iii) from Atlantis NDT, which owns NDT-Connect. It works remotely; UK clients may still require an ISO 9712 Level 3 to approve procedures, so check first. NDT firms can also [list their company free](/claim), and operators can [request a service](/request-service)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who can use Digital Twin Reporting on Teesside?",
+   "a": "NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Which built-in model suits the Seal Sands crude tanks?",
+   "a": "The storage tank model. Shell readings load with a Location column (h1, h2 ...) and reading columns S1, S2 ... [7]"
+  },
+  {
+   "q": "Can I model an NGL fractionation column?",
+   "a": "There is no built-in column model, but a custom GLB model can be uploaded."
+  },
+  {
+   "q": "Does the twin calculate corrosion rates between two surveys?",
+   "a": "No. It shows wall loss against nominal for each survey. Corrosion rate, remaining life and intervals are for the competent person under PSSR [5]."
+  },
+  {
+   "q": "Can the data be moved to another system later?",
+   "a": "Yes. Exports include PDF, CSV, JSON and the 3D model as GLB, which helps during an operator change such as the Vår Energi transaction [8]."
+  },
+  {
+   "q": "Is the twin useful for monopile weld inspection?",
+   "a": "Not really. Weld indications from fabrication NDT are a different data type. The twin presents thickness readings."
+  },
+  {
+   "q": "Can I upload directly from Excel?",
+   "a": "No. Save the workbook as CSV first."
+  }
+ ],
+ "references": [
+  {
+   "title": "NEPIC — About the North East of England Process Industry Cluster",
+   "url": "https://www.nepic.co.uk/about/"
+  },
+  {
+   "title": "ConocoPhillips — Teesside: 50 years of operations",
+   "url": "https://www.conocophillips.com/spiritnow/story/teesside-50-years-of-operations-with-exceptional-uptime/"
+  },
+  {
+   "title": "Teesworks — SeAH Wind commences commercial production on inaugural project",
+   "url": "https://www.teesworks.co.uk/news/seah-wind-commences-commercial-production-on-inaugural-project"
+  },
+  {
+   "title": "legislation.gov.uk — Pressure Systems Safety Regulations 2000, regulation 8 (written scheme of examination)",
+   "url": "https://www.legislation.gov.uk/uksi/2000/128/regulation/8"
+  },
+  {
+   "title": "legislation.gov.uk — Pressure Systems Safety Regulations 2000, regulation 9 (examination and report)",
+   "url": "https://www.legislation.gov.uk/uksi/2000/128/regulation/9"
+  },
+  {
+   "title": "HSE — The Control of Major Accident Hazards Regulations 2015",
+   "url": "https://www.hse.gov.uk/comah/background/comah15.htm"
+  },
+  {
+   "title": "Wikipedia — Teesside oil terminal",
+   "url": "https://en.wikipedia.org/wiki/Teesside_oil_terminal"
+  },
+  {
+   "title": "Journal of Petroleum Technology — Vår Energi to acquire ConocoPhillips Norway business, Teesside asset",
+   "url": "https://jpt.spe.org/var-energi-to-acquire-conocophillips-norway-business-teesside-asset-for-4-4-billion"
+  },
+  {
+   "title": "EEMUA Publication 159 — Above ground flat bottomed storage tanks: a guide to inspection, maintenance and repair (contents)",
+   "url": "https://eemua.org/getattachment/fd947871-3ac5-40cc-86d8-28f00a82d9fe/Contents-EEMUA-Publication-159-Edition6-April-2025.pdf"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "BINDT — Personnel certification (PCN)",
+   "url": "https://www.bindt.org/Certification/general-information/Personnel-Certification/"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Grangemouth",
+   "href": "/digital-twin-reporting/grangemouth-uk"
+  },
+  {
+   "name": "Aberdeen",
+   "href": "/digital-twin-reporting/aberdeen-uk"
+  },
+  {
+   "name": "Rotterdam",
+   "href": "/digital-twin-reporting/rotterdam-nl"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Teesside",
+   "href": "/ndt-services/teesside-uk"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ],
+ "wave": 2,
+ "updated": "2026-12-20",
+ "kind": "city"
+}

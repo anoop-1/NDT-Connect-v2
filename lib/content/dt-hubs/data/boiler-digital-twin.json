@@ -1,0 +1,279 @@
+{
+ "slug": "boiler-digital-twin",
+ "kind": "asset",
+ "asset": "Boilers",
+ "city": "Boilers",
+ "region": "Global",
+ "country": "Worldwide",
+ "countrySlug": "worldwide",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Boiler Reporting: Tube Wall Thinning Surveys in 3D",
+ "metaTitle": "Boiler Digital Twin for Tube Thickness Surveys",
+ "description": "Map boiler waterwall, superheater and economizer tube UT readings onto a 3D boiler model, colour-coded by wall loss. Free to try for NDT providers.",
+ "quickAnswer": "A boiler digital twin places tube thickness readings on a 3D model of the boiler, so thinning by wall, elevation and tube row is visible at once. Boiler tubes lose wall to fireside corrosion, erosion from fly ash and sootblowers, and waterside attack such as caustic gouging [1][2]. Digital Twin Reporting by Atlantis NDT colours each reading against the nominal wall you enter and saves the twin for the next outage. New boilers are built to ASME Section I and in-service inspection follows the NBIC and the jurisdiction [6][7]; remaining life stays with the inspector.",
+ "keyFacts": [
+  {
+   "label": "Construction code",
+   "value": "ASME BPVC Section I, Power Boilers (2025 edition) [6]"
+  },
+  {
+   "label": "In-service inspection",
+   "value": "National Board Inspection Code (NB-23) Part 2 [7]"
+  },
+  {
+   "label": "Fireside corrosion rate",
+   "value": "15 mils per year or more in extreme cases [2]"
+  },
+  {
+   "label": "Coal ash corrosion window",
+   "value": "Highest between 1,100°F and 1,250°F metal temperature [2]"
+  },
+  {
+   "label": "Built-in model",
+   "value": "Boiler, plus custom GLB upload for other designs"
+  },
+  {
+   "label": "Outputs",
+   "value": "PDF report, CSV, JSON and GLB 3D model"
+  }
+ ],
+ "industries": [
+  "Utility power plants",
+  "Refinery and chemical plant boilers",
+  "Waste-to-energy",
+  "Pulp and paper",
+  "Industrial steam plants"
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why boiler tube surveys suit a 3D model",
+   "paragraphs": [
+    "A boiler tube thickness survey is a grid by nature. Inspectors read waterwall tubes at set elevations across each wall, and superheater, reheater and economizer tubes at set positions in each bank. The result is thousands of readings in a table organised by wall, elevation and tube number. Finding a pattern means mentally rebuilding the furnace: is the thinning on the side walls near the burners, in a band at one elevation, or around sootblower lanes?",
+    "A twin does that once. Each reading is placed on the boiler model and coloured by wall loss against the nominal thickness you enter. Bands of thinning near burners, lanes of erosion along sootblower paths, and corners where flow is uneven show up immediately. Because twins are saved to the account, the next outage's survey lands on the same model and can be compared directly.",
+    "That matters because, as Babcock & Wilcox puts it, a tube failure is usually a symptom of other problems, and the most effective way to find the root cause is a comprehensive assessment rather than looking only at the failed tube [1]. A complete picture of wall thickness is part of that assessment."
+   ]
+  },
+  {
+   "id": "damage",
+   "h2": "What thins boiler tubes",
+   "paragraphs": [
+    "Boiler tubes lose wall from the fire side and the water side. On the fire side, erosion from fly ash or sootblower steam impinging on tube surfaces is common, and waterwall fireside corrosion causes external wastage that thins tubes and increases tube strain [1]. In superheaters and reheaters, coal ash corrosion is most severe between about 1,100°F and 1,250°F metal temperature, oil ash corrosion is driven by low-melting vanadium compounds, and refuse-fired units suffer chloride and sulfate attack; affected tubes can lose 15 mils per year or more in extreme cases [2].",
+    "On the water side, caustic attack causes localised wall loss on the inside diameter, and under-deposit corrosion can release hydrogen that damages the tube wall from within [1]. In feedwater and other carbon steel lines, flow-accelerated corrosion thins walls under conditions that include temperatures of about 200°F to 550°F and very low dissolved oxygen [3]. API RP 571 gives the refinery view of many of these mechanisms and is a useful reference for boilers in process plants [4].",
+    "Some of what happens in a boiler starts elsewhere. Copper dissolved from condenser tubes can travel with the condensate and deposit in the boiler and turbine [5], which is one reason boiler deposits and condenser condition are often reviewed together."
+   ],
+   "bullets": [
+    "**Fireside wastage on waterwalls:** external loss, often in bands near burners [1].",
+    "**Ash corrosion in superheaters and reheaters:** temperature-dependent loss on the hottest tubes [2].",
+    "**Sootblower and fly ash erosion:** local loss along blower lanes and gas-flow paths [1].",
+    "**Waterside caustic gouging and hydrogen damage:** ID loss under deposits [1].",
+    "**Flow-accelerated corrosion:** thinning in economizer inlets and feedwater lines [3]."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Codes behind boiler inspection",
+   "paragraphs": [
+    "Power boilers are built to ASME BPVC Section I, Rules for Construction of Power Boilers, whose latest edition is 2025 [6]. Once in service, inspection, repair and alteration are governed by the jurisdiction where the boiler operates, and most US jurisdictions reference the National Board Inspection Code. NBIC Part 2 covers how to perform and document inspections of pressure-retaining items, including nondestructive examination, failure mechanisms, fitness for service and risk-based assessments [7].",
+    "Those documents set what must be inspected and by whom; they do not prescribe a report layout. A twin export can be attached to the inspection report, but the record that counts is the one the authorized inspector or the owner's inspector signs."
+   ]
+  },
+  {
+   "id": "collect",
+   "h2": "How tube thickness data is collected",
+   "paragraphs": [
+    "Most boiler tube readings are taken with contact UT gauges after the tubes are cleaned to bare metal at each point, usually during an outage when the furnace is accessible. ASTM E797 covers manual pulse-echo contact thickness measurement up to 93 °C (200 °F), and notes limited applicability on curved surfaces [8], so probes and calibration must suit the tube diameter. Internal oxide scale affects readings on high-temperature tubes, and the procedure should say how it is handled.",
+    "Automated crawlers and electromagnetic scanning are used on large waterwalls to cover more area than spot readings can. Their output can feed the twin when it is summarised into readings at defined positions. Plants that rely on outside crews benefit from a written procedure that fixes elevations, tube numbering and the reading method; an [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) can review that procedure before the first baseline."
+   ]
+  },
+  {
+   "id": "csv",
+   "h2": "Laying out the CSV for a boiler",
+   "paragraphs": [
+    "Build the sheet in Excel and save it as CSV, since .xlsx files are not accepted directly. Arrange readings as a grid with one row per elevation or position and one column per tube or reading position, and follow the column names the upload screen shows for the boiler model. Use one twin per wall or per tube bank, so each grid has a single nominal and a single numbering convention.",
+    "Number tubes from a fixed reference, such as the left-hand corner looking from the burner front, and record the convention on the report cover. Keep elevations tied to fixed marks such as buckstays or platform levels rather than to the scaffold used that year. Leave unread positions blank."
+   ],
+   "table": {
+    "caption": "Example waterwall grid, front wall (inches, illustrative only)",
+    "head": [
+     "Elevation",
+     "Tube 10",
+     "Tube 11",
+     "Tube 12",
+     "Tube 13",
+     "Tube 14"
+    ],
+    "rows": [
+     [
+      "El. A (burner level)",
+      "0.231",
+      "0.214",
+      "0.209",
+      "0.218",
+      "0.229"
+     ],
+     [
+      "El. B",
+      "0.236",
+      "0.232",
+      "0.230",
+      "0.233",
+      "0.235"
+     ],
+     [
+      "El. C",
+      "0.239",
+      "0.238",
+      "0.237",
+      "0.238",
+      "0.239"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "plan",
+   "h2": "Planning an outage thickness survey",
+   "paragraphs": [
+    "Boiler surveys happen in short outage windows, so the plan has to be settled before the unit comes off line. Agree which walls, elevations and banks will be read, how many tubes per elevation, and which areas get full coverage because of past problems: burner zones, sootblower lanes, corners, and the tubes next to any previous failure. A failure history is the best guide to where readings are worth the scaffold time [1].",
+    "Preparation takes more time than measurement. Each point needs cleaning to bare metal, and access often depends on scaffolding or a furnace platform. Mark the points so the same positions can be found next time, and agree how a missed point will be recorded: blank with a reason, never an estimate.",
+    "Decide in advance who owns the numbering. If the plant has an existing tube map, use it. If not, the first survey sets the convention, and it should be written down with a sketch and kept with the twin, because every later comparison depends on it."
+   ]
+  },
+  {
+   "id": "report",
+   "h2": "Reporting to plant, insurer and jurisdiction",
+   "paragraphs": [
+    "A boiler outage report usually goes to several readers. Plant engineers want the work list. The insurer's or jurisdiction's inspector wants to see condition and what was done about it. Management wants a short summary. The twin exports serve each of these: the PDF colour map for the report body, the CSV or JSON for the plant's records system, and the GLB model for engineers who want to rotate the boiler.",
+    "Put the basics on the cover: unit, areas surveyed, method and procedure, gauge and probe, calibration, crew qualifications, dates and the nominal wall used for each twin. NBIC Part 2 is about performing and documenting inspections [7], and a clear record of who measured what, where and how is what makes the colour map credible to the inspector who signs off."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Setting wall-loss bands for boiler tubes",
+   "paragraphs": [
+    "The twin colours each reading by loss against the nominal wall you enter, in minor, moderate, severe and critical bands you can adjust. Agree them with the inspector or the owner's engineer, who sets the minimum wall each tube needs for its pressure and temperature. Superheater tubes running hot have a different minimum from waterwall tubes, so give each its own twin and nominal rather than one setting for the whole boiler.",
+    "Many plants use a replacement threshold: a wall thickness at which tubes are padwelded, shielded or replaced at the next outage. Starting the critical band at that threshold makes the colour map a direct input to the outage work list."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "Comparing outages",
+   "paragraphs": [
+    "Load each outage's survey against the saved twin and compare the colour maps. Tubes that moved up a band show active wastage; bands that widen along a burner level or a blower lane point to a combustion or sootblowing change worth investigating. Tubes replaced since the last survey should be noted, so new full-thickness readings are not mistaken for an error. The twin makes the change visible; converting it into a rate and a replacement date is the engineer's work.",
+    "Comparisons are only fair when the survey is repeated the same way. If one outage used spot UT and the next used an automated scanner, the second set will show more detail and may look worse simply because it saw more. Note the method change on the report and treat the first survey with the new method as a new baseline. The same applies when a different gauge, probe or cleaning standard is used: say so, and judge changes cautiously until two surveys with the same method are on the twin."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "What the boiler twin does not do",
+   "paragraphs": [
+    "Digital Twin Reporting does not calculate remaining life, wastage rate, minimum required wall, creep life or inspection intervals. It does not assess overheating, hydrogen damage or oxide scale; those need metallurgical work such as ring sections, scale measurement and microstructure examination, which is how the POWER case studies were investigated [2]. It shows thickness readings on a model and keeps them for comparison."
+   ]
+  },
+  {
+   "id": "users",
+   "h2": "Who uses a boiler twin",
+   "paragraphs": [
+    "**Boiler inspection contractors** deliver the colour map as part of the outage report, with the CSV and GLB for the client. **Plant engineers** use it to plan tube replacement and to brief combustion and water chemistry teams. **Insurers' and owners' inspectors** use the PDF to see the condition of each wall at a glance.",
+    "Crews that need to build UT and visual skills for this work can look at [NDT training courses](https://atlantisndt.com/training). To start, open a free Atlantis account at dt.atlantisndt.com, choose the boiler model or upload a GLB of your unit, enter the nominal wall and upload the CSV. For boiler inspection services, post the scope through Request an inspection on NDT-Connect."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which boiler areas can the twin show?",
+   "a": "Any area surveyed as a grid of readings: waterwalls, superheaters, reheaters and economizers. Use one twin per wall or bank so each has its own nominal."
+  },
+  {
+   "q": "Does it calculate when tubes need replacing?",
+   "a": "No. Remaining life, wastage rate and replacement timing are decided by the inspector or engineer. The twin shows wall loss against the nominal you enter."
+  },
+  {
+   "q": "Which code covers in-service boiler inspection?",
+   "a": "Inspection is set by the jurisdiction, and most US jurisdictions reference the National Board Inspection Code; Part 2 covers inspection [7]."
+  },
+  {
+   "q": "What causes most boiler tube thinning?",
+   "a": "Common causes include fireside wastage, ash corrosion, fly ash and sootblower erosion, waterside caustic attack and flow-accelerated corrosion [1][2][3]."
+  },
+  {
+   "q": "Can I upload crawler or scanning data?",
+   "a": "Yes, once it is summarised into readings at defined positions in the CSV grid. Keep the full scan data with the inspection record."
+  },
+  {
+   "q": "Can I use my own boiler geometry?",
+   "a": "Yes. Upload a custom GLB model if the built-in boiler model does not match your unit."
+  },
+  {
+   "q": "Should superheater and waterwall tubes share one twin?",
+   "a": "No. They have different nominal walls and minimum thicknesses, so give each wall or bank its own twin and band settings."
+  },
+  {
+   "q": "What should I give the client after the outage?",
+   "a": "The PDF report with the colour map, the readings as CSV or JSON for their records, and the boiler model as a GLB file that opens in most free 3D viewers."
+  },
+  {
+   "q": "Is it free?",
+   "a": "Free to try for NDT providers and oil and gas asset owners with a free Atlantis account."
+  }
+ ],
+ "references": [
+  {
+   "title": "Babcock & Wilcox Learning Center — Finding the root cause of boiler tube failure",
+   "url": "https://www.babcock.com/resources/learning-center/finding-the-root-cause-of-boiler-tube-failure"
+  },
+  {
+   "title": "POWER — The role of fireside corrosion on boiler tube failures, Part I (April 2010)",
+   "url": "https://www.powermag.com/the-role-of-fireside-corrosion-on-boiler-tube-failures-part-i/"
+  },
+  {
+   "title": "Intertek — Flow accelerated corrosion in nuclear power plants (April 2020)",
+   "url": "https://intertek.com/blog/2020/04-28-fac"
+  },
+  {
+   "title": "API RP 571 — Damage Mechanisms Affecting Fixed Equipment in the Refining Industry (March 2020), GlobalSpec record",
+   "url": "https://standards.globalspec.com/std/14212974/api-rp-571"
+  },
+  {
+   "title": "POWER — Condenser tube failure mechanisms (D. Janikowski, November 2011)",
+   "url": "https://www.powermag.com/condenser-tube-failure-mechanisms/"
+  },
+  {
+   "title": "ASME — BPVC Section I, Rules for Construction of Power Boilers (2025)",
+   "url": "https://asme.org/codes-standards/find-codes-standards/bpvc-i-bpvc-section-i-rules-construction-power-boilers"
+  },
+  {
+   "title": "National Board Inspection Code (NB-23) Part 2, Inspection — GlobalSpec record",
+   "url": "https://standards.globalspec.com/std/14348822/nbbi-nb-23-nbic-part-2"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [],
+ "related": [
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Digital twin reporting in Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  },
+  {
+   "label": "Digital twin reporting in Lake Charles",
+   "href": "/digital-twin-reporting/lake-charles-la"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

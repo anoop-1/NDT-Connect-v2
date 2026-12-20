@@ -1,0 +1,299 @@
+{
+ "slug": "houma-la",
+ "kind": "city",
+ "city": "Houma",
+ "region": "Louisiana",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Shipyard and Fabrication Thickness Reporting in Houma, Louisiana",
+ "metaTitle": "Digital Twin Shipyard Thickness Reports in Houma, LA",
+ "description": "Turn UT gauging of drydocks, vessel tanks, spools and returned offshore equipment in Houma into colour-coded 3D twins. Free for NDT firms and owners.",
+ "quickAnswer": "Houma builds and repairs steel for the offshore industry. Gulf Island's Houma site covers 663 acres with a 15,000-ton floating drydock [1], Thoma-Sea is building two NOAA research ships [2], and equipment working out of Port Fourchon returns to Houma shops for checks [3]. Digital Twin Reporting by Atlantis NDT loads ultrasonic thickness readings from drydocks, vessel tanks, pipe spools and returned equipment onto 3D models and colours the wall loss. Twins are saved to your account and export as PDF, CSV, JSON or GLB. It is free to try.",
+ "keyFacts": [
+  {
+   "label": "Fabrication base",
+   "value": "Gulf Island Houma: 663 acres, 12,720 ft of water frontage [1]"
+  },
+  {
+   "label": "Drydock",
+   "value": "400 by 160 ft floating drydock, 15,000-ton lift [1]"
+  },
+  {
+   "label": "Shipbuilding",
+   "value": "Thoma-Sea NOAA order for two research vessels, $624.6 million [2]"
+  },
+  {
+   "label": "Offshore link",
+   "value": "Port Fourchon services 90%+ of Gulf deepwater oil production [3]"
+  },
+  {
+   "label": "Offshore regulator",
+   "value": "BSEE Houma District, under 30 CFR Part 250 [4][5]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Shipyards and drydocks",
+  "Offshore fabrication",
+  "Vessel repair",
+  "Pipe spools and tubulars",
+  "Returned oilfield equipment"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "What Houma builds, repairs and sends offshore",
+   "paragraphs": [
+    "Houma's industrial waterfront runs along the Houma Navigation Canal. Gulf Island Fabrication's Houma site sits on that canal about 30 miles from the Gulf, and its fabrication and shipyard divisions together take up 663 acres with 12,720 linear feet of water frontage [1]. The company lists modular sections, pipe spooling, plate rolled into tubular sections, steel structures and vessel repair and conversion among its work [1]. Thoma-Sea, another Houma builder, holds a $624.6 million NOAA contract for two research ships, with deliveries expected in 2027 and 2028 [2].",
+    "Down the bayou, Port Fourchon hosts more than 250 companies and says it services over 90% of Gulf deepwater oil production [3]. Much of the equipment and many of the boats that work out of Fourchon are built, repaired or reconditioned in Terrebonne Parish. That gives Houma inspection work a particular shape: fabrication weld examination on new steel, and ultrasonic thickness gauging on steel that has already been in service, from vessel plating to returned skids and tanks.",
+    "Digital Twin Reporting by Atlantis NDT is aimed at the second kind of work. It takes UT thickness readings, compares them with the nominal wall you enter, and paints the result onto a 3D model. For a Houma yard or inspection company, that turns a gauging spreadsheet into a picture an owner, a surveyor or an offshore operator can read in a minute."
+   ]
+  },
+  {
+   "id": "assets",
+   "h2": "Houma assets that suit a thickness twin",
+   "paragraphs": [
+    "Not every Houma job needs a twin. Weld examination during fabrication produces accept or reject results per weld, and those belong in a weld log and turnover package. Thickness gauging is different: it produces hundreds of numbers tied to locations, and their meaning lies in the pattern. The table below links common Houma asset groups to the model type that fits them best."
+   ],
+   "table": {
+    "caption": "Houma asset groups and the twin model to use",
+    "head": [
+     "Asset group",
+     "Local source (cited)",
+     "Model to use"
+    ],
+    "rows": [
+     [
+      "Floating drydock pontoons and wing walls",
+      "Gulf Island's 15,000-ton lift, 400 by 160 ft drydock [1]",
+      "Custom GLB of the dock"
+     ],
+     [
+      "Vessel tanks and hull areas in repair",
+      "Vessel repair and conversion at Gulf Island's shipyard division [1]",
+      "Custom GLB per vessel class"
+     ],
+     [
+      "Pipe spools and rolled tubulars",
+      "Pipe spooling and plate rolling in the Houma shops [1]",
+      "Built-in pipeline model"
+     ],
+     [
+      "Skids, tanks and vessels returned from offshore",
+      "Offshore work supported from Port Fourchon [3]",
+      "Storage tank model or custom GLB"
+     ],
+     [
+      "Shop and vessel heat exchangers",
+      "Vessel repair and conversion work [1]",
+      "Built-in heat exchanger model"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tool",
+   "h2": "How the tool handles a Houma survey",
+   "paragraphs": [
+    "The tool is free to try at dt.atlantisndt.com with a free Atlantis account. It is built for NDT providers and oil and gas asset owners. A user picks one of five built-in models, a storage tank, heat exchanger, pipeline, boiler or condenser, or uploads a custom model in GLB format.",
+    "Readings go in as a CSV file. Most Houma crews keep their gauge data in Excel, so the sheet has to be saved as CSV first; the tool does not accept .xlsx files. For a cylindrical tank the layout uses a Location column with heights h1, h2 and onward and reading columns S1, S2 and onward around the shell. For heat exchanger tubes each row holds a tube ID, an axial position, a clock position, the nominal and the measured thickness.",
+    "The tool works out wall loss against the nominal and colours the model in minor, moderate, severe and critical bands. The band limits can be changed. Each twin is saved to the user's account, and it can be exported as a PDF report, as CSV or JSON data, or as a GLB model file. The tool does not calculate corrosion rate, remaining life, minimum required thickness or the next inspection date. Those remain decisions for the qualified inspector under the code or rules that apply."
+   ]
+  },
+  {
+   "id": "drydock",
+   "h2": "Floating drydocks: treat the dock as an asset",
+   "paragraphs": [
+    "A floating drydock is one of the most valuable pieces of steel in any yard, and it sits in brackish water every day. Pontoon decks, bottom plating, ballast compartments and wing walls corrode, and the dock owner needs to know where before a heavy lift, not after. Gulf Island lists a 400 by 160 foot floating drydock with 15,000 tons of lift at its Houma facility [1], and the same logic applies to any dock along the canal.",
+    "A dock has no built-in model, so the practical approach is to build or commission one GLB model of the dock, with compartments named as the yard names them, and reuse it every survey. Thickness readings taken on a fixed grid per compartment then land in the same place each time. After two or three surveys a dock manager can open the saved twins side by side and see which compartments are trending toward the renewal limit the dock's engineer has set.",
+    "Keep the colour bands for the dock fixed from survey to survey. If the limits move, the colours stop meaning the same thing and the visual comparison is lost."
+   ]
+  },
+  {
+   "id": "vessels",
+   "h2": "Vessel repair and conversion gauging",
+   "paragraphs": [
+    "Vessel repair in Houma starts with gauging. Before a yard prices steel renewal, it needs thickness readings on hull plating, tank boundaries and internal members. Those readings are normally laid out on the vessel's shell expansion and tank plans, by frame and strake. A twin built on a GLB model of the vessel or of the tank group adds a view of where the low readings cluster, which helps when an owner, a yard estimator and a surveyor are trying to agree a steel list in the same meeting.",
+    "Thoma-Sea's NOAA research ships [2] show the other end of the life cycle. New vessels leave the yard with plate at or near nominal thickness. A baseline survey at key points before delivery, saved as a twin, gives the owner a first reference that later dry-dockings can be compared with. Whether that baseline is wanted is the owner's decision, and the extent of gauging on any vessel under class or government rules is set by those rules, not by the tool."
+   ]
+  },
+  {
+   "id": "returned",
+   "h2": "Equipment returning from Port Fourchon",
+   "paragraphs": [
+    "Skids, process vessels, tanks and baskets that go offshore through Port Fourchon [3] often come back to Houma shops for cleaning, inspection and recertification before the next job. Thickness checks at return are routine, but in many shops the result is one page per item with no link to the last visit.",
+    "Loading each return survey into the same twin, under the item's tag number, fixes that. Cylindrical vessels and tanks can use the built-in storage tank model with readings by height and position; odd shapes such as skid-mounted tanks need a custom GLB model per design. Over a year, a shop can show an operator the condition of a unit at every dispatch and return. Offshore clients audit that history, and the PDF export is an easy way to hand it over.",
+    "For pressure vessels in that equipment pool, the inspection decisions sit with an inspector qualified under the governing code. API certifies API 510 inspectors for maintenance, inspection, repair and alteration of pressure vessels, on a three-year term [11]. The twin supplies the picture; the inspector supplies the judgment."
+   ]
+  },
+  {
+   "id": "spools",
+   "h2": "Pipe spools and tubulars from the Houma shops",
+   "paragraphs": [
+    "Houma shops spool pipe and roll plate into tubular sections [1]. Most of that work is new fabrication, where weld examination dominates. Two thickness uses still apply. First, a delivered-thickness check on spools and tubulars before they ship confirms the wall against the nominal on the drawing and creates a baseline for the eventual operator. Second, spools that return for repair or modification can be gauged and compared with that baseline.",
+    "The built-in pipeline model takes one row per location along the spool and one column per point around the circumference. Name the locations after the spool drawing so that the twin, the weld map and the isometric all use the same references."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Rules and regulators that shape Houma records",
+   "paragraphs": [
+    "Different equipment answers to different rulebooks, and a thickness record should state which one applies."
+   ],
+   "bullets": [
+    "**Offshore facilities:** 30 CFR Part 250 governs oil, gas and sulphur operations on the Outer Continental Shelf, and its platforms and structures subpart includes in-service inspection requirements [5]. BSEE's Houma District moved 35 engineers, inspectors and support staff into a new Houma office in 2013 [4].",
+    "**Radiography:** Louisiana DEQ licenses radioactive material use, registers industrial X-ray equipment and certifies industrial radiographers; out-of-state firms file for reciprocity [6]. UT thickness gauging needs no radiation licence, which is one reason it suits busy yards.",
+    "**Boilers:** Louisiana boiler inspectors are licensed by the state fire marshal and hold a National Board inservice commission [8]. The built-in boiler model can hold tube or drum readings that support their inspection.",
+    "**Personnel:** Under SNT-TC-1A, the employer's written practice governs how technicians are trained, qualified and certified [9].",
+    "**Measurement practice:** ASTM E797 covers manual contact pulse-echo thickness measurement at temperatures up to 93 °C (200 °F) [10]."
+   ]
+  },
+  {
+   "id": "storms",
+   "h2": "Storm baselines in lower Terrebonne",
+   "paragraphs": [
+    "Lower Terrebonne is exposed to hurricanes. When Ida struck in August 2021, the National Weather Service recorded a 138 mph gust at Dulac and catastrophic wind and surge damage in the Dulac and Montegut areas [7]. After a storm, yards check cranes, bulkheads, drydocks and work in progress before production restarts.",
+    "A twin saved before the season gives a reference point for steel that was flooded or struck. If a pre-storm survey of a drydock or a storage tank exists, the post-storm readings can be loaded with the same grid and the same band limits, and the two models compared. That will not tell anyone whether the steel is fit for service, but it shows quickly whether anything has changed and where to look first."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "Getting Houma readings into the twin",
+   "paragraphs": [
+    "A short routine keeps the data clean and comparable."
+   ],
+   "bullets": [
+    "Agree the grid and location names with the owner before the first survey, and keep them for every later survey.",
+    "Record the nominal thickness and where it came from: drawing, material certificate or vessel plan.",
+    "Take readings to a written procedure based on a recognised practice such as ASTM E797 [10], with the gauge and calibration block noted.",
+    "Save the Excel sheet as CSV in the tool's layout and upload it under the asset tag or hull number.",
+    "Set band limits per asset class and print them on the PDF report.",
+    "Keep the CSV or JSON export alongside the PDF as the raw record."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Houma NDT companies and yards",
+   "paragraphs": [
+    "Small Houma inspection companies can use the tool to give yards and owners a clearer deliverable at no cost. Technicians who need classroom hours for new methods can look at [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online). Companies writing a new thickness gauging procedure for a client can use [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development), and those without their own Level III can see [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) support. Houma NDT firms can also list themselves free on NDT-Connect so yards and operators can find them."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Houma yards and NDT companies?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can it model a floating drydock or a vessel?",
+   "a": "There is no built-in drydock or vessel model. Upload a custom GLB model of the dock or vessel area, then load readings against it. Built-in models cover storage tanks, heat exchangers, pipelines, boilers and condensers."
+  },
+  {
+   "q": "Can I upload my gauging spreadsheet directly?",
+   "a": "Save it as CSV first. The tool reads CSV files; direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Does the tool say which plates need renewal?",
+   "a": "No. It shows wall loss against the nominal you enter, in colour bands you set. Renewal limits and repair decisions belong to the owner, surveyor or qualified inspector under the rules that apply."
+  },
+  {
+   "q": "Does it calculate corrosion rate or remaining life?",
+   "a": "No. It does not calculate corrosion rate, remaining life, minimum thickness or inspection intervals."
+  },
+  {
+   "q": "What file types can I give the client?",
+   "a": "A PDF report with the colour-coded model, the readings as CSV or JSON, and the 3D model as a GLB file."
+  },
+  {
+   "q": "Is radiography needed for thickness surveys?",
+   "a": "Usually not. Ultrasonic thickness gauging needs no radiation licence; industrial radiography in Louisiana requires LDEQ licensing and certified radiographers [6]."
+  }
+ ],
+ "references": [
+  {
+   "title": "Gulf Island Fabrication — Houma facility",
+   "url": "https://www.gulfisland.com/facilities/houma-facility"
+  },
+  {
+   "title": "Marine Log — Thoma-Sea wins $624.6 million NOAA research vessel order",
+   "url": "https://www.marinelog.com/shipbuilding/shipyards/shipyard-news/thoma-sea-wins-624-6-million-noaa-research-vessel-order"
+  },
+  {
+   "title": "Port Fourchon — Port facts",
+   "url": "https://portfourchon.com/seaport/port-facts"
+  },
+  {
+   "title": "BSEE — Houma District hosts open house to showcase new office building",
+   "url": "https://www.bsee.gov/site-page/bsee-houma-district-hosts-open-house-to-showcase-new-office-building"
+  },
+  {
+   "title": "eCFR — 30 CFR Part 250 Oil and gas and sulphur operations in the Outer Continental Shelf",
+   "url": "https://www.ecfr.gov/current/title-30/chapter-II/subchapter-B/part-250"
+  },
+  {
+   "title": "Louisiana DEQ — Radiation registrations and licensing",
+   "url": "https://www.deq.louisiana.gov/radiation"
+  },
+  {
+   "title": "National Weather Service New Orleans/Baton Rouge — Hurricane Ida 2021",
+   "url": "https://www.weather.gov/lix/hurricaneida2021"
+  },
+  {
+   "title": "Louisiana R.S. 40:1664.23 — Licensed boiler inspectors",
+   "url": "https://legis.la.gov/legis/Law.aspx?d=1486893"
+  },
+  {
+   "title": "ASNT — Explaining employer-based certification programs",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "API — API 510 Pressure Vessel Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api510"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Port Fourchon",
+   "href": "/digital-twin-reporting/port-fourchon-la"
+  },
+  {
+   "name": "Morgan City",
+   "href": "/digital-twin-reporting/morgan-city-la"
+  },
+  {
+   "name": "New Orleans",
+   "href": "/digital-twin-reporting/new-orleans-la"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Houma",
+   "href": "/ndt-services/houma-la"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  }
+ ]
+}

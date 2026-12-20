@@ -1,0 +1,326 @@
+{
+ "slug": "chicago-il",
+ "kind": "city",
+ "city": "Chicago",
+ "region": "Illinois",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery Reporting in Chicago, Illinois (Whiting and Joliet)",
+ "metaTitle": "Digital Twin Refinery Reports in Chicago (Whiting, Joliet)",
+ "description": "Digital twin reporting for Chicago-area refineries at Whiting and Joliet: exchangers, piping, tanks and boilers. Upload UT thickness CSVs, see wall loss in 3D.",
+ "quickAnswer": "Two of the largest refineries in the Midwest serve Chicago: bp's Whiting refinery in northwest Indiana, at about 440,000 barrels a day [1], and ExxonMobil's Joliet refinery, at 275,000 barrels a day [3]. Their exchangers, piping, tanks and boilers are surveyed under API 570, API 653 and state boiler rules [6][7][4]. Digital Twin Reporting by Atlantis NDT loads ultrasonic thickness readings as CSV onto 3D models of those assets and colours wall loss against the nominal you enter. It is free to try.",
+ "keyFacts": [
+  {
+   "label": "Whiting refinery",
+   "value": "About 440,000 b/d; largest refinery in the Midwest [1][2]"
+  },
+  {
+   "label": "Joliet refinery",
+   "value": "275,000 b/d, about 40 miles southwest of Chicago, opened 1972 [3]"
+  },
+  {
+   "label": "Contractor presence",
+   "value": "Whiting averages about 1,500 contractors on site [1]"
+  },
+  {
+   "label": "Illinois boilers",
+   "value": "More than 100,000 boilers and pressure vessels registered with the State Fire Marshal [4]"
+  },
+  {
+   "label": "Process safety",
+   "value": "OSHA PSM mechanical integrity applies to covered units [5]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery exchangers",
+  "Process piping",
+  "Crude and product tanks",
+  "Boilers",
+  "Coker and asphalt units"
+ ],
+ "sections": [
+  {
+   "id": "refineries",
+   "h2": "Chicago's refining base",
+   "paragraphs": [
+    "The Chicago fuel market is supplied largely by refineries around the city rather than in it. The biggest is bp's Whiting refinery at 2815 Indianapolis Boulevard in Whiting, Indiana [2]. bp puts its capacity at about 440,000 barrels of crude a day and calls it one of America's largest refineries and bp's biggest in the world [1]. Indiana's environmental agency describes it as the largest refinery in the Midwest and notes that it makes about 7% of US asphalt [2]. It has operated for more than 135 years and supplies jet fuel to airports in Chicago and Detroit [1].",
+    "Southwest of the city, ExxonMobil's Joliet refinery sits about 40 miles from Chicago near Interstate 55 and the Des Plaines River [3]. It began operating in 1972 and has a capacity of 275,000 barrels a day [3]. Its product list, gasoline, ultra-low sulfur diesel, LPG, asphalt, sulfur and petroleum coke, points to the heavy-oil and sulfur recovery units that keep inspection crews busy [3].",
+    "Together these sites hold thousands of pieces of fixed equipment. Whiting alone averages about 1,500 contractors on site [1], many of them in inspection and maintenance. That is a large market for thickness survey data, and a large volume of data to make sense of."
+   ],
+   "table": {
+    "caption": "Chicago-area refineries referenced on this page",
+    "head": [
+     "Refinery",
+     "Location",
+     "Capacity",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "bp Whiting",
+      "Whiting, Indiana",
+      "About 440,000 b/d [1]",
+      "Largest in the Midwest; about 7% of US asphalt [2]"
+     ],
+     [
+      "ExxonMobil Joliet",
+      "About 40 miles southwest of Chicago",
+      "275,000 b/d [3]",
+      "Operating since 1972; asphalt, coke, sulfur, LPG [3]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "assets",
+   "h2": "Refinery equipment the twin covers",
+   "paragraphs": [
+    "The twin's built-in models match the equipment that makes up most of a refinery's thickness survey programme: storage tank, heat exchanger, pipeline, boiler and condenser. A custom GLB model can be uploaded for anything else, such as a coke drum, a fractionator section or a reactor with nozzles in awkward places.",
+    "Heavy-oil refineries such as Whiting and Joliet have particular corrosion concerns: high-temperature sulfidation in crude and coker units, naphthenic acid attack where acidic crudes are run, and ammonium chloride and bisulfide corrosion in hydrotreater effluent and overhead systems. Each produces a recognisable pattern of loss, localised at elbows, downstream of injection points or along a band of tubes in an exchanger. A twin turns those patterns into something an engineer can see at a glance."
+   ],
+   "bullets": [
+    "**Crude preheat exchangers and overhead condensers:** tube data by tube ID, axial and clock position.",
+    "**Process piping circuits:** readings at each measurement location, loaded as pipeline twins.",
+    "**Crude, intermediate and product tanks:** shell grids by course on the storage tank model.",
+    "**Utility and waste heat boilers:** tube readings by wall and elevation on the boiler model.",
+    "**Coke drums and special vessels:** custom GLB model with readings placed on it."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "The codes and regulators that apply",
+   "paragraphs": [
+    "Refinery process units with covered quantities of flammable materials fall under OSHA's Process Safety Management standard. Its mechanical integrity element requires inspection and testing that follows recognized and generally accepted good engineering practices, at a frequency consistent with manufacturers' recommendations and good practice, and documentation of each inspection with the date, the person, the equipment identifier, a description of the work and the results [5].",
+    "Piping is inspected under API 570, which covers in-service metallic and fiberglass process piping and its relief devices, mainly in hydrocarbon and chemical service, and excludes exchanger tubes and instruments [6]. Tanks are inspected under API Std 653, which covers steel tanks built to API 650 or API 12C, including bottom, shell, roof and nozzles to the first flange [7]. Breakout tanks on the pipelines that feed the refineries also fall under 49 CFR 195.432, which requires API 653 integrity inspection and bars API 653's risk-based internal intervals [9].",
+    "Boilers and pressure vessels in Illinois are regulated by the Office of the State Fire Marshal's Division of Boiler and Pressure Vessel Safety, which oversees construction, installation, operation, inspection and repair statewide; more than 100,000 objects are registered and inspected routinely by commissioned inspectors [4]. Whiting is across the state line in Indiana, so its boilers and vessels follow Indiana's rules rather than Illinois's."
+   ]
+  },
+  {
+   "id": "exchangers",
+   "h2": "Loading exchanger tube data",
+   "paragraphs": [
+    "Exchanger readings go in a CSV with five columns per reading: tube ID, axial position, clock position, nominal thickness and measured thickness. Axial position is the distance from a reference tubesheet; clock position is where on the tube's circumference the reading was taken. That lets the twin draw the loss along each tube and across the bundle.",
+    "If the field data is in Excel, save it as CSV before uploading; .xlsx files are not read directly. Use the same tube numbering as the tubesheet map in the plant's records, so a plugged tube in last turnaround's record matches the same tube in this one."
+   ],
+   "table": {
+    "caption": "Exchanger CSV columns",
+    "head": [
+     "Column",
+     "Meaning",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Tube ID",
+      "Tube number from the tubesheet map",
+      "R12-T08"
+     ],
+     [
+      "Axial position",
+      "Distance from the reference tubesheet",
+      "300 mm"
+     ],
+     [
+      "Clock position",
+      "Position around the tube",
+      "6"
+     ],
+     [
+      "Nominal",
+      "Specified wall thickness",
+      "2.11"
+     ],
+     [
+      "Measured",
+      "Thickness reading",
+      "measured value"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "piping",
+   "h2": "Piping circuits and the pipeline model",
+   "paragraphs": [
+    "Most refinery thickness work is on piping. Each circuit has thickness measurement locations, and each location gets readings at set positions around the pipe. On the pipeline model, record those positions in the same order every survey, typically 12, 3, 6 and 9 o'clock, and add points at elbows, tees, reducers and injection points where loss tends to concentrate.",
+    "Contact pulse-echo readings are covered by ASTM E797, which applies up to 93 °C (200 °F) and measures from one side without access to the inside surface [8]. Many crude and coker unit lines run much hotter on stream, so on-stream surveys there need high-temperature probes, couplant and a velocity correction written into the procedure."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank farms at the refineries",
+   "paragraphs": [
+    "Both refineries have large tank fields for crude, intermediates, products and asphalt. Shell readings load on the storage tank model with a Location column, rows h1, h2 and so on for heights or courses, and reading columns S1, S2 and so on for stations around the shell. Put more rows on the bottom course, where water and sediment drive corrosion, and keep the same starting station every time.",
+    "Asphalt tanks run hot and are insulated, so readings are taken at inspection ports or during outages. Note insulation removal and surface temperature in the file so later surveys can be compared fairly."
+   ]
+  },
+  {
+   "id": "turnarounds",
+   "h2": "Turnaround work at Whiting and Joliet",
+   "paragraphs": [
+    "Large refineries run planned turnarounds on unit cycles, bringing hundreds of contractors on site for a few weeks. Inspection crews pull and survey exchanger bundles, open vessels and survey piping that is hard to reach on stream. The decisions, repair now, plug, retube or return to service, have to be made in hours.",
+    "A twin built the same day as the readings gives the inspector and the unit engineer a picture to discuss. Because twins are saved to the account, this turnaround's bundle twin can sit beside the last one. The twin does not calculate remaining life, corrosion rate, minimum thickness or the next inspection date; under API 570 and API 653 those remain the qualified inspector's decisions [6][7]."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Colour bands for Midwest refinery service",
+   "paragraphs": [
+    "Wall loss is shown in four bands, minor, moderate, severe and critical, measured against the nominal you enter, and the limits are adjustable. Agree them with the inspector before the work starts. A common approach is to set the critical band at a loss that triggers engineering review for that circuit, and the severe band a step earlier, so the model flags locations that need a closer look. Use the same bands on every twin for a unit so that a manager comparing several circuits reads the colours the same way.",
+    "Different units warrant different bands. A crude unit overhead line with fast localised corrosion may need tighter limits than a lube or asphalt tank in mild service. Keep a short note in each twin of the bands used, so anyone opening it later reads the colours correctly."
+   ]
+  },
+  {
+   "id": "winter",
+   "h2": "Winter surveys and data quality",
+   "paragraphs": [
+    "Chicago winters change how thickness surveys go. Cold steel, frozen couplant and gloved hands all affect readings, and insulated lines are opened less readily in January than in June. Crews use low-temperature couplant, keep probes warm and record surface temperature with each file, because sound velocity in steel shifts with temperature and readings taken at very different temperatures are harder to compare.",
+    "The same discipline helps whatever the season. A grid that never changes, nominal values taken from the line class or data sheet, and files named by unit, tag and date are what make one year's twin comparable with the next."
+   ],
+   "bullets": [
+    "Record surface temperature and couplant type with each file.",
+    "Note where insulation or coating was removed.",
+    "Keep the same start point and direction for every grid.",
+    "Recheck odd readings in the field before the crew leaves the unit."
+   ]
+  },
+  {
+   "id": "deliverables",
+   "h2": "What a Chicago-area client receives",
+   "paragraphs": [
+    "Each twin exports a PDF report, the readings as CSV or JSON, and the 3D model as GLB. The PDF fits in the equipment file beside the inspector's report and can carry the same equipment identifier and date that OSHA PSM documentation needs [5]. CSV and JSON can be loaded into the refinery's inspection data system. The GLB can be reused at the next survey.",
+    "Refiners that ask every contractor for the same CSV layout end up with data that lines up across vendors and years. That matters at sites the size of Whiting, where work on different units may be split between several inspection firms. A shared format means the integrity group can open any unit's twins in the same way, compare them, and spot where one contractor's grid or nominal values differ from another's before the data reaches the inspection database."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Chicago-area NDT companies",
+   "paragraphs": [
+    "Contractors working Whiting, Joliet and the tank terminals around the region can try the twin free with an Atlantis account and add a twin PDF to their survey reports.",
+    "Companies building their inspection teams can prepare inspectors through [API 570 exam prep](https://atlantisndt.com/api-570-training) and [API 653 exam prep](https://atlantisndt.com/api-653-training), and those that need a Level III to oversee their UT programme can use [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) support. NDT-Connect's free tools, certificate manager, calibration reminders, equipment tracker, digital NDT reporting and a free NDT ERP, cover the office side, and inspection firms can list themselves free."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which refineries serve the Chicago area?",
+   "a": "bp's Whiting refinery in northwest Indiana, about 440,000 b/d [1], and ExxonMobil's Joliet refinery, 275,000 b/d, about 40 miles southwest of Chicago [3]."
+  },
+  {
+   "q": "Can the twin handle exchanger bundles?",
+   "a": "Yes. Load a CSV with tube ID, axial position, clock position, nominal and measured thickness."
+  },
+  {
+   "q": "Can I model a coke drum?",
+   "a": "There is no built-in coke drum model, but you can upload a custom GLB model and place readings on it."
+  },
+  {
+   "q": "Does the twin calculate remaining life under API 570?",
+   "a": "No. It shows wall loss against the nominal you enter. Remaining life, corrosion rate, minimum thickness and intervals are the inspector's decisions under the code [6]."
+  },
+  {
+   "q": "Who regulates boilers in Illinois?",
+   "a": "The Office of the State Fire Marshal's Division of Boiler and Pressure Vessel Safety, with more than 100,000 registered objects [4]. Whiting is in Indiana and follows Indiana's rules."
+  },
+  {
+   "q": "Can I upload Excel files?",
+   "a": "Save them as CSV first; .xlsx is not read directly."
+  },
+  {
+   "q": "What exports are available?",
+   "a": "PDF report, CSV or JSON readings, and the 3D model as GLB."
+  },
+  {
+   "q": "Which code covers the breakout tanks on pipelines feeding the refineries?",
+   "a": "49 CFR 195.432 requires API 653 integrity inspection of steel aboveground breakout tanks and does not allow API 653's risk-based internal intervals for them [9]."
+  },
+  {
+   "q": "Is the tool free for Chicago contractors?",
+   "a": "Yes, it is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  }
+ ],
+ "references": [
+  {
+   "title": "bp: Whiting refinery",
+   "url": "https://bp.com/en_us/united-states/home/where-we-operate/indiana/whiting-refinery.html"
+  },
+  {
+   "title": "Indiana Department of Environmental Management: BP Products North America Whiting Refinery",
+   "url": "https://www.in.gov/idem/cleanwater/lake-michigan-sites-of-interest/bp-products-north-america-whiting-refinery"
+  },
+  {
+   "title": "ExxonMobil: Joliet operations overview",
+   "url": "https://corporate.exxonmobil.com/locations/united-states/joliet-operations-overview"
+  },
+  {
+   "title": "Illinois Office of the State Fire Marshal: Boilers and pressure vessels",
+   "url": "https://sfm.illinois.gov/about/divisions/boilers-pressure-vessels"
+  },
+  {
+   "title": "OSHA: 29 CFR 1910.119, Process safety management of highly hazardous chemicals",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "GlobalSpec: API 570, Piping Inspection Code (scope)",
+   "url": "https://standards.globalspec.com/std/9991000/api-570"
+  },
+  {
+   "title": "GlobalSpec: API Std 653, Tank Inspection, Repair, Alteration, and Reconstruction (scope)",
+   "url": "https://standards.globalspec.com/std/14639101/std-653"
+  },
+  {
+   "title": "ASTM E797/E797M-21: Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "eCFR: 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Tulsa",
+   "href": "/digital-twin-reporting/tulsa-ok"
+  },
+  {
+   "name": "Sarnia",
+   "href": "/digital-twin-reporting/sarnia-on"
+  },
+  {
+   "name": "Pittsburgh",
+   "href": "/ndt-services/pittsburgh-pa"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Chicago",
+   "href": "/ndt-services/chicago-il"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free NDT ERP for inspection companies",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

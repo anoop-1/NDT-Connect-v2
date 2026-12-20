@@ -1,0 +1,329 @@
+{
+ "slug": "le-havre-fr",
+ "kind": "city",
+ "city": "Le Havre",
+ "region": "Normandy",
+ "country": "France",
+ "countrySlug": "france",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery and Tank Terminal Reporting in Le Havre, France",
+ "metaTitle": "Digital Twin NDT Reporting in Le Havre, France",
+ "description": "Place UT thickness surveys from Le Havre refineries, tank farms and estuary pipelines on 3D twins for inspection plan reviews. Free for NDT firms and owners.",
+ "quickAnswer": "The Seine estuary around Le Havre holds France's largest refining platform, TotalEnergies Normandy at 12 million tonnes of crude a year [3], and the Gravenchon refinery upstream, the country's second-largest [4]. HAROPA handled 84.4 million tonnes in 2025 [1]. Under the arrêté of 20 November 2017, longer inspection-plan intervals depend on measured, trended condition [6]. Digital Twin Reporting by Atlantis NDT puts thickness readings on a 3D model, colours wall loss against nominal and exports PDF, CSV or JSON. The inspector and the authorised body still make the decisions.",
+ "keyFacts": [
+  {
+   "label": "Port",
+   "value": "HAROPA (Le Havre, Rouen, Paris): 84.4 million t in 2025 [1]"
+  },
+  {
+   "label": "Largest refinery",
+   "value": "TotalEnergies Normandy, Gonfreville-l'Orcher: 12 Mt/yr, 12% of French capacity [3]"
+  },
+  {
+   "label": "Second refinery",
+   "value": "Gravenchon, 240,000 b/d, sold by ExxonMobil to North Atlantic [5]"
+  },
+  {
+   "label": "In-service regime",
+   "value": "Inspection every 4 years, requalification every 10 years in the general case [6]"
+  },
+  {
+   "label": "Inspection plan",
+   "value": "Up to 6 and 12 years, or 7 and 14 in catalyst units [6]"
+  },
+  {
+   "label": "Twin models",
+   "value": "Tank, heat exchanger, pipeline, boiler, condenser, or custom GLB"
+  }
+ ],
+ "industries": [
+  "Refining",
+  "Petrochemicals",
+  "Tank terminals",
+  "Heat exchangers",
+  "Pipelines",
+  "Port infrastructure"
+ ],
+ "sections": [
+  {
+   "id": "estuary",
+   "h2": "The estuary's thickness data problem",
+   "paragraphs": [
+    "France's official transport statistics put HAROPA, the port group made up of Le Havre, Rouen and Paris, at 84.4 million tonnes of maritime freight in 2025 [1]. Nationally, French ports handled 136.9 million tonnes of liquid bulk that year, of which 49.9 million tonnes were crude oil and 48.5 million tonnes refined products [1]. A large share of that liquid bulk ends up in tanks, pipelines and process units along the Seine.",
+    "Every one of those assets is measured by ultrasonic thickness gauging at fixed locations, often by different contractors in different years. The readings usually survive as PDF tables and spreadsheets with each contractor's own naming. When an inspection plan is reviewed, someone has to line those tables up by hand before anyone can see a trend. A digital twin is a way to avoid that step: each campaign's readings sit on the same 3D model, in the same places."
+   ]
+  },
+  {
+   "id": "tool",
+   "h2": "The tool in brief",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT is a web application at dt.atlantisndt.com, free to try for NDT providers and oil and gas asset owners with a free Atlantis account. It has built-in models for a storage tank, a heat exchanger, a pipeline, a boiler and a condenser, and accepts a custom GLB model for anything else, such as a reactor, a column or a pipe rack section.",
+    "Upload thickness readings as a CSV. If they were recorded in Excel, save the sheet as CSV first: .xlsx files cannot be uploaded directly. After you enter the nominal thickness, the model shows wall loss in four colour bands, minor, moderate, severe and critical, and you choose the band limits. Each twin is kept in your account and can be exported as a PDF report, as CSV or JSON data, or as a GLB model.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or the date of the next inspection. Under the French regime those conclusions belong to the inspection service, the person responsible for the equipment and the authorised body."
+   ]
+  },
+  {
+   "id": "refineries",
+   "h2": "Two refineries, two inspection histories",
+   "paragraphs": [
+    "TotalEnergies' Normandy platform processes 12 million tonnes of crude a year, which the company says is 12% of French refining capacity, and its petrochemical plant makes 11% of the plastics produced in France [3]. The refinery is at Gonfreville-l'Orcher [3]. A site of that size keeps thousands of thickness monitoring locations on piping and vessels and runs large exchanger campaigns at each turnaround.",
+    "Upstream at Port-Jérôme-sur-Seine, Gravenchon is France's second-largest refinery, with about 1,300 employees and 9 million tonnes of crude processed in 2024 [4]. S&P Global gives its capacity as 240,000 barrels a day and reports that ExxonMobil sold the business to the Canadian company North Atlantic in November 2025, after closing its chemicals operations at Gravenchon [5].",
+    "A change of owner is a natural moment to build twins. New management wants to know the condition of what it bought, contractor frame agreements are reopened, and the inspection backlog is reviewed. Loading the most recent thickness campaign for each major circuit and exchanger as a twin creates a baseline that both the new owner and its contractors can read, whatever system the previous owner used."
+   ]
+  },
+  {
+   "id": "exchangers",
+   "h2": "Exchanger bundles at turnaround",
+   "paragraphs": [
+    "Heat exchangers are where twins save the most time on estuary sites. Tube inspection by eddy current or internal rotary ultrasonic testing produces hundreds of readings per bundle. The exchanger model takes them one row per reading with five fields: tube ID, axial position, clock position, nominal and measured. The model then shows which tubes lost wall, how far along the bundle and on which side, so planners can see a pattern such as loss concentrated near the inlet or along the baffle line.",
+    "That picture helps with the decisions that have to be made fast during a turnaround: plug, sleeve or retube. The twin does not make the decision, but it gives the process engineer, the inspector and the contractor one view to discuss. Saving each turnaround as a new twin shows whether plugging is spreading through a bundle over the years."
+   ],
+   "table": {
+    "caption": "Example exchanger CSV rows (values illustrative)",
+    "head": [
+     "Tube ID",
+     "Axial position (mm)",
+     "Clock position",
+     "Nominal (mm)",
+     "Measured (mm)"
+    ],
+    "rows": [
+     [
+      "R12-T04",
+      "350",
+      "3",
+      "2.11",
+      "1.72"
+     ],
+     [
+      "R12-T05",
+      "350",
+      "9",
+      "2.11",
+      "2.05"
+     ],
+     [
+      "R14-T08",
+      "1200",
+      "6",
+      "2.11",
+      "1.38"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "plan",
+   "h2": "Inspection plans under the arrêté of 20 November 2017",
+   "paragraphs": [
+    "French pressure equipment in service follows the arrêté of 20 November 2017. Unless a plan applies, most equipment must be inspected within 4 years and requalified within 10, while steam generators and quick-opening equipment are inspected within 2 years; requalification is done under an authorised body's responsibility [6]. Sites can instead run equipment under an inspection plan drawn up to approved professional guides; intervals may then reach 6 years for inspection and 12 for requalification, or 7 and 14 years in catalyst units, with the plan approved by an authorised body [6].",
+    "Longer intervals rest on evidence that degradation is known and measured. A twin per circuit or vessel, kept campaign by campaign, makes that evidence easy to show. It does not replace the inspection service's assessment of the data, and it does not set the interval. It shows, in colour, where the readings say wall has been lost, so the review can focus there."
+   ],
+   "table": {
+    "caption": "Maximum intervals under the arrêté of 20 November 2017 [6]",
+    "head": [
+     "Regime",
+     "Periodic inspection",
+     "Periodic requalification"
+    ],
+    "rows": [
+     [
+      "General case (most equipment)",
+      "4 years",
+      "10 years"
+     ],
+     [
+      "Steam generators, quick-opening equipment",
+      "2 years",
+      "10 years (generators)"
+     ],
+     [
+      "Inspection plan",
+      "6 years",
+      "12 years"
+     ],
+     [
+      "Inspection plan, catalyst units",
+      "7 years",
+      "14 years"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank farms and estuary pipelines",
+   "paragraphs": [
+    "Oil and chemical tank farms along the estuary carry out shell thickness surveys at out-of-service inspections. EEMUA 159, the guide to inspection, maintenance and repair of above ground flat bottomed tanks, covers shell measurement, bottom measurement and evaluation of shell data [10]. To load a shell survey, use a Location column with height bands h1, h2 and upwards, and columns S1, S2, S3 for stations around the circumference, starting each campaign from the same datum.",
+    "Pipelines between terminals, refineries and inland depots are surveyed at above-ground sections, supports and crossings. On the pipeline model each location carries its readings. API 570, which covers inspection and repair of in-service metallic piping [12], is used on some licensed units alongside French practice; the twin accepts the site's own circuit and location numbering, so no renaming is needed.",
+    "Manual contact readings are taken to ASTM E797/E797M, which applies up to 93 °C (200 °F) [11]. Readings from hot lines taken with high-temperature probes should be marked as such or kept in a separate twin."
+   ]
+  },
+  {
+   "id": "port",
+   "h2": "Port steel, quays and the container terminals",
+   "paragraphs": [
+    "Not every twin in Le Havre is a refinery asset. HAROPA reported a record 3.1 million TEU of containers in 2025, and the container terminal operator TiL-MSC took delivery of the last four of nine mega-gantry cranes that year [2]. Cranes are inspected mainly for fatigue cracking, which is a surface and weld examination problem rather than a thickness one, so their results stay in the ordinary NDT report.",
+    "Quay steelwork, jetty piping and pipe supports on the oil and chemical berths are a different matter. They lose wall in the splash zone and at supports, and they are surveyed at the same points repeatedly. A jetty transfer line fits the pipeline model. A quay or pier face fits better as a custom GLB built from the as-built drawings, with readings placed by bay and elevation. Port engineers can then see, in one view, whether loss is concentrated at the waterline or spread up the structure.",
+    "HAROPA also launched a project in 2025 to give barges direct access to the Port 2000 container terminals [2]. New marine structures built today will be surveyed for decades. Recording their construction thickness as a first twin gives every later survey a fixed reference point, which is the cheapest moment to set one up."
+   ]
+  },
+  {
+   "id": "cui",
+   "h2": "Corrosion under insulation in a wet climate",
+   "paragraphs": [
+    "The estuary is wet and windy, and on warm carbon steel lines that means corrosion under insulation at supports, branches and damaged cladding. Programmes typically screen suspect areas, remove insulation where screening finds loss, and then measure thickness or map corrosion. Those follow-up readings are well suited to a twin: they are taken at specific locations, they are repeated after repair, and the owner wants to see whether loss is local or spreading.",
+    "A tip that saves arguments later: when insulation is removed for readings, record in the CSV which locations were measured bare and which through a window. The twin shows the colours; the notes explain them.",
+    "After repair, the same locations should be measured again and loaded as a new twin. A repaired section that returns to green confirms the replacement pipe or patch was recorded at the right nominal; a section that stays coloured means either the repair did not cover the whole area of loss or the nominal entered was wrong. Both are worth knowing before the insulation goes back on."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Certification and procedure support",
+   "paragraphs": [
+    "Technicians in France are certified to EN ISO 9712 [8]; COFREND, a registered certifier, lists certificates valid for 5 years [7]. Where a plant works partly to US codes on licensed units, an [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) can review thickness and corrosion mapping procedures, and inspectors who want to work to the US piping standard can prepare through [API 570 exam preparation](https://atlantisndt.com/api-570-training). French certification of technicians still follows EN ISO 9712 [7].",
+    "Refineries and large terminals are Seveso III establishments, with authority visits at least yearly for upper-tier sites and at least every three years for lower-tier sites unless a risk-based programme applies [9]. A clear twin export alongside the inspection report is an easy record for an inspector who was not on site."
+   ]
+  },
+  {
+   "id": "routine",
+   "h2": "Setting up twins for an estuary site",
+   "paragraphs": [
+    "The steps below take a day of planning before the first survey and pay back at every review."
+   ],
+   "bullets": [
+    "List the circuits, vessels, exchangers and tanks to be twinned, starting with those under an inspection plan [6].",
+    "Fix location names, the S1 datum on tanks and the tube numbering on exchangers.",
+    "Make CSV in the twin layout a contract deliverable; Excel must be saved as CSV.",
+    "Agree the nominal and the colour band limits with the inspection service and print them on the PDF.",
+    "Save each campaign as a new, dated twin; archive CSV or JSON for future comparison.",
+    "Keep technician certificate details with each campaign [7]."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For contractors and owners in Normandy",
+   "paragraphs": [
+    "NDT firms working turnarounds on the estuary can hand clients a survey that reads at a glance. Owners can hold years of surveys from different contractors in one account and compare them directly.",
+    "NDT-Connect's other free tools include [digital NDT reporting](/free-tools/digital-ndt-reporting), a [certificate manager](/free-tools/certificate-manager), [calibration reminders](/free-tools/calibration-reminder) and a [free NDT ERP](/free-erp). Local inspection firms can [list their company free](/claim), and owners can [find providers](/find-providers)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the tool free for Le Havre refineries and NDT firms?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try Digital Twin Reporting free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Does the twin approve an inspection plan interval?",
+   "a": "No. Intervals under the arrêté of 20 November 2017 are set through the plan and the authorised body [6]. The twin shows the readings; it does not calculate intervals."
+  },
+  {
+   "q": "How do I load exchanger tube data?",
+   "a": "One row per reading with tube ID, axial position, clock position, nominal and measured, saved as CSV."
+  },
+  {
+   "q": "Can I upload an Excel workbook?",
+   "a": "Save it as CSV first. Direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Does it calculate corrosion rate or remaining life?",
+   "a": "No. It does not calculate corrosion rate, remaining life, minimum thickness or inspection dates."
+  },
+  {
+   "q": "Can I model a column or reactor?",
+   "a": "Yes, by uploading a GLB model. Built-in models are a storage tank, heat exchanger, pipeline, boiler and condenser."
+  },
+  {
+   "q": "What exports are available?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Marseille–Fos",
+   "href": "/digital-twin-reporting/marseille-fr"
+  },
+  {
+   "name": "Antwerp",
+   "href": "/digital-twin-reporting/antwerp-be"
+  },
+  {
+   "name": "Rotterdam",
+   "href": "/digital-twin-reporting/rotterdam-nl"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Le Havre",
+   "href": "/ndt-services/le-havre-fr"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free certificate manager",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ],
+ "references": [
+  {
+   "title": "SDES (French Ministry for Ecological Transition) — Rebond du trafic maritime de fret en France en 2025",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/rebond-du-trafic-maritime-de-fret-en-france-en-2025"
+  },
+  {
+   "title": "HAROPA PORT — 2025 annual results press release",
+   "url": "https://www.haropaport.com/sites/default/files/media/downloads/press-realease-2025-2026-haropa-port-annual-results-vf.pdf"
+  },
+  {
+   "title": "TotalEnergies — Normandie, plateforme de raffinage-pétrochimie",
+   "url": "https://totalenergies.com/fr/compagnie/projets/petrole/normandie-plateforme-raffinage-pétrochimie-france"
+  },
+  {
+   "title": "Le Journal des Entreprises — Gravenchon, la deuxième raffinerie de France, va passer sous pavillon canadien",
+   "url": "https://www.lejournaldesentreprises.com/article/gravenchon-la-deuxieme-raffinerie-de-france-va-passer-sous-pavillon-canadien-2127249"
+  },
+  {
+   "title": "S&P Global — ExxonMobil completes sale of French refinery, chemicals business to North Atlantic",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/refined-products/112825-exxonmobil-completes-sale-of-french-refinery-chemicals-business-to-north-atlantic"
+  },
+  {
+   "title": "AIDA (INERIS) — Arrêté du 20/11/17 relatif au suivi en service des équipements sous pression",
+   "url": "https://aida.ineris.fr/reglementation/arrete-201117-relatif-suivi-service-equipements-sous-pression-recipients-a-pression"
+  },
+  {
+   "title": "France Compétences — RS6833 COFREND Émission acoustique niveau 3 (EN ISO 9712)",
+   "url": "https://www.francecompetences.fr/recherche/rs/6833"
+  },
+  {
+   "title": "ISO 9712:2021 Non-destructive testing — Qualification and certification of NDT personnel (ISO)",
+   "url": "https://www.iso.org/standard/75614.html"
+  },
+  {
+   "title": "Directive 2012/18/EU (Seveso III), Article 20 Inspections",
+   "url": "https://www.legislation.gov.uk/eudr/2012/18/article/20/data.htm?view=plain"
+  },
+  {
+   "title": "EEMUA Publication 159 — Above ground flat bottomed storage tanks: a guide to inspection, maintenance and repair (2025 contents)",
+   "url": "https://eemua.org/getattachment/fd947871-3ac5-40cc-86d8-28f00a82d9fe/Contents-EEMUA-Publication-159-Edition6-April-2025.pdf"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "API — API 570 Piping Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api570"
+  }
+ ]
+}

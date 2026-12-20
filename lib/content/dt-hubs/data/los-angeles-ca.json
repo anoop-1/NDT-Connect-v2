@@ -1,0 +1,275 @@
+{
+ "slug": "los-angeles-ca",
+ "kind": "city",
+ "city": "Los Angeles",
+ "region": "California",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery and Terminal Reporting in Los Angeles and Long Beach, California",
+ "metaTitle": "Digital Twin NDT Reporting in Los Angeles & Long Beach, CA",
+ "description": "Free digital twin reporting for Los Angeles and Long Beach refinery, terminal and pipeline thickness surveys. Upload UT readings as CSV, see wall loss in 3D.",
+ "quickAnswer": "The Los Angeles basin holds five of California's operating refineries, led by Marathon's 365,000 b/d Los Angeles refinery and Chevron's El Segundo plant [1], plus seven liquid bulk terminals at the Port of Los Angeles alone [3]. Their tanks, piping and exchangers get regular UT thickness surveys under Cal/OSHA refinery PSM [5], MOTEMS at marine terminals [4] and local APSA rules [7]. Digital Twin Reporting by Atlantis NDT loads those readings onto a 3D model and colors wall loss by band. It is free to try.",
+ "keyFacts": [
+  {
+   "label": "LA-area refineries",
+   "value": "Marathon Los Angeles 365,000 b/d, Chevron El Segundo 269,000, PBF Torrance 160,000, Valero Wilmington 85,000 [1]"
+  },
+  {
+   "label": "Port of LA liquid bulk",
+   "value": "Seven terminals on 114 acres [3]"
+  },
+  {
+   "label": "Marine terminal rules",
+   "value": "MOTEMS audits, typically every four years [4]"
+  },
+  {
+   "label": "Refinery PSM",
+   "value": "Cal/OSHA Title 8 §5189.1, damage mechanism review revalidated at least every five years [5]"
+  },
+  {
+   "label": "Tank threshold",
+   "value": "APSA applies at 1,320 gallons of aboveground petroleum storage [7]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery piping",
+  "Marine oil terminals",
+  "Breakout and product tanks",
+  "Heat exchangers",
+  "Intrastate pipelines"
+ ],
+ "sections": [
+  {
+   "id": "region",
+   "h2": "The refining and terminal base around Los Angeles",
+   "paragraphs": [
+    "The California Energy Commission's refinery list, current as of July 2026, shows 11 operating refineries in the state with a combined 1,338,171 barrels per day of capacity [1]. Five of them sit in the Los Angeles basin: Marathon's Los Angeles refinery at 365,000 b/d, Chevron's El Segundo refinery at 269,000 b/d, PBF Energy's Torrance refinery at 160,000 b/d, Valero's Wilmington refinery at 85,000 b/d and the small South Gate refinery at 8,500 b/d, with a separate Valero asphalt plant in Wilmington at 6,300 b/d [1]. Marathon's Carson and Wilmington plants have reported together as one Los Angeles refinery since 2019 [1].",
+    "The list has also lost a name. Phillips 66 announced in October 2024 that it would stop refining at its Los Angeles-area plant in the fourth quarter of 2025, and hired developers to study future uses of the 650-acre sites in Wilmington and Carson [2]. A closing refinery still leaves tanks, piping and underground lines that someone has to assess before they are reused, cleaned or removed.",
+    "Around the refineries sit the marine terminals. The Port of Los Angeles lists seven liquid bulk terminals on 114 acres, operated by Kinder Morgan, NuStar, PBF Energy, Phillips 66, Shell, Valero and Vopak, served by tankers, barges and rail [3].Statewide, the State Lands Commission counts 35 marine oil terminals moving nearly two million barrels of oil and products a day [4]."
+   ],
+   "table": {
+    "caption": "Operating Los Angeles-area refineries (CEC list, July 2026)",
+    "head": [
+     "Refinery",
+     "Owner",
+     "Capacity, b/d"
+    ],
+    "rows": [
+     [
+      "Los Angeles (Carson + Wilmington)",
+      "Marathon Petroleum",
+      "365,000 [1]"
+     ],
+     [
+      "El Segundo",
+      "Chevron",
+      "269,000 [1]"
+     ],
+     [
+      "Torrance",
+      "PBF Energy",
+      "160,000 [1]"
+     ],
+     [
+      "Wilmington",
+      "Valero",
+      "85,000 [1]"
+     ],
+     [
+      "South Gate",
+      "Lunday Thagard",
+      "8,500 [1]"
+     ],
+     [
+      "Wilmington Asphalt",
+      "Valero",
+      "6,300 [1]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "assets",
+   "h2": "Which Los Angeles assets suit a thickness twin",
+   "paragraphs": [
+    "A twin is only as useful as the readings behind it, so it fits the equipment that already gets repeat UT thickness surveys. In the LA basin that means three groups. First, refinery process piping and exchangers in crude, hydrotreating and sulfur service, where damage mechanism reviews point to thinning. Second, the tank farms inside refineries and at marine terminals, where shell courses, bottoms and roofs are measured at set intervals. Third, the transfer piping that runs from berths to tank farms and from terminals to refineries across Wilmington, Carson and the harbor district.",
+    "The tool has built-in models for a storage tank, a heat exchanger, a pipeline, a boiler and a condenser. Anything else, such as a vessel, a manifold or a coker drum, can be uploaded as a custom GLB model and used the same way. The twin compares each reading with the nominal thickness you enter and colors the model by wall loss band."
+   ],
+   "bullets": [
+    "**Terminal product tanks:** shell readings by course and position, loaded with the tank layout.",
+    "**Berth and transfer piping:** fixed thickness monitoring locations along each line, loaded as a pipeline twin.",
+    "**Exchanger bundles:** tube readings by tube ID, axial position and clock position.",
+    "**Boilers and condensers:** utility units in refineries and cogeneration plants on their own models.",
+    "**Idle or closing units:** a final baseline survey before reuse or removal, saved to the account."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "California rules that drive the surveys",
+   "paragraphs": [
+    "California refineries work under Title 8 §5189.1, the Cal/OSHA process safety standard written only for petroleum refineries; for them it supersedes the general §5189 rule [5]. It requires inspections and tests using procedures that meet or exceed recognized and generally accepted good engineering practice, inspection frequencies tied to that practice and to operating experience, and a record for each inspection [5]. It also requires a damage mechanism review for every process where a damage mechanism exists, revalidated at least every five years [5]. A damage mechanism review that names thinning tells the inspection group where the thickness data must come from.",
+    "Marine oil terminals fall under MOTEMS, Chapter 31F of the California Building Code. Operators complete audits and inspections on a prescribed cycle, typically every four years, and after events such as earthquakes, storms, vessel impacts or tsunamis [4]. New or substantially modified terminal piping must meet MOTEMS before use [4].",
+    "Pipelines and tanks add more layers. The Office of the State Fire Marshal regulates intrastate hazardous liquid pipelines, including those in state offshore waters, and runs operator inspections on a five-year cycle [6]. Breakout tanks on federally regulated liquid pipelines are inspected at least once each calendar year, at intervals not over 15 months, and to API Std 653 for steel atmospheric and low-pressure tanks [8]. Smaller tank sites are not exempt: in Long Beach, the APSA program covers facilities with 1,320 gallons or more of aboveground petroleum storage and requires a Spill Prevention, Control and Countermeasure plan [7]."
+   ]
+  },
+  {
+   "id": "seismic",
+   "h2": "Earthquakes and the value of a saved baseline",
+   "paragraphs": [
+    "MOTEMS names earthquakes and tsunamis among the events that trigger a post-event inspection at a marine terminal [4]. After a strong shake, an owner will want to know two things quickly: whether a tank or a line has been damaged, and what its wall looked like before. The first is a job for inspectors in the field. The second is a records problem, and it is where a saved twin helps.",
+    "If the last thickness survey of each terminal tank and transfer line is already on a twin in the owner's account, the post-event readings can be loaded onto the same model with the same grid. Any position where the new reading sits in a worse band than the old one stands out on screen. The twin does not judge whether the change is seismic damage, measurement scatter or slow corrosion; the inspector does that. It does put both surveys in front of the same person on the same model."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From the field to a twin on a Los Angeles job",
+   "paragraphs": [
+    "A typical terminal tank job in Wilmington or Long Beach runs like this. The NDT technician takes shell readings at the positions in the inspection plan and records them in a spreadsheet. The spreadsheet is saved as a CSV file, because the tool accepts CSV and not a direct .xlsx upload. For a tank shell, each row starts with a Location value such as h1, h2 or h3 for the elevation, and the reading columns are S1, S2, S3 and so on around the circumference.",
+    "In the tool, the user opens the storage tank model, sets the nominal thickness for the course, uploads the CSV and checks that every reading has landed in the right place. The model then shows wall loss against the nominal in four bands: minor, moderate, severe and critical. The thresholds can be adjusted to suit the owner's practice. The twin is saved to the account, and the job can be exported as a PDF report, a CSV or JSON file, and the 3D model as a GLB file.",
+    "For exchanger work, the CSV has one row per reading with the tube ID, axial position, clock position, nominal and measured thickness. Pipelines use the pipeline model with readings at each monitoring location."
+   ]
+  },
+  {
+   "id": "grids",
+   "h2": "Setting up grids that the next crew can repeat",
+   "paragraphs": [
+    "The most common reason two surveys cannot be compared is that the second crew measured somewhere else. Before the first upload, agree a naming scheme with the owner and keep it. On a tank, fix where S1 starts, for example at the manway or a north mark, and which direction the numbers run. Fix whether h1 is the bottom course or the lowest reading row. On piping, use the owner's thickness monitoring location numbers rather than inventing new ones.",
+    "Write the scheme into the inspection procedure so it survives a change of contractor. Where the scheme needs to be drafted or tightened, Atlantis NDT offers [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) as a service; any qualified Level III can do the same job. The twin will show whatever grid you give it, so the discipline has to come from the procedure."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Choosing wall loss bands for coastal service",
+   "paragraphs": [
+    "The bands are a display setting, not an acceptance standard. A sensible start is to set them as percentages of nominal that match the owner's own trigger levels: for example, one band for readings close to nominal, one for losses that call for closer monitoring, one for losses that call for engineering review, and one for losses near the point where the inspector must calculate fitness or plan a repair. Keep the same bands across all tanks at a terminal so that colors mean the same thing on every model.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or the next inspection date. Under API 653, API 570 or API 510, those are calculations for the qualified inspector, using code formulas, design data and the history of readings. The twin supplies the picture and the exported data; the inspector supplies the judgment. Inspectors preparing for those certifications can look at [API 653 tank inspector exam preparation](https://atlantisndt.com/api-653-training)."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For NDT companies working in the LA basin",
+   "paragraphs": [
+    "Refinery and terminal clients in Southern California see a lot of thickness data in spreadsheet form. A color-coded 3D model with the same numbers behind it is easier for a maintenance planner to read and easier to discuss in a turnaround meeting. Because the twin is saved to the account, the next survey of the same asset can be compared without rebuilding anything.",
+    "A few habits make the model worth sending. Check the CSV for blank cells, units and transposed rows before upload. Record the gauge, probe and calibration block on the job, and keep the calibration records current; NDT-Connect's free [calibration reminder](/free-tools/calibration-reminder) and [certificate manager](/free-tools/certificate-manager) help with that. Export the PDF for the report pack and the CSV for the client's own system."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For refinery and terminal owners",
+   "paragraphs": [
+    "Owners carry the duty under Cal/OSHA §5189.1 to keep inspection records for each item [5], and MOTEMS adds its own audit cycle for terminals [4]. A twin does not replace the inspection data management system, but it gives a quick visual check that a contractor's survey covers the agreed grid and shows where wall loss is grouped. Ask contractors to deliver the CSV and GLB with every report so the data stays usable after the job.",
+    "Owners setting up or auditing an inspection program can bring in an [outsourced ASNT NDT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) to review procedures and personnel qualification. Whoever does it, the reading grid, the procedure and the band settings should be agreed before the first twin is built."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the digital twin tool free for Los Angeles NDT companies?",
+   "a": "Yes. Digital Twin Reporting by Atlantis NDT is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I upload my Excel thickness sheet directly?",
+   "a": "No. Save the sheet as a CSV file first. The tool reads CSV; direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Does the twin calculate remaining life for an API 653 tank?",
+   "a": "No. It shows wall loss against the nominal thickness you enter, in adjustable bands. Remaining life, corrosion rate, minimum thickness and inspection intervals are calculated by the qualified inspector under the code."
+  },
+  {
+   "q": "Which models are built in?",
+   "a": "Storage tank, heat exchanger, pipeline, boiler and condenser. Other equipment can be uploaded as a custom GLB model."
+  },
+  {
+   "q": "Which rules require thickness surveys at LA refineries?",
+   "a": "Refineries work under Cal/OSHA Title 8 §5189.1, which requires inspections to good engineering practice and damage mechanism reviews [5]. Marine terminals follow MOTEMS [4], and breakout tanks on regulated pipelines follow 49 CFR 195.432 and API Std 653 [8]."
+  },
+  {
+   "q": "Can a twin help after an earthquake?",
+   "a": "It can show the pre-event survey and the post-event survey on the same model so changes stand out. Deciding whether a change is damage is the inspector's job. MOTEMS requires post-event inspections at marine terminals [4]."
+  },
+  {
+   "q": "What can I export?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as a GLB file."
+  }
+ ],
+ "references": [
+  {
+   "title": "California Energy Commission — California's oil refineries (data current as of July 8, 2026)",
+   "url": "https://www.energy.ca.gov/data-reports/energy-almanac/californias-petroleum-market/californias-oil-refineries"
+  },
+  {
+   "title": "Phillips 66 — announcement on ceasing operations at its Los Angeles-area refinery (Business Wire, October 16, 2024)",
+   "url": "https://www.businesswire.com/news/home/20241016733736/en"
+  },
+  {
+   "title": "Port of Los Angeles — Liquid bulk terminals",
+   "url": "https://portoflosangeles.org/business/terminals/liquid-bulk"
+  },
+  {
+   "title": "California State Lands Commission — Marine Oil Terminal Engineering and Maintenance Standards (MOTEMS)",
+   "url": "https://www.slc.ca.gov/motems/"
+  },
+  {
+   "title": "Cal/OSHA — Title 8 §5189.1, Process Safety Management for Petroleum Refineries",
+   "url": "https://www.dir.ca.gov/title8/5189_1.html"
+  },
+  {
+   "title": "California Office of the State Fire Marshal — Pipeline Safety and CUPA",
+   "url": "https://osfm.fire.ca.gov/what-we-do/pipeline-safety-and-cupa"
+  },
+  {
+   "title": "City of Long Beach — Aboveground Petroleum Storage Act (APSA) program",
+   "url": "https://www.longbeach.gov/health/inspections-and-reporting/inspections/hazardous-materials-management/aboveground-petroleum-storage-act-apsa/"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Martinez",
+   "href": "/digital-twin-reporting/martinez-ca"
+  },
+  {
+   "name": "Anacortes",
+   "href": "/digital-twin-reporting/anacortes-wa"
+  },
+  {
+   "name": "Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Los Angeles",
+   "href": "/ndt-services/los-angeles-ca"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

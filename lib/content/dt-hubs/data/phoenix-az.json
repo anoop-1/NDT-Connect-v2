@@ -1,0 +1,327 @@
+{
+ "slug": "phoenix-az",
+ "kind": "city",
+ "city": "Phoenix",
+ "region": "Arizona",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Boiler, Condenser and Pipeline Reporting in Phoenix, Arizona",
+ "metaTitle": "Digital Twin Boiler & Condenser Reports in Phoenix, AZ",
+ "description": "Digital twin reporting for Phoenix power plant condensers, boilers, fab utility exchangers and gas pipelines. Upload UT thickness CSVs, see wall loss in 3D.",
+ "quickAnswer": "Phoenix has no refinery: EIA lists no operable refinery in Arizona [9]. Its thickness survey work comes from power plants, boilers, the utility systems of large fabs and the gas pipelines that supply the valley. Palo Verde, about 45 miles west, runs three reactors cooled with treated wastewater through nine cooling towers [1], boilers follow the Arizona Boiler Rules [5], and the Corporation Commission oversees pipelines [6]. Digital Twin Reporting by Atlantis NDT lets Phoenix contractors and owners load those surveys as CSV and see wall loss on a 3D model, free to try.",
+ "keyFacts": [
+  {
+   "label": "Refining",
+   "value": "No operable refinery in Arizona (EIA, January 2026) [9]"
+  },
+  {
+   "label": "Nuclear",
+   "value": "Palo Verde: 3 PWRs, 3,937 MW, nine cooling towers on treated wastewater [1]"
+  },
+  {
+   "label": "Boilers",
+   "value": "Power boilers annual internal inspection; low-pressure boilers every two years [5]"
+  },
+  {
+   "label": "Pipelines",
+   "value": "ACC Office of Pipeline Safety oversight [6]; El Paso Natural Gas supply [4]"
+  },
+  {
+   "label": "Heat",
+   "value": "Record 70 days at or above 110 °F in 2024 [3]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Power plant condensers",
+  "Boilers",
+  "Fab utility exchangers",
+  "Gas pipelines",
+  "Chillers and heat exchangers"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "What Phoenix measures instead of refinery piping",
+   "paragraphs": [
+    "In most US oil and gas cities, thickness surveys start at the refinery. Phoenix is different. The EIA's January 2026 capacity survey lists no operable refinery in Arizona [9], so the valley's thickness data comes from heat and power equipment: steam boilers, condensers, feedwater heaters and chillers, plus the gas lines that bring fuel into the desert. Those assets map directly onto four of the twin's built-in models: boiler, condenser, heat exchanger and pipeline.",
+    "Large employers add to that base. Two of those employers stand out: Honeywell runs its aerospace business from Phoenix, and Intel's local workforce is put at around 12,000 [3]. Their products are not what the twin models, but their central utility plants, process cooling water systems and boilers are. A fab's chilled water and heat recovery exchangers, for example, produce tube data in exactly the layout the heat exchanger model expects."
+   ],
+   "table": {
+    "caption": "Phoenix assets and the matching twin model",
+    "head": [
+     "Asset group",
+     "Context",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Palo Verde balance of plant",
+      "3 units, 3,937 MW nameplate, nine cooling towers [1]",
+      "Condenser, heat exchanger"
+     ],
+     [
+      "Gas-fired and utility boilers",
+      "Arizona Boiler Rules [5]",
+      "Boiler"
+     ],
+     [
+      "Fab and campus utility plants",
+      "Intel about 12,000 staff in the area [3]",
+      "Heat exchanger, pipeline"
+     ],
+     [
+      "Gas transmission",
+      "El Paso Natural Gas, about 10,140 miles [4]",
+      "Pipeline"
+     ],
+     [
+      "Aerospace parts",
+      "Honeywell Aerospace HQ [3]",
+      "Not modelled; Part 145 and customer specs [7]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "condensers",
+   "h2": "Condensers and cooling water: the strongest twin fit",
+   "paragraphs": [
+    "West of the city near Tonopah, Palo Verde's three PWRs total 3,937 MW of nameplate capacity, and the station rejects heat through nine cooling towers fed with treated city wastewater [1]. Nuclear in-service inspection follows ASME Section XI as incorporated by 10 CFR 50.55a and runs under the licensee's quality program [2]; the twin is not a tool for that regulated work. Large steam condensers, feedwater heaters and cooling water exchangers on the balance-of-plant side, at Palo Verde and at the valley's gas-fired stations, are the kind of equipment where a tube-by-tube thickness record pays off.",
+    "Cooling water quality drives tube damage. Reclaimed or concentrated water can raise the risk of deposits, pitting and erosion at inlets. Whatever the cause, eddy current or IRIS results reduced to wall thickness by tube are what the owner needs to see, survey after survey.",
+    "The condenser and heat exchanger models read a CSV with five columns: tube ID, axial position, clock position, nominal and measured. Keep tube numbering identical to the tubesheet map, use one twin per condenser section or exchanger, and upload each outage's results to the same twin."
+   ],
+   "table": {
+    "caption": "Tube CSV columns for condensers and exchangers",
+    "head": [
+     "Column",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "Tube ID",
+      "Tube number from the tubesheet map"
+     ],
+     [
+      "Axial position",
+      "Distance from the inlet tubesheet"
+     ],
+     [
+      "Clock position",
+      "Orientation of the reading around the tube"
+     ],
+     [
+      "Nominal",
+      "Design tube wall"
+     ],
+     [
+      "Measured",
+      "Thickness recorded at that point"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "boilers",
+   "h2": "Boilers under the Arizona Boiler Rules",
+   "paragraphs": [
+    "Arizona's boiler law reaches new, existing and reinstalled boilers as well as kettles and lined water heaters [5]. The inspection rhythm depends on the type: a power boiler running above 15 psi is opened for an internal inspection every year and also checked externally while running, a high-temperature water boiler is inspected yearly, and low-pressure heating and process units are seen every second year [5]. Since mid-2017 the state has relied on authorized third-party agencies to perform those inspections, and repair work is done to the National Board Inspection Code [5].",
+    "Those inspections set a regular rhythm, and many owners pair them with tube thickness surveys by an NDT contractor. The boiler model holds those readings. Record each value by wall, elevation and tube number, enter the nominal tube thickness, and upload. The authorized inspector then sees where loss sits on the model rather than in a long table. Agree the reading positions before the outage so the next survey can repeat them."
+   ]
+  },
+  {
+   "id": "fabs",
+   "h2": "Fab and campus utility systems",
+   "paragraphs": [
+    "Semiconductor and advanced manufacturing sites run large central utility plants: boilers, chillers, heat recovery exchangers and long runs of utility piping. Owners of those systems often set tighter documentation rules than general industry, because downtime is so costly. A twin per exchanger and per critical utility line gives the owner's maintenance team a consistent record that survives changes of contractor.",
+    "For utility piping, the pipeline model takes readings along a run at fixed condition monitoring points. Keep each twin to one line with a defined start and end, and keep the reading order identical from survey to survey. Where a header or manifold does not fit a straight line, a custom GLB model built from the drawing can carry the readings."
+   ]
+  },
+  {
+   "id": "pipelines",
+   "h2": "Gas pipelines into the valley",
+   "paragraphs": [
+    "Arizona relies on interstate pipelines for its natural gas. Much of that gas arrives on El Paso Natural Gas, Kinder Morgan's roughly 10,140-mile network from the Permian and San Juan basins, which serves Arizona and California among other markets [4]. Within the state, the Corporation Commission's pipeline safety office checks operators against federal and state rules, audits their plans, training and maintenance records, and inspects work in the field [6].",
+    "Integrity digs and station piping work produce grids of wall thickness readings on short lengths of pipe. Loaded into the pipeline model with consistent naming by line and location, each dig becomes a reviewable picture. The twin does not decide whether a line needs repair; that is the operator's engineering decision under its own procedures and the applicable rules."
+   ]
+  },
+  {
+   "id": "heat",
+   "h2": "Desert heat and data quality",
+   "paragraphs": [
+    "A typical Phoenix year has 111 days of 100 °F or more; the hottest reading on record is 122 °F, and 2024 set a record with 70 days at 110 °F or above [3]. Surface temperatures on sunlit pipe and tank shells run hotter still. Ultrasonic velocity changes with temperature, couplants can dry or break down, and readings taken at midday on a hot shell can differ from readings taken at dawn.",
+    "For a twin, that matters because the whole point is comparison between surveys. If one survey is shot at dawn and the next in afternoon sun without correction, the color map can show change that is really temperature. Record surface temperature in the report, follow the procedure's temperature range and correction method, and try to survey at a similar time of day each year. Monsoon dust storms and flash floods [3] can also break up a survey; upload each completed part to the same twin layout as it is finished."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Bands and their limits",
+   "paragraphs": [
+    "The twin colors each reading by wall loss against the nominal in four adjustable bands: minor, moderate, severe and critical. For thin-walled condenser and exchanger tubes, narrower bands are usually more useful than for a thick boiler drum. Whatever thresholds you choose, write them into the report and keep them the same for every survey of that asset.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Those decisions belong to the qualified inspector or engineer under the code that governs the equipment, which for a boiler repair includes the authorized inspector working under the National Board Inspection Code [5]."
+   ]
+  },
+  {
+   "id": "comparable",
+   "h2": "Keeping surveys comparable across contractors",
+   "paragraphs": [
+    "Phoenix plants often use different contractors from one outage to the next, and each crew brings its own spreadsheet habits. That is the most common reason a thickness history falls apart: tube numbering starts from a different corner, a boiler wall is labeled front instead of east, or readings on a utility line are taken at points a few feet from last year's. The color map on a twin only means something if the readings sit at the same positions every time.",
+    "The fix is in the purchase order, not the software. Attach the reading layout to the scope: the tube map, the wall and elevation labels, the condition monitoring points, the nominal thicknesses and the CSV column headings the twin expects. Ask each contractor to deliver the CSV as well as the signed report. Then every survey, whoever performs it, loads onto the same saved model.",
+    "Keep a short data note in each report: method, instrument, probe, calibration reference, surface temperature and any locations that could not be reached. When a reading is missing because of access, leave it blank rather than copying last year's value. A blank is honest; a copied number hides a gap and makes the twin look more complete than the survey was."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "What plant owners get from a saved twin",
+   "paragraphs": [
+    "For a maintenance or reliability engineer, the value of a twin is speed in the outage review. Instead of reading a table of several hundred tube values, the team rotates the condenser or exchanger model and sees which pass, which rows and which end of the bundle show the deepest loss. The same view, exported as a PDF, goes into the plant's equipment file with the signed NDT report.",
+    "The data stays usable outside the tool. Readings export as CSV or JSON for the plant's own systems, and the 3D model downloads as a GLB file. If the owner later moves to another records platform, nothing is locked in."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A Phoenix outage survey, start to finish",
+   "paragraphs": [
+    "For a boiler or condenser survey during a short outage, a practical sequence is:"
+   ],
+   "bullets": [
+    "Agree tube maps, reading positions, nominal thicknesses and band thresholds with the plant before the outage.",
+    "Schedule outdoor readings for cooler hours and record surface temperature.",
+    "Save the crew's Excel sheet as CSV; direct .xlsx upload is not supported.",
+    "Upload to the named twin and check for entry errors before the outage review meeting.",
+    "Export a PDF report, CSV or JSON data and the GLB model for the plant's records.",
+    "Keep the twin saved so the next outage's results land on the same model."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Phoenix NDT companies and plant owners",
+   "paragraphs": [
+    "Phoenix providers usually specialize: power and outage work, aerospace parts, or construction and industrial NDT. For the first and last groups, twin-ready deliverables are a straightforward way to stand out in front of plant engineers. The downloaded GLB model opens in common free 3D viewers, so a client can review it without an account.",
+    "The readings are only as good as the people taking them. Under SNT-TC-1A the employer certifies its NDT personnel through a written practice approved with its Level III [8]. Firms building that system can use general [NDT training courses](https://atlantisndt.com/training) for method theory, and senior staff working toward the company Level III role can take [ASNT Level III exam preparation](https://atlantisndt.com/asnt-level-iii-training).",
+    "Owners can see [NDT services in Phoenix](/ndt-services/phoenix-az), [find providers](/find-providers) or [request an inspection](/request-service). Phoenix NDT companies can [list themselves free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the tool free for Phoenix plant owners and NDT contractors?",
+   "a": "Yes. Digital Twin Reporting by Atlantis NDT is free to try with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Is there a refinery near Phoenix?",
+   "a": "No. EIA lists no operable refinery in Arizona as of January 2026 [9]."
+  },
+  {
+   "q": "Can I use the twin for Palo Verde in-service inspection?",
+   "a": "Not for nuclear ISI, which follows ASME Section XI under 10 CFR 50.55a and the licensee's program [2]. It suits conventional thickness data on condensers, exchangers, boilers and piping."
+  },
+  {
+   "q": "How often are Arizona boilers inspected?",
+   "a": "It depends on type: yearly for power boilers over 15 psi and high-temperature water boilers, every two years for low-pressure heating and process units [5]."
+  },
+  {
+   "q": "Does heat affect the comparison between surveys?",
+   "a": "It can. Ultrasonic readings change with surface temperature, so record the temperature and follow the procedure's correction method before comparing color maps [3]."
+  },
+  {
+   "q": "Will it tell me when a tube must be plugged?",
+   "a": "No. It shows wall loss against nominal. Plugging, remaining life and intervals are decided by the qualified inspector or engineer."
+  },
+  {
+   "q": "What exports are available?",
+   "a": "PDF report, CSV or JSON data, and the 3D model as GLB."
+  },
+  {
+   "q": "Where can I find NDT companies in Phoenix?",
+   "a": "See the Phoenix NDT services page on NDT-Connect, use Find providers, or post a scope through Request an inspection."
+  }
+ ],
+ "references": [
+  {
+   "title": "Wikipedia — Palo Verde Nuclear Generating Station",
+   "url": "https://en.wikipedia.org/wiki/Palo_Verde_Nuclear_Generating_Station"
+  },
+  {
+   "title": "eCFR — 10 CFR 50.55a, Codes and standards (ASME Section XI inservice inspection)",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-50/subpart-D/section-50.55a"
+  },
+  {
+   "title": "Wikipedia — Phoenix, Arizona (economy and climate)",
+   "url": "https://en.wikipedia.org/wiki/Phoenix,_Arizona"
+  },
+  {
+   "title": "Wikipedia — El Paso Natural Gas",
+   "url": "https://en.wikipedia.org/wiki/El_Paso_Natural_Gas"
+  },
+  {
+   "title": "Industrial Commission of Arizona — Boiler Safety",
+   "url": "https://www.azica.gov/boiler-safety"
+  },
+  {
+   "title": "Arizona Corporation Commission — Pipeline Safety",
+   "url": "https://www.azcc.gov/safety/pipeline-safety/pipeline"
+  },
+  {
+   "title": "eCFR — 14 CFR Part 145, Repair stations",
+   "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-H/part-145"
+  },
+  {
+   "title": "ASNT — Employer-based certification programs",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  },
+  {
+   "title": "US EIA — Refinery Capacity 2026, Table 3: Capacity of operable petroleum refineries by state as of January 1, 2026",
+   "url": "https://www.eia.gov/petroleum/refinerycapacity/table3.pdf"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "El Paso",
+   "href": "/digital-twin-reporting/el-paso-tx"
+  },
+  {
+   "name": "Denver",
+   "href": "/digital-twin-reporting/denver-co"
+  },
+  {
+   "name": "Los Angeles",
+   "href": "/digital-twin-reporting/los-angeles-ca"
+  },
+  {
+   "name": "Long Beach",
+   "href": "/digital-twin-reporting/long-beach-ca"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Phoenix",
+   "href": "/ndt-services/phoenix-az"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

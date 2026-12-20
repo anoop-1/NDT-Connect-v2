@@ -1,0 +1,289 @@
+{
+ "slug": "edmonton-ab",
+ "kind": "city",
+ "city": "Edmonton",
+ "region": "Alberta",
+ "country": "Canada",
+ "countrySlug": "canada",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery and Tank Terminal Reporting in Edmonton and Alberta's Industrial Heartland",
+ "metaTitle": "Digital Twin NDT Reporting in Edmonton, AB (Heartland)",
+ "description": "Free digital twin reporting for Edmonton and Industrial Heartland refineries and tank terminals. Upload UT thickness CSVs and compare surveys on a 3D model.",
+ "quickAnswer": "Edmonton sits beside Canada's largest hydrocarbon processing region, the Industrial Heartland [1]. It includes Imperial's Strathcona refinery, which processed about 186,000 barrels a day in 2025 [3], Suncor's 159,000 b/d Edmonton refinery [4] and large crude tank farms such as Trans Mountain's 35-tank Edmonton Terminal [5]. Those tanks, exchangers and pipelines need repeated UT thickness surveys under ABSA [7] and CSA Z662 [9]. Digital Twin Reporting by Atlantis NDT puts each survey on a colour-coded 3D model. It is free to try.",
+ "keyFacts": [
+  {
+   "label": "Industrial Heartland",
+   "value": "Canada's largest hydrocarbon processing region, 40+ companies, over $30 billion invested [2]"
+  },
+  {
+   "label": "Strathcona refinery",
+   "value": "Imperial, about 186,000 b/d processed in 2025; renewable diesel up to 20,000 b/d [3]"
+  },
+  {
+   "label": "Edmonton refinery",
+   "value": "Suncor, 159,000 b/d, all oil sands feedstock [4]"
+  },
+  {
+   "label": "Edmonton Terminal",
+   "value": "Trans Mountain, 35 tanks, about 8.0 million bbl shell capacity [5]"
+  },
+  {
+   "label": "Pressure equipment",
+   "value": "ABSA certificate of inspection permits and in-service inspection [7]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refineries",
+  "Crude tank terminals",
+  "Petrochemical plants",
+  "Heat exchangers",
+  "Pipelines",
+  "Renewable diesel"
+ ],
+ "sections": [
+  {
+   "id": "region",
+   "h2": "Edmonton and the Industrial Heartland",
+   "paragraphs": [
+    "The Government of Alberta describes the Industrial Heartland, northeast of Edmonton, as Canada's largest hydrocarbon processing region, with world-scale refineries and chemical and petrochemical plants [1]. It was Alberta's first designated industrial zone and covers 533 km² across Fort Saskatchewan and the counties of Lamont, Strathcona and Sturgeon, plus 49 km² in the City of Edmonton's Energy and Technology Park [1]. Strathcona County says the region has more than 40 companies and over $30 billion of combined investment [2].",
+    "Two refineries anchor the Edmonton side. Imperial's Strathcona refinery in Strathcona County processed about 186,000 barrels of crude a day in 2025, around 30% of western Canada's refining capacity, and makes gasoline, diesel, aviation fuel, lubricating oils, waxes, heavy fuel oil and asphalt [3]. Suncor's Edmonton refinery, opened in 1951 on a 247-hectare site in Strathcona County, has 159,000 barrels per day of capacity and runs entirely on oil sands feedstock [4].",
+    "Around the refineries are tank terminals. Trans Mountain's Edmonton Terminal holds product in 35 storage tanks with about 8.0 million barrels of shell capacity [5]. Next to it, the Base Line Terminal project, proposed by Kinder Morgan Canada Terminals in Strathcona County, was planned as 18 tanks with a combined 6.64 million barrels [6]."
+   ],
+   "table": {
+    "caption": "Edmonton-area refineries and terminals",
+    "head": [
+     "Facility",
+     "Operator",
+     "Key figures"
+    ],
+    "rows": [
+     [
+      "Strathcona refinery",
+      "Imperial",
+      "~186,000 b/d processed (2025); renewable diesel up to 20,000 b/d [3]"
+     ],
+     [
+      "Edmonton refinery",
+      "Suncor",
+      "159,000 b/d; 247 ha site [4]"
+     ],
+     [
+      "Edmonton Terminal",
+      "Trans Mountain",
+      "35 tanks, ~8.0 million bbl [5]"
+     ],
+     [
+      "Base Line Terminal (project)",
+      "Kinder Morgan Canada Terminals",
+      "18 tanks, 6.64 million bbl [6]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank farms: the largest thickness datasets in the region",
+   "paragraphs": [
+    "A crude terminal with dozens of large tanks generates more thickness readings than almost any other site type. Each shell course has its own nominal thickness, each tank its own history of fills and draws, and each out-of-service inspection a dense set of bottom and lower-shell readings. Edmonton's terminals, with 35 tanks at Trans Mountain's site alone [5], are a good example.",
+    "The storage tank model in Digital Twin Reporting is built for this. Shell readings go into a CSV with a Location column (h1, h2, h3 for each elevation) and reading columns (S1, S2, S3 around the circumference). Enter the nominal for each course, upload, and the model colours each position by wall loss against nominal. One twin per tank, saved to the owner's account, becomes the place to compare the next survey.",
+    "Write the grid down before the first survey. Decide where S1 starts on every tank, which way the numbers run, and whether h1 is the bottom course or the first reading row. Keep that the same across the terminal, so that S12 on tank 5 means the same position on every survey for the next twenty years."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Alberta rules for pressure equipment and pipelines",
+   "paragraphs": [
+    "Pressure equipment in refineries and petrochemical plants falls under ABSA, Alberta's pressure equipment safety authority. ABSA administers the province's pressure equipment safety programs under the Safety Codes Act, issues certificate of inspection permits before equipment enters service and makes sure in-service equipment is regularly inspected [7]. Large plants usually operate as owner-users under ABSA's AB-512 requirements, setting up a pressure equipment integrity management system that ABSA audits and monitors; ABSA audits about 650 quality systems in an average year [8].",
+    "Pipelines in and out of the Heartland follow CSA Z662. Alberta's Pipeline Rules make it the minimum requirement for design, construction, testing, operation and maintenance unless the Rules say otherwise, and require manuals that include corrosion control and integrity management procedures [9]. Cross-border lines are regulated by the Canada Energy Regulator, while the Alberta Energy Regulator oversees provincial lines under the Pipeline Act and CSA standards [10].",
+    "Tank inspection practice in Alberta terminals is set by the owner's program and the standard it adopts. Where that standard is API 653, the inspector's calculations follow it; the twin simply holds the readings."
+   ]
+  },
+  {
+   "id": "renewable",
+   "h2": "New units, new baselines",
+   "paragraphs": [
+    "The region keeps adding equipment. Imperial started renewable diesel production at Strathcona in July 2025, with capacity for up to 20,000 barrels a day from bio-feedstocks such as Canadian canola oil [3]. The provincial zone designation is aimed at attracting more investment, and the Industrial Heartland Association expects Alberta's petrochemical sector could grow by more than $30 billion of capital investment by 2030 [1].",
+    "New equipment is the best time to start a twin. A baseline survey at or soon after commissioning, saved on the right model, gives every later survey something to be compared against. For new tanks, exchangers and piping circuits in the Heartland, build the twin from the first in-service survey and add to it at every inspection after that."
+   ]
+  },
+  {
+   "id": "assets",
+   "h2": "Assets that suit the twin in Edmonton plants",
+   "paragraphs": [
+    "The tool's built-in models are a storage tank, a heat exchanger, a pipeline, a boiler and a condenser. Anything else, such as a vessel, a column section or a reactor, can be uploaded as a custom GLB model. That covers most thickness-monitored equipment in a refinery, an upgrader-fed tank farm or a petrochemical plant."
+   ],
+   "bullets": [
+    "**Crude and product tanks:** shell grids by course at refineries and terminals [5].",
+    "**Exchanger bundles:** tube ID, axial position, clock position, nominal and measured thickness per row.",
+    "**Plant piping:** readings at each monitoring location, on the pipeline model.",
+    "**Steam systems:** boilers and condensers in refinery and petrochemical utilities.",
+    "**Pipeline laterals:** short connecting lines between plants and terminals in the Heartland."
+   ]
+  },
+  {
+   "id": "exchangers",
+   "h2": "Exchanger bundles at turnaround",
+   "paragraphs": [
+    "Refineries such as Strathcona and Edmonton run large exchanger fleets: crude preheat trains, hydrotreater feed and effluent exchangers, and utility coolers. When a bundle is pulled at turnaround, tube thickness readings are often taken in a hurry, by more than one crew, and recorded in different layouts. The exchanger model in Digital Twin Reporting asks for one row per reading with tube ID, axial position, clock position, nominal and measured thickness. That fixed layout is itself useful: it forces the crew to record where each reading was taken, not just the value.",
+    "Once loaded, the bundle shows wall loss by position along each tube and around the circumference. Grouped losses near an inlet or a baffle are easy to see. Save the twin, and at the next pull of the same bundle the new readings can go onto the same model for comparison. The tool does not recommend plugging or retubing; that decision stays with the plant's inspector and engineers under the owner's program."
+   ]
+  },
+  {
+   "id": "pipes",
+   "h2": "Pipelines that tie the region together",
+   "paragraphs": [
+    "Crude reaches the Heartland by pipeline from the oil sands; Suncor says its Edmonton refinery runs entirely on oil sands feedstock from its own operations, Syncrude and other producers in the Wood Buffalo and Cold Lake regions [4]. Products and crude then leave by pipeline, including the Trans Mountain system from its Edmonton Terminal [5]. Provincial lines fall under the Alberta Energy Regulator and federal cross-border lines under the Canada Energy Regulator, both referencing CSA standards [10].",
+    "Short laterals and station piping between plants and terminals are well suited to the pipeline model: readings at each named monitoring location, saved per line, compared survey to survey."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "Loading, checking and reporting a Heartland survey",
+   "paragraphs": [
+    "Save the field spreadsheet as CSV; the tool does not accept .xlsx files directly. Open the matching model, enter the nominal thickness, upload the file and check placement. Wall loss against nominal is shown in minor, moderate, severe and critical bands, and the band limits can be adjusted to the owner's practice. Save the twin to the account.",
+    "For the report pack, export the PDF. For the owner's inspection database, export the readings as CSV or JSON. If the client wants to view the model in another tool, download it as a GLB file. On the next survey, use the same model set-up and the same grid so that the two surveys can be compared directly.",
+    "Edmonton winters make field ultrasonic work harder: couplant behaves differently in the cold, crews work in heavy gloves, and time on a tank wall is limited. None of that changes the data format, but it raises the chance of a missed cell, a transposed row or a reading recorded against the wrong position. Before upload, check the CSV for blanks and obvious outliers, and confirm the units and the nominal.",
+    "The twin helps catch problems the spreadsheet hides. A single position showing critical wall loss on an otherwise clean course is either a real local defect or a data error. Either way it needs a second look by the inspector, and the 3D view makes it easy to find.",
+    "Data checked in the office before upload is cheaper than a return trip to a cold tank wall in January."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "What the twin leaves to the inspector",
+   "paragraphs": [
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. In an Alberta owner-user program those are decisions for qualified inspectors and engineers within the PEIM system ABSA audits [8]. For pipelines, assessments follow CSA Z662 and the licensee's integrity management procedures [9].",
+    "Treat the bands as a reading aid. Set them to match the owner's trigger levels and keep them the same across the site. Inspectors aiming for API certifications that Alberta inspector qualification draws on [8] can look at [API 510 exam preparation](https://atlantisndt.com/api-510-training)."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For NDT companies in Edmonton",
+   "paragraphs": [
+    "Edmonton contractors work turnarounds and terminal outages where large volumes of thickness data have to be turned into a report quickly. A twin per asset, built as the readings come in, gives the client something visual on the day and a CSV for their system. Keep personnel certifications and instrument calibrations easy to show at audit; NDT-Connect's free [certificate manager](/free-tools/certificate-manager), [calibration reminder](/free-tools/calibration-reminder) and [equipment tracker](/free-tools/equipment-tracker) help, and companies can [list themselves free](/claim).",
+    "Technicians building towards inspection roles can start with [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online); practical and experience hours are set by the employer's certification scheme."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For refinery, terminal and plant owners",
+   "paragraphs": [
+    "Agree the grid and band settings once, write them into the procedure and require contractors to deliver CSV and twin exports with every report. Keep one twin per tank, exchanger and piping circuit. Owners who want an independent check of NDT procedures or personnel qualification can bring in an [outsourced ASNT NDT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii).",
+    "A twin does not replace the PEIM records ABSA audits or the integrity records the AER expects. It does make those records easier to read, especially when a tank, a bundle or a line is being compared over many years and many contractors.",
+    "A sensible first step is one tank, one exchanger bundle and one piping circuit due for survey this year, built as twins from that survey, before the format is rolled out across the site."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Edmonton companies?",
+   "a": "Yes. It is free to try for NDT providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "How large are Edmonton's tank terminals?",
+   "a": "Trans Mountain's Edmonton Terminal has 35 tanks with about 8.0 million barrels of shell capacity [5]. The Base Line Terminal project was planned as 18 tanks with 6.64 million barrels [6]."
+  },
+  {
+   "q": "Who regulates refinery pressure equipment in Alberta?",
+   "a": "ABSA, under the Safety Codes Act. Many large plants run owner-user integrity management systems under AB-512, which ABSA audits [7][8]."
+  },
+  {
+   "q": "Can I upload Excel thickness sheets?",
+   "a": "Save them as CSV first. The tool reads CSV; direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Does the twin calculate corrosion rate or remaining life?",
+   "a": "No. It shows wall loss against the nominal you enter, in adjustable bands. Calculations are done by the qualified inspector or engineer."
+  },
+  {
+   "q": "Which models are built in?",
+   "a": "Storage tank, heat exchanger, pipeline, boiler and condenser, plus upload of a custom GLB model."
+  },
+  {
+   "q": "What can be exported?",
+   "a": "A PDF report, readings as CSV or JSON, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "Government of Alberta — Industrial Heartland Designated Industrial Zone",
+   "url": "https://www.alberta.ca/industrial-heartland-designated-industrial-zone.aspx"
+  },
+  {
+   "title": "Strathcona County — Alberta's Industrial Heartland",
+   "url": "https://www.strathcona.ca/business-and-development/development/albertas-industrial-heartland/"
+  },
+  {
+   "title": "Imperial — Strathcona refinery",
+   "url": "https://www.imperialoil.ca/company/operations/strathcona"
+  },
+  {
+   "title": "Suncor — Edmonton refinery",
+   "url": "https://www.suncor.com/en-ca/about-us/refining/edmonton-refinery"
+  },
+  {
+   "title": "Trans Mountain — Facilities",
+   "url": "https://www.transmountain.com/facilities-expansion"
+  },
+  {
+   "title": "Impact Assessment Agency of Canada — Base Line Terminal Project",
+   "url": "https://iaac-aeic.gc.ca/050/evaluations/proj/80104"
+  },
+  {
+   "title": "ABSA — About ABSA",
+   "url": "https://www.absa.ca/about-absa/"
+  },
+  {
+   "title": "Inspectioneering Journal — ABSA's unique approach to pressure equipment safety (2014)",
+   "url": "https://inspectioneering.com/journal/2014-08-27/4118/absa-s-unique-approach-to-pres"
+  },
+  {
+   "title": "Pipeline Rules, Alberta Regulation 91/2005 (office consolidation)",
+   "url": "https://faolex.fao.org/docs/pdf/al119611.pdf"
+  },
+  {
+   "title": "Natural Resources Canada — Pipeline safety regimes in Canada",
+   "url": "https://natural-resources.canada.ca/energy-sources/fossil-fuels/pipeline-safety-regimes-canada"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Calgary",
+   "href": "/digital-twin-reporting/calgary-ab"
+  },
+  {
+   "name": "Edmonton NDT services",
+   "href": "/ndt-services/edmonton-ab"
+  },
+  {
+   "name": "Sarnia",
+   "href": "/digital-twin-reporting/sarnia-on"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Edmonton",
+   "href": "/ndt-services/edmonton-ab"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free NDT ERP",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

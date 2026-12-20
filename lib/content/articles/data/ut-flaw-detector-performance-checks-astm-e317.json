@@ -1,0 +1,300 @@
+{
+ "slug": "ut-flaw-detector-performance-checks-astm-e317",
+ "title": "UT Flaw Detector Performance Checks to ASTM E317: Linearity, Resolution, Intervals and the Record",
+ "metaTitle": "ASTM E317 Flaw Detector Checks: Linearity and Records",
+ "description": "What ASTM E317 evaluates on a UT flaw detector, who sets the check interval, how linearity tests work, and a record layout that survives a client audit.",
+ "published": "2026-12-20",
+ "updated": "2026-12-20",
+ "category": "Equipment & reporting",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "ASTM E317 evaluates five performance characteristics of a pulse-echo instrument: horizontal limit and linearity, vertical limit and linearity, entry- and far-surface resolution, sensitivity and noise, and accuracy of calibrated gain controls [1]. It sets **no pass limits and no frequency**: the using parties decide both, based on application, environment and equipment stability [1]. So your procedure must name the checks, the blocks, the acceptance limits and the interval, and the record must show results against those limits, instrument by instrument.",
+ "keyTakeaways": [
+  "E317 covers five characteristics and can be run in the shop or field with test blocks and, where specified, an external attenuator [1].",
+  "E317 itself sets no acceptance limits or interval; the user defines them [1].",
+  "Repeating the checks periodically reveals long-term drift that can signal failure [1].",
+  "Contract specifications often add their own requirements, such as horizontal linearity and resolution tests on IIW-type blocks [4].",
+  "Record results as numbers against stated limits, with block and attenuator IDs, not just a tick."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What ASTM E317 is for",
+   "paragraphs": [
+    "ASTM E317 is a practice for evaluating the performance characteristics of ultrasonic pulse-echo testing instruments and systems. Its scope lists five characteristics: horizontal limit and linearity, vertical limit and linearity, resolution at the entry and far surfaces, sensitivity and noise, and accuracy of calibrated gain controls [1]. It is designed for shop or field use without extra electronic instruments, using selected test blocks and, where specified, a precision external attenuator [1]. Purely electronic characteristics are handled by a separate guide, E1324 [1].",
+    "Two points in the scope matter most to a quality manager. First, E317 sets no performance limits; the using parties define acceptance criteria [1]. Second, it recommends no evaluation frequency; that is decided by the user based on the application, the environment and the stability of the equipment, and the parameters, test conditions and report data are also the user's choice [1]. Repeating the evaluation periodically can reveal long-term changes that may indicate impending failure [1].",
+    "In other words, \"calibrated to E317\" means nothing on its own. A defensible programme states which tests are run, on which blocks, against which limits, at what interval, and who performs them. The practice says those who prescribe it should know ultrasonic testing, and that a qualified person, or someone under their supervision, should run the tests [1]."
+   ]
+  },
+  {
+   "id": "vs",
+   "h2": "Performance checks versus calibration for an examination",
+   "paragraphs": [
+    "Flaw detector users meet three different activities that share the word calibration. Velocity and zero calibration sets the sound speed and zero offset, typically with a two-point calibration on a block such as the IIW block [3]. Reference calibration sets up a specific test against reference standards, usually by establishing a signal amplitude to compare with indications [3]. Calibration certification documents the instrument's horizontal (distance) and vertical (amplitude) accuracy and linearity, often to ASTM E317 or EN 12668, and compares the results with the manufacturer's tolerances [3].",
+    "E317 sits in the third group. It tells you whether the screen and gain controls can be trusted, which the first two activities assume. If vertical linearity is poor, every amplitude comparison against a reference reflector is compromised; if horizontal linearity is poor, every depth read from the screen is off."
+   ]
+  },
+  {
+   "id": "horizontal",
+   "h2": "Horizontal linearity: how the test works",
+   "paragraphs": [
+    "Horizontal linearity matters whenever flaw depth or sound path is read from the screen. The 2006 edition preview of E317 describes using a block that gives about eleven non-interfering back reflections, setting the third and ninth reflections at the 20 % and 80 % marks, and recording the positions of the others; deviation is reported as a percent of full scale from an ideal straight line [2]. Horizontal limit is the maximum trace length within the graticule [2]. A block thickness about one-tenth of the sweep range usually works [2].",
+    "Editions change, so take the step-by-step method from the edition your procedure cites, and record that edition in the result. The principle stays the same: equally spaced multiple echoes should fall at equally spaced screen positions, and the record should show measured positions, not a verdict."
+   ]
+  },
+  {
+   "id": "vertical",
+   "h2": "Vertical linearity and gain control accuracy",
+   "paragraphs": [
+    "Vertical linearity matters when echo amplitudes are used for evaluation, which covers most weld examination. The 2006 edition preview describes two methods [2]. Method A, the ratio technique, uses two echoes in about a 2:1 amplitude ratio, preferably set at 60 % and 30 % of full screen, and checks that the ratio holds as gain is changed [2]. Method B, the input/output technique, uses a calibrated external step attenuator, with a default tolerance of ±5 % of full scale plus ±1 % reading error [2].",
+    "Gain control accuracy is a separate characteristic in the scope [1]. A 6 dB step should halve or double an echo; if it does not, distance-amplitude and transfer corrections built on gain changes carry the error forward. Where the procedure calls for an external attenuator, record its identity and calibration status alongside the result [1]."
+   ]
+  },
+  {
+   "id": "resolution",
+   "h2": "Resolution, sensitivity and noise",
+   "paragraphs": [
+    "Entry-surface resolution is the ability to see a reflector close to the scanning surface; far-surface resolution is the ability to separate a reflector near the back wall from the back wall echo. Both are in the E317 scope, with sensitivity and noise [1]. They depend on the instrument and the probe together, so a result for one transducer does not transfer to another.",
+    "Contract specifications often make these checks mandatory. The US Department of Defense guide specification for ultrasonic inspection of welds, for example, requires horizontal linearity to be measured and near- and far-surface resolution tests in addition to the AWS resolution test, and allows the government to require other equipment if sensitivity, amplitude or distance linearity, signal-to-noise ratio, surface resolution or penetration falls short [4]. It also requires serialised, NIST-traceable calibration standards, with the IIW block as the primary standard [4]."
+   ]
+  },
+  {
+   "id": "interval",
+   "h2": "Setting the interval: who decides and on what basis",
+   "paragraphs": [
+    "Because E317 leaves frequency to the user [1], the interval has to come from somewhere else: the code or specification on the job, the client's requirements, the manufacturer's recommendation and your own drift history. A quality system then holds you to it. ISO 9001 clause 7.1.5.2 requires measuring equipment to be calibrated or verified, or both, at specified intervals or before use, identified so its status is visible, and safeguarded against adjustments that would invalidate it [6]. An accredited laboratory under ISO/IEC 17025 must run a calibration programme that is reviewed and adjusted as necessary and perform intermediate checks where needed to keep confidence in the equipment [5].",
+    "A practical approach is to start with the interval required by the strictest code or client you work for, then shorten it for instruments that show drift or are used on rough sites, and lengthen it only with records that justify the change. The drift history is the evidence E317 had in mind when it noted that periodic repetition reveals long-term changes [1]."
+   ],
+   "table": {
+    "caption": "Inputs to an E317 interval decision (example, set by the user per E317 5.7)",
+    "head": [
+     "Input",
+     "Effect on interval"
+    ],
+    "rows": [
+     [
+      "Code or client specification on the job",
+      "Sets the maximum interval; cannot be relaxed"
+     ],
+     [
+      "Manufacturer recommendation",
+      "Starting point where no code rule applies"
+     ],
+     [
+      "Drift seen in past results",
+      "Shorten if limits were approached"
+     ],
+     [
+      "Site environment (heat, vibration, rough handling)",
+      "Shorten for field instruments"
+     ],
+     [
+      "Repair, firmware update or drop",
+      "Re-evaluate before next use"
+     ],
+     [
+      "Amplitude-based acceptance (weld codes)",
+      "Vertical and gain checks deserve priority"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "field",
+   "h2": "A short field routine between formal evaluations",
+   "paragraphs": [
+    "Formal E317 evaluations are periodic, but an instrument can drift or be damaged between them. A short routine at the start of each job catches gross faults before they reach a report. Place a reference block on the bench, display a series of multiple back echoes and look for even spacing across the screen; display two echoes at a fixed amplitude ratio and step the gain up and down to see whether the ratio holds; and confirm that the instrument still resolves the reflectors your procedure uses for resolution. These quick looks are not a substitute for the measured evaluation, but they are the kind of intermediate check ISO/IEC 17025 expects where needed to maintain confidence in equipment [5].",
+    "Write the routine into the procedure, give each step a simple pass criterion and log it with the instrument serial, block ID, time and initials. If a quick check fails, the instrument is tagged out and the full evaluation is run before it returns to service, and work done since the last good check is reviewed [6]. Crews that adopt this habit rarely discover a linearity problem for the first time at the annual certificate."
+   ]
+  },
+  {
+   "id": "record",
+   "h2": "The E317 record: fields that make it defensible",
+   "paragraphs": [
+    "E317 leaves report data to the user [1], so write the record so that a client's Level III can follow it without calling you. ISO/IEC 17025 equipment records list what an auditor expects: equipment identity including software and firmware version, maker, type and serial number, evidence of verification against specified requirements, location, calibration dates and results, acceptance criteria and the due date of the next calibration, and any damage, malfunction, modification or repair [5]."
+   ],
+   "table": {
+    "caption": "Suggested E317 performance check record layout",
+    "head": [
+     "Section",
+     "Content"
+    ],
+    "rows": [
+     [
+      "Instrument",
+      "Make, model, serial, firmware version, location or crew [5]"
+     ],
+     [
+      "Standard and edition",
+      "ASTM E317 edition and clauses applied; any agreed alternates [1]"
+     ],
+     [
+      "Search unit",
+      "Transducer model, frequency, size, serial (results are system-specific)"
+     ],
+     [
+      "Blocks and attenuator",
+      "IDs, material, serials, attenuator calibration status [1][4]"
+     ],
+     [
+      "Horizontal linearity",
+      "Measured echo positions, maximum deviation % full scale, limit, pass/fail [2]"
+     ],
+     [
+      "Vertical linearity",
+      "Method used, readings at each gain step, deviation, limit, pass/fail [2]"
+     ],
+     [
+      "Resolution, sensitivity, noise",
+      "Results and limits as set in your procedure [1]"
+     ],
+     [
+      "Signatures",
+      "Person performing, qualification, reviewer, date, next due date [5]"
+     ],
+     [
+      "Nonconformance",
+      "Action taken and review of results since the last good check [6]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "weld",
+   "h2": "Why this matters for weld acceptance",
+   "paragraphs": [
+    "Amplitude-based acceptance makes vertical linearity a quality issue, not a paperwork one. Under AWS D1.1 indications are rated as D = A − B − C, where A is the indication level in dB, B the reference level from the specified reflector and C an attenuation factor based on sound path; the report lists A, B, C and D with transducer data, length and location [7]. If the instrument's gain steps are inaccurate, the D rating, and therefore the accept or reject decision, moves with them.",
+    "Personnel also matter. The core NDE certification requirements behind AWS structural work come from ASNT SNT-TC-1A and CP-189 [8], and E317 expects the performance checks themselves to be run or supervised by qualified people [1]. If your company has no Level III to own the instrument programme, an [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) can set the checks, limits and intervals and review the results."
+   ]
+  },
+  {
+   "id": "findings",
+   "h2": "Audit findings that recur on flaw detector records",
+   "paragraphs": [
+    "Most findings come from treating the annual certificate as the whole programme."
+   ],
+   "bullets": [
+    "Certificate says \"calibrated to E317\" but lists no limits, so there is no basis for pass or fail [1].",
+    "No interval stated in the procedure, or an interval that does not match the client specification [1][6].",
+    "Linearity results recorded as \"OK\" with no measured values [2].",
+    "External attenuator used for Method B with no record of its own calibration [1].",
+    "Firmware updated or unit repaired, with no re-evaluation before return to service [5].",
+    "Reference blocks without serial numbers or traceability where the contract requires it [4]."
+   ]
+  },
+  {
+   "id": "tools",
+   "h2": "Tracking instruments, due dates and reports for free",
+   "paragraphs": [
+    "An E317 programme is mostly a scheduling problem: dozens of instruments, each with its own interval and due date. [Calibration Reminders](/free-tools/calibration-reminder) on NDT-Connect sends email reminders before an instrument falls out of calibration. The [Equipment Tracker](/free-tools/equipment-tracker) holds the register of flaw detectors, probes, blocks and attenuators with serials, issuance and calibration dates, so you can see which crew holds which unit when a check falls due.",
+    "When the instrument goes back into service, [Digital NDT Reporting](/free-tools/digital-ndt-reporting) produces UT reports on your letterhead with Word and PDF export, so the instrument serial and calibration reference appear on every report. Procedures that define the checks and limits are usually Level III documents; [procedure development support](https://atlantisndt.com/consulting/ndt-technical-procedure-development) is available if you need one written or reviewed."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How often does ASTM E317 require a flaw detector check?",
+   "a": "It does not. E317 recommends no frequency; the using parties decide based on application, environment and equipment stability [1]."
+  },
+  {
+   "q": "Does E317 give pass/fail limits for linearity?",
+   "a": "No. It sets no performance limits; the user or contract defines acceptance criteria [1]."
+  },
+  {
+   "q": "What is the difference between E317 and EN 12668?",
+   "a": "Both are used to document distance and amplitude accuracy and linearity of flaw detectors, and results are compared with manufacturer tolerances [3]. Use the one your code or contract names."
+  },
+  {
+   "q": "Is an annual manufacturer certificate enough?",
+   "a": "Only if your procedure and contracts say so. Many specifications add field checks such as horizontal linearity and resolution on traceable blocks [4], and ISO 9001 expects a specified interval [6]."
+  },
+  {
+   "q": "Why does vertical linearity matter for AWS D1.1 work?",
+   "a": "D1.1 rates indications from dB differences between the indication and reference levels [7], so gain and amplitude errors change the rating."
+  },
+  {
+   "q": "Who can perform E317 checks?",
+   "a": "E317 says a qualified person, or someone under that person's supervision, should run them [1]."
+  },
+  {
+   "q": "What should be done after a failed check?",
+   "a": "Remove the unit from service and review results produced since the last good check, as ISO 9001 requires when equipment is found unfit [6]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ASTM International — E317-21 Standard Practice for Evaluating Performance Characteristics of Ultrasonic Pulse-Echo Testing Instruments and Systems",
+   "url": "https://store.astm.org/e0317-21.html"
+  },
+  {
+   "title": "ASTM E317-06 preview (iTeh Standards sample)",
+   "url": "https://cdn.standards.iteh.ai/samples/47708/c0064b2e1b644d86833ede2820598936/ASTM-E317-06.pdf"
+  },
+  {
+   "title": "Evident — Flaw detector calibration concepts",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/calibration-concepts"
+  },
+  {
+   "title": "WBDG — UFGS 05 05 23.13 Ultrasonic inspection of welding (DoD guide specification)",
+   "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2005%2023.13%2010.pdf"
+  },
+  {
+   "title": "ISO/IEC 17025:2017 General requirements for the competence of testing and calibration laboratories (text incorporated by reference, law.resource.org)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.17025.2017.pdf"
+  },
+  {
+   "title": "Auditor Training Online — ISO 9001 clause 7.1.5.2 measurement traceability",
+   "url": "https://blog.auditortrainingonline.com/blog/iso-9001-7-1-5-2-measurement-traceability"
+  },
+  {
+   "title": "Evident — AWS D1.1 flaw detection tutorial (indication rating D = A − B − C)",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/aws"
+  },
+  {
+   "title": "AWS Inspection Trends — NDE personnel qualification and performance to AWS structural and bridge welding codes",
+   "url": "https://www.aws.org/magazines-and-media/inspection-trends/it-feb-25-feature-02-hay-d11/"
+  }
+ ],
+ "related": [
+  {
+   "label": "Calibration Reminders (free)",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Equipment Tracker (free)",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Digital NDT Reporting (free)",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "UT thickness gauge calibration log",
+   "href": "/blog/ut-thickness-gauge-calibration-log"
+  },
+  {
+   "label": "NDT equipment register guide",
+   "href": "/blog/ndt-equipment-register-guide"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ]
+}

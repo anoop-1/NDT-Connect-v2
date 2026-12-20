@@ -1,0 +1,312 @@
+{
+ "slug": "pascagoula-ms",
+ "kind": "city",
+ "city": "Pascagoula",
+ "region": "Mississippi",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery and LNG Terminal Reporting in Pascagoula, Mississippi",
+ "metaTitle": "Digital Twin NDT Reports in Pascagoula, MS (Refinery & LNG)",
+ "description": "Free digital twin reporting for Pascagoula refinery piping, exchangers, tanks and LNG terminal equipment. Upload UT thickness CSVs, see wall loss in 3D.",
+ "quickAnswer": "Pascagoula is home to Chevron's largest US refinery, which EIA lists at 356,440 barrels per calendar day [1], and to Kinder Morgan's Gulf LNG import terminal on the Bayou Casotte channel [4]. Between them they run thousands of piping circuits, exchangers, tanks and boilers that get ultrasonic thickness surveys. Digital Twin Reporting by Atlantis NDT loads each survey from a CSV, colours wall loss on a 3D model and saves the twin for the next turnaround. It is free to try for Pascagoula NDT companies and asset owners.",
+ "keyFacts": [
+  {
+   "label": "Refinery",
+   "value": "Chevron Pascagoula, 356,440 b/cd (EIA, January 1, 2026) [1]; operating since 1963 [2]"
+  },
+  {
+   "label": "Workforce",
+   "value": "1,651 Chevron employees and 859 contractors at the refinery [2]"
+  },
+  {
+   "label": "Chemicals",
+   "value": "Chevron Phillips benzene unit inside the refinery, operating since 1963 [3]"
+  },
+  {
+   "label": "LNG import",
+   "value": "Gulf LNG: two 160,000 m³ full containment tanks, 1.5 Bcf/d sendout [4]"
+  },
+  {
+   "label": "LNG export",
+   "value": "Gulf LNG Liquefaction, 1.50 Bcf/d, approved, not under construction [5]"
+  },
+  {
+   "label": "State program",
+   "value": "Mississippi boiler and pressure vessel safety program, over 17,000 devices inspected a year [6]"
+  }
+ ],
+ "industries": [
+  "Refinery piping",
+  "Heat exchangers",
+  "Tank farms",
+  "LNG terminal",
+  "Boilers and pressure vessels"
+ ],
+ "sections": [
+  {
+   "id": "region",
+   "h2": "One refinery, one LNG terminal, a lot of steel",
+   "paragraphs": [
+    "Pascagoula's inspection market is dominated by one site. Chevron says its Pascagoula refinery has grown since it began operating in 1963 to become the company's largest US refinery, able to process about 369,000 barrels of crude a day, with 1,651 employees and 859 contractors [2]. EIA's 2026 survey, which counts capacity per calendar day, lists it at 356,440 barrels [1]. It makes gasoline, jet fuel and diesel, plus aviation gasoline, petroleum coke, sulfur, fuel oils, LPG and base oil [2].",
+    "Inside the refinery fence, Chevron Phillips Chemical owns production units including a benzene unit that is run by refinery staff; the Pascagoula plant has operated since April 1963 [3]. Next door on the Bayou Casotte Navigation Channel, Kinder Morgan's Gulf LNG import terminal has two full containment tanks of 160,000 cubic metres each and a rated sendout capacity of 1.5 Bcf/d [4]. FERC lists a 1.50 Bcf/d Gulf LNG liquefaction project at Pascagoula as approved but not yet under construction [5]."
+   ],
+   "table": {
+    "caption": "Pascagoula assets that generate thickness data",
+    "head": [
+     "Site",
+     "Operator",
+     "Detail",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Pascagoula refinery",
+      "Chevron",
+      "356,440 b/cd (EIA); about 369,000 b/d per Chevron",
+      "[1][2]"
+     ],
+     [
+      "Benzene unit",
+      "Chevron Phillips Chemical",
+      "Inside the refinery, run by refinery staff",
+      "[3]"
+     ],
+     [
+      "Gulf LNG import terminal",
+      "Kinder Morgan",
+      "Two 160,000 m³ tanks, 1.5 Bcf/d sendout",
+      "[4]"
+     ],
+     [
+      "Gulf LNG Liquefaction",
+      "Kinder Morgan",
+      "1.50 Bcf/d, approved, not under construction",
+      "[5]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "refinery",
+   "h2": "What a large refinery hands its inspection contractors",
+   "paragraphs": [
+    "A refinery that turns out fuels, petroleum coke, sulfur, LPG and base oil [2] needs many separate process units and large tank farms. Each unit has piping circuits with fixed monitoring locations, exchangers whose bundles come out at turnarounds, vessels and columns, and steam boilers. That is the bulk of the thickness data a Pascagoula contractor produces in a year.",
+    "The twin's built-in models cover five of those asset types: storage tank, heat exchanger, pipeline, boiler and condenser. Columns, reactors and complex piping circuits can be loaded as GLB models, so the readings sit where they were taken."
+   ],
+   "bullets": [
+    "**Process piping:** monitoring locations as Location rows, readings around each location as S columns.",
+    "**Exchanger bundles:** tube ID, axial position, clock position, nominal and measured wall per row.",
+    "**Crude and product tanks:** shell readings by course (h1, h2 ...) and position (S1, S2 ...).",
+    "**Boilers and condensers:** tube and shell readings on their own models.",
+    "**Columns and reactors:** a GLB model with readings at nozzle and shell locations."
+   ]
+  },
+  {
+   "id": "lng",
+   "h2": "The Gulf LNG terminal",
+   "paragraphs": [
+    "An LNG import terminal has two kinds of equipment from an inspection point of view. The full containment storage tanks are cryogenic and are managed under the facility's own integrity programme; they are not candidates for a routine external thickness twin. The rest of the plant is different: vaporisers and heat exchangers, boil-off gas handling, the sendout piping and the 5-mile sendout pipeline, and utilities [4].",
+    "Those ambient-temperature systems get periodic thickness readings, and they fit the pipeline and exchanger models directly. LNG facilities that serve pipeline transport fall under the federal safety standards in 49 CFR Part 193 [7]. The twin does not change what that rule requires; it keeps each survey's readings on a model of the equipment.",
+    "If the approved liquefaction project goes ahead [5], new pretreatment units, exchangers and piping would add to that inventory. Starting twins from the first baseline survey after commissioning is far easier than building a history later."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Rules for Pascagoula plants",
+   "paragraphs": [
+    "OSHA's process safety management standard applies to refineries and chemical units that hold highly hazardous chemicals above threshold quantities. It requires inspection and testing of process equipment to recognized and generally accepted good engineering practice, at frequencies consistent with manufacturers' recommendations and operating experience, with a record of each inspection: date, inspector, equipment identifier, description and results [8].",
+    "Mississippi adds a state layer for boilers and pressure vessels. The Mississippi State Department of Health runs a boiler and pressure vessel safety program under a 1974 act; state and private inspectors check over 17,000 devices a year [6]. In-service piping is normally inspected to API 570, whose inspector body of knowledge includes corrosion rate and remaining life calculations [9]."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "What the twin leaves to the inspector",
+   "paragraphs": [
+    "The twin compares each reading with the nominal thickness you enter and colours it minor, moderate, severe or critical, using bands you can adjust. It does not calculate corrosion rate, remaining life, minimum required thickness or inspection intervals. Those are the qualified inspector's decisions under API 510, API 570 or API 653 and the owner's procedures [9].",
+    "That keeps the tool on the right side of the PSM record [8]. The twin helps people read the data; the inspection record and the engineering judgement stay in the owner's mechanical integrity programme.",
+    "Agree the bands before the first upload. A practical approach is to line up the severe and critical bands with the points where the owner's procedure calls for engineering review, and keep minor and moderate as early warnings. Write the limits on every PDF export and do not change them between surveys, or a colour change stops meaning a change in the steel."
+   ]
+  },
+  {
+   "id": "grids",
+   "h2": "Fixed reading points on piping, bundles and tanks",
+   "paragraphs": [
+    "The twin can only compare surveys if the readings come from the same places each time. Most of the work of setting up a good twin is agreeing those places once and then never changing their names.",
+    "On piping, use the refinery's condition monitoring location names from the isometric as the Location rows, and the clock positions around each location as the S columns. Straight transfer lines fit the built-in pipeline model; circuits full of elbows, tees and reducers are clearer on a GLB of the isometric. On exchanger bundles, keep the tubesheet numbering and measure axial position from the same end every time. On tanks, number courses from the bottom (h1, h2 ...) and positions clockwise from a fixed datum such as the manway (S1, S2 ...).",
+    "Where a scope calls for area coverage, such as at injection points, mix points or under pipe supports, an encoded scan gives far more data than spot readings. Summarise the map to the grid the twin reads and note on the report that mapping was used. NDT-Connect's [corrosion mapping guide](/blog/corrosion-mapping-guide) explains the options."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From the field sheet to a saved twin",
+   "paragraphs": [
+    "Readings are taken to the client's procedure. ASTM E797 sets out manual contact pulse-echo thickness measurement from one side of the part and applies to material not above 93 °C (200 °F) [10]. Running units in a refinery often need readings on hotter lines, which calls for a high-temperature procedure and couplant stated on the report."
+   ],
+   "bullets": [
+    "Record readings in Excel using the refinery's monitoring location names.",
+    "Save the sheet as CSV; direct .xlsx upload is not supported.",
+    "Choose the asset model or upload a GLB of the circuit or vessel.",
+    "Enter nominal thickness from the data sheet and confirm the bands with the client.",
+    "Check the colour map for keying errors before leaving the unit.",
+    "Export the PDF report, the CSV or JSON data and the GLB model.",
+    "Save the twin under the equipment tag."
+   ]
+  },
+  {
+   "id": "turnarounds",
+   "h2": "Turnarounds and repeat surveys",
+   "paragraphs": [
+    "A large refinery runs its inspection calendar around turnarounds. Exchanger bundles, columns and some piping are only accessible when a unit is down, and the inspection team has a narrow window to find, report and repair. Saved twins help on both sides of that window.",
+    "Before the turnaround, the inspection planner opens the last twins for every bundle and circuit in the scope and sees which areas were in the severe band. During the turnaround, the contractor loads new readings at the same points and the comparison is on screen the same day. After the turnaround, the exports go into the report pack and the new twins become the baseline for the next run.",
+    "The same discipline helps with the short-notice work between turnarounds. When a leak or a process upset prompts an urgent survey, the inspector can open the last twin, read at the same points and show the change within the day."
+   ]
+  },
+  {
+   "id": "weather",
+   "h2": "Coastal exposure",
+   "paragraphs": [
+    "Pascagoula sits on the Mississippi Sound, and its tank farms and piping racks live in humid, salt-laden air. Coastal plants commonly look hard at external corrosion, corrosion under insulation and the lower shell courses of tanks. A twin from the last routine survey is the obvious baseline after a storm or a leak: readings taken at the same points afterwards load onto the same model for a direct comparison that can be shared with the insurer.",
+    "Insulated lines deserve their own twins. Readings taken at inspection ports through the insulation should use the same port labels every time, so that a problem found under one port can be tracked survey after survey."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Pascagoula NDT companies",
+   "paragraphs": [
+    "Contractors serving a single large refinery tend to inspect the same equipment again and again. A free Atlantis account keeps every saved twin together, so the crew on the next callout opens the last survey and repeats the layout. The colour-coded model in the report pack also makes the contractor's work quicker for the client's inspector to review.",
+    "Refinery clients will ask for qualified people and documented programmes. Companies building theirs can look at [API 510 pressure vessel inspector exam preparation](https://atlantisndt.com/api-510-training), [API 570 piping inspector exam preparation](https://atlantisndt.com/api-570-training) and [outsourced ASNT Level III support](https://atlantisndt.com/consulting/ndt-consulting-level-iii). NDT-Connect's free certificate manager, calibration reminders and equipment tracker cover the paperwork that goes with each job."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For refinery and terminal owners",
+   "paragraphs": [
+    "Owners can ask contractors to deliver the CSV and GLB with every report or load the data themselves. The saved twins sit alongside the inspection data management system rather than replacing it, and they build a visual history of each circuit, bundle and tank over successive turnarounds.",
+    "Use one twin per equipment tag and the same reading labels every time. When contractors change, the history stays with the asset.",
+    "For the LNG terminal, a twin set started at the first routine survey of the vaporiser and sendout piping gives operations a clear picture to compare against if the liquefaction project adds new equipment alongside it [5]."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Pascagoula contractors?",
+   "a": "Yes. It is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I use it on the LNG storage tanks?",
+   "a": "No. Full containment cryogenic tanks are managed under the facility’s own integrity programme. The twin suits the ambient-temperature piping, exchangers and pipeline at the terminal."
+  },
+  {
+   "q": "Does the twin satisfy Mississippi boiler and pressure vessel inspection rules?",
+   "a": "No. Inspections are done by state and private inspectors under the state program [6]. The twin is a way to present and keep thickness readings."
+  },
+  {
+   "q": "Does it calculate corrosion rate or remaining life?",
+   "a": "No. It shows wall loss against the nominal thickness you enter. Rates, remaining life and intervals are the qualified inspector’s work under the code."
+  },
+  {
+   "q": "How do I lay out exchanger tube data?",
+   "a": "One row per reading with tube ID, axial position, clock position, nominal thickness and measured thickness."
+  },
+  {
+   "q": "Can I upload Excel files directly?",
+   "a": "No. Save the sheet as CSV before uploading."
+  },
+  {
+   "q": "Can I use a custom model of a column or reactor?",
+   "a": "Yes. Upload a GLB model of the vessel and map the readings to its nozzle and shell locations."
+  },
+  {
+   "q": "Can the refinery and its contractors share twins?",
+   "a": "Twins are saved to the user’s account. The usual route is for the contractor to export the PDF, CSV or JSON and GLB and hand them over with the report, or for the owner to load the data into their own account."
+  },
+  {
+   "q": "What can I export?",
+   "a": "A PDF report, the data as CSV or JSON, and the 3D model as a GLB file."
+  }
+ ],
+ "references": [
+  {
+   "title": "US EIA — Refinery Capacity Report 2026, refinery-level capacity data (as of January 1, 2026)",
+   "url": "https://www.eia.gov/petroleum/refinerycapacity/refcap26.xlsx"
+  },
+  {
+   "title": "Chevron — Pascagoula Refinery fact sheet 2024",
+   "url": "https://pascagoula.chevron.com/-/media/pascagoula/home-page/documents/cpr-factsheet-2024.pdf"
+  },
+  {
+   "title": "Chevron Phillips Chemical — Pascagoula, Mississippi",
+   "url": "https://www.cpchem.com/locations/north-america/pascagoula-mississippi"
+  },
+  {
+   "title": "Kinder Morgan — Gulf LNG existing import terminal",
+   "url": "https://www.kindermorgan.com/Operations/Projects/Gulf-LNG-Existing-Import-Terminal"
+  },
+  {
+   "title": "FERC — North American LNG export terminals, existing and approved (map, November 17, 2026)",
+   "url": "https://www.ferc.gov/sites/default/files/2026-11/LNG%20Maps%20for%20the%20Web%20%282026-11-17%29%20-%20Exports.pdf"
+  },
+  {
+   "title": "Mississippi State Department of Health — Boiler and pressure vessel safety",
+   "url": "https://msdh.ms.gov/Page/30,0,193.html"
+  },
+  {
+   "title": "eCFR — 49 CFR Part 193, Liquefied natural gas facilities: federal safety standards",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-193"
+  },
+  {
+   "title": "OSHA — 29 CFR 1910.119, Process safety management of highly hazardous chemicals",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "API — API 570 Authorized Piping Inspector exam body of knowledge (2023)",
+   "url": "https://www.api.org/-/media/Files/Certification/ICP/ICP-Certification-Programs/570/BOK_Feburary 2023_570_Final.pdf"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Mobile",
+   "href": "/digital-twin-reporting/mobile-al"
+  },
+  {
+   "name": "New Orleans",
+   "href": "/digital-twin-reporting/new-orleans-la"
+  },
+  {
+   "name": "Baton Rouge",
+   "href": "/digital-twin-reporting/baton-rouge-la"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Pascagoula",
+   "href": "/ndt-services/pascagoula-ms"
+  },
+  {
+   "label": "Digital twin reporting",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free NDT ERP for inspection companies",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

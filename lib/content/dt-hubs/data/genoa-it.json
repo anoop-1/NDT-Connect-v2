@@ -1,0 +1,310 @@
+{
+ "slug": "genoa-it",
+ "kind": "city",
+ "city": "Genoa",
+ "region": "Liguria",
+ "country": "Italy",
+ "countrySlug": "italy",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Oil Terminal and Pipeline Reporting in Genoa, Italy",
+ "metaTitle": "Digital Twin NDT Reporting in Genoa, Italy",
+ "description": "Load UT thickness surveys from Porto Petroli's piers, transfer lines and depot tanks into 3D twins for DM 329/2004 checks. Free for NDT firms and owners.",
+ "quickAnswer": "Genoa's oil terminal at Multedo, Porto Petroli, handles about 15 million tonnes of petroleum products a year across three piers and sends them by pipeline to refineries and depots in northern Italy [2]. Energy products made up about 18 million tonnes of the 62.9 million tonnes the Genoa and Savona-Vado ports handled in 2025 [1]. Digital Twin Reporting by Atlantis NDT puts repeat thickness readings from that piping, pipeline and tankage on a 3D model, colours wall loss against nominal and exports PDF, CSV or JSON. DM 329/2004 decisions stay with the inspector [5].",
+ "keyFacts": [
+  {
+   "label": "Ports of Genoa",
+   "value": "62.9 million t and 2,999,486 TEU in 2025 (Genoa and Savona-Vado) [1]"
+  },
+  {
+   "label": "Energy products",
+   "value": "About 18 million t of 2025 traffic [1]"
+  },
+  {
+   "label": "Oil terminal",
+   "value": "Porto Petroli, Multedo: three piers, about 15 million t/yr [2]"
+  },
+  {
+   "label": "Terminal area",
+   "value": "About 124,000 m², berths for ships up to 330 m [2]"
+  },
+  {
+   "label": "In-service regime",
+   "value": "DM 329/2004: commissioning, periodic, requalification and post-repair checks [5]"
+  },
+  {
+   "label": "Twin models",
+   "value": "Tank, heat exchanger, pipeline, boiler, condenser, or custom GLB"
+  }
+ ],
+ "industries": [
+  "Oil terminals",
+  "Crude and product pipelines",
+  "Tank depots",
+  "Port steel structures",
+  "Power equipment",
+  "Ship repair"
+ ],
+ "sections": [
+  {
+   "id": "terminal",
+   "h2": "Porto Petroli: the thickness data source",
+   "paragraphs": [
+    "Porto Petroli is Genoa's oil terminal at Multedo. It has three perpendicular piers, Beta, Gamma and Delta, handling crude oil, fuel oil, diesel, gasoline and other products at berths that take ships up to 330 m long with drafts of about 14 m, plus separate berths for chemical products [2]. On a site of roughly 124,000 m², it moves about 15 million tonnes of products a year, much of it onward by pipeline to refineries and depots in the north of Italy [2].",
+    "Three piers, several product lines per pier, pipe racks running back to shore and pipelines leaving the site: that adds up to a large set of thickness monitoring locations surveyed over and over. On a coast where salt spray reaches almost everything, external wall loss at supports, under damaged coating and in the splash zone of jetty steel is the normal finding. The data exists; what is usually missing is a way to compare it across years without rebuilding tables by hand."
+   ]
+  },
+  {
+   "id": "tool",
+   "h2": "What Digital Twin Reporting does",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT runs in the browser at dt.atlantisndt.com and is free to try for NDT providers and oil and gas asset owners with a free Atlantis account. Built-in models cover a storage tank, a heat exchanger, a pipeline, a boiler and a condenser. Anything else, such as a pier head, a manifold or a loading platform, can be uploaded as a GLB model.",
+    "Thickness readings are uploaded as CSV. Workbooks kept in Excel need to be saved as CSV before upload, because .xlsx files are not accepted. Enter the nominal, and the model shows wall loss in minor, moderate, severe and critical colour bands with limits you set. Twins are saved in your account and export as a PDF report, CSV or JSON data, or a GLB model.",
+    "It does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Under DM 329/2004 those conclusions rest with the inspecting body and the user of the equipment."
+   ]
+  },
+  {
+   "id": "piers",
+   "h2": "Pier piping and pipe racks",
+   "paragraphs": [
+    "Each product line from a berth back to shore can be loaded as a pipeline twin, with readings at each monitoring location in order along the run. Supports, clamp points and low points where water collects tend to show the first colours. A line surveyed in two or three campaigns shows at a glance whether loss is staying at a few supports or spreading along the rack.",
+    "Name the twins after the existing line numbers and include the pier, Beta, Gamma or Delta, in the name, so the library stays readable when it grows. Where pier steelwork itself is surveyed for wall loss, a GLB model of the pier from the as-built drawings works better than a built-in shape, with readings placed by bent and elevation.",
+    "Manual contact readings follow ASTM E797/E797M, which applies to materials with constant sound velocity and resolvable back-wall echoes, up to 93 °C (200 °F) [12]. Heated fuel oil lines may need high-temperature probes and corrections; mark those readings so they are not compared directly with ambient readings."
+   ]
+  },
+  {
+   "id": "pipelines",
+   "h2": "Pipelines inland to refineries and depots",
+   "paragraphs": [
+    "Pipelines from Porto Petroli feed refineries and depots across northern Italy [2]. Above-ground sections, valve stations, road and rail crossings and the first kilometres out of the terminal are where repeat thickness readings are taken. The pipeline model holds them by location, and a new twin per campaign builds the history.",
+    "The Pressure Equipment Directive does not cover pipelines conveying fluid to or from an installation, from the last isolation device within it [8], so the inland lines follow their own pipeline rules while piping inside the terminal may fall under pressure equipment rules. A twin does not need to know which regime applies; it only holds the readings. The inspection report should say which framework the survey supports."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Depot tanks served by the terminal",
+   "paragraphs": [
+    "The depots that Porto Petroli supplies hold product in large above ground tanks [2]. Shell thickness surveys during out-of-service inspections are the natural input for the tank model. EEMUA 159, the guide to inspection, maintenance and repair of above ground flat bottomed tanks, has sections on shell measurement, bottom measurement and evaluating shell data [11].",
+    "Lay the shell CSV out with a Location column for height bands, h1 at the bottom course and upwards, and columns S1, S2, S3 for the stations around the shell. Start S1 at the same fixed point every time, such as the shell manway, so campaigns line up. Floor scanning results are reported separately; the twin is for the shell and roof grids."
+   ],
+   "table": {
+    "caption": "Genoa assets and the twin model that fits each",
+    "head": [
+     "Asset",
+     "Twin model",
+     "Readings loaded"
+    ],
+    "rows": [
+     [
+      "Pier product lines (Beta, Gamma, Delta)",
+      "Pipeline",
+      "By monitoring location along the line"
+     ],
+     [
+      "Pipe racks back to shore",
+      "Pipeline",
+      "By location and support number"
+     ],
+     [
+      "Pier steelwork and loading platforms",
+      "Custom GLB",
+      "By bent, pile and elevation"
+     ],
+     [
+      "Inland pipeline above-ground sections",
+      "Pipeline",
+      "By chainage or station"
+     ],
+     [
+      "Depot tank shells",
+      "Storage tank",
+      "Location h1, h2...; readings S1, S2..."
+     ],
+     [
+      "Power equipment exchangers and condensers",
+      "Heat exchanger or condenser",
+      "Tube ID, axial and clock position, nominal, measured"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dm329",
+   "h2": "DM 329/2004 checks and what the twin supports",
+   "paragraphs": [
+    "Italy's Ministerial Decree 329 of 1 December 2004 governs the putting into service and use of pressure equipment. It covers checks at first installation or commissioning, periodic checks, periodic requalification, and checks after repair or modification [5]. Guidance from the Tuscany region on applying the decree gives two-year periodic checks where the fluid is group 1 (dangerous) and three- or four-year checks, by category, where it is group 2 [6]. It also records that mineral-oil furnaces moved to a 10-year integrity check, from 4, provided the user declares that no corrosion is present [6].",
+    "That last point shows why measured data matters. A declaration about corrosion is only as good as the readings behind it, and readings are far more convincing when they can be shown on the equipment, campaign by campaign. The twin provides the picture; the inspecting body and the user still make and sign the declaration.",
+    "New equipment comes under the Pressure Equipment Directive for maximum allowable pressures above 0.5 bar [8], and NDT of permanent joints on category III and IV equipment must be done by personnel approved by a recognised third-party organisation [9]. Baseline readings at commissioning are worth loading as a first twin."
+   ]
+  },
+  {
+   "id": "industry",
+   "h2": "Power equipment and ship repair",
+   "paragraphs": [
+    "Genoa also builds heavy power equipment. Ansaldo Energia assembles gas turbines at Cornigliano, with overhead cranes rated up to 200 tonnes and a quay at the mouth of the Polcevera used to ship finished units [4]. Manufacturing NDT on forgings and castings is a flaw-detection task, not a wall-loss one, so it is not a twin use. Where power plants and process users operate exchangers and condensers, tube inspection data does fit the exchanger and condenser models: one row per reading with tube ID, axial position, clock position, nominal and measured.",
+    "Fincantieri uses drydock 3 in the port, a graving dock 200 m long and 30 m wide, for repair and conversion of naval, passenger and merchant ships [3]. Hull gauging for class follows the classification society's rules and approvals. Owners who also keep their own condition records can hold them on a custom GLB model of the hull or a tank block, separate from the class report."
+   ]
+  },
+  {
+   "id": "coast",
+   "h2": "Reading the colours on a salt-spray coast",
+   "paragraphs": [
+    "Genoa's industry sits on a narrow strip between the mountains and the sea, so almost every terminal line, rack and tank is within reach of wind-driven spray. On a twin that usually shows up as a band of colour at supports and at the lowest points of each line, with clean runs in between. When a later campaign shows the same supports getting darker and nothing new appearing elsewhere, the discussion is about support design and coating repair. When colour appears on a run that was clean, the discussion is different and more urgent.",
+    "Colours only mean something if the settings stay the same. Keep one nominal per line size and schedule, agree the minor, moderate, severe and critical limits with the inspecting body, and keep them for every campaign. If the limits must change, export earlier twins again with the new limits before comparing them.",
+    "Port operations add pressure on survey windows. Container traffic across Genoa and Savona-Vado rose 6.3% in 2025 [1], and a busy port leaves little slack in access planning. Short windows make it more important that each crew arrives with the location list, the S1 datum and the CSV layout already agreed, so nothing has to be repeated."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Certification and procedures",
+   "paragraphs": [
+    "In Italy the certification route for NDT staff is UNI EN ISO 9712. CICPND's scheme, for example, covers ultrasonic and other methods at Levels 1 to 3 with certificates valid for up to five years, and renewal requires a near-vision test within the previous 12 months and evidence of continuous work [7]. Checking those details belongs in every scope, because a twin is only as reliable as the readings behind it.",
+    "Terminal owners whose licensors or partners work to US practice may need thickness procedures written to those codes. [NDT procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development) can cover that, and engineers who want to work to the US piping standard, API 570, which covers inspection and repair of in-service metallic piping [13], can prepare through [API 570 exam preparation](https://atlantisndt.com/api-570-training). Certification for Italian work still follows ISO 9712 [7].",
+    "Oil terminals and depots holding large inventories fall under the Seveso III Directive, visited at least yearly if upper-tier and at least every three years if lower-tier, unless a risk-based programme applies [10]. A twin export makes thickness evidence easy to follow during those visits."
+   ]
+  },
+  {
+   "id": "routine",
+   "h2": "A practical routine for Genoa surveys",
+   "paragraphs": [
+    "Genoa sites are tight and rarely stop, so getting the data right first time matters. These habits make every campaign comparable with the last."
+   ],
+   "bullets": [
+    "List the lines, racks, tanks and structures to be twinned, with existing line and tank numbers.",
+    "Fix the S1 datum for tanks and the location order for each line before the first survey.",
+    "Ask contractors to deliver CSV in the twin layout with the report; save Excel as CSV.",
+    "State the nominal used and agree band limits once; print them on each PDF.",
+    "Record gauge, probe, calibration and technician certificate for each campaign [7].",
+    "Save every campaign as a new dated twin and archive the CSV or JSON."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For contractors and owners in Liguria",
+   "paragraphs": [
+    "Inspection firms working Porto Petroli and the depots can hand over surveys that read at a glance. Owners can keep years of surveys from different contractors in one account and compare them directly, which shortens DM 329/2004 reviews.",
+    "NDT-Connect also offers free [digital NDT reporting](/free-tools/digital-ndt-reporting), a [certificate manager](/free-tools/certificate-manager), [calibration reminders](/free-tools/calibration-reminder) and a [free NDT ERP](/free-erp). Genoa firms can [list their company free](/claim), and owners can [find providers](/find-providers)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the tool free for Genoa terminals and NDT companies?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try Digital Twin Reporting free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Does the twin replace a DM 329/2004 check?",
+   "a": "No. It holds and displays readings. Checks under DM 329/2004 are carried out and decided by the inspecting body and the user [5]."
+  },
+  {
+   "q": "Can I upload an .xlsx file?",
+   "a": "No. Save it as CSV first."
+  },
+  {
+   "q": "Can I model a pier or a loading platform?",
+   "a": "Yes, by uploading a GLB model. Built-in models are a storage tank, heat exchanger, pipeline, boiler and condenser."
+  },
+  {
+   "q": "Does it calculate corrosion rate or remaining life?",
+   "a": "No. It does not calculate corrosion rate, remaining life, minimum thickness or inspection intervals."
+  },
+  {
+   "q": "How big is Porto Petroli?",
+   "a": "Three piers on about 124,000 m², handling around 15 million tonnes of petroleum products a year [2]."
+  },
+  {
+   "q": "What exports are available?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Trieste",
+   "href": "/digital-twin-reporting/trieste-it"
+  },
+  {
+   "name": "Marseille–Fos",
+   "href": "/digital-twin-reporting/marseille-fr"
+  },
+  {
+   "name": "Rotterdam",
+   "href": "/digital-twin-reporting/rotterdam-nl"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Genoa",
+   "href": "/ndt-services/genoa-it"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ],
+ "references": [
+  {
+   "title": "Ports of Genoa — Three million TEUs: ports of Genoa hit record high container volumes in 2025",
+   "url": "https://www.portsofgenoa.com/en/magazine/news/three-million-teus-ports-of-genoa-hit-record-high-container-volumes-2025.html"
+  },
+  {
+   "title": "Ports of Genoa — Porto Petroli S.p.A. (operator page)",
+   "url": "https://www.portsofgenoa.com/en/port-basins-logistics/port-activities/operators/freight/porto-petroli-s-p-a.html"
+  },
+  {
+   "title": "Ports of Genoa — Fincantieri S.p.A. (drydocks and workshops)",
+   "url": "https://www.portsofgenoa.com/en/port-basins-logistics/port-activities/operators/drydocks-and-workshops/fincantieri-s-p-a.html"
+  },
+  {
+   "title": "Ports of Genoa — Ansaldo Energia",
+   "url": "https://portsofgenoa.com/en/port-basins/genoa-basins/ansaldo-energia.html"
+  },
+  {
+   "title": "Normattiva — Decreto Ministeriale 1 dicembre 2004, n. 329 (attrezzature a pressione)",
+   "url": "https://www.normattiva.it/eli/id/2005/01/28/005G0017/CONSOLIDATED"
+  },
+  {
+   "title": "Regione Toscana — Linee guida per l'applicazione del D.M. 1 dicembre 2004 n. 329",
+   "url": "https://www.regione.toscana.it/documents/10180/70872/Linee%20guida%20per%20applicazione%20del%20D%20M%201%20dicembre%202004%20n%20329/d14add1b-aa30-4453-be22-ec8f1a2807d1"
+  },
+  {
+   "title": "CICPND — DOC 060 A: certification scheme for NDT personnel to UNI EN ISO 9712",
+   "url": "https://www.cicpnd.it/servizi/wp-content/uploads/sites/2/2023/10/DOC-060-A-Rev.28-PND_cicpnd.pdf"
+  },
+  {
+   "title": "Directive 2014/68/EU (Pressure Equipment Directive), Article 1 Scope (legislation.gov.uk copy of EU text)",
+   "url": "https://www.legislation.gov.uk/eudr/2014/68/article/1"
+  },
+  {
+   "title": "Directive 2014/68/EU, Annex I essential safety requirements, points 3.1.2 and 3.1.3 (as adopted)",
+   "url": "https://www.legislation.gov.uk/eudr/2014/68/annex/I/adopted"
+  },
+  {
+   "title": "Directive 2012/18/EU (Seveso III), Article 20 Inspections",
+   "url": "https://www.legislation.gov.uk/eudr/2012/18/article/20/data.htm?view=plain"
+  },
+  {
+   "title": "EEMUA Publication 159 — Above ground flat bottomed storage tanks: a guide to inspection, maintenance and repair (2025 contents)",
+   "url": "https://eemua.org/getattachment/fd947871-3ac5-40cc-86d8-28f00a82d9fe/Contents-EEMUA-Publication-159-Edition6-April-2025.pdf"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "API — API 570 Piping Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api570"
+  }
+ ]
+}

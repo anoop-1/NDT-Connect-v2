@@ -1,0 +1,322 @@
+{
+ "slug": "tank-shell-settlement-api-653-annex-b",
+ "published": "2026-12-20",
+ "updated": "2026-12-20",
+ "category": "Codes & calculations",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "Tank Shell Settlement to API 653 Annex B: Cosine Fit, Out-of-Plane Limits and a Worked Example",
+ "metaTitle": "Tank Settlement Evaluation: API 653 Annex B Explained",
+ "description": "How API 653 Annex B evaluates tank settlement: survey points, the best-fit cosine curve, the out-of-plane limit, edge settlement, bulges and an example.",
+ "quickAnswer": "API 653 Annex B (Appendix B in the public 2003 copy) separates tank settlement into **uniform settlement, rigid tilt and out-of-plane settlement**, and the out-of-plane part is what threatens the shell [1]. Survey at least N = D/10 points, never fewer than eight and no more than 32 ft apart [1]. Fit a cosine curve to the elevations, accept the fit only if R² ≥ 0.9, then compare each point’s out-of-plane deflection S with the limit S ≤ (L² × Y × 11) / (2 × E × H) [1]. Edge settlement and bulges have their own limits [1]. Check your edition.",
+ "keyTakeaways": [
+  "Uniform settlement and planar tilt do not stress the shell much; out-of-plane settlement does [1].",
+  "Survey points: N = D/10, at least eight, maximum spacing 32 ft around the circumference [1].",
+  "Fit Elev = a + b cos(θ + c) by least squares; the fit is valid only if R² ≥ 0.9 [1].",
+  "Out-of-plane deflection at point i: Si = Ui − (½Ui−1 + ½Ui+1), checked against S ≤ L²Y11 / 2EH [1].",
+  "Local bottom bulges and depressions: BB = 0.37R (BB in inches, R in feet) [1].",
+  "Edge settlement above 75% of the allowable triggers visual plus MT or PT of nearby welds [1]."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why settlement belongs in a thickness programme",
+   "paragraphs": [
+    "A storage tank is a flexible structure sitting on soil. Over its life the foundation compresses, and almost every tank settles. Most of that movement is harmless. The part that matters is uneven settlement around the shell, which bends the shell out of round, can bind a floating roof and can overstress the shell-to-bottom corner [1]. API 653 treats settlement evaluation as part of internal inspection: one of the stated purposes of an internal inspection is to identify and evaluate any tank bottom settlement [1].",
+    "Settlement also interacts with thickness. API 653 lists loads due to settlement among the loads that must be evaluated alongside the liquid-head shell thickness check [1]. A shell course that only just meets t-min has little margin to absorb settlement stress, so the two surveys should be read together.",
+    "This article quotes the public 2003 copy of API 653 (3rd edition, Addendum 1), where settlement is in Appendix B [1]. The current 5th edition, released in November 2014 [2], calls it Annex B and has revised several details. Use the edition your site works to."
+   ]
+  },
+  {
+   "id": "types",
+   "h2": "Three components of shell settlement",
+   "paragraphs": [
+    "The 2003 copy describes shell settlement as one or a combination of three components [1]:"
+   ],
+   "bullets": [
+    "**Uniform settlement** — the whole tank moves down evenly. It can often be predicted from soil tests and does not induce stress in the tank, but piping, nozzles and attachments must cope with it [1].",
+    "**Rigid body tilt (planar tilt)** — the tank rotates in a tilted plane. Tilt raises the liquid level on the low side and with it the hoop stress, can bind floating roof seals, and can affect nozzles with attached piping [1].",
+    "**Out-of-plane (differential) settlement** — the shell settles in a non-planar shape. It induces additional shell stress, makes the top of the tank out of round and can create flat spots [1]. This is the component to determine and evaluate for structural integrity [1]."
+   ]
+  },
+  {
+   "id": "survey",
+   "h2": "Planning the survey",
+   "paragraphs": [
+    "For external shell settlement the 2003 copy uses N = D/10 measurement points, where D is the tank diameter in feet; N is rounded up, may not be less than eight, and the spacing may not exceed 32 ft around the circumference [1]. Points are equally spaced around the shell [1]. Internal bottom surveys add at least four equally spaced diametrical lines with points no more than 10 ft apart across the diameter [1].",
+    "Accuracy matters more than the number of points. Readings taken near lap welds in a distorted or corroded bottom projection can carry significant error, and repaired or slotted-in bottoms may not be parallel to the bottom course; the standard notes that surveying the weld between the first and second courses can give more consistent results [1]. For new tanks, API 650 asks for shell elevations at no more than 32 ft (10 m) spacing with at least eight points, referred to a permanent benchmark, with the level set up at least 1½ tank diameters away, and six sets of readings through the hydrostatic test [3]. That record is the baseline every later survey is compared with."
+   ]
+  },
+  {
+   "id": "method",
+   "h2": "The cosine fit, step by step",
+   "paragraphs": [
+    "The 2003 copy separates the three components graphically and mathematically [1]:"
+   ],
+   "bullets": [
+    "Plot the actual edge settlement at each point around the circumference.",
+    "Fit the optimum cosine curve, Elev(pred) = a + b × cos(θ + c), choosing a, b and c to minimise the sum of squared differences between measured and predicted elevations. This curve represents uniform settlement plus rigid tilt.",
+    "Check the fit: R² = (Syy − SSE) / Syy must be at least 0.9, where Syy is the sum of squares about the mean measured elevation and SSE is the sum of squared residuals.",
+    "The residual Ui at each point is the out-of-plane settlement (positive above the curve, negative below).",
+    "The out-of-plane deflection at point i is Si = Ui − (½Ui−1 + ½Ui+1).",
+    "Compare each |Si| with the limit S ≤ (L² × Y × 11) / (2 × E × H), where S and L are in feet, L is the arc length between points, Y the yield strength and E Young’s modulus in lbf/in.², and H the tank height in feet."
+   ]
+  },
+  {
+   "id": "fit",
+   "h2": "When the cosine fit misleads",
+   "paragraphs": [
+    "If the out-of-plane settlement is concentrated in one or two areas, a least-squares fit under-predicts the local settlement and is not conservative; R² will typically fall below 0.9 [1]. The 2003 copy describes ignoring one or two points that clearly do not fit, recalculating the curve, and then evaluating those points against the new curve; in its example one point at 135° pulled R² to 0.87, and dropping it raised R² to 0.98 and showed that point just above the allowable [1].",
+    "A second subtlety is point spacing. Many readings make a better cosine curve, but using every closely spaced point in the S formula gives a very small allowable because L is short. The standard allows all points to be used for the curve while calculating S on a subset spaced about 30 ft apart (at least eight), which must include the points furthest from the curve [1]. If the out-of-plane settlement still exceeds the limit, an engineer experienced in tank settlement analysis may perform a more rigorous evaluation in lieu of repairs [1]."
+   ]
+  },
+  {
+   "id": "example",
+   "h2": "Worked example: a 100 ft tank (invented numbers)",
+   "paragraphs": [
+    "**All values are invented for teaching.** Tank diameter D = 100 ft, height H = 40 ft. N = 100/10 = 10 points, 36° apart, giving an arc length L = π × 100 / 10 = 31.4 ft, within the 32 ft maximum [1]. Elevations are relative to point 1, in feet. For the limit, the example uses Y = 30,000 lbf/in.² and E = 29,000,000 lbf/in.² as inputs; take real values from the tank’s material data.",
+    "**Cosine fit:** least squares gives a = −0.240 ft and an amplitude of about 0.214 ft with the low side near 180°. R² = 0.985, above the 0.9 threshold, so the fit is valid.",
+    "**Limit:** S max = (31.4² × 30,000 × 11) / (2 × 29,000,000 × 40) = 0.140 ft, about 1.68 in."
+   ],
+   "table": {
+    "caption": "Example settlement survey and evaluation (invented numbers, feet)",
+    "head": [
+     "Point",
+     "Angle",
+     "Measured",
+     "Cosine fit",
+     "Ui",
+     "Si"
+    ],
+    "rows": [
+     [
+      "1",
+      "0°",
+      "0.000",
+      "−0.027",
+      "+0.027",
+      "+0.029"
+     ],
+     [
+      "2",
+      "36°",
+      "−0.080",
+      "−0.076",
+      "−0.004",
+      "−0.011"
+     ],
+     [
+      "3",
+      "72°",
+      "−0.200",
+      "−0.187",
+      "−0.013",
+      "−0.015"
+     ],
+     [
+      "4",
+      "108°",
+      "−0.310",
+      "−0.319",
+      "+0.009",
+      "+0.030"
+     ],
+     [
+      "5",
+      "144°",
+      "−0.450",
+      "−0.421",
+      "−0.029",
+      "−0.051"
+     ],
+     [
+      "6",
+      "180°",
+      "−0.420",
+      "−0.453",
+      "+0.033",
+      "+0.046"
+     ],
+     [
+      "7",
+      "216°",
+      "−0.400",
+      "−0.404",
+      "+0.004",
+      "−0.009"
+     ],
+     [
+      "8",
+      "252°",
+      "−0.300",
+      "−0.293",
+      "−0.007",
+      "0.000"
+     ],
+     [
+      "9",
+      "288°",
+      "−0.180",
+      "−0.161",
+      "−0.019",
+      "−0.015"
+     ],
+     [
+      "10",
+      "324°",
+      "−0.060",
+      "−0.059",
+      "−0.001",
+      "−0.004"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "result",
+   "h2": "Reading the result",
+   "paragraphs": [
+    "The largest out-of-plane deflection is at point 5, |S| = 0.051 ft (0.61 in.), against an allowable of 0.140 ft. Every point passes, so the tank’s shell settlement is acceptable by this method. The planar tilt of roughly 0.43 ft across the tank (twice the cosine amplitude) does not count against S, but it raises the liquid level on the low side and can affect floating roof travel and nozzle loads [1], so record it and check those separately.",
+    "Had point 5 come out at, say, 0.16 ft, the tank would fail this screening and the options would be repair or a rigorous evaluation by an experienced engineer [1]. Do not try to rescue a fail by adding closely spaced points to the S calculation; the standard ties S to the roughly 30 ft subset [1]."
+   ]
+  },
+  {
+   "id": "edge",
+   "h2": "Edge settlement and bottom bulges",
+   "paragraphs": [
+    "Edge settlement is sharp settlement at the shell periphery that deforms the bottom near the shell-to-bottom corner [1]. It is measured as B from the breakover point, found with a straight edge on the unsettled floor; for cone-up or cone-down bottoms B is measured from a projection of the unsettled floor, not from level [1]. Measurements taken where the bottom is not in contact with the foundation can over- or underestimate B, so near-limit areas should be re-measured with the bottom forced down [1].",
+    "The allowable is Bew where floor lap welds run roughly parallel to the shell (±20°), and Be where there are no welds, butt welds or lap welds roughly radial; Bew is the more conservative [1]. Where measured B exceeds 75% of the allowable, the 2003 copy calls for the welds in the settled area to be examined visually and with MT or PT, with indications repaired or evaluated for brittle fracture or fatigue before return to service [1]. Technicians who will perform that MT or PT can build the method knowledge through [online NDT Level I/II courses](https://atlantisndt.com/ndt-training-online).",
+    "For local depressions or bulges remote from the shell, the permissible height or depth is BB = 0.37R, with BB in inches and R the radius of the inscribed circle in feet; the limit applies to bottoms with single-pass lap-welded joints [1]. A 5 ft radius depression, for example, may be up to 1.85 in. deep before repairs or a rigorous assessment are needed."
+   ]
+  },
+  {
+   "id": "program",
+   "h2": "Fitting settlement into the integrity programme",
+   "paragraphs": [
+    "Settlement data should be taken at a planned frequency based on predicted soil behaviour, and for existing tanks without initial data the monitoring programme is based on service history [1]. When a tank is hydrotested after repairs, settlement is measured during filling and at 100% test level, and excessive settlement stops the test for foundation investigation [1]. For new tanks where the purchaser specifies settlement measurements, API 650 asks for differential settlement over 0.5 in. per 32 ft of circumference, or uniform settlement over 2 in., to be reported to the purchaser and filling stopped until cleared [3].",
+    "Regulators expect the foundation to be part of the inspection. SPCC rules require the container’s supports and foundations to be inspected with comparison records kept [4]. Breakout tanks must be inspected to API 653 [5], and PSM process tanks need documented inspections with dates, performer, equipment identifier and results [6]. Where intervals are set by risk-based inspection, the assessment combines likelihood and consequence of failure in line with API RP 580 [7], and foundation condition belongs in that likelihood."
+   ]
+  },
+  {
+   "id": "twin",
+   "h2": "Combining settlement and thickness in Digital Twin Reporting",
+   "paragraphs": [
+    "The free [Digital Twin Reporting](/digital-twin-reporting) tool includes a storage tank model for UT thickness data. Upload shell readings as CSV (save the Excel sheet as CSV; .xlsx is not accepted) with a Location column (h1, h2 ...) and reading columns S1, S2 ..., enter the nominal thickness, and wall loss is colour-coded in minor, moderate, severe and critical bands you set. Twins save to your account and export as PDF, CSV or JSON, with the model as GLB. Settlement elevations are not a thickness input, so keep the survey table and the cosine fit in the inspection report and use the twin to show whether the low side of the tank also has the thinnest shell, which is when an engineer’s review is worth the cost.",
+    "The tool does **not** perform settlement evaluation, corrosion rate, remaining life, minimum thickness or interval calculations; the inspector and engineer do that under API 653. The [NDT-Connect calculators](/tools) help with related checks."
+   ]
+  },
+  {
+   "id": "exam",
+   "h2": "API 653 exam preparation",
+   "paragraphs": [
+    "Settlement types, survey rules and the out-of-plane formula are part of what an API 653 Aboveground Storage Tank Inspector must understand [8]. For guided practice on these problems, see [API 653 exam preparation](https://atlantisndt.com/api-653-training) from Atlantis NDT. Owners needing a combined settlement and thickness survey can post the scope on [request service](/request-service)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How many settlement points does API 653 require?",
+   "a": "N = D/10 (D in feet), rounded up, at least eight, with no more than 32 ft between points [1]."
+  },
+  {
+   "q": "What R² is needed for the cosine fit?",
+   "a": "At least 0.9; a lower value usually means settlement is concentrated in a few areas [1]."
+  },
+  {
+   "q": "What is the out-of-plane settlement limit?",
+   "a": "S ≤ (L² × Y × 11) / (2 × E × H), with S and L in feet, Y and E in lbf/in.² and H in feet [1]."
+  },
+  {
+   "q": "Does uniform settlement or tilt fail a tank?",
+   "a": "Uniform settlement does not induce shell stress; tilt raises the liquid level and can affect roofs and nozzles. The structural check is on out-of-plane settlement [1]."
+  },
+  {
+   "q": "What is the limit for a bottom bulge?",
+   "a": "BB = 0.37R, BB in inches and R in feet, for single-pass lap-welded bottoms [1]."
+  },
+  {
+   "q": "When are welds examined for edge settlement?",
+   "a": "When measured settlement exceeds 75% of the allowable, with visual plus MT or PT [1]."
+  },
+  {
+   "q": "Is it Appendix B or Annex B?",
+   "a": "Appendix B in the 2003 copy [1]; later editions use Annex B. The current edition is the 5th, November 2014 [2]."
+  },
+  {
+   "q": "Can Digital Twin Reporting evaluate settlement?",
+   "a": "No. It shows UT wall loss on the tank model; settlement is evaluated by the inspector or engineer."
+  }
+ ],
+ "references": [
+  {
+   "title": "API Std 653, Tank Inspection, Repair, Alteration, and Reconstruction, 3rd ed. Dec 2001, Addendum 1 Sept 2003 (public copy, law.resource.org)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.653.2003.pdf"
+  },
+  {
+   "title": "Inspectioneering — API 653: Tank Inspection, Repair, Alteration, and Reconstruction (topic overview)",
+   "url": "https://inspectioneering.com/tag/api+653"
+  },
+  {
+   "title": "API Std 650, Welded Tanks for Oil Storage, 11th ed. June 2007 (public copy, law.resource.org)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.650.2007.pdf"
+  },
+  {
+   "title": "eCFR — 40 CFR 112.8, SPCC Plan requirements for onshore facilities",
+   "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-D/part-112/subpart-B/section-112.8"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119, Process safety management (mechanical integrity, paragraph j)",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "Inspectioneering Journal — Tank RBI: Not Just an Inspection Deferral Tool (2021)",
+   "url": "https://inspectioneering.com/journal/2021-08-26/9789/tank-rbi-not-just-an-inspection-deferral-tool"
+  },
+  {
+   "title": "API — API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  }
+ ],
+ "related": [
+  {
+   "label": "API 653 shell minimum thickness",
+   "href": "/blog/api-653-shell-minimum-thickness-explained"
+  },
+  {
+   "label": "API 653 tank bottom remaining life",
+   "href": "/blog/api-653-tank-bottom-remaining-life"
+  },
+  {
+   "label": "Digital Twin Reporting",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "NDT calculators",
+   "href": "/tools"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ]
+}

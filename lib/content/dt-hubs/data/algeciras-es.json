@@ -1,0 +1,296 @@
+{
+ "slug": "algeciras-es",
+ "city": "Algeciras",
+ "region": "Andalusia",
+ "country": "Spain",
+ "countrySlug": "spain",
+ "title": "Digital Twin Refinery and Tank Farm Reporting in Algeciras, Spain",
+ "metaTitle": "Digital Twin NDT Reporting in Algeciras, Spain",
+ "description": "Turn San Roque refinery tank, exchanger and piping UT thickness surveys from the Bay of Algeciras into colour-coded 3D twins. Free for NDT firms and owners.",
+ "quickAnswer": "The Bay of Algeciras holds the Gibraltar-San Roque refinery, about 240,000 barrels a day with more than 150 oil tanks [2], whose 2026 turnaround serviced over 390 items of equipment [3], plus a port where liquid bulk is the largest cargo [1]. That means a lot of repeat ultrasonic thickness data under Real Decreto 809/2021 and its refinery ITC [4]. Digital Twin Reporting by Atlantis NDT loads the readings from CSV onto built-in tank, exchanger, pipeline, boiler and condenser models and shades loss against nominal. Remaining life and intervals stay with the inspector.",
+ "keyFacts": [
+  {
+   "label": "Refinery",
+   "value": "Gibraltar-San Roque: about 240,000 b/d and 150+ oil tanks [2]"
+  },
+  {
+   "label": "2026 turnaround",
+   "value": "Five-week stop, over 390 equipment items, around 1,200 contractors on site [3]"
+  },
+  {
+   "label": "Port, H1 2026",
+   "value": "50.04 million t; liquid bulk the largest category [1]"
+  },
+  {
+   "label": "Stainless mill",
+   "value": "Acerinox Europa, Los Barrios, with its own cargo seaport [6]"
+  },
+  {
+   "label": "Pressure rules",
+   "value": "RD 809/2021 with ITC EP-3 for refineries and petrochemical plants [4]"
+  },
+  {
+   "label": "Tool input",
+   "value": "UT readings as CSV; .xlsx not accepted directly"
+  }
+ ],
+ "industries": [
+  "Refining",
+  "Storage tanks",
+  "Heat exchangers",
+  "Hydrocarbon terminals",
+  "Steelmaking",
+  "Port infrastructure"
+ ],
+ "sections": [
+  {
+   "id": "bay",
+   "h2": "Thickness data around the Bay of Algeciras",
+   "paragraphs": [
+    "The Campo de Gibraltar packs a refinery and energy park, a container and bulk port and a stainless steel mill into one compact bay. The port handled 50.04 million tonnes in the first half of 2026, with liquid bulk, mainly hydrocarbons, its largest cargo category [1]. The Gibraltar-San Roque refinery, opened in 1967, has a capacity of about 240,000 barrels a day and more than 150 oil tanks [2].",
+    "Most of the inspection data those assets generate is repeat ultrasonic thickness readings: tank shells course by course, piping at fixed monitoring points, and exchanger tubes when bundles are pulled. A digital twin gives that data a shape. Readings sit on a 3D model, loss against nominal is coloured, and each survey is saved for comparison with the next one."
+   ],
+   "table": {
+    "caption": "Bay of Algeciras assets and the matching twin model",
+    "head": [
+     "Asset",
+     "Typical thickness data",
+     "Built-in model"
+    ],
+    "rows": [
+     [
+      "San Roque crude and product tanks [2]",
+      "Shell readings by course and position",
+      "Storage tank"
+     ],
+     [
+      "Refinery piping circuits",
+      "Readings at fixed monitoring points",
+      "Pipeline"
+     ],
+     [
+      "Exchangers opened at turnaround [3]",
+      "Tube data by row and position",
+      "Heat exchanger"
+     ],
+     [
+      "Steam and cooling plant at the energy park",
+      "Tube and shell readings",
+      "Boiler, condenser"
+     ],
+     [
+      "Jetty and loading lines [1]",
+      "External corrosion readings",
+      "Pipeline"
+     ],
+     [
+      "Acerinox process lines [6]",
+      "Gas and cooling water piping",
+      "Pipeline or custom GLB"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tool",
+   "h2": "What Digital Twin Reporting by Atlantis NDT does",
+   "paragraphs": [
+    "The tool runs at dt.atlantisndt.com and is free to try for NDT providers and oil and gas asset owners with a free Atlantis account. Built-in models cover a storage tank, heat exchanger, pipeline, boiler and condenser; any other asset can be shown with a custom GLB model.",
+    "Readings are uploaded as CSV. An Excel workbook must be saved as CSV first, because .xlsx upload is not supported. Enter the nominal thickness and the model shows wall loss against it in minor, moderate, severe and critical bands that you can adjust. Twins are saved to the account and export as a PDF report, CSV or JSON data, and a GLB 3D model.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Under Spanish rules those decisions follow the inspection level and interval set for each item and the judgement of the authorised inspection body and the owner's engineers [4]."
+   ]
+  },
+  {
+   "id": "turnaround",
+   "h2": "San Roque turnaround data in 35 days",
+   "paragraphs": [
+    "Moeve's March 2026 release describes a 35-day scheduled shutdown at the San Roque Energy Park involving about 1,200 professionals from more than 44 auxiliary companies, servicing more than 390 pieces of equipment, with regulatory inspections among the work [3]. A stop of that size produces thousands of thickness readings in a few weeks, from many crews.",
+    "The risk in that volume is inconsistency: different crews naming locations differently, mixing units, or using the lowest reading instead of nominal as the reference. Agreeing one CSV layout for each model before the stop solves most of it. Tank shells use a Location column (h1, h2 and so on) and reading columns S1, S2 and onward. Exchanger bundles use tube ID, axial position, clock position, nominal and measured.",
+    "During the stop, a twin uploaded at the end of each shift gives the plant's inspection engineers a fast visual check of where readings fall. That is useful when deciding which equipment needs more coverage before it is boxed up. The final word on any reading stays with the engineer reviewing the numbers.",
+    "After the stop, the saved twins become the reference for on-stream surveys between turnarounds, which keeps the smaller inter-turnaround crew working from the same picture. Readings taken on stream at the same locations can then be saved as new twins and compared with the turnaround set, giving the plant an early view of where the next stop should focus."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "More than 150 tanks: shell surveys on the tank model",
+   "paragraphs": [
+    "With over 150 oil tanks at the refinery alone [2], shell thickness surveys are a constant job. The storage tank model takes each shell survey as rows of locations and columns of readings around the circumference. With the nominal plate thickness entered, the colours show where loss sits: bottom course, product line, or the side facing the sea air.",
+    "Floor scanning results are best kept in their own floor maps; the twin is for shell and nozzle readings that follow the agreed grid. When a tank is re-surveyed, save the new data as a fresh twin rather than overwriting the old one, so the two can be viewed side by side.",
+    "Tanks feeding bunkering and ship supply, which the port reported at a slightly lower level in the first half of 2026 [1], fit the same model. Barges and ships themselves follow classification society rules, so hull gauging results go into the society's formats rather than the twin."
+   ]
+  },
+  {
+   "id": "marine",
+   "h2": "Marine atmosphere and jetty pipework",
+   "paragraphs": [
+    "Every asset in the bay sits in sea air at the meeting point of the Atlantic and the Mediterranean. External corrosion on jetty lines, at pipe supports and under damaged coating tends to be patchy rather than uniform. That pattern is exactly what a colour map shows well, as long as the same monitoring points are read each campaign.",
+    "Load jetty and loading line readings on the pipeline model, with locations named in the direction of flow from tank farm to berth. A crew that later reads the same line in the opposite direction will produce a mirrored picture unless the location names are fixed. Where insulated lines are involved, note in the CSV which points were read through inspection ports and which were fully exposed."
+   ]
+  },
+  {
+   "id": "acerinox",
+   "h2": "Acerinox Europa: a different kind of plant",
+   "paragraphs": [
+    "Acerinox Europa at Palmones, Los Barrios, founded in 1970, makes mainly flat stainless products, has a melting shop capacity of one million tonnes, employs 1,947 people and has its own cargo seaport [6]. Steel mill inspection is dominated by rotating equipment, cranes and structures, where thickness twins add little. Inspection there leans on ultrasonic testing of shafts and magnetic particle testing of cranes and welded girders, which produce indication records rather than thickness grids.",
+    "Where thickness data does arise, on gas lines, cooling water systems and process piping, the pipeline model fits. Furnace shells or other equipment without a built-in model can be shown with a custom GLB if the plant has one. The colour bands should be set to the mill's own alert levels, which will differ from the refinery's."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Spanish pressure equipment rules and who decides",
+   "paragraphs": [
+    "In-service pressure equipment in Spain has been governed since 2 January 2022 by the Reglamento de equipos a presión, approved by Real Decreto 809/2021 together with its complementary technical instructions [4]. ITC EP-3 covers refineries and petrochemical plants, ITC EP-1 boilers and ITC EP-2 power plants, and Annex III deals with who carries out periodic inspections, how often and at what level [4].",
+    "The twin fits under that framework as a reporting aid. It shows thickness data clearly for the inspector who applies the regulation; it does not set the inspection level or interval, and it does not decide whether an item may return to service.",
+    "Thickness readings should follow a written procedure based on a recognised practice. ASTM E797 is the standard practice for manual ultrasonic pulse-echo contact thickness measurement [9]. Recording probe, calibration block and coating technique with each survey keeps the next one comparable. Radiography is not part of thickness twin work, but where it is used on the same jobs the contractor needs an authorised installation and CSN operator or supervisor licences [5]."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Agreeing colour bands before the stop",
+   "paragraphs": [
+    "The minor, moderate, severe and critical bands are adjustable and should be set before a twin is shared. A threshold suitable for a thin tank roof is wrong for a thick column shell. Ask the plant's inspection engineers which alert levels they use, set the bands to match, and print the limits on the exported PDF.",
+    "Keep the same limits for every survey of the same item. If the limits change, a colour change may reflect the new settings rather than more corrosion, and the side-by-side comparison loses its value.",
+    "On a busy stop, write the agreed band limits into the job pack alongside the CSV layout, so every crew lead uses the same settings and the twins from different contractors can be read together without translation."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A gauge-to-twin routine for bay contractors",
+   "paragraphs": [
+    "The routine below works for turnaround crews and for the smaller on-stream teams that survey piping and tanks between stops. It assumes readings come off a gauge or data logger into a spreadsheet at the end of each shift.",
+    "The point of the routine is that a reader opening any twin from the bay, months later, can trust that the locations, nominal and bands mean the same as in every other twin of that asset."
+   ],
+   "bullets": [
+    "Agree location names and the S-column order with the plant's inspection engineer before the first survey.",
+    "Save the sheet as CSV; direct .xlsx upload is not supported.",
+    "Enter the design nominal thickness for each item, not the lowest reading.",
+    "Leave unread locations empty rather than typing zero.",
+    "Upload, scan for single values far from their neighbours, correct obvious typing errors and save.",
+    "Export the PDF for the inspector and keep the CSV or JSON with the job file."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For NDT companies in the Campo de Gibraltar",
+   "paragraphs": [
+    "Contractors competing for turnaround work need to show that their data is consistent and easy to review. Delivering a twin with each thickness report is a simple, visible way to do that. Technicians are usually certified to UNE EN ISO 9712; CERTIAEND, the certification body of the Spanish society AEND, has been accredited by ENAC since December 1997 [7], and ISO 9712:2021 is the current international standard for qualifying and certifying NDT personnel [8].",
+    "New technicians can cover theory through [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online) before practical training and examination through an ISO 9712 route. Contractors whose thickness procedures must pass the operator's review can use [outsourced ASNT Level III consulting](https://atlantisndt.com/consulting/ndt-consulting-level-iii) from Atlantis NDT, which owns NDT-Connect and works remotely with no office in Spain; where a client requires ISO 9712 Level 3 sign-off, that must come from a suitably certified person."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For refinery, terminal and mill owners",
+   "paragraphs": [
+    "Owners get the most from twins when they hold them. Open a free account, ask each contractor to deliver the CSV and nominal thickness with every thickness report, and keep each survey as a saved twin. That record stays with the asset across turnarounds and contractor changes.",
+    "NDT firms in the bay can [list their company free](/claim), and owners can [find NDT providers](/find-providers) or [request a service](/request-service)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free in Algeciras?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Which model suits the San Roque oil tanks?",
+   "a": "The storage tank model, with a Location column (h1, h2 ...) and reading columns S1, S2 ... [2]"
+  },
+  {
+   "q": "Does the twin set inspection levels under ITC EP-3?",
+   "a": "No. Levels and intervals follow RD 809/2021 and are set with the authorised inspection body [4]. The twin presents the thickness data."
+  },
+  {
+   "q": "Can exchanger data from a turnaround be loaded?",
+   "a": "Yes, on the heat exchanger model with tube ID, axial position, clock position, nominal and measured values."
+  },
+  {
+   "q": "Does it calculate remaining life?",
+   "a": "No. It shows wall loss against nominal only."
+  },
+  {
+   "q": "Can twins from several turnaround contractors be combined?",
+   "a": "Each survey is its own twin. If every contractor uses the same CSV layout, nominal and band limits, the owner can review their twins side by side [3]."
+  },
+  {
+   "q": "Can I upload Excel files?",
+   "a": "No. Save the workbook as CSV first."
+  },
+  {
+   "q": "What exports are available?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "Gibraltar Chronicle: Port of Algeciras sees container traffic rise despite slight overall fall",
+   "url": "https://www.chronicle.gi/port-of-algeciras-sees-container-traffic-rise-despite-slight-overall-fall/"
+  },
+  {
+   "title": "Wikipedia: Gibraltar-San Roque Refinery",
+   "url": "https://en.wikipedia.org/wiki/Gibraltar-San_Roque_Refinery"
+  },
+  {
+   "title": "Moeve: investment in the scheduled turnaround at San Roque Energy Park",
+   "url": "https://www.moeveglobal.com/en/press/moeve-investment-scheduled-turnaround-san-roque-energy-park"
+  },
+  {
+   "title": "Noticias Jurídicas: Real Decreto 809/2021, Reglamento de equipos a presión y sus ITC",
+   "url": "https://noticias.juridicas.com/base_datos/Laboral/709212-rd-809-2021-de-21-sep-reglamento-de-equipos-a-presion-y-sus-instrucciones.html"
+  },
+  {
+   "title": "CSN: Real Decreto 1836/1999, Reglamento sobre instalaciones nucleares y radiactivas",
+   "url": "https://www.csn.es/documents/10182/51367/real_decreto_1836-1999_rinr_modificado.pdf/f2a9bb2a-7021-4cb5-93b4-12ec9b4becee"
+  },
+  {
+   "title": "Acerinox: Acerinox Europa factory",
+   "url": "https://acerinox.com/en/acerinox/fabricas/acerinox-europa/"
+  },
+  {
+   "title": "Inspenet: AEND, Spanish reference in NDT",
+   "url": "https://inspenet.com/en/brief/fourth-edition/aend-reference-spanish-in-ndt/"
+  },
+  {
+   "title": "ISO 9712:2021 Non-destructive testing: qualification and certification of NDT personnel",
+   "url": "https://www.iso.org/standard/75614.html"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Rotterdam",
+   "href": "/digital-twin-reporting/rotterdam-nl"
+  },
+  {
+   "name": "Milford Haven",
+   "href": "/digital-twin-reporting/milford-haven-uk"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Algeciras",
+   "href": "/ndt-services/algeciras-es"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free calibration reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Request an inspection",
+   "href": "/request-service"
+  }
+ ],
+ "wave": 2,
+ "updated": "2026-12-20",
+ "kind": "city"
+}

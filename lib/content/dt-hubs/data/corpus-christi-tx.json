@@ -1,0 +1,308 @@
+{
+ "slug": "corpus-christi-tx",
+ "kind": "city",
+ "city": "Corpus Christi",
+ "region": "Texas",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Crude Export, LNG and Refinery Reporting in Corpus Christi, Texas",
+ "metaTitle": "Digital Twin NDT Reporting in Corpus Christi, TX",
+ "description": "Free digital twin reporting for Corpus Christi crude terminals, LNG trains, refinery piping and pipelines. Upload UT thickness CSVs and see wall loss in 3D.",
+ "quickAnswer": "Corpus Christi is the top crude oil export port in the US, with about 206.5 million short tons in 2024 and 90 pipelines on port property [1]. Cheniere's Corpus Christi Liquefaction became the second-largest US LNG terminal when Stage 3 was completed in August 2026 [3], and EIA lists more than 640,000 barrels per day of refining at Valero and Flint Hills plants in the city [5]. Their tanks, lines and exchangers all run on thickness surveys. Digital Twin Reporting by Atlantis NDT turns each survey into a colour-coded 3D model, free to try.",
+ "keyFacts": [
+  {
+   "label": "Port",
+   "value": "Top US crude export port; 206,500,000 short tons in 2024 [1]"
+  },
+  {
+   "label": "Pipelines and docks",
+   "value": "90 pipelines on port property, 13 liquid docks [1]"
+  },
+  {
+   "label": "LNG",
+   "value": "3.1 Bcf/d nominal after Stage 3, second-largest US terminal [3]"
+  },
+  {
+   "label": "LNG storage",
+   "value": "Three 160,000 m³ tanks; 22-mile, 48-inch pipeline [2]"
+  },
+  {
+   "label": "Refining",
+   "value": "Valero 290,000; Flint Hills West 268,500 and East 87,500 b/cd [5]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Crude export terminals",
+  "LNG trains",
+  "Refinery piping",
+  "Pipelines",
+  "Storage tanks"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "The Corpus Christi asset base",
+   "paragraphs": [
+    "TxDOT's 2026 port profile calls the Port of Corpus Christi the top crude oil export port in the United States, with exports worth about $82.7 billion, nearly 97% of it oil and fuel [1]. Tonnage climbed every year from 111 million short tons in 2019 to 189.8 million in 2023, and the port authority puts 2024 at 206.5 million [1]. The profile counts 13 liquid docks, three dry bulk docks and 90 pipelines within port property carrying crude oil, natural gas, refined products and volatile liquids [1].",
+    "Behind the docks sit tank farms, refineries and an LNG plant. Cheniere's Corpus Christi Liquefaction stands on the La Quinta Ship Channel on the north shore of Corpus Christi Bay in San Patricio County, on a site of more than 1,000 acres with three 160,000 cubic metre LNG tanks and a 22-mile, 48-inch pipeline to the interstate and intrastate grid [2]. EIA reports that Stage 3, seven midscale trains, was completed on August 28, 2026, taking the terminal to 3.1 Bcf/d nominal capacity [3].",
+    "EIA's January 2025 refinery data lists Valero's Corpus Christi refinery at 290,000 barrels per calendar day and Flint Hills Resources' Corpus Christi West and East refineries at 268,500 and 87,500 [5]."
+   ],
+   "table": {
+    "caption": "Corpus Christi assets that produce thickness data",
+    "head": [
+     "Facility",
+     "Figure",
+     "Equipment on survey programs",
+     "Built-in twin model"
+    ],
+    "rows": [
+     [
+      "Port of Corpus Christi",
+      "13 liquid docks, 90 pipelines [1]",
+      "Dock lines, terminal tanks",
+      "Pipeline, storage tank"
+     ],
+     [
+      "Corpus Christi Liquefaction",
+      "3.1 Bcf/d nominal [3]; 3 tanks [2]",
+      "Pretreatment piping, exchangers, feed line",
+      "Pipeline, heat exchanger"
+     ],
+     [
+      "Valero Corpus Christi",
+      "290,000 b/cd [5]",
+      "Unit piping, exchangers, tanks, boilers",
+      "Pipeline, heat exchanger, storage tank, boiler"
+     ],
+     [
+      "Flint Hills West and East",
+      "268,500 and 87,500 b/cd [5]",
+      "Unit piping, exchangers, tanks",
+      "Pipeline, heat exchanger, storage tank"
+     ],
+     [
+      "Non-standard items",
+      "Vessels, drums, nozzles",
+      "Mapped thickness points",
+      "Custom GLB upload"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "growth",
+   "h2": "More capacity means more baselines",
+   "paragraphs": [
+    "The area is still adding equipment. Beyond Stage 3, EIA notes Corpus Christi Liquefaction Midscale, two more trains under construction and expected online in 2028 [3]. FERC's November 2026 map lists a Stage 4 application pending at 3.32 Bcf/d and a separate Coastal Bend LNG project at Ingleside in pre-filing at 2.65 Bcf/d [4].",
+    "New equipment is the cheapest time to start a thickness record. Readings taken soon after commissioning, at the same points the operating survey will use later, show the as-built wall. Every later survey then compares against measured steel rather than against a drawing nominal that may be well below or above the actual plate.",
+    "For a contractor, the practical step is to agree the reading layout with the owner during construction handover. Save that first survey as a twin, and the first operating survey a few years later loads onto the same layout with no rework."
+   ]
+  },
+  {
+   "id": "terminals",
+   "h2": "Crude export terminals and breakout tanks",
+   "paragraphs": [
+    "Crude storage around the inner harbor and Ingleside runs to large floating-roof tanks. Tanks that act as breakout tanks in a hazardous liquid pipeline system fall under 49 CFR 195.432: inspect each calendar year at intervals not exceeding 15 months, and check physical integrity to API Std 653 without the standard's risk-based internal interval option [7]. Process tanks inside refineries follow the owner's program under API 653 and OSHA's process safety rules instead.",
+    "For a tank shell twin, the CSV uses a Location column for height positions (h1, h2 and so on) and columns S1, S2 and onward for stations around the circumference. On a large crude tank, readings per course at fixed stations give a clear picture of where the shell thins. Tie S1 to the main shell manway or a marked seam so stations land in the same place every time.",
+    "Dock lines and terminal transfer lines go into the pipeline model. With 90 pipelines on port property [1], consistent naming matters: use the owner's line number in each twin's name so the record can be found again."
+   ]
+  },
+  {
+   "id": "lng",
+   "h2": "LNG trains: the warm side of the plant",
+   "paragraphs": [
+    "Most of an LNG train's piping does not run at cryogenic temperature. Feed gas arrives through the 48-inch pipeline [2], then passes through pretreatment, dehydration, heat exchangers and utility systems that operate near ambient and corrode like any gas plant. That equipment gets ultrasonic thickness readings on a schedule, and the twin's pipeline and heat exchanger models fit it directly.",
+    "LNG facilities are regulated under 49 CFR Part 193. Its maintenance subpart requires a record of the date and type of each maintenance activity kept for at least five years, and keeps corrosion-related maps and test or inspection records for as long as the facility is in service [6]. Ultrasonic examination records under section 193.2321 are kept for the life of the facility [6]. A saved twin plus its exported CSV keeps that data retrievable long after the original contractor has moved on."
+   ]
+  },
+  {
+   "id": "refinery",
+   "h2": "Refinery piping and exchangers",
+   "paragraphs": [
+    "The Valero and Flint Hills refineries are covered processes under OSHA's process safety management standard. Paragraph (j)(4) requires inspection and testing that follows recognized and generally accepted good engineering practice, and a record of each inspection with the date, the inspector's name, the equipment identifier, a description and the results [8]. Put the inspector, procedure and gauge in the twin's notes so the PDF export carries the whole list.",
+    "Exchanger tube data loads as rows of tube ID, axial position, clock position, nominal thickness and measured thickness. Build one twin per bundle under the plant's equipment tag, and when the bundle is pulled at the next turnaround, load the new survey onto the same layout. The colours show where wall loss changed; the plugging and retubing decisions stay with the plant's inspector and engineer.",
+    "Piping circuits load into the pipeline model, using the plant's condition monitoring location numbers as reading positions. Inspectors working toward piping certification can use [API 570 exam prep](https://atlantisndt.com/api-570-training) from Atlantis NDT; API administers the exam and issues the certification."
+   ]
+  },
+  {
+   "id": "pipelines",
+   "h2": "Pipelines across the Coastal Bend",
+   "paragraphs": [
+    "Pipelines feed every terminal in the area. In Texas, intrastate gathering, transmission and distribution lines are overseen by the Railroad Commission's Pipeline Safety department; lines that cross state lines are PHMSA jurisdiction [10]. Thickness readings at above-ground sections, valve sites, dock risers and excavations at dig sites all suit the pipeline model.",
+    "Keep the direction of travel and the reading order the same on every visit. When a line is surveyed at several dig sites, save each site as its own twin named with the line number and station, so the results line up with the operator's integrity records."
+   ]
+  },
+  {
+   "id": "handover",
+   "h2": "Keeping records usable when contractors change",
+   "paragraphs": [
+    "Large owners in Corpus Christi rotate contractors between turnarounds and contract cycles. The data outlives the contract only if the next company can load it. Three habits help. Write the reading layout for each equipment type into the owner's inspection procedure, so it is not held in one crew's head. Name each twin with the owner's equipment tag and survey date. And deliver the CSV and GLB with every PDF, so the owner holds the raw data and the model the readings were mapped to.",
+    "When a new contractor starts, they export the CSV from the last saved twin, use it as the template for the field sheet, and the new survey loads onto the same layout. Gaps where a point could not be read should stay blank with a note, not be filled from the last survey. A copied number hides a missed reading from the inspector who has to evaluate the data."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From readings to a saved twin",
+   "paragraphs": [
+    "The same steps apply to a crude tank, an LNG exchanger or a refinery piping circuit:"
+   ],
+   "bullets": [
+    "Measure with a calibrated UT gauge to the site procedure; ASTM E797 covers manual pulse-echo contact thickness measurement on parts up to 93 °C (200 °F) [11].",
+    "Lay out the readings in Excel for the asset type and save as CSV. The tool does not accept .xlsx directly.",
+    "Sign in at dt.atlantisndt.com with a free Atlantis account and choose a built-in model (storage tank, heat exchanger, pipeline, boiler or condenser) or upload a custom GLB.",
+    "Enter the nominal thickness, upload the CSV and review the minor, moderate, severe and critical bands, adjusting them if the owner uses different limits.",
+    "Save the twin to the account and export a PDF report, CSV or JSON data, or the GLB model for the client."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "What the twin shows, and what it leaves to the inspector",
+   "paragraphs": [
+    "The colour map shows wall loss against the nominal thickness you enter. It does not calculate remaining life, corrosion rate, minimum required thickness or the next inspection date. Under API 653, API 570, API 510 and Part 193, those decisions belong to the qualified inspector, who uses the readings the twin displays.",
+    "Agree the band limits with the owner before the first survey and keep them for the life of the asset's record. Changing bands between surveys makes colours change when the steel has not."
+   ]
+  },
+  {
+   "id": "storms",
+   "h2": "Hurricane exposure on the Coastal Bend",
+   "paragraphs": [
+    "Corpus Christi Bay faces the Gulf directly. Hurricane Harvey made landfall on the northern end of San Jose Island, about five miles east of Rockport, on August 25, 2017, as a Category 4 storm with 130 mph winds [9]. A storm that floods a tank farm or a dock leaves salt in crevices and under insulation.",
+    "A baseline twin of critical tanks and lines, measured before the season, lets a crew measure the same grid after a storm and compare point by point. The comparison shows where readings changed; whether the asset returns to service is the inspector's call under the code."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Corpus Christi NDT companies and owners",
+   "paragraphs": [
+    "Contractors working several owners can deliver the same consistent PDF to each and keep the CSV for reuse. Companies building or auditing their technician certification programs can look at [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) support, and new technicians can start with [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online) from Atlantis NDT.",
+    "Owners should ask for CSV and GLB with every report. NDT-Connect also offers a free certificate manager, calibration reminders, an equipment tracker, digital NDT reporting and a free NDT ERP, and Corpus Christi NDT companies can list their business free."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Corpus Christi contractors?",
+   "a": "Yes. It is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "How big is the Corpus Christi LNG terminal?",
+   "a": "EIA reports 3.1 Bcf/d nominal capacity after Stage 3 was completed on August 28, 2026, making it the second-largest US LNG terminal [3]."
+  },
+  {
+   "q": "Can I load crude tank shell readings?",
+   "a": "Yes. Use the storage tank model with a CSV that has a Location column (h1, h2 ...) and reading columns S1, S2 and so on."
+  },
+  {
+   "q": "Which rule covers breakout tanks?",
+   "a": "49 CFR 195.432 requires annual inspections at intervals not exceeding 15 months and integrity checks to API Std 653, without its risk-based internal interval option [7]."
+  },
+  {
+   "q": "Does the twin set inspection intervals?",
+   "a": "No. It shows wall loss against the nominal you enter. Intervals, remaining life, corrosion rate and minimum thickness are set by the qualified inspector."
+  },
+  {
+   "q": "Which refineries operate in Corpus Christi?",
+   "a": "EIA lists Valero's Corpus Christi refinery at 290,000 b/cd and Flint Hills Resources' West and East refineries at 268,500 and 87,500 b/cd as of January 1, 2025 [5]."
+  },
+  {
+   "q": "Can I upload an Excel workbook?",
+   "a": "Save it as CSV first. Direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Can I model equipment that is not a tank, exchanger, pipeline, boiler or condenser?",
+   "a": "Yes. Upload a custom GLB model and map the readings to it."
+  },
+  {
+   "q": "What exports are available?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "TxDOT — 2026 Port Mission Plan, Port of Corpus Christi profile",
+   "url": "https://www.txdot.gov/content/dam/docs/division/mrd/port-profiles/2026/2026-pmp-port-of-corpus-christi-profile.pdf"
+  },
+  {
+   "title": "Cheniere — Corpus Christi Liquefaction quick facts",
+   "url": "https://cheniere.com/where-we-work/ccl"
+  },
+  {
+   "title": "US EIA Today in Energy — Corpus Christi LNG expansion makes facility the second-largest in the United States (September 15, 2026)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68144"
+  },
+  {
+   "title": "FERC — North American LNG export terminals, existing and approved (map, November 17, 2026)",
+   "url": "https://www.ferc.gov/sites/default/files/2026-11/LNG%20Maps%20for%20the%20Web%20%282026-11-17%29%20-%20Exports.pdf"
+  },
+  {
+   "title": "US EIA — Refinery Capacity Report 2025, capacity of operable refineries as of January 1, 2025",
+   "url": "https://www.eia.gov/petroleum/refinerycapacity/refcap25.pdf"
+  },
+  {
+   "title": "eCFR — 49 CFR Part 193, Liquefied natural gas facilities: federal safety standards",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-193"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "OSHA — Process Safety Management, 29 CFR 1910.119 (mechanical integrity, inspection and testing)",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "National Weather Service Lake Charles — Hurricane Harvey 2017",
+   "url": "https://www.weather.gov/lch/2017Harvey"
+  },
+  {
+   "title": "Railroad Commission of Texas — Pipeline Safety",
+   "url": "https://www.rrc.texas.gov/pipeline-safety/"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Freeport",
+   "href": "/digital-twin-reporting/freeport-tx"
+  },
+  {
+   "name": "Midland",
+   "href": "/digital-twin-reporting/midland-tx"
+  },
+  {
+   "name": "Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Corpus Christi",
+   "href": "/ndt-services/corpus-christi-tx"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free NDT ERP for inspection companies",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ]
+}

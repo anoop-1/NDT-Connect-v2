@@ -1,0 +1,323 @@
+{
+ "slug": "midland-tx",
+ "kind": "city",
+ "city": "Midland",
+ "region": "Texas",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Tank and Pipeline Reporting in Midland, Texas (Permian Basin)",
+ "metaTitle": "Digital Twin Tank & Pipeline Reports in Midland, TX",
+ "description": "Digital twin reporting for Permian Basin tank batteries, gathering lines and gas plants around Midland, TX. Upload UT thickness CSVs, see wall loss in 3D.",
+ "quickAnswer": "Midland sits on the Midland Basin, the Texas half of the Permian that produced about 15% of US crude oil in 2020 [1]. Martin and Midland counties alone added 0.40 million barrels a day of growth between 2020 and 2024 [2]. That output moves through tank batteries, gathering lines, gas plants and long-haul pipelines, all of which get ultrasonic thickness surveys. Digital Twin Reporting by Atlantis NDT loads those readings as CSV onto a 3D tank, pipeline or exchanger model and colours the wall loss against the nominal you enter. It is free to try.",
+ "keyFacts": [
+  {
+   "label": "Midland Basin output",
+   "value": "1.68 million b/d of crude and 5.4 Bcf/d of dry gas in 2020 [1]"
+  },
+  {
+   "label": "Growth 2020-2024",
+   "value": "Martin and Midland counties added 0.40 million b/d [2]"
+  },
+  {
+   "label": "Pipeline regulator",
+   "value": "Railroad Commission of Texas for intrastate lines; PHMSA for interstate [4]"
+  },
+  {
+   "label": "Gas gathering",
+   "value": "Federal rule of 2021 brought about 425,000 miles of onshore gathering under PHMSA reporting [5]"
+  },
+  {
+   "label": "Tank code",
+   "value": "API 653 for in-service API 650 tanks [7]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Tank batteries",
+  "Gathering pipelines",
+  "Gas processing plants",
+  "Crude terminals",
+  "Compressor stations"
+ ],
+ "sections": [
+  {
+   "id": "basin",
+   "h2": "What sits in the ground around Midland",
+   "paragraphs": [
+    "The Permian Basin spans west Texas and southeast New Mexico, and the Midland Basin is its eastern part, entirely in Texas [1]. EIA puts Midland Basin output in 2020 at 1.68 million barrels a day of crude and 5.4 billion cubic feet a day of dry gas, roughly 15% of US crude and 6% of US dry gas [1]. Most of it comes from horizontal wells in the Wolfcamp and Spraberry formations; vertical wells made up only about 6% of the basin's 2020 hydrocarbons [1].",
+    "Growth has not slowed. Between 2020 and 2024 US crude production rose by 1.9 million barrels a day, and 93% of that came from ten counties in Texas and New Mexico [2]. Martin and Midland counties, the heart of the Midland Basin, added 0.40 million barrels a day, about 21% of the national increase [2]. Those ten counties averaged 4.8 million barrels a day in 2024, 37% of the US total [2].",
+    "For an inspection company this means volume. Every well pad needs separators, heater-treaters and a tank battery. Every lease needs flowlines and gathering pipe. Every gathering system feeds gas processing plants, compressor stations and crude terminals, and from there long-haul pipelines carry crude and gas to the Gulf Coast. Gas takeaway has been tight: Waha Hub prices were below zero on 46% of 2024 trading days, and new lines such as the 2.5 Bcf/d Matterhorn Express to Katy, near Houston, were built to relieve it [3]. Each of those assets has carbon steel walls that thin with time, and each is a candidate for periodic ultrasonic thickness readings."
+   ],
+   "table": {
+    "caption": "Permian and Midland Basin figures used on this page (EIA)",
+    "head": [
+     "Measure",
+     "Figure",
+     "Source year"
+    ],
+    "rows": [
+     [
+      "Midland Basin crude output",
+      "1.68 million b/d [1]",
+      "2020"
+     ],
+     [
+      "Midland Basin dry gas output",
+      "5.4 Bcf/d [1]",
+      "2020"
+     ],
+     [
+      "Share of US crude growth from ten Permian counties",
+      "93% [2]",
+      "2020-2024"
+     ],
+     [
+      "Martin and Midland counties' added output",
+      "0.40 million b/d [2]",
+      "2020-2024"
+     ],
+     [
+      "Ten-county output",
+      "4.8 million b/d, 37% of US [2]",
+      "2024"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "assets",
+   "h2": "Which Permian assets suit a thickness twin",
+   "paragraphs": [
+    "The twin has five built-in models: storage tank, heat exchanger, pipeline, boiler and condenser. In the Midland area those map onto equipment that inspection crews see every week. A custom GLB model can be uploaded for anything that does not fit, such as a separator skid or a slug catcher.",
+    "Produced water is the main reason Permian equipment corrodes. Water carried with crude and gas, often with carbon dioxide, hydrogen sulfide and dissolved salts, attacks tank bottoms, the lower shell courses and the six o'clock position of flowlines and gathering pipe. Thickness surveys concentrate on those areas, and a twin makes the pattern visible: thin readings cluster where water settles."
+   ],
+   "bullets": [
+    "**Tank batteries:** oil, condensate and produced water tanks, surveyed by course and loaded on the storage tank model.",
+    "**Gathering and trunk lines:** readings at fixed stations around the pipe, loaded on the pipeline model.",
+    "**Gas plant exchangers:** amine and glycol unit exchangers, tube data by tube ID, axial position and clock position.",
+    "**Compressor station coolers and condensers:** tube and shell readings on the condenser or exchanger model.",
+    "**Plant boilers and heater units:** loaded on the boiler model where the plant runs steam service.",
+    "**Separators and slug catchers:** uploaded as a custom GLB from the vessel drawing or a 3D scan."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Who regulates what in the Midland Basin",
+   "paragraphs": [
+    "Pipeline jurisdiction in Texas is split. The Railroad Commission of Texas Pipeline Safety department regulates intrastate operators of gathering, transmission, distribution and master-metered systems, including regulated gathering lines and intrastate production and gathering lines that leave a lease [4]. Interstate lines fall under PHMSA, whose southwest regional office is in Houston [4]. The Commission's state rules incorporate the minimum federal standards [4].",
+    "Gas gathering came under much wider federal reach in 2021. PHMSA's final rule extended oversight to all onshore gas gathering pipelines, created a new category for higher-pressure rural gathering lines, and requires all onshore gathering operators to file incident and annual reports; PHMSA put the newly covered mileage at about 425,000 miles [5]. Much of that mileage is in basins like the Permian.",
+    "Crude that leaves the basin often sits in breakout tanks along the way. Under 49 CFR 195.432, steel aboveground breakout tanks must be inspected under API Std 653, and the risk-based intervals in API 653 section 6.4.3 cannot be used to set the internal inspection interval [6]. API 653 covers steel tanks built to API 650 or API 12C, from foundation and bottom to shell, roof and nozzles up to the first flange [7]. Gas processing plants with covered quantities of flammables fall under OSHA's Process Safety Management standard, which requires inspection and testing of process equipment and a record of each one [9]. Plant piping is usually inspected to API 570 [8]."
+   ]
+  },
+  {
+   "id": "survey",
+   "h2": "Getting Permian thickness readings into a twin",
+   "paragraphs": [
+    "The input is a CSV file. Most crews record readings in Excel; save the sheet as CSV before uploading, because .xlsx files are not read directly. Keep one file per asset so the twin and its report stay tied to one tag number.",
+    "For a tank battery, the storage tank layout uses a Location column with rows named h1, h2 and so on (height or course positions) and reading columns S1, S2 and so on around the circumference. A 500-barrel produced water tank might have four heights and eight positions; a large terminal tank many more. Enter the nominal thickness for the shell, and the twin shows each reading's loss against it.",
+    "For a gathering line, set up stations along the line and record the same clock positions at each one, typically 12, 3, 6 and 9 o'clock, with extra points at the bottom where water lies. For a gas plant exchanger, use the tube layout: tube ID, axial position, clock position, nominal and measured thickness for each reading. Readings taken with a manual contact pulse-echo gauge follow ASTM E797, which covers temperatures up to 93 °C (200 °F) [10]; hotter lines need high-temperature probes and a corrected procedure."
+   ],
+   "table": {
+    "caption": "CSV layouts the twin accepts",
+    "head": [
+     "Asset",
+     "Columns",
+     "Typical Permian use"
+    ],
+    "rows": [
+     [
+      "Storage tank",
+      "Location (h1, h2...), S1, S2...",
+      "Oil, condensate and produced water tanks"
+     ],
+     [
+      "Pipeline",
+      "Station and clock-position readings",
+      "Flowlines, gathering and trunk lines"
+     ],
+     [
+      "Heat exchanger",
+      "Tube ID, axial position, clock position, nominal, measured",
+      "Amine, glycol and gas cooling exchangers"
+     ],
+     [
+      "Custom GLB",
+      "Your model plus readings",
+      "Separators, slug catchers, skids"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "field",
+   "h2": "Planning a survey across scattered leases",
+   "paragraphs": [
+    "Permian work is spread over long distances, so planning decides how much data comes back per day. Agree the grid for each asset type before the crew leaves Midland, carry the nominal thicknesses from the construction records, and name files by lease, battery and tag so they load straight into the right twin.",
+    "Field conditions affect the readings. Coatings, scale and heat on summer afternoons all change what the gauge shows, so note the surface condition and the probe used with each file."
+   ],
+   "bullets": [
+    "Fix one grid per tank size and keep it for every later survey.",
+    "Record the nominal thickness and the material for each asset before loading.",
+    "Note coating removal, couplant and probe type in the file notes.",
+    "Upload the same day so gaps can be filled before the crew moves on."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Setting wall loss bands for produced water service",
+   "paragraphs": [
+    "The twin colours each reading in four bands, minor, moderate, severe and critical, measured against the nominal thickness you enter. The band limits can be changed. Permian operators often keep tighter bands on produced water tanks and gathering pipe than on dry crude tanks, because water service thins steel faster.",
+    "Bands are for seeing the pattern, not for accepting or rejecting the asset. The twin does not calculate remaining life, corrosion rate, minimum required thickness or the next inspection date. Under API 653 and API 570 those decisions belong to a qualified inspector and the owner's engineer [7][8]. Set the critical band near the thickness the inspector has told you matters for that asset, and the model will show at a glance where attention is needed."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "Comparing surveys across a field",
+   "paragraphs": [
+    "Twins are saved to the account, so a battery surveyed this year can be opened beside last year's twin of the same tank. Keeping the same Location and S-column grid each time is what makes that comparison useful. If the grid changes, mark the new points clearly in the notes so nobody mistakes a new location for a sudden loss.",
+    "Comparison across many assets matters in the Midland Basin because operators run hundreds of similar batteries. A twin per tank, named by lease and tag, lets an integrity engineer scan for the batteries where the bottom courses are moving into the severe band. The engineer still works out corrosion rates from the readings; the twin shows where to look first."
+   ]
+  },
+  {
+   "id": "reports",
+   "h2": "What a Midland client receives",
+   "paragraphs": [
+    "Each twin exports a PDF report, the reading data as CSV or JSON, and the 3D model as a GLB file. The PDF suits the operator's inspection file. The CSV and JSON suit the operator's own data systems, and the GLB can be opened in common 3D viewers or reused in later surveys.",
+    "OSHA's PSM standard asks that each inspection record show the date, the name of the person who did it, the equipment identifier, a description of the work and the results [9]. A twin report does not replace the inspection report, but it can carry the same identifiers and be attached to it. Many Permian contractors add the twin PDF as an appendix so the client's integrity team sees the loss pattern without reading the raw table."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Permian NDT contractors",
+   "paragraphs": [
+    "Contractors in Midland and Odessa compete on speed and on how quickly a client can act on the data. A colour-coded model delivered with the readings is easier for a production foreman to use than a spreadsheet. The tool is free to try with an Atlantis account, so a crew can test it on one battery before using it across a contract.",
+    "A thickness survey is only as good as the procedure behind it. Contractors without a written UT thickness procedure can get one through [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development), and those whose technicians need Level II certification under their written practice can use [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online). Inspectors working toward tank work under API 653 can prepare with [API 653 exam prep](https://atlantisndt.com/api-653-training)."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For Midland Basin operators and integrity teams",
+   "paragraphs": [
+    "Operators can ask each contractor for readings in the twin's CSV layout, which gives one format across many vendors. That makes year-on-year comparison possible even when the contract changes hands. Ask for the tank grid or pipeline stations to be fixed in the work order, with the nominal thickness stated for each asset.",
+    "The free NDT-Connect tools help on the contractor side as well: certificate manager, calibration reminders, equipment tracker and digital NDT reporting, plus a free NDT ERP. Inspection companies working the basin can list themselves free so operators can find them."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Midland contractors?",
+   "a": "Yes. It is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I upload my Excel thickness sheet directly?",
+   "a": "No. Save the sheet as CSV first. The tank layout uses a Location column (h1, h2...) and reading columns (S1, S2...)."
+  },
+  {
+   "q": "Does the twin calculate corrosion rate or remaining life for a tank battery?",
+   "a": "No. It shows wall loss against the nominal you enter. Corrosion rate, remaining life, minimum thickness and intervals are set by a qualified inspector under the code, such as API 653 for tanks [7]."
+  },
+  {
+   "q": "Who regulates gathering lines around Midland?",
+   "a": "Intrastate gathering and transmission lines are regulated by the Railroad Commission of Texas; interstate lines by PHMSA [4]. PHMSA's 2021 rule expanded federal reporting to all onshore gas gathering [5]."
+  },
+  {
+   "q": "Which code applies to crude breakout tanks?",
+   "a": "49 CFR 195.432 requires steel aboveground breakout tanks to be inspected under API Std 653, and API 653's risk-based internal intervals cannot be used for them [6]."
+  },
+  {
+   "q": "Can I model a separator or slug catcher?",
+   "a": "Yes, by uploading a custom GLB model. The built-in models are storage tank, heat exchanger, pipeline, boiler and condenser."
+  },
+  {
+   "q": "What files does the client get?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as a GLB file."
+  }
+ ],
+ "references": [
+  {
+   "title": "US EIA, Today in Energy: Texas's Midland Basin accounted for 15% of US crude oil production in 2020 (Aug 2021)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=49076"
+  },
+  {
+   "title": "US EIA, Today in Energy: Ten counties in the Permian Basin account for 93% of US oil production growth since 2020 (Sep 2025)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=66025"
+  },
+  {
+   "title": "US EIA, Today in Energy: Natural gas pipeline capacity from the Permian Basin is set to increase (Sep 2024)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=63044"
+  },
+  {
+   "title": "Railroad Commission of Texas: Pipeline Safety",
+   "url": "https://rrc.texas.gov/pipeline-safety"
+  },
+  {
+   "title": "PHMSA: New federal regulations add more than 400,000 miles of gas gathering pipelines under federal oversight (Nov 2021)",
+   "url": "https://www.phmsa.dot.gov/news/new-federal-regulations-add-more-400000-miles-gas-gathering-pipelines-under-federal-oversight"
+  },
+  {
+   "title": "eCFR: 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "GlobalSpec: API Std 653, Tank Inspection, Repair, Alteration, and Reconstruction (scope)",
+   "url": "https://standards.globalspec.com/std/14639101/std-653"
+  },
+  {
+   "title": "GlobalSpec: API 570, Piping Inspection Code (scope)",
+   "url": "https://standards.globalspec.com/std/9991000/api-570"
+  },
+  {
+   "title": "OSHA: 29 CFR 1910.119, Process safety management of highly hazardous chemicals",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "ASTM E797/E797M-21: Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  },
+  {
+   "name": "Corpus Christi",
+   "href": "/digital-twin-reporting/corpus-christi-tx"
+  },
+  {
+   "name": "Cushing",
+   "href": "/digital-twin-reporting/cushing-ok"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Midland",
+   "href": "/ndt-services/midland-tx"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free NDT ERP for inspection companies",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

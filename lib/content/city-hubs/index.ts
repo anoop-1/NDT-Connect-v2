@@ -7,8 +7,9 @@ export const getCityHub = (slug: string) => CITY_HUBS.find(c => c.slug === slug)
 
 /** Every city page on the site (main-app pages + side-car hubs), grouped by country for /ndt-locations. */
 export function allLocationsByCountry() {
+  const hubSlugs = new Set(CITY_HUBS.map(c => c.slug));
   const rows = [
-    ...EXISTING_CITIES.map(c => ({ slug: c.slug, name: c.name, country: c.country, isNew: false })),
+    ...EXISTING_CITIES.filter(c => !hubSlugs.has(c.slug)).map(c => ({ slug: c.slug, name: c.name, country: c.country, isNew: false })),
     ...CITY_HUBS.map(c => ({ slug: c.slug, name: c.city, country: c.country, isNew: true })),
   ];
   const by = new Map<string, typeof rows>();

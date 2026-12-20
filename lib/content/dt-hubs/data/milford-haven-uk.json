@@ -1,0 +1,296 @@
+{
+ "slug": "milford-haven-uk",
+ "city": "Milford Haven",
+ "region": "Wales",
+ "country": "United Kingdom",
+ "countrySlug": "united-kingdom",
+ "title": "Digital Twin Refinery, LNG and Tank Reporting in Milford Haven, Wales",
+ "metaTitle": "Digital Twin NDT Reporting in Milford Haven, Wales",
+ "description": "Map refinery tank, LNG pipework and HRSG thickness surveys from the Haven Waterway onto colour-coded 3D twins. Free to try for NDT firms and asset owners.",
+ "quickAnswer": "The Haven Waterway packs a 270,000 barrel a day refinery with about 10.5 million barrels of storage [2], two LNG import terminals [3][4] and RWE's five-unit Pembroke CCGT [5] into one stretch of Pembrokeshire. Each site runs repeat ultrasonic thickness surveys to satisfy PSSR written schemes [6]. Digital Twin Reporting by Atlantis NDT loads those readings as a CSV onto built-in tank, exchanger, pipeline, boiler and condenser models, colours wall loss against nominal, and exports a PDF for the competent person. It does not calculate remaining life or intervals.",
+ "keyFacts": [
+  {
+   "label": "Energy port",
+   "value": "Largest UK energy port; meets roughly 20% of national energy demand [1]"
+  },
+  {
+   "label": "Refinery storage",
+   "value": "Valero Pembroke: 270,000 b/d and roughly 10.5 million bbl of storage [2]"
+  },
+  {
+   "label": "LNG",
+   "value": "South Hook 19.5 Mtpa [3]; Dragon LNG, two large tanks, opened 2009 [4]"
+  },
+  {
+   "label": "Power",
+   "value": "Pembroke CCGT: 2,181 MW net from five units [5]"
+  },
+  {
+   "label": "Who judges the data",
+   "value": "PSSR competent person, report normally within 28 days [7]"
+  },
+  {
+   "label": "Tool input",
+   "value": "UT readings as CSV; built-in tank, exchanger, pipeline, boiler and condenser models"
+  }
+ ],
+ "industries": [
+  "Refining",
+  "LNG import",
+  "Storage tanks",
+  "Power generation",
+  "Heat exchangers",
+  "Jetties"
+ ],
+ "sections": [
+  {
+   "id": "waterway",
+   "h2": "One waterway, four kinds of thickness data",
+   "paragraphs": [
+    "Milford Haven's port authority counts Valero, South Hook LNG, Dragon LNG, Puma Energy and RWE among the energy businesses on the waterway, and says the port meets around a fifth of UK energy needs [1]. For an inspection contractor that means four quite different data sets coming off the same few miles of shoreline: refinery piping and vessel readings, tank shell surveys, cryogenic plant readings and power plant boiler tube data.",
+    "Each of those data sets ends up in a different report format, often produced by a different crew. A digital twin gives them a common way to be seen. Thickness readings are uploaded against a 3D model of the asset, the loss against nominal is shaded on the model, and the saved twin sits in the account next to the last one. The inspector still reads the numbers; the model shows where the numbers sit.",
+    "The Welsh Government's Haven Waterway Enterprise Zone was set up around these energy sites and points to offshore wind, marine energy and hydrogen as growth areas [12]. New plant brings new baselines, and the first thickness survey of any new tank or line is the one every later survey is compared against."
+   ],
+   "table": {
+    "caption": "Haven Waterway assets and the built-in twin model that fits them",
+    "head": [
+     "Site",
+     "Typical asset surveyed",
+     "Built-in model"
+    ],
+    "rows": [
+     [
+      "Valero Pembroke refinery [2]",
+      "Crude and product tanks, process piping, exchanger bundles",
+      "Storage tank, pipeline, heat exchanger"
+     ],
+     [
+      "South Hook LNG [3]",
+      "Jetty and plant pipework, seawater systems",
+      "Pipeline, heat exchanger"
+     ],
+     [
+      "Dragon LNG [4]",
+      "Plant pipework and utilities",
+      "Pipeline"
+     ],
+     [
+      "Pembroke CCGT [5]",
+      "HRSG tubes, steam condensers",
+      "Boiler, condenser"
+     ],
+     [
+      "Puma Energy and other storage [1]",
+      "Product tanks",
+      "Storage tank"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tool",
+   "h2": "What Digital Twin Reporting by Atlantis NDT does",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT runs at dt.atlantisndt.com and is free to try for NDT providers and oil and gas asset owners who open a free Atlantis account. It ships with five built-in asset models: storage tank, heat exchanger, pipeline, boiler and condenser. Anything else can be brought in as a custom GLB model.",
+    "Readings go in as a CSV file. An Excel workbook has to be saved as CSV first, because direct .xlsx upload is not supported. You enter the nominal thickness, and the tool shows wall loss against that nominal on the model in minor, moderate, severe and critical bands. The band limits can be adjusted to match the client's alert levels.",
+    "Twins are saved to the user's account. Outputs are a PDF report, the data as CSV or JSON, and the 3D model as a GLB file. The tool does not calculate remaining life, corrosion rate, minimum required thickness or the next inspection date. On the waterway those judgements belong to the competent person under PSSR, working from the written scheme [6][7]."
+   ]
+  },
+  {
+   "id": "refinery",
+   "h2": "Valero Pembroke: tank farm and piping circuits",
+   "paragraphs": [
+    "Pembroke runs at up to 270,000 barrels a day, and Valero lists some 10.5 million barrels of tankage, roughly half of which holds feedstock [2]. Storage at that scale means dozens of above-ground tanks, each with shell courses that are surveyed course by course and compared with the last survey.",
+    "The storage tank model is built for exactly that comparison. The CSV uses a Location column for elevations or courses (h1, h2 and so on) and reading columns S1, S2 and onward around the circumference. When the readings are uploaded and the nominal plate thickness entered, the shell shows where loss is clustered: the bottom course, the product line, or a sector exposed to prevailing weather off the Haven.",
+    "Refinery piping is a different shape of problem. Readings come from fixed monitoring locations on many circuits, and the pipeline model suits straight runs where the same points are read every campaign. Heat exchanger bundles that come out during a shutdown can be loaded with tube ID, axial position, clock position, nominal and measured values, so the bundle shows which rows lost the most wall.",
+    "None of this replaces the refinery's inspection database. The twin is a reporting and review layer: a quick, visual way to show the competent person and the unit engineer what a survey found before the numbers go into the formal record."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank surveys under EEMUA 159",
+   "paragraphs": [
+    "UK tank owners commonly work to EEMUA Publication 159, the guide to inspection, maintenance and repair of above-ground flat-bottomed storage tanks. Its contents cover tank shell measurement, tank bottom measurement, evaluation of shell inspection data and corrosion under insulation [9].",
+    "Shell data from an EEMUA 159 inspection fits the storage tank model directly. Floor data from magnetic flux leakage scanning is usually a map in its own right and stays in the floor report; the twin is best used for shell and nozzle readings that follow the Location and S-column layout.",
+    "Readings should be taken to a written procedure that follows a recognised practice. ASTM E797 is the standard practice for measuring thickness by the manual ultrasonic pulse-echo contact method [10], and recording the probe, couplant, calibration block and whether readings were taken through coating makes the next survey comparable with this one."
+   ]
+  },
+  {
+   "id": "lng",
+   "h2": "South Hook and Dragon LNG: pipework and exchangers",
+   "paragraphs": [
+    "South Hook LNG can process 19.5 million tonnes a year, which the operator equates to about a quarter of current UK gas demand, and runs a jetty roughly one kilometre long [3]. Dragon LNG at Waterston takes ships up to 217,000 cubic metres and has two large tanks with perlite-insulated concrete walls lined with nickel alloy steel [4].",
+    "The full-containment LNG tanks themselves are not a fit for routine shell thickness mapping in the way a carbon steel product tank is. The thickness work that suits a twin is on the plant around them: jetty pipework, seawater lines feeding the vaporisation trains, and exchangers in utility service. Pipe runs go on the pipeline model; exchanger bundles go on the heat exchanger model with tube ID, axial and clock positions.",
+    "LNG terminals run tight permit and access controls. A twin built from last year's survey, opened on a tablet in the permit office, lets a crew agree with the area authority exactly which points are to be read before anyone goes onto the jetty."
+   ]
+  },
+  {
+   "id": "power",
+   "h2": "Pembroke CCGT: boiler and condenser models",
+   "paragraphs": [
+    "RWE's Pembroke power station has five combined cycle units with 2,181 MW of net capacity and began commercial operation in September 2012 [5]. Five units mean staggered outages and a steady flow of heat recovery steam generator and condenser inspections through the year.",
+    "The boiler model suits HRSG tube thickness surveys, where readings are taken at the same elevations and tube positions each outage. The condenser model suits tube and shell data from cooling water systems. Seeing one unit's latest survey beside the same unit's previous twin helps the station's engineers decide where the next outage should focus.",
+    "Pressure parts at the station are inside the PSSR regime. The competent person examines the parts listed in the written scheme within the set intervals and issues a signed written report, normally within 28 days of the examination [7]. A colour-coded PDF from the twin can be an attachment to that report; it cannot be the report."
+   ]
+  },
+  {
+   "id": "csv",
+   "h2": "Preparing the CSV on a waterway job",
+   "paragraphs": [
+    "Most crews record readings on a gauge or data logger and tidy them in a spreadsheet at the end of the shift. That is the point to get the file right for the twin. Save the sheet as CSV, keep the header names the model expects, and check the units before upload.",
+    "Location names are the weak point in most repeat surveys. If last year's shell readings were labelled h1 to h6 and this year's crew starts from h0, the comparison is wrong before anyone looks at it. Agree the location and S-column numbering with the client's inspection engineer at the first survey and keep it."
+   ],
+   "bullets": [
+    "Tank shells: Location column (h1, h2 and so on), then S1, S2 and onward.",
+    "Exchanger tubes: tube ID, axial position, clock position, nominal, measured.",
+    "Enter nominal thickness from design data, not from the thinnest reading.",
+    "Look for single values far from their neighbours; they are often typing errors.",
+    "Keep the uploaded CSV with the job file as the raw record."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Setting the colour bands with the competent person",
+   "paragraphs": [
+    "The minor, moderate, severe and critical bands are adjustable, and they should be set before a twin is shared. A band that turns red at 30% loss means something very different on a 6 mm tank shell from a 20 mm exchanger shell. The bands are a display choice, not an acceptance criterion.",
+    "The best practice is to ask the competent person or the site inspection engineer which thresholds they use as alert levels, set the bands to match, and state those band limits on the exported PDF. That keeps the picture consistent with the written scheme instead of with whatever default the last user left.",
+    "Where an upper-tier COMAH site is involved, inspection programmes form part of the measures the operator describes to prevent major accidents, and the operator's safety report is reviewed at least every five years [8]. Clear, repeatable reporting makes it easier to show that thickness findings were seen and acted on."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For NDT companies serving the Haven",
+   "paragraphs": [
+    "Contractors on the waterway move crews between refinery, LNG and power plant scopes. A shared twin format means a technician who surveyed a tank at the refinery in spring can hand over a model, not just a spreadsheet, to the crew that surveys a condenser at the power station in autumn. The client sees the same style of output whichever site the data came from.",
+    "Technicians producing the readings are usually certified under PCN to EN ISO 9712, which BINDT runs with UKAS accreditation [11]. Firms building up thickness and corrosion mapping capability can use [online NDT Level 1 and 2 courses](https://atlantisndt.com/ndt-training-online) for method theory, with certification through the scheme. Where a client wants a written technique for repeat thickness surveys, [NDT procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development) is available remotely from Atlantis NDT, which owns NDT-Connect; UK clients may still require their own Level 3 or competent person to accept it."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For operators and duty holders",
+   "paragraphs": [
+    "Operators can open their own free account and ask contractors to deliver the CSV with every thickness report, then build or check the twin themselves. That keeps the history with the asset owner rather than with whichever contractor held the last frame agreement.",
+    "Asset owners on the waterway can also use NDT-Connect to [find NDT providers](/find-providers) or [request a service](/request-service) for tank, piping or outage work, and contractors can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Milford Haven contractors?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I upload an Excel file from the gauge software?",
+   "a": "No. Save the workbook as CSV first; direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Does the twin tell me when a tank shell needs repair?",
+   "a": "No. It shows wall loss against the nominal you enter. Remaining life, minimum thickness and intervals are decided by the competent person under the written scheme [6][7]."
+  },
+  {
+   "q": "Which model suits an HRSG at Pembroke?",
+   "a": "The built-in boiler model suits heat recovery steam generator tube surveys, and the condenser model suits cooling water condenser data from the same plant [5]."
+  },
+  {
+   "q": "Can LNG tanks be modelled?",
+   "a": "The LNG storage tanks are full-containment structures rather than carbon steel product tanks. The twin is more useful for the surrounding pipework and exchangers; a custom GLB model can be uploaded for other equipment."
+  },
+  {
+   "q": "What files can I export?",
+   "a": "A PDF report, the data as CSV or JSON, and the 3D model as a GLB file."
+  },
+  {
+   "q": "Does EEMUA 159 require a 3D model?",
+   "a": "No. EEMUA 159 covers how tanks are inspected and how shell and bottom data are evaluated [9]. The twin is one way to present the shell data."
+  }
+ ],
+ "references": [
+  {
+   "title": "Port of Milford Haven — Our vision for the waterway",
+   "url": "https://www.mhpa.co.uk/about/our-vision-for-the-waterway/"
+  },
+  {
+   "title": "Valero — Pembroke Refinery fact sheet",
+   "url": "https://www.valero.com/sites/default/files/valero-documents/Pembroke%20Refinery%20Fact%20Sheet%20MAR2020.pdf"
+  },
+  {
+   "title": "South Hook LNG — What we do",
+   "url": "https://southhooklng.com/operations/what-we-do"
+  },
+  {
+   "title": "Port of Milford Haven — Dragon LNG: national asset, local champion",
+   "url": "https://www.mhpa.co.uk/latest-news-blog/dragon-lng-national-asset-local-champion/"
+  },
+  {
+   "title": "RWE — Pembroke CCGT power plant",
+   "url": "https://uk.rwe.com/locations/pembroke-ccgt-power-plant/"
+  },
+  {
+   "title": "legislation.gov.uk — Pressure Systems Safety Regulations 2000, regulation 8 (written scheme of examination)",
+   "url": "https://www.legislation.gov.uk/uksi/2000/128/regulation/8"
+  },
+  {
+   "title": "legislation.gov.uk — Pressure Systems Safety Regulations 2000, regulation 9 (examination and report)",
+   "url": "https://www.legislation.gov.uk/uksi/2000/128/regulation/9"
+  },
+  {
+   "title": "HSE — The Control of Major Accident Hazards Regulations 2015",
+   "url": "https://www.hse.gov.uk/comah/background/comah15.htm"
+  },
+  {
+   "title": "EEMUA Publication 159 — Above ground flat bottomed storage tanks: a guide to inspection, maintenance and repair (contents)",
+   "url": "https://eemua.org/getattachment/fd947871-3ac5-40cc-86d8-28f00a82d9fe/Contents-EEMUA-Publication-159-Edition6-April-2025.pdf"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "BINDT — Personnel certification (PCN)",
+   "url": "https://www.bindt.org/Certification/general-information/Personnel-Certification/"
+  },
+  {
+   "title": "Business Wales — Haven Waterway Enterprise Zone",
+   "url": "https://www.businesswales.gov.wales/topics-and-guidance/business-tax-rates-and-premises/enterprise-zones/haven-waterway-enterprise-zone"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Grangemouth",
+   "href": "/digital-twin-reporting/grangemouth-uk"
+  },
+  {
+   "name": "Teesside",
+   "href": "/digital-twin-reporting/teesside-uk"
+  },
+  {
+   "name": "Aberdeen",
+   "href": "/digital-twin-reporting/aberdeen-uk"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Milford Haven",
+   "href": "/ndt-services/milford-haven-uk"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ],
+ "wave": 2,
+ "updated": "2026-12-20",
+ "kind": "city"
+}

@@ -1,0 +1,270 @@
+{
+ "slug": "condenser-digital-twin",
+ "kind": "asset",
+ "asset": "Condensers",
+ "city": "Condensers",
+ "region": "Global",
+ "country": "Worldwide",
+ "countrySlug": "worldwide",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Condenser Reporting: Surface Condenser Tube Wall Loss in 3D",
+ "metaTitle": "Condenser Digital Twin for Tube Inspection Data",
+ "description": "Place surface condenser tube ECT and IRIS results on a 3D condenser model, colour-coded by wall loss. For power plants and refineries. Free to try.",
+ "quickAnswer": "A condenser digital twin places tube inspection results on a 3D model of a surface condenser, so loss by tube bundle zone, waterbox and pass is visible at once. Condenser tubes lose wall to pitting, under-deposit and microbiological corrosion, ammonia attack on copper alloys, and steam-side erosion [1]. Tube data usually comes from eddy current testing, with IRIS used where wall thickness must be measured directly [3][5]. Digital Twin Reporting by Atlantis NDT colours each reading against the nominal wall you enter and saves the twin for the next outage. Plugging and retubing decisions stay with the engineer.",
+ "keyFacts": [
+  {
+   "label": "Design standard",
+   "value": "HEI Standards for Steam Surface Condensers, 12th edition (2018) [2]"
+  },
+  {
+   "label": "Fastest pitting",
+   "value": "Through-wall pitting has occurred in under three weeks [1]"
+  },
+  {
+   "label": "MIC trigger",
+   "value": "Manganese as low as 20 ppb can initiate MIC [1]"
+  },
+  {
+   "label": "Main tube method",
+   "value": "Eddy current on nonmagnetic tubes, ASTM E690 [3]"
+  },
+  {
+   "label": "Built-in model",
+   "value": "Condenser, plus custom GLB upload for other designs"
+  },
+  {
+   "label": "Outputs",
+   "value": "PDF report, CSV, JSON and GLB 3D model"
+  }
+ ],
+ "industries": [
+  "Steam power plants",
+  "Nuclear plant balance of plant",
+  "Refinery surface condensers",
+  "Petrochemical plants",
+  "Industrial steam turbines"
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why condenser tube data suits a model",
+   "paragraphs": [
+    "A large surface condenser holds thousands of tubes, often in several bundles and two or more passes. A tube inspection reports a result for each tube tested, and the usual deliverable is a tubesheet map with plugged and flagged tubes plus a long indication list. Seeing where damage concentrates, by bundle zone, waterbox, pass or position under the steam inlet, means rebuilding the condenser in your head.",
+    "A twin does that rebuilding once. Each result is placed at its tube and its position along the tube, coloured by loss against the nominal wall. Damage under the steam inlet, near the air removal section, at the inlet ends of the first pass or along support plates shows as a pattern instead of a list. The twin is saved to the account, so the next outage's data lands on the same model."
+   ]
+  },
+  {
+   "id": "damage",
+   "h2": "What thins condenser tubes",
+   "paragraphs": [
+    "Condenser tubes face cooling water on one side and exhaust steam and condensate on the other, and both sides can take metal away. On the water side, Janikowski's review of condenser tube failure mechanisms lists chloride pitting, which has gone through-wall in less than three weeks; crevice corrosion under deposits, which can begin in tubes that ran clean for years once a deposit forms; and microbiologically influenced corrosion driven by manganese-fixing bacteria, which can start at manganese levels as low as 20 ppb [1]. High water velocity can strip protective films and cause erosion-corrosion [1].",
+    "On the steam side, high-velocity water droplets and steam can erode the outside of tubes, often near diverter plates or poorly designed steam dump areas [1]. Copper-based alloys such as admiralty and aluminium brass are the most susceptible to ammonia attack from decomposing oxygen scavengers, while stainless steels and titanium resist it [1]. Titanium and superferritic stainless can be embrittled by hydrogen under poorly controlled cathodic protection, and for titanium that damage is not reversible [1].",
+    "Outside the condenser itself, the condensate and feedwater lines that leave it are carbon steel in many plants and can suffer flow-accelerated corrosion [6]. In refineries, surface condensers on cooling water face many of the same water-side problems, and API RP 571 is the reference for refinery damage mechanisms more generally [7]."
+   ],
+   "bullets": [
+    "**Water-side pitting and MIC:** local, deep loss, often under deposits [1].",
+    "**Erosion-corrosion:** loss where high water velocity strips the protective film [1].",
+    "**Steam-side impingement erosion:** external loss near steam inlets and dump lines [1].",
+    "**Ammonia attack:** grooving and cracking of admiralty and aluminium brass from ammonia released by oxygen scavengers [1]."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Standards around condenser inspection",
+   "paragraphs": [
+    "Power plant surface condensers are commonly designed to the Heat Exchange Institute's Standards for Steam Surface Condensers. The 12th edition, issued in 2018, revised topics including tube material, gauge correction factors, pressure design equations, nuclear applications, condenser tube cleaning, waterbox coating and lay-up procedure [2]. Gauge correction matters to a twin too: the nominal wall you enter must match the tube gauge actually installed.",
+    "Tube inspection itself is usually done to ASTM practices. ASTM E690 covers in situ eddy current examination of nonmagnetic heat exchanger tubes and is used mainly for scheduled maintenance inspection; like the other ASTM tube practices, it leaves acceptance criteria to the parties involved [3]. In refineries and chemical plants under OSHA process safety management, condensers that form part of a covered process fall under mechanical integrity, and each inspection must be documented with the date, the equipment identifier, the person who did it, the test and the results [8]."
+   ]
+  },
+  {
+   "id": "collect",
+   "h2": "How condenser tube data is collected",
+   "paragraphs": [
+    "Eddy current testing is the workhorse for condenser tubes because most are nonferromagnetic: stainless, brass, copper-nickel and titanium are all suited to it, and probes can be pulled at up to 2 m/s [5]. That speed is what makes full-condenser testing possible within an outage. ASTM E690 notes that with an internal probe, flaws on the outer surface give weaker responses than those on the inner surface [3], which matters for steam-side erosion.",
+    "Where tubes are ferromagnetic, remote field testing under ASTM E2096 is the usual choice; it covers tubes from 0.500 to 2.000 in. OD and has roughly equal sensitivity to inner and outer wall flaws [4]. IRIS measures wall thickness ultrasonically and gives the shape and depth of defects, but at about 50 mm/s it is too slow for a whole condenser and is used to confirm a sample of tubes [5].",
+    "Analysts need training and written procedures that fix calibration tubes, reporting thresholds and the way depth is estimated. Technicians starting out in electromagnetic methods can begin with [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online), and owners can get help setting procedure and reporting rules through [NDT consulting](https://atlantisndt.com/consulting)."
+   ]
+  },
+  {
+   "id": "plan",
+   "h2": "Planning the tube inspection",
+   "paragraphs": [
+    "Decide the scope before the outage: full condenser or a sample, and if a sample, which tubes. Tubes under the steam inlet, around the air removal section, at the bundle periphery and in the first water pass are common choices, along with every tube that showed indications last time. Testing the same tubes outage after outage is what makes comparison on the twin meaningful.",
+    "Tubes must be cleaned enough for the probe to pass, and the cleaning method should be agreed in advance. Record which tubes could not be tested, because a blocked tube left blank on the model is easy to misread as a clean one. Agree the reporting threshold as well: results below it appear as nominal, which is not the same as sound."
+   ]
+  },
+  {
+   "id": "csv",
+   "h2": "Laying out the CSV",
+   "paragraphs": [
+    "Build the file in Excel and save it as CSV; .xlsx files are not accepted directly. The tube layout the tool documents uses one row per measurement with the tube ID, axial position, clock position, nominal wall and measured wall. Arrange condenser results the same way and check the column names shown in the upload screen for the condenser model before the first upload.",
+    "Use the plant's tube numbering, row and column within each waterbox, so the twin matches the tubesheet map and the plugging list. Measure axial position from the inlet tubesheet face and keep the unit the same throughout. ECT results rarely give a clock position, so enter the best available value and say in the report that the circumferential position was not measured."
+   ],
+   "table": {
+    "caption": "Example rows (illustrative only)",
+    "head": [
+     "Tube ID",
+     "Axial position (ft)",
+     "Clock position",
+     "Nominal (in.)",
+     "Measured (in.)"
+    ],
+    "rows": [
+     [
+      "A-R05-C112",
+      "1",
+      "12",
+      "0.028",
+      "0.025"
+     ],
+     [
+      "A-R05-C113",
+      "18",
+      "12",
+      "0.028",
+      "0.021"
+     ],
+     [
+      "B-R40-C07",
+      "32",
+      "6",
+      "0.028",
+      "0.017"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bands",
+   "h2": "Setting wall-loss bands",
+   "paragraphs": [
+    "The twin colours each result by loss against the nominal you enter, in minor, moderate, severe and critical bands you can adjust. For condensers, align the critical band with the plant's plugging criterion and the severe band with the point where tubes go on the watch list for the next outage. Condenser tube walls are thin, so a small absolute change is a large percentage; enter the exact installed gauge, applying the gauge information the design used [2].",
+    "Where a condenser has different tube materials or gauges in different zones, build a separate twin for each zone. Averaging nominals across zones will put some tubes in the wrong band."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "Comparing outages",
+   "paragraphs": [
+    "Load each outage's results against the saved twin and compare. Tubes that moved up a band show active damage. A pattern that grows along the same support plates or under the same steam inlet points to a mechanical or flow cause rather than water chemistry. Tubes plugged since the last inspection should be marked so they are not read as new data. If the inspection method changed, treat the new survey as a baseline rather than reading the difference as growth. Water chemistry changes between outages, such as a new treatment programme, are worth noting next to the comparison so the reader can connect cause and effect."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "What the condenser twin does not do",
+   "paragraphs": [
+    "Digital Twin Reporting does not calculate remaining life, corrosion rate, minimum wall or the next inspection date, and it does not decide which tubes to plug or whether to retube. It does not analyse raw eddy current signals; the analyst does that and the twin shows the results. Engineering decisions on tube material, water treatment and retubing stay with the owner's engineers.",
+    "The twin also cannot see what the inspection did not test. Blocked tubes, tubes skipped in a sample scope and regions a probe cannot reach should be recorded as not inspected in the report. Reading a blank area of the model as clean is the most common way a colour map misleads, and the report should make the scope plain to anyone who opens the PDF or the GLB file later."
+   ]
+  },
+  {
+   "id": "report",
+   "h2": "Reporting condenser results",
+   "paragraphs": [
+    "A condenser tube report still needs the basics on its cover: unit and condenser, waterboxes and passes tested, tube material and gauge, method and procedure, calibration standard, reporting threshold, percentage of tubes tested, tubes not tested and why, and the list of tubes recommended for plugging. The twin adds a visual layer on top of that record rather than replacing it.",
+    "The exports cover different readers. The PDF gives the colour map for the report body and the outage review meeting. The CSV and JSON give the plant a clean file of results by tube for its own database, so the next contractor's data can be checked against it. The GLB model opens in most free 3D viewers, so an engineer or chemist can rotate the bundle and look at a damaged zone without an account.",
+    "Keep the tubesheet map in the report and make sure it uses the same tube numbers as the twin. The map remains the working document for the plugging crew; the twin is where the pattern is easiest to see. Where the plant runs under process safety management, the report must carry the fields the standard names for each inspection [8]."
+   ]
+  },
+  {
+   "id": "users",
+   "h2": "Who uses a condenser twin",
+   "paragraphs": [
+    "**Tube inspection contractors** use it to give plants a 3D view of each condenser alongside the tubesheet map, with CSV, JSON and GLB exports. **Plant engineers and chemists** use it to link tube damage patterns to water chemistry, cleaning and flow problems. **Outage planners** use the colour map to size plugging and cleaning work.",
+    "To start, open a free Atlantis account at dt.atlantisndt.com, choose the condenser model or upload a GLB of your unit, enter the nominal wall and upload the CSV. For condenser tube inspection services, post the scope through Request an inspection on NDT-Connect."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which method gives the best data for the twin?",
+   "a": "ECT is used for most nonferromagnetic condenser tubes because it is fast; IRIS measures wall thickness directly but is slower, so it is used on samples [5]. RFT suits ferromagnetic tubes [4]."
+  },
+  {
+   "q": "Can the twin decide which tubes to plug?",
+   "a": "No. It colours loss against the nominal you enter. Plugging and retubing are decisions for the plant's engineers."
+  },
+  {
+   "q": "Why does the exact tube gauge matter?",
+   "a": "Condenser tubes are thin, so a small error in nominal shifts every tube by a band. HEI's 12th edition revised gauge correction factors [2]."
+  },
+  {
+   "q": "What causes the fastest condenser tube failures?",
+   "a": "Chloride pitting has gone through-wall in less than three weeks, according to a POWER review of tube failure mechanisms [1]."
+  },
+  {
+   "q": "Does it work for refinery surface condensers?",
+   "a": "Yes. The CSV layout is the same. In plants under OSHA PSM, keep the full inspection record that the standard requires [8]."
+  },
+  {
+   "q": "Can I use my own condenser geometry?",
+   "a": "Yes. Upload a custom GLB model if the built-in condenser does not match your unit."
+  },
+  {
+   "q": "How do I compare two outages?",
+   "a": "Load the new results against the saved twin and compare the colour maps tube by tube. Mark tubes plugged since the last outage, and treat a survey with a new method as a fresh baseline."
+  },
+  {
+   "q": "Is it free?",
+   "a": "Free to try for NDT providers and oil and gas asset owners with a free Atlantis account."
+  }
+ ],
+ "references": [
+  {
+   "title": "POWER — Condenser tube failure mechanisms (D. Janikowski, November 2011)",
+   "url": "https://www.powermag.com/condenser-tube-failure-mechanisms/"
+  },
+  {
+   "title": "Chemical Processing — HEI issues 12th edition of Standards for Steam Surface Condensers (April 2018)",
+   "url": "https://www.chemicalprocessing.com/industrynews/2018/hei-issues-12th-edition-of-standards-for-steam-surface-condensers"
+  },
+  {
+   "title": "ASTM E690-25 — In situ electromagnetic (eddy current) examination of nonmagnetic heat exchanger tubes",
+   "url": "https://store.astm.org/e0690-25.html"
+  },
+  {
+   "title": "ASTM E2096/E2096M-22 — In situ examination of ferromagnetic heat-exchanger tubes using remote field testing",
+   "url": "https://store.astm.org/e2096_e2096m-22.html"
+  },
+  {
+   "title": "Evident — 3 methods to inspect heat exchanger tubes (ECT, IRIS, videoscope)",
+   "url": "https://ims.evidentscientific.com/en/insights/a-faster-way-to-inspect-heat-exchanger-tubes"
+  },
+  {
+   "title": "Intertek — Flow accelerated corrosion in nuclear power plants (April 2020)",
+   "url": "https://intertek.com/blog/2020/04-28-fac"
+  },
+  {
+   "title": "API RP 571 — Damage Mechanisms Affecting Fixed Equipment in the Refining Industry (March 2020), GlobalSpec record",
+   "url": "https://standards.globalspec.com/std/14212974/api-rp-571"
+  },
+  {
+   "title": "OSHA — Process Safety Management, 29 CFR 1910.119",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  }
+ ],
+ "nearby": [],
+ "related": [
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Digital twin reporting in Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  },
+  {
+   "label": "Digital twin reporting in Lake Charles",
+   "href": "/digital-twin-reporting/lake-charles-la"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

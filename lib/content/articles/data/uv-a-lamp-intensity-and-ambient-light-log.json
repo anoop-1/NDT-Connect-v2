@@ -1,0 +1,373 @@
+{
+ "slug": "uv-a-lamp-intensity-and-ambient-light-log",
+ "title": "UV-A Lamp Intensity and Ambient Light Log for Fluorescent PT and MT: Values, Meters and Records",
+ "metaTitle": "UV-A Intensity and Ambient Light Log for PT and MT",
+ "description": "UV-A intensity, ambient visible light and white light checks for fluorescent penetrant and magnetic particle work, meter control and a daily log layout.",
+ "published": "2026-12-20",
+ "updated": "2026-12-20",
+ "category": "Equipment & reporting",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Fluorescent penetrant and magnetic particle indications are only as visible as the lighting. The widely cited minimum is **1,000 µW/cm² of UV-A** at the examination surface [4][5], often verified at 15 in (38 cm) from the lamp [6][8], with ambient visible light kept low, commonly **2 fc** in US practice [5] or **under 20 lx** under ISO 3059 [8]. Visible-method work needs white light, for example at least **100 fc** under ASME Section V Article 7 [4]. Log lamp, meter, distance, readings, time and technician for every check.",
+ "keyTakeaways": [
+  "UV-A of at least 1,000 µW/cm² at the surface is the common baseline; your procedure and code govern [4][5].",
+  "Ambient visible light must be kept low for fluorescent work: often 2 fc in US practice, under 20 lx in ISO 3059 [5][8].",
+  "Visible-method MT under ASME V Article 7 needs at least 100 fc of white light [4].",
+  "Meters must suit the UV-A band and be calibrated on a schedule; ISO 3059 says at least every 12 months [6][8].",
+  "LED lamps behave differently: very high output, possible UV fade and pulsed output that some radiometers misread [3]."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why light checks decide whether fluorescent NDT works",
+   "paragraphs": [
+    "Fluorescent dyes absorb UV-A and re-emit visible light, which is what makes an indication visible to the eye [2]. Two lighting conditions control that contrast: enough UV-A reaching the part, and little enough visible light around it to let the glow stand out. Light sources and meters exist precisely so the specified levels can be verified rather than assumed [2].",
+    "The lighting can also work against you. UV-A sources may emit visible light above 400 nm, which reduces the visibility of fluorescent indications, and very high UV-A intensity can cause UV fade, making indications disappear [2]. A logged check is the only evidence that the conditions on the day were inside the procedure limits.",
+    "ASTM E1417, the main practice for liquid penetrant testing in aerospace and similar sectors, changed the term \"blacklight\" to UV-A to match ASTM terminology and notes that fluorescent penetrant examination uses only the UV-A range [1]. E1417 sets basic process control parameters and must be supplemented by a detailed procedure [1]; the light checks below are the kind of detail that procedure has to carry."
+   ]
+  },
+  {
+   "id": "values",
+   "h2": "The numbers: UV-A, ambient visible light and white light",
+   "paragraphs": [
+    "Different documents express the requirements in different units, which is a common source of confusion on mixed US and international jobs. The table collects the values from the sources used in this article; always take the governing figure from the code, specification and edition named in your contract."
+   ],
+   "table": {
+    "caption": "Commonly cited lighting values for fluorescent and visible PT and MT",
+    "head": [
+     "Condition",
+     "Value",
+     "Context",
+     "Source"
+    ],
+    "rows": [
+     [
+      "UV-A at examination surface",
+      "At least 1,000 µW/cm²",
+      "ASME V Article 7 summary",
+      "[4]"
+     ],
+     [
+      "UV-A at 15 in from filter",
+      "At least 1,000 µW/cm²",
+      "USAF T.O. 33B-1-1, darkened booth",
+      "[6]"
+     ],
+     [
+      "Ambient visible light, fluorescent",
+      "Often 2 fc maximum",
+      "Commonly cited US practice",
+      "[5]"
+     ],
+     [
+      "UV-A for evaluation",
+      "Over 1,000 µW/cm² with under 20 lx",
+      "ISO 3059",
+      "[8]"
+     ],
+     [
+      "UV-A during excess removal",
+      "Over 100 µW/cm² with under 100 lx",
+      "ISO 3059",
+      "[8]"
+     ],
+     [
+      "Maximum UV-A",
+      "Under 5,000 µW/cm²",
+      "ISO 3059",
+      "[8]"
+     ],
+     [
+      "White light, visible methods",
+      "At least 100 fc",
+      "ASME V Article 7 summary",
+      "[4]"
+     ],
+     [
+      "White light, evaluation",
+      "Over 500 lx",
+      "ISO 3059",
+      "[8]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "distance",
+   "h2": "Distance, booths and the inverse-square trap",
+   "paragraphs": [
+    "A UV-A reading means nothing without the distance at which it was taken. The US Air Force technical order on NDI requires at least 1,000 µW/cm² measured 15 in from the source filter and says lamps below that are not to be used [6]. A meter maker's guide gives the ASTM E2297 measuring distance as 38.1 cm (15 in) between the source front and the sensor [8]. Intensity falls roughly with the square of distance [5], so a lamp that passes at 15 in may be well short at 24 in, and a hand lamp held at 6 in may be above the maximum some specifications set.",
+    "Ambient light changes the UV-A you need. The same technical order tabulates minimum black light intensity against ambient light, with 1,000 µW/cm² sufficient only in a darkened booth of roughly 0.01 to 2 fc, and much more needed in brighter interiors; in direct sunlight the required intensity is more than any lamp can supply [6]. In practice this means a booth or hood. The NRC's MT training manual describes a hood and curtains drawn to exclude white light when fluorescent particles are used [10]. Field crews working outdoors need a dark tent or night work, and the log should record which."
+   ]
+  },
+  {
+   "id": "meters",
+   "h2": "Radiometers and light meters: the instruments behind the readings",
+   "paragraphs": [
+    "The meter is the reference, so its own control matters as much as the lamp's. A UV-A meter must be designed for the UV-A band around 365 nm, filtered to respond there [6]. ASTM E2297 is the guide for UV-A and visible light sources and meters used in penetrant and magnetic particle testing, supporting selection of light levels and meters and the writing of internal documentation [2]. Under ISO 3059 the meters are calibrated at least once every 12 months, traceable to national, European or international standards [8].",
+    "LED lamps add a complication. ASTM E3022 covers performance testing of UV-A LED lamps for fluorescent PT and MT, notes that some high-intensity lamps exceed 10,000 µW/cm² at 15 in, prohibits pulse width modulation and pulse firing of LED circuits, and warns that existing radiometers may not measure pulsed LED output accurately [3]. E3022 is aimed at manufacturers certifying lamp models and running acceptance tests [3], so ask your supplier for the E3022 documentation and keep it with the lamp record.",
+    "Spectro-UV's guidance is to log readings alongside each inspection shift and to recalibrate or replace radiometers on a documented schedule [5]. ISO 9001 states the general requirement: measuring equipment calibrated or verified at specified intervals or before use, with its status identified [11]."
+   ]
+  },
+  {
+   "id": "when",
+   "h2": "When to check: a practical daily routine",
+   "paragraphs": [
+    "Codes and specifications differ on exactly when lights must be checked, so the frequency belongs in your written procedure. The US Air Force technical order requires new bulbs to be tested for output before use [7], and API's MPI audit guidance checks that UV intensity meets the procedure minimum at the specified distance and that visible light is below the procedure maximum for fluorescent work and above the minimum for non-fluorescent work [9]. A routine that satisfies those expectations is shown below."
+   ],
+   "table": {
+    "caption": "Example lighting check routine (set the actual frequency in your procedure)",
+    "head": [
+     "When",
+     "Check",
+     "Record"
+    ],
+    "rows": [
+     [
+      "Start of shift, after lamp warm-up",
+      "UV-A at the stated distance; ambient light in booth",
+      "Readings, distance, meter IDs"
+     ],
+     [
+      "New lamp, bulb or LED head",
+      "Output test before use",
+      "Lamp ID, reading, pass/fail [7]"
+     ],
+     [
+      "Booth or location change",
+      "Repeat ambient and UV-A readings",
+      "New location and readings"
+     ],
+     [
+      "Visible-method work",
+      "White light at the surface",
+      "Reading in fc or lx"
+     ],
+     [
+      "End of shift or long sessions",
+      "Repeat UV-A reading",
+      "Reading; review if failed"
+     ],
+     [
+      "Failed reading",
+      "Stop; replace or repair lamp",
+      "Parts examined since last pass"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "mixed",
+   "h2": "Mixed-standard jobs: choosing the governing figure",
+   "paragraphs": [
+    "International projects often bring two lighting regimes onto one site: a US code such as ASME Section V for the pressure parts, and ISO 3059 or a client specification for structural or supplied items. The values overlap but are not identical. The UV-A minimum is the same 1,000 µW/cm² in both the Article 7 summary and ISO 3059 [4][8], but ambient light is expressed as a foot-candle figure in US practice [5] and as a lux limit in ISO 3059 [8], and ISO 3059 also sets a UV-A maximum and a separate, lower requirement during excess penetrant removal [8].",
+    "The clean way to handle this is to name, in the job-specific procedure or inspection plan, which document governs each item, and to set the log columns to that document's units. Where one booth serves both regimes, apply the stricter value for each condition and record that you did so. Never leave the technician to work out on the day whether a reading in lux satisfies a limit written in foot-candles; that is how a passing booth gets logged as failing, or the reverse.",
+    "Aerospace work adds another layer. E1417 lets the engineering organisation and supplier agree on areas of the practice [1], and prime contractor specifications frequently add their own lighting clauses. Copy the governing clause reference into the log header for each contract."
+   ]
+  },
+  {
+   "id": "log",
+   "h2": "The lighting log: fields that hold up in an audit",
+   "paragraphs": [
+    "One log can cover UV-A, ambient visible light and white light for a booth or a field crew. Keep units consistent with the governing document; if your procedure is in foot-candles and your meter reads lux, record both or state the conversion used."
+   ],
+   "table": {
+    "caption": "Suggested fields for a UV-A and visible light log",
+    "head": [
+     "Field",
+     "Why it is needed"
+    ],
+    "rows": [
+     [
+      "Lamp make, model, serial; mercury or LED",
+      "LED lamps have their own test standard [3]"
+     ],
+     [
+      "UV-A meter and visible light meter IDs, calibration due dates",
+      "The meters are the reference [8]"
+     ],
+     [
+      "Measuring distance",
+      "Readings are distance-dependent [5][6]"
+     ],
+     [
+      "UV-A reading at surface or stated distance",
+      "Compare with procedure minimum [9]"
+     ],
+     [
+      "Ambient visible light in booth or tent",
+      "Compare with procedure maximum [9]"
+     ],
+     [
+      "White light reading (visible methods)",
+      "Compare with minimum, e.g. 100 fc [4]"
+     ],
+     [
+      "Code, edition and procedure number",
+      "Shows which limits applied"
+     ],
+     [
+      "Date, time, technician, pass/fail, action",
+      "Evidence and review trail [11]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "safety",
+   "h2": "Operator exposure and comfort",
+   "paragraphs": [
+    "High-intensity UV-A is not only a contrast problem. E2297 notes that high-intensity UV-A can cause dye fade [2], and E3022 adds that high-intensity lamps can expose inspectors to harmful radiation and that unfiltered lamps can emit unwanted visible light and UV-B and UV-C [3]. Keep filters intact and replace damaged lamps rather than running them unfiltered. Inspectors entering a darkened booth also need time for their eyes to adapt before evaluating indications; build that pause into the procedure and do not record evaluation readings taken straight after stepping out of daylight."
+   ]
+  },
+  {
+   "id": "findings",
+   "h2": "Audit findings on lighting records",
+   "paragraphs": [
+    "The lighting log is usually the first record an auditor asks for in a fluorescent PT or MT shop, because the failure modes are well known."
+   ],
+   "bullets": [
+    "UV-A readings recorded with no distance, so they cannot be compared with any requirement [5][6].",
+    "Radiometer past its calibration due date, or no record of it at all [8].",
+    "LED lamp in use with no supplier documentation and a radiometer that may misread pulsed output [3].",
+    "Ambient light never measured in the booth or field tent [9].",
+    "White light for visible-method MT taken from memory of the room lighting rather than a meter [4].",
+    "New bulb or lamp put into service without an output test [7].",
+    "Units mixed between foot-candles and lux with no stated conversion."
+   ]
+  },
+  {
+   "id": "procedure",
+   "h2": "Getting the procedure right first",
+   "paragraphs": [
+    "Most lighting findings trace back to procedures that say \"adequate lighting\" instead of numbers, distances and frequencies. E1417 itself expects a detailed procedure that conforms to it [1]. A Level III-reviewed procedure states the code and edition, the UV-A minimum and any maximum, the ambient limit, the white light minimum, the measuring distance, the meter requirements and the frequency. If yours does not, [procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development) is the place to start, and inspectors moving into fluorescent work can build the theory through [NDT training courses](https://atlantisndt.com/training)."
+   ]
+  },
+  {
+   "id": "tools",
+   "h2": "Keeping lamp and meter records with free tools",
+   "paragraphs": [
+    "Lamps, radiometers and light meters each carry their own serial, calibration date and due date, and a booth may have several of each. NDT-Connect's free [Equipment Tracker](/free-tools/equipment-tracker) holds that register with issuance and calibration dates, and [Calibration Reminders](/free-tools/calibration-reminder) emails you before a meter falls out of calibration, which is the single most common lighting finding.",
+    "When the examination is reported, [Digital NDT Reporting](/free-tools/digital-ndt-reporting) produces PT and MT reports on your letterhead with Word and PDF export, so the lamp, meter and light readings can be stated on every report rather than living only in a booth logbook."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the minimum UV-A intensity for fluorescent PT and MT?",
+   "a": "The commonly cited minimum is 1,000 µW/cm² at the examination surface [4][5]. Your code, edition and procedure govern."
+  },
+  {
+   "q": "At what distance is UV-A measured?",
+   "a": "Often 15 in (38 cm) from the lamp: the USAF technical order measures at 15 in from the filter [6], and ASTM E2297 is cited with a 38.1 cm distance [8]."
+  },
+  {
+   "q": "How dark must the booth be?",
+   "a": "A 2 fc maximum is commonly cited in US practice [5]; ISO 3059 calls for under 20 lx during evaluation [8]."
+  },
+  {
+   "q": "How much white light is needed for visible MT?",
+   "a": "At least 100 fc on the part surface is cited for ASME Section V Article 7 [4]; ISO 3059 calls for over 500 lx for evaluation [8]."
+  },
+  {
+   "q": "How often should a UV radiometer be calibrated?",
+   "a": "ISO 3059 says at least every 12 months with traceability [8]; follow your procedure if stricter."
+  },
+  {
+   "q": "Can I use any radiometer on an LED UV-A lamp?",
+   "a": "Be careful. ASTM E3022 warns existing radiometers may not measure pulsed LED output accurately [3]."
+  },
+  {
+   "q": "Is there a maximum UV-A intensity?",
+   "a": "ISO 3059 gives a maximum under 5,000 µW/cm² [8], and very high intensity can cause UV fade of indications [2]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ASTM International — E1417/E1417M-21 Standard Practice for Liquid Penetrant Testing",
+   "url": "https://store.astm.org/e1417_e1417m-21.html"
+  },
+  {
+   "title": "ASTM International — E2297 Standard Guide for Use of UV-A and Visible Light Sources and Meters used in the Liquid Penetrant and Magnetic Particle Methods",
+   "url": "https://store.astm.org/e2297-15.html"
+  },
+  {
+   "title": "ASTM International — E3022 Standard Practice for Measurement of Emission Characteristics and Requirements for LED UV-A Lamps",
+   "url": "https://store.astm.org/e3022-26a.html"
+  },
+  {
+   "title": "Spectro-UV — Magnetic particle examination requirements (ASME Section V, Article 7)",
+   "url": "https://www.spectro-uv.com/pages/magnetic-particle-examination"
+  },
+  {
+   "title": "Spectro-UV — Intensity requirements: understanding µW/cm² for different UV tests",
+   "url": "https://www.spectro-uv.com/id/blogs/all/intensity-requirements-understanding-%c2%b5w-cm-for-different-uv-tests"
+  },
+  {
+   "title": "US Air Force T.O. 33B-1-1 (via TM 1-1500-335-23) — Black light intensity measurement",
+   "url": "https://chemical-biological.tpub.com/TM-1-1500-335-23/css/TM-1-1500-335-23_182.htm"
+  },
+  {
+   "title": "US Air Force T.O. 33B-1-1 (via TM 1-1500-335-23) — Testing new black light bulbs",
+   "url": "https://chemical-biological.tpub.com/TM-1-1500-335-23/css/TM-1-1500-335-23_184.htm"
+  },
+  {
+   "title": "Gossen Metrawatt — MAVOLUX 5032 B UV measuring guide (ISO 3059 and ASTM E2297 values)",
+   "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Gossen-Metrawatt_MAVOLUX_5032_B_-_Kit_-_UV_Measuring_Guide.pdf"
+  },
+  {
+   "title": "API Monogram/APIQR — Guidance on Auditing Magnetic Particle Inspection (WI-2022)",
+   "url": "https://www.api.org:443/-/media/Files/Certification/Monogram-APIQR/0_API-Monogram-APIQR/Resources/WI-2022_Guidance_on_Auditing_Magnetic_Particle_Inspection_20231222.pdf"
+  },
+  {
+   "title": "US NRC Technical Training Center — NDE Technology and Codes Student Manual, Chapter 7: Magnetic particle examination (ML12146A182)",
+   "url": "https://www.nrc.gov/docs/ml1214/ml12146a182.pdf"
+  },
+  {
+   "title": "Auditor Training Online — ISO 9001 clause 7.1.5.2 measurement traceability",
+   "url": "https://blog.auditortrainingonline.com/blog/iso-9001-7-1-5-2-measurement-traceability"
+  }
+ ],
+ "related": [
+  {
+   "label": "Equipment Tracker (free)",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Calibration Reminders (free)",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Digital NDT Reporting (free)",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "MT yoke lift test log",
+   "href": "/blog/mt-yoke-lift-test-log"
+  },
+  {
+   "label": "NDT report templates by method",
+   "href": "/blog/ndt-report-templates-by-method"
+  },
+  {
+   "label": "Request an NDT service",
+   "href": "/request-service"
+  }
+ ]
+}

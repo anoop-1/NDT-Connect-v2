@@ -1,0 +1,277 @@
+{
+ "slug": "calgary-ab",
+ "kind": "city",
+ "city": "Calgary",
+ "region": "Alberta",
+ "country": "Canada",
+ "countrySlug": "canada",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Pipeline and Pressure Equipment Reporting in Calgary, Alberta",
+ "metaTitle": "Digital Twin NDT Reporting in Calgary, AB (Pipelines)",
+ "description": "Free digital twin reporting for Calgary-based pipeline, plant and pressure equipment integrity teams. Upload UT thickness CSVs and see wall loss on a 3D model.",
+ "quickAnswer": "Calgary is where much of Canada's pipeline integrity work is managed: the Canada Energy Regulator's head office is there by law [5], and the Alberta Energy Regulator oversees 450,750 km of provincial pipelines [1]. Pipelines follow CSA Z662 [2][3] and pressure equipment falls under ABSA [6]. Digital Twin Reporting by Atlantis NDT lets integrity teams load UT thickness readings from pipelines, exchangers, tanks and boilers onto a 3D model, colour-coded by wall loss, and keep each survey for comparison. It is free to try.",
+ "keyFacts": [
+  {
+   "label": "Federal regulator",
+   "value": "Canada Energy Regulator head office in Calgary [5]; about 73,000 km of CER-regulated pipelines [2]"
+  },
+  {
+   "label": "Alberta pipelines",
+   "value": "450,750 km regulated by the AER; 955 operating companies in 2025 [1]"
+  },
+  {
+   "label": "Pipeline standard",
+   "value": "CSA Z662 sets minimum requirements under Alberta's Pipeline Rules [3]"
+  },
+  {
+   "label": "Pressure equipment",
+   "value": "ABSA administers Alberta's pressure equipment safety programs [6]"
+  },
+  {
+   "label": "Local power plant",
+   "value": "Shepard Energy Centre, 881 MW, two gas turbines and one steam turbine [8]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Pipelines",
+  "Gas processing",
+  "Pressure vessels",
+  "Heat exchangers",
+  "Power generation",
+  "Storage tanks"
+ ],
+ "sections": [
+  {
+   "id": "region",
+   "h2": "Why Calgary matters for integrity data",
+   "paragraphs": [
+    "Calgary is not a refinery town, but it is where a large share of Canada's oil and gas integrity programs are run. The Canadian Energy Regulator Act states that the regulator's head office is to be in Calgary [5]. Natural Resources Canada puts federally regulated pipelines at roughly 73,000 km, operated by about 98 companies, and counts some 825,000 km of transmission, gathering and distribution pipelines across the country [2].",
+    "Provincial pipelines are an even bigger inventory. The Alberta Energy Regulator reports 450,750 km of AER-regulated pipelines, growing about 2% a year over the past five years, run by 955 companies in 2025 [1]. About 85% are steel, most are NPS 6 or smaller, and natural gas lines make up 56% of the total, followed by oil-well effluent at 16% [1]. Many of the engineers, planners and NDT companies who look after those lines work from Calgary offices and yards.",
+    "Calgary also has its own large plant. The Shepard Energy Centre in the city is an 881 MW gas-fired facility owned jointly by Capital Power and ENMAX, with ENMAX as operator; it uses two natural gas turbines and one steam turbine, with turbine waste heat used to make the steam [8]. Its cooling towers use reclaimed water from the city's Bonnybrook wastewater treatment plant [8]."
+   ],
+   "table": {
+    "caption": "Pipeline inventory relevant to Calgary-based integrity teams",
+    "head": [
+     "System",
+     "Regulator",
+     "Size"
+    ],
+    "rows": [
+     [
+      "Alberta provincial pipelines",
+      "Alberta Energy Regulator",
+      "450,750 km [1]"
+     ],
+     [
+      "Federally regulated pipelines",
+      "Canada Energy Regulator",
+      "About 73,000 km, about 98 companies [2]"
+     ],
+     [
+      "All Canadian pipelines",
+      "Federal and provincial",
+      "About 825,000 km [2]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rules",
+   "h2": "The Canadian rules behind the surveys",
+   "paragraphs": [
+    "For Alberta pipelines, the Pipeline Rules under the Pipeline Act require licensees to keep manuals that include procedures for operation, corrosion control and integrity management [3]. Unless the Rules say otherwise, the minimum requirements for design, construction, testing, operation and maintenance are those in CSA Z662, and a reference to a CSA standard means its latest published edition [3]. The AER says inactive pipelines are now part of licensees' integrity management programs and that its inspections focus more on them [1].",
+    "Federally regulated lines follow the Canadian Energy Regulator Onshore Pipeline Regulations. Section 4 requires pipelines carrying liquid or gaseous hydrocarbons to be designed, constructed, operated or abandoned under CSA Z662, and section 40 requires each company to develop, implement and maintain an integrity management program [4].",
+    "Pressure equipment in Alberta is handled by ABSA, the province's pressure equipment safety authority, which administers its programs under the Safety Codes Act, issues certificate of inspection permits and makes sure in-service equipment is inspected [6]. Owner-users can run their own pressure equipment integrity management systems under ABSA's AB-512 requirements, with ABSA auditing and monitoring them [7]. In 2013 there were about 110,000 pressure vessels in service in Alberta and around 20,000 in-service inspections a year [7]."
+   ]
+  },
+  {
+   "id": "inactive",
+   "h2": "Inactive and discontinued lines",
+   "paragraphs": [
+    "About 42% of Alberta's pipelines were discontinued or abandoned as of 2025, a share that has grown over five years [1]. With inactive pipelines now inside integrity management programs and receiving more AER inspection attention [1], operators need a clear record of the condition of lines that may sit idle for years before they are reactivated or properly abandoned.",
+    "A pipeline twin is a practical way to keep that record readable. Thickness readings taken at excavations or above-ground sections can be loaded at each monitoring location and saved. If the line is later considered for reactivation, a new survey can be loaded onto the same model and compared. The twin does not decide whether the line is fit for service; that is an engineering assessment under CSA Z662 and the operator's program."
+   ]
+  },
+  {
+   "id": "assets",
+   "h2": "Assets that fit the twin",
+   "paragraphs": [
+    "The tool has built-in models for a pipeline, a heat exchanger, a storage tank, a boiler and a condenser, and accepts a custom GLB model for anything else. For Calgary-based teams that covers pipeline segments and station piping, gas plant exchangers, field and terminal tanks, and power plant boilers and condensers. Pressure vessels, separators and headers can be added as GLB models."
+   ],
+   "bullets": [
+    "**Pipeline segments:** readings at each monitoring location or dig site, on the pipeline model.",
+    "**Station and plant piping:** compressor and meter station runs with the owner's location numbers.",
+    "**Gas plant exchangers:** tube ID, axial position, clock position, nominal and measured thickness.",
+    "**Steam generation:** heat recovery boilers and condensers, such as those at combined-cycle plants [8].",
+    "**Tanks:** shell grids by course for produced water, condensate and product storage."
+   ]
+  },
+  {
+   "id": "power",
+   "h2": "Combined-cycle power plant equipment",
+   "paragraphs": [
+    "The Shepard Energy Centre shows how a city power plant fits the same approach. Waste heat from its two gas turbines is captured to make steam for a third turbine [8]. The equipment that does that, the heat recovery boilers, and the condensing equipment downstream of the steam turbine, are thickness-monitored like any other pressure equipment. In Alberta, boilers and pressure vessels sit within ABSA's programs, which include certificate of inspection permits before equipment enters service and regular inspection afterwards [6].",
+    "Boiler tube and header readings can be loaded on the built-in boiler model, and condenser readings on the condenser model. Shepard's cooling towers use reclaimed water from the Bonnybrook wastewater treatment plant [8]; cooling water quality is one of the things a plant's own engineers weigh when they decide where on the cooling circuit to take readings. The twin keeps those readings on a model, saved to the account, so the plant can compare one outage with the next."
+   ]
+  },
+  {
+   "id": "sour",
+   "h2": "Sour gas, effluent and water lines",
+   "paragraphs": [
+    "Alberta's pipeline mix is not just sales gas. The AER's 2025 breakdown shows oil-well effluent at 16% of pipeline length, produced water at 5%, sour natural gas at 5%, fuel gas at 5% and crude oil at 5% [1]. Effluent and produced water lines carry water, solids and sometimes acid gases, which is why corrosion control sits next to integrity management in the Pipeline Rules' list of required manual procedures [3].",
+    "For thickness data, the practical point is that these lines are usually small. Most AER-regulated lines are NPS 6 or smaller, and only 7% are 12 inches or larger [1]. Small-bore lines are measured at fewer points around the circumference, so the grid has to be explicit about clock positions. Loading each survey onto a pipeline twin with the same location names and clock references makes it obvious when a later survey has drifted to different positions.",
+    "Gas plants around the province, many of them run from Calgary offices, add exchangers, vessels and tanks to the same programs. Exchanger tube data goes onto the exchanger model with tube ID, axial position and clock position on every row."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From the field to the twin",
+   "paragraphs": [
+    "Most Alberta crews already log readings in spreadsheets. Save the sheet as a CSV file before upload; the tool accepts CSV and not .xlsx. For a tank shell, use a Location column with h1, h2, h3 for the elevations and reading columns S1, S2, S3 around the circumference. For an exchanger, give each row a tube ID, axial position, clock position, nominal and measured thickness.",
+    "Open the right model, enter the nominal thickness, upload the CSV and check placement. The model shows wall loss against nominal in minor, moderate, severe and critical bands, which the user can adjust. Save the twin to the account and export a PDF report, CSV or JSON data, and the 3D model as a GLB file.",
+    "Use metric or imperial consistently. Older Alberta lines are often described in NPS sizes and inches, while newer data may be in millimetres; a nominal entered in the wrong unit will colour the whole model wrongly."
+   ]
+  },
+  {
+   "id": "grids",
+   "h2": "Naming locations so the next survey matches",
+   "paragraphs": [
+    "Pipelines in Alberta are surveyed by many contractors over their life, often after changes of licensee. Use the licensee's own location identifiers in the CSV, not a contractor's job numbering. On tanks, fix where S1 sits and which way the numbers run. On exchangers, use the bundle drawing's tube numbering and a fixed clock reference.",
+    "Write those rules into the inspection procedure. Atlantis NDT offers [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development); any qualified Level III can do the same. Without a fixed grid, two surveys of the same line can look different simply because they were taken in different places."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "Boundaries of the tool",
+   "paragraphs": [
+    "Digital Twin Reporting does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Under CSA Z662 and the operator's integrity program, those are engineering calculations. For pressure equipment, they sit inside the owner's inspection program and ABSA's requirements [6][7]. The twin presents the readings and the wall loss bands; the qualified inspector or engineer makes the call.",
+    "Bands are a display setting. Match them to the owner's trigger levels for monitoring, assessment and repair, and keep them the same across the system so that colours mean the same thing on every asset."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For NDT companies in Calgary",
+   "paragraphs": [
+    "Calgary NDT companies often report to integrity engineers who manage thousands of kilometres of line from a desk. A 3D model with the readings behind it is a fast way to show what a dig or a station survey found, and the CSV export drops straight into the client's own system. Keep technician certificates and instrument calibrations organized; NDT-Connect's free [certificate manager](/free-tools/certificate-manager), [calibration reminder](/free-tools/calibration-reminder) and [free NDT ERP](/free-erp) help, and companies can [list themselves free](/claim).",
+    "Firms setting up or refreshing their certification scheme can use [written practice development](https://atlantisndt.com/ndt-written-practice-development) to ASNT SNT-TC-1A, where their clients accept that scheme."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For licensees and owner-users",
+   "paragraphs": [
+    "Ask contractors for the raw CSV and the twin exports with every report, and keep one twin per segment, station or vessel. That builds a visual history alongside the formal integrity records the AER, the CER and ABSA expect operators to keep [1][4][7]. Owners who want independent review of NDT procedures or personnel qualification can bring in an [outsourced ASNT NDT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii).",
+    "Start small. Pick one pipeline segment with a recent dig, one station exchanger and one tank, agree the grid with the contractor, and build twins from those surveys. Once the format works and the integrity engineers find the models useful, extend it to the rest of the system as each asset comes due. A twin that is built at every survey quickly becomes the easiest way to answer the question regulators and managers ask most: what did this asset look like last time?"
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the digital twin tool free for Calgary companies?",
+   "a": "Yes. Digital Twin Reporting by Atlantis NDT is free to try for NDT providers and oil and gas asset owners with a free Atlantis account."
+  },
+  {
+   "q": "Which standard governs Alberta pipelines?",
+   "a": "Alberta's Pipeline Rules set CSA Z662 as the minimum requirement for design, construction, testing, operation and maintenance unless the Rules say otherwise [3]."
+  },
+  {
+   "q": "Who regulates pressure equipment in Alberta?",
+   "a": "ABSA, the pressure equipment safety authority, under the Safety Codes Act [6]. Owner-users can run integrity management systems under ABSA's AB-512 requirements [7]."
+  },
+  {
+   "q": "Can the twin hold data for inactive pipelines?",
+   "a": "Yes. Readings at each location can be saved on a pipeline twin and compared with later surveys. Whether the line can return to service is an engineering decision under CSA Z662."
+  },
+  {
+   "q": "Does it calculate remaining life?",
+   "a": "No. It shows wall loss against the nominal you enter. Remaining life, corrosion rate, minimum thickness and intervals are calculated by the qualified inspector or engineer."
+  },
+  {
+   "q": "What file format is needed?",
+   "a": "CSV. Save the Excel sheet as CSV; direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Which models are built in?",
+   "a": "Storage tank, heat exchanger, pipeline, boiler and condenser, plus custom GLB upload."
+  },
+  {
+   "q": "Where is the Canada Energy Regulator based?",
+   "a": "Calgary. The Canadian Energy Regulator Act says its head office is to be in Calgary, Alberta [5]."
+  }
+ ],
+ "references": [
+  {
+   "title": "Alberta Energy Regulator — About pipelines (pipeline performance)",
+   "url": "https://www.aer.ca/data-and-performance-reports/industry-performance/pipeline-performance/about-pipelines"
+  },
+  {
+   "title": "Natural Resources Canada — Pipeline safety regimes in Canada",
+   "url": "https://natural-resources.canada.ca/energy-sources/fossil-fuels/pipeline-safety-regimes-canada"
+  },
+  {
+   "title": "Pipeline Rules, Alberta Regulation 91/2005 (office consolidation)",
+   "url": "https://faolex.fao.org/docs/pdf/al119611.pdf"
+  },
+  {
+   "title": "Canadian Energy Regulator Onshore Pipeline Regulations (SOR/99-294)",
+   "url": "https://laws.justice.gc.ca/eng/regulations/SOR-99-294/FullText.html"
+  },
+  {
+   "title": "Canadian Energy Regulator Act, section 10 (head office)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/C-15.1/section-10.html"
+  },
+  {
+   "title": "ABSA — About ABSA",
+   "url": "https://www.absa.ca/about-absa/"
+  },
+  {
+   "title": "Inspectioneering Journal — ABSA's unique approach to pressure equipment safety (2014)",
+   "url": "https://inspectioneering.com/journal/2014-08-27/4118/absa-s-unique-approach-to-pres"
+  },
+  {
+   "title": "Capital Power — Shepard Energy Centre",
+   "url": "https://www.capitalpower.com/operations/shepard-energy-centre/"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Edmonton",
+   "href": "/digital-twin-reporting/edmonton-ab"
+  },
+  {
+   "name": "Calgary NDT services",
+   "href": "/ndt-services/calgary-ab"
+  },
+  {
+   "name": "Anchorage",
+   "href": "/digital-twin-reporting/anchorage-ak"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Calgary",
+   "href": "/ndt-services/calgary-ab"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ]
+}

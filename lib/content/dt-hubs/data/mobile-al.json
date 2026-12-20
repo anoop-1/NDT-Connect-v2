@@ -1,0 +1,313 @@
+{
+ "slug": "mobile-al",
+ "kind": "city",
+ "city": "Mobile",
+ "region": "Alabama",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Tank, Refinery and Power Plant Reporting in Mobile, Alabama",
+ "metaTitle": "Digital Twin NDT Reports in Mobile, AL (Tanks & Boilers)",
+ "description": "Free digital twin reporting for Mobile Bay tank terminals, the Saraland refinery and power plant boilers. Upload UT thickness CSVs, see wall loss in 3D.",
+ "quickAnswer": "Mobile's thickness work comes from three places: the Saraland refinery, which EIA lists at 88,000 barrels per calendar day [1]; liquid bulk tank terminals on Blakeley Island and at Chickasaw [3]; and Alabama Power's Plant Barry in Mobile County, where a coal-fired steam unit is being converted to natural gas [5]. Digital Twin Reporting by Atlantis NDT turns each tank, exchanger, pipeline or boiler survey into a colour-coded 3D model saved to your account. It is free to try for Mobile NDT companies and asset owners.",
+ "keyFacts": [
+  {
+   "label": "Refinery",
+   "value": "Vertex Refining Alabama, Saraland, 88,000 b/cd as of January 1, 2026 [1]"
+  },
+  {
+   "label": "Renewable diesel",
+   "value": "Phase 1 hydroprocessing unit producing renewable diesel since 2023 [2]"
+  },
+  {
+   "label": "Tank terminals",
+   "value": "Blakeley Island 1,182,000 bbl and Chickasaw 644,000 bbl (2014 figures) [3]"
+  },
+  {
+   "label": "Power",
+   "value": "Plant Barry Unit 5 coal-to-gas boiler conversion, Mobile County [5]"
+  },
+  {
+   "label": "Key rules",
+   "value": "OSHA PSM [6]; 49 CFR 195.432 and API 653 for breakout tanks [7]; API 570 piping [8]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Tank terminals",
+  "Refinery piping",
+  "Renewable fuels",
+  "Utility boilers",
+  "Pipelines"
+ ],
+ "sections": [
+  {
+   "id": "region",
+   "h2": "Where Mobile’s thickness data comes from",
+   "paragraphs": [
+    "Mobile does not have the dense refining corridor of the Mississippi River, but it has a steady mix of assets that need ultrasonic thickness surveys. EIA's 2026 refinery survey lists Vertex Refining Alabama's refinery at Saraland, just north of the city, at 88,000 barrels per calendar day [1]. The Port of Mobile, run by the Alabama Port Authority, offers bulk terminals for coal, aggregates and liquid bulk [4].",
+    "Liquid bulk storage sits on Blakeley Island and up the river at Chickasaw. When World Point Terminals bought two Mobile terminals in 2014, it gave their storage as 1,182,000 barrels at Blakeley Island for crude oil, distillates and residual fuels, and 644,000 barrels at Chickasaw for asphalt, crude and residual fuels [3]. Ownership and tankage may have changed since; check with the operator before quoting.",
+    "North of the city, Alabama Power's Plant Barry in Mobile County is converting its coal-fired Unit 5 boiler to natural gas [5]. Boilers are one of the twin's built-in asset models."
+   ],
+   "table": {
+    "caption": "Mobile area assets that get thickness surveys",
+    "head": [
+     "Asset",
+     "Location",
+     "Detail",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Refinery (Vertex Refining Alabama)",
+      "Saraland",
+      "88,000 b/cd crude capacity, January 1, 2026",
+      "[1]"
+     ],
+     [
+      "Renewable diesel unit",
+      "Mobile refinery",
+      "Phase 1: 8,000 to 10,000 b/d planned (2023)",
+      "[2]"
+     ],
+     [
+      "Blakeley Island terminal",
+      "Blakeley Island",
+      "1,182,000 bbl crude, distillates, residual fuels (2014)",
+      "[3]"
+     ],
+     [
+      "Chickasaw terminal",
+      "Chickasaw",
+      "644,000 bbl asphalt, crude, residual fuels (2014)",
+      "[3]"
+     ],
+     [
+      "Plant Barry Unit 5",
+      "Mobile County",
+      "Coal-fired steam unit being converted to gas",
+      "[5]"
+     ],
+     [
+      "Port of Mobile bulk terminals",
+      "Mobile",
+      "Coal, aggregates and liquid bulk",
+      "[4]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "refinery",
+   "h2": "The Saraland refinery and its renewable diesel unit",
+   "paragraphs": [
+    "The refinery's piping circuits, vessels and exchangers follow the same pattern as any Gulf Coast refinery: fixed monitoring locations, scheduled thickness readings and turnaround inspections of exchanger bundles. Its recent history adds a twist. Oil & Gas Journal reported in May 2023 that Phase 1 of the renewable diesel project, a hydrocracking unit that previously made olefins for petrochemical feed, was producing renewable diesel, with a planned capacity of 8,000 to 10,000 barrels a day and a Phase 2 design of 14,000 [2].",
+    "A change of feed changes the corrosion picture. Equipment that ran one service for years and then switches to another is exactly where an owner wants a clear before-and-after record. Saving a twin of each circuit from the last surveys on the old service gives that baseline; readings on the new service load onto the same model at the same points."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Terminal tanks on Blakeley Island and at Chickasaw",
+   "paragraphs": [
+    "Crude, residual fuel and asphalt tanks bring their own inspection concerns: heated product, water settling in the bottom, and sludge. Shell thickness surveys suit the built-in tank model directly. The CSV has a Location column for each course (h1, h2 ...) and a reading column for each position around the shell (S1, S2 ...).",
+    "Where a tank is a breakout tank on a PHMSA-regulated hazardous liquid pipeline, 49 CFR 195.432 requires in-service atmospheric steel breakout tanks to be inspected to API Std 653 and excludes API 653's alternative risk-based internal interval [7]. The twin shows the shell picture from each inspection. The API 653 inspector still evaluates the tank and sets the next inspection.",
+    "Heated asphalt and residual tanks need care with temperature. ASTM E797 contact thickness measurement applies to material not above 93 °C (200 °F) [9], so readings on hot shells need a procedure written for that temperature and should say so on the report.",
+    "Floating roof tanks in light product service and fixed roof tanks in heavy service show different patterns, so it pays to keep one twin per tank rather than one per tank farm. The comparison that matters most is a tank against its own history."
+   ]
+  },
+  {
+   "id": "boilers",
+   "h2": "Plant Barry and other boilers",
+   "paragraphs": [
+    "Alabama Power's Unit 5 conversion replaces the coal burners at six elevations with 40 gas burners at five elevations, fed from the existing 20-inch Unit 5 gas header stub, and adds ignitor water wall panels [5]. Projects like this open the boiler for inspection and create a natural point to record a waterwall and tube baseline.",
+    "The boiler model suits tube wall readings organised by wall, elevation and tube number. Load the pre-conversion survey as one twin and the first post-conversion survey as another with the same labels, and the comparison sits on the same model. Condensers have their own model too, so a power plant contractor can keep the steam cycle together in one account.",
+    "Fuel switching is also a good moment to agree tube numbering with the plant. If the waterwall panels added for the new ignitors change the layout [5], record the new numbering once and use it on every later survey, or the twins will not line up."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Setting up piping and exchanger reading points",
+   "paragraphs": [
+    "Tanks have an obvious grid. Piping and exchangers need more thought, because the twin can only compare two surveys when the readings come from the same places. Refineries already define condition monitoring locations on their isometrics; carry those names into the Location column and put the readings around each location (for example the four or eight clock positions) in the S columns.",
+    "A long straight line or a transfer pipeline between the terminals and the docks fits the built-in pipeline model. A crowded circuit full of elbows, tees and reducers is clearer on a GLB model of the isometric, so the colours land on the fittings where the readings were taken.",
+    "For exchanger bundles taken out at a turnaround, keep the tube numbering of the tubesheet map and record the axial position from a fixed end. When the same bundle comes out again, the new readings line up with the old ones row for row.",
+    "Where a scope asks for area coverage, such as at injection points or under pipe supports, an encoded scan gives far more data than spot readings. Summarise it to the grid the twin reads and note on the report that mapping was used; the NDT-Connect [corrosion mapping guide](/blog/corrosion-mapping-guide) explains the options."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Rules that apply in Mobile",
+   "paragraphs": [
+    "Refineries and chemical plants that hold highly hazardous chemicals above threshold quantities follow OSHA's process safety management standard, which requires inspection and testing of process equipment and a record of each inspection with the date, inspector, equipment identifier, description and results [6]. Twin exports attached to the report help readers find the results; they are not the record.",
+    "In-service piping is normally inspected to API 570, whose inspector body of knowledge includes corrosion rate and remaining life calculations [8]. Breakout tanks follow 49 CFR 195.432 and API 653 [7]. A power plant boiler sits outside PSM and follows the owner's programme and its insurer's inspection requirements."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "What the twin does not calculate",
+   "paragraphs": [
+    "The twin shows wall loss against the nominal thickness you enter, in minor, moderate, severe and critical bands you can adjust. It does not calculate corrosion rate, remaining life, minimum required thickness or the next inspection date. Under API 570 and API 653 those are the qualified inspector's work [8][7].",
+    "Keep the bands the same from one survey to the next and write them on the PDF export. Then a change of colour on the model means a change in the steel, not a change in settings."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A Mobile job from gauge to saved twin",
+   "paragraphs": [
+    "Most Mobile contractors already record readings in Excel. The twin reads CSV, so save the sheet as CSV before upload; direct .xlsx upload is not supported. Exchanger tube data needs one row per reading with tube ID, axial position, clock position, nominal and measured wall."
+   ],
+   "bullets": [
+    "Use the owner's equipment tag as the twin name.",
+    "Keep Location and S labels identical between surveys.",
+    "Take nominal thickness from the tank, line or boiler data sheet.",
+    "Check the colour map for keying errors before leaving site.",
+    "Export the PDF report, CSV or JSON data and the GLB model.",
+    "Hand the files to the client with the inspection report.",
+    "Note the gauge, probe, calibration block and couplant on the report so the next crew can repeat the setup."
+   ]
+  },
+  {
+   "id": "storms",
+   "h2": "Gulf weather and a saved baseline",
+   "paragraphs": [
+    "Mobile Bay tank farms and port facilities are exposed to Gulf storms and humid, salty air. External corrosion under insulation and at tank bottoms and lower shell courses is a familiar finding in coastal plants. A twin holding the last routine survey gives the owner a ready baseline when a storm or a leak raises questions, and post-event readings taken at the same points load onto the same model for a direct comparison."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Mobile NDT companies",
+   "paragraphs": [
+    "Contractors covering Mobile often split their time between terminals, the refinery, power plants and the port. A free Atlantis account keeps every saved twin in one place, so the crew on the next visit sees the last survey before they start. A colour-coded model in the report pack also makes a small contractor's work easier for a client's integrity engineer to review.",
+    "Clients still ask for qualified people. Companies building their programme can look at [NDT training courses](https://atlantisndt.com/training) for new technicians, [API 653 tank inspector exam preparation](https://atlantisndt.com/api-653-training) for staff moving into tank inspection, and [NDT consulting](https://atlantisndt.com/consulting) for written procedures and audits. NDT-Connect also offers a free certificate manager, calibration reminders and an equipment tracker."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For terminal, refinery and utility owners",
+   "paragraphs": [
+    "Owners can ask contractors to deliver the CSV and GLB with each report or load the data themselves. Over several inspections, the saved twins build a visual history of each tank, circuit, exchanger and boiler that is quick to check before budgeting repair work. They sit beside the owner's inspection records and leave interval and fitness decisions with the qualified inspector.",
+    "For a terminal changing hands, saved twins are also a simple way to pass condition history to the buyer's inspection team. The CSV and JSON exports carry the readings; the GLB model and PDF carry the picture."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Mobile contractors and owners?",
+   "a": "Yes. It is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I use it on heated asphalt or residual fuel tanks?",
+   "a": "Yes, for showing shell readings. Take the readings with a procedure suited to the shell temperature; ASTM E797 contact measurement covers material up to 93 °C (200 °F) [9]."
+  },
+  {
+   "q": "Does it work for power plant boilers?",
+   "a": "Yes. Boiler and condenser are built-in models. Organise tube readings by wall, elevation and tube number and keep the labels the same between surveys."
+  },
+  {
+   "q": "Does it calculate corrosion rate or remaining life?",
+   "a": "No. It shows wall loss against the nominal thickness you enter. Rates, remaining life and intervals are calculated by the qualified inspector under the code."
+  },
+  {
+   "q": "Can I upload .xlsx files?",
+   "a": "No. Save the sheet as CSV before uploading."
+  },
+  {
+   "q": "Can I compare a tank before and after a change of service?",
+   "a": "Yes. Save a twin of the last survey on the old service, then load readings on the new service at the same locations onto a new twin with the same labels."
+  },
+  {
+   "q": "Do I need special software to open the GLB export?",
+   "a": "GLB is a standard 3D file format. Common 3D viewers open it, so a client can look at the model without an Atlantis account."
+  },
+  {
+   "q": "What can I give the client?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as a GLB file."
+  },
+  {
+   "q": "Is a breakout tank survey in the twin enough for PHMSA?",
+   "a": "No. 49 CFR 195.432 requires the inspection to follow API Std 653 [7]. The twin is a way to present and keep the shell readings."
+  }
+ ],
+ "references": [
+  {
+   "title": "US EIA — Refinery Capacity Report 2026, refinery-level capacity data (as of January 1, 2026)",
+   "url": "https://www.eia.gov/petroleum/refinerycapacity/refcap26.xlsx"
+  },
+  {
+   "title": "Oil & Gas Journal — Vertex Energy’s Mobile refinery begins renewable diesel production (May 2023)",
+   "url": "https://www.ogj.com/refining-processing/refining/operations/article/14293149/vertex-energys-mobile-refinery-begins-renewable-diesel-production"
+  },
+  {
+   "title": "Bulk Transporter — World Point Terminals LP acquires two storage terminals in Mobile, AL (June 2014)",
+   "url": "https://www.bulktransporter.com/transloading/world-point-terminals-lp-acquires-two-storage-terminals-mobile-al"
+  },
+  {
+   "title": "Alabama Port Authority — Port of Mobile capabilities",
+   "url": "https://www.alports.com/capabilities"
+  },
+  {
+   "title": "US DOE — Alabama Power Company Plant Barry Unit 5 coal to natural gas conversion",
+   "url": "https://www.energy.gov/documents/alabama-power-company-plant-barry-unit-5-coal-natural-gas-conversion"
+  },
+  {
+   "title": "OSHA — 29 CFR 1910.119, Process safety management of highly hazardous chemicals",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "API — API 570 Authorized Piping Inspector exam body of knowledge (2023)",
+   "url": "https://www.api.org/-/media/Files/Certification/ICP/ICP-Certification-Programs/570/BOK_Feburary 2023_570_Final.pdf"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Pascagoula",
+   "href": "/digital-twin-reporting/pascagoula-ms"
+  },
+  {
+   "name": "New Orleans",
+   "href": "/digital-twin-reporting/new-orleans-la"
+  },
+  {
+   "name": "Tampa",
+   "href": "/digital-twin-reporting/tampa-fl"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Mobile",
+   "href": "/ndt-services/mobile-al"
+  },
+  {
+   "label": "Digital twin reporting",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Free calibration reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

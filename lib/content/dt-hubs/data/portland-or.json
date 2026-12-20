@@ -1,0 +1,304 @@
+{
+ "slug": "portland-or",
+ "kind": "city",
+ "city": "Portland",
+ "region": "Oregon",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Fuel Terminal and Shipyard Reporting in Portland, Oregon",
+ "metaTitle": "Digital Twin Fuel Terminal Reports in Portland, OR",
+ "description": "Map UT thickness of CEI Hub fuel tanks, Olympic and SFPP pipelines, dock piping and Swan Island drydocks on 3D twins. Free for NDT firms and asset owners.",
+ "quickAnswer": "Portland's CEI Hub, six miles of Willamette riverfront, stores 90% of Oregon's liquid fuel [1] in eight bulk terminals holding 7.4 million barrels [2], fed by the Olympic Pipeline [3]. Vigor's Swan Island yard runs the largest floating drydock in North America [4]. Digital Twin Reporting by Atlantis NDT loads ultrasonic thickness readings from terminal tanks, pipelines, dock piping and drydocks onto 3D models coloured by wall loss, saved to your account and exportable as PDF, CSV, JSON or GLB. It is free to try.",
+ "keyFacts": [
+  {
+   "label": "CEI Hub",
+   "value": "Six miles of NW Portland riverfront; 90% of Oregon's liquid fuel [1]"
+  },
+  {
+   "label": "Terminal storage",
+   "value": "Eight bulk terminals, 7.4 million barrels [2]"
+  },
+  {
+   "label": "Pipelines",
+   "value": "Olympic from Puget Sound; SFPP 115 miles to Eugene; 8.5-mile PDX jet line [2][3]"
+  },
+  {
+   "label": "Shipyard",
+   "value": "Vigor Swan Island: 60 acres; 80,000 LT floating drydock [4]"
+  },
+  {
+   "label": "Tank rule",
+   "value": "API 653; breakout tanks also under 49 CFR 195.432 [6]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Bulk fuel terminals",
+  "Products pipelines",
+  "Ship repair and drydocks",
+  "Plant boilers",
+  "Seismic tank upgrades"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "Oregon's fuel sits on one riverbank",
+   "paragraphs": [
+    "Oregon has no refinery of its own. The state energy department says more than 90% of its transportation fuel comes from Washington refineries by the Olympic Pipeline and by barge, into eight Portland-area bulk terminals with 7.4 million barrels of combined storage [2]. The City of Portland describes the Critical Energy Infrastructure (CEI) Hub, a six-mile stretch of Northwest Portland along the Willamette River, as storing 90% of Oregon's liquid fuel supply [1].",
+    "That concentration makes the condition of a few dozen tanks and the piping around them a matter of statewide supply. It also makes those tanks the centre of thickness work in the city. Each tank and line is gauged on a cycle for its whole life, and the value of each survey depends on whether it can be compared with the last one.",
+    "Digital Twin Reporting by Atlantis NDT is built for that comparison. NDT providers and oil and gas asset owners can try it free. It places ultrasonic thickness readings on a 3D model, colours the wall loss against the nominal, and saves the twin so the next survey can be laid beside it."
+   ]
+  },
+  {
+   "id": "tool",
+   "h2": "What the tool does and does not do",
+   "paragraphs": [
+    "The tool is at dt.atlantisndt.com and needs a free Atlantis account. Built-in models cover a storage tank, heat exchanger, pipeline, boiler and condenser, and users can upload a custom GLB model for anything else, such as a dock, a drydock pontoon or a vessel section.",
+    "Readings go in as CSV; Excel sheets must be saved as CSV because .xlsx files are not accepted. A tank shell file uses a Location column for heights (h1, h2 and so on) and reading columns for points around the shell (S1, S2 and so on). Exchanger tube files list tube ID, axial position, clock position, nominal and measured thickness.",
+    "Wall loss is shown in minor, moderate, severe and critical bands with adjustable limits. Twins are saved to the account and export as a PDF report, CSV or JSON data, or a GLB model. The tool does not calculate corrosion rate, remaining life, minimum required thickness or inspection intervals. The tank or piping inspector does that under API 653, API 570 or the other code that applies."
+   ]
+  },
+  {
+   "id": "cei",
+   "h2": "CEI Hub tanks and the seismic question",
+   "paragraphs": [
+    "Portland's own description of the hub flags earthquake and wildfire risk, warns of severe consequences from a disaster there, and notes that facilities must make improvements to limit earthquake damage [1]. Its policy project will update code for bulk liquid fuel facilities, defined as those storing more than two million gallons of fossil fuels [1].",
+    "Seismic assessment of an old tank starts with real thickness data, because engineers need the actual shell and bottom condition rather than the nominal from a decades-old drawing. A twin per tank gives those engineers a clear picture of where the shell is thinner than built, at which course and orientation, and where floor readings show loss near the chime. The CSV or JSON export hands them the numbers for their own models, and the GLB can be opened in their own software.",
+    "Tanks are inspected under API 653, and API certifies API 653 inspectors for in-service aboveground storage tanks [5]. Where a tank is a breakout tank on a regulated pipeline, 49 CFR 195.432 requires inspection under API Std 653 and excludes the standard's risk-based interval option [6]. The twin is a record for those inspectors and engineers; it makes no fitness or seismic judgement itself."
+   ]
+  },
+  {
+   "id": "tankdata",
+   "h2": "Loading Portland tank surveys",
+   "paragraphs": [
+    "Shell readings go straight into the built-in storage tank model. Use the terminal's tank numbers as twin names, start the S1 column at a fixed compass point and write that convention on every PDF. Floor prove-up readings after an MFL scan can be uploaded to the same tank record, so the shell and floor results from one outage stay together.",
+    "Many Portland tanks are old and sit on river sediments, so soil-side floor corrosion and chime loss are common concerns. Repeating readings at the same floor and shell points outage after outage turns a set of separate reports into a history the inspector can trend. If a later survey adds points, note that on the report so new colours are not mistaken for new loss.",
+    "Terminals in the hub often change contractors. When they do, the handover package should include the latest twin's CSV and PDF, the location naming convention and the band limits. The new contractor can then build its first survey on the old grid instead of starting again, which is what keeps a corrosion history continuous across contracts."
+   ]
+  },
+  {
+   "id": "pipelines",
+   "h2": "Pipelines into and out of the terminals",
+   "paragraphs": [
+    "EIA describes the Olympic Pipeline as a 400-mile system from the Ferndale and Anacortes refinery cluster to Portland, and the Kinder Morgan SFPP Oregon line as connecting the eight bulk terminals and carrying product south to Eugene, with a spur to Portland International Airport [3]. The state energy department puts the Eugene line at 115 miles and lists a separate 8.5-mile jet fuel line to PDX [2].",
+    "Federal rules for these liquid lines sit in 49 CFR Part 195, which sets integrity management duties for high consequence areas and rules on in-line inspection [7]. Field readings from integrity digs, station piping and river-crossing approaches can be loaded to the built-in pipeline model, with one row per location and one column per clock position. Name each location by the operator's stationing or dig number so the twin ties back to pipeline records.",
+    "Terminal piping, manifolds and dock lines fit the same model. API certifies API 570 piping inspectors for in-service metallic piping on a three-year term [12], and those inspectors make the fitness calls."
+   ]
+  },
+  {
+   "id": "shipyard",
+   "h2": "Swan Island ship repair",
+   "paragraphs": [
+    "Vigor's Portland yard on Swan Island covers 60 acres, and its Vigorous Drydock, 951 by 186 feet with 80,000 long tons of capacity, is described by Vigor as the largest floating drydock in North America [4]. Two smaller docks complete the set: Drydock #3 (631 by 114 feet, 27,000 long tons) and Drydock #5 (329 by 140 feet, 10,000 long tons). Work covers maintenance and modernisation for government, Navy and commercial owners [4].",
+    "Two kinds of thickness data come from a yard like this. Vessels on the dock are gauged to decide steel renewal, and those readings can be shown on a custom GLB of the hull or tank group. The drydocks themselves, with pontoon and wing wall steel in the river year round, are gauged on their own cycle. A GLB per dock with compartments named by the dockmaster lets each survey land on the same shape. Class rules or government specifications decide the extent of gauging on vessels; the twin only presents the results.",
+    "Ship repair runs to tight dock schedules, so readings are most useful when they are loaded the same shift. A provider that prepares the CSV template with frame and tank names before the vessel arrives can fill in measured values on board, upload them, and show the yard and the owner the colour-coded picture while the steel list is still being agreed."
+   ]
+  },
+  {
+   "id": "models",
+   "h2": "Which model for which Portland asset",
+   "paragraphs": [
+    "Built-in models suit cylindrical equipment; docks and hulls need a GLB."
+   ],
+   "table": {
+    "caption": "Portland asset groups and suggested twin models",
+    "head": [
+     "Asset group",
+     "Local context (cited)",
+     "Model"
+    ],
+    "rows": [
+     [
+      "Bulk terminal tanks",
+      "Eight terminals, 7.4 million barrels [2]",
+      "Built-in storage tank"
+     ],
+     [
+      "Products pipelines",
+      "Olympic, SFPP to Eugene, PDX jet fuel line [2][3]",
+      "Built-in pipeline"
+     ],
+     [
+      "Terminal and dock piping",
+      "CEI Hub along the Willamette [1]",
+      "Built-in pipeline"
+     ],
+     [
+      "Floating drydocks",
+      "Vigorous Drydock, 80,000 long tons [4]",
+      "Custom GLB per dock"
+     ],
+     [
+      "Vessels in repair",
+      "Government, Navy and commercial work [4]",
+      "Custom GLB per hull"
+     ],
+     [
+      "Plant boilers and vessels",
+      "Oregon Building Codes Division [8]",
+      "Built-in boiler or custom GLB"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "boilers",
+   "h2": "Boilers and pressure vessels",
+   "paragraphs": [
+    "Boilers and pressure vessels in Oregon come under the Building Codes Division. Installation, alteration and repair of nonexempt units need permits, units need an operating permit before entering service, and inspections can be made by state inspectors or by inspectors employed by the insurer covering the vessel [8]. Boiler tube readings fit the built-in boiler model; heat exchangers and condensers at plants fit their built-in models with tube-by-tube files. Twins give the inspector a clear record, and repair decisions remain theirs.",
+    "Insurer inspectors and state inspectors may change from one cycle to the next. A saved twin with the readings, nominal values and band limits printed on the PDF lets the next inspector see the previous condition in seconds, without having to reconstruct it from a stack of handwritten sheets. For owners with several boilers or vessels on one site, giving each unit its own twin under its state or insurer number keeps the records easy to find."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Radiography and measurement practice",
+   "paragraphs": [
+    "Thickness gauging is ultrasonic and avoids radiation permits, which helps in an urban terminal cluster where exclusion zones are hard to set. Oregon is an NRC Agreement State [9]. OAR 333-105-0530 requires certified radiographers to log on-the-job training of 320 hours or more with radioactive material, 160 hours or more with radiation machines, or 480 hours where both are used [10].",
+    "Readings for a twin should follow a written procedure based on a recognised practice such as ASTM E797, which covers manual contact pulse-echo thickness measurement at temperatures up to 93 °C (200 °F) [11]."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A routine for comparable surveys",
+   "paragraphs": [
+    "Consistency is what makes a second survey worth more than the first. Small changes in start point, naming or nominal make colours shift for reasons unrelated to the steel, so the same checklist should be used on every job."
+   ],
+   "bullets": [
+    "Fix the grid, start point and location names for each tank, line and dock, and keep them.",
+    "Record each nominal and where it came from: data sheet, drawing or construction records.",
+    "Note the gauge, calibration block, procedure and technician on each survey.",
+    "Save the sheet as CSV and upload it under the asset tag or tank number.",
+    "Keep one set of band limits per asset class and print them on the PDF.",
+    "Hand the owner the PDF, the CSV or JSON, and the GLB if engineers want it."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Portland NDT companies and owners",
+   "paragraphs": [
+    "Small Portland inspection firms can give terminal and yard clients a clearer thickness deliverable at no cost. Technicians building hours can look at [NDT training courses](https://atlantisndt.com/training), inspectors preparing for tank work can see [API 653 exam preparation](https://atlantisndt.com/api-653-training), and companies without an in-house Level III can use [NDT consulting](https://atlantisndt.com/consulting) for written practices and procedures. Portland providers can list their company free on NDT-Connect, and owners can request a gauging crew through the site."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Portland terminals and NDT firms?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can it support a seismic assessment of a CEI Hub tank?",
+   "a": "It can supply the measured thickness picture and the raw readings as CSV or JSON for engineers. It does not perform any seismic or fitness-for-service calculation."
+  },
+  {
+   "q": "Does it calculate API 653 inspection intervals?",
+   "a": "No. It does not calculate intervals, corrosion rate, remaining life or minimum thickness. The tank inspector does that under API 653."
+  },
+  {
+   "q": "Can I model a floating drydock?",
+   "a": "Yes, by uploading a custom GLB model of the dock and loading readings by compartment."
+  },
+  {
+   "q": "What file format do readings need?",
+   "a": "CSV. Save Excel sheets as CSV first; .xlsx upload is not supported."
+  },
+  {
+   "q": "What does the export include?",
+   "a": "A PDF report with the colour-coded model, the readings as CSV or JSON, and the 3D model as GLB."
+  },
+  {
+   "q": "Can I adjust the colour bands?",
+   "a": "Yes. The minor, moderate, severe and critical limits can be adjusted. Keep them the same from survey to survey so colours stay comparable."
+  }
+ ],
+ "references": [
+  {
+   "title": "City of Portland — About the Critical Energy Infrastructure (CEI) Hub Policy Project",
+   "url": "https://www.portland.gov/so/node/52227"
+  },
+  {
+   "title": "Oregon Department of Energy — Fuel supply and distribution overview",
+   "url": "https://energyinfo.oregon.gov/overview"
+  },
+  {
+   "title": "US EIA — Pacific Northwest refineries supply transportation fuel across the West Coast",
+   "url": "https://eia.gov/todayinenergy/detail.php?id=68584"
+  },
+  {
+   "title": "Vigor Marine Group — Portland, Oregon facility",
+   "url": "https://www.vigormarine.com/facilities/portland"
+  },
+  {
+   "title": "API — API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432 Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "eCFR — 49 CFR Part 195, Transportation of Hazardous Liquids by Pipeline",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195"
+  },
+  {
+   "title": "Oregon Building Codes Division — Boiler and pressure vessel services",
+   "url": "https://www.oregon.gov/bcd/permit-services/pages/boiler-pv-services.aspx"
+  },
+  {
+   "title": "US NRC — Agreement States",
+   "url": "https://www.nrc.gov/agreement-states"
+  },
+  {
+   "title": "Oregon Administrative Rules — OAR 333-105-0530, Training (industrial radiography)",
+   "url": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-333-105-0530"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "API — API 570 Piping Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api570"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Everett",
+   "href": "/digital-twin-reporting/everett-wa"
+  },
+  {
+   "name": "Anacortes",
+   "href": "/digital-twin-reporting/anacortes-wa"
+  },
+  {
+   "name": "Los Angeles",
+   "href": "/digital-twin-reporting/los-angeles-ca"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Portland",
+   "href": "/ndt-services/portland-or"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Request an NDT service",
+   "href": "/request-service"
+  }
+ ]
+}

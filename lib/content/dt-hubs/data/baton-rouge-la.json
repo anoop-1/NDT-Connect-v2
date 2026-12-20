@@ -1,0 +1,307 @@
+{
+ "slug": "baton-rouge-la",
+ "kind": "city",
+ "city": "Baton Rouge",
+ "region": "Louisiana",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery and Chemical Plant Reporting in Baton Rouge, Louisiana",
+ "metaTitle": "Digital Twin NDT Reports in Baton Rouge, LA (Refining)",
+ "description": "Free digital twin reporting for Baton Rouge refinery, chemical plant and river terminal thickness surveys. Load UT data as CSV and see wall loss in 3D.",
+ "quickAnswer": "Baton Rouge sits on one of the largest refining and chemical corridors in the country. EIA lists ExxonMobil's Baton Rouge refinery at 523,500 barrels per calendar day, with Placid's Port Allen refinery across the river [1], and Dow runs 15 production units at Plaquemine [4]. Those plants carry thousands of piping circuits, exchangers, vessels and tanks that get ultrasonic thickness surveys. Digital Twin Reporting by Atlantis NDT loads each survey as a CSV, colours wall loss on a 3D model and saves it for the next turnaround. It is free to try.",
+ "keyFacts": [
+  {
+   "label": "Largest local refinery",
+   "value": "ExxonMobil Baton Rouge, 523,500 b/cd as of January 1, 2026 [1]"
+  },
+  {
+   "label": "Across the river",
+   "value": "Placid Refining, Port Allen, 75,000 b/cd [1]"
+  },
+  {
+   "label": "Chemicals",
+   "value": "Dow Louisiana Operations: 15 production units, over 200 products [4]"
+  },
+  {
+   "label": "Port",
+   "value": "Port of Greater Baton Rouge, 8th in the nation by annual tonnage [3]"
+  },
+  {
+   "label": "Key rules",
+   "value": "OSHA PSM inspection records [6]; API 570 for in-service piping [8]; Louisiana boiler law [5]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery piping",
+  "Chemical plant exchangers",
+  "Polymer plants",
+  "River terminals",
+  "Utility boilers"
+ ],
+ "sections": [
+  {
+   "id": "region",
+   "h2": "Why Baton Rouge generates so much thickness data",
+   "paragraphs": [
+    "Baton Rouge is not a single-plant town. ExxonMobil describes its Baton Rouge site as five facilities: a refinery making about 300 products and grades, a chemical plant, a plastics plant and a polyolefins plant that together form Baton Rouge Polymers North, and an aviation and lubricants plant that is the sole maker of the Mobil Jet line [2]. EIA's 2026 refinery survey lists the refinery at 523,500 barrels per calendar day, the largest crude capacity in the Baton Rouge area [1].",
+    "Across the Mississippi, Placid Refining's Port Allen refinery is listed at 75,000 barrels per calendar day [1]. Downriver at Plaquemine, Dow's Louisiana Operations runs 15 production units that make over 200 products, and Dow says its Louisiana sites employ more than 4,000 Dow and contract staff [4]. The Port of Greater Baton Rouge, 230 miles from the Gulf at the junction with the Gulf Intracoastal Waterway, ranks 8th in the nation for annual tonnage and lists liquid bulk terminals among its facilities [3].",
+    "Every one of those sites keeps an inventory of piping circuits, pressure vessels, exchangers and tanks with fixed thickness monitoring points. That is a lot of readings to compare from one survey to the next, and most of them still live in spreadsheets."
+   ],
+   "table": {
+    "caption": "Major plants and terminals around Baton Rouge",
+    "head": [
+     "Site",
+     "Operator",
+     "What it runs",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Baton Rouge refinery",
+      "ExxonMobil",
+      "523,500 b/cd crude capacity",
+      "[1]"
+     ],
+     [
+      "Baton Rouge chemical, plastics and polyolefins plants",
+      "ExxonMobil",
+      "Chemicals, LDPE, HDPE and polypropylene",
+      "[2]"
+     ],
+     [
+      "Aviation and lubricants plant",
+      "ExxonMobil",
+      "Blended lubricants, sole maker of Mobil Jet",
+      "[2]"
+     ],
+     [
+      "Port Allen refinery",
+      "Placid Refining",
+      "75,000 b/cd crude capacity",
+      "[1]"
+     ],
+     [
+      "Louisiana Operations, Plaquemine",
+      "Dow",
+      "15 production units, over 200 products",
+      "[4]"
+     ],
+     [
+      "Port of Greater Baton Rouge",
+      "Port authority",
+      "Deepwater docks and liquid bulk terminals",
+      "[3]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "assets",
+   "h2": "Which Baton Rouge assets suit a thickness twin",
+   "paragraphs": [
+    "The twin has five built-in asset models: storage tank, heat exchanger, pipeline, boiler and condenser. Anything else can be loaded as a custom GLB model. In a refinery and chemical complex that covers most of what gets routine ultrasonic thickness work.",
+    "Process piping is the biggest volume. A crude unit, a hydrotreater or a polymer plant has hundreds of circuits, each with condition monitoring locations read on a fixed schedule. Shell-and-tube exchangers come next: tube bundles are inspected at turnarounds and tube wall data has a natural layout by tube number, axial position and clock position. Product and intermediate tanks in the tank farms and at river terminals have shell courses that suit the tank grid. Utility boilers that raise plant steam fit the boiler model."
+   ],
+   "bullets": [
+    "**Process piping circuits:** readings at each monitoring location, loaded against the pipeline model or a GLB of the circuit isometric.",
+    "**Exchanger bundles:** tube ID, axial position, clock position, nominal and measured wall per row.",
+    "**Tank farms and river terminals:** shell readings by course (h1, h2 ...) and position (S1, S2 ...).",
+    "**Steam boilers and condensers:** tube and shell readings on their own models.",
+    "**Vessels and columns:** a GLB model of the vessel with readings mapped to nozzle and shell locations."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "What the rules ask Baton Rouge plants to keep",
+   "paragraphs": [
+    "Refineries and chemical plants that hold highly hazardous chemicals above threshold quantities fall under OSHA's process safety management standard. It requires inspection and testing of process equipment to recognized and generally accepted good engineering practice, at frequencies consistent with manufacturers' recommendations and operating experience, and a record of each inspection showing the date, the inspector's name, the equipment identifier, a description of the work and the results [6].",
+    "For in-service piping the common practice is API 570, which covers inspection, repair, alteration and rerating of in-service piping systems. API's body of knowledge for the API 570 inspector exam lists corrosion rate and remaining life calculations among the skills the certified inspector must apply [8]. Pipelines and breakout tanks at terminals regulated by PHMSA follow 49 CFR Part 195, which requires in-service atmospheric steel breakout tanks to be inspected to API Std 653 [7].",
+    "Boilers have their own state route. Louisiana's boiler law lets the fire marshal license inspectors who hold a National Board inservice commission and work for an authorized inspection agency, requires inspections to follow the National Board Inspection Code and applicable ASME codes, and asks for each report within 15 calendar days [5]."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "What the twin does and does not do",
+   "paragraphs": [
+    "The twin shows wall loss against the nominal thickness you enter, in minor, moderate, severe and critical bands you can adjust. It does not calculate corrosion rates, remaining life, minimum required thickness or the next inspection date. Under API 570 and API 653 those are decisions for the qualified inspector working to the code and the owner's procedures [8][7].",
+    "In practice the inspector takes the exported CSV and the previous survey's figures into the plant's calculation tool, works out the rate at each monitoring location, and uses the twin's colour map to explain the result to operations. A severe band on a crude overhead line is easier to argue for in a scope meeting when the model shows exactly which elbow it sits on.",
+    "That split matters in a PSM plant. The twin is a way to see and keep the data. The inspection record, the engineering judgement and the interval stay in the owner's mechanical integrity programme [6]."
+   ]
+  },
+  {
+   "id": "csv",
+   "h2": "Getting Baton Rouge survey data into the twin",
+   "paragraphs": [
+    "Most contractors on the river already record thickness readings in Excel. The twin reads CSV, so the sheet is saved as CSV before upload; direct .xlsx upload is not supported. For a tank shell, the first column is Location (h1, h2 and so on for each course) and the next columns are reading positions (S1, S2 ...). For an exchanger, each row carries the tube ID, axial position, clock position, nominal and measured thickness.",
+    "Readings themselves are taken to the client's procedure. ASTM E797 sets out manual contact pulse-echo thickness measurement from one side of the part and applies to material not above 93 °C (200 °F) [9]. Hot lines on a running unit need a high-temperature procedure and couplant, and the procedure should say so on the report."
+   ],
+   "bullets": [
+    "Keep one sheet per asset, named with the plant's equipment tag.",
+    "Use the same Location and S labels survey after survey so the twins line up.",
+    "Enter nominal thickness from the line list or data sheet, not from the first reading.",
+    "Check the colour map on site for keying errors before demobilising.",
+    "Export the PDF, CSV and GLB and attach them to the inspection report."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Fixed points on refinery and polymer plant piping",
+   "paragraphs": [
+    "The twin can only compare two surveys if the readings come from the same places. Baton Rouge plants already define condition monitoring locations on their isometrics, so the job is to carry those names into the CSV. A circuit with twelve monitoring locations becomes twelve Location rows; the reading positions around each location become the S columns.",
+    "For complex circuits, upload a GLB model of the isometric rather than forcing the readings onto a straight pipeline. The colours then sit where the inspector actually took them, which is what a unit engineer wants to see before a turnaround scope meeting.",
+    "Where a scope calls for area coverage instead of spot readings, for example at injection points or under pipe supports, an encoded scan gives far more data. Summarise it to the grid the twin reads and state on the report that mapping was used."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank farms on the river",
+   "paragraphs": [
+    "The liquid bulk terminals listed by the Port of Greater Baton Rouge and the tank farms inside the refinery fence hold crude, intermediates, products and chemicals [3]. Shell thickness surveys suit the tank model directly: courses up the side, positions around it. Where a tank is a PHMSA-regulated breakout tank, the inspection itself follows API Std 653 under 49 CFR 195.432, and the regulation does not allow API 653's risk-based alternative internal interval to set the inspection date [7].",
+    "Saving the twin under the tank number means the next out-of-service inspection starts with the last shell map on screen. That is useful in a tank farm where several tanks share a service and a quick comparison shows which one is losing wall fastest.",
+    "Chemical storage needs one extra step. Nominal thickness on lined or coated tanks should be the steel thickness, not the coating build, and the report should state whether readings were taken through the coating. Mixing the two between surveys makes the bands meaningless."
+   ]
+  },
+  {
+   "id": "storms",
+   "h2": "Storm season and a saved baseline",
+   "paragraphs": [
+    "South Louisiana plants plan around hurricanes. When Hurricane Ida came ashore near Port Fourchon as a Category 4 storm on August 29, 2021, at least nine refineries shut down or cut production and Gulf Coast refinery inputs fell by 1.6 million barrels per day in a week [10].",
+    "After a storm, an owner wants to know quickly whether exposed piping, insulation-covered lines or tank shells have changed. A twin holding the last pre-storm survey gives a baseline on the same model. Post-storm readings at the same points can be loaded alongside it, and the comparison stays on file for the insurer and the regulator."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Baton Rouge NDT companies",
+   "paragraphs": [
+    "Contractors working the river corridor deliver hundreds of thickness reports a year. A colour-coded 3D model in the report pack helps a plant inspector find the problem locations quickly and shows that the readings were organised properly. The tool is free to try with a free Atlantis account, and the twins stay in your account for the next visit.",
+    "Good reports still depend on qualified people and written procedures. Companies building their programme can look at [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online) for technicians, [API 570 inspector exam preparation](https://atlantisndt.com/api-570-training) for staff moving into piping inspection, and [written practice development](https://atlantisndt.com/ndt-written-practice-development) for the certification programme behind the work. NDT-Connect also offers a free certificate manager, calibration reminders and an equipment tracker."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For plant owners and integrity teams",
+   "paragraphs": [
+    "Owners can use the twin without changing their inspection data management system. Ask contractors to deliver the CSV and GLB with each report, or load the data yourself. Over a few turnarounds, the saved twins build a visual history of each circuit, exchanger and tank that is quick to review before planning meetings.",
+    "Remember what it is not. The twin does not set intervals, calculate remaining life or replace the inspection records that PSM requires [6]. It makes those records easier to read."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Baton Rouge contractors and plants?",
+   "a": "Yes. It is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I upload an Excel file directly?",
+   "a": "No. Save the sheet as CSV first. Direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Does the twin calculate corrosion rate or remaining life for API 570 piping?",
+   "a": "No. It shows wall loss against the nominal thickness you enter. Corrosion rate, remaining life and inspection intervals are calculated by the qualified inspector under the code [8]."
+  },
+  {
+   "q": "Which asset models are built in?",
+   "a": "Storage tank, heat exchanger, pipeline, boiler and condenser. Any other equipment, such as a column or a piping isometric, can be uploaded as a GLB model."
+  },
+  {
+   "q": "Can I use it for breakout tanks at a river terminal?",
+   "a": "Yes, for showing shell readings. The inspection itself must still follow API Std 653 as 49 CFR 195.432 requires [7]."
+  },
+  {
+   "q": "How should I lay out exchanger tube data?",
+   "a": "One row per reading with tube ID, axial position, clock position, nominal thickness and measured thickness."
+  },
+  {
+   "q": "What can I export?",
+   "a": "A PDF report, the data as CSV or JSON, and the 3D model as a GLB file."
+  }
+ ],
+ "references": [
+  {
+   "title": "US EIA — Refinery Capacity Report 2026, refinery-level capacity data (as of January 1, 2026)",
+   "url": "https://www.eia.gov/petroleum/refinerycapacity/refcap26.xlsx"
+  },
+  {
+   "title": "ExxonMobil — Baton Rouge operations: our facilities",
+   "url": "https://corporate.exxonmobil.com/locations/united-states/baton-rouge-operations/our-facilities"
+  },
+  {
+   "title": "Port of Greater Baton Rouge — Fast facts and FAQs",
+   "url": "https://portgbr.com/fast-factsfaqs"
+  },
+  {
+   "title": "Dow — Louisiana operations",
+   "url": "https://corporate.dow.com/en-us/locations/louisiana"
+  },
+  {
+   "title": "Louisiana Legislature — R.S. 40:1664.23, boiler inspections",
+   "url": "https://legis.la.gov/legis/Law.aspx?d=1486893"
+  },
+  {
+   "title": "OSHA — 29 CFR 1910.119, Process safety management of highly hazardous chemicals",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "API — API 570 Authorized Piping Inspector exam body of knowledge (2023)",
+   "url": "https://www.api.org/-/media/Files/Certification/ICP/ICP-Certification-Programs/570/BOK_Feburary 2023_570_Final.pdf"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "US EIA — Hurricane Ida disrupted crude oil production and refining activity (September 2021)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=49576"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "New Orleans",
+   "href": "/digital-twin-reporting/new-orleans-la"
+  },
+  {
+   "name": "Lake Charles",
+   "href": "/digital-twin-reporting/lake-charles-la"
+  },
+  {
+   "name": "Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Baton Rouge",
+   "href": "/ndt-services/baton-rouge-la"
+  },
+  {
+   "label": "Digital twin reporting",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

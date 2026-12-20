@@ -1,0 +1,275 @@
+{
+ "slug": "anchorage-ak",
+ "kind": "city",
+ "city": "Anchorage",
+ "region": "Alaska",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Tank and Pipeline Reporting in Anchorage, Alaska: Port, Cook Inlet, Valdez and North Slope",
+ "metaTitle": "Digital Twin NDT Reporting in Anchorage, AK (Tanks & Pipe)",
+ "description": "Free digital twin reporting for Alaska fuel terminals, refinery and pipeline thickness surveys, from Anchorage to Valdez. Upload UT CSVs, see wall loss in 3D.",
+ "quickAnswer": "Anchorage is the logistics base for Alaska's oil and fuel assets. The Port of Alaska holds 3.1 million barrels of liquid fuel storage across three petroleum terminals [4], Marathon's Kenai refinery sits on Cook Inlet [5], and the 800-mile Trans-Alaska Pipeline ends at the Valdez Marine Terminal's 510,000-barrel crude tanks [1][2]. State rules require tanks to be inspected to API 653 [7] and facility piping under an API 570 program [8]. Digital Twin Reporting by Atlantis NDT puts each thickness survey on a 3D model. It is free to try.",
+ "keyFacts": [
+  {
+   "label": "Port of Alaska fuel",
+   "value": "3 petroleum terminals, 3.1 million bbl storage; 2.60 million tons of refined products in 2024 [4]"
+  },
+  {
+   "label": "TAPS",
+   "value": "800 miles, Prudhoe Bay to Valdez; 462,821 b/d in 2025 [1]"
+  },
+  {
+   "label": "Valdez Marine Terminal",
+   "value": "18 crude tanks of 510,000 bbl, 13 in service [2]"
+  },
+  {
+   "label": "Cook Inlet refining",
+   "value": "Marathon Kenai refinery, 68,000 b/cd [5]"
+  },
+  {
+   "label": "State tank rule",
+   "value": "18 AAC 75.065: field-constructed tanks to API 653 or API RP 12R1 [7]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Fuel terminals",
+  "Crude storage tanks",
+  "Facility oil piping",
+  "Refinery equipment",
+  "Crude pipelines",
+  "Boilers and heaters"
+ ],
+ "sections": [
+  {
+   "id": "region",
+   "h2": "Anchorage as the hub for Alaska's oil assets",
+   "paragraphs": [
+    "Most of Alaska's oil infrastructure is far from Anchorage, but a great deal of the inspection work is planned, staffed and reported from it. The city's own port is a fuel hub. The Port of Alaska says it handles half of all inbound fuel and freight for the state, and in 2024 it moved 2.60 million tons of refined petroleum products, plus 1.04 million tons that flowed through port facilities by pipeline [4]. It has three petroleum terminals with fifteen tide-compensating lines, 3.1 million barrels of liquid fuel storage, and pipeline links to Nikiski, Joint Base Elmendorf-Richardson and the Anchorage airport [4].",
+    "Down Cook Inlet, Marathon's Kenai refinery has 68,000 barrels per calendar day of crude capacity and makes distillates, gasoline, heavy fuel oil, asphalt, propane and petrochemicals [5]. The EIA notes that Alaska's transportation fuels come primarily from in-state refineries, with jet fuel demand particularly strong because air travel links remote communities [6].",
+    "Then there is the pipeline. The Trans-Alaska Pipeline System runs 800 miles from Prudhoe Bay to Valdez and started up on June 20, 1977 [1]. It peaked at 2.1 million barrels a day in 1988 and carried 462,821 barrels a day in 2025, with four pump stations now operating [1]. At the southern end, the Valdez Marine Terminal sits on 1,000 acres with 18 crude storage tanks of 510,000 barrels each, 13 of them in service, and two working loading berths [2]."
+   ],
+   "table": {
+    "caption": "Oil and fuel assets planned and supported from Anchorage",
+    "head": [
+     "Asset",
+     "Location",
+     "Key figures"
+    ],
+    "rows": [
+     [
+      "Port of Alaska petroleum terminals",
+      "Anchorage",
+      "3 terminals, 3.1 million bbl storage [4]"
+     ],
+     [
+      "Kenai refinery (Marathon)",
+      "Cook Inlet",
+      "68,000 b/cd [5]"
+     ],
+     [
+      "Trans-Alaska Pipeline System",
+      "Prudhoe Bay to Valdez",
+      "800 miles; 462,821 b/d in 2025 [1]"
+     ],
+     [
+      "Valdez Marine Terminal",
+      "Port Valdez",
+      "18 tanks of 510,000 bbl, 13 in service [2]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rules",
+   "h2": "Alaska's tank and piping rules",
+   "paragraphs": [
+    "Alaska writes tank integrity into its oil pollution rules. Under 18 AAC 75.065, owners and operators of oil terminals, crude oil pipelines and exploration or production facilities must maintain and inspect each field-constructed aboveground oil storage tank consistent with API 653 or API RP 12R1 [7]. The department can shorten intervals for tanks over 30 years old, riveted or bolted tanks, tanks with known structural, corrosion or foundation problems, and after a significant seismic event [7]. Risk-based schedules need an assessment signed by a registered engineer and may not exceed 30 years, and inspection records must be kept for the life of the tank, with routine in-service records kept for five years [7].",
+    "Facility piping has its own section. Under 18 AAC 75.080, piping at oil terminals, crude transmission pipelines and production facilities must be maintained and inspected under a program developed to API 570 or an approved equivalent [8]. Exposed buried segments must be examined for coating damage and corrosion, aboveground piping checked visually at least monthly, and buried metallic piping without cathodic protection surveyed by a corrosion expert at least every three years, never more than 39 months apart [8].",
+    "Where a tank is a breakout tank on a federally regulated hazardous liquid pipeline, 49 CFR 195.432 also applies: inspection at least once each calendar year at intervals not over 15 months, and API Std 653 for steel atmospheric and low-pressure tanks [9]."
+   ]
+  },
+  {
+   "id": "climate",
+   "h2": "Cold, snow and seismic events",
+   "paragraphs": [
+    "Alaska's climate puts loads on tanks that most tank farms never see. In the winter of 2021 to 2022, snow piled on tank roofs at the Valdez Marine Terminal knocked off ten valves in the vapor management system and took at least four tanks out of service, according to the Anchorage Daily News [3]. Snow loads are a roof and fittings problem rather than a shell thinning problem, but they are a reminder that inspection plans in Alaska are often reopened after weather.",
+    "Earthquakes are written into the rules: 18 AAC 75.065 lets the department shorten tank inspection intervals after a significant seismic event [7]. When that happens, the owner needs the previous shell and bottom survey quickly. A survey already saved on a twin can be pulled up, and the post-event readings loaded onto the same model for a direct comparison by the inspector."
+   ]
+  },
+  {
+   "id": "assets",
+   "h2": "Which Alaska assets suit a thickness twin",
+   "paragraphs": [
+    "The tool has built-in models for a storage tank, a heat exchanger, a pipeline, a boiler and a condenser, and takes a custom GLB model for anything else. In Alaska that matches the main thickness-monitored equipment: terminal and refinery tanks, facility oil piping, refinery exchangers, and the boilers and heaters that keep plants and camps running in winter."
+   ],
+   "bullets": [
+    "**Port and refinery fuel tanks:** shell grids by course, loaded on the tank model.",
+    "**Large crude tanks:** shell and annular readings at terminals, with the dense grids that 510,000-barrel tanks need [2].",
+    "**Facility oil piping:** readings at each monitoring location under the owner's API 570 program [8].",
+    "**Refinery exchangers:** tube ID, axial position, clock position, nominal and measured thickness.",
+    "**Boilers and condensers:** heating and steam plant on their own models."
+   ]
+  },
+  {
+   "id": "northslope",
+   "h2": "North Slope and production facilities",
+   "paragraphs": [
+    "Alaska's state tank and piping rules are not limited to terminals. Both 18 AAC 75.065 and 18 AAC 75.080 name exploration and production facilities alongside oil terminals and crude oil pipelines [7][8]. On the North Slope that brings field tanks, facility piping and the equipment around them into the same API 653 and API 570 framework. The EIA notes that two refineries at Prudhoe Bay make diesel for field operations [6], which adds small refinery equipment to the inventory.",
+    "North Slope work comes in short campaigns with crews flown in and out, so the time between surveys of the same item can be long and the people different. A saved twin per tank, line or exchanger keeps the last survey's grid and results in one place. Before a campaign, the planner can open each model, see which positions sat in the severe or critical band last time and make sure the work pack covers them.",
+    "TAPS itself has been running since 1977 and now operates with four pump stations [1]. Station piping and tanks along the line are the kind of fixed equipment a pipeline or tank twin represents well, provided the owner's monitoring locations are named consistently from one survey to the next."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "Loading an Alaska survey",
+   "paragraphs": [
+    "Field crews in Alaska often record readings in conditions where nobody wants to fiddle with software, so keep the field format simple and do the conversion in the office. The spreadsheet is saved as a CSV file before upload; the tool does not take .xlsx directly. Tank shells use a Location column with h1, h2, h3 and so on for each elevation and reading columns S1, S2, S3 around the shell. Exchanger tube files carry tube ID, axial position, clock position, nominal and measured thickness on each row.",
+    "In the tool, pick the model, enter the nominal thickness, upload the CSV and check that readings sit where they were taken. The model colors each position by wall loss against nominal in minor, moderate, severe and critical bands that the user can adjust. Save the twin to the account, then export a PDF report, the data as CSV or JSON, and the 3D model as a GLB file.",
+    "Because Alaska crews often rotate, the saved twin is also a handover document. The next crew can open the model, see the grid and the last results, and measure in the same places."
+   ]
+  },
+  {
+   "id": "grids",
+   "h2": "Grids for very large tanks and long piping runs",
+   "paragraphs": [
+    "A 510,000-barrel crude tank [2] has a lot of shell to cover, and the grid has to be agreed before anyone climbs. Fix the start point for S1, the direction of numbering and the meaning of each h row, and keep the same scheme for every tank at a site. On long piping runs, use the owner's API 570 circuit and monitoring location numbering [8] exactly as written in the inspection plan.",
+    "Write the scheme into the procedure, not into someone's memory. Atlantis NDT offers [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) for this kind of instruction; any qualified Level III can do it. The twin can only compare surveys that were taken on the same grid."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "What the twin does not calculate",
+   "paragraphs": [
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. In Alaska, intervals for tanks follow API 653 and the department's rules, including its power to shorten them [7], and piping follows the owner's API 570 program [8]. Those decisions belong to the qualified inspector and, for risk-based tank schedules, to a registered engineer [7].",
+    "Set the bands to match the owner's own trigger levels and keep them the same across the site. They make the model readable; they do not accept or reject anything. Inspectors working towards the tank certification can look at [API 653 exam preparation](https://atlantisndt.com/api-653-training), and piping inspectors at [API 570 exam preparation](https://atlantisndt.com/api-570-training)."
+   ]
+  },
+  {
+   "id": "records",
+   "h2": "Record keeping for the life of a tank",
+   "paragraphs": [
+    "18 AAC 75.065 asks for tank inspection records to be kept for the service life of the tank [7]. Tanks in Alaska can stay in service for decades, through several owners and many contractors. A saved twin per tank, with each survey added over time and exported as CSV and PDF for the formal file, gives a readable layer on top of those records. It does not replace the inspection report; it makes the report easier to use.",
+    "The same thinking applies to piping. The monthly visual checks and the corrosion surveys in 18 AAC 75.080 [8] produce findings that point to where the thickness readings should be taken next. Putting those readings on a pipeline twin shows the integrity engineer where along the run the losses are grouped."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For NDT companies based in Anchorage",
+   "paragraphs": [
+    "Anchorage contractors often mobilize to remote sites for short windows. Arrive with the grid agreed and the CSV template ready, and leave with a twin the client can open before the crew is home. Keep calibration and certification records ready for client audits; NDT-Connect's free [certificate manager](/free-tools/certificate-manager), [calibration reminder](/free-tools/calibration-reminder) and [equipment tracker](/free-tools/equipment-tracker) cover that, and companies can [list themselves free](/claim) in the directory.",
+    "Owners who want a twin built for an asset with no current contractor can post the job through [request a service](/request-service).",
+    "Technicians stepping up to inspection roles on these sites usually need method certifications first; [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online) cover the theory part, with practical and experience hours still set by the employer's written practice."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Alaska companies?",
+   "a": "Yes. It is free to try for NDT providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Which Alaska rule requires API 653 tank inspection?",
+   "a": "18 AAC 75.065 requires field-constructed aboveground oil tanks at oil terminals, crude pipelines and production facilities to be maintained and inspected consistent with API 653 or API RP 12R1 [7]."
+  },
+  {
+   "q": "Does Alaska require API 570 for facility piping?",
+   "a": "Yes. 18 AAC 75.080 requires facility oil piping to be inspected under a program developed to API 570 or an approved equivalent [8]."
+  },
+  {
+   "q": "Can I upload my readings from Excel?",
+   "a": "Save the sheet as CSV first. The tool reads CSV; direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Does the twin set inspection intervals?",
+   "a": "No. It shows wall loss against the nominal you enter. Intervals, corrosion rate, remaining life and minimum thickness are set or calculated by the qualified inspector under the code and Alaska's rules."
+  },
+  {
+   "q": "Can a twin hold data for a very large crude tank?",
+   "a": "Yes. The tank model uses Location rows (h1, h2 ...) and reading columns (S1, S2 ...), so a large tank simply has more rows and columns in its CSV."
+  },
+  {
+   "q": "What can be exported?",
+   "a": "A PDF report, CSV or JSON data and the 3D model as a GLB file."
+  }
+ ],
+ "references": [
+  {
+   "title": "Alyeska Pipeline Service Company — Trans Alaska Pipeline System (TAPS)",
+   "url": "https://www.alyeska-pipe.com/trans-alaska-pipeline-system-taps/"
+  },
+  {
+   "title": "Alyeska Pipeline Service Company — Valdez Marine Terminal",
+   "url": "https://alyeska-pipe.com/valdez-marine-terminal/"
+  },
+  {
+   "title": "Anchorage Daily News — Snow pileup damages Alaska pipeline company's massive Valdez oil tanks (March 2022)",
+   "url": "https://www.adn.com/alaska-news/2022/03/24/snow-pileup-damages-alaska-pipeline-companys-massive-valdez-oil-tanks/"
+  },
+  {
+   "title": "Port of Alaska — Port fact sheet (April 2025)",
+   "url": "https://www.portofalaska.com/wp-content/uploads/port_fact_sheet_April_2025.pdf"
+  },
+  {
+   "title": "Marathon Petroleum — Kenai Refinery",
+   "url": "https://www.marathonpetroleum.com/Operations/Refining/Kenai-Refinery/"
+  },
+  {
+   "title": "U.S. Energy Information Administration — Today in Energy: Alaska transportation fuels (December 9, 2026)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605"
+  },
+  {
+   "title": "18 AAC 75.065 — Field-constructed aboveground oil storage tank requirements",
+   "url": "https://www.law.cornell.edu/regulations/alaska/18-AAC-75.065"
+  },
+  {
+   "title": "18 AAC 75.080 — Requirements for facility oil piping",
+   "url": "https://www.law.cornell.edu/regulations/alaska/18-AAC-75.080"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Anacortes",
+   "href": "/digital-twin-reporting/anacortes-wa"
+  },
+  {
+   "name": "Seattle",
+   "href": "/ndt-services/seattle-wa"
+  },
+  {
+   "name": "Calgary",
+   "href": "/digital-twin-reporting/calgary-ab"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Anchorage",
+   "href": "/ndt-services/anchorage-ak"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free NDT ERP",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ]
+}

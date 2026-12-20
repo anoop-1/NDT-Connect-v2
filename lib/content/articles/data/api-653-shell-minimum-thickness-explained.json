@@ -1,0 +1,315 @@
+{
+ "slug": "api-653-shell-minimum-thickness-explained",
+ "published": "2026-12-20",
+ "updated": "2026-12-20",
+ "category": "Codes & calculations",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "API 653 Shell Minimum Thickness Explained: t-min, Locally Thinned Areas and a Worked Example",
+ "metaTitle": "API 653 Shell Minimum Thickness (t-min) Explained",
+ "description": "How API 653 sets tank shell minimum thickness: the t-min formula, critical length L, the 60% rule for local thinning, pits, and a worked example.",
+ "quickAnswer": "API 653 checks each shell course against a minimum acceptable thickness, **t-min**. For a whole course the public 2003 copy uses t-min = 2.6(H − 1)DG / SE, and for a locally thinned area t-min = 2.6HDG / SE, never less than 0.1 in [1]. In a corroded area the inspector averages readings over a critical length L = 3.7√(Dt2): the average t1 must meet t-min and the thinnest point t2 must be at least 60% of t-min, both plus the corrosion allowance needed until the next inspection [1]. Check the edition your site works to.",
+ "keyTakeaways": [
+  "Whole-course t-min uses (H − 1); a locally thinned area uses H measured from the bottom of the averaging length [1].",
+  "Average over L = 3.7√(Dt2), capped at 40 in., with at least five equally spaced readings per vertical plane [1].",
+  "Pass both tests: t1 ≥ t-min and t2 ≥ 60% of t-min, each with the corrosion allowance to the next inspection added [1].",
+  "S comes from the material table and course position; E from the original joint efficiency, or 1.0 away from welds [1].",
+  "The same numbers drive the external UT interval: the smaller of RCA/2N or 15 years [1].",
+  "Formulas here are from the public 2003 copy; the current API 653 is the 5th edition of November 2014 [2], so check yours."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why shell minimum thickness matters",
+   "paragraphs": [
+    "Hoop stress in a tank shell is highest in the bottom course, where the liquid head is greatest. When corrosion thins a course, the inspector asks whether there is still enough steel to hold the product at the maximum fill height until the next inspection. API 653 answers it with a minimum acceptable thickness for each course, called t-min [1].",
+    "If the measured shell cannot meet t-min, the standard leaves three choices: repair the corroded area, reduce the allowable liquid level, or retire the tank [1]. The allowable level can be back-calculated from the same formula by solving for H, using the measured thickness minus the corrosion allowance; the original maximum design liquid level is never exceeded [1].",
+    "This article walks through the calculation as written in the public 2003 copy of API 653 (3rd edition, Addendum 1), which is freely available [1]. The current edition is the 5th, released in November 2014 [2]. Clause numbers, tables and some details have moved since 2003, so treat the formulas below as a teaching reference and confirm every value against the edition and addenda your owner-user has adopted."
+   ]
+  },
+  {
+   "id": "formula",
+   "h2": "The t-min formulas and what each term means",
+   "paragraphs": [
+    "API 653 limits the simple shell formulas to tanks of 200 ft diameter or less; larger tanks must use the variable design point method of API 650, with S × E substituted for S [1]. For tanks within the limit, there are two cases [1]:",
+    "**Entire shell course:** t-min = 2.6 (H − 1) D G / (S E), with H measured from the bottom of the course to the maximum liquid level. The note in the standard says this is the normal basis for judging a tank fit for continued service [1].",
+    "**Locally thinned area or other location of interest:** t-min = 2.6 H D G / (S E), with H measured from the lowest point of the averaging length L (or the location of interest) to the maximum liquid level [1].",
+    "In both cases t-min is in inches and shall not be less than 0.1 in. for any course [1]. D and H are in feet and t-min in inches; mixing units is a common spreadsheet error."
+   ],
+   "table": {
+    "caption": "Terms in the API 653 shell t-min formula (public 2003 copy)",
+    "head": [
+     "Symbol",
+     "Meaning",
+     "Where the value comes from"
+    ],
+    "rows": [
+     [
+      "t-min",
+      "Minimum acceptable thickness, in.",
+      "Calculated; never less than 0.1 in. [1]"
+     ],
+     [
+      "D",
+      "Nominal tank diameter, ft",
+      "Tank drawings or nameplate [1]"
+     ],
+     [
+      "H",
+      "Height to maximum liquid level, ft",
+      "Bottom of course (whole course) or bottom of L / point of interest (local) [1]"
+     ],
+     [
+      "G",
+      "Highest specific gravity of the contents",
+      "Product data; the worst case the tank may hold [1]"
+     ],
+     [
+      "S",
+      "Maximum allowable stress, lbf/in.²",
+      "Smaller of 0.80Y or 0.429T for the bottom and second course; smaller of 0.88Y or 0.472T for other courses [1]"
+     ],
+     [
+      "E",
+      "Original joint efficiency",
+      "Joint efficiency table by standard and edition; 1.0 for corroded plate away from welds [1]"
+     ],
+     [
+      "Y, T",
+      "Specified minimum yield and tensile strength",
+      "Material table; if unknown use 30,000 and 55,000 lbf/in.² [1]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "stress",
+   "h2": "Choosing S and E without guessing",
+   "paragraphs": [
+    "The allowable stress S depends on two things: the plate material and which course is being checked. For the bottom and second course the 2003 copy uses the smaller of 0.80Y or 0.429T; for all other courses the smaller of 0.88Y or 0.472T [1]. The standard tabulates the results by material. For example, A283-C and A285-C plate (30,000 lbf/in.² yield, 55,000 tensile) give 23,600 lbf/in.² for the lower two courses and 26,000 for the upper courses, and A516-70 gives 30,000 and 33,000 [1]. Plate of unknown origin is treated as 30,000 yield and 55,000 tensile, which lands on the same 23,600 and 26,000 values [1]. Reconstructed tanks follow different stress rules, so do not use this table for them [1].",
+    "Joint efficiency E reflects how the shell was built. In the 2003 copy, butt-welded tanks built to the API 650 basic standard from the 7th edition (1980) onward take E = 1.00, while older editions, appendix-built tanks and lap-welded tanks take lower values; a tank of unknown construction with butt welds takes 0.70 [1]. There is one useful exception: when evaluating the retirement thickness in corroded plate at least the greater of 1 in. or twice the plate thickness away from welds, E = 1.0 [1].",
+    "Record where each input came from. An auditor reviewing a mechanical integrity file under OSHA PSM is looking for documented inspections with dates, who performed them, the equipment identifier and the results [3]. A t-min with no traceable inputs does not meet that standard of evidence."
+   ]
+  },
+  {
+   "id": "lta",
+   "h2": "Locally thinned areas: critical length L and the 60% rule",
+   "paragraphs": [
+    "Corrosion rarely thins a whole course evenly. For areas of considerable size, API 653 tells the inspector to average the measured thickness over a defined length rather than judge the shell on its single thinnest reading [1]. The procedure in the 2003 copy runs as follows [1]:"
+   ],
+   "bullets": [
+    "Find t2, the least thickness in the corroded area, excluding widely scattered pits.",
+    "Calculate the critical length L = 3.7√(D t2), in inches, but not more than 40 in. L is the vertical length over which hoop stress is assumed to average out around local discontinuities.",
+    "Decide which vertical plane or planes are most affected, and take profile measurements along each plane over length L.",
+    "Find t1, the lowest average thickness over L, using at least five equally spaced measurements.",
+    "Accept the area only if t1 ≥ t-min and t2 ≥ 60% of t-min, after adding to both the corrosion allowance needed until the next inspection."
+   ]
+  },
+  {
+   "id": "pits",
+   "h2": "Pits: when they can be ignored",
+   "paragraphs": [
+    "Pitting does not normally threaten the overall structural integrity of a shell unless it is severe, with pits close together [1]. The 2003 copy allows widely scattered pits to be ignored when both conditions are met: no pit leaves a remaining thickness below half of t-min, exclusive of the corrosion allowance, and the sum of pit dimensions along any vertical line is not more than 2 in. in an 8-in. length [1].",
+    "So the pit survey needs the deepest pit and a map of pit spacing along vertical lines. Depths without positions cannot show the 2-in.-in-8-in. check. Record positions from a fixed datum, such as a weld seam, so the next survey can compare like with like."
+   ]
+  },
+  {
+   "id": "example",
+   "h2": "Worked example: a 120 ft crude tank (invented numbers)",
+   "paragraphs": [
+    "**All numbers in this example are invented for teaching.** They are not from any real tank. Tank: 120 ft diameter, 8 ft courses, maximum liquid level 40 ft above the bottom, highest specific gravity 0.9, A283-C plate, butt-welded to API 650 7th edition, so E = 1.0 and S = 23,600 lbf/in.² for the lower two courses and 26,000 above, per the 2003 table [1].",
+    "**Course 1, whole course:** H = 40 ft. t-min = 2.6 × (40 − 1) × 120 × 0.9 / (23,600 × 1.0) = 10,951 / 23,600 = **0.464 in.**",
+    "**Course 2:** bottom of course 2 is at 8 ft, so H = 32 ft. t-min = 2.6 × 31 × 120 × 0.9 / 23,600 = **0.369 in.**",
+    "**Course 3:** H = 24 ft and the upper-course stress applies. t-min = 2.6 × 23 × 120 × 0.9 / 26,000 = **0.248 in.**",
+    "**A locally thinned area in course 1.** The survey finds t2 = 0.420 in. Critical length L = 3.7 × √(120 × 0.420) = 3.7 × 7.10 = **26.3 in.** (under the 40 in. cap). Five readings along the worst vertical plane over 26.3 in. average t1 = 0.470 in. The bottom of L sits 2 ft above the bottom of the course, so H = 38 ft and the local t-min = 2.6 × 38 × 120 × 0.9 / 23,600 = **0.452 in.**",
+    "**Without corrosion allowance:** t1 = 0.470 ≥ 0.452 and t2 = 0.420 ≥ 0.6 × 0.452 = 0.271. Both pass.",
+    "**With the allowance to the next inspection:** the measured shell corrosion rate at this area is 4 mils per year (0.004 in./yr) and the owner wants five years before the next shell survey, so the allowance is 0.020 in. The t1 test now needs 0.452 + 0.020 = 0.472 in., and 0.470 fails by 0.002 in. The t2 test needs 0.271 + 0.020 = 0.291 in., which still passes. The area is acceptable today but not for a five-year run."
+   ],
+   "table": {
+    "caption": "Example results (invented numbers)",
+    "head": [
+     "Check",
+     "Required",
+     "Measured",
+     "Result"
+    ],
+    "rows": [
+     [
+      "Course 1 whole course",
+      "0.464 in.",
+      "—",
+      "Basis for the course"
+     ],
+     [
+      "Local area, average t1",
+      "0.452 + 0.020 = 0.472 in.",
+      "0.470 in.",
+      "Fails for a 5-year interval"
+     ],
+     [
+      "Local area, thinnest t2",
+      "0.271 + 0.020 = 0.291 in.",
+      "0.420 in.",
+      "Passes"
+     ],
+     [
+      "Critical length L",
+      "≤ 40 in.",
+      "26.3 in.",
+      "Within cap"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "options",
+   "h2": "What the inspector can do when t1 falls short",
+   "paragraphs": [
+    "The example shows how the corrosion allowance turns a pass into a decision. The standard gives the routes: repair the area, reduce the allowable liquid level, or retire the tank [1]. A fourth route is practical rather than written into that clause: shorten the time to the next measurement so the allowance shrinks. With a two-year interval the allowance would be 0.008 in., the requirement 0.460 in., and t1 = 0.470 would pass.",
+    "To find a reduced fill height, use the measured thickness minus the corrosion allowance in the formula and solve for H [1]. For the local area: H = S E (t1 − CA) / (2.6 D G) = 23,600 × 1.0 × 0.450 / (2.6 × 120 × 0.9) = 37.8 ft above the bottom of L, about 0.2 ft lower than the original level at that point. Hydrostatic test height after repairs is a separate calculation in the standard, with its own test stresses, and may come out lower than H [1].",
+    "The t-min check considers liquid load only. Wind buckling, seismic loads and other loads are evaluated to the original standard of construction, with engineering judgement for new conditions [1]. A course that passes t-min can still need an engineer when the tank sits in a wind or seismic zone."
+   ]
+  },
+  {
+   "id": "intervals",
+   "h2": "How t-min feeds the inspection intervals",
+   "paragraphs": [
+    "API 653 links the shell numbers to the inspection schedule through RCA, the difference between the measured shell thickness and the minimum required thickness in mils, and N, the shell corrosion rate in mils per year [1]. In the 2003 copy [1]:"
+   ],
+   "bullets": [
+    "External visual inspection by an authorized inspector: at least every 5 years or RCA/4N years, whichever is less.",
+    "External UT thickness measurement of the shell, when used: at most 5 years if the corrosion rate is not known; the smaller of RCA/2N or 15 years if it is known.",
+    "For the example area, RCA = 470 − 452 = 18 mils and N = 4 mpy, so RCA/2N = 2.25 years for UT and RCA/4N = 1.1 years for the external inspection. A thin margin drives a short interval."
+   ]
+  },
+  {
+   "id": "data",
+   "h2": "Collecting shell data that the calculation can use",
+   "paragraphs": [
+    "The formula is only as good as the readings. A CML usually holds one or more examination points, often a two- to three-inch circle where readings are taken [4]. Mark the vertical planes and the start of each averaging length so the next survey measures the same line, and record the course, plane, height, nominal thickness and instrument serial number. Spot readings alone can miss localized loss, one of the common thickness monitoring pitfalls [5]. Data quality depends on personnel, equipment and procedures [1]; Atlantis NDT supports [procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) for UT thickness work.",
+    "For the regulatory picture, aboveground oil storage containers at SPCC-regulated facilities must be tested or inspected for integrity on a regular schedule using industry standards, with comparison records kept [6]. Breakout tanks under PHMSA pipeline rules must be inspected to API 653, excluding its risk-based internal interval clause [7]. Both point to the same need: a thickness history that can be compared survey to survey."
+   ]
+  },
+  {
+   "id": "twin",
+   "h2": "Visualising shell thickness in Digital Twin Reporting",
+   "paragraphs": [
+    "Once the readings are in a spreadsheet, the free [Digital Twin Reporting](/digital-twin-reporting) tool can show them on a 3D storage tank model. Save the sheet as CSV (direct .xlsx upload is not supported) with a Location column for the heights (h1, h2 ...) and reading columns S1, S2 ... around the shell. Enter the nominal thickness and the twin colour-codes wall loss in minor, moderate, severe and critical bands that you can adjust, so a thin course or a localized patch stands out at a glance. Twins are saved to your account and export as PDF, CSV or JSON, and the 3D model downloads as GLB.",
+    "The tool does **not** calculate t-min, corrosion rate, remaining life or inspection intervals. Those stay with the qualified inspector under the code, as in the example above. For the arithmetic, the [corrosion rate and remaining life calculator](/tools/corrosion-rate-remaining-life) and the other [NDT-Connect calculators](/tools) help check a hand calculation, and [Digital NDT Reporting](/free-tools/digital-ndt-reporting) produces the UT report on your letterhead."
+   ]
+  },
+  {
+   "id": "exam",
+   "h2": "Preparing for the API 653 exam",
+   "paragraphs": [
+    "Shell t-min, the averaging procedure and the interval rules are core material for the API 653 Aboveground Storage Tank Inspector certification, which API runs through its Individual Certification Program [8]. Candidates who want structured practice on these calculations can use [API 653 exam preparation](https://atlantisndt.com/api-653-training) from Atlantis NDT. Owners can post a survey on [request service](/request-service)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is t-min in API 653?",
+   "a": "The minimum acceptable shell thickness for continued service, calculated per course from diameter, liquid height, specific gravity, allowable stress and joint efficiency, and never less than 0.1 in. [1]."
+  },
+  {
+   "q": "Why does the whole-course formula use H − 1?",
+   "a": "The public 2003 copy uses 2.6(H − 1)DG/SE for an entire course and 2.6HDG/SE for a locally thinned area or point of interest, with H defined differently in each case [1]."
+  },
+  {
+   "q": "What is the critical length L?",
+   "a": "L = 3.7√(Dt2) in inches, not more than 40 in., the vertical length over which hoop stress is assumed to average around a local discontinuity [1]."
+  },
+  {
+   "q": "Can pits be ignored in a shell evaluation?",
+   "a": "Widely scattered pits may be ignored if none leaves less than half of t-min (excluding corrosion allowance) and their dimensions along any vertical line total no more than 2 in. in 8 in. [1]."
+  },
+  {
+   "q": "Which E do I use if the original joint efficiency is unknown?",
+   "a": "Use the joint efficiency table; for corroded plate at least the greater of 1 in. or twice the plate thickness from welds, E = 1.0 [1]."
+  },
+  {
+   "q": "Does the formula cover tanks over 200 ft diameter?",
+   "a": "No. Those must use the variable design point method of API 650 with S × E substituted for S [1]."
+  },
+  {
+   "q": "Does Digital Twin Reporting calculate t-min?",
+   "a": "No. It colour-codes wall loss against the nominal thickness you enter. The inspector calculates t-min and intervals under the code."
+  },
+  {
+   "q": "Which API 653 edition is current?",
+   "a": "The 5th edition, released November 2014 [2]. This article quotes the 2003 public copy, so confirm clause numbers and values in your edition."
+  }
+ ],
+ "references": [
+  {
+   "title": "API Std 653, Tank Inspection, Repair, Alteration, and Reconstruction, 3rd ed. Dec 2001, Addendum 1 Sept 2003 (public copy, law.resource.org)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.653.2003.pdf"
+  },
+  {
+   "title": "Inspectioneering — API 653: Tank Inspection, Repair, Alteration, and Reconstruction (topic overview)",
+   "url": "https://inspectioneering.com/tag/api+653"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119, Process safety management (mechanical integrity, paragraph j)",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "Inspectioneering — Condition Monitoring Locations (CMLs)",
+   "url": "https://inspectioneering.com/tag/condition+monitoring+locations"
+  },
+  {
+   "title": "Inspectioneering Journal — Avoiding 5 Common Pitfalls of Pressure Vessel Thickness Monitoring (Gysbers, 2014)",
+   "url": "https://inspectioneering.com/journal/2014-08-27/4121/avoiding-5-common-pitfalls-of-"
+  },
+  {
+   "title": "eCFR — 40 CFR 112.8, SPCC Plan requirements for onshore facilities",
+   "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-D/part-112/subpart-B/section-112.8"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "API — API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  }
+ ],
+ "related": [
+  {
+   "label": "API 653 tank bottom remaining life",
+   "href": "/blog/api-653-tank-bottom-remaining-life"
+  },
+  {
+   "label": "Tank shell settlement (API 653 Annex B)",
+   "href": "/blog/tank-shell-settlement-api-653-annex-b"
+  },
+  {
+   "label": "Corrosion rate & remaining life calculator",
+   "href": "/tools/corrosion-rate-remaining-life"
+  },
+  {
+   "label": "Digital Twin Reporting",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  }
+ ]
+}

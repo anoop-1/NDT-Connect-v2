@@ -1,0 +1,292 @@
+{
+ "slug": "bergen-no",
+ "city": "Bergen",
+ "region": "Vestland",
+ "country": "Norway",
+ "countrySlug": "norway",
+ "title": "Digital Twin Refinery, Gas Plant and Terminal Reporting in Bergen, Norway",
+ "metaTitle": "Digital Twin NDT Reporting in Bergen, Norway",
+ "description": "Show Mongstad tank, Kollsnes gas plant and Sture terminal UT thickness surveys as colour-coded 3D twins. Free to try for Vestland NDT firms and operators.",
+ "quickAnswer": "The plants around Bergen generate a steady flow of thickness data: Mongstad's refinery and 9.5 million barrel crude terminal [1], the Sture cavern terminal [2] and the Kollsnes gas plant [3], all inside Havtil's onshore remit [4]. Digital Twin Reporting by Atlantis NDT takes UT readings as a CSV, places them on built-in tank, pipeline, heat exchanger, boiler or condenser models, and colours wall loss against the nominal you enter. It exports PDF, CSV, JSON and GLB. Remaining life and intervals stay with the operator's qualified inspector.",
+ "keyFacts": [
+  {
+   "label": "Refinery",
+   "value": "Mongstad, about 230,000 b/d, Norway's largest [1]"
+  },
+  {
+   "label": "Crude terminal",
+   "value": "9.5 million bbl in tanks at Mongstad [1]; 6.3 million bbl in rock at Sture [2]"
+  },
+  {
+   "label": "Gas plant",
+   "value": "Kollsnes, 143 million m³/day, operated by Gassco [3]"
+  },
+  {
+   "label": "Regulator",
+   "value": "Havtil: Norwegian shelf plus seven onshore petroleum plants [4]"
+  },
+  {
+   "label": "Standards",
+   "value": "NORSOK categories including material and safety [5]"
+  },
+  {
+   "label": "Tool input",
+   "value": "UT readings as CSV; direct .xlsx upload not supported"
+  }
+ ],
+ "industries": [
+  "Refining",
+  "Crude terminals",
+  "Gas processing",
+  "Storage tanks",
+  "Heat exchangers",
+  "Offshore topsides"
+ ],
+ "sections": [
+  {
+   "id": "region",
+   "h2": "Thickness data across Vestland's petroleum plants",
+   "paragraphs": [
+    "Bergen is the nearest large city to Norway's northern North Sea fields, and the onshore plants serving those fields sit in the islands and fjords around it: Mongstad to the north, Sture and Kollsnes in Øygarden to the west [1][2][3]. Each runs a mechanical integrity programme built on repeat ultrasonic thickness readings at fixed points.",
+    "The three plants are very different. Mongstad is a refinery with a large crude tank terminal; Sture stores crude in rock caverns; Kollsnes processes gas and NGL. A thickness survey at each produces a different kind of record, and a digital twin gives them a common visual format that operators, contractors and inspectors can read the same way.",
+    "Most of these plants are decades old: Mongstad opened in 1975 [1]. Older plant tends to have long thickness histories held in many formats, and a twin is a simple way to start presenting new surveys consistently without replacing the operator's inspection database."
+   ],
+   "table": {
+    "caption": "Bergen-area plants and the twin models that fit their thickness data",
+    "head": [
+     "Plant",
+     "Typical thickness work",
+     "Built-in model"
+    ],
+    "rows": [
+     [
+      "Mongstad refinery and crude terminal [1]",
+      "Tank shells, process piping, exchanger bundles",
+      "Storage tank, pipeline, heat exchanger"
+     ],
+     [
+      "Mongstad power station [1]",
+      "Steam and cooling systems",
+      "Boiler, condenser"
+     ],
+     [
+      "Sture cavern terminal [2]",
+      "Process and export pipework",
+      "Pipeline"
+     ],
+     [
+      "Kollsnes gas plant [3]",
+      "High-pressure and NGL pipework, exchangers",
+      "Pipeline, heat exchanger"
+     ],
+     [
+      "Offshore topsides supported from Bergen [4]",
+      "Piping and vessel readings",
+      "Pipeline; custom GLB for vessels"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tool",
+   "h2": "What Digital Twin Reporting by Atlantis NDT does",
+   "paragraphs": [
+    "The tool runs at dt.atlantisndt.com and is free to try for NDT providers and oil and gas asset owners with a free Atlantis account. Its built-in models are a storage tank, heat exchanger, pipeline, boiler and condenser, and you can upload a custom GLB model for anything else.",
+    "Thickness readings go in as a CSV file; an Excel sheet must be saved as CSV because .xlsx is not accepted directly. You enter the nominal thickness and the model shows wall loss against it in minor, moderate, severe and critical bands, which you can adjust. Twins are stored in the account and export as a PDF report, CSV or JSON data, and a GLB model.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Those decisions belong to the operator's qualified inspection engineers, working to their own procedures and the requirements Havtil expects them to meet."
+   ]
+  },
+  {
+   "id": "mongstad",
+   "h2": "Mongstad: crude tanks and refinery circuits",
+   "paragraphs": [
+    "Mongstad's refinery processes about 12 million tonnes of crude a year, around 230,000 barrels a day, and has been wholly owned by Equinor since 2012; Equinor's crude terminal there holds 9.5 million barrels, and Mongstad is Norway's largest port by tonnage [1]. A tank terminal on that scale means many shell surveys, each one compared with the previous survey of the same tank.",
+    "The storage tank model takes shell readings with a Location column (h1, h2 and so on) and reading columns S1, S2 and onward around the circumference. With nominal plate thickness entered, the colours show whether loss sits in the bottom course, at the liquid level band, or on the weather side of a tank exposed to the coast.",
+    "Inside the refinery, piping readings at fixed monitoring points suit the pipeline model, and exchanger bundles pulled at a turnaround suit the heat exchanger model, with tube ID, axial position, clock position, nominal and measured values per row. A gas-fired power station opened at Mongstad in 2010 supplies heat and power to the site [1]; where its steam and cooling water plant is surveyed, the boiler and condenser models are the natural fit."
+   ]
+  },
+  {
+   "id": "sture",
+   "h2": "Sture: when the storage is rock, the twin is pipework",
+   "paragraphs": [
+    "Sture, on Alvøy in Øygarden, receives oil and condensate through the Oseberg Transport System and oil from Grane, and stores crude in five rock caverns totalling 6.3 million barrels, plus an LPG cavern and a ballast water cavern [2]. There are no large above-ground crude tanks to map.",
+    "Thickness effort there sits on the process plant, pumps, pipeline receiving facilities and export lines to the jetty. Those readings belong on the pipeline model, read at the same points each campaign. The value of the twin is in seeing which stretches of a line lose wall fastest, for example at supports exposed to wind-driven spray.",
+    "Pipeline receiving facilities at Sture handle flows from several fields [2], so pig traps, valves and the short runs of pipe around them see changing conditions. Fixing monitoring points at those locations, and reading them every campaign, gives a dependable picture over time; the twin turns that list of numbers into a shape the operator can review in a few minutes before deciding what needs closer attention."
+   ]
+  },
+  {
+   "id": "kollsnes",
+   "h2": "Kollsnes: gas service and liquid drop-out points",
+   "paragraphs": [
+    "Gas from Troll, Kvitebjørn and Visund comes ashore at Kollsnes, where operator Gassco and technical service provider Equinor run 143 million cubic metres a day of gas capacity plus a 25 million cubic metre a day NGL plant [3].",
+    "In gas plants the thickness readings that matter most are often at places where liquids collect or flow changes direction: bends, reducers, drains and dead legs. Monitoring points there should be fixed with the process engineers and kept identical between surveys. On the pipeline model, a run of readings at those points shows quickly whether one location is falling away from its neighbours.",
+    "Exchangers in the NGL train can be loaded on the heat exchanger model when bundles are inspected. Because Kollsnes exports gas to Europe, outages are short; a twin prepared from last outage's data helps the team agree the scope quickly."
+   ]
+  },
+  {
+   "id": "offshore",
+   "h2": "Offshore topsides supported from Bergen",
+   "paragraphs": [
+    "Havtil's remit covers petroleum activity across the Norwegian continental shelf as well as offshore renewables and CO2 transport and storage [4], and much northern North Sea activity is supported from the Bergen area. Topsides thickness surveys produce piping and vessel readings much like an onshore plant, collected during rotations.",
+    "Pipe runs fit the pipeline model. Separators and other vessels without a built-in model can be shown with a custom GLB if the operator has one. A twin that crews can open onshore before flying out helps them plan which points to read and where access will need scaffold or rope access.",
+    "Offshore wind structures, increasingly part of the same regulator's remit [4], are commonly designed to DNV-ST-0126, which covers design, construction, installation and in-service inspection [6]. Where an owner wants in-service thickness readings shown in 3D, a custom GLB model of the structure is the route; there is no built-in foundation model."
+   ]
+  },
+  {
+   "id": "standards",
+   "h2": "Havtil, NORSOK and the inspector's role",
+   "paragraphs": [
+    "Havtil, the Norwegian Ocean Industry Authority, regulates safety, health and the working environment across the shelf and at seven onshore petroleum facilities with their pipeline systems [4]. That regime expects documented management of findings, and thickness reporting is part of how operators show they see and act on degradation.",
+    "Technical requirements commonly come through NORSOK standards, published by Standards Norway in categories that include material and safety [5], and through operator specifications built on them. Thickness readings should follow a written procedure based on a recognised practice. ASTM E797, the standard practice for manual ultrasonic pulse-echo contact thickness measurement [8], is one widely used basis; record the probe, calibration block and coating technique so readings can be repeated.",
+    "Nothing in the twin changes who is responsible. The operator's inspection engineers set alert levels, decide remaining life and intervals, and sign off findings."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A Vestland workflow from gauge to twin",
+   "paragraphs": [
+    "Weather and access shape most jobs on the coast. Readings may come in over several days, so the file needs to stay consistent from the first reading to the last."
+   ],
+   "bullets": [
+    "Agree location names (h1, h2 ...; S1, S2 ...) with the operator's inspection engineer before the first survey.",
+    "Save the gauge or spreadsheet data as CSV; .xlsx upload is not supported.",
+    "Use the design nominal thickness for each component.",
+    "Set the colour bands to the operator's alert levels and keep them the same between surveys.",
+    "Leave unread points empty rather than entering zero.",
+    "Export the PDF for the inspection engineer and keep the CSV or JSON as the raw record."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "Comparing campaigns and setting the colour bands",
+   "paragraphs": [
+    "A single twin shows where the wall is thinnest today. Two twins of the same tank or line, from consecutive campaigns, show what has moved. That comparison only works if both surveys used the same location labels, the same nominal thickness and the same band limits. Change any one of those and the colours may shift for reasons that have nothing to do with corrosion.",
+    "The minor, moderate, severe and critical bands are a display setting. Ask the operator's inspection engineer which alert thresholds the plant uses, set the bands to match, and print the limits on the exported PDF. A red patch on the model is a prompt for the engineer to look at the numbers, not a rejection of the component.",
+    "The coast adds its own pattern. Wind-driven rain and salt spray on exposed sites such as Øygarden tend to produce patchy external loss at supports, clamps and the weather side of equipment rather than uniform thinning. A colour map with consistent monitoring points makes those patches easy to see, and helps the team decide whether coating repair or extra readings are needed before the next campaign."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For NDT companies in the Bergen region",
+   "paragraphs": [
+    "Many inspection buyers in Vestland are main contractors running maintenance frame agreements rather than the operators themselves. Delivering a twin alongside the thickness report is a straightforward way to give both the contractor and the operator something they can reuse. Technicians are generally certified to ISO 9712 through an accredited body; PCN, run by BINDT, is one such scheme, accredited to ISO/IEC 17024 [7].",
+    "Technicians adding thickness and corrosion mapping skills can study theory through [NDT training courses](https://atlantisndt.com/training) before certification examinations. Firms that need a written practice framework for their ISO 9712 personnel records can use [written practice development](https://atlantisndt.com/ndt-written-practice-development) from Atlantis NDT, which owns NDT-Connect and works remotely; confirm the operator accepts documents prepared that way."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For operators and asset owners",
+   "paragraphs": [
+    "Operators can open a free account, ask contractors to supply the CSV and nominal thickness with every report, and hold the twins themselves. That keeps the visual history with the asset through contractor changes. This matters on the Bergen plants because frame agreements change hands and contractors rotate between Mongstad, Sture, Kollsnes and offshore work.",
+    "A twin is also a practical planning aid. Before a turnaround, opening the last campaign's model of a crude tank or an exchanger bundle shows the planning team where the worst readings were, where insulation removal or scaffold will be needed, and where extra coverage would add confidence. Vestland NDT companies can [list their company free](/claim), and owners can [find NDT providers](/find-providers) or [request a service](/request-service)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Bergen contractors?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Which model suits the Mongstad crude tanks?",
+   "a": "The storage tank model, with a Location column (h1, h2 ...) and reading columns S1, S2 ... [1]"
+  },
+  {
+   "q": "Can the Sture caverns be modelled?",
+   "a": "The caverns are rock storage, not steel tanks [2]. The twin is useful for the terminal's pipework on the pipeline model."
+  },
+  {
+   "q": "Does the tool calculate corrosion rates?",
+   "a": "No. It shows wall loss against nominal. Corrosion rate, remaining life and intervals are decided by the operator's inspection engineers."
+  },
+  {
+   "q": "Is there a model for offshore wind foundations?",
+   "a": "No built-in one. A custom GLB model can be uploaded; structures are typically designed to DNV-ST-0126 [6]."
+  },
+  {
+   "q": "What exports are available?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  },
+  {
+   "q": "Can two surveys of the same tank be compared?",
+   "a": "Yes, by saving each survey as its own twin and viewing them side by side. Keep location labels, nominal and band limits the same so the comparison is fair."
+  },
+  {
+   "q": "Can I upload Excel files directly?",
+   "a": "No. Save the sheet as CSV first."
+  }
+ ],
+ "references": [
+  {
+   "title": "Wikipedia — Mongstad",
+   "url": "https://en.wikipedia.org/wiki/Mongstad"
+  },
+  {
+   "title": "Wikipedia — Sture Terminal",
+   "url": "https://en.wikipedia.org/wiki/Sture_Terminal"
+  },
+  {
+   "title": "Wikipedia — Kollsnes",
+   "url": "https://en.wikipedia.org/wiki/Kollsnes"
+  },
+  {
+   "title": "Havtil (Norwegian Ocean Industry Authority) — About us",
+   "url": "https://www.havtil.no/en/about-us/"
+  },
+  {
+   "title": "Standards Norway — NORSOK standard categories",
+   "url": "https://www.standard.no/en/sectors/energi-og-klima/petroleum/norsok-standard-categories/"
+  },
+  {
+   "title": "DNV — DNV-ST-0126 Support structures for wind turbines",
+   "url": "https://www.dnv.com/energy/standards-guidelines/dnv-st-0126-support-structures-for-wind-turbines/"
+  },
+  {
+   "title": "BINDT — Personnel certification (PCN)",
+   "url": "https://www.bindt.org/Certification/general-information/Personnel-Certification/"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Stavanger",
+   "href": "/digital-twin-reporting/stavanger-no"
+  },
+  {
+   "name": "Esbjerg",
+   "href": "/digital-twin-reporting/esbjerg-dk"
+  },
+  {
+   "name": "Aberdeen",
+   "href": "/digital-twin-reporting/aberdeen-uk"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Bergen",
+   "href": "/ndt-services/bergen-no"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free calibration reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ],
+ "wave": 2,
+ "updated": "2026-12-20",
+ "kind": "city"
+}

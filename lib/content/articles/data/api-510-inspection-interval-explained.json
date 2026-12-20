@@ -1,0 +1,326 @@
+{
+ "slug": "api-510-inspection-interval-explained",
+ "published": "2026-12-20",
+ "updated": "2026-12-20",
+ "category": "Codes & calculations",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "API 510 Inspection Interval Explained: Half Remaining Life, the 10-Year Cap, On-Stream Substitution and a Worked Example",
+ "metaTitle": "API 510 Inspection Interval Explained (Half-Life Rule)",
+ "description": "How API 510 sets internal, on-stream and external pressure vessel inspection intervals: half remaining life, the 10-year cap and a worked example.",
+ "quickAnswer": "Under API 510, the internal or on-stream inspection interval for a pressure vessel may not exceed **half the remaining life or 10 years, whichever is less**; when remaining life is under four years the interval may be the full remaining life up to two years [1]. The external visual interval is the lesser of five years or the internal interval [1]. An RBI assessment can justify other intervals [1]. These rules are quoted from the public 2006 (9th) edition; the exam currently uses the 11th edition of October 2022 [3], so check the edition your site follows.",
+ "keyTakeaways": [
+  "Internal/on-stream: not more than half the remaining life or 10 years, whichever is less [1].",
+  "Remaining life under four years: interval may be the full remaining life, to a maximum of two years [1].",
+  "External visual: the lesser of five years or the required internal/on-stream interval [1].",
+  "The limiting component sets the vessel interval; multi-zone vessels can be treated zone by zone [1].",
+  "On-stream may replace internal only when all listed conditions are met, or when an RBI assessment supports it [1].",
+  "Current exam edition: API 510 11th edition, October 2022, with errata [3]."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "What the interval rule is for",
+   "paragraphs": [
+    "A pressure vessel inspection interval answers one question: how long can this vessel run before someone must look at it again, without the risk of it thinning past its required thickness in between? API 510 builds the answer from measured corrosion rates, calculated remaining life and a set of caps that stop the interval from growing too long even when corrosion is slow [1].",
+    "This article quotes the public copy of API 510 9th edition, June 2006 [1]. The current edition is the 11th, released in October 2022 [2], and the API 510 exam for September 2026 to May 2027 is based on the 11th edition with Errata 1 (March 2023) and Errata 2 (2025) [3]. The exam body of knowledge expects candidates to calculate corrosion rates (API 510, 7.1) and inspection intervals (API 510, Section 6) [4]. Section numbers are similar, but confirm every rule against the edition your owner-user follows. The same section of API 510 is also used by PHMSA for breakout tanks built to API 2510 [5], so it reaches beyond refinery vessels."
+   ]
+  },
+  {
+   "id": "rates",
+   "h2": "Step 1: corrosion rate for each CML",
+   "paragraphs": [
+    "The 2006 edition calculates two rates for each condition monitoring location (CML) [1]:",
+    "**Long-term (LT) rate** = (t initial − t actual) / years between them, where t initial is the first reading at that CML or the thickness at the start of a new corrosion environment.",
+    "**Short-term (ST) rate** = (t previous − t actual) / years between them, using the two most recent readings.",
+    "The two rates should be compared, and the inspector, in consultation with a corrosion specialist, selects the rate that best reflects current conditions [1]. For a new vessel or a change of service, the rate comes from the owner-user’s data on similar service, the owner-user’s experience, or published data; if none is available, an on-stream determination is made after approximately 1,000 hours of service and repeated until the rate is established [1]. If the assumed rate later proves wrong, the remaining life calculation is updated with the actual rate [1]."
+   ]
+  },
+  {
+   "id": "rl",
+   "h2": "Step 2: remaining life",
+   "paragraphs": [
+    "Remaining life (years) = (t actual − t required) / corrosion rate [1]. t required is the thickness at the same CML or component computed from the design formulas (pressure and structural), and does not include corrosion allowance or manufacturer’s tolerances [1]. The 2006 edition allows statistical analysis of corrosion rates and remaining life for vessel sections, with care that the result reflects the actual condition [1].",
+    "Each major component (shells, heads, cone sections) and a representative sample of nozzles should be measured, and corrosion rates, remaining life and next intervals calculated to find the **limiting component** [1]. The vessel’s interval is set by whichever component runs out first, not by the shell average."
+   ]
+  },
+  {
+   "id": "rule",
+   "h2": "Step 3: apply the interval rules",
+   "paragraphs": [
+    "With remaining life for the limiting component in hand, the 2006 edition applies these rules [1]:"
+   ],
+   "table": {
+    "caption": "API 510 interval rules (public 2006 copy)",
+    "head": [
+     "Inspection",
+     "Rule",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Internal or on-stream",
+      "Not more than half the remaining life or 10 years, whichever is less",
+      "Unless justified by RBI [1]"
+     ],
+     [
+      "Short remaining life",
+      "If remaining life < 4 years, interval may be the full remaining life, up to 2 years",
+      "Set by inspector or engineer [1]"
+     ],
+     [
+      "External visual",
+      "Lesser of 5 years or the internal/on-stream interval",
+      "Preferably with the vessel in operation [1]"
+     ],
+     [
+      "Non-continuous service",
+      "Count years of actual operation if idle vessel is isolated and protected",
+      "Otherwise review rates carefully [1]"
+     ],
+     [
+      "Projected MAWP method",
+      "Interval acceptable while projected MAWP of the limiting part stays at or above nameplate or rerated MAWP plus static head",
+      "Still capped at 10 years without RBI [1]"
+     ],
+     [
+      "Multi-zone vessel",
+      "Each zone with a different corrosion rate may have its own interval",
+      "Each zone inspected to its own interval [1]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "example",
+   "h2": "Worked example: a separator drum (invented numbers)",
+   "paragraphs": [
+    "**All numbers in this example are invented for teaching.** A carbon steel separator drum has two components with CML data from 2010, 2018 and 2026."
+   ],
+   "table": {
+    "caption": "Example readings and results (invented numbers)",
+    "head": [
+     "Component",
+     "2010",
+     "2018",
+     "2026",
+     "t required",
+     "LT rate",
+     "ST rate",
+     "Remaining life"
+    ],
+    "rows": [
+     [
+      "Shell",
+      "0.750",
+      "0.712",
+      "0.690",
+      "0.610",
+      "0.00375",
+      "0.00275",
+      "21.3 yr (LT)"
+     ],
+     [
+      "Bottom head",
+      "0.590",
+      "0.560",
+      "0.540",
+      "0.505",
+      "0.00313",
+      "0.00250",
+      "11.2 yr (LT)"
+     ],
+     [
+      "Bottom head, rate assumed 0.004 after scan",
+      "—",
+      "—",
+      "0.540",
+      "0.505",
+      "—",
+      "0.004",
+      "8.75 yr"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "workings",
+   "h2": "Workings and decision",
+   "paragraphs": [
+    "**Shell:** LT = (0.750 − 0.690) / 16 = 0.00375 in./yr; ST = (0.712 − 0.690) / 8 = 0.00275 in./yr. The inspector selects the higher LT rate here as the more conservative reflection of conditions. Remaining life = (0.690 − 0.610) / 0.00375 = 21.3 years. Half is 10.7 years, so the **10-year cap governs** the shell.",
+    "**Bottom head:** LT = (0.590 − 0.540) / 16 = 0.00313 in./yr. Remaining life = (0.540 − 0.505) / 0.00313 = 11.2 years; half is 5.6 years. But a scan around the head CMLs found a patch of localized loss, and the corrosion specialist advises a rate of 0.004 in./yr for that area. Remaining life = 0.035 / 0.004 = 8.75 years; half is **4.4 years**.",
+    "**Vessel interval:** the bottom head is the limiting component, so the next internal or on-stream inspection is due within about 4.4 years. The external visual inspection is due at the lesser of 5 years or the internal interval, which is also about 4.4 years [1].",
+    "**A short-life variant:** suppose the head had only 0.012 in. of margin at 0.004 in./yr, a remaining life of 3 years. Half would be 1.5 years, but because remaining life is under four years the rule allows the full remaining life up to a maximum of two years [1], so the interval could be set at up to 2 years. Many inspectors would still plan a repair or rerate at that point."
+   ]
+  },
+  {
+   "id": "onstream",
+   "h2": "Can the internal inspection be done on-stream?",
+   "paragraphs": [
+    "The 2006 edition lets the inspector substitute an on-stream inspection for an internal one when vessel entry is physically impossible, or when entry is possible but all of these conditions are met [1]:"
+   ],
+   "bullets": [
+    "General corrosion rate known to be less than 0.005 in. (0.125 mm) per year.",
+    "Vessel remaining life greater than 10 years.",
+    "Corrosive character of the contents established by at least five years of the same or similar service.",
+    "No questionable condition found in the external inspection.",
+    "Shell operating temperature below the lower limit of the material’s creep-rupture range.",
+    "No environmental cracking or hydrogen damage from the fluid handled.",
+    "No non-integrally bonded liner such as strip or plate lining.",
+    "In the example, the head’s rate (0.004 in./yr) is below the limit but its remaining life (8.75 years) is not above 10, so the next inspection would be internal unless an RBI assessment shows the risk is acceptably low and the external NDE is effective for the expected damage [1]."
+   ]
+  },
+  {
+   "id": "rbi",
+   "h2": "Where RBI changes the answer",
+   "paragraphs": [
+    "An RBI assessment may establish internal, on-stream and external intervals and may allow the 10-year, half-remaining-life and five-year external limits to be exceeded [1]. When an RBI interval exceeds the 10-year limit, the 2006 edition requires the assessment to be reviewed and approved by the engineer and inspector at intervals not exceeding 10 years, or sooner if process, equipment or consequence changes warrant it, and, when used to extend the interval, it should review the inspection history and potential fouling of the pressure-relieving devices [1].",
+    "RBI is not a shortcut for missing data. It still needs credible corrosion rates, damage mechanisms and inspection effectiveness. Under OSHA PSM, inspection frequency must follow good engineering practice and be shortened if operating experience shows the need, with each inspection documented [6]."
+   ]
+  },
+  {
+   "id": "data",
+   "h2": "Data quality decides the interval",
+   "paragraphs": [
+    "The 2006 edition asks for the thinnest reading or an average of several readings within the examination point to be recorded and used for rates, and for CMLs to be permanently marked so measurements repeat at the same place [1]. For localized corrosion it calls for scanning methods such as profile radiography or scanning ultrasonic techniques, not single readings [1]. Thickness programmes often fail on the basics: CMLs placed without a degradation assessment, no baseline data, spot-only coverage, no change after internal findings, and inconsistent localized monitoring [7]. Each one shortens or falsely lengthens the interval. A CML is usually one or more examination points of two to three inches, and the convention used inside it should stay the same survey to survey [8]. Teams that need a common written approach to UT thickness readings can use [procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) support from Atlantis NDT."
+   ]
+  },
+  {
+   "id": "audit",
+   "h2": "Audit findings that recur on interval records",
+   "paragraphs": [
+    "When a vessel file is reviewed, the arithmetic is rarely the problem. The findings below come up again and again, and each one can be checked before the auditor arrives."
+   ],
+   "bullets": [
+    "**Interval taken from the shell, not the limiting component.** The code asks for rates, remaining life and intervals on major components and a sample of nozzles to find the limiting one [1]. A file that shows only a shell calculation has not done that.",
+    "**No record of which rate was chosen and why.** The selection between long-term and short-term rates is a decision made with a corrosion specialist [1]; write down who made it and the reason.",
+    "**t required includes corrosion allowance.** It should not; t required comes from the design formulas without corrosion allowance or mill tolerance [1].",
+    "**External interval longer than the internal one.** External is the lesser of five years or the internal interval [1].",
+    "**On-stream substitution without the conditions documented.** Each of the listed conditions, or the RBI basis, needs evidence in the file [1].",
+    "**Service change not reflected.** A change in contents, pressure or temperature requires the interval to be set again for the new conditions [1].",
+    "**Missing PSM fields.** Each inspection record needs the date, the person who performed it, the equipment identifier, a description of the inspection and the results [6]."
+   ]
+  },
+  {
+   "id": "twin",
+   "h2": "Presenting vessel thickness in Digital Twin Reporting",
+   "paragraphs": [
+    "The free [Digital Twin Reporting](/digital-twin-reporting) tool includes built-in heat exchanger, boiler and condenser models, and accepts a custom GLB model for other vessels. Upload UT readings as CSV (save the Excel sheet as CSV; .xlsx upload is not supported), enter the nominal thickness, and wall loss is colour-coded on the 3D model in minor, moderate, severe and critical bands you can adjust. The limiting component in the example would stand out as the hottest colour. Twins save to your account and export as PDF, CSV or JSON, with the model as GLB.",
+    "The tool does **not** calculate corrosion rate, remaining life, required thickness or the inspection interval. The qualified inspector does that under API 510, as shown above. Check the arithmetic with the [inspection interval calculator](/tools/inspection-interval) and the [corrosion rate and remaining life calculator](/tools/corrosion-rate-remaining-life), and issue the UT report with [Digital NDT Reporting](/free-tools/digital-ndt-reporting)."
+   ]
+  },
+  {
+   "id": "exam",
+   "h2": "API 510 exam preparation",
+   "paragraphs": [
+    "Interval rules are among the closed-book items on the API 510 Pressure Vessel Inspector exam [4], offered through API’s Individual Certification Program [9]. For structured practice on these problems, see [API 510 exam preparation](https://atlantisndt.com/api-510-training) from Atlantis NDT."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the maximum internal inspection interval in API 510?",
+   "a": "Half the remaining life or 10 years, whichever is less, unless an RBI assessment justifies otherwise [1]."
+  },
+  {
+   "q": "What if remaining life is less than four years?",
+   "a": "The interval may be the full remaining life up to a maximum of two years [1]."
+  },
+  {
+   "q": "How often is an external inspection required?",
+   "a": "At the lesser of five years or the required internal/on-stream interval, unless RBI justifies otherwise [1]."
+  },
+  {
+   "q": "Which corrosion rate should be used?",
+   "a": "The inspector, with a corrosion specialist, selects the rate that best reflects current conditions after comparing long-term and short-term rates [1]."
+  },
+  {
+   "q": "When can on-stream inspection replace internal inspection?",
+   "a": "When entry is impossible, or when all listed conditions are met (rate below 0.005 in./yr, remaining life over 10 years and others), or when RBI supports it [1]."
+  },
+  {
+   "q": "Which API 510 edition is on the exam?",
+   "a": "The 11th edition, October 2022, with Errata 1 and 2, for exams from September 2026 to May 2027 [3]."
+  },
+  {
+   "q": "Does Digital Twin Reporting set inspection intervals?",
+   "a": "No. It visualises wall loss against nominal thickness; the inspector calculates intervals under the code."
+  }
+ ],
+ "references": [
+  {
+   "title": "API 510, Pressure Vessel Inspection Code, 9th ed. June 2006 (public copy, law.resource.org)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.510.2006.pdf"
+  },
+  {
+   "title": "Inspectioneering — API 510 Pressure Vessel Inspection Code (topic overview)",
+   "url": "https://inspectioneering.com/tag/api+510"
+  },
+  {
+   "title": "API ICP — API 510 exam publications effectivity sheet, Sept 2026/Jan 2027/May 2027",
+   "url": "https://apidam.widen.net/content/fi94jern0p/pdf/ICP_Documents_Sept-2026_510_Publications-EffectivitySheet_final_20260916.pdf"
+  },
+  {
+   "title": "API ICP — Body of Knowledge, API 510 Pressure Vessel Inspector exam, Sept 2026/Jan 2027/May 2027",
+   "url": "https://apidam.widen.net/content/hekdszarac/pdf/ICP_Documents_Sept-2026-510-BOK_final_20260916.pdf"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119, Process safety management (mechanical integrity, paragraph j)",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "Inspectioneering Journal — Avoiding 5 Common Pitfalls of Pressure Vessel Thickness Monitoring (Gysbers, 2014)",
+   "url": "https://inspectioneering.com/journal/2014-08-27/4121/avoiding-5-common-pitfalls-of-"
+  },
+  {
+   "title": "Inspectioneering — Condition Monitoring Locations (CMLs)",
+   "url": "https://inspectioneering.com/tag/condition+monitoring+locations"
+  },
+  {
+   "title": "API — API 510 Pressure Vessel Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api510"
+  }
+ ],
+ "related": [
+  {
+   "label": "API 570 corrosion rate and remaining life",
+   "href": "/blog/api-570-piping-corrosion-rate-and-remaining-life"
+  },
+  {
+   "label": "CML selection and thickness monitoring",
+   "href": "/blog/cml-selection-and-thickness-monitoring-locations"
+  },
+  {
+   "label": "Inspection interval calculator",
+   "href": "/tools/inspection-interval"
+  },
+  {
+   "label": "Digital Twin Reporting",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Request an NDT service",
+   "href": "/request-service"
+  }
+ ]
+}

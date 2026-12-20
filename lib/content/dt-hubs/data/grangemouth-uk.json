@@ -1,0 +1,295 @@
+{
+ "slug": "grangemouth-uk",
+ "city": "Grangemouth",
+ "region": "Scotland",
+ "country": "United Kingdom",
+ "countrySlug": "united-kingdom",
+ "title": "Digital Twin Tank Conversion and Petrochemical Reporting in Grangemouth, Scotland",
+ "metaTitle": "Digital Twin NDT Reporting in Grangemouth, Scotland",
+ "description": "Record baseline and repeat thickness surveys for Grangemouth's converted tank farm, INEOS plant and Kinneil terminal on colour-coded 3D twins. Free to try.",
+ "quickAnswer": "Grangemouth's refinery processed its last crude in April 2025 and is being turned into a fuel import terminal, while the INEOS petrochemical complex and the Kinneil terminal on the Forties pipeline system carry on [1][2]. Tanks changing duty need clean baseline thickness records, and in-service plant needs repeat surveys under PSSR written schemes [4]. Digital Twin Reporting by Atlantis NDT loads UT readings from a CSV onto built-in tank, pipeline, exchanger, boiler and condenser models and shades loss against nominal. Remaining life and intervals stay with the competent person.",
+ "keyFacts": [
+  {
+   "label": "Refinery",
+   "value": "Last crude April 2025; conversion to a petrol, diesel and jet import terminal [1]"
+  },
+  {
+   "label": "Petrochemicals",
+   "value": "INEOS complex traces back to a 1951 plant, the first in Europe [1]"
+  },
+  {
+   "label": "Kinneil and Forties",
+   "value": "Forties carries about 30% of UK oil, 575,000 b/d capacity [2]"
+  },
+  {
+   "label": "Port",
+   "value": "Scotland's largest container terminal, with liquid bulk capability [3]"
+  },
+  {
+   "label": "COMAH in Scotland",
+   "value": "HSE with SEPA as competent authority [6]"
+  },
+  {
+   "label": "Tool input",
+   "value": "UT readings as CSV; built-in tank, exchanger, pipeline, boiler, condenser models"
+  }
+ ],
+ "industries": [
+  "Fuel import terminal",
+  "Petrochemicals",
+  "Crude stabilisation",
+  "Storage tanks",
+  "Heat exchangers",
+  "Port liquid bulk"
+ ],
+ "sections": [
+  {
+   "id": "transition",
+   "h2": "A site where the baseline is being rewritten",
+   "paragraphs": [
+    "Petroineos, the Ineos and PetroChina joint venture, processed its last crude at Grangemouth in April 2025 and set a decommissioning date of 30 June 2025. Its future is as an import, storage and distribution hub for finished petrol, diesel and jet fuel [1]. The INEOS petrochemical complex continues next door, and the Kinneil crude stabilisation terminal remains connected to the Forties pipeline system [1][2].",
+    "For thickness data, that creates an unusual moment. Tanks and lines that will stay in service under a new duty need a clean starting record. Every later survey of the import terminal will be compared against what is measured now. A digital twin built from that first survey, saved in an account and exported as CSV and JSON, is a durable way to hold the baseline.",
+    "Equipment being taken out of use is different. Surveys there support safe isolation and demolition, not continued operation, and there is little value in building a twin for a tank that will be cut up next quarter. The first step on any Grangemouth job is knowing which category each item falls into."
+   ],
+   "table": {
+    "caption": "Grangemouth equipment by status and twin use",
+    "head": [
+     "Equipment",
+     "Status",
+     "Twin use"
+    ],
+    "rows": [
+     [
+      "Former refinery tanks kept for import service [1]",
+      "Changing duty",
+      "Baseline shell survey on the storage tank model"
+     ],
+     [
+      "Import terminal pipework and jetty lines",
+      "Continuing or re-routed",
+      "Pipeline model at fixed monitoring points"
+     ],
+     [
+      "INEOS plant exchangers and utilities [1]",
+      "In service",
+      "Heat exchanger, boiler and condenser models"
+     ],
+     [
+      "Kinneil stabilisation plant [2]",
+      "In service",
+      "Pipeline model; custom GLB for vessels"
+     ],
+     [
+      "Units being decommissioned",
+      "Leaving service",
+      "Usually no twin needed"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tool",
+   "h2": "What Digital Twin Reporting by Atlantis NDT does",
+   "paragraphs": [
+    "The tool runs at dt.atlantisndt.com and is free to try for NDT providers and oil and gas asset owners with a free Atlantis account. It has five built-in models, storage tank, heat exchanger, pipeline, boiler and condenser, and accepts a custom GLB model for any other asset.",
+    "UT thickness readings are uploaded as a CSV; an Excel workbook must be saved as CSV because .xlsx upload is not supported. After you enter the nominal thickness, the model shows wall loss against nominal in minor, moderate, severe and critical bands you can adjust. Twins save to your account and export as a PDF report, CSV or JSON data, and a GLB 3D model.",
+    "It does not work out remaining life, corrosion rate, minimum required thickness or inspection intervals. Under PSSR those conclusions come from the competent person's examination against the written scheme [4][5]."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank conversion: shell surveys under EEMUA 159",
+   "paragraphs": [
+    "A tank that spent decades in crude or intermediate service has to be emptied, cleaned, inspected inside and usually repaired before finished fuel goes into it. UK owners commonly follow EEMUA Publication 159 for above-ground flat-bottomed tanks, which covers shell measurement, bottom measurement, evaluation of shell inspection data and tank insulation [7].",
+    "Shell readings fit the storage tank model. The CSV has a Location column (h1, h2 and so on) for courses or elevations and reading columns S1, S2 and onward around the shell. With nominal plate thickness from the original drawings, the colour map shows where crude service left its mark, typically the bottom course and areas where water sat.",
+    "Two twins of the same tank are worth more than one. The first records the condition as found when the tank was taken out of crude service; the second records it after repairs and before it enters fuel service. Together they show the inspector and the new terminal operator exactly what changed, and the second becomes the reference for every later survey.",
+    "Floor scanning results stay in their own floor maps. Keep the twin to shell and nozzle readings that follow the agreed location grid."
+   ]
+  },
+  {
+   "id": "pipework",
+   "h2": "Re-used pipework and new dead legs",
+   "paragraphs": [
+    "Lines that stay in service under the import terminal layout may carry corrosion patterns from crude service that will not continue in clean fuel service, while lines cut back during the re-routing can leave dead legs that corrode later. Both deserve thickness readings at marked, repeatable points now.",
+    "The pipeline model suits this work: the same locations are read each campaign, and the shading shows whether the lowest readings sit at low points, at supports or near the cut-backs. Readings should follow a written procedure based on a recognised practice such as ASTM E797 for manual ultrasonic pulse-echo contact thickness measurement [8], with probe, calibration block and coating technique recorded, so the next crew can repeat them."
+   ]
+  },
+  {
+   "id": "ineos",
+   "h2": "The INEOS petrochemical complex",
+   "paragraphs": [
+    "Grangemouth's petrochemical history starts with British Hydrocarbon Chemicals, whose plant was commissioned in 1951, the first petrochemical plant in Europe; INEOS bought BP's olefins business, Innovene, in 2005 [1]. Olefins and polymer plants hold large numbers of exchangers, utility boilers and condensers alongside vessels and piping.",
+    "Exchanger bundles pulled during an outage map onto the heat exchanger model with tube ID, axial position, clock position, nominal and measured values in the CSV. The boiler and condenser models suit utility plant. Chemical plants often run longer between major outages than refineries did, so each outage brings a large volume of data; a twin of the previous outage's results is a quick way for the planning team to see where to focus.",
+    "Cracking furnace tubes and columns have no dedicated built-in model; a custom GLB can be uploaded where an owner wants them in 3D, but furnace tube assessment for creep and carburisation goes well beyond thickness and stays with specialist inspection reports."
+   ]
+  },
+  {
+   "id": "kinneil",
+   "h2": "Kinneil and the Forties pipeline system",
+   "paragraphs": [
+    "The Forties pipeline system, owned by INEOS since 2017, carries about 30% of UK oil, has a capacity of 575,000 barrels a day and brings crude to Kinneil, which also receives crude mixed with condensate from St Fergus [2]. Stabilisation plant means separators, heaters, compressors, storage and the above-ground pipework at pig traps, valve stations and tie-ins.",
+    "Thickness readings at those above-ground points load naturally on the pipeline model. In-line inspection of the pipeline itself is run by specialist pigging contractors and produces its own data sets; the twin is for the UT readings that local crews take at launchers, receivers and station pipework, and for dig-up verification readings where an owner wants them shown in context."
+   ]
+  },
+  {
+   "id": "port",
+   "h2": "Liquid bulk berths at the Port of Grangemouth",
+   "paragraphs": [
+    "Grangemouth is best known as Scotland's biggest container port, at over 250,000 TEU a year by Forth Ports' figures, but it also handles liquid bulk [3]. The berths that connect ships to the new import terminal carry manifolds, loading arms and pipework that sit in a marine atmosphere.",
+    "External loss on berth pipework tends to be patchy, concentrated at supports and on the underside of lines. A pipeline twin with consistent monitoring points shows that pattern clearly and gives the berth owner and the terminal operator one picture to agree on.",
+    "Berth work is also weather-bound and often done from boats or scaffold, so readings tend to come in over several visits. Uploading each visit to the same twin, with location names kept constant, lets the owner see coverage build up and spot gaps before the scaffold is struck."
+   ]
+  },
+  {
+   "id": "csv",
+   "h2": "Preparing the CSV on a Grangemouth job",
+   "paragraphs": [
+    "During a conversion many items change status at once, so file discipline matters. A few rules keep the twins comparable from the baseline onwards."
+   ],
+   "bullets": [
+    "Name each file and twin with the asset tag and its status: baseline, post-repair or in-service.",
+    "Keep location labels (h1, h2 ... and S1, S2 ...) identical to the baseline survey.",
+    "Use the design nominal thickness, not the lowest reading, as the reference.",
+    "Leave unread locations empty rather than entering zero.",
+    "Set the colour bands to the site's alert levels and state them on the PDF.",
+    "Store the CSV or JSON export with the job file as the raw record."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Setting colour bands that mean something",
+   "paragraphs": [
+    "The minor, moderate, severe and critical bands are adjustable, and the default is rarely right for every asset. A 20% band means one thing on a thin tank roof and quite another on a thick exchanger shell. Before a twin goes to the client, ask the competent person or the site inspection engineer which alert levels they use, set the bands to match, and write the limits on the exported PDF.",
+    "Bands are a display choice, not an acceptance criterion. A tank course shaded red has not been rejected; it has been flagged for the inspector to look at the numbers. Keeping that distinction clear in the report avoids a common misunderstanding when a twin is shown to people outside the inspection team, such as project managers planning the conversion schedule.",
+    "Use the same band limits for the baseline and for later surveys of the same asset. If the limits change between surveys, the colour change on the model may reflect the new settings rather than new corrosion, which defeats the point of comparing two twins side by side."
+   ]
+  },
+  {
+   "id": "law",
+   "h2": "PSSR, COMAH and who signs off",
+   "paragraphs": [
+    "The 2000 Pressure Systems Safety Regulations apply in Scotland just as south of the border. An installed system may not be operated without a written scheme for periodic examination by a competent person [4], who examines the listed parts and issues a signed written report on condition and repairs, normally within 28 days [5]. A twin export can support that report; it cannot replace it.",
+    "The chemical and fuel storage sites are COMAH establishments. In Scotland HSE and the Scottish Environment Protection Agency act together as the competent authority, and upper-tier operators keep a safety report reviewed at least every five years [6]. Showing clearly where thickness loss was found, and what was done about it, is part of demonstrating those prevention measures."
+   ]
+  },
+  {
+   "id": "users",
+   "h2": "For contractors and owners in the Forth valley",
+   "paragraphs": [
+    "Technicians taking the readings are usually certified under PCN to EN ISO 9712, which BINDT runs with UKAS accreditation [9]. Those moving from refinery turnaround work into tank conversion and corrosion mapping can study method theory through [online NDT Level 1 and 2 courses](https://atlantisndt.com/ndt-training-online), with certification through the scheme. Contractors that need help structuring repeat-survey procedures and records can use [NDT consulting](https://atlantisndt.com/consulting) from Atlantis NDT, which owns NDT-Connect and works remotely; UK clients may require their own Level 3 or competent person to accept any procedure.",
+    "Owners should open their own free account and ask for the CSV with every thickness report, so the baseline and every later survey stay with the asset. Scottish NDT firms can [list their company free](/claim), and owners can [find NDT providers](/find-providers) or [request a service](/request-service)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free to use in Grangemouth?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Why build a twin of a tank being converted?",
+   "a": "The first survey after conversion is the reference for every later survey of the import terminal [1]. Saving it as a twin and as CSV or JSON keeps that baseline easy to find and compare."
+  },
+  {
+   "q": "Does the tool decide if a former crude tank is fit for fuel service?",
+   "a": "No. It shows wall loss against nominal. Fitness for service, remaining life and intervals are decided by the competent person and the owner's engineers [5]."
+  },
+  {
+   "q": "Can exchanger bundles from the INEOS plant be loaded?",
+   "a": "Yes, on the heat exchanger model with tube ID, axial position, clock position, nominal and measured values."
+  },
+  {
+   "q": "Is in-line inspection data from Forties supported?",
+   "a": "The tool takes UT thickness readings as CSV. ILI data stays with the pigging contractor's reports; above-ground UT readings at Kinneil suit the pipeline model [2]."
+  },
+  {
+   "q": "Which exports are available?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  },
+  {
+   "q": "Should the INEOS plant and the import terminal share one account?",
+   "a": "They are separate operators, so each should normally hold its own twins. Contractors working for both should keep the files and accounts apart and follow each operator's band settings."
+  },
+  {
+   "q": "Can I upload .xlsx files?",
+   "a": "No. Save the workbook as CSV first."
+  }
+ ],
+ "references": [
+  {
+   "title": "Wikipedia — Grangemouth Refinery",
+   "url": "https://en.wikipedia.org/wiki/Grangemouth_Refinery"
+  },
+  {
+   "title": "Wikipedia — Forties pipeline system",
+   "url": "https://en.wikipedia.org/wiki/Forties_pipeline_system"
+  },
+  {
+   "title": "Forth Ports — Port of Grangemouth",
+   "url": "https://www.forthports.co.uk/our-ports/grangemouth/"
+  },
+  {
+   "title": "legislation.gov.uk — Pressure Systems Safety Regulations 2000, regulation 8 (written scheme of examination)",
+   "url": "https://www.legislation.gov.uk/uksi/2000/128/regulation/8"
+  },
+  {
+   "title": "legislation.gov.uk — Pressure Systems Safety Regulations 2000, regulation 9 (examination and report)",
+   "url": "https://www.legislation.gov.uk/uksi/2000/128/regulation/9"
+  },
+  {
+   "title": "HSE — The Control of Major Accident Hazards Regulations 2015",
+   "url": "https://www.hse.gov.uk/comah/background/comah15.htm"
+  },
+  {
+   "title": "EEMUA Publication 159 — Above ground flat bottomed storage tanks: a guide to inspection, maintenance and repair (contents)",
+   "url": "https://eemua.org/getattachment/fd947871-3ac5-40cc-86d8-28f00a82d9fe/Contents-EEMUA-Publication-159-Edition6-April-2025.pdf"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "BINDT — Personnel certification (PCN)",
+   "url": "https://www.bindt.org/Certification/general-information/Personnel-Certification/"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Aberdeen",
+   "href": "/digital-twin-reporting/aberdeen-uk"
+  },
+  {
+   "name": "Teesside",
+   "href": "/digital-twin-reporting/teesside-uk"
+  },
+  {
+   "name": "Milford Haven",
+   "href": "/digital-twin-reporting/milford-haven-uk"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Grangemouth",
+   "href": "/ndt-services/grangemouth-uk"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free certificate manager",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "Request an inspection",
+   "href": "/request-service"
+  }
+ ],
+ "wave": 2,
+ "updated": "2026-12-20",
+ "kind": "city"
+}

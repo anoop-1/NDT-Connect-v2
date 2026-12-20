@@ -1,0 +1,290 @@
+{
+ "slug": "newport-news-va",
+ "kind": "city",
+ "city": "Newport News",
+ "region": "Virginia",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Boiler, Vessel and Tank Reporting in Newport News, Virginia",
+ "metaTitle": "Digital Twin Boiler & Tank Reports in Newport News, VA",
+ "description": "Load UT thickness surveys of Peninsula boilers, vessels, exchangers and fuel tanks into colour-coded 3D twins. Free for Newport News NDT firms and owners.",
+ "quickAnswer": "Newport News is a shipbuilding city first: Newport News Shipbuilding employs about 25,000 people building carriers and submarines [1], and most of its NDT is weld examination to Navy rules [2]. Repeat thickness surveys come from the boilers, pressure vessels, exchangers and fuel tanks that support the yard and the wider Peninsula. Virginia inspects high-pressure boilers yearly and pressure vessels every two years [3], and large oil storage facilities need API 653 inspections on fixed cycles [4]. Digital Twin Reporting by Atlantis NDT turns each survey into a colour-coded 3D model. It is free to try.",
+ "keyFacts": [
+  {
+   "label": "Main employer",
+   "value": "Newport News Shipbuilding, about 25,000 employees [1]"
+  },
+  {
+   "label": "Boilers and vessels",
+   "value": "High-pressure boilers inspected yearly, pressure vessels every two years [3]"
+  },
+  {
+   "label": "Large oil storage",
+   "value": "1 million gallon facilities: external AST inspection every 5 years, internal every 10 [4]"
+  },
+  {
+   "label": "Tank standard",
+   "value": "API 653 or STI-SP001, by a certified inspector; results kept for the life of the tank [4]"
+  },
+  {
+   "label": "Storm reference",
+   "value": "Hurricane Isabel 2003: 7.9 ft above MLLW at Sewells Point [9]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Boilers and steam plant",
+  "Pressure vessels and air receivers",
+  "Heat exchangers and condensers",
+  "Fuel storage tanks",
+  "Utility and transfer piping"
+ ],
+ "sections": [
+  {
+   "id": "fit",
+   "h2": "Where a thickness twin fits in a shipbuilding city",
+   "paragraphs": [
+    "Newport News Shipbuilding is the city's dominant industrial site. HII describes it as the largest industrial employer in Virginia, with about 25,000 employees, building Ford-class carriers and Virginia- and Columbia-class submarines and performing refueling and complex overhaul of Nimitz-class carriers [1]. Inspection on the ships themselves is mostly weld examination: NAVSEA's NDT publication covers radiography, magnetic particle, penetrant, ultrasonic, eddy current and visual testing, with acceptance criteria set by the governing specification or contract [2]. That is pass-or-reject work on joints, not wall-loss trending, and it does not belong in a thickness twin.",
+    "What does belong is the equipment that keeps industry on the Peninsula running: steam boilers, air receivers and other pressure vessels, heat exchangers and condensers, fuel tanks and the piping between them. These are inspected on cycles, read at the same points each time, and judged on how much wall they have lost. Plants, hospitals, institutions and commercial buildings across the Peninsula all carry equipment of this kind.",
+    "For an NDT company in Newport News, the twin is therefore a tool for the commercial and plant side of the business, running alongside any Navy weld inspection work rather than replacing its records."
+   ],
+   "table": {
+    "caption": "Newport News assets and the built-in model",
+    "head": [
+     "Asset",
+     "Survey pattern",
+     "Model"
+    ],
+    "rows": [
+     [
+      "Steam boilers in plants and hospitals",
+      "Tube and drum readings at numbered zones",
+      "Boiler"
+     ],
+     [
+      "Air receivers and pressure vessels",
+      "Shell and head readings at fixed points",
+      "Custom GLB upload"
+     ],
+     [
+      "Shell-and-tube exchangers",
+      "Tube ID, axial position, clock position, nominal, measured",
+      "Heat exchanger"
+     ],
+     [
+      "Steam surface condensers",
+      "Tube or zone readings",
+      "Condenser"
+     ],
+     [
+      "Fuel oil and product tanks",
+      "Shell UT by height and position",
+      "Storage tank"
+     ],
+     [
+      "Utility and transfer piping",
+      "Fixed monitoring locations by clock position",
+      "Pipeline"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "boilers",
+   "h2": "Boilers and pressure vessels under Virginia DOLI",
+   "paragraphs": [
+    "Virginia's Department of Labor and Industry runs the state boiler and pressure vessel programme. Objects must be built to the ASME code and registered unless exempt; high-pressure boilers are inspected internally and externally every year and pressure vessels every two years, by insurance, contract or qualified owner-user inspectors [3]. Thickness readings and surface crack testing from NDT providers support those inspections.",
+    "A twin per boiler or vessel gives the inspector a quick view of the owner's latest wall data at each certificate visit, and gives the owner a record that survives a change of insurer or contractor. For boilers, load readings by tube or zone into the boiler model: rows for the tubes or zones read, columns for the positions along them. Use the plant's own tube numbering and keep the zone map with the inspection file so the next technician reads the same spots.",
+    "Air receivers and other small vessels do not have their own built-in model. Where an owner wants a 3D view of a particular vessel, upload it as a custom GLB model. Keep the reading point numbering on the vessel drawing the same from survey to survey either way; the value of the twin is in comparing like with like."
+   ],
+   "bullets": [
+    "Name each twin with the state registration or owner's equipment number.",
+    "Record the nominal thickness from the data report, not from an old survey.",
+    "Note which readings were taken through paint and which on bare metal.",
+    "Export the PDF for the inspector and keep the CSV or JSON in the owner's archive."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Fuel tanks and Virginia's storage tank rule",
+   "paragraphs": [
+    "Virginia sets hard inspection dates for large oil storage. Under 9VAC25-91-130, facilities with an aggregate capacity of one million gallons or more must have each aboveground tank reinspected externally every five years, and tanks of 12,000 gallons or more internally every ten years, following API 653, STI-SP001 or an approved procedure [4]. Inspections must be done by a person certified to conduct them, and results kept at the facility for the life of the tank [4]. Where construction allows external access to the tank bottom, nondestructive testing may replace the internal inspection [4].",
+    "Smaller facilities still have federal duties. 40 CFR 112.8 requires each aboveground oil container to be tested or inspected for integrity on a regular schedule and after material repairs, and regular inspection of aboveground valves and piping [5]. Fuel oil tanks at plants and institutions on the Peninsula fall into one rule or the other.",
+    "A \"life of the tank\" record requirement suits a saved twin well [4]. Each five-year external inspection can add a new shell survey to the same asset, laid out with a Location column for heights (h1, h2 ...) and reading columns for positions around the shell (S1, S2 ...). Save the Excel sheet as CSV before upload; direct .xlsx upload is not supported. The [API 653 inspector](https://atlantisndt.com/api-653-training) who signs the inspection still owns the conclusions; the twin is the visual record of the readings behind them."
+   ]
+  },
+  {
+   "id": "yorktown",
+   "h2": "The Yorktown terminal across the county line",
+   "paragraphs": [
+    "The largest tank site near Newport News has a changing history. The former Yorktown refinery in York County stopped refining in 2010 and then ran as a fuel storage and distribution terminal, according to EPA [8]. When Plains bought it, the owner described a renovation that included modernising tanks, piping, rail and the dock, to stage gasoline, diesel, butane, ethanol and crude oil for Hampton Roads [7]. EPA's July 2026 stewardship report lists the site in caretaker status, with an inspector noting no indication that tanks were active [8].",
+    "A site in that condition shows why saved data matters. If tanks return to service or are sold, the buyer will want the last shell surveys in a form that can be compared with new readings. A twin exported as PDF, CSV and GLB is easy to hand over with the rest of the asset records, and it shows clearly where shell plate was thin when the tank was last read."
+   ]
+  },
+  {
+   "id": "exchangers",
+   "h2": "Exchangers, condensers and utility piping",
+   "paragraphs": [
+    "Heat exchangers and condensers are common in steam plants and process systems across the Peninsula. Tube data loads into the heat exchanger model one reading per row: tube ID, axial position along the tube, clock position, nominal thickness and measured thickness. If the inspection method reports wall loss rather than remaining thickness, convert it first so the colour bands work from the nominal value. Condenser surveys use the condenser model with rows by tube or zone.",
+    "Utility and transfer piping goes into the pipeline model with fixed monitoring locations as rows and clock positions as columns. Concentrate locations where loss tends to start on the waterfront: at supports, at the soil-to-air interface and at low points in insulated runs. Where a process holds highly hazardous chemicals above OSHA thresholds, each inspection must be documented with the date, inspector, equipment identifier, description and results [6]; build those fields into the twin name and the exported report."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A Newport News survey, step by step",
+   "paragraphs": [
+    "Field practice stays the same; the twin changes the deliverable. A standard routine keeps data clean from job to job."
+   ],
+   "bullets": [
+    "Agree the reading grid and equipment numbering with the owner before mobilising.",
+    "Record readings in Excel in the layout for the chosen model and save as CSV.",
+    "Open the saved twin for the asset, or create it from a built-in model or a GLB upload.",
+    "Enter the nominal thickness and set the minor, moderate, severe and critical bands.",
+    "Check the colour map for gaps and typing errors before leaving site.",
+    "Export the PDF report, CSV or JSON data and the GLB model, and file them with the inspection report."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "What the colours mean, and what the tool leaves to the inspector",
+   "paragraphs": [
+    "Each reading is compared with the nominal thickness you enter and coloured by percentage wall loss. The four bands can be adjusted, and they should be set per asset: a thick tank shell and a thin boiler tube cannot share one set of limits. Tie the critical band to the owner's action level for that component, and print the limits in the report.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. For vessels those come from the inspector working under API 510, for tanks under API 653, and for boilers under the boiler code and the state programme. Owners preparing staff for vessel inspection roles can look at [API 510 exam preparation](https://atlantisndt.com/api-510-training); the twin then gives those inspectors a clear picture of the readings they are judging."
+   ]
+  },
+  {
+   "id": "storms",
+   "h2": "Surge, salt water and insulation",
+   "paragraphs": [
+    "The city's waterfront is exposed on two sides, to the James and to Hampton Roads. Hurricane Isabel in September 2003 pushed water to 7.9 feet above mean lower low water at the Sewells Point gauge, and the York River gauge at Gloucester Point showed a surge of 6.4 feet, according to the National Weather Service [9]. Low-lying tanks, pipe racks and boiler rooms on the waterfront can be flooded with salt water in a storm like that.",
+    "Saltwater-soaked insulation holds moisture against steel and starts corrosion under insulation that is invisible from outside. A twin with a complete survey on file before the season is the baseline; after a flood, open insulation at the low points and supports, re-read the same locations and load them as a new survey of the same asset. The colour change shows where wetting has begun to cost wall."
+   ]
+  },
+  {
+   "id": "who",
+   "h2": "For Peninsula NDT companies and owners",
+   "paragraphs": [
+    "For NDT companies, the twin is a free way to hand over thickness surveys that clients can read, and to keep the grid attached to each asset for the next visit. Firms that lack a Level III to approve their thickness procedure can use an [outsourced ASNT NDT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii). Any radiography used alongside gauging, such as profile shots of small-bore lines, is licensed by the Virginia Department of Health or worked under its reciprocity [10].",
+    "For owners, write the twin into the scope: the grid, the CSV layout, the nominal thicknesses, the band limits and the files to be delivered. That way a new contractor in five years can load readings into the same asset history, and the state inspector, the insurer and the plant engineer all see the same picture.",
+    "A sensible start is one asset class. Pick the boilers or the fuel tanks at one site, build a twin for each from the most recent survey, and add the next survey to the same twins when it is due. After two rounds the owner can see which items are changing and which are stable, and the contractor has a grid that any qualified technician can follow."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Newport News firms?",
+   "a": "Yes. It is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I use it for Navy ship weld inspection?",
+   "a": "No. Weld examination to NAVSEA requirements is accept-or-reject work on joints [2]. The twin is for wall thickness surveys of tanks, piping, exchangers, boilers and condensers, or a custom GLB model."
+  },
+  {
+   "q": "How often are boilers and pressure vessels inspected in Virginia?",
+   "a": "High-pressure boilers internally and externally every year, and pressure vessels every two years [3]."
+  },
+  {
+   "q": "What does Virginia require for large oil tanks?",
+   "a": "At facilities of one million gallons or more, an external inspection every five years and an internal every ten for tanks of 12,000 gallons or more, to API 653 or STI-SP001 [4]."
+  },
+  {
+   "q": "Can I upload my Excel thickness sheet?",
+   "a": "Save it as CSV first. Direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Does the tool calculate remaining life?",
+   "a": "No. It shows wall loss against nominal. Remaining life, corrosion rate, minimum thickness and intervals are set by the qualified inspector under the applicable code."
+  },
+  {
+   "q": "What happens to the Yorktown terminal tanks?",
+   "a": "EPA's July 2026 report lists the former refinery and terminal in caretaker status, with no indication that tanks were active [8]."
+  },
+  {
+   "q": "What files can I export?",
+   "a": "A PDF report, the data as CSV or JSON, and the 3D model as a GLB file."
+  }
+ ],
+ "references": [
+  {
+   "title": "HII — Newport News Shipbuilding fact file (May 2023)",
+   "url": "https://hii.com/wp-content/uploads/2023/04/Fact-File-NNS-May-2023.pdf"
+  },
+  {
+   "title": "NAVSEA T9074-AS-GIB-010/271 — Requirements for Nondestructive Testing Methods (HII document library)",
+   "url": "https://www.hii.com/documents/navsea-tech-pub-t9074-as-gib-010-271"
+  },
+  {
+   "title": "Virginia DOLI — Boiler and Pressure Vessel Safety",
+   "url": "https://doli.virginia.gov/boiler-pressure-vessel-safety/"
+  },
+  {
+   "title": "Virginia Administrative Code 9VAC25-91-130 — Pollution prevention requirements for aboveground storage tanks",
+   "url": "https://law.lis.virginia.gov/admincode/title9/agency25/chapter91/section130/"
+  },
+  {
+   "title": "eCFR — 40 CFR 112.8 Spill prevention, control and countermeasure plan requirements for onshore facilities",
+   "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-D/part-112/subpart-B/section-112.8"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119 Process safety management of highly hazardous chemicals",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "Tank Terminals — Former refinery reshaped as a transportation terminal (June 2012)",
+   "url": "https://tankterminals.com/?p=20121"
+  },
+  {
+   "title": "US EPA — Long-term stewardship report, Plains Marketing / former Western Refining Yorktown (July 2026)",
+   "url": "https://www.epa.gov/system/files/documents/2026-08/plains-marketing-western-refining-giant-yorktown-lts-report-july-2026.pdf"
+  },
+  {
+   "title": "National Weather Service Wakefield — Hurricane Isabel, September 18, 2003",
+   "url": "https://www.weather.gov/akq/isabel_2003"
+  },
+  {
+   "title": "Virginia Department of Health — Radioactive Materials Program",
+   "url": "https://www.vdh.virginia.gov/radiological-health/radiological-health/materials/"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Norfolk",
+   "href": "/digital-twin-reporting/norfolk-va"
+  },
+  {
+   "name": "Charleston",
+   "href": "/digital-twin-reporting/charleston-sc"
+  },
+  {
+   "name": "Savannah",
+   "href": "/digital-twin-reporting/savannah-ga"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Newport News",
+   "href": "/ndt-services/newport-news-va"
+  },
+  {
+   "label": "Digital twin reporting",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free calibration reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Free NDT ERP",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

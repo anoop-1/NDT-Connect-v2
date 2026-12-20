@@ -1,0 +1,315 @@
+{
+ "slug": "perth-au",
+ "kind": "city",
+ "city": "Perth",
+ "region": "Western Australia",
+ "country": "Australia",
+ "countrySlug": "australia",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Tank, Pipeline and Process Plant Reporting in Perth and Kwinana, Western Australia",
+ "metaTitle": "Digital Twin NDT Reports in Perth & Kwinana, WA",
+ "description": "Turn UT thickness surveys from Kwinana tanks, process plant, pipelines and jetties into colour-coded 3D twins. Free for Perth NDT providers and asset owners.",
+ "quickAnswer": "Kwinana, 30 minutes south of Perth, is the core of the Western Trade Coast, Western Australia's main heavy industrial area, with refineries, chemical plants, power stations and a deep-water bulk port [1]. Tanks, process vessels, exchangers, pipelines and jetty lines there are licensed and audited under WA's dangerous goods law [5][7]. Digital Twin Reporting by Atlantis NDT turns each ultrasonic thickness survey into a colour-coded 3D model saved to your account, with PDF, CSV, JSON and GLB exports. It is free to try for Perth NDT providers and asset owners.",
+ "keyFacts": [
+  {
+   "label": "Industrial area",
+   "value": "Western Trade Coast: $14.8 billion contribution to WA, 42,900 direct FTE jobs [1]"
+  },
+  {
+   "label": "Origins",
+   "value": "BP Kwinana oil refinery, the area's first entrant, opened in 1955 [1]"
+  },
+  {
+   "label": "Port",
+   "value": "Kwinana Bulk Jetty handles many of WA's fuels, fertilisers and chemicals [4]"
+  },
+  {
+   "label": "Onshore regulator",
+   "value": "WorkSafe, part of LGIRS (formed 1 July 2025), administers dangerous goods law [7][8]"
+  },
+  {
+   "label": "Offshore regulator",
+   "value": "NOPSEMA for offshore energy operations in Commonwealth waters [10]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Fuel and chemical storage tanks",
+  "Process vessels and exchangers",
+  "Gas and product pipelines",
+  "Jetty and transfer piping",
+  "Power station boilers and condensers"
+ ],
+ "sections": [
+  {
+   "id": "wtc",
+   "h2": "The Western Trade Coast",
+   "paragraphs": [
+    "Most of the Perth region's heavy industry sits on the Western Trade Coast, about 30 minutes south of the Perth CBD. The Kwinana Industries Council describes it as Western Australia's premier industrial area, made up of four estates: the Kwinana Industrial Area, the Rockingham Industry Zone, the Australian Marine Complex and Latitude 32 [1]. It credits the coast with a $14.8 billion contribution to the state economy and 42,900 direct full-time equivalent jobs [1].",
+    "The Kwinana Industrial Area is the heavy-industry core. Its first entrant was the BP Kwinana oil refinery, opened in 1955, and it has since hosted petroleum and minerals refineries, power stations, chemical plants, cement works and a busy deep-water bulk port [1]. Its history includes an alumina refinery opened in 1963 and later expanded to a five-unit plant, a nickel refinery begun in 1968, and the Kwinana Power Station, opened in 1970 [2].",
+    "The council lists members that range from gas and chemical producers to engineering and inspection firms, including the operator of the Dampier to Bunbury Natural Gas Pipeline [3]. For an inspection contractor, that mix means tanks, pressure vessels, exchangers, boilers, pipelines and jetty lines within a short drive of each other."
+   ],
+   "table": {
+    "caption": "Kwinana assets that generate thickness data",
+    "head": [
+     "Asset group",
+     "What is there (cited)",
+     "Typical twin model"
+    ],
+    "rows": [
+     [
+      "Fuel and chemical storage",
+      "Fuels, fertilisers and chemicals moving over Kwinana Bulk Jetty [4]",
+      "Storage tank"
+     ],
+     [
+      "Refineries and chemical plants",
+      "Petroleum and minerals refineries, chemical plants [1]",
+      "Heat exchanger, pipeline, custom GLB vessel"
+     ],
+     [
+      "Power generation",
+      "Power stations in the industrial area [1][2]",
+      "Boiler, condenser"
+     ],
+     [
+      "Gas transmission",
+      "DBNGP (WA) is a council member [3]",
+      "Pipeline"
+     ],
+     [
+      "Registered DG pipelines",
+      "Pipelines carrying dangerous goods must be registered [5]",
+      "Pipeline"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "port",
+   "h2": "The jetty and the product that crosses it",
+   "paragraphs": [
+    "In November 2026 the Kwinana Industries Council welcomed a state government expression of interest to add capacity at Kwinana Bulk Jetty, which it describes as one of Western Australia's most important common-user assets, handling many of the fuels, fertilisers and chemicals that keep the state moving [4]. The council says capacity constraints there have created inefficiencies for years [4].",
+    "Jetty and transfer piping is a classic thickness survey job: marine exposure, product service, and supports where water collects. Load it as a pipeline twin, one row per location and one column per circumferential point. If capacity work goes ahead, new and modified lines are the moment to collect a baseline survey before they enter service."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Western Australian rules behind the surveys",
+   "paragraphs": [
+    "Onshore, dangerous goods storage and handling in Western Australia is regulated under the Dangerous Goods Safety Act 2004 and the Dangerous Goods Safety (Storage and Handling of Non-explosives) Regulations 2007 [7]. A site must be licensed where dangerous goods are stored or handled above the manifest quantities, unless exempt, and a dangerous goods pipeline must be registered before it is operated [5]. Sites holding specified dangerous goods above threshold quantities are major hazard facilities and must prepare and keep up a safety report [6].",
+    "WorkSafe administers those laws as part of the Department of Local Government, Industry Regulation and Safety, which was formed on 1 July 2025 [8]. WorkSafe says its storage and handling inspections audit documents including maintenance records, risk assessments and incident reports [7]. A thickness history attached to each tank and line is part of a maintenance record that stands up to that audit.",
+    "Onshore petroleum operations need a safety case in force before work starts under the WHS petroleum and geothermal energy regulations of 2022 [9]. Offshore, NOPSEMA regulates health and safety, structural and well integrity and environmental management for offshore energy operations in Commonwealth waters [10]. Many owners also follow API 653, the standard behind API's aboveground storage tank inspector certification [11]."
+   ],
+   "bullets": [
+    "**Dangerous Goods Safety Act 2004** and the 2007 storage and handling regulations [7].",
+    "**Site licence** above manifest quantities; **registration** for dangerous goods pipelines [5].",
+    "**Major hazard facilities:** safety report required [6].",
+    "**Petroleum operations:** safety case under the WHS PAGEO Regulations 2022 [9].",
+    "**Offshore:** NOPSEMA in Commonwealth waters [10]."
+   ]
+  },
+  {
+   "id": "what",
+   "h2": "What Digital Twin Reporting does",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT is a free web tool at dt.atlantisndt.com for NDT providers and oil and gas asset owners. With a free Atlantis account you pick a built-in model (storage tank, heat exchanger, pipeline, boiler or condenser) or upload a custom GLB model, and attach ultrasonic thickness readings as a CSV file.",
+    "The tool compares every reading with the nominal thickness you enter and colours the wall loss on the 3D model in minor, moderate, severe and critical bands. You set where each band starts. Twins are saved to your account, and you can export a PDF report, the data as CSV or JSON, and the model as a GLB file.",
+    "It does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Those stay with the competent inspector and the owner's engineer under the code and licence conditions that apply."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank shells in Kwinana",
+   "paragraphs": [
+    "The storage tank model takes a CSV with a Location column (h1, h2 and so on for each course or height) and reading columns S1, S2 and onward around the circumference. Agree the grid with the owner and keep it fixed from survey to survey, so each new twin can be opened beside the last.",
+    "Coastal tanks at Kwinana face salt-laden wind and long, hot summers. Loss tends to collect at the bottom course, under wind girders and at coating failures, and a fixed grid shows those patterns clearly over several surveys. Floor scan results are a different data set; this tool takes UT thickness readings in its CSV layouts."
+   ]
+  },
+  {
+   "id": "plant",
+   "h2": "Process plant, power stations and exchangers",
+   "paragraphs": [
+    "Refinery and chemical plant exchangers load on the heat exchanger model with tube ID, axial position, clock position, nominal and measured values per row. Power station boilers and condensers each have their own built-in model, so tube and shell readings from successive outages land on the same shape. Vessels that do not match a built-in model can be uploaded once as a GLB and reused.",
+    "Pressure equipment in process plants is usually inspected to a written scheme the owner maintains. The twin does not replace that scheme; it makes the thickness part of it easy to brief to operations and to the next contractor."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From gauge to twin on a Kwinana job",
+   "paragraphs": [
+    "Most crews record readings on a gauge or data logger and tidy them in Excel. The tool takes CSV only, so save the sheet as CSV before upload; .xlsx files are not supported. Measurements should follow a written procedure based on a recognised practice such as ASTM E797, which covers contact pulse-echo thickness measurement on materials up to 93 °C [12]. Hot lines and boiler casings need a procedure written for high-temperature work."
+   ],
+   "bullets": [
+    "Agree the grid and nominal values with the owner before mobilising.",
+    "Record where each nominal came from (drawing, data sheet, schedule).",
+    "Upload, check the model for obvious entry errors, then set the bands.",
+    "Export the PDF for the licence file and keep the CSV or JSON as the raw record."
+   ]
+  },
+  {
+   "id": "audit",
+   "h2": "Preparing for a WorkSafe inspection, and what the client receives",
+   "paragraphs": [
+    "WorkSafe publishes guidance on what its dangerous goods officers look at during a storage and handling inspection or audit. The list includes the emergency plan, induction and training records, safety data sheets, maintenance records, the manifest and site plan, risk assessments and incident reports, and it advises keeping them easy to reach [7]. The same page describes accredited dangerous goods consultants, approved by the department's Chief Officer to assess and endorse licence applications and able to help a company prepare for an inspection [7].",
+    "Thickness surveys fall under maintenance records. A folder of PDF exports, one per tank or line per survey, with the CSV or JSON behind each, is easy for an officer to follow. It also helps the consultant or engineer who reviews the risk assessment see which assets are thinning and which are stable.",
+    "A short, repeatable package works best. It holds the PDF report with the colour-coded model and the reading table, the CSV or JSON file, and the GLB model if the owner wants to view it in its own software. The report states the nominal thickness used for each component, the band limits, the gauge and procedure, the surface condition and the survey date.",
+    "It does not hold a tool-generated remaining life or next inspection date, because the twin does not produce them. Where a client's scheme or safety report calls for those figures, they come from the competent inspector's own calculation."
+   ],
+   "bullets": [
+    "One twin per asset per survey, named with the site's tag numbers.",
+    "PDF export filed with the maintenance records for the licence.",
+    "CSV or JSON kept as the raw data behind each report.",
+    "Band limits and nominal sources stated on every report."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Wall loss bands and survey-to-survey comparison",
+   "paragraphs": [
+    "Band limits are adjustable. Start with percentage loss from nominal and tighten the moderate band for jetty lines, tank bottoms and chemical service where loss moves faster. Keep one set of limits per owner and print it on every report, so colours mean the same thing at the next survey and in front of a WorkSafe officer.",
+    "Each twin stays in the account, so a survey from this year can be opened beside last year's on the same tank or line. The comparison is visual: the tool does not compute a rate. It still tells the owner at a glance which assets have changed most, and it gives the inspector a clear place to start the calculation that the licence or safety case relies on."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Perth NDT companies",
+   "paragraphs": [
+    "A twin lets a Perth contractor give Kwinana clients a clear 3D deliverable at no cost. Technicians building their skills can use [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online), and inspectors working on tank programmes that follow API 653 can review [API 653 exam preparation](https://atlantisndt.com/api-653-training).",
+    "Keep reports factual: readings, locations, nominal values, procedure and band limits. Leave remaining life, corrosion rates and intervals to the competent inspector, and keep the same grid and band limits for each client from one survey to the next."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For Kwinana asset owners",
+   "paragraphs": [
+    "Ask each contractor for CSV in an agreed layout and load every survey into one account, so tanks, lines and plant sit together. Over a few cycles the twins become a visual maintenance history that supports licence audits and safety report reviews. For help structuring the inspection programme, see [outsourced ASNT Level III consulting](https://atlantisndt.com/consulting/ndt-consulting-level-iii).",
+    "Find or brief local providers through NDT-Connect, and use the free tools below to keep certificates and gauge calibration current."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Perth contractors and owners?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Who regulates dangerous goods storage at Kwinana?",
+   "a": "WorkSafe, within the Department of Local Government, Industry Regulation and Safety, under the Dangerous Goods Safety Act 2004 and the 2007 storage and handling regulations [7][8]."
+  },
+  {
+   "q": "Do dangerous goods pipelines need to be registered in WA?",
+   "a": "Yes. A dangerous goods pipeline must be registered before it is operated [5]."
+  },
+  {
+   "q": "Does the twin calculate remaining life for a licence audit?",
+   "a": "No. It shows wall loss against the nominal you enter. Remaining life, corrosion rate and intervals are calculated by the competent inspector."
+  },
+  {
+   "q": "Can I upload an .xlsx file?",
+   "a": "No. Save the sheet as CSV first."
+  },
+  {
+   "q": "Can I model a vessel or jetty manifold that is not a built-in shape?",
+   "a": "Yes. Upload a GLB model and reuse it for later surveys."
+  },
+  {
+   "q": "When is a Kwinana site a major hazard facility?",
+   "a": "When it stores, handles or processes specified dangerous goods above threshold quantities; the operator must then prepare and keep up a safety report [6]."
+  },
+  {
+   "q": "What exports are available?",
+   "a": "A PDF report, the data as CSV or JSON, and the 3D model as a GLB file."
+  }
+ ],
+ "references": [
+  {
+   "title": "Kwinana Industries Council — Industry and synergies (Western Trade Coast)",
+   "url": "https://kic.org.au/advocacy/industry-and-synergies/"
+  },
+  {
+   "title": "Kwinana Industries Council — History",
+   "url": "https://kic.org.au/history/"
+  },
+  {
+   "title": "Kwinana Industries Council — Members",
+   "url": "https://kic.org.au/members/"
+  },
+  {
+   "title": "Kwinana Industries Council — Kwinana industry welcomes move to unlock additional capacity at Kwinana Bulk Jetty (6 November 2026)",
+   "url": "https://kic.org.au/wp-content/uploads/2026/11/06112026-Kwinana-industry-welcomes-move-to-unlock-additional-capacity-at-Kwinana-Bulk-Jetty.pdf"
+  },
+  {
+   "title": "WorkSafe WA — Storage and handling of dangerous goods",
+   "url": "https://www.worksafe.wa.gov.au/storage-and-handling-dangerous-goods"
+  },
+  {
+   "title": "WorkSafe WA — Major hazard facilities",
+   "url": "https://www.worksafe.wa.gov.au/major-hazard-facilities"
+  },
+  {
+   "title": "WorkSafe WA — Preparing for a dangerous goods storage and handling inspection or audit",
+   "url": "https://www.worksafe.wa.gov.au/preparing-dangerous-goods-storage-and-handling-inspection-or-audit"
+  },
+  {
+   "title": "Government of Western Australia — About the Department of Local Government, Industry Regulation and Safety",
+   "url": "https://www.wa.gov.au/organisation/department-of-local-government-industry-regulation-and-safety/about-the-department-of-local-government-industry-regulation-and-safety"
+  },
+  {
+   "title": "WorkSafe WA — Petroleum and geothermal energy operations",
+   "url": "https://www.worksafe.wa.gov.au/petroleum-and-geothermal-energy-operations"
+  },
+  {
+   "title": "NOPSEMA — About",
+   "url": "https://www.nopsema.gov.au/about"
+  },
+  {
+   "title": "API — API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Singapore",
+   "href": "/digital-twin-reporting/singapore-sg"
+  },
+  {
+   "name": "Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Perth",
+   "href": "/ndt-services/perth-au"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free certificate manager",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "Free calibration reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

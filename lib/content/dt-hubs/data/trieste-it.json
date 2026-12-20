@@ -1,0 +1,313 @@
+{
+ "slug": "trieste-it",
+ "kind": "city",
+ "city": "Trieste",
+ "region": "Friuli Venezia Giulia",
+ "country": "Italy",
+ "countrySlug": "italy",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Crude Tank and Transfer Line Reporting in Trieste, Italy",
+ "metaTitle": "Digital Twin NDT Reporting in Trieste, Italy",
+ "description": "Map UT shell surveys from the San Dorligo della Valle tank farm and SIOT transfer lines onto 3D twins. Free for NDT providers and crude terminal owners.",
+ "quickAnswer": "Trieste is a crude transit port. The TAL Group's marine terminal handles about 450 tankers and 40 million tonnes of crude a year [2], the San Dorligo della Valle tank farm holds 32 tanks with more than 2 million m³ of capacity [3], and the Transalpine Pipeline carries crude about 753 km to refineries in Austria, the Czech Republic and southern Germany [3]. Digital Twin Reporting by Atlantis NDT places repeat shell and line thickness readings on a 3D model, colours wall loss against nominal and exports PDF, CSV or JSON. Inspectors still make the fitness decisions.",
+ "keyFacts": [
+  {
+   "label": "Port volume",
+   "value": "45.2 million t Jan to Sep 2026, of which liquid bulk 32.3 million t [1]"
+  },
+  {
+   "label": "Marine terminal",
+   "value": "Two piers, four berths, about 450 ships and 40 million t of crude a year [2]"
+  },
+  {
+   "label": "Transfer lines",
+   "value": "One pipe per berth to the tank farm about 5 km away [2]"
+  },
+  {
+   "label": "Tank farm",
+   "value": "San Dorligo della Valle: 32 tanks holding more than 2 million m³ [3]"
+  },
+  {
+   "label": "Pipeline",
+   "value": "Transalpine Pipeline, about 753 km, built 1967, eight refineries supplied [3]"
+  },
+  {
+   "label": "Twin models",
+   "value": "Tank, heat exchanger, pipeline, boiler, condenser, or custom GLB"
+  }
+ ],
+ "industries": [
+  "Crude oil terminals",
+  "Tank storage",
+  "Crude pipelines",
+  "Jetties and marine steel",
+  "Shipbuilding",
+  "Port cranes"
+ ],
+ "sections": [
+  {
+   "id": "transit",
+   "h2": "A transit port with a simple asset chain",
+   "paragraphs": [
+    "Of the 45.2 million tonnes that passed through Trieste in the first nine months of 2026, 32.3 million tonnes were liquid bulk [1]. Almost all of that is crude moving through one chain: tanker, pier, transfer line, tank, pipeline. That simplicity makes Trieste a clear case for digital twin reporting. The same tanks and lines are surveyed for wall loss every cycle, and the questions asked of the data are always the same ones: where is the shell thinning, and is any part of the transfer lines losing wall faster than the rest?",
+    "TAL's marine terminal can discharge four tankers at the same time across two double-berth piers: the 476 m Pier 1 for ships up to 190,000 tonnes and the 490 m Pier 2 for ships up to 210,000 tonnes [2]. By TAL's count, around 450 tankers a year bring some 40 million tonnes of crude, about seven tenths of all traffic in the port [2]."
+   ]
+  },
+  {
+   "id": "tool",
+   "h2": "What the twin does",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT is a browser tool at dt.atlantisndt.com, free to try for NDT providers and oil and gas asset owners with a free Atlantis account. It has built-in models for a storage tank, a heat exchanger, a pipeline, a boiler and a condenser, and accepts a custom GLB model for other shapes such as a pier head or a pump station manifold.",
+    "Readings are uploaded as a CSV file. Excel sheets have to be saved as CSV, because .xlsx upload is not supported. After you enter the nominal thickness, the model shows wall loss in minor, moderate, severe and critical colours, with limits you choose. Twins are saved to your account and export as a PDF report, CSV or JSON data, or a GLB model.",
+    "The twin does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Those judgements stay with the qualified inspector and the inspecting body."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Thirty-two tanks at San Dorligo della Valle",
+   "paragraphs": [
+    "OMV puts the San Dorligo della Valle farm at 32 tanks and over two million cubic metres of storage [3]. A crude farm that receives cargo around the clock takes tanks out of service one at a time, so each tank's shell survey arrives years apart from the last. That gap is exactly where twins help: by the time a tank is opened again, the people who read the previous report have often moved on.",
+    "EEMUA 159, the guide to inspection, maintenance and repair of above ground flat bottomed tanks, has sections on shell measurement, bottom measurement and evaluating shell inspection data [9]. API 653, the standard behind API's aboveground storage tank inspector certification [11], is another reference some operators use. The twin works with either: it holds the readings in the shape of the tank, and the inspector applies the standard.",
+    "For 32 tanks, a naming rule set on day one saves confusion for decades. Use the farm's own tank numbers, add the survey year, and never overwrite an earlier twin. After two cycles, the library shows every tank's shell history in the same colours."
+   ],
+   "table": {
+    "caption": "Example shell CSV for one crude tank (values illustrative)",
+    "head": [
+     "Location",
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5"
+    ],
+    "rows": [
+     [
+      "h1",
+      "22.4",
+      "22.1",
+      "21.6",
+      "22.3",
+      "22.0"
+     ],
+     [
+      "h2",
+      "19.0",
+      "19.1",
+      "18.8",
+      "19.0",
+      "18.9"
+     ],
+     [
+      "h3",
+      "15.6",
+      "15.5",
+      "15.6",
+      "15.4",
+      "15.6"
+     ],
+     [
+      "h4",
+      "12.3",
+      "12.4",
+      "12.2",
+      "12.3",
+      "12.3"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "csv",
+   "h2": "Laying out a shell survey for upload",
+   "paragraphs": [
+    "The tank model expects one CSV per survey. The first column, Location, holds the height bands: h1 for the band on the bottom course, then h2, h3 and upwards. The next columns, S1, S2, S3 and onwards, hold the readings at each station around the circumference. Choose a fixed datum for S1, usually the shell manway or a nozzle, and number the stations the same way every time.",
+    "Enter the nominal for each course from the tank drawing, or the corroded baseline the inspector has agreed, and say which in the report. Bottom courses on crude tanks often carry the most loss because water and sediment collect there, so dense readings on h1 pay off. Floor results from magnetic flux leakage scanning stay in the floor report; the twin is for shell and, where gridded, roof plates.",
+    "Manual pulse-echo readings follow ASTM E797/E797M, which applies to materials with constant sound velocity up to 93 °C (200 °F) [10]. Crude tanks normally run far below that limit, so ambient technique applies, but surface preparation on weathered paint still matters."
+   ],
+   "bullets": [
+    "**Location:** h1, h2, h3 from bottom to top.",
+    "**Stations:** S1, S2, S3 from a fixed datum, same direction every time.",
+    "**Nominal:** per course, from the drawing or an agreed baseline.",
+    "**File type:** CSV only; save Excel sheets as CSV before upload."
+   ]
+  },
+  {
+   "id": "lines",
+   "h2": "Pier-to-farm transfer lines",
+   "paragraphs": [
+    "Tankers discharge with their own pumps, and every berth is served by a dedicated pipe running roughly 5 km to the farm [2]. Four transfer lines of that length, crossing from the coast inland, are ideal pipeline twins. Readings go in by location along each line, with supports, crossings and low points marked. A new twin each campaign shows whether wall loss is concentrated near the coast, where salt air is worst, or spread along the route.",
+    "Name each line twin after its berth, for example Pier 1 north, so the history stays tied to the right pipe. Where the line runs on a jetty, readings near the waterline usually show colour first, and a GLB model of the jetty section can carry readings on the supporting steel as well."
+   ]
+  },
+  {
+   "id": "tal",
+   "h2": "The Transalpine Pipeline and PED scope",
+   "paragraphs": [
+    "Leaving the farm, the crude travels through the Transalpine Pipeline, a line of roughly 753 km dating from 1967, to eight refineries across Austria, the Czech Republic and southern Germany, Schwechat and Burghausen among them [3]. Above-ground sections and stations along the first part of the route can be held as pipeline twins in the same way as the transfer lines.",
+    "The Pressure Equipment Directive does not cover pipelines that convey fluid to or from an installation, from the last isolation device inside it, and it excludes ships [7]. Inside the terminal fence, Italian rules on pressure equipment in service under DM 329/2004 cover checks at commissioning, periodic checks, requalification and checks after repair [5]. A twin does not decide which regime applies; it holds the readings, and the report says which framework the survey supports."
+   ]
+  },
+  {
+   "id": "marine",
+   "h2": "Jetty steel and the shipbuilding coast",
+   "paragraphs": [
+    "Pier steelwork, pipe supports and mooring structures lose wall in the splash zone. A GLB model of a pier section, built from the as-built drawings, lets readings be placed by bent, pile and elevation so the next survey can return to the same points. Wind limits often decide when jetty heads can be reached, so a short window should not be wasted reconstructing where the last readings were taken.",
+    "Down the coast, Fincantieri's Monfalcone yard covers about 815,000 m² and employs about 7,000 people a day including contractors [4]. Production inspection of new hulls is a weld examination task, not a wall-loss one, and hull gauging for class follows the classification society's rules. Owners who keep their own condition records of tanks or structures can hold them on a custom model."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "Comparing one tank across two outages",
+   "paragraphs": [
+    "Because the farm opens tanks one at a time, the most common use of a twin here is a two-way comparison: this outage against the last outage on the same tank. Open both twins side by side with identical band limits. Stations that stayed green need no discussion. Stations that moved from minor to moderate or worse are where the inspector will want extra readings, and finding them while the crew is still on the shell saves a second mobilisation.",
+    "The comparison also shows where readings are missing. A blank station on the new twin, where the old twin had a colour, is a question to settle on site: was the scaffold not built, was the surface not prepared, or could the probe not couple? Closing those gaps before the tank goes back into service keeps the record complete.",
+    "If the band limits are changed between campaigns, re-export the older twin with the new limits before comparing. Otherwise a colour change may reflect a change in settings rather than a change in wall. Printing the limits on every PDF makes this obvious to anyone reading the report years later.",
+    "Wind limits in a contractor's method statement can stop rope access and work at height on exposed shells and jetty heads. When a campaign has to pause, the twin built from the readings already taken shows exactly which bands and stations remain, so the crew can pick up where it stopped. Upload partial readings as a draft twin at the end of each shift, then replace it with the complete survey when the last band is measured, keeping only the final version in the library."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Certification and procedure support",
+   "paragraphs": [
+    "Italy certifies NDT personnel to ISO 9712, which covers ultrasonic and other methods [6]. CICPND notes that more than 20 accredited bodies certify NDT personnel in Italy [8]. Check each technician's method, level, sector and expiry before mobilisation; a twin built on uncertain readings is worse than no twin.",
+    "Terminal owners and contractors that want a written thickness or corrosion mapping procedure, tied to the standard they work to, can use [NDT procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development) or an [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii). Inspectors who interpret tank data to the US standard can prepare through [API 653 exam preparation](https://atlantisndt.com/api-653-training). Certification for Italian work still follows ISO 9712 [6]."
+   ]
+  },
+  {
+   "id": "routine",
+   "h2": "A checklist for Trieste twins",
+   "paragraphs": [
+    "The list below can go straight into a survey scope."
+   ],
+   "bullets": [
+    "Use existing tank and berth line numbers as twin names, plus the survey year.",
+    "Fix the S1 datum for each tank and the location order for each transfer line.",
+    "Make a CSV in the twin layout part of the deliverable.",
+    "Agree band limits with the inspecting body once and print them on every PDF.",
+    "Record gauge, probe, calibration and technician certificate [6].",
+    "Export the PDF for the inspection file and archive CSV or JSON."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For contractors and owners in Friuli Venezia Giulia",
+   "paragraphs": [
+    "Contractors can hand terminal engineers a survey that reads at a glance, and owners can keep every tank's history in one account however many contractors have worked on it.",
+    "NDT-Connect also offers free [digital NDT reporting](/free-tools/digital-ndt-reporting), a [certificate manager](/free-tools/certificate-manager), an [equipment tracker](/free-tools/equipment-tracker) and a [free NDT ERP](/free-erp). Local firms can [list their company free](/claim), and owners can [request a service](/request-service)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the tool free for Trieste terminal owners and NDT firms?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try Digital Twin Reporting free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can it hold all 32 tanks at San Dorligo della Valle?",
+   "a": "Yes. Each tank is a separate twin in your account. The farm has 32 tanks with more than 2 million m³ of capacity [3]."
+  },
+  {
+   "q": "Can I upload Excel thickness sheets?",
+   "a": "Save them as CSV first. Direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Does it calculate remaining life or corrosion rate?",
+   "a": "No. It does not calculate remaining life, corrosion rate, minimum thickness or inspection intervals."
+  },
+  {
+   "q": "Does the PED apply to the Transalpine Pipeline?",
+   "a": "Transport pipelines are outside the directive from the last isolation device of the installation they serve [7]."
+  },
+  {
+   "q": "Can I model a pier or jetty section?",
+   "a": "Yes, by uploading a GLB model. Built-in models are a storage tank, heat exchanger, pipeline, boiler and condenser."
+  },
+  {
+   "q": "What exports are available?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Genoa",
+   "href": "/digital-twin-reporting/genoa-it"
+  },
+  {
+   "name": "Marseille–Fos",
+   "href": "/digital-twin-reporting/marseille-fr"
+  },
+  {
+   "name": "Hamburg",
+   "href": "/digital-twin-reporting/hamburg-de"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Trieste",
+   "href": "/ndt-services/trieste-it"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Request an NDT service",
+   "href": "/request-service"
+  }
+ ],
+ "references": [
+  {
+   "title": "Splash247: Trieste container traffic jumps 22% but rail links remain under pressure",
+   "url": "https://splash247.com/trieste-container-traffic-jumps-22-but-rail-links-remain-under-pressure/"
+  },
+  {
+   "title": "TAL Group: Trieste marine terminal",
+   "url": "https://www.tal-oil.com/en/transalpine-pipeline/trieste"
+  },
+  {
+   "title": "OMV blog: Trieste crude oil terminal and Transalpine Pipeline",
+   "url": "https://blog.omv.com/en/trieste-crude-oil-terminal-and-transalpine-pipeline/"
+  },
+  {
+   "title": "Agenzia Nova: Fincantieri's two 800-ton cranes enter service in Monfalcone",
+   "url": "https://www.agenzianova.com/en/news/Fincantieri%27s-two-800-ton-cranes-enter-service-in-Monfalcone./"
+  },
+  {
+   "title": "Normattiva: DM 1 dicembre 2004, n. 329 (messa in servizio e utilizzazione delle attrezzature a pressione)",
+   "url": "https://www.normattiva.it/eli/id/2005/01/28/005G0017/CONSOLIDATED"
+  },
+  {
+   "title": "ISO 9712:2021 Non-destructive testing: qualification and certification of NDT personnel",
+   "url": "https://www.iso.org/standard/75614.html"
+  },
+  {
+   "title": "Directive 2014/68/EU (Pressure Equipment Directive), Article 1: scope",
+   "url": "https://www.legislation.gov.uk/eudr/2014/68/article/1/data.htm"
+  },
+  {
+   "title": "CICPND: Centro Italiano di Coordinamento per le Prove non Distruttive",
+   "url": "https://www.cicpnd.it/wp-content/uploads/2024/09/CICPND.pdf"
+  },
+  {
+   "title": "EEMUA Publication 159 — Above ground flat bottomed storage tanks: a guide to inspection, maintenance and repair (2025 contents)",
+   "url": "https://eemua.org/getattachment/fd947871-3ac5-40cc-86d8-28f00a82d9fe/Contents-EEMUA-Publication-159-Edition6-April-2025.pdf"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "API — API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  }
+ ]
+}

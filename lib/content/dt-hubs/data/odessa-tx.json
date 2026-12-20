@@ -1,0 +1,314 @@
+{
+ "slug": "odessa-tx",
+ "kind": "city",
+ "city": "Odessa",
+ "region": "Texas",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Gathering, Gas Processing and Tank Reporting in Odessa, Texas",
+ "metaTitle": "Digital Twin Tank & Pipeline Reports in Odessa, TX",
+ "description": "Turn Permian gathering line, gas plant vessel and tank battery UT thickness surveys from Odessa into color-coded 3D twins. Free for NDT firms and operators.",
+ "quickAnswer": "Odessa is a service and manufacturing hub for the Permian Basin, where ten counties produced 37% of US crude oil in 2024 [2][3]. Gathering lines, gas processing vessels, exchangers and tank batteries around the city need repeat ultrasonic thickness surveys, under Railroad Commission and PHMSA pipeline rules and OSHA process safety where it applies [5][6][8]. Digital Twin Reporting by Atlantis NDT turns each CSV survey into a color-coded 3D model saved to your account. It is free to try for Odessa NDT providers and operators.",
+ "keyFacts": [
+  {
+   "label": "Permian output",
+   "value": "Ten Permian counties averaged 4.8 million b/d in 2024, 37% of US crude [3]"
+  },
+  {
+   "label": "Local jobs",
+   "value": "Mining and construction: 20,300 of 85,600 non-farm jobs in Odessa, October 2026 [1]"
+  },
+  {
+   "label": "Gas takeaway",
+   "value": "Permian gas output more than doubled since 2018; Matterhorn Express adds 2.5 Bcf/d [4]"
+  },
+  {
+   "label": "Pipeline regulator",
+   "value": "Railroad Commission of Texas for intrastate lines, including regulated gathering [5]"
+  },
+  {
+   "label": "Gathering rule",
+   "value": "PHMSA rule brings at least 425,000 miles of gas gathering under federal oversight [6]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Gathering and flow lines",
+  "Gas processing vessels",
+  "Heat exchangers",
+  "Tank batteries",
+  "Compressor station piping",
+  "Utility boilers"
+ ],
+ "sections": [
+  {
+   "id": "hub",
+   "h2": "Odessa as a Permian working base",
+   "paragraphs": [
+    "Odessa's economic development corporation describes the city as an industrial hub for the Permian Basin, with manufacturers and service firms working close to their oilfield customers [2]. Its October 2026 employment table puts mining and construction at 20,300 of the city's 85,600 non-farm jobs, second only to services [1]. Chemical, fuel, paper, plastic and wood manufacturing together account for over $2.01 billion of annual revenue across 35 local businesses [2].",
+    "The basin those firms serve is the center of US oil growth. The US Energy Information Administration counts the Permian as covering 66 counties in Texas and New Mexico, and reports that ten of them produced 93% of US crude oil growth between 2020 and 2024 and averaged 4.8 million barrels per day in 2024, 37% of the national total [3]. Midland, Andrews, Ward and Loving counties in Texas are among the ten [3].",
+    "Gas follows the oil. EIA reports that Permian natural gas production has more than doubled since 2018, mostly associated gas, and that new pipelines such as the 2.5 Bcf/d Matterhorn Express were built to move it to the Gulf Coast [4]. Every barrel and every cubic foot passes through separators, tanks, gathering lines, compressor stations and gas plants before it reaches a long-haul pipe."
+   ],
+   "table": {
+    "caption": "Permian equipment around Odessa that generates thickness data",
+    "head": [
+     "Asset group",
+     "Why it is there (cited)",
+     "Typical twin model"
+    ],
+    "rows": [
+     [
+      "Tank batteries",
+      "Oil, condensate and produced water storage at leases across the basin [3]",
+      "Storage tank"
+     ],
+     [
+      "Gathering and flow lines",
+      "Moving associated gas and liquids off lease; partly regulated by RRC and PHMSA [5][6]",
+      "Pipeline"
+     ],
+     [
+      "Compressor stations",
+      "Lifting associated gas into takeaway lines such as Matterhorn Express [4]",
+      "Pipeline, custom GLB"
+     ],
+     [
+      "Gas processing plants",
+      "Treating and separating rising gas volumes [4]",
+      "Heat exchanger, pipeline, custom GLB vessel"
+     ],
+     [
+      "Pipeline terminals",
+      "Breakout tanks on regulated hazardous liquid lines [7]",
+      "Storage tank"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rules",
+   "h2": "Who regulates what",
+   "paragraphs": [
+    "In Texas, the Railroad Commission's pipeline safety department enforces federal and state pipeline rules for intrastate lines: distribution, hazardous liquid and natural gas transmission, regulated gathering lines, and intrastate production and gathering lines leaving a lease; interstate lines fall to PHMSA [5]. The Commission notes that Texas holds about one sixth of all US pipeline mileage [5].",
+    "In 2021 PHMSA finalized a rule that it estimates brings at least 425,000 miles of onshore gas gathering lines under federal reporting, applies existing safety requirements to a new category of higher-pressure gathering lines, and requires all onshore gas gathering operators to file incident and annual reports [6]. For contractors, that has meant more operators wanting a tidy, repeatable record of line condition.",
+    "Breakout tanks on regulated hazardous liquid pipelines must be inspected at least once each calendar year at intervals not over 15 months, and atmospheric steel breakout tanks are inspected for physical integrity under API 653 [7]. Gas processing plants that hold covered quantities of highly hazardous chemicals fall under OSHA process safety management, which requires documented inspection and testing of process equipment to good engineering practice; OSHA exempts oil or gas well drilling and servicing and normally unoccupied remote facilities [8]."
+   ],
+   "bullets": [
+    "**RRC:** intrastate pipelines, regulated gathering and lines leaving a lease [5].",
+    "**PHMSA:** interstate lines and the 2021 gas gathering rule [5][6].",
+    "**49 CFR 195.432:** annual breakout tank inspection; API 653 for atmospheric steel tanks [7].",
+    "**OSHA 1910.119:** covered processes, with exemptions for well servicing and remote unoccupied sites [8]."
+   ]
+  },
+  {
+   "id": "what",
+   "h2": "What the twin does with a Permian survey",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT is a free web tool at dt.atlantisndt.com for NDT providers and oil and gas asset owners. You sign in with a free Atlantis account, choose a built-in model (storage tank, heat exchanger, pipeline, boiler or condenser) or upload a custom GLB model, and attach UT thickness readings as a CSV file.",
+    "The tool compares each reading with the nominal thickness you enter and colors the wall loss on the 3D model in minor, moderate, severe and critical bands. The band limits are adjustable. Twins stay in your account, and you can export a PDF report, the data as CSV or JSON, and the 3D model as a GLB file.",
+    "It is not a calculator. It does not work out remaining life, corrosion rate, minimum required thickness or the next inspection date. Under API 570, API 653, API 510 or an operator's pipeline integrity program, those numbers come from the qualified inspector and the operator's engineer."
+   ]
+  },
+  {
+   "id": "batteries",
+   "h2": "Tank batteries across scattered leases",
+   "paragraphs": [
+    "A contractor working out of Odessa can survey dozens of tank batteries in a week. The tank model expects a CSV with a Location column (h1, h2 and so on by height or course) and reading columns S1, S2 and onward around the circumference. Use the same template at every battery so that twins can be compared across a field, and name each twin with the lease and tank number the operator uses.",
+    "Produced water tanks usually tell the most important story. Loss near the bottom course and at the oil-water interface shows up clearly on a color map. API 653 is the standard behind API's aboveground storage tank inspector certification [9], and an operator following it will want the inspector's evaluation alongside the picture."
+   ]
+  },
+  {
+   "id": "gas",
+   "h2": "Gas plant vessels, exchangers and compressor piping",
+   "paragraphs": [
+    "Gas processing plants and compressor stations around Odessa carry inlet separators, amine and dehydration vessels, exchangers and station piping. Exchanger tube data loads row by row with tube ID, axial position, clock position, nominal and measured thickness. Station and plant piping loads as a pipeline twin, one row per location and one column per circumferential point. Vessels that do not match a built-in shape can be uploaded once as a GLB model and reused.",
+    "API certifies piping inspectors for the maintenance, inspection, alteration and repair of in-service metallic piping under API 570 [10]. Plant piping programs built around that code produce exactly the fixed-location thickness data the twin is designed to hold."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From gauge to twin on a West Texas job",
+   "paragraphs": [
+    "Readings usually go from the gauge or data logger into an Excel sheet. The tool takes CSV only, so save the sheet as CSV before upload; direct .xlsx upload is not supported. Measurements should follow a written procedure based on a recognized practice; ASTM E797 covers contact pulse-echo thickness measurement on materials up to 93 °C (200 °F) [11]. Compressor discharge piping and some plant lines run hotter and need a high-temperature procedure.",
+    "Summer heat in the basin affects couplant, gauge behavior and crew endurance. Plan hot-surface readings early in the day, record surface temperature on the sheet, and note it on the report."
+   ],
+   "bullets": [
+    "Agree a grid template per asset type with the operator.",
+    "Enter nominal from the design data or pipe schedule, and record the source.",
+    "Upload, check the model for obvious entry errors, then set the bands.",
+    "Export the PDF for the job file; keep the CSV or JSON as the raw record."
+   ]
+  },
+  {
+   "id": "plan",
+   "h2": "Planning a survey season out of Odessa",
+   "paragraphs": [
+    "Permian work is spread thin across a large area, so the planning effort sits mostly before the crew leaves the yard. Group assets by lease or by gathering system, decide which ones need a full grid and which need a short check of known thin spots, and load the previous twin for each so the crew can see where the worst readings were last time. A twin from the last cycle often saves more time than any change in field method.",
+    "Takeaway constraints shape the calendar too. EIA reports that Waha hub gas prices fell below zero on 46% of trading days in 2024 as production outran pipeline capacity [4]. When new takeaway arrives, operators commission and tie in compressor and plant piping quickly, and baseline thickness readings taken at commissioning are the cheapest ones an owner will ever collect. Loading them into a twin on day one gives every later survey something to compare against."
+   ],
+   "bullets": [
+    "Group assets by lease, gathering system or plant.",
+    "Open the previous twin before mobilising and brief the crew on its hot spots.",
+    "Collect baseline readings at commissioning of new compressor and plant piping.",
+    "Name twins with the operator's asset IDs so reports file themselves."
+   ]
+  },
+  {
+   "id": "deliver",
+   "h2": "What an Odessa client receives",
+   "paragraphs": [
+    "A typical deliverable from a twin-based survey is short. It contains the PDF report with the color-coded model and the reading table, the CSV or JSON file as the raw record, and, where the client wants to view the model in its own software, the GLB file. The report states the nominal thickness used for each component, the band limits, the gauge and procedure, and the date and surface conditions.",
+    "What it does not contain is a remaining life, a corrosion rate or a recommended next inspection date generated by the tool, because the tool does not produce them. If the contract asks for those, they come from the qualified inspector's own calculation under the applicable code, written into the report by that inspector."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Bands for produced water service and field-wide comparison",
+   "paragraphs": [
+    "Band limits are yours to set. Percentage loss from nominal is a reasonable start. Produced water and wet gas service can thin equipment fast, so many operators prefer a tighter moderate band for those systems than for dry gas lines. Whatever you choose, keep it the same across the field and print it on every report.",
+    "Because every twin is saved to the account, an operator can open last year's and this year's survey of the same battery or line side by side. The comparison is visual: the tool does not compute a rate. It is still useful for spotting which assets have changed most, so the inspector knows where to focus the calculation and where to send the next crew."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Odessa NDT contractors",
+   "paragraphs": [
+    "A twin gives a small Permian contractor a clear 3D deliverable at no cost. Technicians building their basic UT skills can use [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online), and inspectors working on gas plant vessels can review [API 510 exam preparation](https://atlantisndt.com/api-510-training).",
+    "Keep the report factual: readings, locations, nominal values, procedure and band limits. Leave rates and intervals to the inspector."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For Permian operators and midstream integrity teams",
+   "paragraphs": [
+    "Ask every contractor for CSV in an agreed layout and load the surveys into one account. Over a few cycles the twins become a field-wide record that supports RRC and PHMSA inspections and plant mechanical integrity audits. For help building the program, see [NDT consulting](https://atlantisndt.com/consulting).",
+    "Find or brief local providers through the NDT-Connect directory, and use the free tools below to keep certificates and gauge calibration current."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Odessa contractors and operators?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Who regulates gathering lines around Odessa?",
+   "a": "The Railroad Commission of Texas covers intrastate lines, including regulated gathering lines and production and gathering lines leaving a lease; PHMSA covers interstate lines and set the 2021 gas gathering rule [5][6]."
+  },
+  {
+   "q": "Does the twin calculate corrosion rate for a tank battery?",
+   "a": "No. It shows wall loss against the nominal you enter. Corrosion rate, remaining life and intervals are calculated by the qualified inspector."
+  },
+  {
+   "q": "Can I upload readings straight from Excel?",
+   "a": "Save the sheet as CSV first; .xlsx upload is not supported."
+  },
+  {
+   "q": "How often must pipeline breakout tanks be inspected?",
+   "a": "At least once each calendar year at intervals not exceeding 15 months, with atmospheric steel tanks inspected under API 653 [7]."
+  },
+  {
+   "q": "Can I model a gas plant vessel that is not a tank or exchanger?",
+   "a": "Yes. Upload a GLB model of the vessel and reuse it for later surveys."
+  },
+  {
+   "q": "Should I take thickness readings when new plant piping is commissioned?",
+   "a": "Baseline readings at commissioning give every later survey a reference. Load them into a twin so the next crew can compare against them."
+  },
+  {
+   "q": "What exports are available?",
+   "a": "A PDF report, the data as CSV or JSON, and the 3D model as a GLB file."
+  }
+ ],
+ "references": [
+  {
+   "title": "Odessa Development Corporation — Employment by industry in Odessa, TX",
+   "url": "https://www.odessatex.com/workforce/employment-by-industry"
+  },
+  {
+   "title": "Odessa Development Corporation — Advanced manufacturing in Odessa, TX",
+   "url": "https://www.odessatex.com/why-odessa/target-industries/advanced-manufacturing"
+  },
+  {
+   "title": "US EIA, Today in Energy: Ten counties in the Permian Basin account for 93% of US oil production growth since 2020 (Sep 2025)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=66025"
+  },
+  {
+   "title": "US EIA, Today in Energy: Natural gas pipeline capacity from the Permian Basin is set to increase (Sep 2024)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=63044"
+  },
+  {
+   "title": "Railroad Commission of Texas — Pipeline Safety",
+   "url": "https://rrc.texas.gov/pipeline-safety"
+  },
+  {
+   "title": "PHMSA — New federal regulations add more than 400,000 miles of gas gathering pipelines under federal oversight (Nov 2021)",
+   "url": "https://www.phmsa.dot.gov/news/new-federal-regulations-add-more-400000-miles-gas-gathering-pipelines-under-federal-oversight"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "OSHA — 29 CFR 1910.119, Process safety management of highly hazardous chemicals",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "API — API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  },
+  {
+   "title": "API — API 570 Piping Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api570"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Midland",
+   "href": "/digital-twin-reporting/midland-tx"
+  },
+  {
+   "name": "Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  },
+  {
+   "name": "Bakersfield",
+   "href": "/digital-twin-reporting/bakersfield-ca"
+  }
+ ],
+ "related": [
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free NDT ERP for inspection companies",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Free calibration reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Free certificate manager",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

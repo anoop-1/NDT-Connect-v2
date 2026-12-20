@@ -1,0 +1,311 @@
+{
+ "slug": "mt-yoke-lift-test-log",
+ "title": "MT Yoke Lift Test Log: ASME V Article 7 and ASTM E709 Lift Checks, Frequency and Records",
+ "metaTitle": "MT Yoke Lift Test Log: ASME V and ASTM E709 Checks",
+ "description": "Yoke lift test values for AC and DC yokes, how often to check under ASME V Article 7 and ASTM E709, how to run the test and the log fields auditors expect.",
+ "published": "2026-12-20",
+ "updated": "2026-12-20",
+ "category": "Equipment & reporting",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "An electromagnetic yoke must prove its magnetising strength by lifting a test weight. Under ASME Section V Article 7 an **AC yoke must lift at least 10 lb** and a **DC or permanent magnet yoke at least 40 lb** [1][2], with the AC test done at the maximum pole spacing to be used [1]. ASTM E709, E1444 and E3024 also carry lift or dead-weight checks [3]. How often depends on the code edition and your procedure, so state the frequency in writing and log every test with yoke serial, weight ID, pole spacing, result and date.",
+ "keyTakeaways": [
+  "AC yokes: at least 10 lb lift; DC and permanent magnet yokes: at least 40 lb [1][2].",
+  "Run the AC lift at the maximum pole spacing you will use on the job [1].",
+  "ASME V, ASTM E709, E1444 and E3024 all reference a lift or dead-weight check [3].",
+  "Older guidance set annual checks; practitioners report later ASME editions require a check each day of use [1][6]. Your procedure must name the edition.",
+  "Log the weight's own ID and certification, not just the yoke result [4][9]."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why yokes are lift-tested at all",
+   "paragraphs": [
+    "A yoke magnetises the part between its poles, and the strength of that field decides whether surface-breaking cracks attract enough particles to form a visible indication. Field strength falls as the legs wear, coils age, cables are damaged or the pole spacing widens. A lift test is a simple, repeatable proxy: if the yoke can still hold a known ferromagnetic weight off the ground, it still delivers a usable field.",
+    "The test is cheap, but the record is what an auditor sees. API's guidance for auditing magnetic particle inspection lists \"yoke dead weight\" among the equipment calibration and verification items and asks whether equipment is checked at the required frequency [7]. A missing or vague lift log is one of the most common MT findings because it is so easy to skip on a busy site."
+   ]
+  },
+  {
+   "id": "values",
+   "h2": "Lift values for AC, DC and permanent magnet yokes",
+   "paragraphs": [
+    "The US NRC's training manual on magnetic particle examination, written around ASME Section V Article 7, states that a yoke must be capable of lifting a minimum of 10 lb for AC and 40 lb for DC or permanent magnets [1]. It adds that each AC yoke must lift at least 10 lb at the maximum pole spacing, and each DC or permanent magnet yoke at least 40 lb [1]. A current summary of Article 7 requirements from a UV lamp maker gives the same figures: an AC yoke at least 10 lb and a DC yoke at least 40 lb [2].",
+    "Manufacturers build their accessories around these numbers. Magnaflux sells a certified, balanced 10 lb (4.5 kg) test weight designed specifically for AC yokes [4], and its certificate of conformance for the Y-2 yoke lists ASME Section V Article 7 T-762 lifting power, ASTM E709 paragraphs 6.3 and 20.3.7 (an electromagnetic yoke lifting force check), and ASTM E1444 and E3024 paragraph 7.4.4 (a dead weight check) [3]. Quality Magazine's buyer guidance gives the practical version: before any job, confirm the yoke can still lift a 10 lb weight [5]."
+   ],
+   "table": {
+    "caption": "Yoke lift test values referenced to ASME Section V Article 7",
+    "head": [
+     "Yoke type",
+     "Minimum lift",
+     "Condition",
+     "Source"
+    ],
+    "rows": [
+     [
+      "AC electromagnetic",
+      "10 lb (4.5 kg)",
+      "At maximum pole spacing to be used",
+      "[1][2][4]"
+     ],
+     [
+      "DC electromagnetic",
+      "40 lb",
+      "At pole spacing to be used",
+      "[1][2]"
+     ],
+     [
+      "Permanent magnet",
+      "40 lb",
+      "At pole spacing to be used",
+      "[1]"
+     ],
+     [
+      "Half-wave or other waveforms",
+      "Per procedure and code edition",
+      "Check the edition in force",
+      "Your procedure"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "frequency",
+   "h2": "How often: annual, before use, or each day",
+   "paragraphs": [
+    "Frequency is where editions and documents differ, and where audits catch people out. The NRC training manual, based on the 2007 ASME code with 2008 addenda, says yokes must be checked at least once a year or whenever a yoke has been damaged, and that equipment with an ammeter must be calibrated at least once a year [1]. The Spectro-UV summary likewise says the yoke's magnetising power must have been checked within the past year [2].",
+    "Practitioners discussing later editions of T-762 report that the lifting power must be verified prior to use each day the yoke is used, not only once a year [6]. That is consistent with the Quality Magazine advice to confirm the lift before any job [5]. Because the obligation depends on the edition your contract invokes, the safe position is simple: write the frequency into your MT procedure with the edition reference, and when in doubt test before use each day and after any damage or repair.",
+    "ISO 9001 adds the general rule that measuring equipment is calibrated or verified at specified intervals or prior to use, identified so its status is visible, and safeguarded against damage that would invalidate it [8]. A daily lift test with a logged result satisfies all three."
+   ]
+  },
+  {
+   "id": "how",
+   "h2": "How to run the lift test properly",
+   "paragraphs": [
+    "A lift test is only meaningful if it is done the same way each time. The procedure below is a typical sequence; your written procedure may add steps."
+   ],
+   "bullets": [
+    "Use a certified test weight of the correct mass, with its own identification [4]. A plate or bar of unknown mass is not evidence.",
+    "Set the yoke legs to the maximum pole spacing you will use on the job for AC yokes [1].",
+    "Place the poles on the weight with full contact, energise the yoke and lift the weight clear of the surface.",
+    "Hold it for a few seconds; a slipping or dropped weight is a failure.",
+    "For DC or permanent magnet yokes use a weight of at least 40 lb or an equivalent arrangement accepted by your procedure [1].",
+    "Record the result immediately, including a failure, and tag a failed yoke out of service.",
+    "Repeat after any repair, cable replacement or drop before the yoke returns to use [1]."
+   ]
+  },
+  {
+   "id": "weight",
+   "h2": "The test weight is equipment too",
+   "paragraphs": [
+    "The weight is the reference standard for this check, so it needs control like any other standard. Record its identification, nominal mass and the certificate that confirms it. Magnaflux describes its product as a certified 10 lb (4.5 kg) weight [4]; if you fabricate your own, weigh it on a calibrated scale and keep that record. ISO/IEC 17025 expects equipment records to include identity, manufacturer, type and serial or other unique identification, and evidence of verification against specified requirements [9]. The same logic applies to a lift weight used to accept a yoke.",
+    "Store the weight where it cannot be mixed up with ordinary steel offcuts on site, and mark it clearly. A weight that has been cut, ground or rusted to a different mass is no longer a valid reference."
+   ]
+  },
+  {
+   "id": "other",
+   "h2": "Other MT checks that belong in the same log",
+   "paragraphs": [
+    "The yoke lift test is one line in a broader MT equipment log. The NRC manual notes that many codes and specifications require a daily check of particle bath concentration using a settling test, and that equipment with an ammeter is calibrated at least once a year [1]. API's auditing guidance lists the visible light meter, UV light meter, ammeter and gaussmeter or field meter among the items to check, and asks whether UV and visible light meet the minimums or maximums defined in the procedure [7].",
+    "For fluorescent work under Article 7, UV-A intensity of at least 1,000 µW/cm² on the examined surface and, for visible-particle work, at least 100 fc of white light are cited [2]. Those light checks have their own article in this series; keep them in the same daily log so an auditor sees one complete picture of the equipment on that shift."
+   ]
+  },
+  {
+   "id": "site",
+   "h2": "Site realities that break the lift test",
+   "paragraphs": [
+    "Several everyday conditions make a yoke pass on the bench and underperform on the job. Leg span is the first: a crew that lift-tests with the legs half closed and then opens them fully on a large weld has not tested the condition in use, which is why the AC requirement is stated at the maximum pole spacing [1]. Extension cables are the second: a long or damaged lead on a portable generator can reduce the current reaching the coil, so test with the cable and power supply you will actually use. Articulated legs that do not seat flat on the weight give a false fail, and a worn pole face gives a marginal pass that will not hold on a curved surface.",
+    "A good habit is to run the lift test at the job location, after the yoke has been unpacked and connected to site power, and to note the power source in the log. If the yoke is shared between two crews in one shift, each crew lead should see a passing result before using it, rather than relying on a test done by someone else hours earlier. None of this needs extra equipment; it needs the log to ask the right questions so the technician answers them every time."
+   ]
+  },
+  {
+   "id": "log",
+   "h2": "Yoke lift test log: suggested layout",
+   "paragraphs": [
+    "One line per test is enough if the header carries the fixed information. Keep the log with the yoke or in the crew's job file, and copy the latest result onto the yoke's status tag."
+   ],
+   "table": {
+    "caption": "Suggested fields for an MT yoke lift test log",
+    "head": [
+     "Field",
+     "Example entry",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Yoke make, model, serial",
+      "AC yoke, serial on nameplate",
+      "Identity of the equipment [9]"
+     ],
+     [
+      "Current type",
+      "AC / DC / permanent magnet",
+      "Sets the required lift [1]"
+     ],
+     [
+      "Test weight ID and mass",
+      "Weight no. and 10 lb certified",
+      "Traceability of the reference [4]"
+     ],
+     [
+      "Pole spacing at test",
+      "Maximum leg span used on job",
+      "AC lift is at maximum spacing [1]"
+     ],
+     [
+      "Result",
+      "Lifted / failed",
+      "Objective evidence"
+     ],
+     [
+      "Code and edition, procedure number",
+      "ASME V Art. 7 edition; procedure rev.",
+      "Frequency depends on edition [1][6]"
+     ],
+     [
+      "Date, time, technician",
+      "Name and certification level",
+      "Who performed the check"
+     ],
+     [
+      "Action if failed",
+      "Tagged out; repair ticket",
+      "Review of earlier work [8]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "fail",
+   "h2": "What to do when a yoke fails",
+   "paragraphs": [
+    "A failed lift test means the yoke may not have produced an adequate field since its last good check. Tag it out of service at once. Then decide whether work done since the last passing test is affected: if the last pass was that morning and the failure came after the yoke was dropped, the exposure may be limited; if the log shows no test for a month, every examination in that month is in question. ISO 9001 requires exactly this review when equipment is found unfit for its purpose [8].",
+    "Record the cause when found (damaged cable, worn legs, failing switch), the repair, and a passing lift test before the yoke returns to use. A repaired yoke without a post-repair lift test is a finding waiting to happen [1]."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Procedure and people",
+   "paragraphs": [
+    "The lift test sits inside the MT procedure, which should state the yoke types allowed, the lift values, the frequency, the weight to use and the action on failure. If your procedure is silent on frequency or does not cite the edition, rewrite it; [procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development) by a Level III is the usual route. Technicians who need a refresher on field direction, pole spacing and continuous method technique can use [online MT Level I and II courses](https://atlantisndt.com/ndt-training-online). Remember that the people running the lift test are performing a check that affects every later accept or reject call, so it belongs with qualified personnel."
+   ]
+  },
+  {
+   "id": "tools",
+   "h2": "Free tools to keep lift tests and due dates under control",
+   "paragraphs": [
+    "NDT-Connect's free [Equipment Tracker](/free-tools/equipment-tracker) keeps a register of yokes, test weights, UV lamps and meters with serials, issuance and calibration dates, so you know which yoke is on which job. [Calibration Reminders](/free-tools/calibration-reminder) sends email reminders before an instrument such as an ammeter, light meter or the test weight's certificate falls due.",
+    "For the examination itself, [Digital NDT Reporting](/free-tools/digital-ndt-reporting) produces MT reports on your letterhead with Word and PDF export, so the yoke serial and the date of its last lift test can appear on each report. Companies that list themselves free on [NDT-Connect](/claim) can show clients the equipment discipline behind their MT work."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What weight must an AC yoke lift?",
+   "a": "At least 10 lb (4.5 kg) at the maximum pole spacing to be used [1][4]."
+  },
+  {
+   "q": "What weight must a DC or permanent magnet yoke lift?",
+   "a": "At least 40 lb [1][2]."
+  },
+  {
+   "q": "Is the yoke lift test daily or annual?",
+   "a": "Older guidance based on the 2007 ASME code says at least annually or after damage [1]; practitioners report later editions require verification before use each day [6]. Follow the edition your procedure cites."
+  },
+  {
+   "q": "Does ASTM E709 have a lift test?",
+   "a": "Yes. Magnaflux's certificate cites E709 paragraph 20.3.7 as an electromagnetic yoke lifting force check, and E1444 and E3024 paragraph 7.4.4 as a dead weight check [3]."
+  },
+  {
+   "q": "Can I use any steel plate as a test weight?",
+   "a": "Not as evidence. Use a weight whose mass is certified or verified and identified [4][9]."
+  },
+  {
+   "q": "What happens to inspections done with a yoke that later fails?",
+   "a": "Review whether they were affected and act on the results, as ISO 9001 requires when equipment is found unfit [8]."
+  },
+  {
+   "q": "Do auditors check lift test records?",
+   "a": "Yes. API's MPI audit guidance lists yoke dead weight checks and asks whether equipment is checked at the required frequency [7]."
+  }
+ ],
+ "references": [
+  {
+   "title": "US NRC Technical Training Center — NDE Technology and Codes Student Manual, Chapter 7: Magnetic particle examination (ML12146A182)",
+   "url": "https://www.nrc.gov/docs/ml1214/ml12146a182.pdf"
+  },
+  {
+   "title": "Spectro-UV — Magnetic particle examination requirements (ASME Section V, Article 7)",
+   "url": "https://www.spectro-uv.com/pages/magnetic-particle-examination"
+  },
+  {
+   "title": "Magnaflux — Certificate of conformance, Y-2 yoke (ASME V T-762, ASTM E709, E1444, E3024 lift checks)",
+   "url": "https://www.magnaflux.com/Files/COC/628554-628555-628556-628557.pdf"
+  },
+  {
+   "title": "Magnaflux — Yoke Test Weight (10 lb / 4.5 kg)",
+   "url": "https://magnaflux.com/NA/EN/Products/Magnetic-Particle-Inspection/Accessories/Yoke-Test-Weight.htm"
+  },
+  {
+   "title": "Quality Magazine — 5 things to consider when choosing a mag particle yoke",
+   "url": "https://www.qualitymag.com/articles/97151-5-things-to-consider-when-choosing-a-mag-particle-yoke-checklist"
+  },
+  {
+   "title": "Eng-Tips forum — Frequency of calibration of lifting power of yoke, ASME Section V Article 7 T-762",
+   "url": "https://www.eng-tips.com/threads/frequency-of-calibration-lifting-power-of-yoke-asme-sect-v-art-t-762.473683"
+  },
+  {
+   "title": "API Monogram/APIQR — Guidance on Auditing Magnetic Particle Inspection (WI-2022)",
+   "url": "https://www.api.org:443/-/media/Files/Certification/Monogram-APIQR/0_API-Monogram-APIQR/Resources/WI-2022_Guidance_on_Auditing_Magnetic_Particle_Inspection_20231222.pdf"
+  },
+  {
+   "title": "Auditor Training Online — ISO 9001 clause 7.1.5.2 measurement traceability",
+   "url": "https://blog.auditortrainingonline.com/blog/iso-9001-7-1-5-2-measurement-traceability"
+  },
+  {
+   "title": "ISO/IEC 17025:2017 General requirements for the competence of testing and calibration laboratories (text incorporated by reference, law.resource.org)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.17025.2017.pdf"
+  }
+ ],
+ "related": [
+  {
+   "label": "Equipment Tracker (free)",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Calibration Reminders (free)",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Digital NDT Reporting (free)",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "UV-A lamp and ambient light log",
+   "href": "/blog/uv-a-lamp-intensity-and-ambient-light-log"
+  },
+  {
+   "label": "NDT report templates by method",
+   "href": "/blog/ndt-report-templates-by-method"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  }
+ ]
+}

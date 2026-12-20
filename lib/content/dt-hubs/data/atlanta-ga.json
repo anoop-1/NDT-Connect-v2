@@ -1,0 +1,329 @@
+{
+ "slug": "atlanta-ga",
+ "kind": "city",
+ "city": "Atlanta",
+ "region": "Georgia",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Tank, Terminal and Boiler Reporting in Atlanta, Georgia",
+ "metaTitle": "Digital Twin Tank & Boiler Reports in Atlanta, GA",
+ "description": "Digital twin reporting for Atlanta fuel terminals, breakout tanks, boilers and power plant condensers. Upload UT thickness CSVs and see wall loss in 3D.",
+ "quickAnswer": "Atlanta is not a refinery city, but it is a major fuel distribution point: Colonial Pipeline runs its second-largest tank farm in suburban Atlanta, where lines to Tennessee and south Georgia begin [4]. Breakout tanks on regulated liquid lines are inspected under 49 CFR 195.432 and API Std 653 [5], and Georgia boilers fall under the Safety Fire Commissioner [7]. Digital Twin Reporting by Atlantis NDT lets Atlanta providers and owners turn each thickness survey of those tanks, boilers and condensers into a color-coded 3D model, free to try with an Atlantis account.",
+ "keyFacts": [
+  {
+   "label": "Fuel hub",
+   "value": "Colonial's second-largest tank farm is in suburban Atlanta [4]"
+  },
+  {
+   "label": "Pipeline system",
+   "value": "Colonial: 5,500+ miles, Houston to New York Harbor, 14 states [3]"
+  },
+  {
+   "label": "Tank rule",
+   "value": "Breakout tanks inspected yearly, max 15 months; API Std 653 [5]"
+  },
+  {
+   "label": "Boilers",
+   "value": "Georgia Safety Fire Commissioner inspects boilers and pressure vessels [7]"
+  },
+  {
+   "label": "Power",
+   "value": "Vogtle nuclear plant near Augusta, operated by Southern Nuclear [6]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Pipeline tank farms",
+  "Fuel terminals",
+  "Boilers",
+  "Power plant condensers",
+  "Facility heat exchangers"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "Which Atlanta assets produce thickness data",
+   "paragraphs": [
+    "Most of what makes Atlanta an inspection market is not visible from the highway. Colonial Pipeline, the largest refined products system in the eastern United States, moved its headquarters to Alpharetta in 2001, and its second-largest tank farm sits in suburban Atlanta [4]. At that farm the system delivers local supply and starts the lines that serve Tennessee and southern Georgia [4]. By the company's own figures, its lines run over 5,500 miles between Houston and New York Harbor and move upward of 100 million gallons of fuel daily into 14 states [3]. Every one of those gallons passes through tanks, manifolds and station piping that get measured with an ultrasonic gauge on a schedule.",
+    "The second group of assets is steam and heat. Hospitals, universities, data centers, food plants and district energy systems across a metro of Atlanta's size run boilers, hot water generators and exchangers that the state inspects [7]. The third group is power generation. Georgia's largest nuclear station, Vogtle, sits near Waynesboro southeast of Augusta [6], and gas and coal units around the state have boilers, condensers and feedwater heaters that thin with service.",
+    "Aviation is the metro's biggest employer of inspectors, led by Delta TechOps [1], but airframe and engine NDT is not what this tool models. The twin fits the fixed plant around the airport and the terminals, not the aircraft."
+   ],
+   "table": {
+    "caption": "Atlanta assets and how they map to the twin",
+    "head": [
+     "Asset group",
+     "What is there",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Pipeline tank farm",
+      "Colonial second-largest tank farm, suburban Atlanta [4]",
+      "Storage tank"
+     ],
+     [
+      "Station and terminal piping",
+      "Manifolds and lines to Tennessee and south Georgia [4]",
+      "Pipeline"
+     ],
+     [
+      "Commercial and institutional boilers",
+      "State-inspected boilers and pressure vessels [7]",
+      "Boiler"
+     ],
+     [
+      "Power plant condensers and heaters",
+      "Vogtle and other Georgia generating units [6]",
+      "Condenser, heat exchanger"
+     ],
+     [
+      "Aviation MRO",
+      "Delta TechOps, about 13,000 staff [1]",
+      "Facility plant only, not airframes"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tanks",
+   "h2": "Breakout tanks: the main twin use in Atlanta",
+   "paragraphs": [
+    "Under 49 CFR 195.432, a liquid pipeline operator checks each steel breakout tank in service every calendar year, never letting more than 15 months pass between checks, and the integrity inspection of atmospheric and low-pressure tanks is done to API Std 653 [5]. A large tank farm therefore produces a steady stream of shell thickness readings, roof and nozzle checks and, when a tank comes out of service, floor scans.",
+    "That volume is where a twin earns its place. A shell survey of one tank might be a few dozen readings; a farm survey across many tanks and several years quickly becomes thousands of numbers spread over spreadsheets and PDF reports. Loaded into the storage tank model, each survey becomes a picture that shows where the shell is thinner than nominal and by how much, on the course and the face where the reading was taken.",
+    "The twin does not replace the API 653 inspector's report or decide whether a tank stays in service. It holds the measured data in a form the inspector, the terminal manager and the next contractor can all read the same way. Inspectors preparing to sign those reports can study for [API 653 tank inspector certification](https://atlantisndt.com/api-653-training)."
+   ]
+  },
+  {
+   "id": "layout",
+   "h2": "Laying out a tank shell CSV",
+   "paragraphs": [
+    "The tool reads thickness data as CSV. If your crew records in Excel, save the sheet as CSV before upload; an .xlsx file will not load directly. For a tank shell, the layout is one row per location and one column per reading: a Location column holding h1, h2, h3 and so on, and reading columns headed S1, S2, S3 and onward.",
+    "On a farm with many tanks, agree what h and S mean before the first survey and keep it fixed. A common approach is to make each h value a shell course or a fixed height band, and each S value a fixed bearing around the tank, counted from a marked datum such as the manway or a nozzle. Write that convention into the job instruction and the report so the next crew can repeat it.",
+    "Enter the nominal thickness for the course you are reporting. Wall loss is calculated against that nominal value, so a wrong nominal makes every color wrong. Where shell courses differ in thickness, report them so each upload compares against the right nominal and note it in the report."
+   ],
+   "bullets": [
+    "**Location column:** h1, h2, h3 for height bands or courses, kept the same every survey.",
+    "**Reading columns:** S1, S2, S3 for bearings around the shell from a marked datum.",
+    "**Nominal:** the design or ordered thickness for that course, entered before upload.",
+    "**File:** saved as CSV from Excel; direct .xlsx upload is not supported.",
+    "**Traceability:** gauge serial and technician name kept in the report, not lost in the spreadsheet."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Station piping and terminal manifolds",
+   "paragraphs": [
+    "Tanks get the attention, but station piping is where many terminal leaks start: deadlegs, low points that collect water, soil-to-air interfaces and pipe supports. The pipeline model carries thickness readings along a run so an owner can see which section is thinning without paging through a table.",
+    "Keep each pipeline twin to one line or one circuit with a clear start and end. Record readings at the same marked condition monitoring locations every time, and give the CSV the same structure on every survey. If a line is replaced or rerouted, start a new twin rather than overwriting the old one, so the history of the old line is not lost.",
+    "Because the Colonial system crosses 14 states [3], operators and contractors in Atlanta often work to company-wide procedures written elsewhere. Using the same CSV layout across every site lets a terminal in Atlanta be compared with one in another state on the same terms."
+   ]
+  },
+  {
+   "id": "boilers",
+   "h2": "Boilers under the Georgia program",
+   "paragraphs": [
+    "In Georgia, the state insurance and safety fire office is the boiler authority: it carries out periodic inspections of boilers and pressure vessels, with exemptions set out in O.C.G.A. 24-15-16, and it licenses the firms and people who install or service them [7]. The state inspection is a pass or fail on the whole boiler; thickness surveys by an NDT contractor are often what an owner commissions to understand tube and drum condition between those inspections or after a repair.",
+    "The boiler model in the twin gives those readings a place. Record tube readings by wall, elevation and tube number so each value can be traced to a position, then upload and compare against the nominal tube thickness. Water-side corrosion, fire-side wastage and erosion near burners each leave a different pattern, and seeing the pattern on a model makes it easier to brief the authorized inspector."
+   ]
+  },
+  {
+   "id": "power",
+   "h2": "Condensers and exchangers in power and campus plants",
+   "paragraphs": [
+    "Vogtle is operated by Southern Nuclear, and its Unit 1 is a Westinghouse four-loop pressurized water reactor [6]. Nuclear in-service inspection is run under the licensee's own program by qualified vendors, and the twin is not a tool for that work. Balance-of-plant equipment at power stations, and the large chillers and exchangers in campus and district energy plants around Atlanta, are a different matter: their tube thickness data can be loaded like any other survey.",
+    "For heat exchanger and condenser tubes, the CSV columns are tube ID, axial position, clock position, nominal and measured. That structure lets a single tube be followed along its length and around its circumference, and lets a bundle be compared survey to survey. When the data comes from an eddy current or IRIS inspection rather than a straight UT gauge, export the wall thickness values into the same columns and state the method in the report."
+   ],
+   "table": {
+    "caption": "Exchanger and condenser CSV columns",
+    "head": [
+     "Column",
+     "What to enter"
+    ],
+    "rows": [
+     [
+      "Tube ID",
+      "The tube number from the tubesheet map, row and column if used"
+     ],
+     [
+      "Axial position",
+      "Distance from the inlet tubesheet, in the unit the crew records"
+     ],
+     [
+      "Clock position",
+      "Orientation of the reading around the tube"
+     ],
+     [
+      "Nominal",
+      "Design tube wall thickness"
+     ],
+     [
+      "Measured",
+      "Thickness reading at that point"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bands",
+   "h2": "Setting wall loss bands",
+   "paragraphs": [
+    "The twin colors each reading by its wall loss against the nominal you entered, in four bands: minor, moderate, severe and critical. The thresholds are adjustable. That flexibility is useful and easy to misuse. A band is a picture of measured loss, not an engineering judgement on whether the component is fit to run.",
+    "Set the bands to match how the owner's inspection group already talks about loss, and write the thresholds into the report. For a terminal, that might mean aligning the severe band with the loss at which the inspector asks for a closer look. For a boiler, it might mean narrower bands because tube walls are thin to begin with. Keep the same thresholds across surveys of the same asset, or the color comparison stops meaning anything.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or the next inspection date. Under API 653 those are the inspector's calculations, and for boilers they belong to the authorized inspector and the code that applies. The twin shows the data; the qualified person decides."
+   ]
+  },
+  {
+   "id": "storms",
+   "h2": "Weather, rain days and repeat surveys",
+   "paragraphs": [
+    "Atlanta's humid subtropical climate brings rain through the year and summer highs of 90 °F or more on about 47 days, and ice storms cause more winter disruption than snow [2]. Wet tank shells, flooded dike areas and iced access roads all push outdoor surveys around the calendar. When a survey is split across several visits, upload each part to the same twin layout so the full picture builds up in one place.",
+    "A saved twin is also the quickest baseline after a severe storm or a leak elsewhere in the system. When the system leaked gasoline in Alabama in 2016, roughly 1.3 million barrels a day of Northeast supply stopped for close to two weeks [4]. After any event that prompts extra checks, a crew that can reload readings at the same points and compare them with last year's map answers the owner's first question quickly: has anything changed?"
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From gauge to report on an Atlanta job",
+   "paragraphs": [
+    "A typical survey loaded into the twin runs in this order:"
+   ],
+   "bullets": [
+    "Agree the reading grid, nominal values and band thresholds with the owner before mobilization.",
+    "Take readings with a calibrated gauge and record them in a sheet laid out the way the tool expects.",
+    "Save the sheet as CSV, open the twin for that tank, boiler, exchanger or line, and upload.",
+    "Check the color map for obvious entry errors such as a missing decimal point before sharing it.",
+    "Export the PDF report, the CSV or JSON data and the GLB model, and send them with the signed NDT report.",
+    "Save the twin to the account so next year's survey lands on the same model."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Atlanta NDT companies and terminal owners",
+   "paragraphs": [
+    "For contractors, the twin is a way to hand over survey results that a client remembers. A terminal manager who can rotate a 3D tank and see the low readings on the north face of course two is more likely to act on them than one handed a table. The downloaded GLB file opens in common free 3D viewers, so the client does not need an account to look at it.",
+    "The personnel behind the readings still matter more than the picture. In the United States the employer certifies its NDT personnel under a written practice approved with its Level III, and only certified people perform the inspection [9]. Atlanta firms adding methods or setting up a new inspection department can get help with [written practice development](https://atlantisndt.com/ndt-written-practice-development).",
+    "Owners can ask every contractor on the farm to deliver data in the same CSV layout. Then surveys done by different companies in different years still land on one twin. Buyers looking for local capacity can see [NDT services in Atlanta](/ndt-services/atlanta-ga) or [request an inspection](/request-service), and Atlanta NDT companies can [list themselves free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the twin free for Atlanta NDT providers and terminal owners?",
+   "a": "Yes. Digital Twin Reporting by Atlantis NDT is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I use it for Colonial-type breakout tanks?",
+   "a": "Yes. The storage tank model takes shell readings in a Location (h1, h2 ...) by reading (S1, S2 ...) grid. The inspection itself still follows 49 CFR 195.432 and API Std 653 [5]."
+  },
+  {
+   "q": "Can I upload my Excel sheet directly?",
+   "a": "No. Save it as CSV first. Direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Does the twin work out remaining life or the next inspection date?",
+   "a": "No. It shows wall loss against the nominal you enter. Remaining life, corrosion rate, minimum thickness and intervals are calculated by the qualified inspector under the applicable code."
+  },
+  {
+   "q": "Can it model aircraft or engine parts for Delta work?",
+   "a": "No. The built-in models are storage tank, heat exchanger, pipeline, boiler and condenser, plus a custom GLB upload. Aircraft NDT runs under 14 CFR Part 145 quality systems [8]."
+  },
+  {
+   "q": "Which agency inspects boilers in Georgia?",
+   "a": "The state insurance and safety fire office handles boiler and pressure vessel inspection; O.C.G.A. 24-15-16 sets the exemptions [7]."
+  },
+  {
+   "q": "What can I give the client at the end?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as a GLB file. The twin stays saved in the account for the next survey."
+  },
+  {
+   "q": "Where do I find NDT companies in Atlanta?",
+   "a": "See the Atlanta NDT services page on NDT-Connect, use Find providers, or post your scope through Request an inspection."
+  }
+ ],
+ "references": [
+  {
+   "title": "Delta News Hub — How Delta TechOps powers aircraft maintenance worldwide",
+   "url": "https://news.delta.com/how-delta-techops-powers-aircraft-maintenance-worldwide"
+  },
+  {
+   "title": "Wikipedia — Atlanta (economy and climate)",
+   "url": "https://en.wikipedia.org/wiki/Atlanta"
+  },
+  {
+   "title": "Colonial Pipeline — About us",
+   "url": "https://www.colpipe.com/about-us"
+  },
+  {
+   "title": "Wikipedia — Colonial Pipeline",
+   "url": "https://en.wikipedia.org/wiki/Colonial_Pipeline"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "US NRC — Vogtle Electric Generating Plant, Unit 1",
+   "url": "https://www.nrc.gov/info-finder/reactors/vog1.html"
+  },
+  {
+   "title": "Georgia Office of Commissioner of Insurance and Safety Fire — Boilers and pressure vessels",
+   "url": "https://oci.georgia.gov/boilers-pressure-vessels"
+  },
+  {
+   "title": "eCFR — 14 CFR Part 145, Repair stations",
+   "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-H/part-145"
+  },
+  {
+   "title": "ASNT — Employer-based certification programs",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Phoenix",
+   "href": "/digital-twin-reporting/phoenix-az"
+  },
+  {
+   "name": "Oklahoma City",
+   "href": "/digital-twin-reporting/oklahoma-city-ok"
+  },
+  {
+   "name": "Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  },
+  {
+   "name": "Tulsa",
+   "href": "/digital-twin-reporting/tulsa-ok"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Atlanta",
+   "href": "/ndt-services/atlanta-ga"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

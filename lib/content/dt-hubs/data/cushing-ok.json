@@ -1,0 +1,330 @@
+{
+ "slug": "cushing-ok",
+ "kind": "city",
+ "city": "Cushing",
+ "region": "Oklahoma",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Storage Tank Reporting in Cushing, Oklahoma",
+ "metaTitle": "Digital Twin Tank Reports in Cushing, OK (Crude Hub)",
+ "description": "Digital twin reporting for Cushing, OK crude storage tanks and terminal piping. Load API 653 shell thickness CSVs and see wall loss on a 3D tank model.",
+ "quickAnswer": "Cushing is the largest crude oil storage hub in the US interior, with 76.6 million barrels of working capacity reported by EIA [1] and about 13% of the nation's crude storage capacity [2]. That capacity is made of large steel tanks inspected under API Std 653 [5], with breakout tanks on pipelines also covered by 49 CFR 195.432 [4]. Digital Twin Reporting by Atlantis NDT loads shell thickness readings as CSV onto a 3D tank model and colours wall loss against the nominal you enter. It is free to try.",
+ "keyFacts": [
+  {
+   "label": "Working storage capacity",
+   "value": "76.6 million barrels (EIA, 2021) [1]"
+  },
+  {
+   "label": "Share of US crude storage",
+   "value": "About 13% (EIA, 2015) [2]"
+  },
+  {
+   "label": "Pipelines named by EIA",
+   "value": "Keystone system and Diamond Pipeline to Memphis [1]"
+  },
+  {
+   "label": "Breakout tank rule",
+   "value": "49 CFR 195.432 requires API 653 inspection [4]"
+  },
+  {
+   "label": "State pipeline regulator",
+   "value": "Oklahoma Corporation Commission, over 50,381 miles of intrastate pipe [6]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Crude storage tanks",
+  "Terminal piping",
+  "Breakout tanks",
+  "Pipeline manifolds",
+  "Tank farms"
+ ],
+ "sections": [
+  {
+   "id": "hub",
+   "h2": "Why Cushing is a tank inspection town",
+   "paragraphs": [
+    "Cushing, in Payne County, is a small town with an outsized role. EIA reported working storage capacity there of 76.6 million barrels in 2021 [1], and in an earlier review put Cushing's share of the nation's crude storage capacity at about 13% [2]. The town sits in Petroleum Administration for Defense District 2, the Midwest [2]. Pipelines run in and out in every direction: EIA names the Keystone system, which runs from Canada through Cushing to Gulf Coast export terminals, and the Diamond Pipeline from Cushing to Memphis [1].",
+    "Inventories swing hard. EIA reported 32.9 million barrels in store in September 2021 [1], and in mid-2026 Cushing inventories fell below 20 million barrels for several weeks [3]. When tanks run low, operators have a window to take them out of service; when they run high, access shrinks. Inspection planning in Cushing follows those swings.",
+    "For NDT companies the work is concentrated and repetitive in the best sense: large welded steel tanks, built to similar standards, owned by several terminal operators, each needing shell thickness readings, bottom assessments and nozzle checks on a regular cycle. That is the kind of population a twin handles well, because the same grid can be reused tank after tank."
+   ],
+   "table": {
+    "caption": "Cushing storage figures cited on this page (EIA)",
+    "head": [
+     "Measure",
+     "Figure",
+     "Date"
+    ],
+    "rows": [
+     [
+      "Working storage capacity",
+      "76.6 million barrels [1]",
+      "2021"
+     ],
+     [
+      "Inventory, week ending 10 September",
+      "32.9 million barrels [1]",
+      "2021"
+     ],
+     [
+      "Share of US crude storage capacity",
+      "About 13% [2]",
+      "2015"
+     ],
+     [
+      "Inventory low",
+      "Below 20 million barrels, June-July [3]",
+      "2026"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "capacity",
+   "h2": "Shell capacity, working capacity and tank bottoms",
+   "paragraphs": [
+    "EIA separates two ideas that matter for inspection. Shell capacity is the total design volume of a tank. Working storage capacity is the maximum safe fill minus the tank bottoms, the volume that cannot be pumped out in normal operation [3]. EIA has said it is reviewing a pilot study on minimum working inventory levels [3].",
+    "Tank bottoms are where crude storage corrodes. Water and sediment settle on the floor, and the lower shell course and the shell-to-bottom area take the worst of it. A thickness survey of a Cushing tank therefore puts more points on course one than on the upper courses, and the twin shows that course in more detail because there are more readings there."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Codes and regulators for Cushing tanks and piping",
+   "paragraphs": [
+    "API Std 653 covers steel storage tanks built to API 650 or its predecessor API 12C, and sets minimum requirements for in-service inspection, repair, alteration, relocation and reconstruction [5]. It applies to the foundation, bottom, shell, structure, roof, appurtenances and nozzles up to the first flange [5]. It also places final responsibility for compliance on the owner or operator [5].",
+    "Many Cushing tanks are breakout tanks on pipeline systems, and for them federal law adds weight. 49 CFR 195.432 requires each in-service breakout tank to be inspected at intervals not exceeding 15 months, and at least once a year [4]. Atmospheric and low-pressure steel breakout tanks must be inspected under API 653, and API 653's risk-based internal intervals in section 6.4.3 may not be used to set the internal inspection interval [4]. Operators who had set intervals by risk methods before March 2015 had to re-establish them under section 6.4.2 [4].",
+    "Intrastate pipelines in Oklahoma are regulated by the Oklahoma Corporation Commission's Pipeline Safety Department, which oversees more than 258 gas operators, 33 intrastate hazardous liquid operators and more than 50,381 miles of pipe, under state law and certification agreements with the US Department of Transportation [6]. Terminal piping between tanks and manifolds is usually inspected using API 570, which covers in-service metallic process piping [8]."
+   ]
+  },
+  {
+   "id": "grid",
+   "h2": "Setting up a shell grid for large crude tanks",
+   "paragraphs": [
+    "The storage tank model reads a CSV with a Location column and reading columns. Locations are named h1, h2 and so on, and reading columns S1, S2 and so on. A practical Cushing layout uses one Location row per course or per height band, and one S-column per circumferential station. For a large tank the stations might be spaced evenly around the shell, with extra stations near nozzles, the water draw and the inlet.",
+    "Excel is the usual field tool. Save the sheet as CSV before uploading; .xlsx files are not read directly. Enter the nominal thickness of each course where the layout allows, or survey and load the lower courses as their own file when the nominal differs a great deal from the upper shell.",
+    "Readings with a manual contact pulse-echo gauge follow ASTM E797, which covers temperatures up to 93 °C (200 °F) and measures from one side, so the inside of the tank does not need to be accessible [7]. That is why external shell surveys can run while the tank stays in service."
+   ],
+   "table": {
+    "caption": "Example CSV layout for a crude tank shell",
+    "head": [
+     "Location",
+     "S1",
+     "S2",
+     "S3",
+     "..."
+    ],
+    "rows": [
+     [
+      "h1 (course 1, low)",
+      "reading",
+      "reading",
+      "reading",
+      "..."
+     ],
+     [
+      "h2 (course 1, high)",
+      "reading",
+      "reading",
+      "reading",
+      "..."
+     ],
+     [
+      "h3 (course 2)",
+      "reading",
+      "reading",
+      "reading",
+      "..."
+     ],
+     [
+      "h4 (course 3)",
+      "reading",
+      "reading",
+      "reading",
+      "..."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bands",
+   "h2": "Reading the colours on a tank twin",
+   "paragraphs": [
+    "Each reading is compared with the nominal thickness and placed in one of four bands: minor, moderate, severe or critical. The limits are adjustable. A Cushing terminal might set the critical band close to the thickness its API 653 inspector has identified as the point for engineering review on course one, and use the same bands across all its tanks so a manager can compare them.",
+    "The twin does not calculate corrosion rate, remaining life, minimum required thickness or the next inspection date. Under API 653 the inspector and the owner's engineer make those judgements [5]. The value of the colours is that a manager looking at twenty tanks can see in a minute which two have a red band low on the shell."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Terminal piping and manifolds",
+   "paragraphs": [
+    "Cushing's tank farms are tied together by manifolds, transfer lines and pump station piping. Those lines can be loaded on the pipeline model, with readings at stations along the line and clock positions at each station. Dead legs and low points, where water can collect, deserve their own stations.",
+    "Pump station heat exchangers and coolers, where they exist, fit the heat exchanger model, which reads tube ID, axial position, clock position, nominal and measured thickness. Anything unusual, such as a manifold header with many branches, can be uploaded as a custom GLB model and the readings placed on it."
+   ]
+  },
+  {
+   "id": "timing",
+   "h2": "Planning surveys around inventory swings",
+   "paragraphs": [
+    "Cushing's inventory moves with prices and with flows on the pipelines that pass through the hub [1]. That affects which work can be done. External shell thickness surveys can be done with the tank in service, because the gauge reads from the outside [7]. Internal inspections, floor work and repairs need the tank emptied, cleaned and gas-freed, which terminals schedule when storage demand allows.",
+    "A twin helps in both cases. External survey twins from in-service visits show where the shell is thinning, so when a tank does come out of service the internal inspection crew knows which courses and quadrants to examine first. After the internal work, a fresh shell survey with the same grid gives the baseline for the next cycle.",
+    "Terminal managers who run many tanks can rank them by what the latest twins show and use that ranking when the market opens a window for out-of-service work. The ranking is a planning aid; the internal inspection interval itself is set under API 653, and for breakout tanks without API 653's risk-based option [4]."
+   ]
+  },
+  {
+   "id": "brief",
+   "h2": "Briefing a contractor for a Cushing tank survey",
+   "paragraphs": [
+    "A short written brief avoids most of the problems that make survey data hard to compare. State the tank number, its diameter and height, the number of courses and the nominal thickness of each course from the construction drawings or the last report. Say where station S1 starts and in which direction the stations run.",
+    "Ask for the readings in the twin's CSV layout as well as in the contractor's normal report. Ask for the gauge model, probe, calibration block and couplant to be recorded, and for any coating removal to be noted. Ask that readings near nozzles, the water draw and the shell-to-bottom area be listed separately so they are not lost in the general grid."
+   ],
+   "bullets": [
+    "Tank ID, diameter, height and course nominal thicknesses.",
+    "Start point and direction for the S-columns.",
+    "Number of h-rows per course, with extra rows on course one.",
+    "Gauge, probe, calibration and couplant details.",
+    "Deliverables: inspector's report, CSV in the twin layout, twin PDF."
+   ]
+  },
+  {
+   "id": "history",
+   "h2": "Comparing surveys tank by tank",
+   "paragraphs": [
+    "Twins are saved to the user's account, so a tank surveyed this year can be compared with its earlier twin. That only works if the grid stays the same: same h-rows, same S-columns, same starting point on the circumference. Write the starting point, for example the shell manway, in the notes of every file.",
+    "Breakout tanks inspected at least yearly under 49 CFR 195.432 [4] build up a long series of external inspections. A twin for each visit, kept in the same account, gives the operator a visual record to set beside the inspector's written reports."
+   ]
+  },
+  {
+   "id": "outputs",
+   "h2": "Exports for the terminal's records",
+   "paragraphs": [
+    "Each twin exports a PDF report, the readings as CSV or JSON, and the 3D model as GLB. The PDF goes into the tank file beside the API 653 inspection report. CSV and JSON feed the terminal's own databases. The GLB can be reused for the next survey or opened in standard 3D viewers.",
+    "Owner-operators who ask every contractor for readings in the same CSV layout end up with comparable data across vendors and years, which is hard to achieve with free-form spreadsheets."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For NDT contractors working Cushing",
+   "paragraphs": [
+    "Tank work in Cushing rewards crews who deliver clean data quickly. A twin PDF sent the day after the survey gives the terminal something to act on before the full report is signed. The tool is free to try with an Atlantis account.",
+    "Technicians who want to move toward tank inspection can prepare for the API certification with [API 653 exam prep](https://atlantisndt.com/api-653-training). Contractors that need a UT thickness procedure written to their client's code can use [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development), and those that need a Level III to review their programme can use [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) services. The free NDT-Connect tools, certificate manager, calibration reminders, equipment tracker, digital NDT reporting and a free NDT ERP, cover the rest of the paperwork, and companies can list themselves free."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How much crude storage is in Cushing?",
+   "a": "EIA reported working storage capacity of 76.6 million barrels in 2021 [1], and earlier put Cushing at about 13% of US crude storage capacity [2]."
+  },
+  {
+   "q": "How often must a Cushing breakout tank be inspected?",
+   "a": "49 CFR 195.432 requires each in-service breakout tank to be inspected at intervals not exceeding 15 months and at least once each calendar year, with API 653 governing the integrity inspection [4]."
+  },
+  {
+   "q": "Can the twin model a crude tank shell?",
+   "a": "Yes. Use the storage tank model and a CSV with a Location column (h1, h2...) and reading columns (S1, S2...)."
+  },
+  {
+   "q": "Can I upload the field spreadsheet as .xlsx?",
+   "a": "No. Save it as CSV first."
+  },
+  {
+   "q": "Does the twin set the next API 653 inspection date?",
+   "a": "No. It shows wall loss against the nominal you enter. Intervals, corrosion rates, remaining life and minimum thickness are set by the qualified inspector under the code [5]."
+  },
+  {
+   "q": "Who regulates intrastate pipelines in Oklahoma?",
+   "a": "The Oklahoma Corporation Commission's Pipeline Safety Department [6]."
+  },
+  {
+   "q": "What does the client receive?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as a GLB file."
+  },
+  {
+   "q": "Can a shell survey be done while the tank is full?",
+   "a": "Yes. Contact pulse-echo thickness readings are taken from one side, so the inside does not need to be accessible [7]. Internal and floor inspections need the tank taken out of service."
+  },
+  {
+   "q": "Can terminal manifolds be modelled?",
+   "a": "Straight runs fit the pipeline model with readings at stations and clock positions. A complex header with many branches can be uploaded as a custom GLB model and the readings placed on it."
+  }
+ ],
+ "references": [
+  {
+   "title": "US EIA, Today in Energy: Cushing crude oil inventories and working capacity (Sep 2021)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=49636"
+  },
+  {
+   "title": "US EIA, Today in Energy: Crude oil storage and capacity have increased in Cushing, Oklahoma and US Gulf Coast (Dec 2015)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=23992"
+  },
+  {
+   "title": "US EIA, Today in Energy: What are tank bottoms? (Jul 2026)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67866"
+  },
+  {
+   "title": "eCFR: 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "GlobalSpec: API Std 653, Tank Inspection, Repair, Alteration, and Reconstruction (scope)",
+   "url": "https://standards.globalspec.com/std/14639101/std-653"
+  },
+  {
+   "title": "Oklahoma Corporation Commission: Pipeline Safety Department",
+   "url": "https://oklahoma.gov/occ/divisions/transportation/pipeline-safety.html"
+  },
+  {
+   "title": "ASTM E797/E797M-21: Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "GlobalSpec: API 570, Piping Inspection Code (scope)",
+   "url": "https://standards.globalspec.com/std/9991000/api-570"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Tulsa",
+   "href": "/digital-twin-reporting/tulsa-ok"
+  },
+  {
+   "name": "Midland",
+   "href": "/digital-twin-reporting/midland-tx"
+  },
+  {
+   "name": "Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Cushing",
+   "href": "/ndt-services/cushing-ok"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

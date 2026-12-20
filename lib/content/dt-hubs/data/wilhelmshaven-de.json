@@ -1,0 +1,311 @@
+{
+ "slug": "wilhelmshaven-de",
+ "kind": "city",
+ "city": "Wilhelmshaven",
+ "region": "Lower Saxony",
+ "country": "Germany",
+ "countrySlug": "germany",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Crude Tank, Pipeline and LNG Jetty Reporting in Wilhelmshaven, Germany",
+ "metaTitle": "Digital Twin NDT Reporting in Wilhelmshaven, Germany",
+ "description": "Map UT thickness data from Wilhelmshaven crude tanks, inland pipelines and LNG jetty piping onto 3D twins. Free for NDT providers and terminal owners.",
+ "quickAnswer": "Wilhelmshaven is Germany's only deep-water port [1], a crude oil entry point with pipelines to inland refineries [5], and home to two floating LNG terminals, the first opened in December 2022 [4] and the second in May 2025 [3]. Its tanks, transfer lines and jetty piping need repeat ultrasonic thickness surveys in a harsh tidal setting. Digital Twin Reporting by Atlantis NDT places those readings on a 3D tank, pipeline or custom model, colours wall loss against nominal and exports PDF, CSV or JSON. Judgements under the BetrSichV stay with the inspector [6].",
+ "keyFacts": [
+  {
+   "label": "Port",
+   "value": "Germany's only deep-water port; 28.2 million t handled in 2025 [1]"
+  },
+  {
+   "label": "Crude role",
+   "value": "Crude import port with pipelines to refineries inland [5]"
+  },
+  {
+   "label": "LNG terminal 1",
+   "value": "FSRU Höegh Esperanza, about 165,000 m³, inaugurated 17 Dec 2022 [4]"
+  },
+  {
+   "label": "LNG terminal 2",
+   "value": "FSRU Excelsior at an island pier, operating since May 2025 [3]"
+  },
+  {
+   "label": "Piping tests",
+   "value": "BetrSichV: external and strength tests of piping every 5 years (max.) [6]"
+  },
+  {
+   "label": "Twin models",
+   "value": "Tank, heat exchanger, pipeline, boiler, condenser, or a custom GLB"
+  }
+ ],
+ "industries": [
+  "Crude oil terminals",
+  "Tank storage",
+  "Oil pipelines",
+  "LNG import",
+  "Jetties and port steel",
+  "Gas transmission"
+ ],
+ "sections": [
+  {
+   "id": "setting",
+   "h2": "An energy port measured in tanks and kilometres of pipe",
+   "paragraphs": [
+    "Niedersachsen Ports describes Wilhelmshaven as Germany's only deep-water port, on the Jade between the Ems and the Weser, with an outer deep-water harbour reached over transshipment bridges and an inner harbour behind a sea lock [1]. It handled 28.2 million tonnes in 2025 and is a traditional hub for crude oil, petroleum products, coal and chemicals [1]. Port partners named by the authority include Nord-West Oelleitung and the Wilhelmshavener Raffineriegesellschaft [1].",
+    "The federal economics ministry lists Wilhelmshaven among the four ports through which crude enters Germany and notes that pipelines run from it to refineries, owned by the refining industry and operated by oil company joint ventures [5]. Germany has 13 refineries with 104.4 million tonnes of combined crude capacity [5], so the tanks and lines here carry a large share of national supply.",
+    "For thickness reporting that means three asset families: large crude and product tanks, long transfer and transmission pipelines, and jetty steel and piping exposed to open tidal water. All three are good candidates for a digital twin, because each is surveyed in the same places, campaign after campaign."
+   ]
+  },
+  {
+   "id": "tool",
+   "h2": "How Digital Twin Reporting handles the data",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT is a browser tool at dt.atlantisndt.com. NDT providers and oil and gas asset owners can try it free with an Atlantis account. Its built-in asset models are a storage tank, a heat exchanger, a pipeline, a boiler and a condenser, and any other shape, such as a jetty head or an FSRU manifold platform, can be uploaded as a GLB model.",
+    "Readings arrive as CSV. A spreadsheet must be saved in that format before upload, since .xlsx files are not accepted directly. You enter the nominal thickness, and the twin colours each reading by wall loss into minor, moderate, severe and critical bands, with limits you can adjust. Saved twins stay in your account, and you can export a PDF report, the data as CSV or JSON, and the model as GLB.",
+    "Remaining life, corrosion rate, minimum required thickness and inspection intervals are not calculated. Those belong to the ZÜS inspector, the operator's engineers and, for marine units, the relevant maritime rules."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Crude and product tank shells",
+   "paragraphs": [
+    "A crude tank on the Jade is exposed to salt-laden wind on its shell and to water collecting at its bottom course. Shell thickness surveys are usually taken at fixed stations around each course during out-of-service inspections, with spot checks in service. EEMUA 159, the guide to inspection, maintenance and repair of above ground flat bottomed tanks, has sections on shell measurement, bottom measurement and the evaluation of shell inspection data [11].",
+    "Loading a shell survey takes one sheet. Put the height bands in a Location column, h1 for the lowest course band and upwards, and the circumferential stations in columns S1, S2, S3 and so on. Start S1 at the same fixed point every campaign, such as the shell manway, and the twins from 2022 and 2027 can be compared station by station. Enter the course nominal from the tank drawing so the colours mean the same thing on every course.",
+    "Floor scanning results stay in the floor report. The tank twin is for the shell and, where measured on a grid, the roof. Terminals whose owners also refer to API 653, the basis of API's aboveground storage tank inspector certification [13], can use the same grid: the shell layout does not depend on which standard the inspector applies."
+   ],
+   "table": {
+    "caption": "Example shell CSV layout for a Wilhelmshaven crude tank (values illustrative)",
+    "head": [
+     "Location",
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ],
+    "rows": [
+     [
+      "h1",
+      "15.2",
+      "15.0",
+      "14.6",
+      "15.1"
+     ],
+     [
+      "h2",
+      "12.8",
+      "12.9",
+      "12.7",
+      "12.8"
+     ],
+     [
+      "h3",
+      "10.9",
+      "11.0",
+      "10.8",
+      "10.9"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pipelines",
+   "h2": "Transfer lines and pipelines inland",
+   "paragraphs": [
+    "Crude leaves Wilhelmshaven by pipeline [5]. Above-ground sections, station piping and the transfer lines between jetty and tank farm are where ultrasonic thickness readings are taken most often, at supports, low points, road crossings and wherever coating has failed. On the pipeline model each monitoring location carries its reading, so a line surveyed in several campaigns shows whether loss is concentrated at a few supports or spread along the run.",
+    "The Pressure Equipment Directive excludes pipelines that convey fluid to or from an installation, starting at the last isolation device inside it [7]. Piping inside the terminal fence is different: under the BetrSichV, piping tested by a ZÜS has a maximum interval of 5 years for the external test and 5 years for the strength test [6]. A twin per circuit, saved at each test, gives the inspector the previous picture before the new readings are taken.",
+    "Manual contact readings follow ASTM E797/E797M, which covers pulse-echo thickness measurement on materials with constant sound velocity up to 93 °C (200 °F) [12]. Most crude and product lines here run well below that limit, but warm lines and steam tracing should be noted against the reading."
+   ]
+  },
+  {
+   "id": "lng",
+   "h2": "LNG jetty and send-out piping",
+   "paragraphs": [
+    "Germany's first LNG import terminal was inaugurated in Wilhelmshaven on 17 December 2022 with the FSRU Höegh Esperanza, which holds about 165,000 m³ of LNG [4]. Deutsche Energy Terminal operates it, and its grid feed-in capacity is up to 4.8 billion cubic metres a year [2]. A second terminal uses the FSRU Excelsior at a purpose-built island pier; the ship docked on 28 April 2025, operations began in May 2025, and the two-kilometre WAL 2 line connects it to the WAL 1 pipeline [3].",
+    "The FSRUs are ships surveyed under maritime rules. The jetty steel, high-pressure send-out piping and onshore connections are a better fit for a twin. Carbon steel send-out piping and pipe supports on an exposed pier lose wall externally, and new piping built quickly in 2022 and 2025 [3] gives a clean baseline that later surveys can be compared with. Load the construction thickness readings as the first twin and every in-service survey after that as a new one.",
+    "Jetty structures and island piers rarely match a built-in shape. A GLB model of the pier, made from the as-built drawings, lets readings be placed by pile and elevation. Stainless and nickel steel cryogenic piping is examined mainly for weld integrity rather than wall loss, so it is usually not a twin candidate."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Rules that frame the data",
+   "paragraphs": [
+    "New pressure equipment above 0.5 bar is built under the Pressure Equipment Directive [7], and NDT of permanent joints on category III and IV equipment must be done by personnel approved by a recognised third-party organisation [8]. In service, the BetrSichV sets recurring tests: for ZÜS-tested pressure vessels the internal test falls at most every 5 years and the strength test every 10 [6].",
+    "LNG and crude terminals that hold enough dangerous substances fall under the Seveso III Directive, with authority visits at least yearly for upper-tier and at least every three years for lower-tier establishments, unless a risk-based programme applies [9]. Personnel performing the measurements are certified to ISO 9712 [10]."
+   ],
+   "bullets": [
+    "**PED 2014/68/EU:** design and manufacture, NDT personnel approval for categories III and IV [7][8].",
+    "**BetrSichV Annex 2:** recurring external, internal and strength tests [6].",
+    "**Seveso III:** inspection visits to major-accident establishments [9].",
+    "**EEMUA 159:** tank shell and bottom measurement guidance [11].",
+    "**ISO 9712:** certification of the technicians taking readings [10]."
+   ]
+  },
+  {
+   "id": "weather",
+   "h2": "Survey windows on open water",
+   "paragraphs": [
+    "Jetty and pier surveys depend on wind, tide and vessel schedules. Each FSRU receives LNG carriers [2][3], so access to the jetty head is planned around berthing. Rope access or boats are often needed to reach lower steel. When windows are short and mobilisation is costly, the value of a survey depends on whether it can be compared with the last one without guesswork.",
+    "That is a practical reason to agree the twin layout before the crew goes out. The monitoring-location list, the pile or support numbering and the station datum should travel with the work pack, so readings taken in difficult conditions still land in the right place."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "Comparing two campaigns on the same asset",
+   "paragraphs": [
+    "The most useful thing a twin does in a terminal like this is make the second survey easier to read than the first. Open the earlier twin and the new one side by side. Stations that were moderate and are now severe stand out immediately; stations that stayed green need no further discussion. The engineer's time goes to the few places where the picture changed.",
+    "Comparison only works if both campaigns used the same nominal and the same band limits. If the owner decides to tighten the severe band after the first survey, re-export the earlier twin with the new limits before comparing, so a colour change reflects a change in wall, not a change in settings. Note the band limits on the PDF so a reader in five years knows what each colour meant.",
+    "A twin also shows gaps. If a station that was measured in 2022 has no reading in 2027, the model shows a blank where a colour should be. That is a prompt to ask why: scaffolding not built, insulation not removed, or a probe that could not couple on a rough surface. Gaps found while the crew is still on site cost far less to close than gaps found at the review meeting."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Procedures and support for terminal operators",
+   "paragraphs": [
+    "International owners and EPC contractors on recent energy projects often bring ASME or API specifications with them. Where a terminal needs a thickness or corrosion mapping procedure written to those codes, [NDT procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development) or broader [NDT consulting](https://atlantisndt.com/consulting) can align the specification with the German framework. Technicians on German work remain certified to ISO 9712 [10].",
+    "Procedures matter for twins because they fix what a reading means. A procedure that states the probe, the calibration block, the surface preparation and how a reading is taken at a pitted spot makes the numbers from two contractors comparable. Without one, a difference of a few tenths of a millimetre between campaigns may come from technique rather than from corrosion, and the colours on the model will exaggerate or hide real change."
+   ]
+  },
+  {
+   "id": "routine",
+   "h2": "A short checklist for Wilhelmshaven twins",
+   "paragraphs": [
+    "Use this list when writing the survey scope, so the deliverable can be loaded without rework."
+   ],
+   "bullets": [
+    "Name the asset, the datum for S1 and the height bands or pipeline locations in the work pack.",
+    "Ask for a CSV in the twin layout with the report; save Excel sheets as CSV before upload.",
+    "State the nominal used and whether it is the drawing value or an agreed corroded baseline.",
+    "Record gauge, probe, calibration and technician certificate for traceability [10].",
+    "Export the PDF for the ZÜS file and archive CSV or JSON for future comparison.",
+    "Create a new dated twin for each campaign instead of editing the previous one."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For contractors and owners on the Jade",
+   "paragraphs": [
+    "Inspection firms working the terminals can hand over a survey that the client's engineer understands at a glance. Owners can keep years of shell, pipe and jetty surveys in one account, even when contractors change.",
+    "Other free NDT-Connect tools include [digital NDT reporting](/free-tools/digital-ndt-reporting), a [certificate manager](/free-tools/certificate-manager), an [equipment tracker](/free-tools/equipment-tracker) and a [free NDT ERP](/free-erp). Local firms can [list their company free](/claim), and terminal operators can [request a service](/request-service)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is it free for Wilhelmshaven terminals and NDT companies?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try Digital Twin Reporting free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I upload an .xlsx file?",
+   "a": "No. Save the sheet as CSV and upload that."
+  },
+  {
+   "q": "Does the twin cover the FSRU itself?",
+   "a": "The FSRUs are ships under maritime rules. The twin suits jetty steel, send-out piping and onshore lines, using the pipeline model or a custom GLB."
+  },
+  {
+   "q": "Will it tell me when the next BetrSichV test is due?",
+   "a": "No. It does not calculate intervals, corrosion rate, remaining life or minimum thickness. The BetrSichV sets maximum intervals and the inspector applies them [6]."
+  },
+  {
+   "q": "How should a tank shell CSV be laid out?",
+   "a": "A Location column with h1, h2 and so on, then reading columns S1, S2 and onwards for each station."
+  },
+  {
+   "q": "Can I export results for the inspection file?",
+   "a": "Yes: a PDF report, CSV or JSON data, and the 3D model as GLB."
+  },
+  {
+   "q": "Which tank guidance is relevant?",
+   "a": "EEMUA 159 covers shell and bottom measurement [11]; some owners also refer to API 653 [13]."
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Hamburg",
+   "href": "/digital-twin-reporting/hamburg-de"
+  },
+  {
+   "name": "Rotterdam",
+   "href": "/digital-twin-reporting/rotterdam-nl"
+  },
+  {
+   "name": "Antwerp",
+   "href": "/digital-twin-reporting/antwerp-be"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Wilhelmshaven",
+   "href": "/ndt-services/wilhelmshaven-de"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Request an NDT service",
+   "href": "/request-service"
+  }
+ ],
+ "references": [
+  {
+   "title": "Niedersachsen Ports — Wilhelmshaven, Germany's deep water port",
+   "url": "https://www.nports.de/en/ports/wilhelmshaven"
+  },
+  {
+   "title": "Deutsche Energy Terminal — Wilhelmshaven 1",
+   "url": "https://energy-terminal.de/en/terminals/wilhelmshaven-1"
+  },
+  {
+   "title": "Deutsche Energy Terminal — Terminals (Wilhelmshaven 2, Excelsior)",
+   "url": "https://energy-terminal.de/en/terminals"
+  },
+  {
+   "title": "Federal Ministry for Economic Affairs — First German LNG terminal inaugurated in Wilhelmshaven (17 Dec 2022)",
+   "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Pressemitteilungen/2022/12/20221217-first-german-lng-terminal-inaugurated-in-wilhelmshaven.html"
+  },
+  {
+   "title": "Federal Ministry for Economic Affairs — Petroleum transport, storage and refining",
+   "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Artikel/Energy/petroleum-transport-storage-and-refining.html"
+  },
+  {
+   "title": "Betriebssicherheitsverordnung (BetrSichV), Anhang 2 — gesetze-im-internet.de",
+   "url": "https://www.gesetze-im-internet.de/betrsichv_2015/anhang_2.html"
+  },
+  {
+   "title": "Directive 2014/68/EU (Pressure Equipment Directive), Article 1 Scope (legislation.gov.uk copy of EU text)",
+   "url": "https://www.legislation.gov.uk/eudr/2014/68/article/1"
+  },
+  {
+   "title": "Directive 2014/68/EU, Annex I essential safety requirements, points 3.1.2 and 3.1.3 (as adopted)",
+   "url": "https://www.legislation.gov.uk/eudr/2014/68/annex/I/adopted"
+  },
+  {
+   "title": "Directive 2012/18/EU (Seveso III), Article 20 Inspections",
+   "url": "https://www.legislation.gov.uk/eudr/2012/18/article/20/data.htm?view=plain"
+  },
+  {
+   "title": "ISO 9712:2021 Non-destructive testing — Qualification and certification of NDT personnel (ISO)",
+   "url": "https://www.iso.org/standard/75614.html"
+  },
+  {
+   "title": "EEMUA Publication 159 — Above ground flat bottomed storage tanks: a guide to inspection, maintenance and repair (2025 contents)",
+   "url": "https://eemua.org/getattachment/fd947871-3ac5-40cc-86d8-28f00a82d9fe/Contents-EEMUA-Publication-159-Edition6-April-2025.pdf"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "API — API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  }
+ ]
+}

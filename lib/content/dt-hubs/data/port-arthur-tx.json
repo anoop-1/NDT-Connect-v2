@@ -1,0 +1,334 @@
+{
+ "slug": "port-arthur-tx",
+ "kind": "city",
+ "city": "Port Arthur",
+ "region": "Texas",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery and LNG Reporting in Port Arthur, Texas",
+ "metaTitle": "Digital Twin Refinery & LNG Reporting in Port Arthur, TX",
+ "description": "Free digital twin reporting for Port Arthur refinery piping, exchangers, boilers and LNG plant equipment. Upload UT thickness CSVs, see wall loss in 3D.",
+ "quickAnswer": "Port Arthur has three refineries with about 1.26 million barrels per calendar day of crude capacity in EIA's January 2025 data, led by Motiva at 640,500 [1]. On the Sabine Pass side, Golden Pass LNG produced its first LNG in March 2026 [3], and FERC lists Sempra's Port Arthur LNG under construction at 3.72 Bcf/d [4]. That is a large and growing inventory of piping, exchangers, boilers and tanks on thickness survey programs. Digital Twin Reporting by Atlantis NDT shows each survey on a colour-coded 3D model, free to try.",
+ "keyFacts": [
+  {
+   "label": "Motiva Port Arthur",
+   "value": "640,500 b/cd in EIA data [1]; reported 654,000 b/d after debottlenecking [2]"
+  },
+  {
+   "label": "Other refineries",
+   "value": "Premcor Port Arthur 380,000 b/cd; TotalEnergies 238,000 b/cd [1]"
+  },
+  {
+   "label": "Golden Pass LNG",
+   "value": "First LNG March 2026; 18 mtpa; QatarEnergy 70%, ExxonMobil 30% [3]"
+  },
+  {
+   "label": "Port Arthur LNG",
+   "value": "Trains 1-4 under construction, 3.72 Bcf/d [4]"
+  },
+  {
+   "label": "Waterway",
+   "value": "Sabine-Neches, 40 ft now, 48 ft authorized [5]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery piping",
+  "Heat exchangers",
+  "LNG plant piping",
+  "Utility boilers",
+  "Storage tanks"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "Refineries and LNG on the Sabine-Neches Waterway",
+   "paragraphs": [
+    "Port Arthur is one of the densest refining towns in the country. EIA's refinery capacity report, with data as of January 1, 2025, lists Motiva Enterprises at 640,500 barrels per calendar day, Premcor Refining Group at 380,000 and TotalEnergies Petrochemicals and Refining USA at 238,000, all at Port Arthur [1]. Inspectioneering, carrying a Bloomberg report, says Motiva removed bottlenecks to reach 654,000 barrels a day and called it the largest refinery in North America [2].",
+    "LNG is the new layer. Golden Pass LNG at Sabine Pass, Texas, reached first production from Train 1 in March 2026; the plant has three trains, 18 million tonnes per year of capacity, and is owned 70% by QatarEnergy and 30% by ExxonMobil [3]. FERC's November 2026 map lists Golden Pass at 2.57 Bcf/d and Sempra's Port Arthur LNG Trains 1 to 4 under construction at 3.72 Bcf/d, with a Port Arthur LNG North project in pre-filing [4].",
+    "The Port of Port Arthur moves petroleum products, chemicals, crude oil, wood products and aluminum, and TxDOT notes that the Sabine-Neches Waterway, now 40 feet deep, is authorized to 48 feet [5]."
+   ],
+   "table": {
+    "caption": "Port Arthur assets that generate thickness data",
+    "head": [
+     "Facility",
+     "Figure",
+     "Equipment on survey programs",
+     "Built-in twin model"
+    ],
+    "rows": [
+     [
+      "Motiva Port Arthur",
+      "640,500 b/cd [1]",
+      "Unit piping, exchangers, boilers, tanks",
+      "Pipeline, heat exchanger, boiler, storage tank"
+     ],
+     [
+      "Premcor Port Arthur",
+      "380,000 b/cd [1]",
+      "Unit piping, exchangers, tanks",
+      "Pipeline, heat exchanger, storage tank"
+     ],
+     [
+      "TotalEnergies Port Arthur",
+      "238,000 b/cd [1]",
+      "Unit piping, exchangers, tanks",
+      "Pipeline, heat exchanger, storage tank"
+     ],
+     [
+      "Golden Pass LNG",
+      "18 mtpa, three trains [3]",
+      "Pretreatment piping, exchangers, utilities",
+      "Pipeline, heat exchanger"
+     ],
+     [
+      "Port Arthur LNG",
+      "3.72 Bcf/d under construction [4]",
+      "New piping and exchangers to baseline",
+      "Pipeline, heat exchanger"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "density",
+   "h2": "What three large refineries mean for inspection data",
+   "paragraphs": [
+    "Three refineries in one town means thousands of piping circuits, exchanger bundles, drums and tanks on inspection programs, plus a steady cycle of turnarounds. Each survey produces a table of thickness readings. The difficulty is not getting the readings; it is making them comparable over years, across contractors and across the different reporting formats each owner prefers.",
+    "A twin is a simple fix for one part of that problem. The readings from one survey are placed on a 3D model of the asset and coloured by wall loss against the nominal you enter. An engineer can see the pattern in seconds: bottom-of-line loss in a piping run, inlet-end loss in a bundle, a band of thinning on one tank course. The plant's inspection database stays the system of record; the twin is the picture and a portable copy of the data.",
+    "For contractors, one workflow serves every owner. The same CSV goes into the client's system and into the twin, and the PDF export goes to the turnaround meeting."
+   ]
+  },
+  {
+   "id": "lng",
+   "h2": "LNG plants: baseline while the steel is new",
+   "paragraphs": [
+    "Golden Pass began production in 2026 [3] and Port Arthur LNG is under construction [4]. New plants are the best time to start a thickness record. Readings taken at handover, on the same points the operating survey will use later, record the actual as-built wall rather than relying on drawing nominal. Every later survey then compares against measured steel.",
+    "Most of an LNG train runs warm: feed gas piping, pretreatment, dehydration, heat exchangers, cooling and utility systems. That equipment corrodes like gas plant equipment and suits the twin's pipeline and heat exchanger models. Insulated cryogenic tanks and lines are inspected by other means.",
+    "LNG facilities fall under 49 CFR Part 193. Its maintenance subpart requires records of the date and type of each maintenance activity for at least five years, and keeps corrosion-related maps and inspection records for as long as the facility is in service [7]. Ultrasonic examination records under section 193.2321 are kept for the life of the facility [7]. A twin with its exported CSV and GLB is an easy way to keep that data in a form that can be reloaded."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Refinery rules: OSHA PSM and boiler certificates",
+   "paragraphs": [
+    "Refinery process units are covered processes under OSHA's process safety management standard. Paragraph (j)(4) requires inspection and testing that follows recognized and generally accepted good engineering practice, with frequencies consistent with manufacturers' recommendations and operating experience, and a record of each inspection with the date, the inspector's name, the equipment identifier, a description and the results [8]. The twin holds the readings, the equipment name and the date; put the inspector, procedure and gauge details in the notes so the export is complete.",
+    "Refinery boilers in Texas carry a certificate of operation from the Texas Department of Licensing and Regulation. Certificate inspections fall every 12, 24 or 36 months depending on the boiler type, and are done by TDLR inspectors or by an authorized inspection agency [9]. Boiler tube thickness surveys usually run during those outages, and the built-in boiler model takes the readings.",
+    "The inspector of record evaluates the data under API 510, API 570 or API 653. A twin presents the readings; it does not replace that evaluation."
+   ]
+  },
+  {
+   "id": "turnaround",
+   "h2": "Using twins in turnaround planning",
+   "paragraphs": [
+    "Turnaround scopes are set months ahead, and the inspection history is the main input. When each bundle, drum and piping circuit already has a saved twin from the last outage, the planning team can open the models, see where loss was concentrated and decide which items need a full survey, which need spot checks and which can wait. The decision itself sits with the plant's inspection group; the twin makes the history quick to read.",
+    "Keep one rule for twin names across all three owners' work: equipment tag first, then the survey date. A planner searching for an exchanger by tag finds every survey of it in order, and an auditor can trace a reading back to the outage it came from without opening a single spreadsheet.",
+    "During the outage, contractors load the new readings on the same layouts the same day they are taken. The PDF export goes into the daily turnaround meeting, and the colour change against the last survey shows at a glance which findings are new. After the outage, the CSV and GLB go back to the owner with the final report, ready for the next cycle.",
+    "With three refineries in town and LNG plants starting up, crews often move between sites mid-season. A standard field sheet built from the twin's CSV export means a technician arriving from another site records data the same way on day one."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "Loading a Port Arthur survey",
+   "paragraphs": [
+    "The steps are the same for a unit piping circuit, a bundle pulled at turnaround or a tank shell:"
+   ],
+   "bullets": [
+    "Take readings with a calibrated UT gauge to the site procedure. ASTM E797 covers manual pulse-echo contact thickness measurement on parts up to 93 °C (200 °F) [10].",
+    "Put the readings in Excel in the layout for the asset and save as CSV. Direct .xlsx upload is not supported.",
+    "Sign in at dt.atlantisndt.com with a free Atlantis account and choose a built-in model (storage tank, heat exchanger, pipeline, boiler or condenser) or upload a custom GLB.",
+    "Enter the nominal thickness and upload the CSV. Wall loss shows in minor, moderate, severe and critical bands that you can adjust.",
+    "Save the twin and export a PDF report, CSV or JSON data, or the GLB model."
+   ]
+  },
+  {
+   "id": "layouts",
+   "h2": "Layouts for bundles, tanks and piping",
+   "paragraphs": [
+    "Exchanger tube data loads as rows of tube ID, axial position, clock position, nominal and measured thickness. Use the plant's tubesheet numbering so the twin matches the plugging map. Build one twin per bundle under the equipment tag; when the bundle comes out at the next turnaround, load the new CSV on the same layout and compare.",
+    "Tank shells use a Location column for heights (h1, h2 and so on) and reading columns S1, S2 and onward for stations around the shell. Tie S1 to the main manway or a marked seam. Piping circuits use the plant's condition monitoring location numbers as reading positions, measured in the same order each time.",
+    "Columns, reactors and other equipment without a built-in model can be loaded as a custom GLB, with readings mapped to the shape."
+   ],
+   "table": {
+    "caption": "CSV layouts for Port Arthur equipment",
+    "head": [
+     "Asset",
+     "Columns",
+     "Typical job"
+    ],
+    "rows": [
+     [
+      "Heat exchanger tubes",
+      "Tube ID, axial position, clock position, nominal, measured",
+      "Bundle pulled at turnaround"
+     ],
+     [
+      "Storage tank shell",
+      "Location (h1, h2 ...), S1, S2 ...",
+      "Refinery intermediate tank"
+     ],
+     [
+      "Pipeline or piping circuit",
+      "Readings along the run",
+      "Unit piping, feed gas line"
+     ],
+     [
+      "Boiler",
+      "Tube readings on the boiler model",
+      "Utility boiler outage"
+     ],
+     [
+      "Custom",
+      "Readings on an uploaded GLB",
+      "Column, drum, reactor"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bands",
+   "h2": "Bands, and the limits of a colour map",
+   "paragraphs": [
+    "Set the minor, moderate, severe and critical bands with the owner before the first upload, and keep them for every later survey of the same asset. Many refinery inspection groups already use alert levels; matching the bands to them keeps the picture consistent with the plant's own reports.",
+    "The tool shows wall loss against the nominal you enter. It does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Those come from the qualified inspector under the applicable code, using the readings the twin displays."
+   ]
+  },
+  {
+   "id": "storms",
+   "h2": "Flooding and the value of a baseline",
+   "paragraphs": [
+    "Jefferson County takes heavy rain as well as surge. During Hurricane Harvey in 2017, the National Weather Service recorded 60.58 inches near Nederland, the highest storm total of the event, and widespread totals over 40 inches across the county; Port Arthur and Groves were among the hardest-hit areas and several refineries were offline for an extended period [6].",
+    "Floodwater left standing around tank bottoms, pipe supports and insulated lines leaves residues that drive external corrosion. A saved twin of each critical asset, measured before storm season, gives a point-by-point comparison after a flood. The comparison shows change; return-to-service decisions stay with the inspector."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Port Arthur NDT companies and owners",
+   "paragraphs": [
+    "Contractors working several refinery owners can use one twin workflow for all of them and keep the CSV for the next survey. Inspectors heading for pressure vessel work can prepare with [API 510 exam prep](https://atlantisndt.com/api-510-training) (API administers the exam), technicians aiming higher can use [ASNT Level III exam preparation](https://atlantisndt.com/asnt-level-iii-training), and companies writing or updating certification programs can look at [written practice development](https://atlantisndt.com/ndt-written-practice-development) from Atlantis NDT.",
+    "Owners should ask for the CSV and GLB with every PDF and keep them with the equipment record. NDT-Connect also offers a free certificate manager, calibration reminders, an equipment tracker, digital NDT reporting and a free NDT ERP, and Port Arthur NDT companies can claim a free listing."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Port Arthur contractors?",
+   "a": "Yes. It is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Which refineries are in Port Arthur?",
+   "a": "EIA lists Motiva at 640,500, Premcor at 380,000 and TotalEnergies at 238,000 barrels per calendar day as of January 1, 2025 [1]."
+  },
+  {
+   "q": "Is Golden Pass LNG operating?",
+   "a": "Golden Pass reached first LNG from Train 1 in March 2026; the plant has three trains and 18 mtpa of capacity [3]."
+  },
+  {
+   "q": "Can I load turnaround exchanger data?",
+   "a": "Yes. Use the heat exchanger model with tube ID, axial position, clock position, nominal and measured thickness in a CSV."
+  },
+  {
+   "q": "Does the tool calculate remaining life?",
+   "a": "No. It shows wall loss against the nominal you enter. Remaining life, corrosion rate, minimum thickness and intervals are the inspector's decisions under the code."
+  },
+  {
+   "q": "Is Port Arthur LNG operating yet?",
+   "a": "FERC's November 2026 map lists Sempra's Port Arthur LNG Trains 1 to 4 as under construction, at 3.72 Bcf/d [4]."
+  },
+  {
+   "q": "Can I upload Excel files?",
+   "a": "Save the sheet as CSV first. Direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Can I model a column or reactor?",
+   "a": "Yes. Upload a custom GLB model and map the readings to it."
+  },
+  {
+   "q": "What can I export?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "US EIA — Refinery Capacity Report 2025, capacity of operable refineries as of January 1, 2025",
+   "url": "https://www.eia.gov/petroleum/refinerycapacity/refcap25.pdf"
+  },
+  {
+   "title": "Inspectioneering (Bloomberg) — Motiva Port Arthur becomes the largest refinery in the US (February 13, 2025)",
+   "url": "https://inspectioneering.com/news/2025-02-13/11445/motiva-port-arthur-becomes-the-largest-refinery-in-the-us"
+  },
+  {
+   "title": "Oil & Gas Journal — QatarEnergy, ExxonMobil reach first production from Train 1 at Golden Pass (March 2026)",
+   "url": "https://www.ogj.com/pipelines-transportation/lng/news/55367389/qatarenergy-exxonmobil-reach-first-production-from-train-1-at-golden-pass"
+  },
+  {
+   "title": "FERC — North American LNG export terminals, existing and approved (map, November 17, 2026)",
+   "url": "https://www.ferc.gov/sites/default/files/2026-11/LNG%20Maps%20for%20the%20Web%20%282026-11-17%29%20-%20Exports.pdf"
+  },
+  {
+   "title": "TxDOT — 2026 Port Mission Plan, Port of Port Arthur profile",
+   "url": "https://www.txdot.gov/content/dam/docs/division/mrd/port-profiles/2026/2026-pmp-port-of-port-arthur-profile.pdf"
+  },
+  {
+   "title": "National Weather Service Lake Charles — Hurricane Harvey 2017",
+   "url": "https://www.weather.gov/lch/2017Harvey"
+  },
+  {
+   "title": "eCFR — 49 CFR Part 193, Liquefied natural gas facilities: federal safety standards",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-193"
+  },
+  {
+   "title": "OSHA — Process Safety Management, 29 CFR 1910.119 (mechanical integrity, inspection and testing)",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "Texas Department of Licensing and Regulation — Boilers frequently asked questions",
+   "url": "https://www.tdlr.texas.gov/boilers/blrfaq.htm"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Beaumont",
+   "href": "/digital-twin-reporting/beaumont-tx"
+  },
+  {
+   "name": "Lake Charles",
+   "href": "/digital-twin-reporting/lake-charles-la"
+  },
+  {
+   "name": "Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Port Arthur",
+   "href": "/ndt-services/port-arthur-tx"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free certificate manager",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

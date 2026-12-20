@@ -1,0 +1,274 @@
+{
+ "slug": "anacortes-wa",
+ "kind": "city",
+ "city": "Anacortes",
+ "region": "Washington",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery Tank and Piping Reporting in Anacortes, Washington",
+ "metaTitle": "Digital Twin NDT Reporting in Anacortes, WA (Refineries)",
+ "description": "Free digital twin reporting for Anacortes refinery tanks, piping and exchangers. Upload UT thickness CSVs, see wall loss bands on a 3D model, export PDF.",
+ "quickAnswer": "Anacortes has two of Washington's largest industrial sites: Marathon's 119,000 b/d Anacortes refinery [1] and the HF Sinclair Puget Sound refinery, which can process 135,000 to 160,000 b/d [2]. Their tanks must be maintained and inspected to API 653 under state oil handling rules [8], and Washington tightened refinery process safety rules from December 2024 [5]. Digital Twin Reporting by Atlantis NDT turns each UT thickness survey into a color-coded 3D model saved to your account. It is free to try for NDT providers and plant owners.",
+ "keyFacts": [
+  {
+   "label": "Refineries",
+   "value": "Marathon Anacortes 119,000 b/d [1]; HF Sinclair Puget Sound 135,000–160,000 b/d [2]"
+  },
+  {
+   "label": "Crude supply",
+   "value": "Canadian, North Dakota, Alaska North Slope and international crude [1]; Trans Mountain spur line and tankers [4]"
+  },
+  {
+   "label": "Refinery PSM",
+   "value": "Updated Washington rules in force since Dec. 27, 2024 [5]"
+  },
+  {
+   "label": "Tank standard",
+   "value": "WAC 173-180-330: inspect and maintain to API Standard 653 [8]"
+  },
+  {
+   "label": "Pipelines",
+   "value": "807 miles of hazardous liquid pipeline in Washington (2025) [6]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery tank farms",
+  "Process piping",
+  "Heat exchangers",
+  "Marine terminals",
+  "Crude pipelines"
+ ],
+ "sections": [
+  {
+   "id": "region",
+   "h2": "Two refineries on Fidalgo Island",
+   "paragraphs": [
+    "Marathon Petroleum describes its Anacortes refinery as sitting on Puget Sound about 70 miles north of Seattle, with 119,000 barrels per calendar day of crude capacity [1]. It runs Canadian crude, North Dakota crude, Alaska North Slope crude and international crudes, and ships gasoline, distillates, heavy fuel oil, propane, natural gas liquids and petrochemicals through pipeline-connected terminals and its marine terminal [1].",
+    "Its neighbor, the HF Sinclair Puget Sound refinery at 8505 South Texas Road, began operating in 1957 [2]. The Department of Ecology says it can process between 135,000 and 160,000 barrels of crude a day at full production and employs about 470 people plus around 400 contractors [2]. Ecology calls the two plants two of the largest industrial facilities in the state [3].",
+    "Both are part of a group of four northwest Washington refineries, with Phillips 66 near Ferndale and BP Cherry Point, served by a limited-capacity spur from the Trans Mountain pipeline [4]. Since the Trans Mountain expansion, more Canadian crude reaches them by tanker: Ecology data cited by the Washington State Standard show vessel deliveries rising from about half a million barrels in late 2023 to nearly 6 million barrels in July to September 2024 [4]. More tanker crude means more work for marine terminal piping and receiving tanks."
+   ],
+   "table": {
+    "caption": "Anacortes refineries",
+    "head": [
+     "Refinery",
+     "Operator",
+     "Capacity",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Anacortes refinery",
+      "Marathon Petroleum",
+      "119,000 b/cd [1]",
+      "Marine terminal and pipeline-connected terminals [1]"
+     ],
+     [
+      "Puget Sound refinery",
+      "HF Sinclair",
+      "135,000–160,000 b/d [2]",
+      "Operating since 1957 [2]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rules",
+   "h2": "Washington rules that set the inspection workload",
+   "paragraphs": [
+    "Washington runs its own occupational safety program, and the Department of Labor and Industries filed updated process safety rules aimed specifically at petroleum refineries in December 2023, taking effect on December 27, 2024 [5]. The updates call for regular review of processes likely to damage or wear down equipment, reviews that find the most effective ways to control a hazard, and more frequent analysis of mechanical factors, safeguards and process changes [5]. In practice that puts the thickness record of piping, vessels and exchangers at the center of each damage review.",
+    "Tanks have their own rule. Under WAC 173-180-330, part of Ecology's facility oil handling standards, storage tanks must be maintained, repaired and inspected to API Standard 653 unless Ecology approves an alternative, and must be inspected under API 653's seismic design requirements, with the results included in the facility's spill risk analysis [8]. The wider chapter also covers prevention plans, transfer pipeline requirements and out-of-service requirements for Class 1 facilities and equipment [9].",
+    "Pipelines are split between agencies. The Utilities and Transportation Commission develops and enforces safety standards for natural gas and hazardous liquid pipelines in the state and leads inspections of interstate lines, while PHMSA keeps standards and enforcement for those interstate lines [6]. As of 2025 the commission counted 41 operators and 807 miles of hazardous liquid pipeline [6]. Breakout tanks on federally regulated liquid lines are inspected at least once each calendar year, at intervals not over 15 months, and to API Std 653 [7]."
+   ]
+  },
+  {
+   "id": "seismic",
+   "h2": "Earthquake country: keep the tank baseline",
+   "paragraphs": [
+    "Puget Sound is a seismic region, and the state tank rule points directly at API 653's seismic design requirements [8]. That makes a clean baseline of shell and bottom thickness on every tank worth having on file before it is needed. If a tank's last survey is saved on a twin, a post-event survey can be loaded onto the same model with the same grid and compared position by position.",
+    "The twin will show where readings have moved into a worse band. It will not say whether the change comes from the event, from corrosion since the last survey or from different probe placement. Those questions belong to the tank inspector, who works under API 653 and the owner's procedures. Inspectors preparing for that certification can review [API 653 exam preparation](https://atlantisndt.com/api-653-training)."
+   ]
+  },
+  {
+   "id": "assets",
+   "h2": "Assets in Anacortes that fit the twin",
+   "paragraphs": [
+    "The built-in models cover a storage tank, a heat exchanger, a pipeline, a boiler and a condenser. For equipment that does not fit those shapes, the user can upload a custom GLB model. Between them, those cover most of the thickness-monitored inventory at a Puget Sound refinery and its terminal."
+   ],
+   "bullets": [
+    "**Crude receiving tanks:** shell grids by course, especially where tanker deliveries have raised throughput [4].",
+    "**Product tanks:** gasoline, distillate and fuel oil tanks feeding pipeline and marine loading [1].",
+    "**Dock and transfer piping:** readings at fixed monitoring locations from berth to tank farm.",
+    "**Exchanger bundles:** tube ID, axial position, clock position, nominal and measured thickness.",
+    "**Steam generation:** boilers and condensers on their own models."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "Building a twin from an Anacortes survey",
+   "paragraphs": [
+    "The technician records readings in the usual spreadsheet. Before upload, the sheet is saved as a CSV file, because the tool takes CSV and not .xlsx. For a tank shell the file has a Location column with h1, h2, h3 and so on for each elevation, and reading columns S1, S2, S3 around the shell. For an exchanger, each row carries tube ID, axial position, clock position, nominal and measured thickness.",
+    "In the tool, choose the model, enter the nominal thickness, upload the CSV and check placement. The model colors each position by wall loss against nominal, in minor, moderate, severe and critical bands whose limits the user can adjust. Save the twin to the account. Export a PDF report, a CSV or JSON copy of the data, and the 3D model as a GLB file for the client.",
+    "On the next survey, load the new readings onto the same twin set-up and compare. Positions that have changed band are visible without re-reading two spreadsheets side by side."
+   ]
+  },
+  {
+   "id": "grids",
+   "h2": "Reading grids for wet, coastal tank farms",
+   "paragraphs": [
+    "Marine air and rain on Fidalgo Island mean the same tanks and lines are surveyed many times over their lives, often by different crews. Fix the grid in writing: where S1 sits on each tank, the direction of numbering, what h1 means, and how the owner's thickness monitoring locations on piping are labelled. Use those labels exactly in the CSV.",
+    "If the inspection procedure needs to spell this out, Atlantis NDT offers [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development); any qualified Level III can write the same instruction. The point is that the third and fourth surveys of a tank land on the same positions as the first."
+   ]
+  },
+  {
+   "id": "tankers",
+   "h2": "More tankers, more dock piping data",
+   "paragraphs": [
+    "The shift from pipeline to tanker supply changes where inspection hours go. The Trans Mountain spur that feeds the northwest Washington refineries is described as full south of Cherry Point, and large Aframax tankers loaded crude for Washington refineries 21 times between late May and late December 2024, compared with about one to five loads a year before the expansion [4]. Each cargo passes through dock hoses or loading arms, dock piping and transfer lines into receiving tanks.",
+    "Dock piping in marine air is a classic place for external corrosion under supports and at coating breaks, and its thickness monitoring locations are often spread along a long, exposed run. A pipeline twin per transfer line, with locations named as in the owner's inspection plan, lets the integrity team see the whole run at once. Washington's oil handling chapter treats transfer pipelines as their own subject for Class 1 facilities [9], so having those lines documented cleanly is useful well beyond the inspection group.",
+    "Receiving tanks see more frequent fill and draw cycles when cargoes arrive in batches. Their shell and bottom surveys, saved on the same tank twin each time, show whether wall loss is grouped in particular courses or near particular nozzles."
+   ]
+  },
+  {
+   "id": "outofservice",
+   "h2": "Out-of-service tanks and turnaround surveys",
+   "paragraphs": [
+    "A refinery tank taken out of service for cleaning and internal inspection is the best chance to measure the bottom and lower shell properly. Washington's chapter includes specific out-of-service requirements for Class 1 facilities and equipment [9], and API 653 governs the inspection itself [8]. Those internal surveys produce the densest data a tank will ever have, and they are the most expensive to repeat.",
+    "Put that data on a twin before the tank goes back into service. The next out-of-service inspection may be many years away and handled by a different contractor. If the previous internal survey is already on a saved model, with the same grid and the same band settings, the comparison takes minutes. The same applies to exchanger bundles pulled during a turnaround: load the tube readings by tube ID, axial position and clock position, save the twin, and the next pull can be compared directly."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "Where the twin stops and the inspector starts",
+   "paragraphs": [
+    "Digital Twin Reporting does not calculate remaining life, corrosion rate, minimum required thickness or the next inspection interval. API 653 for tanks, API 570 for piping and API 510 for vessels give those calculations to the qualified inspector, who uses design data, code formulas and the full history. Under Washington's refinery rules, those judgments also feed damage reviews [5].",
+    "Treat the bands as a way to read the data quickly, not as acceptance criteria. Set them to match the owner's own triggers and keep them the same on every asset, so that a severe color on one tank means the same as on the next."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For NDT companies serving Skagit and Whatcom counties",
+   "paragraphs": [
+    "Refinery work in northwest Washington is concentrated in four plants [4], so contractors tend to work for the same clients year after year. A saved twin per asset turns that continuity into a record the client can see. Send the PDF and the CSV with every report, and keep calibration and certification records tidy; NDT-Connect's free [calibration reminder](/free-tools/calibration-reminder), [certificate manager](/free-tools/certificate-manager) and [digital reporting tool](/free-tools/digital-ndt-reporting) handle that. Companies can also [list themselves free](/claim) so local owners can find them.",
+    "Technicians moving up to plant inspection roles can build their method knowledge with [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online) before taking on API certification."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For refinery owners and terminal operators",
+   "paragraphs": [
+    "Ask every contractor to use the agreed grid and to hand over the raw CSV and the twin exports. Keep one twin per tank, line and exchanger, and add each survey to it. That gives the integrity team a quick visual history to bring into damage reviews and spill risk analyses, alongside the formal inspection reports. It also makes contractor changes less painful, because the new crew can see exactly where the old crew measured.",
+    "For a quick start, pick one tank and one transfer line that are due for survey, agree the grid with the contractor, and build both twins from that survey. Once the format works on those two assets, extend it across the tank farm and the exchanger fleet."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the digital twin tool free for Anacortes contractors and refineries?",
+   "a": "Yes. Digital Twin Reporting by Atlantis NDT is free to try for NDT providers and oil and gas asset owners with a free Atlantis account."
+  },
+  {
+   "q": "Which Washington rule requires API 653 tank inspection?",
+   "a": "WAC 173-180-330 requires storage tanks at covered facilities to be maintained, repaired and inspected to API Standard 653 unless Ecology approves an alternative, and to be inspected under its seismic requirements [8]."
+  },
+  {
+   "q": "When did Washington's new refinery safety rules take effect?",
+   "a": "December 27, 2024, according to the Department of Labor and Industries [5]."
+  },
+  {
+   "q": "Can I upload Excel files?",
+   "a": "Save the sheet as CSV first. The tool accepts CSV; direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Does the twin calculate corrosion rate or remaining life?",
+   "a": "No. It shows wall loss against the nominal you enter. Corrosion rate, remaining life, minimum thickness and intervals are calculated by the qualified inspector."
+  },
+  {
+   "q": "What can be exported?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as a GLB file."
+  },
+  {
+   "q": "Who regulates pipelines around Anacortes?",
+   "a": "The Utilities and Transportation Commission enforces state pipeline safety standards and leads inspections of interstate lines, with PHMSA responsible for interstate standards and enforcement [6]."
+  }
+ ],
+ "references": [
+  {
+   "title": "Marathon Petroleum — Anacortes Refinery",
+   "url": "https://www.marathonpetroleum.com/Operations/Refining/Anacortes-Refinery/"
+  },
+  {
+   "title": "Washington Department of Ecology — HF Sinclair Puget Sound Refinery",
+   "url": "https://ecology.wa.gov/regulations-permits/permits-certifications/industrial-facilities-permits/hf-sinclair-puget-sound-refinery"
+  },
+  {
+   "title": "Washington Department of Ecology — News release, August 5, 2025: penalties to two Anacortes refineries",
+   "url": "https://ecology.wa.gov/about-us/who-we-are/news/2025/aug-5-state-issues-million-dollar-penalties-to-two-refineries-for-dangerous-waste-violations"
+  },
+  {
+   "title": "Washington State Standard — Tanker deliveries of Canadian oil rise in Washington after export terminal expansion (January 6, 2025)",
+   "url": "https://washingtonstatestandard.com/2025/01/06/tanker-deliveries-of-canadian-oil-rise-in-washington-after-export-terminal-expansion/"
+  },
+  {
+   "title": "Washington L&I — Updated process safety management rules increase safety for petroleum workers (December 28, 2023)",
+   "url": "https://lni.wa.gov/news-events/article/23-36"
+  },
+  {
+   "title": "Washington Utilities and Transportation Commission — Pipeline safety",
+   "url": "https://www.utc.wa.gov/public-safety/pipeline-safety"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "WAC 173-180-330 — Storage tank requirements (Facility Oil Handling Standards)",
+   "url": "https://app.leg.wa.gov/wac/default.aspx?cite=173-180-330"
+  },
+  {
+   "title": "Chapter 173-180 WAC — Facility Oil Handling Standards (section index)",
+   "url": "https://app.leg.wa.gov/wac/default.aspx?cite=173-180"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Seattle",
+   "href": "/ndt-services/seattle-wa"
+  },
+  {
+   "name": "Martinez",
+   "href": "/digital-twin-reporting/martinez-ca"
+  },
+  {
+   "name": "Anchorage",
+   "href": "/digital-twin-reporting/anchorage-ak"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Anacortes",
+   "href": "/ndt-services/anacortes-wa"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free NDT ERP for inspection companies",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ]
+}

@@ -1,0 +1,356 @@
+{
+ "slug": "ndt-report-templates-by-method",
+ "title": "NDT Report Templates by Method: What UT Thickness, UT Weld, MT, PT, RT and VT Reports Must Contain",
+ "metaTitle": "NDT Report Templates by Method: UT, MT, PT, RT, VT",
+ "description": "What a UT thickness, UT weld, MT, PT, RT and VT report must contain to satisfy codes, OSHA PSM and ISO/IEC 17025, with field-by-field template layouts.",
+ "published": "2026-12-20",
+ "updated": "2026-12-20",
+ "category": "Equipment & reporting",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Every NDT report needs the same core: what was examined, where, when, by whom, with what equipment and procedure, against which acceptance criteria, and the result. OSHA PSM sets a legal minimum for process plants: date, person, equipment identifier, description and results [1]. ISO/IEC 17025 adds report identity, method, deviations and authorisation [2]. Each method then adds its own technique data: calibration and indication ratings for UT welds [3][5], set-up and readings for thickness [8], lighting and magnetisation for MT and PT [7][9].",
+ "keyTakeaways": [
+  "Start every template with a common core: identity, item, location, date, procedure, code, personnel, equipment, results and signature [1][2].",
+  "A report must let another qualified person repeat the examination: methods, search units, frequencies, equipment and calibration data [3].",
+  "AWS D1.1 UT reports record indication level, reference level, attenuation and rating for each indication [5].",
+  "MT and PT reports should state the light levels and magnetisation conditions checked, not just \"acceptable\" [7][9].",
+  "Record deviations from the method and who authorised the report [2]."
+ ],
+ "sections": [
+  {
+   "id": "core",
+   "h2": "The common core every NDT report needs",
+   "paragraphs": [
+    "Method-specific details vary, but the skeleton of a defensible NDT report does not. For refineries and chemical plants covered by OSHA process safety management, every inspection and test must be documented with the date, the name of the person who performed it, the serial number or other identifier of the equipment inspected, a description of the inspection or test, and the results [1]. That is the legal floor.",
+    "ISO/IEC 17025, which accredited NDT laboratories work to, gives a fuller list of common report contents: a title, the laboratory name and address, where the work was performed, a unique report identification with a clear end marker, the customer, the method used, a description of the item, the dates of the work and of issue, results with units, any additions, deviations or exclusions from the method, a statement that results apply only to the items tested, and the identity of the person authorising the report [2]. Its technical records clause adds that original observations must be recorded at the time they are made and that records must hold enough information to repeat the work [2].",
+    "Write the core once and reuse it across all six templates below. Then add the method block."
+   ],
+   "table": {
+    "caption": "Common core fields for any NDT report",
+    "head": [
+     "Field",
+     "Basis"
+    ],
+    "rows": [
+     [
+      "Report number (unique), page x of y",
+      "ISO/IEC 17025 7.8.2.1 [2]"
+     ],
+     [
+      "Client, project, location of work",
+      "ISO/IEC 17025 [2]"
+     ],
+     [
+      "Item description and identifier (tag, weld number, CML)",
+      "OSHA PSM; 17025 [1][2]"
+     ],
+     [
+      "Date of examination and date of issue",
+      "OSHA PSM; 17025 [1][2]"
+     ],
+     [
+      "Method, procedure number and revision; code and edition; acceptance criteria",
+      "17025 method; code requirement"
+     ],
+     [
+      "Equipment used with serials and calibration references",
+      "Repeatability [3]"
+     ],
+     [
+      "Results, with units",
+      "OSHA PSM; 17025 [1][2]"
+     ],
+     [
+      "Deviations or limitations (access, surface, coverage)",
+      "17025 [2]"
+     ],
+     [
+      "Technician name and certification level; reviewer and authoriser",
+      "OSHA PSM; 17025 [1][2]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "utt",
+   "h2": "UT thickness report template",
+   "paragraphs": [
+    "Thickness reports carry numbers that other people will use to calculate corrosion rates and remaining life, so the set-up must be traceable. ASTM E797 covers manual contact pulse-echo thickness measurement up to 93 °C (200 °F) and is widely used for detecting wall thinning in process equipment [8]. The report should show the calibration that produced the readings and the conditions under which they were taken."
+   ],
+   "bullets": [
+    "Gauge make, model and serial; transducer model, frequency and serial; certificate references.",
+    "Calibration blocks used, material, thicknesses, and velocity and zero values or set-up name.",
+    "Measurement mode (single echo or echo-to-echo through coating) and couplant.",
+    "Surface temperature at calibration and at the readings.",
+    "Location of each reading: CML number, grid reference or drawing position, with nominal thickness.",
+    "Readings, minimum value per location, and any locations not measured with the reason.",
+    "Verification readings taken during the survey and their results."
+   ]
+  },
+  {
+   "id": "utw",
+   "h2": "UT weld examination report template",
+   "paragraphs": [
+    "Weld reports are judged on repeatability. The US Department of Defense guide specification for ultrasonic inspection of welds is a good benchmark: each report must identify the connection and its location, the inspector and date, and give the methods, wave types, search units, frequencies, equipment identification and calibration data needed to repeat the inspection later; unacceptable areas must be reported by location, dimensions, type and area [3]. The same specification calls for indications above half the reject line to be marked on a sketch or drawing and for repairs to be re-examined by the same method and reported [3].",
+    "For AWS D1.1 work the indication rating is the heart of the report. Each indication is rated as D = A − B − C, where A is the indication level in dB, B the reference level from the specified reflector, and C the attenuation factor based on sound path, and the report lists A, B, C and D with transducer information, discontinuity length and location and the evaluation [5]. A Wisconsin DOT form for UT of welds shows a typical layout: header fields for weld joint, process, thickness, instrument and serial, couplant and the code section; a row per indication with transducer angle, face, leg, indication level, reference level, attenuation factor, rating, length, sound path, depth and position, evaluation and remarks; and a signed certification with the inspector's level [4]."
+   ],
+   "table": {
+    "caption": "Indication table columns for an AWS D1.1 UT weld report",
+    "head": [
+     "Column",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Indication no. and location",
+      "Weld ID and position from datum [4]"
+     ],
+     [
+      "Transducer angle, face, leg",
+      "Which beam path found it [4]"
+     ],
+     [
+      "A: indication level (dB)",
+      "D1.1 rating input [5]"
+     ],
+     [
+      "B: reference level (dB)",
+      "From the specified reflector [5]"
+     ],
+     [
+      "C: attenuation factor",
+      "Based on sound path [5]"
+     ],
+     [
+      "D: indication rating",
+      "D = A − B − C [5]"
+     ],
+     [
+      "Length, sound path, depth",
+      "Sizing and location [4][5]"
+     ],
+     [
+      "Evaluation",
+      "Accept or reject against the code table [4]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "mt",
+   "h2": "MT report template",
+   "paragraphs": [
+    "An MT report that says only \"no relevant indications\" tells the reader nothing about whether the examination could have found anything. API's guidance for auditing magnetic particle inspection asks whether report contents meet the specification or code, whether UV intensity met the procedure minimum at the specified distance, and whether visible light was below the maximum for fluorescent work or above the minimum for visible work [7]. ASME Section V Article 7 summaries cite at least 1,000 µW/cm² of UV-A on the examined surface for fluorescent particles and at least 100 fc of white light for visible particles, and lift values of at least 10 lb for AC yokes and 40 lb for DC yokes [9]."
+   ],
+   "bullets": [
+    "Technique: yoke, prods, coil or bench; AC, DC or half-wave; pole spacing; continuous method.",
+    "Equipment: yoke serial and date of last lift test; ammeter or field indicator where used [7][9].",
+    "Particles: visible or fluorescent, dry or wet, colour, batch; bath concentration check for wet methods.",
+    "Lighting: white light reading, or UV-A and ambient readings, with meter serials [7][9].",
+    "Surface preparation and condition; coating thickness where examined through coating.",
+    "Field direction checks: two examinations at roughly right angles at each location.",
+    "Indications: location, length, orientation, relevant or not, evaluation against the acceptance criteria."
+   ]
+  },
+  {
+   "id": "pt",
+   "h2": "PT report template",
+   "paragraphs": [
+    "Penetrant results depend on process control as much as on the operator. ASTM E1417 establishes the basic parameters for controlling the penetrant method and must be supplemented by a detailed procedure [11], so the report should show that the procedure's parameters were met. For fluorescent penetrants the lighting fields are the same as for fluorescent MT [7]."
+   ],
+   "bullets": [
+    "Penetrant system: type, method and sensitivity as named in the procedure; manufacturer and batch numbers for penetrant, remover and developer.",
+    "Surface and part temperature at application.",
+    "Pre-cleaning method; dwell time; removal method; developer type and development time.",
+    "Lighting readings with meter serials (white light, or UV-A plus ambient).",
+    "Indications: location, size, shape (linear or rounded), evaluation against the acceptance criteria.",
+    "Post-cleaning, where required."
+   ]
+  },
+  {
+   "id": "rt",
+   "h2": "RT report template",
+   "paragraphs": [
+    "Radiographic reports combine technique data that lets a reviewer judge image quality with radiation safety records that sit under the licence. Keep the two separate: survey and source records belong to the radiation safety programme under 10 CFR Part 34, which requires surveys with a calibrated, operable instrument after each exposure to confirm the source has returned to its shielded position [10]. The examination report itself should carry the technique and interpretation."
+   ],
+   "bullets": [
+    "Source: isotope or X-ray, activity or kV and mA, focal spot or source size.",
+    "Technique: single wall or double wall, source-to-film or source-to-detector distance, exposure time, number of exposures per weld.",
+    "Film or detector system, screens, processing or digital system and software version.",
+    "Image quality indicator type, placement and the essential wire or hole seen; density or signal readings where required.",
+    "Weld or area identification and location markers.",
+    "Interpretation per film or image: indications, classification, accept or reject, and the interpreter's name and level."
+   ]
+  },
+  {
+   "id": "vt",
+   "h2": "VT report template",
+   "paragraphs": [
+    "Visual examination is often reported least carefully even though it is the method most codes require on every weld. Record access and lighting, because both decide what could be seen, and attach photographs where the procedure allows."
+   ],
+   "bullets": [
+    "Direct or remote visual; tools used (weld gauges, borescope) with identification.",
+    "Lighting conditions and any light measurement required by the procedure.",
+    "Item and extent examined, with areas not accessible stated as a limitation [2].",
+    "Observations measured against the acceptance criteria: undercut, porosity, profile, size, cracks.",
+    "Photographs with location reference."
+   ]
+  },
+  {
+   "id": "design",
+   "h2": "Designing templates that technicians actually complete",
+   "paragraphs": [
+    "A template fails when it asks for information at the wrong moment. Put the fields a technician knows before starting (item, procedure, equipment, calibration) at the top, so they are filled before the first reading; put results in a table that grows with each location or indication; and leave signatures and review for last. Use fixed choices where the procedure allows only certain options, such as current type for MT or measurement mode for thickness, so free text cannot introduce something the procedure does not permit. Make \"not examined\" and \"limitation\" explicit fields, because ISO/IEC 17025 expects deviations and exclusions to be reported [2], and an empty cell is ambiguous. Finally, version the template itself and print the template revision on the report, so a reviewer can tell which set of fields applied when an old report is pulled years later."
+   ]
+  },
+  {
+   "id": "review",
+   "h2": "Review, signatures and Level III involvement",
+   "paragraphs": [
+    "A template is only as good as the review behind it. ISO/IEC 17025 requires the report to show who authorised it and to identify results from external providers [2]. In structural welding, the core personnel requirements behind AWS work come from ASNT SNT-TC-1A and CP-189 [6], so the template should state each signatory's method and level. Templates themselves are controlled documents: they should be approved by a Level III and revised when the procedure or code edition changes. If your templates were inherited from an old client form, [procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development) or an [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) review can bring them into line with the codes you actually work to."
+   ]
+  },
+  {
+   "id": "findings",
+   "h2": "Common reporting findings",
+   "paragraphs": [
+    "Report audits find the same faults across methods."
+   ],
+   "bullets": [
+    "No procedure revision or code edition stated, so acceptance criteria cannot be confirmed.",
+    "Equipment listed by model only, with no serial or calibration reference [3].",
+    "UT weld reports showing evaluation only, without A, B, C and D values [5].",
+    "MT or PT reports with no lighting readings or yoke check reference [7].",
+    "Limitations such as inaccessible areas omitted, so coverage looks complete when it was not [2].",
+    "Hand corrections without initials, or original observations rewritten later [2].",
+    "Thickness reports with readings but no calibration or temperature data [8]."
+   ]
+  },
+  {
+   "id": "tools",
+   "h2": "Producing method-specific reports with free tools",
+   "paragraphs": [
+    "NDT-Connect's free [Digital NDT Reporting](/free-tools/digital-ndt-reporting) produces UT, RT, MT, PT and VT reports on your letterhead with Word and PDF export, so the common core and method fields above are entered once and printed consistently. Equipment serials and due dates come more reliably from a register; the free [Equipment Tracker](/free-tools/equipment-tracker) and [Calibration Reminders](/free-tools/calibration-reminder) keep that side current, and the [Certificate Manager](/free-tools/certificate-manager) tracks the technician certificates whose levels appear on each signature line.",
+    "For thickness surveys on tanks, exchangers, pipelines, boilers and condensers, [Digital Twin Reporting](/digital-twin-reporting) loads readings from CSV and shows wall loss against the nominal thickness you enter on a 3D model, with PDF, CSV and JSON export. It does not calculate corrosion rate or remaining life; the qualified inspector does that under the governing code."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What must every NDT report include at minimum?",
+   "a": "For PSM-covered equipment: date, person who performed it, equipment identifier, description of the inspection and results [1]. Codes and contracts add more."
+  },
+  {
+   "q": "What does ISO/IEC 17025 add to an NDT report?",
+   "a": "Unique report ID, laboratory and customer details, method, item description, dates, results with units, deviations from the method and the person authorising the report [2]."
+  },
+  {
+   "q": "What makes a UT weld report repeatable?",
+   "a": "Methods, wave types, search units, frequencies, equipment IDs and calibration data sufficient to repeat the examination [3]."
+  },
+  {
+   "q": "How is an AWS D1.1 UT indication rated?",
+   "a": "D = A − B − C, using indication level, reference level and attenuation factor, all recorded on the report [5]."
+  },
+  {
+   "q": "Should MT reports record lighting?",
+   "a": "Yes. Auditors check UV-A against the procedure minimum and visible light against the maximum or minimum [7]; Article 7 summaries cite 1,000 µW/cm² UV-A and 100 fc white light [9]."
+  },
+  {
+   "q": "Do RT reports include survey meter readings?",
+   "a": "Radiation surveys belong to the radiation safety records under 10 CFR Part 34 [10]; the examination report carries technique and interpretation."
+  },
+  {
+   "q": "Can reports be electronic?",
+   "a": "Yes. ISO/IEC 17025 allows hard copy or electronic reports provided the requirements are met [2]."
+  }
+ ],
+ "references": [
+  {
+   "title": "eCFR — 29 CFR 1910.119 Process safety management of highly hazardous chemicals",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "ISO/IEC 17025:2017 General requirements for the competence of testing and calibration laboratories (text incorporated by reference, law.resource.org)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.17025.2017.pdf"
+  },
+  {
+   "title": "WBDG — UFGS 05 05 23.13 Ultrasonic inspection of welding (DoD guide specification)",
+   "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2005%2023.13%2010.pdf"
+  },
+  {
+   "title": "Wisconsin DOT — Ultrasonic testing of welds report form DT2104",
+   "url": "https://wisconsindot.gov/Documents/formdocs/dt2104.docx"
+  },
+  {
+   "title": "Evident — AWS D1.1 flaw detection tutorial (indication rating D = A − B − C)",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/aws"
+  },
+  {
+   "title": "AWS Inspection Trends — NDE personnel qualification and performance to AWS structural and bridge welding codes",
+   "url": "https://www.aws.org/magazines-and-media/inspection-trends/it-feb-25-feature-02-hay-d11/"
+  },
+  {
+   "title": "API Monogram/APIQR — Guidance on Auditing Magnetic Particle Inspection (WI-2022)",
+   "url": "https://www.api.org:443/-/media/Files/Certification/Monogram-APIQR/0_API-Monogram-APIQR/Resources/WI-2022_Guidance_on_Auditing_Magnetic_Particle_Inspection_20231222.pdf"
+  },
+  {
+   "title": "ASTM International — E797/E797M-21 Standard Practice for Measuring Thickness by Manual Ultrasonic Pulse-Echo Contact Method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "Spectro-UV — Magnetic particle examination requirements (ASME Section V, Article 7)",
+   "url": "https://www.spectro-uv.com/pages/magnetic-particle-examination"
+  },
+  {
+   "title": "eCFR — 10 CFR Part 34 Licenses for industrial radiography (incl. 34.47, 34.49, 34.65)",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34"
+  },
+  {
+   "title": "ASTM International — E1417/E1417M-21 Standard Practice for Liquid Penetrant Testing",
+   "url": "https://store.astm.org/e1417_e1417m-21.html"
+  }
+ ],
+ "related": [
+  {
+   "label": "Digital NDT Reporting (free)",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Digital Twin Reporting",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Equipment Tracker (free)",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Certificate Manager (free)",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "UT thickness gauge calibration log",
+   "href": "/blog/ut-thickness-gauge-calibration-log"
+  },
+  {
+   "label": "MT yoke lift test log",
+   "href": "/blog/mt-yoke-lift-test-log"
+  }
+ ]
+}

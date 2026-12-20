@@ -1,0 +1,332 @@
+{
+ "slug": "philadelphia-pa",
+ "kind": "city",
+ "city": "Philadelphia",
+ "region": "Pennsylvania",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Tank and Refinery Reporting in Philadelphia, Pennsylvania",
+ "metaTitle": "Digital Twin Tank & Refinery Reports in Philadelphia, PA",
+ "description": "Digital twin reporting for Philadelphia-area refineries, NGL terminals and PA DEP-regulated tanks. Upload UT thickness CSVs and see wall loss on 3D models.",
+ "quickAnswer": "The Delaware River below Philadelphia still holds major energy assets: the 185,000 b/d Trainer refinery [2], PBF's Paulsboro refinery across the river [5], and the Marcus Hook natural gas liquids hub on the site of a former Sunoco refinery [3]. Pennsylvania requires aboveground tanks to be inspected by DEP-certified inspectors on set intervals [4]. Digital Twin Reporting by Atlantis NDT loads ultrasonic thickness readings as CSV onto 3D tank, pipeline, exchanger, boiler or condenser models and colours wall loss against nominal. It is free to try.",
+ "keyFacts": [
+  {
+   "label": "Trainer refinery",
+   "value": "185,000 b/d, owned by Monroe Energy, a Delta Air Lines subsidiary, since 2012 [2]"
+  },
+  {
+   "label": "Paulsboro refinery (NJ)",
+   "value": "155,000 b/d; largest East Coast asphalt producer [5]"
+  },
+  {
+   "label": "Marcus Hook",
+   "value": "NGL hub receiving ethane, propane and butane from the Marcellus Shale [3]"
+  },
+  {
+   "label": "Closed refinery",
+   "value": "Philadelphia Energy Solutions, 335,000 b/d, stopped operating in 2019 [1]"
+  },
+  {
+   "label": "PA tank rule",
+   "value": "In-service AST inspections at most every 5 years by DEP-certified inspectors [4]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery tanks and piping",
+  "NGL terminals",
+  "Bulk liquid storage",
+  "Heat exchangers",
+  "Boilers"
+ ],
+ "sections": [
+  {
+   "id": "river",
+   "h2": "The Delaware River energy corridor",
+   "paragraphs": [
+    "Philadelphia's refining story has changed in the last decade. The city's largest plant, Philadelphia Energy Solutions, was the biggest refinery on the East Coast at 335,000 barrels a day, and it stopped operating in 2019 after an explosion damaged the complex [1]. Much of the region's inspection work now sits on the river south of the city and across it in New Jersey.",
+    "Just south of Philadelphia, the Trainer refinery runs 185,000 barrels a day [2]. Monroe Energy, a wholly owned subsidiary of Delta Air Lines, bought it from Phillips 66 in 2012 [2]. Across the river in Paulsboro, New Jersey, PBF Energy's 155,000 barrel-a-day refinery sits on about 950 acres; it makes Group I lube base oils and is the largest asphalt producer on the East Coast [5]. About 30 miles further down the river is PBF's Delaware City refinery [5].",
+    "At Marcus Hook, in Delaware County, a former Sunoco refinery that ran until 2011 was bought in 2013 and redeveloped into a natural gas liquids hub [3]. Energy Transfer Marketing and Terminals now receives ethane, propane and butane there by pipeline from the Marcellus Shale and processes, stores and ships them to local, regional and international markets [3]."
+   ],
+   "table": {
+    "caption": "Philadelphia-area energy sites referenced on this page",
+    "head": [
+     "Site",
+     "Location",
+     "Status",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Trainer refinery (Monroe Energy)",
+      "Just south of Philadelphia",
+      "Operating, 185,000 b/d [2]",
+      "Bought from Phillips 66 in 2012 [2]"
+     ],
+     [
+      "Paulsboro refinery (PBF)",
+      "Paulsboro, NJ",
+      "Operating, 155,000 b/d [5]",
+      "Lube base oils, asphalt [5]"
+     ],
+     [
+      "Marcus Hook Terminal (Energy Transfer)",
+      "Marcus Hook, Delaware County",
+      "NGL hub [3]",
+      "Former Sunoco refinery until 2011 [3]"
+     ],
+     [
+      "Philadelphia Energy Solutions",
+      "South Philadelphia",
+      "Stopped operating 2019 [1]",
+      "Was 335,000 b/d [1]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "assets",
+   "h2": "Assets that suit a thickness twin",
+   "paragraphs": [
+    "Operating refineries, NGL terminals and the many bulk liquid terminals along the Delaware all carry the same kinds of fixed equipment: storage tanks, process and transfer piping, heat exchangers, boilers and condensers. Those are the twin's five built-in models. Anything else, such as a pressure sphere, a bullet tank or a refrigerated storage vessel, can be modelled by uploading a custom GLB file.",
+    "Corrosion along the river follows familiar patterns. Tank bottoms and lower shell courses suffer where water settles. Piping corrodes under insulation, at dead legs and downstream of injection points. Exchanger tubes cooled with river or brackish water thin at the inlet end and under deposits. A twin shows those patterns on the model rather than in a table."
+   ],
+   "bullets": [
+    "**Refinery and terminal tanks:** shell grids by course on the storage tank model.",
+    "**Transfer and process piping:** readings at each measurement location on the pipeline model.",
+    "**Exchangers and condensers:** tube data by tube ID, axial position and clock position.",
+    "**Utility boilers:** tube readings by wall and elevation.",
+    "**Spheres and bullets at NGL sites:** custom GLB model with readings placed on it."
+   ]
+  },
+  {
+   "id": "padep",
+   "h2": "Pennsylvania's tank inspection rules",
+   "paragraphs": [
+    "Pennsylvania runs one of the stricter state aboveground storage tank programmes. Inspections must be done by individuals certified by the Department of Environmental Protection: IAM inspectors for manufactured tanks and IAF inspectors for field-constructed tanks [4]. DEP publishes a searchable list of certified companies [4].",
+    "In-service inspections apply to aboveground tanks over 5,000 gallons and to highly hazardous substance tanks over 1,100 gallons: an initial inspection within 5 years of installation and then at most every 5 years [4]. Out-of-service inspections apply to tanks over 21,000 gallons: within 10 years of a new tank or new bottom, then at most every 20 years, or at most every 10 years for internally lined tanks [4]. Inspectors set the next due date at each inspection based on conditions found [4]. Field-constructed tanks must also be inspected at installation, reconstruction or relocation and after a major modification, whatever their size [4].",
+    "For field-erected steel tanks, inspection practice generally follows API Std 653, which covers tanks built to API 650 or API 12C from foundation to roof and nozzles [8]. Breakout tanks on pipelines also fall under 49 CFR 195.432, which requires API 653 inspection and bars API 653's risk-based internal intervals [10]."
+   ],
+   "table": {
+    "caption": "Pennsylvania AST inspection intervals (PA DEP)",
+    "head": [
+     "Inspection",
+     "Tanks covered",
+     "Interval"
+    ],
+    "rows": [
+     [
+      "In-service",
+      "Over 5,000 gal; highly hazardous over 1,100 gal",
+      "Within 5 years of installation, then at most every 5 years [4]"
+     ],
+     [
+      "Out-of-service",
+      "Over 21,000 gal",
+      "Within 10 years of new tank or bottom, then at most every 20 years [4]"
+     ],
+     [
+      "Out-of-service, internally lined",
+      "Over 21,000 gal",
+      "Within 10 years of lining, then at most every 10 years [4]"
+     ],
+     [
+      "Event-driven",
+      "Field-constructed, any size",
+      "Installation, reconstruction, relocation, major modification [4]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "plants",
+   "h2": "Refinery and NGL plant rules",
+   "paragraphs": [
+    "Process units at the refineries and covered processes at NGL sites fall under OSHA's Process Safety Management standard. Its mechanical integrity element requires inspection and testing following recognized and generally accepted good engineering practices, at frequencies consistent with manufacturers' recommendations and good practice, with each inspection documented by date, inspector, equipment identifier, description of the work and results [6].",
+    "Process piping is generally inspected to API 570, which covers in-service metallic and fiberglass piping and relief devices in hydrocarbon and chemical service, and excludes exchanger tubes, instruments and control valves [7]. The twin's reports can carry the equipment identifier and date so they sit beside the inspection record those rules call for."
+   ]
+  },
+  {
+   "id": "tankgrid",
+   "h2": "Loading a tank survey",
+   "paragraphs": [
+    "The storage tank model reads a CSV with a Location column and reading columns. Locations are named h1, h2 and so on, one per height or course; reading columns are S1, S2 and so on, one per station around the shell. Put extra rows on the bottom course and extra stations near the water draw, inlet and outlet nozzles.",
+    "If readings are recorded in Excel, save the sheet as CSV before uploading; .xlsx files are not read directly. Enter the nominal thickness from the construction records or the last DEP inspection report, and state where station S1 starts, for example at the shell manway, so the next inspector uses the same grid.",
+    "Contact pulse-echo thickness gauging follows ASTM E797, which covers temperatures up to 93 °C (200 °F) and reads from one side, so tanks can be surveyed externally while in service [9]. Heated asphalt tanks, of the kind Paulsboro produces for [5], may run hotter and need high-temperature probes or readings during an outage."
+   ]
+  },
+  {
+   "id": "exchangers",
+   "h2": "Exchangers and condensers on river water",
+   "paragraphs": [
+    "Exchanger tube readings go in a CSV with tube ID, axial position, clock position, nominal and measured thickness. Axial position is measured from a reference tubesheet; clock position is the point around the tube. The twin uses those values to place each reading on the bundle.",
+    "Use the plant's tubesheet map numbering so this year's twin lines up with last year's. Condensers and coolers on river water often show loss concentrated at the inlet end or in particular passes; the colour bands make that easy to see, and the inspector then decides on plugging or retubing."
+   ]
+  },
+  {
+   "id": "brief",
+   "h2": "Briefing a contractor along the Delaware",
+   "paragraphs": [
+    "Most survey data problems start with a vague work order. Give the contractor the asset tag, the drawing or data sheet, the nominal thickness of each course or line class, and the grid used last time. For tanks, say where station S1 starts and which way the stations run. For piping, list the measurement locations and the clock positions to record at each one.",
+    "Ask for the readings in the twin's CSV layout as well as in the inspector's report, and for the gauge, probe, calibration block and couplant to be recorded. Where coatings are left on, ask whether a through-coating technique was used. At NGL sites, where much of the piping and vessels run cold, ask for the surface condition to be noted, because frost and condensation affect coupling.",
+    "Agree the colour bands at the same time, so the twin the contractor delivers means the same thing to the owner's integrity team as it does to the crew."
+   ],
+   "bullets": [
+    "Asset tag, drawing and nominal thicknesses.",
+    "Grid from the last survey, with start point and direction.",
+    "Gauge, probe, calibration and couplant details.",
+    "Deliverables: signed report, CSV in the twin layout, twin PDF, GLB model."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Bands, not verdicts",
+   "paragraphs": [
+    "Each reading is compared with the nominal thickness you enter and placed in one of four adjustable bands: minor, moderate, severe or critical. Agree the limits with the inspector before the survey. A Pennsylvania terminal might align its critical band with the thickness its DEP-certified inspector has flagged for review on the lower shell.",
+    "The twin does not calculate remaining life, corrosion rate, minimum required thickness or the next inspection date. Under PA DEP rules the certified inspector sets the next due date [4], and under API 653 and API 570 the inspector and the owner's engineer make the technical judgements [7][8]."
+   ]
+  },
+  {
+   "id": "history",
+   "h2": "Building a record across DEP cycles",
+   "paragraphs": [
+    "Pennsylvania's five-year in-service cycle [4] means a tank may be inspected by a different company each time. Twins saved to the owner's account, with the same grid each time, give a visual record that does not depend on which contractor did the last survey.",
+    "Exports help the record survive staff and contractor changes: a PDF report for the tank file, the readings as CSV or JSON for the owner's database, and the 3D model as a GLB that the next contractor can reuse.",
+    "For a terminal with dozens of tanks, the twins also make it easier to plan. A manager can open the latest twin for each tank, see which ones show severe or critical bands on the lower courses, and use that to decide which out-of-service inspections to bring forward within the DEP limits."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Philadelphia-area NDT companies and owners",
+   "paragraphs": [
+    "Contractors can try the tool free with an Atlantis account and add a twin PDF to each survey. Owners can ask every contractor for readings in the twin's CSV layout so data lines up across vendors.",
+    "Inspectors working toward tank and piping work can prepare through [API 653 exam prep](https://atlantisndt.com/api-653-training). Contractors that need a Level III to review procedures or certify technicians under their written practice can use [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) support, and technicians building toward Level II can take [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online). NDT-Connect's free tools, certificate manager, calibration reminders, equipment tracker, digital NDT reporting and a free NDT ERP, are open to any company, and inspection firms can list themselves free."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who can inspect aboveground tanks in Pennsylvania?",
+   "a": "Individuals certified by PA DEP: IAM inspectors for manufactured tanks and IAF inspectors for field-constructed tanks [4]."
+  },
+  {
+   "q": "How often are in-service tank inspections due in Pennsylvania?",
+   "a": "For tanks over 5,000 gallons, and highly hazardous substance tanks over 1,100 gallons, within 5 years of installation and then at most every 5 years [4]."
+  },
+  {
+   "q": "Which refineries still operate near Philadelphia?",
+   "a": "The Trainer refinery, 185,000 b/d, just south of the city [2], and PBF's Paulsboro refinery in New Jersey, 155,000 b/d [5]. Philadelphia Energy Solutions stopped operating in 2019 [1]."
+  },
+  {
+   "q": "Can I model a propane sphere at an NGL terminal?",
+   "a": "There is no built-in sphere model, but you can upload a custom GLB model and place readings on it."
+  },
+  {
+   "q": "Does the twin set the next DEP inspection date?",
+   "a": "No. The certified inspector sets the next due date [4]. The twin shows wall loss against nominal only."
+  },
+  {
+   "q": "Can I upload .xlsx files?",
+   "a": "No. Save the sheet as CSV first."
+  },
+  {
+   "q": "What does the owner receive?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as a GLB file."
+  },
+  {
+   "q": "What is handled at Marcus Hook today?",
+   "a": "The former Sunoco refinery site is now a natural gas liquids hub that receives ethane, propane and butane by pipeline from the Marcellus Shale and stores and ships them [3]."
+  },
+  {
+   "q": "Is the tool free for Philadelphia contractors?",
+   "a": "Yes. It is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  }
+ ],
+ "references": [
+  {
+   "title": "US EIA, Today in Energy: Annual US refinery runs expected to decline for first time in 10 years (Aug 2019)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=40933"
+  },
+  {
+   "title": "Hydrocarbon Processing: Delta closes on Pennsylvania refinery purchase",
+   "url": "https://www.hydrocarbonprocessing.com/news/2012/06/delta-closes-on-pennsylvania-refinery-purchase/"
+  },
+  {
+   "title": "PA DEP Southeast Region: Energy Transfer Marketing & Terminals (formerly SPMT), Marcus Hook",
+   "url": "https://pa.gov/agencies/dep/about-dep/regional-office-locations/southeast-regional-office/southeast-community-information/etmt-formerly-spmt.html"
+  },
+  {
+   "title": "PA DEP: Aboveground storage tank inspections",
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/land/storage-tanks/aboveground-storage-tanks/ast-inspections.html"
+  },
+  {
+   "title": "PBF Energy: Refineries",
+   "url": "https://www.pbfenergy.com/refineries/"
+  },
+  {
+   "title": "OSHA: 29 CFR 1910.119, Process safety management of highly hazardous chemicals",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "GlobalSpec: API 570, Piping Inspection Code (scope)",
+   "url": "https://standards.globalspec.com/std/9991000/api-570"
+  },
+  {
+   "title": "GlobalSpec: API Std 653, Tank Inspection, Repair, Alteration, and Reconstruction (scope)",
+   "url": "https://standards.globalspec.com/std/14639101/std-653"
+  },
+  {
+   "title": "ASTM E797/E797M-21: Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "eCFR: 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Wilmington",
+   "href": "/digital-twin-reporting/wilmington-de"
+  },
+  {
+   "name": "Baltimore",
+   "href": "/ndt-services/baltimore-md"
+  },
+  {
+   "name": "New York",
+   "href": "/ndt-services/new-york-ny"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Philadelphia",
+   "href": "/ndt-services/philadelphia-pa"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free certificate manager",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

@@ -1,0 +1,343 @@
+{
+ "slug": "wilmington-de",
+ "kind": "city",
+ "city": "Wilmington",
+ "region": "Delaware",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Tank and Refinery Reporting in Wilmington, Delaware (incl. Delaware City)",
+ "metaTitle": "Digital Twin Tank Reports in Wilmington & Delaware City, DE",
+ "description": "Digital twin reporting for Delaware City refinery tanks, piping and exchangers and Wilmington port assets. Upload UT thickness CSVs, see wall loss in 3D.",
+ "quickAnswer": "South of Wilmington, the Delaware City refinery processes 180,000 barrels a day on a 5,000-acre site on the Delaware River [1]. Delaware's tank rules require field-constructed tanks to meet API 653, with external inspections at most every 5 years by certified API 653 or API 570 inspectors [2]. Digital Twin Reporting by Atlantis NDT loads ultrasonic thickness readings as CSV onto 3D tank, pipeline, exchanger, boiler or condenser models and colours wall loss against the nominal you enter. It is free to try for Delaware NDT providers and asset owners.",
+ "keyFacts": [
+  {
+   "label": "Delaware City refinery",
+   "value": "180,000 b/d, 5,000 acres, Nelson complexity 13.6 [1]"
+  },
+  {
+   "label": "Crude slate",
+   "value": "Heavy, mostly high-sulfur crudes; can receive crude by rail [1]"
+  },
+  {
+   "label": "Tank regulator",
+   "value": "DNREC, over 1,000 regulated AST facilities [3]"
+  },
+  {
+   "label": "Field-constructed tanks",
+   "value": "API 653 basis; external inspection at most every 5 years [2]"
+  },
+  {
+   "label": "Port of Wilmington",
+   "value": "On the Christina River, open since 1923, run by Enstructure since 2023 [4]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery tanks",
+  "Process piping",
+  "Heat exchangers",
+  "Port terminals",
+  "Boilers"
+ ],
+ "sections": [
+  {
+   "id": "sites",
+   "h2": "Wilmington's industrial river",
+   "paragraphs": [
+    "Northern Delaware's largest industrial asset is the Delaware City refinery, owned by PBF Energy, on a 5,000-acre site on the Delaware River south of Wilmington [1]. PBF lists its throughput capacity at 180,000 barrels a day and its Nelson complexity at 13.6 [1]. It runs a heavy crude slate that includes many high-sulfur crudes and can take crude by rail as well as by pipeline, barge and tanker [1]. PBF's Paulsboro refinery in New Jersey, about 30 miles up the river, works with Delaware City to process a range of crudes [1].",
+    "In Wilmington itself, the Port of Wilmington sits on the Christina River where it meets the Delaware [4]. It opened in 1923, and its early cargoes included petroleum products alongside lumber, ore and fertilizer [4]. The State of Delaware bought the port from the city in 1995 and created the Diamond State Port Corporation to run it; Enstructure took over operations under a concession in July 2023, and in December 2024 the two signed an agreement to develop a container terminal at Edgemoor [4].",
+    "Around these sites sit bulk liquid terminals, utility plants and industrial facilities with tanks, piping, boilers and exchangers, all of which need periodic thickness surveys. Many of them are close to the water, where humid air and salt-laden spray from the estuary add external corrosion to whatever the process does inside. Insulated lines and the undersides of tank floors and pipe supports are where that external attack tends to hide, so survey grids along the river often add points there."
+   ],
+   "table": {
+    "caption": "Wilmington-area sites referenced on this page",
+    "head": [
+     "Site",
+     "Location",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Delaware City refinery (PBF)",
+      "Delaware City, on the Delaware River",
+      "180,000 b/d; 5,000 acres; complexity 13.6 [1]"
+     ],
+     [
+      "Paulsboro refinery (PBF)",
+      "Paulsboro, NJ, about 30 miles north",
+      "Works with Delaware City on crude processing [1]"
+     ],
+     [
+      "Port of Wilmington",
+      "Christina River, Wilmington",
+      "Opened 1923; Enstructure operator since 2023 [4]"
+     ],
+     [
+      "Delaware Container Terminal",
+      "Edgemoor",
+      "Development agreement signed December 2024 [4]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sulfur",
+   "h2": "Why a high-sulfur refinery needs good thickness data",
+   "paragraphs": [
+    "A complex refinery running heavy, high-sulfur crude [1] has more corrosion to watch than a simple one. Sulfur compounds drive high-temperature sulfidation in crude, vacuum and coking units, and form ammonium bisulfide and sour water in hydrotreater and overhead systems. Heavy crudes often bring salts and acids that attack overheads and preheat exchangers. Each mechanism thins steel in recognisable places.",
+    "Thickness surveys catch that thinning before it becomes a leak. The more measurement locations a refinery tracks, the harder it is to read the numbers, and that is where a 3D picture helps. Loss concentrated at one elbow, a band of tubes, or the bottom course of a tank stands out in colour in a way it never does in a long table."
+   ]
+  },
+  {
+   "id": "dnrec",
+   "h2": "Delaware's aboveground tank regulations",
+   "paragraphs": [
+    "Delaware's Department of Natural Resources and Environmental Control runs the state aboveground storage tank programme, which covers more than 1,000 regulated facilities under Title 7, Section 1352 of the Delaware Administrative Code [3]. DNREC's inspectors check that tank systems are properly installed, inspected, tested and maintained [3], and the programme sits alongside EPA's federal spill prevention rules in 40 CFR Part 112 [3].",
+    "For metallic field-constructed tanks, Section 1352-C-6.0 is specific. Tanks must meet or exceed API 653, or the section's own requirements where those are stricter [2]. New tanks need an external inspection within 5 years of completion, and the external inspection frequency may never exceed 5 years [2]. New tanks and tanks with new bottoms need an internal inspection within 10 years [2]. Risk-based or other alternative internal intervals are allowed only for tanks with 110% secondary containment and continuous leak detection, and only with written approval from the Department [2].",
+    "The rule also says who may do the work. Only certified API 653 or API 570 inspectors may perform external inspections, and only certified API 653 inspectors may perform internal inspections; certain non-destructive testing may be carried out by qualified ASNT Level II technicians [2]. That makes the split between the certified inspector and the NDT technician very clear, and it is the same split the twin respects: the technician's readings feed the model, and the inspector makes the judgements."
+   ],
+   "table": {
+    "caption": "Delaware 1352-C-6.0 key points for field-constructed tanks",
+    "head": [
+     "Item",
+     "Requirement"
+    ],
+    "rows": [
+     [
+      "Basis",
+      "Meet or exceed API 653 [2]"
+     ],
+     [
+      "External inspection",
+      "Within 5 years of completion; never more than 5 years apart [2]"
+     ],
+     [
+      "Internal inspection",
+      "Within 10 years of new tank or new bottom [2]"
+     ],
+     [
+      "Alternative intervals",
+      "Only with 110% containment, continuous leak detection and written approval [2]"
+     ],
+     [
+      "Who inspects",
+      "API 653 or API 570 inspectors (external); API 653 inspectors (internal); ASNT Level II for certain NDT [2]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "plant",
+   "h2": "Refinery codes beyond tanks",
+   "paragraphs": [
+    "Covered process units at the refinery fall under OSHA's Process Safety Management standard. Its mechanical integrity element requires inspection and testing that follows recognized and generally accepted good engineering practices and documentation of each inspection with the date, the inspector, the equipment identifier, the work done and the results [5].",
+    "Process piping is generally inspected to API 570, which covers in-service metallic and fiberglass process piping and relief devices, mainly in hydrocarbon and chemical service, and excludes exchanger tubes, instruments and control valves [6]. API Std 653 itself covers tanks built to API 650 or API 12C, from foundation and bottom to shell, roof and nozzles to the first flange, and places final responsibility for compliance on the owner or operator [8]."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Loading a Delaware tank survey",
+   "paragraphs": [
+    "The storage tank model reads a CSV with a Location column and reading columns. Name the rows h1, h2 and so on for each height or course and the columns S1, S2 and so on for each station around the shell. Put more rows on the bottom course, where water and sediment drive corrosion, and keep the same start station for every survey so DNREC-cycle inspections can be compared.",
+    "Field readings recorded in Excel must be saved as CSV before upload; .xlsx files are not read directly. Enter the nominal thickness from the tank's construction records. Readings with a contact pulse-echo gauge follow ASTM E797, which applies up to 93 °C (200 °F) and reads from one side, so the external survey can be done with the tank in service [7]."
+   ],
+   "table": {
+    "caption": "Example tank shell CSV",
+    "head": [
+     "Location",
+     "S1",
+     "S2",
+     "S3",
+     "..."
+    ],
+    "rows": [
+     [
+      "h1 (course 1, 300 mm above bottom)",
+      "reading",
+      "reading",
+      "reading",
+      "..."
+     ],
+     [
+      "h2 (course 1, mid)",
+      "reading",
+      "reading",
+      "reading",
+      "..."
+     ],
+     [
+      "h3 (course 2)",
+      "reading",
+      "reading",
+      "reading",
+      "..."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "piping",
+   "h2": "Piping, exchangers and boilers",
+   "paragraphs": [
+    "Refinery piping loads on the pipeline model, with readings at each measurement location around the pipe. Record the same clock positions every time and add points at elbows, tees and injection points. Exchanger tube data loads on the exchanger model with five columns: tube ID, axial position, clock position, nominal and measured thickness. Utility boilers and steam condensers have their own models.",
+    "Equipment that does not fit any built-in model, such as a coke drum, a column section or a sphere at a terminal, can be uploaded as a custom GLB model and the readings placed on it."
+   ]
+  },
+  {
+   "id": "brief",
+   "h2": "Briefing a survey for a Delaware tank or unit",
+   "paragraphs": [
+    "Because Delaware separates the certified inspector's role from the NDT technician's [2], the work order should say who does what. The certified inspector plans the inspection and signs the findings; the Level II technician takes the readings to the inspector's grid. Write the grid into the work order so the technician does not have to guess.",
+    "For tanks, give the diameter, height, number of courses and the nominal thickness of each course, and state where station S1 starts and which way the stations run. For piping, list the measurement locations and the clock positions to record. For exchangers, attach the tubesheet map so tube IDs match the plant's numbering.",
+    "Ask for the readings in the twin's CSV layout alongside the signed report, and for the gauge, probe, calibration block and couplant to be recorded. A survey delivered this way can be loaded the same day, and the twin PDF can travel with the inspector's report to the owner and, where needed, to DNREC's inspectors."
+   ],
+   "bullets": [
+    "Inspector of record and NDT technician named on the work order.",
+    "Grid, start point and nominal thicknesses stated in advance.",
+    "Gauge, probe, calibration and couplant recorded with each file.",
+    "Deliverables: signed report, CSV in the twin layout, twin PDF, GLB model."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Colour bands and the inspector's role",
+   "paragraphs": [
+    "The twin shows each reading's wall loss against the nominal you enter, in four adjustable bands: minor, moderate, severe and critical. Agree the band limits with the certified inspector before the survey, so the colours match the inspector's view of what needs review.",
+    "The twin does not calculate remaining life, corrosion rate, minimum thickness or inspection intervals. Under Delaware's rule those decisions belong to the certified API 653 or API 570 inspector [2], and under API 570 and API 653 to the inspector and the owner's engineer [6][8]."
+   ]
+  },
+  {
+   "id": "records",
+   "h2": "Records that last across inspection cycles",
+   "paragraphs": [
+    "Twins are saved to the account and export a PDF report, the readings as CSV or JSON, and the 3D model as GLB. With Delaware's five-year external cycle [2], a tank's survey history may span several contractors; twins built on the same grid keep that history comparable.",
+    "Owners who ask every contractor for readings in the twin's CSV layout get data that lines up across vendors. The PDF goes in the tank file beside the inspector's report; the CSV or JSON feeds the owner's database; the GLB is ready for the next survey.",
+    "A terminal or refinery with many tanks can also use the latest twins to rank its tanks. Those showing severe or critical bands low on the shell are candidates for earlier attention, within the intervals the inspector and the regulation set."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Wilmington and Delaware City NDT companies",
+   "paragraphs": [
+    "Contractors can try the tool free with an Atlantis account and deliver a twin with each survey. Because Delaware lets qualified ASNT Level II technicians perform certain NDT on regulated tanks [2], technician certification matters. Companies that need a written practice for certifying technicians under SNT-TC-1A can use [written practice development](https://atlantisndt.com/ndt-written-practice-development), and those preparing inspectors for the API certificate the rule calls for can use [API 653 exam prep](https://atlantisndt.com/api-653-training).",
+    "NDT-Connect's free tools, certificate manager, calibration reminders, equipment tracker, digital NDT reporting and a free NDT ERP, help keep technician and equipment records in order. Delaware inspection companies can list themselves free so owners can find them."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who may inspect field-constructed tanks in Delaware?",
+   "a": "Certified API 653 or API 570 inspectors for external inspections and certified API 653 inspectors for internal inspections; qualified ASNT Level II technicians may perform certain NDT [2]."
+  },
+  {
+   "q": "How often are external tank inspections due in Delaware?",
+   "a": "Within 5 years of completion for new tanks, and never more than 5 years apart after that [2]."
+  },
+  {
+   "q": "How big is the Delaware City refinery?",
+   "a": "PBF lists it at 180,000 barrels a day on a 5,000-acre site on the Delaware River, with a Nelson complexity of 13.6 [1]."
+  },
+  {
+   "q": "Does the twin calculate the next inspection date?",
+   "a": "No. It shows wall loss against nominal. Intervals, corrosion rate, remaining life and minimum thickness are set by the certified inspector [2]."
+  },
+  {
+   "q": "Can I upload my Excel readings?",
+   "a": "Save the sheet as CSV first; .xlsx is not read directly."
+  },
+  {
+   "q": "Can I model a sphere or coke drum?",
+   "a": "Yes, by uploading a custom GLB model. The built-in models are storage tank, heat exchanger, pipeline, boiler and condenser."
+  },
+  {
+   "q": "What exports are available?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as GLB."
+  },
+  {
+   "q": "Is it free?",
+   "a": "It is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can risk-based intervals be used for Delaware tanks?",
+   "a": "Only for tanks with 110% secondary containment and continuous leak detection, and only with written approval from DNREC [2]. The twin does not set intervals in any case."
+  }
+ ],
+ "references": [
+  {
+   "title": "PBF Energy: Refineries (Delaware City and Paulsboro)",
+   "url": "https://www.pbfenergy.com/refineries/"
+  },
+  {
+   "title": "7 Del. Admin. Code 1352-C-6.0: Inspection requirements for metallic field-constructed ASTs (Cornell LII)",
+   "url": "https://www.law.cornell.edu/regulations/delaware/7-Del-Admin-Code-SS-1352-C-6.0"
+  },
+  {
+   "title": "Delaware DNREC: Aboveground storage tanks",
+   "url": "https://dnrec.delaware.gov/waste-hazardous/tanks/aboveground"
+  },
+  {
+   "title": "Port of Wilmington: Port history",
+   "url": "https://port.delaware.gov/port-history/"
+  },
+  {
+   "title": "OSHA: 29 CFR 1910.119, Process safety management of highly hazardous chemicals",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "GlobalSpec: API 570, Piping Inspection Code (scope)",
+   "url": "https://standards.globalspec.com/std/9991000/api-570"
+  },
+  {
+   "title": "ASTM E797/E797M-21: Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "GlobalSpec: API Std 653, Tank Inspection, Repair, Alteration, and Reconstruction (scope)",
+   "url": "https://standards.globalspec.com/std/14639101/std-653"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Philadelphia",
+   "href": "/digital-twin-reporting/philadelphia-pa"
+  },
+  {
+   "name": "Baltimore",
+   "href": "/ndt-services/baltimore-md"
+  },
+  {
+   "name": "New York",
+   "href": "/ndt-services/new-york-ny"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Wilmington",
+   "href": "/ndt-services/wilmington-de"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free calibration reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Free NDT ERP for inspection companies",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

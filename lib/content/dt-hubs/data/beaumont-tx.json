@@ -1,0 +1,337 @@
+{
+ "slug": "beaumont-tx",
+ "kind": "city",
+ "city": "Beaumont",
+ "region": "Texas",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Storage Tank and Refinery Reporting in Beaumont, Texas",
+ "metaTitle": "Digital Twin Tank & Refinery Reporting in Beaumont, TX",
+ "description": "Free digital twin reporting for Beaumont tank farms, refinery piping, exchangers and pipelines. Upload UT shell readings as CSV and see wall loss in 3D.",
+ "quickAnswer": "Beaumont is a tank-farm and refining town. Energy Transfer's Nederland Terminal, between Beaumont and Port Arthur, holds about 33 million barrels in 84 above-ground tanks [3]. ExxonMobil's Beaumont refinery runs 612,000 barrels per calendar day in EIA's January 2025 data after a 250,000 barrel-per-day expansion [1][2], and DOE's Big Hill SPR site lies 26 miles southwest [5]. Tank shells, lines and exchangers here need repeatable thickness records. Digital Twin Reporting by Atlantis NDT puts each survey on a colour-coded 3D model, free to try.",
+ "keyFacts": [
+  {
+   "label": "Nederland Terminal",
+   "value": "About 33 million bbl in 84 tanks; crude tanks up to 660,000 bbl [3]"
+  },
+  {
+   "label": "ExxonMobil Beaumont",
+   "value": "612,000 b/cd [1]; 250,000 b/d expansion started 2023 [2]"
+  },
+  {
+   "label": "SPR Big Hill",
+   "value": "170.0 million bbl authorized, 14 caverns [5]"
+  },
+  {
+   "label": "Port of Beaumont",
+   "value": "32 pipelines on port property; strategic military port [4]"
+  },
+  {
+   "label": "Breakout tanks",
+   "value": "Annual inspection, API 653 integrity checks, 49 CFR 195.432 [6]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Crude tank farms",
+  "Refinery piping",
+  "Heat exchangers",
+  "Pipelines",
+  "Utility boilers"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "Beaumont's tanks, refinery and port",
+   "paragraphs": [
+    "Energy Transfer's Nederland Terminal sits on the Sabine-Neches Waterway between Beaumont and Port Arthur. Its fact sheet lists about 33 million barrels of storage in 84 above-ground tanks, including 73 crude oil tanks with individual capacities up to 660,000 barrels, three NGL tanks, more than 3 million barrels of NGL storage, three ship docks, three barge berths and three NGL loading docks [3]. Few places in the country put so many large tank shells inside one fence.",
+    "ExxonMobil's Beaumont refinery is the other anchor. EIA lists it at 612,000 barrels per calendar day as of January 1, 2025 [1]. ExxonMobil started up a $2 billion expansion in March 2023 that added 250,000 barrels per day through a new crude unit and a hydrotreater; the company said construction involved 1,700 contractors [2].",
+    "DOE's Big Hill Strategic Petroleum Reserve site in Jefferson County, about 26 miles southwest of Beaumont, holds 170.0 million barrels of authorized capacity in 14 salt caverns [5]. The Port of Beaumont, a designated strategic military port, counts 32 pipelines on its property carrying crude oil, refined liquids and volatile liquids, and names ExxonMobil Oil Corporation, Methanex Beaumont and Jefferson Railport Terminal among the operators [4]."
+   ],
+   "table": {
+    "caption": "Beaumont-area assets that generate thickness data",
+    "head": [
+     "Facility",
+     "Figure",
+     "Equipment on survey programs",
+     "Built-in twin model"
+    ],
+    "rows": [
+     [
+      "Nederland Terminal",
+      "84 tanks, about 33 million bbl [3]",
+      "Crude and NGL tank shells, transfer lines",
+      "Storage tank, pipeline"
+     ],
+     [
+      "ExxonMobil Beaumont refinery",
+      "612,000 b/cd [1]",
+      "Unit piping, exchangers, boilers, tanks",
+      "Pipeline, heat exchanger, boiler, storage tank"
+     ],
+     [
+      "SPR Big Hill",
+      "170.0 million bbl, 14 caverns [5]",
+      "Surface piping, site equipment",
+      "Pipeline"
+     ],
+     [
+      "Port of Beaumont",
+      "32 pipelines [4]",
+      "Dock lines",
+      "Pipeline"
+     ],
+     [
+      "Spheres, bullets, drums",
+      "Terminal and refinery",
+      "Mapped thickness points",
+      "Custom GLB upload"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tanks",
+   "h2": "Why tank shells suit a 3D record",
+   "paragraphs": [
+    "A 660,000-barrel crude tank [3] has a large shell divided into courses, with corrosion that rarely spreads evenly. Loss tends to cluster near the bottom course, at the water line inside, under wind girders and where rain sheets down the outside. A spreadsheet of a few hundred readings hides that pattern. The same numbers placed on a 3D shell, coloured by wall loss against the nominal you enter, show it at once.",
+    "For a tank twin, the CSV uses a Location column for height positions (h1, h2 and so on) and reading columns S1, S2 and onward for stations around the circumference. On a multi-course shell, place the heights so each course gets at least one row, and keep the stations at a fixed spacing. Tie S1 to the main shell manway or a painted seam marker so the next crew starts in the same place.",
+    "With 84 tanks at one terminal [3], naming matters as much as the readings. Use the terminal's tank number and the survey date in each twin's name."
+   ]
+  },
+  {
+   "id": "campaign",
+   "h2": "Running a terminal-wide survey campaign",
+   "paragraphs": [
+    "A terminal with 84 tanks [3] cannot survey everything at once, so the work comes in campaigns. Group tanks the way the operator schedules them, by tank row, by service or by the year each tank is due, and save each campaign as a set of twins named with the tank number and survey date. The PDF exports then line up with how the operator plans and budgets maintenance.",
+    "Within a campaign, use the same field sheet for every tank of the same design. Export the CSV from the last saved twin of that tank, blank the readings, and hand it to the crew as the template. The new survey then loads onto the same layout without rearranging columns, and the comparison works the day the data comes in.",
+    "Transfer lines and dock lines between tank rows go into the pipeline model. Measure them at the supports, at low points and at road crossings, in the same order each visit. Where a reading is missed because of access or insulation, leave the cell blank and say why in the notes rather than copying the last value. The inspector needs to know where the gaps are.",
+    "Record the gauge serial, probe and calibration block in each twin's notes. If a reading moves more than expected between surveys, the first question will be whether the equipment changed or the wall did."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Breakout tank and pipeline rules",
+   "paragraphs": [
+    "Tanks that act as breakout tanks in a hazardous liquid pipeline system fall under 49 CFR 195.432. Operators must inspect each in-service breakout tank at least once each calendar year at intervals not exceeding 15 months, and check physical integrity of atmospheric and low-pressure steel tanks to API Std 653 [6]. The risk-based internal inspection interval in API Std 653 section 6.4.3 cannot be used for those tanks, and operators who had used it before March 6, 2015 had to re-establish intervals under section 6.4.2 [6].",
+    "Pipelines between the terminal, the refinery, the port and the SPR site fall under different regulators. Intrastate gathering, transmission and distribution lines in Texas are overseen by the Railroad Commission's Pipeline Safety department, and lines that cross state lines are PHMSA jurisdiction [9].",
+    "Inside the refinery, OSHA's process safety management standard applies to covered processes. It calls for inspection and testing that follows recognized and generally accepted good engineering practice and for a record of each inspection with the date, the inspector's name, the equipment identifier, a description and the results [7]. Add the inspector and procedure in the twin's notes so the PDF carries the full list."
+   ]
+  },
+  {
+   "id": "refinery",
+   "h2": "Refinery piping, exchangers and boilers",
+   "paragraphs": [
+    "A new crude unit and hydrotreater [2] are a fresh set of piping and exchangers to baseline. Readings taken at the same points the operating survey will use later record the as-built wall, so future surveys compare against measured steel instead of a drawing nominal.",
+    "Exchanger tube data loads as rows of tube ID, axial position, clock position, nominal and measured thickness. Build one twin per bundle under the plant tag and reload it at each pull. Piping circuits use the plant's condition monitoring location numbers as reading positions.",
+    "Utility boilers in Texas need a certificate of operation from the Texas Department of Licensing and Regulation, with certificate inspections every 12, 24 or 36 months depending on boiler type, carried out by TDLR inspectors or an authorized inspection agency [11]. The built-in boiler model takes tube readings collected during those outages."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "Loading a Beaumont survey into the twin",
+   "paragraphs": [
+    "Whether the asset is a 660,000-barrel crude tank or a hydrotreater exchanger, the steps match:"
+   ],
+   "bullets": [
+    "Measure with a calibrated UT gauge to the site procedure; ASTM E797 covers manual pulse-echo contact thickness measurement on parts up to 93 °C (200 °F) [10].",
+    "Enter the readings in Excel in the asset's layout and save as CSV. Direct .xlsx upload is not supported.",
+    "Sign in at dt.atlantisndt.com with a free Atlantis account and choose a built-in model (storage tank, heat exchanger, pipeline, boiler or condenser) or upload a custom GLB.",
+    "Enter the nominal thickness for the course, tube or line, upload the CSV and review the minor, moderate, severe and critical bands, which you can adjust.",
+    "Save the twin and export a PDF report, CSV or JSON data, or the GLB model for the owner's file."
+   ]
+  },
+  {
+   "id": "courses",
+   "h2": "Handling different nominal thicknesses on one tank",
+   "paragraphs": [
+    "Tank shells step down in thickness from the bottom course to the top. Because wall loss is shown against the nominal you enter, a single nominal for a whole shell would overstate loss on the thin upper courses and understate it on the thick lower ones. The practical approach is one twin per course group with the correct nominal, or a clear note in the report about which nominal was used and why.",
+    "Agree this with the owner before the survey. Whatever approach is chosen, keep it the same for every later survey, so colour changes reflect changes in the steel rather than changes in the setup."
+   ],
+   "table": {
+    "caption": "Planning a tank survey for the twin",
+    "head": [
+     "Decision",
+     "Recommended practice",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Station origin (S1)",
+      "Main shell manway or marked seam",
+      "Readings land on the same points next time"
+     ],
+     [
+      "Height rows (h1, h2 ...)",
+      "At least one row per course",
+      "Each course gets its own record"
+     ],
+     [
+      "Nominal thickness",
+      "Per course group, noted in the report",
+      "Bands then reflect true loss"
+     ],
+     [
+      "Band limits",
+      "Agreed with owner, never changed between surveys",
+      "Colours stay comparable"
+     ],
+     [
+      "Exports",
+      "PDF, CSV and GLB to the owner",
+      "Data can be reloaded later"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bands",
+   "h2": "What the twin leaves to the inspector",
+   "paragraphs": [
+    "The colour bands show wall loss relative to the nominal you entered. The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Under API 653, API 570 and API 510, those decisions belong to the qualified inspector, who uses the readings the twin displays together with the full inspection record.",
+    "What the twin does well is the hand-off. The inspector receives the readings on a shape that matches the tank, with the worst areas already visible, and can spend the review time on judgement rather than on sorting a spreadsheet. The CSV export keeps the raw numbers available for the calculations the code requires."
+   ]
+  },
+  {
+   "id": "storms",
+   "h2": "Flooding in Jefferson County",
+   "paragraphs": [
+    "Beaumont floods. During Hurricane Harvey in 2017, the National Weather Service recorded 60.58 inches of rain near Nederland, the highest storm total of the event, with widespread totals over 40 inches across Jefferson County; the northeast side of Beaumont was among the hardest hit, several refineries were offline for an extended period, and the Lower Neches River set record crests [8].",
+    "Water standing around tank bottoms and pipe supports leaves deposits that speed external corrosion at the chime and under supports. A twin of each critical tank and line, measured before storm season, lets a crew remeasure the same grid after a flood and compare point by point. The comparison shows change; return-to-service decisions remain the inspector's."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Beaumont NDT companies and owners",
+   "paragraphs": [
+    "Tank-heavy work rewards a consistent record. Contractors who deliver the same layout, the same bands and the CSV with every PDF make the next survey easier for whoever does it. Inspectors heading for tank certification can prepare with [API 653 exam prep](https://atlantisndt.com/api-653-training) (API administers the exam), crews can build skills through [NDT training courses](https://atlantisndt.com/training), and companies needing a written procedure for tank shell UT can look at [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) from Atlantis NDT.",
+    "Owners should keep the CSV and GLB with each tank's file. NDT-Connect also offers a free certificate manager, calibration reminders, an equipment tracker, digital NDT reporting and a free NDT ERP, and Beaumont NDT companies can list their business free."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Beaumont contractors and owners?",
+   "a": "Yes. It is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "How do I lay out tank shell readings?",
+   "a": "Use a Location column for heights (h1, h2 ...) and reading columns S1, S2 and onward for stations around the shell, then save the sheet as CSV."
+  },
+  {
+   "q": "How many tanks are at the Nederland Terminal?",
+   "a": "Energy Transfer lists about 33 million barrels of storage in 84 above-ground tanks, including 73 crude tanks of up to 660,000 barrels [3]."
+  },
+  {
+   "q": "Can risk-based intervals be used for breakout tanks?",
+   "a": "No. 49 CFR 195.432 bars the API 653 section 6.4.3 risk-based internal interval for breakout tanks [6]."
+  },
+  {
+   "q": "Does the twin calculate minimum thickness or remaining life?",
+   "a": "No. It shows wall loss against the nominal you enter. Minimum thickness, remaining life, corrosion rate and intervals are set by the qualified inspector."
+  },
+  {
+   "q": "Can I model a sphere or bullet tank?",
+   "a": "Yes. Upload a custom GLB model and map the readings to it."
+  },
+  {
+   "q": "What is the Big Hill SPR site?",
+   "a": "A Strategic Petroleum Reserve site in Jefferson County, about 26 miles southwest of Beaumont, with 170.0 million barrels of authorized capacity in 14 caverns [5]."
+  },
+  {
+   "q": "Can I upload an .xlsx file?",
+   "a": "No. Save it as CSV first."
+  },
+  {
+   "q": "What exports are available?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "US EIA — Refinery Capacity Report 2025, capacity of operable refineries as of January 1, 2025",
+   "url": "https://www.eia.gov/petroleum/refinerycapacity/refcap25.pdf"
+  },
+  {
+   "title": "ExxonMobil — ExxonMobil boosts fuel supply with $2 billion Beaumont refinery expansion (March 16, 2023)",
+   "url": "https://corporate.exxonmobil.com/news/news-releases/2023/0316_exxonmobil-boosts-fuel-supply-with-2-billion-dollar-beaumont-refinery-expansion"
+  },
+  {
+   "title": "Energy Transfer — Nederland Terminal fact sheet (February 2025)",
+   "url": "https://energytransfer.com/wp-content/uploads/2025/02/Nederland-2-25-25.pdf"
+  },
+  {
+   "title": "TxDOT — 2026 Port Mission Plan, Port of Beaumont profile",
+   "url": "https://www.txdot.gov/content/dam/docs/division/mrd/port-profiles/2026/2026-pmp-port-of-beaumont-profile.pdf"
+  },
+  {
+   "title": "US DOE — Strategic Petroleum Reserve storage sites (Bryan Mound, Big Hill)",
+   "url": "https://www.energy.gov/hgeo/opr/spr-storage-sites"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "OSHA — Process Safety Management, 29 CFR 1910.119 (mechanical integrity, inspection and testing)",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "National Weather Service Lake Charles — Hurricane Harvey 2017",
+   "url": "https://www.weather.gov/lch/2017Harvey"
+  },
+  {
+   "title": "Railroad Commission of Texas — Pipeline Safety",
+   "url": "https://www.rrc.texas.gov/pipeline-safety/"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "Texas Department of Licensing and Regulation — Boilers frequently asked questions",
+   "url": "https://www.tdlr.texas.gov/boilers/blrfaq.htm"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Port Arthur",
+   "href": "/digital-twin-reporting/port-arthur-tx"
+  },
+  {
+   "name": "Lake Charles",
+   "href": "/digital-twin-reporting/lake-charles-la"
+  },
+  {
+   "name": "Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Beaumont",
+   "href": "/ndt-services/beaumont-tx"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free calibration reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ]
+}

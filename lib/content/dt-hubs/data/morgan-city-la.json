@@ -1,0 +1,309 @@
+{
+ "slug": "morgan-city-la",
+ "kind": "city",
+ "city": "Morgan City",
+ "region": "Louisiana",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Drydock, Vessel and Barge Thickness Reporting in Morgan City, Louisiana",
+ "metaTitle": "Digital Twin Drydock & Vessel Reports in Morgan City, LA",
+ "description": "Show UT gauging of drydocks, vessels in repair, tank barges and fabricated pipe from Morgan City yards on colour-coded 3D twins. Free for NDT firms and owners.",
+ "quickAnswer": "Morgan City is a shipbuilding and repair town on the Atchafalaya River [1]. Conrad runs repair drydocks from 900 to 12,500 tons in nearby Amelia [2], Deepwater South has six drydocks [4], and local shops fabricate LNG components and mooring piles [3]. Digital Twin Reporting by Atlantis NDT puts ultrasonic gauging of drydocks, hulls in repair, tank barges and spools onto 3D models, colour-coded by wall loss against the nominal. Twins are saved and export as PDF, CSV, JSON or GLB. It is free to try.",
+ "keyFacts": [
+  {
+   "label": "Location",
+   "value": "Atchafalaya River and Gulf Intracoastal Waterway [1]"
+  },
+  {
+   "label": "Repair drydocks",
+   "value": "900 to 12,500 tons, plus a 300-ton travel lift (Conrad) [2]"
+  },
+  {
+   "label": "Deepwater South",
+   "value": "52 acres, 1,900 ft waterfront, six drydocks [4]"
+  },
+  {
+   "label": "Fabrication",
+   "value": "LNG components, mooring piles and dredges [3]"
+  },
+  {
+   "label": "Francine (2024)",
+   "value": "Category 2 landfall about 30 miles SSW of Morgan City [9]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Floating drydocks",
+  "Vessel repair and conversion",
+  "Tank barges",
+  "LNG component fabrication",
+  "Offshore service equipment"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "Why thickness records matter in Morgan City",
+   "paragraphs": [
+    "The town lies at the junction of the Atchafalaya River and the Gulf Intracoastal Waterway [1]. Its port lists shipbuilding and repair, vessel conversions, specialty steel fabrication, energy and coastal restoration among the industries it serves [3]. Conrad has built vessels here since 1948 and runs repair yards in nearby Amelia with drydocks from 900 to 12,500 tons and a 300-ton travel lift [2].",
+    "Most inspection work in town falls into two streams. New construction needs weld examination, which produces accept or reject results per weld. Repair and conversion needs ultrasonic thickness gauging, which produces large tables of readings that decide how much steel is cut out and renewed. The second stream is where a digital twin earns its place.",
+    "Digital Twin Reporting by Atlantis NDT is a free web tool for NDT providers and oil and gas asset owners. It places ultrasonic thickness readings on a 3D model, compares them with the nominal wall and colours the result, so a yard, an owner and a surveyor can all see the same picture of a hull section, a tank or a drydock."
+   ]
+  },
+  {
+   "id": "tool",
+   "h2": "How the tool works",
+   "paragraphs": [
+    "Users sign in at dt.atlantisndt.com with a free Atlantis account. Five models are built in: storage tank, heat exchanger, pipeline, boiler and condenser. For anything else, such as a barge, a hull block or a drydock pontoon, a user uploads a custom model in GLB format.",
+    "Readings are uploaded as CSV. Gauging sheets kept in Excel must be saved as CSV first, because .xlsx files are not accepted. A cylindrical tank uses a Location column with heights h1, h2 and so on and reading columns S1, S2 and so on. Exchanger tube data lists tube ID, axial position, clock position, nominal and measured thickness.",
+    "Wall loss against the nominal is shown in minor, moderate, severe and critical bands that the user can adjust. Twins are saved to the account and can be exported as a PDF report, as CSV or JSON data, or as a GLB model. The tool does not calculate corrosion rate, remaining life, minimum thickness or inspection intervals. Those decisions stay with the qualified inspector, surveyor or engineer."
+   ]
+  },
+  {
+   "id": "drydocks",
+   "h2": "Drydocks: the yard's own steel",
+   "paragraphs": [
+    "A yard's drydocks spend their lives in water and are loaded hard every time a vessel is lifted. Conrad's repair facilities run drydocks from 900 to 12,500 tons [2], and the Deepwater South yard on Bayou Boeuf, about 30 miles from the Gulf, has six drydocks on a 52-acre site with 1,900 feet of waterfront [4]. Pontoon decks, bottom plating, ballast compartments and wing walls all need periodic gauging.",
+    "Because docks are surveyed repeatedly, they are good twin subjects. Build one GLB model per dock with compartments named as the dockmaster names them, then load each survey against that model. Keep the reading grid and the band limits the same from survey to survey. The saved twins then show which compartments are losing steel over time, which helps the yard plan renewals around its own lift schedule rather than discovering a problem under a vessel.",
+    "Pre-lift checks are a good moment to look at the latest twin. If a compartment has moved into the severe band since the last survey, the dock engineer can decide whether a lift needs limits or whether that compartment should be repaired first. The decision is the engineer's; the twin simply puts the evidence in front of them in a form that is quick to read."
+   ]
+  },
+  {
+   "id": "repair",
+   "h2": "Vessel repair and conversion gauging",
+   "paragraphs": [
+    "Deepwater South lists repair, conversion, regulatory inspection, overhauls and repowering among its services [4], and local owners run smaller yards too; Halimar Shipyard converted an offshore supply vessel into a dredge that now works the Atchafalaya channel [3]. Every one of those jobs starts with gauging to decide what steel stays and what is renewed.",
+    "Gauging results are traditionally reported on shell expansion and tank plans, by frame and strake. A twin built on a GLB of the vessel or of the tank group sits alongside those drawings and makes clusters of heavy loss easy to see. That helps when an estimator, an owner's representative and a surveyor are agreeing a steel list. The twin does not set renewal limits; the owner and the vessel's rules do. It shows readings against the limits the user enters as band thresholds.",
+    "After the work, a second survey of the renewed areas, loaded to the same twin, records the condition the vessel left the yard in.",
+    "Sister vessels make the model work harder. Many workboat and barge fleets are built to a handful of designs, so one GLB per design can serve every hull of that design. An owner can then compare the same tank on three sister vessels and see whether one hull is losing steel faster, which often points to a difference in service, ballast practice or coating history."
+   ]
+  },
+  {
+   "id": "newbuild",
+   "h2": "New construction and baselines",
+   "paragraphs": [
+    "Conrad builds dredges, deck, tank and crane barges, tugs, ferries, offshore support vessels, LNG vessels and government vessels [2]. New plate leaves the yard close to nominal, so there is little wall loss to show at delivery. A baseline survey still has value for owners of tank barges and other vessels that will be gauged for decades: it records delivered thickness at the points that will be checked later.",
+    "Whether to take a baseline, and how many points, is a commercial and technical decision for the owner. If it is taken, a GLB model per hull design keeps later surveys comparable, and the CSV or JSON export gives the owner the raw numbers to keep with the vessel's records."
+   ]
+  },
+  {
+   "id": "fabrication",
+   "h2": "LNG components, piles and pipe in laydown",
+   "paragraphs": [
+    "According to the port, local fabricators have supplied parts for LNG plants on the Mississippi and the Calcasieu, as well as mooring piles for offshore use and dredges [3]. The port's marine terminal handles coated pipe, structural steel and machinery and offers 35 acres of storage and laydown [1].",
+    "Thickness twins suit two parts of this work. Pipe spools and piles can be checked for delivered wall thickness against the drawing before they ship, using the built-in pipeline model with one row per location and one column per clock point. And items that sit in laydown for months can be gauged where coating damage is found, so the owner has a record before installation. Plant owners that process highly hazardous chemicals above OSHA thresholds must keep documented inspection and testing of vessels, tanks and piping under 29 CFR 1910.119 [11], so clean fabrication records help the client from day one.",
+    "The port's own frontage is another candidate. The port's 2025 brochure gives its marine terminal 1,200 feet of waterfront with 20 feet of water, and expects a west dock extension to bring that to about 1,900 feet in summer 2027 [1]. Dock structures and sheet piling can be modelled as a custom GLB, with readings grouped by bay, so that the existing frontage and the new section each start a survey history. The federal channel is authorised at 20 feet deep and 400 feet wide [3], which limits what can leave the yards and keeps most work on the vessels and structures that fit it."
+   ]
+  },
+  {
+   "id": "offshore",
+   "h2": "Offshore service equipment",
+   "paragraphs": [
+    "Morgan City sends vessels and equipment offshore alongside Port Fourchon, which says it services more than 90% of Gulf deepwater oil production [6]. The deepwater contractor Oceaneering keeps a regional headquarters in town [5]. Platforms and other Outer Continental Shelf facilities are governed by 30 CFR Part 250, whose subparts include platform inspection, maintenance and assessment [7].",
+    "Tanks, separators and skids that come back from offshore can be gauged at return and loaded under their tag numbers. Over a few cycles, the twins give a shop the condition history an offshore client asks for in a vendor audit.",
+    "Cylindrical vessels and tanks fit the built-in storage tank model with readings by height and clock position. Skid-mounted tanks with flat sides do not, and a GLB per design works better. Whichever model is used, keep the tag number as the twin name and put the job or charter reference in the file names of the exports, so a unit's history can be followed through the shop's own job records."
+   ]
+  },
+  {
+   "id": "models",
+   "h2": "Choosing a model for Morgan City assets",
+   "paragraphs": [
+    "The built-in models cover cylindrical equipment. Hulls, barges and docks need a GLB."
+   ],
+   "table": {
+    "caption": "Morgan City asset groups and suggested twin models",
+    "head": [
+     "Asset group",
+     "Local context (cited)",
+     "Model"
+    ],
+    "rows": [
+     [
+      "Floating drydocks",
+      "Drydocks of 900 to 12,500 tons [2]; six at Deepwater South [4]",
+      "Custom GLB per dock"
+     ],
+     [
+      "Vessels in repair or conversion",
+      "Repair, conversion and repowering at Deepwater South [4]",
+      "Custom GLB per hull design"
+     ],
+     [
+      "Tank barges",
+      "Tank barges among Conrad's builds [2]",
+      "Custom GLB per barge design"
+     ],
+     [
+      "Pipe spools and piles",
+      "LNG components and mooring piles [3]",
+      "Built-in pipeline"
+     ],
+     [
+      "Returned offshore tanks and vessels",
+      "Offshore service work [6]",
+      "Storage tank model or custom GLB"
+     ],
+     [
+      "Vessel or shop heat exchangers",
+      "Overhauls and repowering [4]",
+      "Built-in heat exchanger"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rules",
+   "h2": "Local rules and storms",
+   "paragraphs": [
+    "Thickness gauging is ultrasonic and needs no radiation licence. Weld radiography in Louisiana requires an LDEQ licence for radioactive material users and a valid Louisiana Industrial Radiographer Certification, and out-of-state companies file for reciprocity [8]. Boiler inspectors are licensed by the state fire marshal and hold a National Board inservice commission [10]; the built-in boiler model can hold tube readings that support their work. Under SNT-TC-1A, technicians are certified by their employer under its written practice [12].",
+    "Storms are part of the planning. Hurricane Francine made landfall as a Category 2 storm on September 11, 2024 near the mouth of the Atchafalaya River, about 30 miles south-southwest of Morgan City, with 105 mph maximum sustained winds [9]. A drydock or tank twin saved before the season gives a reference for post-storm readings taken on the same grid."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A routine for yard gauging data",
+   "paragraphs": [
+    "Clean data is what makes twins comparable over time."
+   ],
+   "bullets": [
+    "Agree reading locations and names with the owner and surveyor before the first survey.",
+    "Record nominal thickness and its source: plan, drawing or material certificate.",
+    "Measure to a written procedure based on ASTM E797, which covers contact pulse-echo thickness measurement up to 93 °C (200 °F) [13].",
+    "Save the sheet as CSV, upload it under the hull number, dock name or tag, and check the colours against the raw values.",
+    "Keep one set of band limits per asset class and state them on every PDF.",
+    "Hand the owner the PDF, the CSV or JSON, and the GLB if wanted."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Morgan City yards and NDT firms",
+   "paragraphs": [
+    "Small inspection firms can give yards and owners a clearer gauging deliverable at no cost. Firms building their staff's skills can look at [NDT training courses](https://atlantisndt.com/training), and those without an in-house Level III can see [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) support for procedures and difficult calls. Companies writing a gauging procedure for a new client can use [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development). Morgan City NDT companies can list themselves free on NDT-Connect."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Morgan City yards?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I model a floating drydock or a barge?",
+   "a": "Yes, by uploading a custom GLB model. The built-in models are storage tank, heat exchanger, pipeline, boiler and condenser."
+  },
+  {
+   "q": "Will it tell me which plates to renew?",
+   "a": "No. It colours wall loss against the nominal and band limits you set. Renewal limits come from the owner, the vessel's rules and the surveyor."
+  },
+  {
+   "q": "Does it work out corrosion rate or remaining life?",
+   "a": "No. It does not calculate corrosion rate, remaining life, minimum thickness or inspection intervals."
+  },
+  {
+   "q": "What format do readings need?",
+   "a": "CSV. Save Excel sheets as CSV before uploading; .xlsx is not supported."
+  },
+  {
+   "q": "What does the client receive?",
+   "a": "A PDF report with the colour-coded model, the readings as CSV or JSON, and optionally the 3D model as GLB."
+  },
+  {
+   "q": "Can a twin help after a hurricane?",
+   "a": "Yes, as a reference. Load post-storm readings on the same grid as the pre-season survey and compare the two models. Fitness decisions remain with the inspector or engineer."
+  }
+ ],
+ "references": [
+  {
+   "title": "Port of Morgan City — Port brochure (2025)",
+   "url": "https://www.portofmc.com/images/POMCBrochure2025.pdf"
+  },
+  {
+   "title": "Conrad Industries — Company overview (llms.txt)",
+   "url": "https://conradindustries.com/llms.txt"
+  },
+  {
+   "title": "Port of Morgan City — Industry",
+   "url": "https://portofmc.com/industry/"
+  },
+  {
+   "title": "Conrad Industries — Deepwater South yard specification sheet",
+   "url": "https://www.conradindustries.com/wp-content/uploads/2023/11/CONRAD-22-022-Yard-Spec-Sheet-Deepwater-South.pdf"
+  },
+  {
+   "title": "One Acadiana — Energy",
+   "url": "https://oneacadiana.org/building-businesses/key-industries/energy"
+  },
+  {
+   "title": "Port Fourchon — Port facts",
+   "url": "https://portfourchon.com/seaport/port-facts"
+  },
+  {
+   "title": "eCFR — 30 CFR Part 250 Oil and gas and sulphur operations in the Outer Continental Shelf",
+   "url": "https://www.ecfr.gov/current/title-30/chapter-II/subchapter-B/part-250"
+  },
+  {
+   "title": "Louisiana DEQ — Radiation registrations and licensing",
+   "url": "https://www.deq.louisiana.gov/radiation"
+  },
+  {
+   "title": "National Weather Service Lake Charles — Hurricane Francine (2024)",
+   "url": "https://www.weather.gov/lch/2024Francine"
+  },
+  {
+   "title": "Louisiana R.S. 40:1664.23 — Licensed boiler inspectors",
+   "url": "https://legis.la.gov/legis/Law.aspx?d=1486893"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119 Process safety management of highly hazardous chemicals",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "ASNT — Explaining employer-based certification programs",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Houma",
+   "href": "/digital-twin-reporting/houma-la"
+  },
+  {
+   "name": "Port Fourchon",
+   "href": "/digital-twin-reporting/port-fourchon-la"
+  },
+  {
+   "name": "Baton Rouge",
+   "href": "/digital-twin-reporting/baton-rouge-la"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Morgan City",
+   "href": "/ndt-services/morgan-city-la"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free calibration reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Free NDT ERP",
+   "href": "/free-erp"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  }
+ ]
+}

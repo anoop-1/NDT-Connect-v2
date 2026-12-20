@@ -1,0 +1,301 @@
+{
+ "slug": "tampa-fl",
+ "kind": "city",
+ "city": "Tampa",
+ "region": "Florida",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Fuel Terminal and Power Plant Reporting in Tampa, Florida",
+ "metaTitle": "Digital Twin NDT Reports in Tampa, FL (Fuel Tanks & Boilers)",
+ "description": "Free digital twin reporting for Port Tampa Bay fuel tanks and Tampa Bay power plant boilers. Upload UT thickness CSVs and see shell and tube wall loss in 3D.",
+ "quickAnswer": "Tampa is Florida's fuel gateway. Port Tampa Bay handles nearly 15 million tons of petroleum products a year, and more than 45% of Florida's petroleum moves through it [1]. Florida has no refineries, so that fuel sits in terminal tanks before it moves on by truck or pipeline [2], and Florida rules require field-erected tanks to be evaluated under API 653 [3]. Digital Twin Reporting by Atlantis NDT turns each tank, pipeline or boiler thickness survey into a colour-coded 3D model. It is free to try for Tampa Bay NDT companies and asset owners.",
+ "keyFacts": [
+  {
+   "label": "Port",
+   "value": "Port Tampa Bay, Florida's largest port by tonnage and by land [1]"
+  },
+  {
+   "label": "Petroleum",
+   "value": "Nearly 15 million tons a year; more than 45% of Florida petroleum [1]"
+  },
+  {
+   "label": "Supply chain",
+   "value": "No Florida refineries; fuel arrives by ship and Central Florida is supplied by pipeline from Tampa [2]"
+  },
+  {
+   "label": "State tank rule",
+   "value": "Fla. Admin. Code 62-762.702: field-erected tanks evaluated under API 653 [3]"
+  },
+  {
+   "label": "Power",
+   "value": "Big Bend Power Station, Apollo Beach: Units 1-4 steam units plus a peaking turbine [4]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Fuel terminals",
+  "Breakout tanks",
+  "Utility boilers",
+  "Pipelines",
+  "Port facilities"
+ ],
+ "sections": [
+  {
+   "id": "region",
+   "h2": "Why Tampa has so many tanks to survey",
+   "paragraphs": [
+    "Port Tampa Bay calls itself Florida's largest port by tonnage and by land, handling about 33 million tons of cargo a year across some 5,000 acres. Energy has overtaken phosphate as its top cargo: the port handles nearly 15 million tons of petroleum products a year and more than 45% of Florida's petroleum flows through it [1].",
+    "The reason is geography. EIA notes that Florida has no refineries and no gasoline pipelines connecting it to states with surplus supply, so gasoline arrives by ship. Western Florida is supplied by truck from terminals in the Port of Tampa, and Central Florida receives gasoline by pipeline from Tampa [2]. Every gallon spends time in a terminal tank first, and those tanks, their transfer piping and the pipeline out of the port all need periodic thickness surveys.",
+    "Across the bay at Apollo Beach, Tampa Electric's Big Bend Power Station runs four steam electric units fired on coal and natural gas plus a combustion turbine peaking unit [4]. Boilers are one of the twin's built-in models."
+   ],
+   "table": {
+    "caption": "Tampa Bay assets that generate thickness data",
+    "head": [
+     "Asset",
+     "Location",
+     "Detail",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Port Tampa Bay petroleum terminals",
+      "Tampa",
+      "Nearly 15 million tons of petroleum products a year",
+      "[1]"
+     ],
+     [
+      "REK Petroleum Terminal Complex",
+      "Port Tampa Bay",
+      "Public-private upgrade noted by the port",
+      "[1]"
+     ],
+     [
+      "Pipeline to Central Florida",
+      "From Tampa",
+      "Gasoline supply to Central Florida",
+      "[2]"
+     ],
+     [
+      "Big Bend Power Station",
+      "Apollo Beach",
+      "Units 1-4 steam units and a peaking turbine",
+      "[4]"
+     ],
+     [
+      "Big Bend Unit 4",
+      "Apollo Beach",
+      "To switch from coal to gas by the end of 2032",
+      "[5]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tankrule",
+   "h2": "What Florida asks of terminal tank owners",
+   "paragraphs": [
+    "Florida regulates petroleum storage tanks through the Department of Environmental Protection's Chapter 62-762. Under Rule 62-762.702(6), field-erected tanks must be evaluated, and their re-testing frequency set and carried out, under API Std 653. The evaluation must be certified by a Florida-licensed professional engineer or an API 653 certified inspector, non-destructive testing must be done by qualified personnel per API 650, and repairs must follow API 653. Tanks under 250,000 gallons may instead follow STI SP001 [3].",
+    "The same rule says a tank registered as out of service must still be maintained, and a system that cannot be repaired within 90 days must be taken out of service [3]. A tank that has been idle for a while and is coming back into use is a good candidate for a fresh baseline twin.",
+    "Where a terminal tank is also a breakout tank on a PHMSA-regulated pipeline, 49 CFR 195.432 requires inspection to API Std 653 and does not let API 653's risk-based alternative internal interval set the internal inspection date [6]."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Loading a Tampa tank survey into the twin",
+   "paragraphs": [
+    "Shell thickness readings fit the built-in tank model directly. Save the field sheet as CSV (direct .xlsx upload is not supported) with a Location column for each course (h1, h2 ...) and a column for each reading position around the shell (S1, S2 ...). Enter the nominal thickness from the tank record for each course, confirm the wall loss bands with the owner, and the model colours each point minor, moderate, severe or critical.",
+    "Number positions clockwise from a fixed datum such as the shell manway and keep that convention on every survey. Then the twin from this year's API 653 evaluation lines up with the next one, and the API 653 inspector or engineer certifying the evaluation can see at a glance where the shell has changed."
+   ],
+   "bullets": [
+    "One twin per tank, named with the terminal's tank number.",
+    "Course-by-course nominal thickness, not a single value for the whole shell.",
+    "Readings on the lower courses and around nozzles recorded at fixed positions.",
+    "PDF, CSV or JSON and GLB exports attached to the API 653 report.",
+    "Bands and datum written on the PDF so a later reader understands the colours."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "What the twin does not decide",
+   "paragraphs": [
+    "The twin shows wall loss against nominal. It does not calculate corrosion rate, remaining life, minimum shell thickness or the next inspection date. Under Florida's rule those calls belong in the API 653 evaluation certified by the engineer or inspector [3]. The twin is a way to present the readings and keep them for the next comparison.",
+    "Agree the band limits with the owner before the first upload, usually lining up severe and critical with the points where the owner's procedure asks for engineering review. Keep the bands fixed from one survey to the next. If they change, a colour change on the model stops meaning a change in the steel."
+   ]
+  },
+  {
+   "id": "pipeline",
+   "h2": "Transfer piping and the pipeline out of the port",
+   "paragraphs": [
+    "Terminal transfer lines, dock lines and the pipeline that carries fuel to Central Florida [2] get thickness readings at fixed locations along their length and around each location. Those fit the built-in pipeline model: Location rows for each monitoring point and S columns for the clock positions. A dock manifold or a pump station with many fittings is clearer on a GLB model.",
+    "Hazardous liquid pipelines regulated by PHMSA follow 49 CFR Part 195, including the breakout tank rule [6]. Process piping inside plants that handle highly hazardous chemicals above threshold quantities falls under OSHA's process safety management standard, which requires inspection records showing the date, inspector, equipment, method and results [7]."
+   ]
+  },
+  {
+   "id": "power",
+   "h2": "Big Bend and other boilers",
+   "paragraphs": [
+    "Florida DEP lists Big Bend's nominal rating as 1,892 MW, rising to 2,021 MW after modernisation, with coal, petroleum coke and natural gas as fuels [4]. In December 2026 WUSF reported that Tampa Electric plans to switch its remaining coal unit, Unit 4, to natural gas-fired technology by the end of 2032, and that coal made up under 1% of the company's generation fuel in 2025 [5].",
+    "A fuel conversion opens a boiler for major work and changes its operating conditions. That is a natural point to record a full waterwall and tube baseline on the boiler model, organised by wall, elevation and tube number, and to keep the same labels on every later survey. Condenser tube data has its own model too."
+   ]
+  },
+  {
+   "id": "storms",
+   "h2": "Hurricanes and Tampa’s fuel tanks",
+   "paragraphs": [
+    "When Hurricane Ian hit Florida in 2022, EIA reported that it temporarily disrupted the state's gasoline supply chain, which depends on ships and on terminals at Tampa, Port Everglades and Jacksonville [2]. After a storm, terminal owners need to know fast whether tanks, dock lines and transfer piping are fit to receive product.",
+    "A saved twin of each tank's last routine survey gives a baseline for that check. Post-storm readings taken at the same course and position labels load onto the same model, and the comparison is on file for the insurer and the regulator.",
+    "Storm surge and wind can damage things a thickness survey will not show, such as foundations, roofs, seals and nozzles. Treat the twin comparison as one part of the post-storm check, alongside the visual inspection and whatever the API 653 inspector decides is needed before product goes back in."
+   ]
+  },
+  {
+   "id": "grids",
+   "h2": "Getting repeatable readings",
+   "paragraphs": [
+    "Readings are taken to the client's procedure. ASTM E797 sets out manual contact pulse-echo thickness measurement from one side of the part and covers material not above 93 °C (200 °F) [8]; heated product tanks and hot boiler surfaces need a procedure written for the temperature.",
+    "Record the gauge, probe, calibration block and couplant on every report so the next crew can repeat the setup. Where an owner wants area coverage on tank bottoms or lower shell courses, an encoded scan gives far more data; summarise it to the grid the twin reads and note that mapping was used. NDT-Connect's [corrosion mapping guide](/blog/corrosion-mapping-guide) explains the options."
+   ]
+  },
+  {
+   "id": "baseline",
+   "h2": "New tanks, repaired tanks and tanks returning to service",
+   "paragraphs": [
+    "The best time to start a twin is the first survey after a tank is built, repaired or brought back from out-of-service status. Florida's rule ties repairs to API 653 and NDT to qualified personnel under API 650 [3], so those events already come with a full set of readings. Loading them as the first twin gives every later survey something solid to compare against.",
+    "For a repaired tank, record the new plate thicknesses as the nominal for the replaced areas rather than the original design value. Otherwise the twin will show a fresh insert plate as thicker than nominal and the surrounding old plate as worse than it is. Note the repair on the PDF export so the next reader understands why one area changed.",
+    "For a tank returning to service after a long idle period, compare the new survey with the last one taken before it was registered out of service. Idle tanks with water bottoms or residue can lose wall where nobody was looking, and the side-by-side models make that obvious."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For Tampa Bay NDT companies",
+   "paragraphs": [
+    "Contractors serving Port Tampa Bay terminals and Bay-area power plants can add a colour-coded 3D model to every thickness report at no cost with a free Atlantis account. Saved twins make the next API 653 evaluation faster: the crew opens the last survey, repeats the layout and loads the new readings onto the same model.",
+    "Florida's rule asks for qualified NDT personnel and evaluations certified by an engineer or API 653 inspector [3]. Companies building that capability can look at [API 653 tank inspector exam preparation](https://atlantisndt.com/api-653-training), [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online) and [written practice development](https://atlantisndt.com/ndt-written-practice-development). NDT-Connect's free certificate manager, calibration reminders and equipment tracker cover the records behind each job."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For terminal and utility owners",
+   "paragraphs": [
+    "Owners can ask contractors to deliver the CSV and GLB with each API 653 report or boiler survey, or load the data themselves. Over several inspections the saved twins build a visual history of every tank, line and boiler that is quick to review before budget meetings. They sit beside the evaluation and the records the rules require, not in place of them.",
+    "A simple rule keeps the history useful: one tank number, one twin, the same course and position labels every time. When a terminal changes contractors, the new crew inherits the layout instead of starting a fresh spreadsheet."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Tampa contractors and terminal owners?",
+   "a": "Yes. It is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Does a twin satisfy Florida’s API 653 evaluation requirement?",
+   "a": "No. Rule 62-762.702 requires an API 653 evaluation certified by a Florida-licensed PE or an API 653 certified inspector [3]. The twin presents and keeps the thickness readings."
+  },
+  {
+   "q": "How should I lay out tank shell readings?",
+   "a": "Save a CSV with a Location column for each course (h1, h2 ...) and one reading column per position around the shell (S1, S2 ...)."
+  },
+  {
+   "q": "Does the twin calculate remaining life or the next inspection date?",
+   "a": "No. It shows wall loss against the nominal thickness you enter. Rates, remaining life and intervals are decided in the API 653 evaluation."
+  },
+  {
+   "q": "Can I use it on power plant boilers?",
+   "a": "Yes. Boiler and condenser are built-in models. Keep tube labels the same between surveys so the twins compare."
+  },
+  {
+   "q": "Can I upload an Excel file?",
+   "a": "Save it as CSV first. Direct .xlsx upload is not supported."
+  },
+  {
+   "q": "What nominal thickness should I enter for a repaired tank?",
+   "a": "Use the actual plate thickness for replaced areas and the design thickness elsewhere, and note the repair on the PDF export."
+  },
+  {
+   "q": "Can I use it for the pipeline that leaves the port?",
+   "a": "Yes. Use the built-in pipeline model with monitoring points as Location rows and clock positions as S columns, or upload a GLB for complex station piping."
+  },
+  {
+   "q": "What files can I give the client?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as a GLB file."
+  }
+ ],
+ "references": [
+  {
+   "title": "Port Tampa Bay — Florida's largest cargo tonnage port (cargo overview)",
+   "url": "https://porttb.com/cargo"
+  },
+  {
+   "title": "US EIA — Hurricane Ian temporarily disrupts Florida's gasoline supply chain (October 2022)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=54099"
+  },
+  {
+   "title": "Fla. Admin. Code R. 62-762.702 — Repairs, operation and maintenance of field erected storage tank systems",
+   "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-62-762-702"
+  },
+  {
+   "title": "Florida DEP Siting Coordination Office — Big Bend Power Station",
+   "url": "https://floridadep.gov/air/siting-coordination-office/content/big-bend-power-station"
+  },
+  {
+   "title": "WUSF — TECO ends coal burning, considers another rate hike (December 16, 2026)",
+   "url": "https://www.wusf.org/economy-business/2026-12-16/teco-ends-coal-burning-considers-another-rate-hike"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "OSHA — 29 CFR 1910.119, Process safety management of highly hazardous chemicals",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Jacksonville",
+   "href": "/digital-twin-reporting/jacksonville-fl"
+  },
+  {
+   "name": "Mobile",
+   "href": "/digital-twin-reporting/mobile-al"
+  },
+  {
+   "name": "Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Tampa",
+   "href": "/ndt-services/tampa-fl"
+  },
+  {
+   "label": "Digital twin reporting",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free calibration reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Free NDT ERP for inspection companies",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

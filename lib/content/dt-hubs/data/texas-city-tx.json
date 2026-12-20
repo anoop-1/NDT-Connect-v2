@@ -1,0 +1,328 @@
+{
+ "slug": "texas-city-tx",
+ "kind": "city",
+ "city": "Texas City",
+ "region": "Texas",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery and Terminal Reporting in Texas City, Texas",
+ "metaTitle": "Digital Twin Refinery Reporting in Texas City, TX",
+ "description": "Free digital twin reporting for Texas City refinery piping, exchangers, boilers and terminal tanks. Upload UT thickness CSVs, see wall loss on a 3D model.",
+ "quickAnswer": "Texas City holds two refineries with a combined 856,000 barrels per calendar day of crude capacity in EIA's January 2025 data: Marathon's Galveston Bay refinery at 631,000 and Valero's Texas City plant at 225,000 [1]. The port handled about 29 million short tons in 2024, mostly liquid bulk, with 32 pipelines on its property [3]. That adds up to thousands of piping circuits, exchangers, boilers and tanks on thickness survey programs. Digital Twin Reporting by Atlantis NDT puts each survey on a colour-coded 3D model, free to try.",
+ "keyFacts": [
+  {
+   "label": "Refining capacity",
+   "value": "Marathon Galveston Bay 631,000 b/cd; Valero Texas City 225,000 b/cd [1]"
+  },
+  {
+   "label": "Refinery utilities",
+   "value": "1,055 MW cogeneration and 4.3 million lb/h of steam at Galveston Bay [2]"
+  },
+  {
+   "label": "Port cargo",
+   "value": "29,295,358 short tons in 2024 [3]"
+  },
+  {
+   "label": "Port pipelines",
+   "value": "32 within port property [3]"
+  },
+  {
+   "label": "Process safety",
+   "value": "OSHA PSM inspection records, 29 CFR 1910.119(j) [4]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery piping",
+  "Heat exchangers",
+  "Utility boilers",
+  "Terminal tanks",
+  "Pipelines"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "Texas City's refining and terminal base",
+   "paragraphs": [
+    "Two large refineries define Texas City. EIA's capacity report, with data as of January 1, 2025, lists Marathon Petroleum's Galveston Bay refinery at 631,000 barrels per calendar day and Valero's Texas City refinery at 225,000 [1]. Marathon describes Galveston Bay as a full conversion plant with crude distillation, hydrocracking, catalytic cracking, hydrotreating and reforming, about 1,550 full-time employees, and products leaving by pipeline, barge, truck, rail and ocean tanker [2].",
+    "The Port of Texas City serves those plants and the chemical sites around them. TxDOT describes it as an energy and liquid bulk port with 35 berths, three barge fleeting areas and 32 pipelines inside port property, and it lists crude oil, petroleum products, ethyl alcohol and chemicals as main cargoes [3]. The federal channel is 46 feet deep now and authorized to 50 feet, dredged for Aframax and Suezmax tankers [3]."
+   ],
+   "table": {
+    "caption": "Texas City assets and where thickness data comes from",
+    "head": [
+     "Facility",
+     "Figure",
+     "Equipment on survey programs",
+     "Built-in twin model"
+    ],
+    "rows": [
+     [
+      "Marathon Galveston Bay refinery",
+      "631,000 b/cd [1]",
+      "Unit piping, exchangers, drums, tankage",
+      "Pipeline, heat exchanger, storage tank"
+     ],
+     [
+      "Galveston Bay cogeneration",
+      "1,055 MW, 4.3 million lb/h steam [2]",
+      "Boiler tubes, steam lines",
+      "Boiler, pipeline"
+     ],
+     [
+      "Valero Texas City refinery",
+      "225,000 b/cd [1]",
+      "Unit piping, exchangers, tanks",
+      "Pipeline, heat exchanger, storage tank"
+     ],
+     [
+      "Port of Texas City",
+      "35 berths, 32 pipelines [3]",
+      "Dock lines, terminal tanks",
+      "Pipeline, storage tank"
+     ],
+     [
+      "Odd geometry",
+      "Vessels, columns, nozzles",
+      "Mapped thickness points",
+      "Custom GLB upload"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "scale",
+   "h2": "Why the volume of data is the real problem",
+   "paragraphs": [
+    "A refinery the size of Galveston Bay runs piping inspection on circuits with condition monitoring locations measured on a schedule, plus exchanger bundles pulled at turnarounds, plus tank inspections, plus boiler work. Each survey produces a table of numbers. Over ten years the tables pile up across contractors, file formats and reporting styles.",
+    "The twin does not replace the inspection database a refinery keeps. What it adds is a picture: the readings from one survey placed on a 3D model of the asset, coloured by wall loss against the nominal thickness you enter. An engineer scanning a 40-tube exchanger report can see at once that the loss sits in the inlet pass at the bottom clock positions, rather than reading it out of a spreadsheet.",
+    "For contractors, the benefit is speed of delivery. The same CSV that goes into the client's database can go into the twin, and the PDF export is a readable summary for the turnaround meeting."
+   ]
+  },
+  {
+   "id": "utilities",
+   "h2": "Boilers and steam: the less visible half of a refinery",
+   "paragraphs": [
+    "Marathon lists an on-site cogeneration plant with 1,055 MW of electrical capacity and 4.3 million pounds of steam per hour at Galveston Bay [2]. Steam generation means boiler tubes, drums, economizers and long runs of steam and condensate piping, all of which thin with time.",
+    "In Texas, boilers carry a certificate of operation from the Texas Department of Licensing and Regulation. Certificate inspections fall every 12, 24 or 36 months depending on boiler type, and are done either by TDLR inspectors or by an authorized inspection agency [5]. Tube thickness surveys usually run alongside those outages.",
+    "The boiler model in the tool lets a crew load tube readings and show the owner where loss concentrates. Condensate piping, which often corrodes faster than the boiler itself, can be modelled as pipeline runs in the same project."
+   ]
+  },
+  {
+   "id": "port",
+   "h2": "Dock lines and terminal tanks along the Texas City channel",
+   "paragraphs": [
+    "The port side of Texas City is its own inspection market. TxDOT counts 35 berths and 32 pipelines on port property and names Morgan Texas Pipeline, Tivoli Midstream CBL and Enterprise Products Operating among the pipeline operators there [3]. Dock lines run short distances but cross water, sit in splash zones and rest on supports that trap moisture, so external wall loss tends to show up at predictable spots.",
+    "A pipeline twin suits these runs well. Grid each line at the supports, at the dock riser and at any point where it passes under a roadway or rail spur, and keep the same order of readings on every visit. With 32 lines on one property, a consistent naming rule for twins matters as much as the readings: use the owner's line number, not a crew nickname, so the saved models can be found again by whoever does the next survey.",
+    "Terminal tanks that feed or receive from those lines may be breakout tanks under federal pipeline rules or process tanks under the refinery's own program. The layout in the tool is the same either way; what changes is which code the inspector applies to the numbers."
+   ]
+  },
+  {
+   "id": "grids",
+   "h2": "Making a thickness grid that repeats year after year",
+   "paragraphs": [
+    "Comparisons only work when the points line up. For piping, use the plant's condition monitoring location numbers as the reading positions and never renumber them in the field. For tanks, tie the S1 station to a fixed feature such as the main manway or a shell seam and run the stations in one direction, clockwise viewed from above.",
+    "Write the grid rule into the job procedure, not only into the crew's memory. When a different contractor takes the next survey, the procedure tells them how the CSV must be laid out so it loads onto the existing twin without editing. A short sketch of the station layout in the PDF export helps the next crew too.",
+    "Where a reading cannot be taken because of access, insulation or temperature, leave the cell blank rather than inventing a value, and say why in the notes. A blank cell is honest; a copied number hides a gap that the inspector needs to know about."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "What OSHA PSM and pipeline rules expect from the record",
+   "paragraphs": [
+    "Refineries are covered processes under OSHA's process safety management standard. Paragraph (j)(4) requires inspections and tests on process equipment, procedures that follow recognized and generally accepted good engineering practice, frequencies consistent with manufacturers' recommendations and operating experience, and a record of each inspection with the date, the inspector's name, the equipment identifier, a description and the results [4]. A twin export holds the readings, equipment name and date; add the inspector and procedure in the report notes so the record meets that list.",
+    "Terminal tanks that serve as breakout tanks in a hazardous liquid pipeline system fall under 49 CFR 195.432. Those tanks must be inspected each calendar year at intervals not exceeding 15 months, and their physical integrity checked to API Std 653, without the standard's risk-based internal interval option [6]. Intrastate pipelines in Texas are overseen by the Railroad Commission's Pipeline Safety department, and interstate lines by PHMSA [7].",
+    "None of these rules is satisfied by a picture. The inspector of record still evaluates the data under API 510, API 570 or API 653. The twin is a way to present and compare the readings that evaluation uses."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "Loading a Texas City survey into the twin",
+   "paragraphs": [
+    "The steps are the same for a piping circuit at a unit or a tank at the terminal:"
+   ],
+   "bullets": [
+    "Collect readings with a calibrated gauge to the site procedure; ASTM E797 covers manual pulse-echo contact thickness measurement up to 93 °C (200 °F) [8].",
+    "Put the readings in Excel using the layout for the asset and save as CSV. The tool does not take .xlsx files directly.",
+    "Sign in to dt.atlantisndt.com with a free Atlantis account and choose a built-in model (storage tank, heat exchanger, pipeline, boiler, condenser) or upload a custom GLB.",
+    "Enter the nominal thickness, upload the CSV and review the colour bands: minor, moderate, severe and critical, each adjustable.",
+    "Save the twin and export a PDF report, CSV or JSON, or the GLB model for the client file."
+   ]
+  },
+  {
+   "id": "exchangers",
+   "h2": "Exchanger bundles at turnaround",
+   "paragraphs": [
+    "Turnarounds are when exchanger data arrives in bulk. For tube readings, each CSV row carries the tube ID, the axial position, the clock position, the nominal thickness and the measured thickness. Keep the tube numbering identical to the plant's tubesheet map so the twin matches the plugging record.",
+    "A practical approach for a refinery turnaround is to build one twin per bundle, saved under the exchanger tag. When the bundle is pulled again, load the new CSV on the same layout and compare. The colours show whether loss moved, grew or stayed put; the decision to plug, sleeve or retube stays with the plant's inspector and engineer.",
+    "Shell-side and channel readings can go into the same model, so the owner sees tubes and shell on one screen."
+   ],
+   "table": {
+    "caption": "Layouts for Texas City equipment",
+    "head": [
+     "Asset",
+     "CSV columns",
+     "Typical use"
+    ],
+    "rows": [
+     [
+      "Heat exchanger tubes",
+      "Tube ID, axial position, clock position, nominal, measured",
+      "Bundle pulled at turnaround"
+     ],
+     [
+      "Storage tank shell",
+      "Location (h1, h2 ...), S1, S2 ...",
+      "Terminal or refinery tank"
+     ],
+     [
+      "Boiler",
+      "Readings mapped to the boiler model",
+      "Cogeneration outage"
+     ],
+     [
+      "Pipeline",
+      "Readings along the run",
+      "Dock line, condensate line"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bands",
+   "h2": "Setting the colour bands",
+   "paragraphs": [
+    "Bands are set per twin and should be agreed with the owner before data is loaded. Refinery inspection groups often tie the severe and critical bands to their own alert levels. Keep the same bands across surveys of the same asset, or colour changes will reflect a settings change rather than a wall change.",
+    "Remember what the bands are: wall loss relative to the nominal you entered. The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Those are set by the qualified inspector under the applicable API code."
+   ]
+  },
+  {
+   "id": "storms",
+   "h2": "Bay storms and baseline data",
+   "paragraphs": [
+    "Texas City sits on Galveston Bay, and storms that hit the island reach it too. Hurricane Ike made landfall on Galveston Island on September 13, 2008, as a strong Category 2 with 110 mph winds, and pushed 12 to 15 feet of surge into Harris County [9]. Flooded tank farms and pipe racks pick up chlorides that drive external corrosion for years.",
+    "A saved twin of each critical tank and line, measured before storm season, gives a clean comparison point. After a flood, measure the same grid and load it on the same layout."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For NDT companies and plant owners",
+   "paragraphs": [
+    "Contractors running piping and exchanger programs in Texas City can deliver the PDF export with the raw CSV so the client can reload the data later. Companies building their own certification programs can look at [written practice development](https://atlantisndt.com/ndt-written-practice-development) and [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) support from Atlantis NDT, and inspectors working toward pressure vessel certification can use [API 510 exam prep](https://atlantisndt.com/api-510-training); API administers the exam.",
+    "Owners should ask for CSV and GLB with every report and store them with the equipment file. NDT-Connect also offers a free certificate manager, calibration reminders, an equipment tracker, digital NDT reporting and a free NDT ERP, and Texas City NDT companies can list their business free."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Texas City refinery contractors?",
+   "a": "Yes. It is free to try for NDT service providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Which refineries operate in Texas City?",
+   "a": "EIA lists Marathon's Galveston Bay refinery at 631,000 b/cd and Valero's Texas City refinery at 225,000 b/cd as of January 1, 2025 [1]."
+  },
+  {
+   "q": "Can I load exchanger tube data from a turnaround?",
+   "a": "Yes. Use the heat exchanger model and a CSV with tube ID, axial position, clock position, nominal and measured thickness."
+  },
+  {
+   "q": "Does the twin calculate corrosion rate or remaining life?",
+   "a": "No. It shows wall loss against the nominal you enter. Corrosion rate, remaining life, minimum thickness and intervals are the inspector's job under the code."
+  },
+  {
+   "q": "Will a twin report satisfy OSHA PSM documentation?",
+   "a": "PSM asks for the date, inspector name, equipment identifier, description and results of each inspection [4]. The twin holds readings, equipment and date; add inspector and procedure details in the notes."
+  },
+  {
+   "q": "Can I upload an Excel workbook?",
+   "a": "Save it as CSV first. Direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Can I model a column or a reactor?",
+   "a": "Yes, by uploading a custom GLB model and mapping the readings to it."
+  },
+  {
+   "q": "What file types can I export?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "US EIA — Refinery Capacity Report 2025, capacity of operable refineries as of January 1, 2025",
+   "url": "https://www.eia.gov/petroleum/refinerycapacity/refcap25.pdf"
+  },
+  {
+   "title": "Marathon Petroleum — Galveston Bay Refinery, Texas City",
+   "url": "https://www.marathonpetroleum.com/Operations/Refining/Galveston-Bay-Refinery/"
+  },
+  {
+   "title": "TxDOT — 2026 Port Mission Plan, Port of Texas City profile",
+   "url": "https://www.txdot.gov/content/dam/docs/division/mrd/port-profiles/2026/2026-pmp-port-of-texas-city-profile.pdf"
+  },
+  {
+   "title": "OSHA — Process Safety Management, 29 CFR 1910.119 (mechanical integrity, inspection and testing)",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "Texas Department of Licensing and Regulation — Boilers frequently asked questions",
+   "url": "https://www.tdlr.texas.gov/boilers/blrfaq.htm"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "Railroad Commission of Texas — Pipeline Safety",
+   "url": "https://www.rrc.texas.gov/pipeline-safety/"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "Harris County Flood Control District — Hurricane Ike 2008",
+   "url": "https://www.hcfcd.org/storm-center/hurricane-ike-2008/"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Galveston",
+   "href": "/digital-twin-reporting/galveston-tx"
+  },
+  {
+   "name": "Houston",
+   "href": "/digital-twin-reporting/houston-tx"
+  },
+  {
+   "name": "Freeport",
+   "href": "/digital-twin-reporting/freeport-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Texas City",
+   "href": "/ndt-services/texas-city-tx"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free NDT ERP for inspection companies",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ]
+}

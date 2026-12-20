@@ -1,0 +1,306 @@
+{
+ "slug": "antwerp-be",
+ "kind": "city",
+ "city": "Antwerp",
+ "region": "Flanders",
+ "country": "Belgium",
+ "countrySlug": "belgium",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Chemical Cluster and Tank Storage Reporting in Antwerp, Belgium",
+ "metaTitle": "Digital Twin NDT Reporting in Antwerp, Belgium",
+ "description": "Turn UT thickness surveys from Antwerp tank terminals, crackers and refineries into colour-coded 3D twins. Free for NDT providers and asset owners.",
+ "quickAnswer": "Antwerp is home to the largest integrated chemical cluster in Europe, with TotalEnergies and ExxonMobil refineries and three steam crackers in the port [1]. More than 20 terminals offer about 8.9 million m³ of independent liquid bulk storage in Antwerp alone [2], and Flanders requires periodic inspection of above-ground tanks holding hazardous substances by recognised bodies [3]. Digital Twin Reporting by Atlantis NDT loads each thickness survey as a CSV and shows wall loss on a saved 3D model you can export.",
+ "keyFacts": [
+  {
+   "label": "Chemical cluster",
+   "value": "Largest integrated chemical cluster in Europe [1]"
+  },
+  {
+   "label": "Refining and cracking",
+   "value": "TotalEnergies and ExxonMobil refineries plus three steam crackers [1]"
+  },
+  {
+   "label": "Independent tank storage",
+   "value": "About 9.5 million m³ across 20+ terminals: 8.9 million m³ in Antwerp, 643,000 m³ in Zeebrugge [2]"
+  },
+  {
+   "label": "LNG",
+   "value": "Fluxys LNG terminal in Zeebrugge handles 9 billion m³ a year [2]"
+  },
+  {
+   "label": "Tank inspection",
+   "value": "Periodic inspection of hazardous-substance tanks in Flanders by recognised bodies [3]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Chemical tank terminals",
+  "Steam crackers",
+  "Refineries",
+  "Heat exchangers",
+  "Pipelines",
+  "LNG"
+ ],
+ "sections": [
+  {
+   "id": "cluster",
+   "h2": "A chemical port built on tanks and pipes",
+   "paragraphs": [
+    "Port of Antwerp-Bruges describes Antwerp as home to the largest integrated chemical cluster in Europe, where production, tank storage and distribution sit inside one ecosystem [1]. The TotalEnergies and ExxonMobil refineries and three steam crackers in the port keep raw materials available locally, and several lubricant plants operate in the port area too [1]. The port also calls itself Europe's leading polymer hub, with more than 1,300 silos holding 680,000 m³ of pellet storage [1].",
+    "On the liquid side, more than 20 terminals offer around 9.5 million m³ of independent storage capacity for liquid bulk: 8.9 million m³ in Antwerp and 643,000 m³ in Zeebrugge [2]. Many sites are licensed for hazardous cargo, and the port is linked by an extensive pipeline network to the main petrochemical centres of Europe [2]. Crude also arrives by pipeline from Rotterdam: half of the crude landed there goes on to refineries in Vlissingen, Antwerp and Germany [9].",
+    "That mix of refinery units, crackers and a large independent tank sector means steady demand for shell surveys, piping thickness readings and exchanger inspections. The same assets get measured repeatedly, often by different contractors, which is where a saved twin earns its keep."
+   ],
+   "table": {
+    "caption": "Antwerp-Bruges assets and how a twin fits them",
+    "head": [
+     "Asset",
+     "What the port reports",
+     "Typical twin model"
+    ],
+    "rows": [
+     [
+      "Refineries",
+      "TotalEnergies and ExxonMobil [1]",
+      "Pipeline, heat exchanger, boiler, condenser"
+     ],
+     [
+      "Steam crackers",
+      "Three in the port [1]",
+      "Heat exchanger, custom GLB"
+     ],
+     [
+      "Independent tank terminals",
+      "20+ terminals, about 9.5 million m³ [2]",
+      "Storage tank"
+     ],
+     [
+      "LNG terminal",
+      "Fluxys Zeebrugge, 9 billion m³ a year [2]",
+      "Pipeline (ambient piping), custom GLB"
+     ],
+     [
+      "Pipeline links",
+      "Network to European petrochemical centres [2]",
+      "Pipeline"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rules",
+   "h2": "Belgian and Flemish rules behind the surveys",
+   "paragraphs": [
+    "Flanders regulates tank inspection closely. Under the supervision of the Department of the Environment and local environmental authorities, above-ground storage tanks containing hazardous substances must be inspected periodically, to set standards, by recognised inspection bodies [3]. Inspection bodies working in Flanders base their tank methodology on API 653 and EEMUA 159 to build a risk-based approach [3].",
+    "For work equipment more generally, Belgian law makes the employer responsible for initial inspection after installation, periodic inspections and tests where equipment can deteriorate, and exceptional inspections after events such as alterations or accidents; the results must be recorded and kept [4]. For certain equipment the legislation sets the frequency and requires an examination by an external technical inspection service authorised by the FPS Employment, Labour and Social Dialogue [4].",
+    "Thickness readings sit underneath both regimes. The recognised body or the external service makes the judgement; the NDT crew supplies the data. A twin is simply a clearer way to hand that data over and keep it for next time."
+   ],
+   "bullets": [
+    "**Hazardous-substance tanks:** periodic inspection by recognised bodies, under environmental supervision [3].",
+    "**Methodology in practice:** API 653 and EEMUA 159, applied risk-based [3].",
+    "**Work equipment:** employer-run periodic inspection, with external services where the law requires [4].",
+    "**Records:** inspection results must be recorded and kept for an appropriate period [4]."
+   ]
+  },
+  {
+   "id": "tool",
+   "h2": "What Digital Twin Reporting does",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT is a free-to-try web tool at dt.atlantisndt.com for NDT providers and oil and gas asset owners; you need a free Atlantis account. Choose a built-in model, storage tank, heat exchanger, pipeline, boiler or condenser, or upload a GLB model of your own for anything else, such as a sphere, a column or a manifold.",
+    "Load UT thickness readings as a CSV and enter the nominal thickness. The tool calculates wall loss against nominal and colours the model in minor, moderate, severe and critical bands, with limits you can adjust. Twins stay in your account. Exports are a PDF report, CSV or JSON data, and the 3D model as GLB.",
+    "It does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. In Flanders, as everywhere, those decisions belong to the qualified inspector and the recognised body."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Shell data from independent terminals",
+   "paragraphs": [
+    "Independent terminals in Antwerp handle chemicals, petroleum derivatives and gases, and offer services such as heating and blending [2]. Heated and blended tanks bring their own corrosion patterns: insulation that traps water, hot spots near heating coils, and thinning near the product line. EEMUA 159 covers shell, bottom and roof corrosion, corrosion under insulation and the evaluation of shell inspection data as separate topics [5].",
+    "For the storage tank twin, build the CSV with a Location column (h1, h2 and so on, one per height or course) and reading columns S1, S2 and onward around the shell. Use the same grid at every inspection. The model then shows the worst zones clearly, and two saved twins of the same tank show whether a zone has spread."
+   ],
+   "bullets": [
+    "Mark reading points on the shell or a drawing so they can be found again.",
+    "Use course-by-course nominal thickness from the tank file.",
+    "Keep floor scan results in the inspection report; the tool takes shell and component readings.",
+    "Note the band limits on the PDF for the recognised body."
+   ]
+  },
+  {
+   "id": "crackers",
+   "h2": "Crackers, refineries and exchanger bundles",
+   "paragraphs": [
+    "Steam crackers and refinery units depend on large exchanger trains. Tube readings go into the heat exchanger model as one row per reading, with tube ID, axial position, clock position, nominal and measured thickness. The result is a bundle view that shows whether loss gathers at the inlet, at baffle supports or in a particular pass, instead of a flat list.",
+    "Process piping and utility lines fit the pipeline model: one row per location, one column per circumferential point. Vessels can be modelled with the boiler model where it fits or with your own GLB. Owners who follow API 510 for in-service vessels will expect a certified inspector to review the data [7]."
+   ]
+  },
+  {
+   "id": "pipelines",
+   "h2": "Pipeline links, Zeebrugge and gas assets",
+   "paragraphs": [
+    "Antwerp is tied by pipeline to Rotterdam and to the petrochemical centres of Germany and beyond [2][9]. Inside the port, pipelines also move feedstock and products between refineries, crackers and terminals. Lines like these are surveyed at fixed stations: a road crossing, a pipe support, a low point where water collects, a section of exposed pipe at a jetty.",
+    "For the pipeline twin, each station becomes a row and each circumferential reading a column. Long routes read better as several twins, one per section, named by start and end point. That keeps the model legible and makes it easy to hand one section to the contractor working on it. Where an automated corrosion map exists, reduce it to the station grid before upload and keep the full map with the inspection report.",
+    "The Fluxys LNG terminal in Zeebrugge is the gateway for LNG supply in Northwest Europe and handles 9 billion m³ a year [2]. Cryogenic storage tanks are not a thickness-survey asset in the usual sense, and the twin is not meant for them. Ambient-temperature piping, vaporiser support systems, utility lines and the pipelines that take gas into the network are better candidates, loaded as pipeline twins.",
+    "Gas networks have their own operators and rules, so agree with the owner which lines are in scope before the survey. For each line in scope, record the nominal wall from the design data, fix the reading stations and keep the station names identical from one survey to the next. That is what makes two twins comparable years apart."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Choosing wall loss bands",
+   "paragraphs": [
+    "The tool colours wall loss in four bands, minor, moderate, severe and critical, and you decide where each one starts. Agree the limits with the owner and the recognised body before the first upload. Percentage loss from nominal is the simplest basis, tightened for thin-walled chemical lines or equipment with little corrosion allowance.",
+    "Once agreed, keep the limits the same across inspections and print them on every PDF. If one contractor uses tighter bands than the last, a tank can look worse without having changed. Fixed bands make real change visible and make reports from different firms comparable."
+   ]
+  },
+  {
+   "id": "procedure",
+   "h2": "Getting the data right before it reaches the twin",
+   "paragraphs": [
+    "A twin is only as good as the readings behind it. Thickness should be measured to a written procedure based on a recognised practice such as ASTM E797 for manual pulse-echo contact measurement [8], with probe, couplant, calibration block and coating technique stated. Firms that need such a procedure can look at [NDT procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development).",
+    "Most crews in the port record on a gauge or data logger and tidy the readings in Excel, adding the asset tag, the date, the gauge serial number and the calibration block used. Field data is usually tidied in Excel. Save it as CSV before upload; direct .xlsx upload is not supported. Then upload, check for transcription errors that show up as single deep spots, correct the CSV if needed, and save."
+   ]
+  },
+  {
+   "id": "meeting",
+   "h2": "Using the twin in a tank or turnaround review",
+   "paragraphs": [
+    "Recognised bodies and owners review tank and piping data together before deciding on repairs or the next inspection. A rotating 3D model with colour bands helps that conversation. Open the current twin and the previous one, agree what has changed, and let the inspector record the assessment in the formal report.",
+    "Keep the twin factual: readings, locations, nominal values and the band limits used. Statements on remaining life or intervals belong in the inspector's report."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For NDT companies in Antwerp",
+   "paragraphs": [
+    "Smaller NDT firms often work as subcontractors to recognised inspection bodies. A clean twin and a tidy PDF are a quick way to look organised. Technicians building UT skills can use [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online), and inspectors preparing for the pressure vessel certification can look at [API 510 exam preparation](https://atlantisndt.com/api-510-training) [7]. Inspectors working on tanks may also hold API's aboveground storage tank certification [6].",
+    "In practice the twin also saves time in the office. Instead of building a new spreadsheet chart for each client, the crew uploads the CSV it already has, checks the model and exports a report in minutes. The client gets the same format every time, and the firm keeps every survey in one place for the next visit."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For terminal and plant owners",
+   "paragraphs": [
+    "Set one CSV layout for all contractors and keep every twin in a single account. After a few inspection cycles you have a visual history of each tank, line and bundle that a site manager can read quickly. Use the NDT-Connect directory to find providers, and free tools to track contractor certificates and gauge calibrations. For a fuller programme review, [NDT consulting](https://atlantisndt.com/consulting) is another route.",
+    "Name twins consistently, for example site, tank or line number, survey date and service, so anyone in the team can find the right one quickly. A short written standard covering model choice, CSV headers, nominal values and band limits lets a new contractor deliver a usable twin on the first job."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the tool free for Antwerp terminals and NDT contractors?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try Digital Twin Reporting free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Does it replace the recognised body's tank inspection?",
+   "a": "No. Flanders requires periodic tank inspection by recognised bodies [3]. The twin only presents the thickness data they review."
+  },
+  {
+   "q": "Can I upload .xlsx files?",
+   "a": "No. Save the sheet as CSV first."
+  },
+  {
+   "q": "Does it calculate corrosion rate or remaining life?",
+   "a": "No. It shows wall loss against the nominal thickness you enter. Rates, remaining life, minimum thickness and intervals are the inspector's job."
+  },
+  {
+   "q": "How much independent tank storage is there?",
+   "a": "Around 9.5 million m³ across more than 20 terminals, 8.9 million m³ of it in Antwerp [2]."
+  },
+  {
+   "q": "Can I model a sphere or a column?",
+   "a": "Yes, by uploading a GLB model. Built-in models are storage tank, heat exchanger, pipeline, boiler and condenser."
+  },
+  {
+   "q": "Which standards do Flemish tank inspectors use?",
+   "a": "Inspection bodies in Flanders base their tank methodology on API 653 and EEMUA 159 [3]."
+  },
+  {
+   "q": "Are LNG storage tanks a good fit?",
+   "a": "No. Cryogenic LNG tanks are not routinely surveyed by external UT. Use the twin for ambient piping, utilities and pipelines around the terminal."
+  },
+  {
+   "q": "What can I export?",
+   "a": "A PDF report, the data as CSV or JSON, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "Port of Antwerp-Bruges — Industry and chemicals",
+   "url": "https://www.portofantwerpbruges.com/en/business/industry/chemicals"
+  },
+  {
+   "title": "Port of Antwerp-Bruges — Liquid bulk",
+   "url": "https://www.portofantwerpbruges.com/en/business/cargo/liquid-bulk"
+  },
+  {
+   "title": "Vinçotte — Tank inspections in Flanders",
+   "url": "https://www.vincotte.be/en/pages/tank-inspecties-1-1"
+  },
+  {
+   "title": "FPS Employment, Labour and Social Dialogue — Work equipment",
+   "url": "https://werk.belgie.be/en/work-equipment"
+  },
+  {
+   "title": "EEMUA Publication 159, sixth edition (April 2025) — Contents",
+   "url": "https://eemua.org/getattachment/fd947871-3ac5-40cc-86d8-28f00a82d9fe/Contents-EEMUA-Publication-159-Edition6-April-2025.pdf"
+  },
+  {
+   "title": "API — API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  },
+  {
+   "title": "API — API 510 Pressure Vessel Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api510"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "Port of Rotterdam — Crude oil",
+   "url": "https://www.portofrotterdam.com/en/logistics/cargo/liquid-bulk/crude-oil"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Rotterdam",
+   "href": "/digital-twin-reporting/rotterdam-nl"
+  },
+  {
+   "name": "Rotterdam NDT services",
+   "href": "/ndt-services/rotterdam-nl"
+  },
+  {
+   "name": "London",
+   "href": "/ndt-services/london-uk"
+  }
+ ],
+ "related": [
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Free NDT ERP",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  }
+ ]
+}

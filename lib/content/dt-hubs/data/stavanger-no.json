@@ -1,0 +1,305 @@
+{
+ "slug": "stavanger-no",
+ "kind": "city",
+ "city": "Stavanger",
+ "region": "Rogaland",
+ "country": "Norway",
+ "countrySlug": "norway",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Offshore and Gas Plant Reporting in Stavanger, Norway",
+ "metaTitle": "Digital Twin NDT Reporting in Stavanger, Norway",
+ "description": "Load UT thickness surveys from Norwegian shelf topsides, Kårstø and pipelines into colour-coded 3D twins. Free for NDT providers and asset owners.",
+ "quickAnswer": "Stavanger is home to Havtil, the Norwegian Ocean Industry Authority, which supervises safety on the Norwegian continental shelf and at seven associated land plants [2][3]. Nearby Kårstø in Rogaland is the largest processing plant of its kind in Europe [8]. Havtil's activities regulations require maintenance programmes that monitor technical condition and failure mechanisms [5], and thickness surveys feed that work. Digital Twin Reporting by Atlantis NDT loads each survey as a CSV and shows wall loss on a saved 3D model.",
+ "keyFacts": [
+  {
+   "label": "Regulator",
+   "value": "Havtil, renamed from the Petroleum Safety Authority Norway on 1 January 2024 [1]"
+  },
+  {
+   "label": "Scope of supervision",
+   "value": "Petroleum operations on the shelf and seven associated land plants [2]"
+  },
+  {
+   "label": "Production",
+   "value": "About 233 million scm oe in 2023, some four million barrels a day; 92 fields on stream [2]"
+  },
+  {
+   "label": "Kårstø",
+   "value": "About 95 million Sm³ rich gas per day; largest plant of its kind in Europe [7][8]"
+  },
+  {
+   "label": "Maintenance standard",
+   "value": "NORSOK Z-008 named in the guideline to activities regulations section 47 [5]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Offshore topsides",
+  "Gas processing plants",
+  "Pipelines",
+  "Pressure vessels",
+  "Heat exchangers",
+  "Floating facilities"
+ ],
+ "sections": [
+  {
+   "id": "region",
+   "h2": "Stavanger and the Norwegian shelf",
+   "paragraphs": [
+    "Petroleum is Norway's largest industry by value creation, government revenue and export value. Havtil reports that 92 fields are on stream, that Norwegian production in 2023 was about 233 million standard cubic metres of oil equivalent, or some four million barrels per day, and that roughly 200,000 people were directly or indirectly employed in the sector in 2021, about 25,000 of them offshore [2].",
+    "The regulator itself sits in Stavanger, at Professor Olav Hanssens vei 10 [3]. The Petroleum Safety Authority Norway changed its name to the Norwegian Ocean Industry Authority, Havtil, with effect from 1 January 2024 [1]. Havtil supervises petroleum operations offshore and at seven associated land plants, which share the same regulatory regime as the offshore facilities [2][3].",
+    "For NDT providers, the Stavanger region means offshore campaigns on topsides piping and vessels, shutdown work at land plants such as Kårstø, and pipeline inspection. Much of the equipment has been in service for decades, so the same locations get measured again and again. Keeping those readings in one consistent, visual format is what makes the history useful to the next crew and to the operator's integrity team."
+   ],
+   "table": {
+    "caption": "Land plants linked to the Norwegian shelf (Norwegian Petroleum figures)",
+    "head": [
+     "Plant",
+     "Location",
+     "What it does"
+    ],
+    "rows": [
+     [
+      "Kårstø",
+      "Tysvær, Rogaland",
+      "Separates rich gas and condensate; about 95 million Sm³ rich gas per day [7]"
+     ],
+     [
+      "Kollsnes",
+      "Øygarden, Vestland",
+      "Rich gas to dry gas and NGL; up to 143 million Sm³ rich gas per day [7]"
+     ],
+     [
+      "Mongstad",
+      "Alver and Austrheim, Vestland",
+      "Crude oil terminal receiving tanker and pipeline crude [7]"
+     ],
+     [
+      "Melkøya",
+      "Hammerfest",
+      "LNG from the Snøhvit well stream [7]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rules",
+   "h2": "What Havtil's regulations ask of maintenance",
+   "paragraphs": [
+    "Section 45 of the activities regulations requires the responsible party to maintain facilities so they can perform their required functions in all phases of their life; the guideline says maintenance includes monitoring, inspection, testing and repair [4]. Section 47 requires failure modes to be prevented through a maintenance programme that monitors performance and technical condition and controls the failure mechanisms that lead to them [5].",
+    "The guideline to section 47 says the programme can be split into sub-programmes for inspection, testing and preventive maintenance, and names NORSOK Z-008 among the standards that can be used to prepare it, with NORSOK N-005 for monitoring the condition of structures and maritime systems [5]. Section 50 adds special requirements for pipeline systems: where failure modes could be a safety or environmental hazard, inspections must monitor them, with timing based on risk assessment [6].",
+    "Ultrasonic thickness readings at corrosion monitoring locations are one of the most common inputs to those programmes. A twin makes the readings easier to review; the programme, the risk assessment and the decisions stay with the operator."
+   ],
+   "bullets": [
+    "**§45:** maintain facilities so they perform their required functions in all phases [4].",
+    "**§47:** a maintenance programme that monitors technical condition and failure mechanisms; NORSOK Z-008 named in the guideline [5].",
+    "**§50:** risk-based inspection timing for pipeline systems; extra monitoring for life extension [6]."
+   ]
+  },
+  {
+   "id": "karsto",
+   "h2": "Kårstø and the gas processing chain",
+   "paragraphs": [
+    "Equinor describes the Kårstø processing plant in Nord-Rogaland as the largest of its kind in Europe, with a key role in transporting and processing gas, condensate and light oil from major fields [8]. Norwegian Petroleum gives its capacity as about 95 million Sm³ of rich gas per day, 6.3 million tonnes of wet gas per year and about 4.5 million tonnes of condensate per year; the liquid stream is split into six products shipped on special carriers [7].",
+    "A plant like that carries a great deal of process piping, separation vessels, exchangers, product tanks and export lines. Repeat thickness surveys on those assets are a natural fit for the twin's built-in pipeline, heat exchanger, storage tank and boiler models, with custom GLB models for columns and other vessels.",
+    "Kårstø is one of the land plants that falls under Havtil, because the land plants are closely tied to the offshore activity and share its regulatory regime [2][3]. For a contractor that means the same expectations on maintenance programmes and documentation apply on shore as offshore. A consistent thickness record across shutdowns helps the operator show how equipment condition is followed up over time."
+   ]
+  },
+  {
+   "id": "tool",
+   "h2": "What Digital Twin Reporting does",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT is a web tool at dt.atlantisndt.com, free to try for NDT providers and oil and gas asset owners with a free Atlantis account. Built-in models cover a storage tank, heat exchanger, pipeline, boiler and condenser. For anything else, upload your own GLB model.",
+    "Upload UT thickness readings as a CSV and enter the nominal thickness. The tool shows wall loss against nominal on the model, coloured into minor, moderate, severe and critical bands whose limits you set. Twins are saved to your account; export a PDF report, CSV or JSON data, or the 3D model as GLB.",
+    "It does not calculate remaining life, corrosion rate, minimum required thickness or the timing of the next inspection. Under Havtil's regime those belong to the operator's maintenance programme and the qualified people running it."
+   ]
+  },
+  {
+   "id": "offshore",
+   "h2": "Topsides piping and vessels",
+   "paragraphs": [
+    "Offshore, thickness monitoring locations on process and utility piping are read campaign after campaign. Load each line as a pipeline twin with one row per location and one column per circumferential point. Separators, scrubbers and other vessels can be modelled with a custom GLB, and coolers and exchangers with the heat exchanger model, using tube ID, axial position, clock position, nominal and measured thickness.",
+    "Bed space offshore is limited, so campaigns are short. A colour map from the previous campaign helps planners send crews to the locations that matter, within whatever the maintenance programme allows. The decision on frequency is the operator's, not the tool's.",
+    "Insulated lines and coated surfaces in a cold, wet marine climate need a stated technique for reading through coatings, and the procedure should record it. Corrosion under insulation tends to appear on a twin as isolated spots at supports, low points and damaged cladding rather than as a uniform band, which helps decide where to strip insulation on the next campaign."
+   ]
+  },
+  {
+   "id": "pipelines",
+   "h2": "Pipelines and life extension",
+   "paragraphs": [
+    "Section 50 asks for inspections that monitor failure modes on pipeline systems, timed from the operator's risk assessments, and says facilities used beyond their original design life should be considered for instrumentation to measure ageing effects [6]. Fields on the shelf have been producing for more than 50 years [2], so life extension is a routine question.",
+    "Above-water and onshore pipeline sections surveyed by UT at fixed stations fit the pipeline twin. In-line inspection and subsea survey data are a different data set and remain in their own reports."
+   ]
+  },
+  {
+   "id": "floating",
+   "h2": "Floating facilities",
+   "paragraphs": [
+    "The guideline to section 50 says floating facilities that are inspected and maintained at sea without regular dry-docking should use DNV-RU-OU-0102, Chapter 2, Section 1, Part 12 [6]. Hull and tank thickness on floating units is usually handled through class and the operator's programme. The twin can still help with topsides process piping and vessels, which follow the same CSV layouts as a fixed platform.",
+    "Upload a GLB model of the module or vessel if the built-in shapes do not fit, and keep the reading location names identical between campaigns at sea. That is what lets two twins taken a year apart line up."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Wall loss bands and comparing campaigns",
+   "paragraphs": [
+    "The tool colours wall loss in four bands, minor, moderate, severe and critical, and the limits are yours to set. Agree them with the operator's integrity engineer before the first upload. Percentage loss from nominal is a simple, transparent basis, tightened for lines with little corrosion allowance.",
+    "Once agreed, keep the limits fixed from campaign to campaign and print them on each PDF. Save every campaign as a new twin rather than overwriting the old one. With two twins of the same line open together, a planner can see at a glance which locations have moved into a worse band and which have stayed put. The tool shows the change visually; it does not compute a corrosion rate, and any rate or interval belongs in the operator's assessment."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From data logger to twin",
+   "paragraphs": [
+    "Readings should follow a written procedure based on a recognised practice such as ASTM E797 for manual pulse-echo contact thickness measurement [10], with coating technique, probe and reference block recorded. Most crews tidy the data in Excel; save it as CSV before upload, because .xlsx is not supported.",
+    "Check that column headers match the chosen model, upload, look for single points that stand out as obvious typing errors, correct the CSV and save the twin. Name it with the asset tag, campaign and date. Then export the PDF for the maintenance file and keep the CSV or JSON as the raw record."
+   ],
+   "bullets": [
+    "Tank shells: Location column (h1, h2 ...) and reading columns S1, S2 ...",
+    "Exchanger tubes: tube ID, axial position, clock position, nominal, measured.",
+    "Piping and pipelines: one row per location, one column per clock point.",
+    "Keep location names identical between campaigns."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For NDT companies in the Stavanger region",
+   "paragraphs": [
+    "Smaller NDT firms often work under larger inspection or maintenance contractors. A free twin gives them a clear, consistent deliverable. Technicians can build UT skills through [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online), and firms that need help structuring procedures or a qualification programme can look at [NDT procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development). Inspectors working on piping to US practice may also hold API's piping inspector certification [9].",
+    "Keep reports to facts: readings, locations, nominal values and the band limits used.",
+    "A twin also cuts office time. Instead of building a new chart for each client, the crew uploads the CSV it already has, checks the model and exports the PDF the same day. The client receives the same format from every campaign, and the firm keeps each survey on file for the next visit to the same asset."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For operators and maintenance contractors",
+   "paragraphs": [
+    "Set one CSV layout and one location naming scheme for every contractor, and keep all twins in a single account. Over several campaigns this becomes a visual history of each line and vessel that is easy to brief to people outside inspection. Agree fixed band limits and print them on every report, so a change in colour means a change in the steel.",
+    "Use the NDT-Connect directory to find providers and the free tools to track contractor certificates and gauge calibrations. A short internal note that fixes model choice, CSV headers, nominal values, band limits and naming lets any new contractor hand over a usable twin on the first job."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Norwegian contractors and operators?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Is Havtil the same as the PSA?",
+   "a": "Yes. The Petroleum Safety Authority Norway changed its name to the Norwegian Ocean Industry Authority (Havtil) from 1 January 2024 [1]."
+  },
+  {
+   "q": "Does the twin form part of my section 47 maintenance programme?",
+   "a": "It can hold the thickness data the programme uses, but the programme itself, its intervals and its decisions belong to the operator [5]."
+  },
+  {
+   "q": "Can I upload Excel files?",
+   "a": "No. Save the sheet as CSV first."
+  },
+  {
+   "q": "Does it calculate remaining life or corrosion rate?",
+   "a": "No. It shows wall loss against the nominal thickness you enter. Remaining life, rates and intervals are for qualified people under the maintenance programme."
+  },
+  {
+   "q": "Which land plants does Havtil supervise?",
+   "a": "Havtil supervises seven land plants associated with the shelf [2]; Norwegian Petroleum lists onshore facilities from Kårstø in the south to Melkøya in the north [7]."
+  },
+  {
+   "q": "Can I model a separator or column?",
+   "a": "Yes, by uploading a GLB model."
+  },
+  {
+   "q": "Can several contractors share one layout?",
+   "a": "Yes. Agree one CSV layout and location naming scheme so twins from different contractors and campaigns can be compared."
+  },
+  {
+   "q": "What can I export?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "Havtil — PSA to change its name",
+   "url": "https://www.havtil.no/en/explore-technical-subjects2/technical-competence/news/2023/psa-to-change-its-name/"
+  },
+  {
+   "title": "Havtil — Facts: petroleum activities",
+   "url": "https://www.havtil.no/en/about-us/role-and-area-of-responsibility/facts-petroleum-activities/"
+  },
+  {
+   "title": "Havtil — What is Havtil's role?",
+   "url": "https://www.havtil.no/en/about-us/safety-and-responsibility-understanding-the-norwegian-regime/what-is-havtils-role/"
+  },
+  {
+   "title": "Havtil — Activities regulations, section 45: Maintenance",
+   "url": "https://www.havtil.no/en/regulations/all-acts/the-activities-regulations3/IX/45"
+  },
+  {
+   "title": "Havtil — Activities regulations, section 47: Maintenance programme",
+   "url": "https://www.havtil.no/en/regulations/all-acts/the-activities-regulations3/IX/47"
+  },
+  {
+   "title": "Havtil — Activities regulations, section 50: Technical condition monitoring of structures, maritime systems and pipeline systems",
+   "url": "https://www.havtil.no/en/regulations/all-acts/the-activities-regulations3/IX/50"
+  },
+  {
+   "title": "Norwegian Petroleum — Onshore facilities",
+   "url": "https://www.norskpetroleum.no/en/production-and-exports/onshore-facilites"
+  },
+  {
+   "title": "Equinor — About Kårstø",
+   "url": "https://www.equinor.com/energy/karsto"
+  },
+  {
+   "title": "API — API 570 Piping Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api570"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Aberdeen",
+   "href": "/digital-twin-reporting/aberdeen-uk"
+  },
+  {
+   "name": "Aberdeen NDT services",
+   "href": "/ndt-services/aberdeen-uk"
+  },
+  {
+   "name": "Rotterdam",
+   "href": "/digital-twin-reporting/rotterdam-nl"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Stavanger",
+   "href": "/ndt-services/stavanger-no"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free calibration reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Free NDT ERP",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  }
+ ]
+}

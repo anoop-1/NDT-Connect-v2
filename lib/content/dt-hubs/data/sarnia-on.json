@@ -1,0 +1,298 @@
+{
+ "slug": "sarnia-on",
+ "kind": "city",
+ "city": "Sarnia",
+ "region": "Ontario",
+ "country": "Canada",
+ "countrySlug": "canada",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery and Petrochemical Reporting in Sarnia, Ontario",
+ "metaTitle": "Digital Twin NDT Reporting in Sarnia, Ontario",
+ "description": "Turn UT thickness surveys from Sarnia refineries, petrochemical plants and pipelines into colour-coded 3D twins. Free for NDT providers and owners.",
+ "quickAnswer": "Sarnia-Lambton holds three refineries and more than thirty-five linked chemical facilities along the St. Clair River [1], fed by Enbridge Lines 5 and 78 [2]. Those plants carry large inventories of vessels, exchangers, piping and tanks that need repeat ultrasonic thickness surveys, and Ontario law requires owners to keep boilers, pressure vessels and piping in safe condition [4]. Digital Twin Reporting by Atlantis NDT loads each survey as a CSV, shows wall loss against nominal on a 3D model, and keeps the twin in your account for the next outage.",
+ "keyFacts": [
+  {
+   "label": "Refining and chemicals",
+   "value": "Three refineries and 35+ interrelated chemical facilities in Sarnia-Lambton [1]"
+  },
+  {
+   "label": "Crude and NGL supply",
+   "value": "Enbridge Lines 5 (540 Mb/d) and 78 (500 Mb/d) deliver to Sarnia [2]"
+  },
+  {
+   "label": "Ontario refining",
+   "value": "Four refineries, 402 Mb/d combined; three are in or around Sarnia [2]"
+  },
+  {
+   "label": "Pressure equipment rule",
+   "value": "Ontario Regulation 220/01 under the Technical Standards and Safety Act, administered by TSSA [4]"
+  },
+  {
+   "label": "Underground storage",
+   "value": "71 deep salt caverns store hydrocarbons and liquefied petrochemicals [1]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery piping",
+  "Petrochemical vessels",
+  "Heat exchangers",
+  "Storage tanks",
+  "Pipelines",
+  "Utility boilers"
+ ],
+ "sections": [
+  {
+   "id": "cluster",
+   "h2": "Chemical Valley as an inspection market",
+   "paragraphs": [
+    "Sarnia-Lambton calls itself the birthplace of Canada's petrochemical industry, and the numbers back it up: the local economic development partnership counts three refineries and more than thirty-five interrelated chemical facilities, and describes the cluster as the country's second largest in refining and petrochemicals [1]. Names on site include Imperial (ExxonMobil's Canadian affiliate), Shell, Suncor, NOVA Chemicals, ARLANXEO, Cabot, CF Industries, Plains Midstream and Air Products [1][3].",
+    "The plants run in a belt along the St. Clair River from Sarnia south through Corunna and Mooretown, and include crackers, polyethylene, synthetic rubber, styrene, butadiene and carbon black units alongside the refineries [3]. The Canada Energy Regulator lists Ontario as having four refineries with 402 thousand barrels per day of combined capacity, three of them Imperial, Suncor and Shell in or around Sarnia [2].",
+    "For an inspection contractor, that density means a steady stream of turnaround work, on-stream thickness surveys and repair inspections within a short drive. For an owner, it means many contractors cycling through the same units over the years. A shared, saved thickness record stops each new crew from starting from scratch."
+   ],
+   "table": {
+    "caption": "Major Sarnia-area assets that generate thickness data",
+    "head": [
+     "Asset group",
+     "Examples (cited)",
+     "Typical twin model"
+    ],
+    "rows": [
+     [
+      "Refineries",
+      "Imperial, Suncor and Shell refineries in or around Sarnia [2]",
+      "Pipeline, heat exchanger, boiler, storage tank"
+     ],
+     [
+      "Petrochemicals",
+      "NOVA Chemicals cracker and polyethylene plants; rubber, styrene and butadiene units [3]",
+      "Heat exchanger, custom GLB vessel"
+     ],
+     [
+      "NGL fractionation",
+      "Plains Midstream Sarnia NGL fractionator [2]",
+      "Pipeline, custom GLB column"
+     ],
+     [
+      "Pipelines",
+      "Enbridge Lines 5, 78, 9 and 7; Windsor-Sarnia ethane line [2]",
+      "Pipeline"
+     ],
+     [
+      "Hydrocarbon storage",
+      "Salt caverns plus surface tank farms [1]",
+      "Storage tank (surface tanks only)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "supply",
+   "h2": "Pipelines and feedstock that shape the work",
+   "paragraphs": [
+    "Sarnia receives crude oil and natural gas liquids from western Canada and North Dakota through Enbridge Lines 5 and 78, rated at 540 and 500 thousand barrels per day, and Lines 9 and 7 run east from Sarnia toward refineries in Ontario and Quebec [2]. Ethane arrives from Ohio through the Utopia pipeline and Plains Midstream's Windsor-Sarnia line, which delivers either to storage or to NOVA's Corunna complex [2]. Plains Midstream's Sarnia fractionator splits NGL mix from the Enbridge mainline into propane and butane for eastern Canada [2].",
+    "The local partnership counts about 1,500 km of pipelines carrying natural gas, crude oil, hydrogen, ethylene and natural gas liquids around the cluster, and 71 deep salt caverns used to store hydrocarbons and liquefied petrochemicals [1]. Interconnecting lines, station piping, meter runs and plant inlet piping are all candidates for repeat ultrasonic thickness readings at fixed locations, which is the data the twin is built to hold."
+   ],
+   "bullets": [
+    "**Station and inlet piping:** fixed circumferential points read at each survey, loaded as a pipeline twin.",
+    "**Fractionation and cracking units:** exchangers and overhead systems where tube and shell readings repeat each turnaround.",
+    "**Tank farms:** shell readings by course and location for product and intermediate tanks.",
+    "**Utility plant:** boilers and condensers that support steam and power across the site."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Ontario rules behind the readings",
+   "paragraphs": [
+    "In Ontario, every owner and operator of a boiler, pressure vessel, fitting or piping system must keep the equipment in safe working condition under Ontario Regulation 220/01, Boilers and Pressure Vessels, made under the Technical Standards and Safety Act [4]. The Technical Standards and Safety Authority (TSSA) administers that regime: equipment needs a Canadian Registration Number for its design, and companies that install, repair or alter it need a Certificate of Authorization [4].",
+    "After installation, a boiler or pressure vessel gets a Certificate of Inspection and is then subject to periodic inspections by a qualified inspector, at a frequency set by equipment type in the code adoption document; where the equipment carries boiler and machinery insurance, the insurer does the inspection [5]. Repairs that restore a vessel without changing its design are inspected too, and the repairing organisation needs a COA or a National Board \"R\" stamp with the jurisdictional requirements [5].",
+    "None of that tells a contractor how to store a thickness survey, but it explains why owners want a clean record. When the periodic inspector or the insurer asks what the wall looked like at the last outage, a saved twin with the readings, the nominal values and the export file is a quicker answer than a folder of spreadsheets."
+   ],
+   "bullets": [
+    "**Design registration:** CRN for boilers, vessels and piping used in Ontario [4].",
+    "**Periodic inspection:** by TSSA or the insurer, frequency set by equipment class [5].",
+    "**Repairs:** COA holder or National Board \"R\" stamp holder [5].",
+    "**Codes many owners also follow:** API 510 for vessels, API 570 for piping and API 653 for aboveground tanks, the bodies of knowledge behind API's inspector certifications [6][7][8]."
+   ]
+  },
+  {
+   "id": "what",
+   "h2": "What Digital Twin Reporting does with a Sarnia survey",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT is a free web tool at dt.atlantisndt.com for NDT providers and oil and gas asset owners. You sign in with a free Atlantis account, pick a built-in model (storage tank, heat exchanger, pipeline, boiler or condenser) or upload your own GLB model, and attach UT thickness readings as a CSV file.",
+    "The tool compares each reading with the nominal thickness you enter and paints the wall loss on the 3D model in minor, moderate, severe and critical bands. You set where each band starts. Twins are saved to your account, and you can export a PDF report, the data as CSV or JSON, and the 3D model as a GLB file for other viewers.",
+    "It is a reporting and visualisation tool. It does not work out remaining life, corrosion rate, minimum required thickness or the next inspection date. Under API 510, API 570, API 653 or the Ontario inspection regime, those decisions stay with the qualified inspector and the owner's engineer."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From the gauge to the twin on a Chemical Valley job",
+   "paragraphs": [
+    "Most Sarnia crews still record readings in a gauge, a data logger or an Excel sheet. The twin takes a CSV, so the last step in the field office is to save the sheet as CSV; direct .xlsx upload is not supported. Measurements themselves should follow a written procedure based on a recognised practice such as ASTM E797 for manual pulse-echo contact thickness measurement [9].",
+    "For a tank shell, the file has a Location column (h1, h2 and so on for each height or course) and reading columns S1, S2 and onward around the circumference. For an exchanger bundle, each row carries a tube ID, the axial position, the clock position, the nominal thickness and the measured value. Pipeline and piping readings follow the same idea: one row per location, one column per circumferential point."
+   ],
+   "bullets": [
+    "Agree the grid with the owner before the outage so the same points can be read next time.",
+    "Enter nominal thickness from the design data, not from the thickest reading.",
+    "Save as CSV, upload, check the model for obvious transcription errors, then set the bands.",
+    "Export the PDF for the job file and keep the CSV or JSON as the raw record."
+   ]
+  },
+  {
+   "id": "exchangers",
+   "h2": "Heat exchangers in cracking and refining service",
+   "paragraphs": [
+    "Crackers, fractionators and refinery units in Sarnia rely on shell-and-tube exchangers, and tube thinning is usually what drives retubing or plugging decisions. Tube data from an internal UT method can be loaded row by row with the tube ID, axial position and clock position, so the twin shows where in the bundle the loss sits rather than just a list of worst tubes.",
+    "That layout helps in a turnaround meeting. A planner can see whether loss clusters near the inlet, at baffles or in one pass, and a reliability engineer can compare the same bundle across two outages by opening both saved twins. The decision on what to plug or replace still rests on the owner's criteria and the inspector's judgement."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank farms and the limits of the twin",
+   "paragraphs": [
+    "Sarnia stores product in surface tank farms as well as in its 71 salt caverns [1]. Surface tanks are where the storage tank model fits: shell readings by course and location produce a colour map that shows thinning bands near the bottom course, under wind girders or at the product line. API runs a separate inspector certification for aboveground storage tanks under API 653 [6], and owners who follow that code will want the inspector to review any map before anyone acts on it.",
+    "The twin does not model salt caverns, and it does not replace a tank floor scan. Floor data from magnetic flux leakage or other scanning methods is a different data set; the tool takes UT thickness readings in the CSV layouts described above."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Setting wall loss bands for Sarnia service",
+   "paragraphs": [
+    "The tool lets you change the band limits, and it is worth agreeing them with the owner before the first upload. A simple start is to tie the bands to percentage loss from nominal, then tighten them for equipment with a small corrosion allowance. Whatever limits you choose, write them on the report so the next contractor reads the colours the same way.",
+    "Winters on the St. Clair River also mean insulated lines and cold-weather access limits, so many readings come from outage windows. Consistent bands across years make it easier to see real change rather than a different contractor's choice of colours."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For NDT companies working in Sarnia",
+   "paragraphs": [
+    "A twin gives a small contractor a deliverable that looks the same as a large firm's, at no cost. Crews who need to build skills behind the data can use [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online), and companies that need a written practice for certifying their UT technicians can look at [written practice development](https://atlantisndt.com/ndt-written-practice-development). Inspectors preparing for the piping certification can review [API 570 exam preparation](https://atlantisndt.com/api-570-training) [8].",
+    "Keep reports factual: readings, locations, nominal values and the band limits used. Leave corrosion rates and remaining life to the inspector under the applicable code."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For plant owners and integrity teams",
+   "paragraphs": [
+    "An owner can ask each contractor to deliver the survey as a CSV in an agreed layout, then load it into one account so all the twins sit together. Over several turnarounds that becomes a visual history of the same lines and bundles, which is easier to brief to operations than a spreadsheet. For help setting up the inspection programme around that data, see [outsourced ASNT Level III consulting](https://atlantisndt.com/consulting/ndt-consulting-level-iii).",
+    "To find or brief local contractors, use the NDT-Connect provider directory or request a quote, and track crew certificates and gauge calibrations with the free tools linked below."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Sarnia contractors and plants?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I upload my Excel thickness sheet directly?",
+   "a": "No. Save the sheet as CSV first. The tool accepts CSV files, not .xlsx."
+  },
+  {
+   "q": "Does the twin calculate remaining life for TSSA or the insurer?",
+   "a": "No. It shows wall loss against the nominal thickness you enter. Remaining life, corrosion rate, minimum thickness and inspection intervals are worked out by the qualified inspector."
+  },
+  {
+   "q": "Which pipelines bring feedstock to Sarnia?",
+   "a": "Enbridge Lines 5 and 78 bring crude oil and NGLs from western Canada and North Dakota, and Lines 9 and 7 run east from Sarnia [2]."
+  },
+  {
+   "q": "Who regulates pressure equipment in Sarnia?",
+   "a": "TSSA administers Ontario Regulation 220/01 for boilers, pressure vessels, fittings and piping [4]. Periodic inspections are done by TSSA or the equipment insurer [5]."
+  },
+  {
+   "q": "Can I use my own vessel or column model?",
+   "a": "Yes. Upload a GLB model if the built-in tank, exchanger, pipeline, boiler and condenser models do not fit."
+  },
+  {
+   "q": "Can I compare two turnarounds on the same exchanger?",
+   "a": "Yes. Save each survey as its own twin in your account and open them side by side. The comparison is visual; the tool does not calculate a rate."
+  },
+  {
+   "q": "How do I share the result with the plant?",
+   "a": "Export a PDF report, the CSV or JSON data, or the GLB model."
+  }
+ ],
+ "references": [
+  {
+   "title": "Sarnia Lambton Economic Partnership — Chemicals and Energy",
+   "url": "https://www.sarnialambton.on.ca/chemicals-and-energy"
+  },
+  {
+   "title": "Canada Energy Regulator — Provincial and territorial energy profiles: Ontario",
+   "url": "https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/provincial-territorial-energy-profiles/provincial-territorial-energy-profiles-ontario.html"
+  },
+  {
+   "title": "chemXplore — Sarnia Chemical Valley",
+   "url": "https://chemxplore.com/parks-clusters/sarnia-chemical-valley"
+  },
+  {
+   "title": "TSSA — Boiler and pressure vessel owners",
+   "url": "https://tssa.org/boiler-pressure-vessel-owners"
+  },
+  {
+   "title": "TSSA — Types of inspections: boilers, pressure vessels and piping systems",
+   "url": "https://tssa.org/types-inspections"
+  },
+  {
+   "title": "API — API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  },
+  {
+   "title": "API — API 510 Pressure Vessel Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api510"
+  },
+  {
+   "title": "API — API 570 Piping Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api570"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Chicago",
+   "href": "/digital-twin-reporting/chicago-il"
+  },
+  {
+   "name": "Philadelphia",
+   "href": "/digital-twin-reporting/philadelphia-pa"
+  },
+  {
+   "name": "Edmonton",
+   "href": "/digital-twin-reporting/edmonton-ab"
+  }
+ ],
+ "related": [
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free NDT ERP for inspection companies",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Free certificate manager",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "Free calibration reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

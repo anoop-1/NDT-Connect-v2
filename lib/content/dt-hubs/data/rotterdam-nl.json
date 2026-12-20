@@ -1,0 +1,319 @@
+{
+ "slug": "rotterdam-nl",
+ "kind": "city",
+ "city": "Rotterdam",
+ "region": "South Holland",
+ "country": "Netherlands",
+ "countrySlug": "netherlands",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Tank Terminal and Refinery Reporting in Rotterdam, Netherlands",
+ "metaTitle": "Digital Twin NDT Reporting in Rotterdam, Netherlands",
+ "description": "Load UT thickness surveys from Rotterdam tank terminals, refineries and port pipelines into colour-coded 3D twins. Free for NDT providers and owners.",
+ "quickAnswer": "Rotterdam is Northwest Europe's leading crude oil port: 95 to 100 million tonnes a year arrive, about half of it piped to the BP, ExxonMobil, Shell and Vitol refineries in the port [1]. The refineries there have a combined distillation capacity of 58 million tonnes [2]. Tank terminals, refinery piping and exchangers all need repeat ultrasonic thickness surveys under PGS 29 and Dutch pressure equipment rules [5][6]. Digital Twin Reporting by Atlantis NDT turns each survey CSV into a saved, colour-coded 3D model.",
+ "keyFacts": [
+  {
+   "label": "Crude oil intake",
+   "value": "95 to 100 million tonnes a year, mostly for refineries in the Netherlands, Belgium and Germany [1]"
+  },
+  {
+   "label": "Refining capacity",
+   "value": "Combined distillation capacity of 58 million tonnes in the port [2]"
+  },
+  {
+   "label": "Liquid bulk 2021",
+   "value": "204.6 million tonnes, including 98.2 Mt crude and 66.1 Mt mineral oil products [3]"
+  },
+  {
+   "label": "Tank rules",
+   "value": "PGS 29 for vertical cylindrical tanks storing flammable liquids [5]"
+  },
+  {
+   "label": "Pressure equipment",
+   "value": "Commodities Act Decree on Pressure Equipment 2016, with periodic inspection in use [6][7]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Tank terminals",
+  "Refineries",
+  "Crude and product pipelines",
+  "Heat exchangers",
+  "LNG and gas",
+  "Chemical plants"
+ ],
+ "sections": [
+  {
+   "id": "port",
+   "h2": "Why Rotterdam produces so much thickness data",
+   "paragraphs": [
+    "The Port of Rotterdam describes itself as the absolute leader in Northwest Europe for crude oil throughput and storage. Between 95 and 100 million tonnes of crude oil enter the port each year, almost all of it for refineries in the port itself and in the Netherlands, Belgium and Germany [1]. Tankers unload at crude terminals in the Europoort and on the Maasvlakte, the crude is blended to each refinery's specification, and terminals pump it on by pipeline; half goes to the BP, ExxonMobil, Shell and Vitol refineries in the port and half to Vlissingen, Antwerp and Germany [1].",
+    "The Port Authority gives the refineries in Rotterdam a combined distillation capacity of 58 million tonnes [2]. In 2021 the port handled 204.6 million tonnes of liquid bulk, of which 98.2 million tonnes was crude oil, 66.1 million tonnes mineral oil products and 7.0 million tonnes LNG [3]. Rotterdam also trades and stores chemicals, biofuels and edible oils, with a wide range of terminals and service providers around them [4].",
+    "Every tonne passes through tanks, jetty lines, manifolds, pumps and process piping that corrode in a salt-laden, wet climate. Terminal operators and refinery integrity teams commission thickness surveys on that equipment year after year. The more often the same assets are measured, the more a saved, visual record is worth."
+   ],
+   "table": {
+    "caption": "Rotterdam liquid bulk throughput, 2021 (million tonnes, gross weight)",
+    "head": [
+     "Commodity",
+     "Incoming",
+     "Outgoing",
+     "Total"
+    ],
+    "rows": [
+     [
+      "Crude oil",
+      "96.8 [3]",
+      "1.4 [3]",
+      "98.2 [3]"
+     ],
+     [
+      "Mineral oil products",
+      "35.9 [3]",
+      "30.2 [3]",
+      "66.1 [3]"
+     ],
+     [
+      "LNG",
+      "6.4 [3]",
+      "0.6 [3]",
+      "7.0 [3]"
+     ],
+     [
+      "Other liquid bulk",
+      "19.7 [3]",
+      "13.6 [3]",
+      "33.3 [3]"
+     ],
+     [
+      "Total liquid bulk",
+      "158.8 [3]",
+      "45.8 [3]",
+      "204.6 [3]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rules",
+   "h2": "The Dutch inspection framework for tanks and pressure equipment",
+   "paragraphs": [
+    "Above-ground storage of flammable liquids in vertical cylindrical tanks is covered by PGS 29, the Dutch guideline that sets out measures for design, construction, use, maintenance and inspection across the tank life cycle [5]. Its latest published edition is PGS 29:2022 version 1.1 of April 2026, although the version that applies to a given installation can depend on the permit [5]. Under PGS 29, periodic reinspection can run on fixed intervals or on a risk-based basis, and inspection bodies commonly work alongside additional standards such as API 650, API 653, EN 14015 and EEMUA 159 [5].",
+    "Pressure equipment in use falls under the Commodities Act Decree on Pressure Equipment 2016 (Warenwetbesluit drukapparatuur). Users must have equipment inspected before commissioning and then periodically, with rules for initial examination, changes, repairs and interval extension [7]. Organisations with large pressure equipment fleets can, under conditions, carry out periodic inspections and planned repairs through their own User Inspection Department (IVG), which is certified and supervised by an accredited inspection body [6].",
+    "Thickness data feeds all of these decisions, whether the inspector is an independent body or an in-house IVG. What the inspector needs is readings they can trust, tied to locations they can find again. That is the job a twin does well."
+   ],
+   "bullets": [
+    "**PGS 29:** tank design, use, maintenance and inspection; fixed-interval or risk-based reinspection [5].",
+    "**EEMUA 159:** the EEMUA guide to inspection, maintenance and repair of above ground flat bottomed tanks; its sixth edition (April 2025) covers shell, bottom and roof measurement [8].",
+    "**API 653:** the US code behind API's aboveground storage tank inspector certification, often used alongside PGS 29 [5][9].",
+    "**Pressure equipment in use:** periodic inspection under the 2016 decree, by an inspection body or certified IVG [6][7]."
+   ]
+  },
+  {
+   "id": "tool",
+   "h2": "What the twin holds, and what it does not",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT runs in the browser at dt.atlantisndt.com. It is free to try for NDT providers and oil and gas asset owners with a free Atlantis account. Built-in models cover a storage tank, a heat exchanger, a pipeline, a boiler and a condenser; anything else, such as a jetty manifold or a sphere, can be uploaded as a GLB model.",
+    "You upload UT thickness readings as a CSV file and enter the nominal thickness. The tool shows wall loss against that nominal on the model, coloured into minor, moderate, severe and critical bands whose limits you can change. Each twin is saved to your account, and you can export a PDF report, the readings as CSV or JSON, and the 3D model as GLB.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or the next inspection date. Under PGS 29, EEMUA 159 or API 653 those judgements belong to the competent inspector, the inspection body or the operator's IVG."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Shell surveys on terminal tanks",
+   "paragraphs": [
+    "Terminal tanks in Rotterdam store crude, products, chemicals and biofuels, often switching service. EEMUA 159 treats shell corrosion, bottom plate corrosion, roof corrosion and corrosion under insulation as separate topics, and gives guidance on tank shell measurement and on evaluating shell inspection data [8]. The storage tank twin is built for that shell data.",
+    "Lay the readings out with a Location column (h1, h2 and so on for each height or course) and reading columns S1, S2 and onward around the shell. Upload the CSV and the model shows where loss concentrates: often the bottom course, the area near the product line, or under wind girders where water sits. The same file layout at the next reinspection lets you open the two twins together and see what has moved."
+   ],
+   "bullets": [
+    "Fix reading locations with paint marks or a drawing so the next crew finds them.",
+    "Record the nominal thickness per course from the tank data sheet.",
+    "Keep floor scan data separate: the tool takes UT shell and component readings, not a floor scan map.",
+    "Put the band limits used on the PDF so the inspection body reads it correctly."
+   ]
+  },
+  {
+   "id": "refinery",
+   "h2": "Refinery piping and exchangers",
+   "paragraphs": [
+    "Inside the refineries, the twin fits process and utility piping, exchanger bundles, boilers and condensers. Exchanger tube data goes in one row per tube reading with the tube ID, axial position, clock position, nominal and measured thickness. The model then shows whether loss gathers at the inlet, at baffle supports or in one pass.",
+    "Piping surveys follow a similar logic to pipelines: one row per location, one column per circumferential point. Readings should come from a written procedure that follows a recognised practice such as ASTM E797 for manual pulse-echo contact thickness measurement [10]. Owners who follow API 570 for in-service piping will recognise the role of the qualified piping inspector in reviewing that data [11]."
+   ]
+  },
+  {
+   "id": "pipelines",
+   "h2": "Jetty lines and the pipeline corridor",
+   "paragraphs": [
+    "Crude arriving at the Maasvlakte and Europoort terminals reaches the refineries through a network of pipelines [1]. Jetty headers, transfer lines and terminal-to-refinery lines are good candidates for a pipeline twin, because their readings are taken at fixed points along a route. Splitting a long line into sections, each with its own twin, keeps the model readable.",
+    "Where corrosion mapping has been done with an automated scanner, summarise the map to the grid the tool accepts rather than uploading every point. Keep the full scan with the inspection body's report."
+   ]
+  },
+  {
+   "id": "service",
+   "h2": "Change of service, insulation and microbial attack",
+   "paragraphs": [
+    "Rotterdam terminals switch tanks between crude, products, chemicals and biofuels as trade moves. EEMUA 159 has a section on change of service considerations for storage tanks, alongside sections on corrosion under insulation, microbiologically induced corrosion and corrosion of bottom, shell and roof plates [8]. Each of those mechanisms leaves a different pattern on a shell map, which is why a colour model helps.",
+    "Water-bottom corrosion and MIC tend to show up low on the shell and around the bottom course. Corrosion under insulation on heated tanks shows up wherever the cladding has let water in. Uniform thinning across a whole course can point to the product itself. The twin does not diagnose any of this, but it lets the inspector see the pattern at a glance and decide where to look harder.",
+    "When a tank changes service, a fresh baseline survey before the new product goes in gives the next reinspection something to compare against. Save it as its own twin and name it with the date and the service."
+   ]
+  },
+  {
+   "id": "meeting",
+   "h2": "Using twins in a reinspection or turnaround meeting",
+   "paragraphs": [
+    "A planning meeting goes faster when everyone looks at the same picture. Open the latest twin, rotate it to the worst area, and the discussion moves straight to what needs action. Open the previous survey alongside it and the group can see whether an area has grown or simply been read more carefully this time.",
+    "Keep the conversation on the facts the tool shows: readings, locations, nominal values and the bands used. Any statement about remaining life, a minimum thickness or the next inspection belongs in the inspector's report, not on the twin."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A practical upload routine",
+   "paragraphs": [
+    "Field crews in Rotterdam often record in a data logger and tidy the data in Excel. The tool takes CSV only, so save the sheet as CSV before upload; .xlsx files are not accepted. Check the column headers match the layout for the model you picked, upload, look at the model for obviously wrong points such as a typing error that shows as a deep pit, correct the CSV if needed, and save the twin.",
+    "Then export what each party needs: the PDF for the terminal's file, the CSV or JSON for the integrity database, and the GLB if the owner wants the model in another viewer."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For NDT companies in the port",
+   "paragraphs": [
+    "Rotterdam's terminals buy inspection from large inspection bodies and from smaller NDT firms who work under them. A clear twin report is an easy way for a smaller firm to stand out. Teams that want to strengthen UT skills can look at [NDT training courses](https://atlantisndt.com/training), and inspectors working toward the tank certification can use [API 653 exam preparation](https://atlantisndt.com/api-653-training) [9].",
+    "Firms that need help writing a thickness measurement procedure can look at [NDT procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development). Report readings and locations; leave the assessment to the inspection body or IVG."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For terminal and refinery owners",
+   "paragraphs": [
+    "Ask every contractor to deliver surveys in the same CSV layout and load them into one account. Over time the saved twins become a visual history of each tank and line that an operations manager can read in a minute. Use the NDT-Connect directory to find providers, and the free certificate and calibration tools to keep contractor records in order.",
+    "A short internal standard helps: which model each asset type uses, what the CSV headers must be, how nominal thickness is chosen, which band limits apply, and how twins are named. With that written down, a new contractor can deliver a usable twin on the first job, and the integrity team does not have to rework data before the reinspection meeting."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the tool free for Rotterdam terminals and NDT firms?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try Digital Twin Reporting free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Does it meet PGS 29?",
+   "a": "It is a reporting tool, not an inspection. PGS 29 sets the measures and reinspection basis for flammable liquid tanks [5]; the twin only presents the thickness data the inspector reviews."
+  },
+  {
+   "q": "Can I upload an Excel file?",
+   "a": "No. Save the sheet as CSV. Direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Does the twin calculate remaining life or the next inspection date?",
+   "a": "No. It shows wall loss against the nominal thickness you enter. Remaining life, corrosion rate, minimum thickness and intervals are set by the qualified inspector."
+  },
+  {
+   "q": "Can I use it for tank floor scans?",
+   "a": "Not directly. The storage tank model takes shell readings by location; floor scan maps stay in the inspection report."
+  },
+  {
+   "q": "Which refineries operate in the port?",
+   "a": "The Port Authority lists BP, ExxonMobil, Shell and Vitol refineries receiving crude by pipeline in Rotterdam [1]."
+  },
+  {
+   "q": "Can an in-house IVG use it?",
+   "a": "Yes. Any user with an Atlantis account can save twins; the IVG keeps responsibility for the inspection under the 2016 decree [6]."
+  },
+  {
+   "q": "Can I model a sphere or a manifold?",
+   "a": "Yes, by uploading your own GLB model. The built-in models are storage tank, heat exchanger, pipeline, boiler and condenser."
+  },
+  {
+   "q": "What file formats can I export?",
+   "a": "PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "Port of Rotterdam — Crude oil",
+   "url": "https://www.portofrotterdam.com/en/logistics/cargo/liquid-bulk/crude-oil"
+  },
+  {
+   "title": "Port of Rotterdam — Oil refineries",
+   "url": "https://www.portofrotterdam.com/en/setting/industry-port/refining-and-chemicals/oil-refineries"
+  },
+  {
+   "title": "Port of Rotterdam — Facts and figures (throughput 2021)",
+   "url": "https://www.portofrotterdam.com/sites/default/files/2022-06/facts-and-figures-port-of-rotterdam.pdf"
+  },
+  {
+   "title": "Port of Rotterdam — Liquid bulk",
+   "url": "https://portofrotterdam.com/en/logistics/cargo/liquid-bulk"
+  },
+  {
+   "title": "Bureau Veritas Benelux — PGS 29 inspections for storage tanks",
+   "url": "https://benelux.bureauveritas.com/en/industrial-services/industrial-inspections/pgs-29"
+  },
+  {
+   "title": "Bureau Veritas Benelux — Certification and supervision of a User Inspection Department (IVG)",
+   "url": "https://benelux.bureauveritas.com/en/industrial-services/industrial-inspections/ivg"
+  },
+  {
+   "title": "Kiwa Netherlands — Pressure equipment, operational stage",
+   "url": "https://www.kiwa.com/nl/en-nl/services/inspection/commocities-act-pressure-equipment-operational-stage/"
+  },
+  {
+   "title": "EEMUA Publication 159, sixth edition (April 2025) — Contents",
+   "url": "https://eemua.org/getattachment/fd947871-3ac5-40cc-86d8-28f00a82d9fe/Contents-EEMUA-Publication-159-Edition6-April-2025.pdf"
+  },
+  {
+   "title": "API — API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "API — API 570 Piping Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api570"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Antwerp",
+   "href": "/digital-twin-reporting/antwerp-be"
+  },
+  {
+   "name": "Aberdeen",
+   "href": "/digital-twin-reporting/aberdeen-uk"
+  },
+  {
+   "name": "London",
+   "href": "/ndt-services/london-uk"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Rotterdam",
+   "href": "/ndt-services/rotterdam-nl"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free NDT ERP",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "slug": "martinez-ca",
+ "kind": "city",
+ "city": "Martinez",
+ "region": "California",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery and Renewable Fuels Reporting in Martinez, California",
+ "metaTitle": "Digital Twin NDT Reporting in Martinez, CA (Refineries)",
+ "description": "Free digital twin reporting for Martinez and Contra Costa refinery and renewable fuels plants. Load UT thickness CSVs, compare surveys on a 3D model.",
+ "quickAnswer": "Martinez hosts PBF Energy's 156,400 b/d Martinez refinery [1] and Marathon's Martinez Renewable Fuels plant, rated at 730 million gallons a year [5]. Both sit under Cal/OSHA's refinery PSM standard [7] and Contra Costa County's Industrial Safety Ordinance, which adds county audits every three years [4]. Their piping, exchangers and tanks generate a steady stream of UT thickness data. Digital Twin Reporting by Atlantis NDT puts each survey on a 3D model, color-coded by wall loss, and keeps it for the next comparison. It is free to try.",
+ "keyFacts": [
+  {
+   "label": "Martinez refinery",
+   "value": "PBF Energy, 156,400 b/d [1]"
+  },
+  {
+   "label": "Renewable fuels",
+   "value": "Marathon Martinez Renewable Fuels, 730 million gallons a year at nameplate [5]"
+  },
+  {
+   "label": "County rule",
+   "value": "Contra Costa Industrial Safety Ordinance expands CalARP for refineries and chemical plants [2]"
+  },
+  {
+   "label": "County audits",
+   "value": "Every three years under CalARP and the ordinance [4]"
+  },
+  {
+   "label": "State refinery PSM",
+   "value": "Cal/OSHA §5189.1, damage mechanism review before a major change [7]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery process piping",
+  "Renewable diesel units",
+  "Heat exchangers",
+  "Tank farms",
+  "Marine oil terminals",
+  "Hydrogen plants"
+ ],
+ "sections": [
+  {
+   "id": "region",
+   "h2": "What sits along the Carquinez Strait",
+   "paragraphs": [
+    "Martinez is small, but its waterfront carries a large share of Northern California's fuel processing. The California Energy Commission lists PBF Energy's Martinez refinery at 156,400 barrels per day, and Chevron's Richmond refinery a short drive west at 245,271 b/d [1]. PBF's plant is the former Shell Martinez refinery, now operated as Martinez Refining Company [3][4].",
+    "The second Martinez site has changed its product. Marathon's former Golden Eagle refinery, still listed under that name by Contra Costa Health [3], now runs as Martinez Renewable Fuels. Marathon said in November 2024 that the biorefinery was on track to reach full nameplate capacity by the end of that year, when it can produce 730 million gallons a year [5]. In nearby Rodeo, Phillips 66 operates its Rodeo Renewable Energy Complex, which the company named as its source of renewable fuels for California after its Los Angeles refinery closure [6].",
+    "Hydrogen plants sit inside or next to these sites. The county's list of facilities covered by its Industrial Safety Ordinance includes Air Products units at the Martinez Refining Company and at the Marathon site, and Air Liquide's hydrogen plant in Rodeo [3]."
+   ],
+   "table": {
+    "caption": "Martinez-area facilities named by state and county sources",
+    "head": [
+     "Facility",
+     "Operator",
+     "Detail"
+    ],
+    "rows": [
+     [
+      "Martinez refinery (Martinez Refining Company)",
+      "PBF Energy",
+      "156,400 b/d [1]; covered by county ordinance [3]"
+     ],
+     [
+      "Martinez Renewable Fuels (former Golden Eagle)",
+      "Marathon Petroleum",
+      "730 million gal/yr nameplate [5]"
+     ],
+     [
+      "Richmond refinery",
+      "Chevron",
+      "245,271 b/d [1]"
+     ],
+     [
+      "Rodeo Renewable Energy Complex",
+      "Phillips 66",
+      "Renewable fuels supply [6]"
+     ],
+     [
+      "Hydrogen plants",
+      "Air Products, Air Liquide",
+      "Covered by county ordinance [3]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rules",
+   "h2": "State and county rules on top of each other",
+   "paragraphs": [
+    "Every refinery in California works under Title 8 §5189.1, the Cal/OSHA process safety standard written for petroleum refineries. It requires inspections and tests by procedures that meet or exceed good engineering practice, inspection frequencies that are increased when operating experience calls for it, and a record of each inspection [7]. It also requires a damage mechanism review for each process where a damage mechanism exists, revalidated at least every five years and reviewed before a major change is approved [7].",
+    "Contra Costa County adds its own layer. The county's Industrial Safety Ordinance expands the California Accidental Release Prevention program for refineries and chemical plants in unincorporated areas that file a risk management plan and have at least one Program 3 process [2]. Covered facilities must submit investigation reports with root cause analysis after a major chemical accident or release [2]. Contra Costa Health audits under CalARP and the ordinance every three years, posts the final audit report and holds a public comment period and meeting [4].",
+    "At the Martinez Refining Company the county has gone further. Contra Costa Health ran an unannounced inspection of five process safety programs in December 2023, citing incidents over the previous year and anonymous complaints, and began a broader review in January 2024 as part of its planned audit [4]. For inspection contractors this means records are read closely, by more than one agency."
+   ]
+  },
+  {
+   "id": "renewable",
+   "h2": "Renewable conversions and the inspection record",
+   "paragraphs": [
+    "When a refinery is converted to renewable diesel, much of the old equipment stays: piping runs, exchangers, tanks and vessels are reused or modified for new feeds. A change of feed is a change in what corrodes the equipment, so the history of readings on each item becomes more valuable, not less. Under §5189.1 the damage mechanism review has to be reviewed before a major change is approved [7]; the thickness history is part of the evidence that review needs.",
+    "A twin is a practical way to keep that history readable. If the pre-conversion survey of an exchanger or a tank is saved on a twin, the first surveys in renewable service can be loaded onto the same model and grid. Positions that move into a worse wall loss band show up straight away. The tool does not tell you why, and it does not estimate a corrosion rate; it puts the before and after on the same screen for the inspector and the corrosion engineer."
+   ]
+  },
+  {
+   "id": "assets",
+   "h2": "Assets that fit the twin in Martinez plants",
+   "paragraphs": [
+    "The tool has built-in models for a storage tank, a heat exchanger, a pipeline, a boiler and a condenser, and accepts a custom GLB model for other equipment. In a Martinez plant that covers most of the thickness-monitored inventory: process piping circuits, shell-and-tube exchangers, crude and product tanks, steam boilers and condensers. Reactors, drums and columns can be modelled as GLB files when the owner wants them on the same platform."
+   ],
+   "bullets": [
+    "**Process piping circuits:** readings at each thickness monitoring location, on the pipeline model.",
+    "**Exchanger bundles:** tube ID, axial position, clock position, nominal and measured thickness per row.",
+    "**Tank shells:** Location rows h1, h2 and so on, with S1, S2 reading columns around the shell.",
+    "**Steam and utility equipment:** boilers and condensers on their own models.",
+    "**Wharf piping:** transfer lines from the strait to the tank farms, which also fall under MOTEMS [8]."
+   ]
+  },
+  {
+   "id": "terminals",
+   "h2": "Wharves, transfer lines and MOTEMS",
+   "paragraphs": [
+    "Crude and products move across wharves on the strait, and California treats those wharves as marine oil terminals. MOTEMS, Chapter 31F of the California Building Code, applies to all of the state's marine oil terminals and requires audits and inspections on a prescribed cycle, typically every four years [8]. It also requires inspection after an earthquake, storm, vessel impact or tsunami, and MOTEMS-compliant review of new or substantially modified piping before use [8].",
+    "Onshore, the Office of the State Fire Marshal regulates intrastate hazardous liquid pipelines and inspects operators on a five-year cycle [9]. Wharf and transfer piping thickness data can be loaded as a pipeline twin, kept with the terminal's audit records and pulled up again after a seismic event.",
+    "Transfer lines are often long, partly insulated and hard to reach, so they tend to be surveyed in sections over several visits. Keep one pipeline twin per line, name the monitoring locations the same way on every visit, and add each section as it is surveyed. By the time of the next MOTEMS audit, the owner has the whole line on one model, built up section by section, instead of a folder of separate spreadsheets from different crews."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "Loading a Martinez survey step by step",
+   "paragraphs": [
+    "Start with the spreadsheet the crew already uses. Save it as CSV; the tool does not take .xlsx files directly. For a tank shell, use a Location column with h1, h2, h3 for the elevations and reading columns S1, S2, S3 around the circumference. For an exchanger, use one row per reading with tube ID, axial position, clock position, nominal and measured thickness.",
+    "Open the matching model, enter the nominal thickness, upload the file and check the placement. The model shows wall loss against the nominal in minor, moderate, severe and critical bands, and the thresholds can be changed. Save the twin to the account. Export a PDF report for the inspection file, the readings as CSV or JSON for the owner's database, and the model as GLB if the client wants to view it elsewhere.",
+    "Two checks are worth doing every time: confirm the nominal is the design nominal, not the last measured value, and confirm the units match. A twin built on the wrong nominal will show the wrong colors with complete confidence."
+   ]
+  },
+  {
+   "id": "grids",
+   "h2": "Grids and bands that hold up across contractors",
+   "paragraphs": [
+    "Plants in Martinez tend to use several inspection contractors over the years, and each one brings its own spreadsheet habits. Before the first twin is built, fix the reading grid in the owner's procedure. On tanks, state where S1 starts, which way the numbering runs and whether h1 is the lowest course. On piping, use the owner's thickness monitoring location numbers exactly as they appear in the inspection database. On exchangers, use the tube sheet numbering from the bundle drawing and a fixed clock reference.",
+    "Then fix the bands. A workable default is to set the four bands as percentages of nominal that match the owner's existing triggers for closer monitoring, engineering review and repair planning. Apply the same settings to every twin on the site, write them into the procedure, and change them only through management of change. Reports read by two regulators are easier to defend when a red location means the same thing on every model and every year.",
+    "Where the owner wants an independent review of those procedures, an [outsourced ASNT NDT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) can check that the grid, the technique and the personnel qualification line up. The twin then shows the results of that discipline; it cannot create it."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "What the twin does not do",
+   "paragraphs": [
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or the next inspection interval. Under API 570 for piping, API 510 for vessels and API 653 for tanks, those are the inspector's calculations, made with code formulas, design data and the reading history. The bands are a display choice, not acceptance criteria. Owners in Contra Costa, where county auditors read inspection records [4], should keep that boundary clear in reports: the twin shows where the wall is thin; the inspector says what it means.",
+    "Inspectors working towards the piping certification can look at [API 570 exam preparation](https://atlantisndt.com/api-570-training)."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "For NDT contractors in the Bay Area",
+   "paragraphs": [
+    "Contractors in Martinez work for owners who answer to both Cal/OSHA and the county. Clean, traceable data helps. Deliver the CSV and the twin export with each report, record the instrument and calibration for each survey, and keep technician certifications current and easy to show. NDT-Connect's free [certificate manager](/free-tools/certificate-manager), [equipment tracker](/free-tools/equipment-tracker) and [free NDT ERP](/free-erp) cover those records, and companies can [list themselves free](/claim) in the directory.",
+    "If the company's written practice or procedures need updating for a refinery client's audit, Atlantis NDT offers [written practice development](https://atlantisndt.com/ndt-written-practice-development) to ASNT SNT-TC-1A; any qualified Level III can provide the same."
+   ]
+  },
+  {
+   "id": "owners",
+   "h2": "For refinery and renewable plant owners",
+   "paragraphs": [
+    "Ask for the same grid on every survey and for the raw CSV with every report. Keep one twin per asset and add each survey to it, so the history stays in one place through turnarounds, conversions and contractor changes. Use the same band settings across the site so that colors mean the same thing on every model.",
+    "A twin will not satisfy an auditor on its own. What it does is make it quicker to show where readings were taken, how they compare with the last survey and which locations the inspector flagged, which is what a damage mechanism review and a county audit both ask about."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Martinez plants and contractors?",
+   "a": "Yes. It is free to try for NDT providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Does Contra Costa County inspect refineries itself?",
+   "a": "Yes. Contra Costa Health audits covered facilities every three years under CalARP and the county Industrial Safety Ordinance, and has run additional reviews at the Martinez Refining Company [4]."
+  },
+  {
+   "q": "Can the twin compare surveys before and after a renewable conversion?",
+   "a": "Yes, if both surveys use the same model and grid. Each survey is loaded as readings against the nominal thickness, and the bands show where wall loss has changed. Interpreting the change is the inspector's job."
+  },
+  {
+   "q": "Does the tool calculate corrosion rates?",
+   "a": "No. It does not calculate corrosion rate, remaining life, minimum thickness or inspection intervals. Those are done by the qualified inspector under API 510, 570 or 653."
+  },
+  {
+   "q": "What file format do I upload?",
+   "a": "CSV. Save the Excel sheet as CSV before uploading; direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Which equipment models are included?",
+   "a": "Storage tank, heat exchanger, pipeline, boiler and condenser, plus upload of any custom GLB model."
+  },
+  {
+   "q": "Which rules apply to the Martinez wharves?",
+   "a": "MOTEMS, Chapter 31F of the California Building Code, with audits typically every four years and inspections after events such as earthquakes [8]."
+  }
+ ],
+ "references": [
+  {
+   "title": "California Energy Commission — California's oil refineries (data current as of July 8, 2026)",
+   "url": "https://www.energy.ca.gov/data-reports/energy-almanac/californias-petroleum-market/californias-oil-refineries"
+  },
+  {
+   "title": "Contra Costa Health — Industrial Safety Ordinance",
+   "url": "https://www.cchealth.org/health-and-safety-information/hazmat-programs/industrial-safety-ordinance"
+  },
+  {
+   "title": "Contra Costa Health — ISO facilities",
+   "url": "https://cchealth.org/health-and-safety-information/hazmat-programs/industrial-safety-ordinance/iso-facilities"
+  },
+  {
+   "title": "Contra Costa Health — Martinez Refining Company oversight",
+   "url": "https://cchealth.org/health-and-safety-information/hazmat-programs/martinez-refining-company-oversight"
+  },
+  {
+   "title": "Biodiesel Magazine — Marathon: Martinez biorefinery to reach full capacity by year end (November 6, 2024)",
+   "url": "https://biodieselmagazine.com/articles/marathon-martinez-biorefinery-to-reach-full-capacity-by-year-end"
+  },
+  {
+   "title": "Phillips 66 — announcement on its Los Angeles-area refinery and California supply (Business Wire, October 16, 2024)",
+   "url": "https://www.businesswire.com/news/home/20241016733736/en"
+  },
+  {
+   "title": "Cal/OSHA — Title 8 §5189.1, Process Safety Management for Petroleum Refineries",
+   "url": "https://www.dir.ca.gov/title8/5189_1.html"
+  },
+  {
+   "title": "California State Lands Commission — MOTEMS",
+   "url": "https://www.slc.ca.gov/motems/"
+  },
+  {
+   "title": "California Office of the State Fire Marshal — Pipeline Safety and CUPA",
+   "url": "https://osfm.fire.ca.gov/what-we-do/pipeline-safety-and-cupa"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Los Angeles",
+   "href": "/digital-twin-reporting/los-angeles-ca"
+  },
+  {
+   "name": "Anacortes",
+   "href": "/digital-twin-reporting/anacortes-wa"
+  },
+  {
+   "name": "Seattle",
+   "href": "/ndt-services/seattle-wa"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Martinez",
+   "href": "/ndt-services/martinez-ca"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

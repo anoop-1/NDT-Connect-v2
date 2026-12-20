@@ -1,0 +1,337 @@
+{
+ "slug": "rt-survey-meter-calibration-records",
+ "title": "RT Survey Meter Calibration Records: 10 CFR 34.25 Rules, Daily Checks and Agreement State Variations",
+ "metaTitle": "RT Survey Meter Calibration Records: 10 CFR 34.25",
+ "description": "RT survey meter calibration under 10 CFR 34.25: 6-month interval, ±20 % accuracy, daily checks, 3-year records and how Agreement States like Texas differ.",
+ "published": "2026-12-20",
+ "updated": "2026-12-20",
+ "category": "Equipment & reporting",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Industrial radiography licensees under NRC rules must keep calibrated, operable survey meters at every location where sources are present, reading from **2 mrem/h to 1 rem/h** [1]. Each meter is calibrated at intervals **not exceeding 6 months** and after servicing other than battery changes, within **±20 %** at each point checked [1]. Meters get a visual and operability check before each day's use [2], and calibration records are kept **3 years** [4]. Agreement States such as Texas apply equivalent rules with their own wording [5].",
+ "keyTakeaways": [
+  "Survey meters must cover 0.02 mSv/h (2 mrem/h) to 0.01 Sv/h (1 rem/h) [1].",
+  "Calibrate at least every 6 months and after servicing, except battery changes, within ±20 % [1].",
+  "Check visually and for operability with a check source before each day's use [2].",
+  "Keep calibration records 3 years [4]; keep records of daily-check problems and repairs 3 years [3].",
+  "In the 41 Agreement States the state, not the NRC, licenses and inspects [6]; check the state rule wording [5]."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why the survey meter is the most important instrument on an RT job",
+   "paragraphs": [
+    "In industrial radiography the survey meter is how the crew knows the source is back in its shielded position. NRC rules require a survey after each exposure with a calibrated and operable survey instrument to determine that the sealed source has returned to its shielded position before further work, and again when the source is exchanged or the device is placed in storage [4]. If the meter is out of calibration or not working, that confirmation is worthless.",
+    "This is why survey meter records draw so much attention in regulatory inspections and client audits. Unlike most NDT instrument checks, which are set by codes and company procedures, survey meter calibration in the US is set by regulation: 10 CFR Part 34 for NRC licensees, and equivalent state rules in Agreement States. Missing or late calibration records are a regulatory matter, not just a quality finding."
+   ]
+  },
+  {
+   "id": "rule",
+   "h2": "What 10 CFR 34.25 requires",
+   "paragraphs": [
+    "Section 34.25 has three parts. First, availability and range: the licensee must keep sufficient calibrated and operable survey instruments at each location where radioactive material is present, capable of measuring from 0.02 millisievert (2 millirem) per hour through 0.01 sievert (1 rem) per hour [1]. Second, calibration: each instrument is calibrated at intervals not to exceed 6 months and after instrument servicing, except for battery changes [1]. Third, records: calibration results are kept as required by 34.65 [1].",
+    "The calibration itself must check specific points and meet an accuracy limit. For linear-scale instruments, points at about one-third and two-thirds of full scale on each scale; for logarithmic-scale instruments, mid-range of each decade and two points on at least one decade; for digital instruments, three points between 0.02 and 10 mSv (2 and 1,000 mrem) per hour [1]. At each point checked, the instrument must read within plus or minus 20 percent of the calibration source [1]."
+   ],
+   "table": {
+    "caption": "10 CFR 34.25 survey instrument requirements at a glance",
+    "head": [
+     "Item",
+     "Requirement",
+     "Reference"
+    ],
+    "rows": [
+     [
+      "Range",
+      "0.02 mSv/h (2 mrem/h) to 0.01 Sv/h (1 rem/h)",
+      "34.25(a) [1]"
+     ],
+     [
+      "Interval",
+      "Not to exceed 6 months, and after servicing (not battery changes)",
+      "34.25(b)(1) [1]"
+     ],
+     [
+      "Points, linear scale",
+      "About 1/3 and 2/3 of full scale on each scale",
+      "34.25(b)(2) [1]"
+     ],
+     [
+      "Points, log scale",
+      "Mid-range of each decade and two points of at least one decade",
+      "34.25(b)(2) [1]"
+     ],
+     [
+      "Points, digital",
+      "Three points between 2 and 1,000 mrem/h",
+      "34.25(b)(2) [1]"
+     ],
+     [
+      "Accuracy",
+      "Within ±20 % of the calibration source at each point",
+      "34.25(b)(3) [1]"
+     ],
+     [
+      "Records",
+      "Keep each calibration record 3 years",
+      "34.65 [4]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "daily",
+   "h2": "Daily checks and quarterly inspections under 34.31",
+   "paragraphs": [
+    "Calibration every six months does not prove a meter works today. Section 34.31(a) requires visual and operability checks on survey meters, exposure devices, containers, associated equipment and source changers before each day's use, and states that survey instrument operability is checked using check sources or other appropriate means [2]. Equipment with problems is removed from service until repaired [2].",
+    "Section 34.31(b) requires written procedures for inspection and routine maintenance of exposure devices, source changers, associated equipment, transport and storage containers and survey instruments at intervals not to exceed 3 months, or before the first use thereafter [2]. Records of equipment problems and any maintenance from those daily checks and inspections are kept under 34.73 [2].",
+    "Section 34.73 sets the content: the date of the check or inspection, the name of the inspector, the equipment involved, any problems found, and what repair or maintenance was done, with each record kept 3 years [3]. Note what this says and what it does not: 34.31 itself does not create a separate record for every passing daily check [2], but the problem records are mandatory, and most licensees log every daily check so that the absence of a problem is also on paper."
+   ]
+  },
+  {
+   "id": "dosimetry",
+   "h2": "Related instruments: dosimeters and alarm ratemeters",
+   "paragraphs": [
+    "Survey meters are not the only radiation instruments with check and calibration rules in Part 34. Pocket dosimeters or electronic personal dosimeters must be checked at periods not exceeding 12 months, alarm ratemeters must be checked to confirm the alarm sounds before use at the start of each shift, and alarm ratemeters must be calibrated at periods not exceeding 12 months for correct response to radiation [4]. A sensible register lists all of these together with the survey meters so a crew lead sees every radiation instrument's status in one place."
+   ]
+  },
+  {
+   "id": "states",
+   "h2": "Agreement States: same intent, different wording",
+   "paragraphs": [
+    "In the 41 Agreement States, the state has authority to license and inspect byproduct, source and special nuclear material used within its borders, and license applications go to state officials, not the NRC [6]. Their radiography rules must be compatible with Part 34, but the wording, paragraph numbers and record locations differ, so a company working in several states needs each state's text in its procedures.",
+    "Texas is a useful example because so much US radiography is done there. Under 25 TAC 289.255(j), licensees and registrants must have a sufficient number of calibrated, appropriate and operable instruments wherever sources are present, measuring from 2 mrem/h through 1 rem/h [5]. Calibration must be done by a person licensed or registered by the department, another Agreement State or the NRC to perform that service, at energies appropriate to the use, at intervals not exceeding six months and after each servicing other than battery replacement [5]. The accuracy requirement is within ±20 % of the true radiation level, with calibration points matching the federal pattern [5]. Texas adds an explicit daily check with a radiation source at the beginning of each day of use and each work shift [5], and requires field stations to hold records of the latest survey instrument calibrations in use at the site, available for three years, along with records of equipment problems found in daily checks [5]."
+   ],
+   "table": {
+    "caption": "Federal and Texas survey meter rules compared",
+    "head": [
+     "Topic",
+     "NRC 10 CFR Part 34",
+     "Texas 25 TAC 289.255"
+    ],
+    "rows": [
+     [
+      "Range",
+      "2 mrem/h to 1 rem/h [1]",
+      "2 mrem/h to 1 rem/h [5]"
+     ],
+     [
+      "Interval",
+      "6 months and after servicing [1]",
+      "Six months and after servicing [5]"
+     ],
+     [
+      "Who calibrates",
+      "Not specified in 34.25 [1]",
+      "Licensed or registered calibration service [5]"
+     ],
+     [
+      "Accuracy",
+      "±20 % of calibration source [1]",
+      "±20 % of true radiation level [5]"
+     ],
+     [
+      "Daily check",
+      "Before each day's use, check source or other means [2]",
+      "Radiation source at start of each day of use and shift [5]"
+     ],
+     [
+      "Field records",
+      "Calibration records 3 years [4]",
+      "Latest calibrations at field station, 3 years [5]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cert",
+   "h2": "Reading a calibration certificate before you accept the meter back",
+   "paragraphs": [
+    "A calibration certificate is only useful if someone checks it against the rule before the meter goes back to a crew. Five questions cover most problems. Does the certificate identify the meter and, where detachable, the probe by serial number, so it matches the instrument in your register? Do the points checked suit the meter's scale type: one-third and two-thirds of full scale on each linear scale, mid-range of each decade for logarithmic scales, or three points between 2 and 1,000 mrem/h for digital meters [1]? Is every point within ±20 % [1]? Was the calibration done at energies appropriate to your sources, as Texas states explicitly [5]? And in Texas, is the calibration service licensed or registered by the department, another Agreement State or the NRC to do that work [5]?",
+    "If any answer is no, the meter is not ready for field use, whatever the sticker says. Record the review on the certificate or in the register with the reviewer's initials and date. That one line turns a supplier document into evidence that the licensee checked it, and it catches the common error of a meter returned with a certificate for a different serial number or a scale that was not tested."
+   ]
+  },
+  {
+   "id": "log",
+   "h2": "A survey meter record set that satisfies inspectors",
+   "paragraphs": [
+    "Three records cover the meter's life: the calibration certificate from the calibration service, a daily check log, and a problem and repair record. Keep the certificate details in the instrument register so they can be checked without opening a file."
+   ],
+   "table": {
+    "caption": "Suggested survey meter record fields",
+    "head": [
+     "Record",
+     "Fields",
+     "Basis"
+    ],
+    "rows": [
+     [
+      "Calibration",
+      "Meter make, model, serial; probe; date; points checked; readings vs source; ±20 % result; calibration service and its licence; next due date",
+      "34.25, 34.65 [1][4]; TX (j) [5]"
+     ],
+     [
+      "Daily check",
+      "Date, shift, meter serial, check source ID, reading, operable yes/no, technician",
+      "34.31(a) [2]; TX (j)(3) [5]"
+     ],
+     [
+      "Problems and maintenance",
+      "Date, inspector name, equipment, problem found, repair or maintenance done",
+      "34.73 [3]"
+     ],
+     [
+      "Quarterly inspection",
+      "Date, procedure reference, items inspected, findings, action",
+      "34.31(b) [2]"
+     ],
+     [
+      "Retention",
+      "Three years from the date made",
+      "34.65, 34.73 [3][4]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "practical",
+   "h2": "Practical controls that prevent late calibrations",
+   "paragraphs": [
+    "Six-month intervals are short enough that a busy crew can miss one, especially when meters rotate between field stations. A few controls make lapses rare."
+   ],
+   "bullets": [
+    "Keep more calibrated meters than crews, so one can be away for calibration without stopping work [1].",
+    "Send a meter for calibration a few weeks before its due date, not on it.",
+    "Recalibrate after any servicing other than a battery change, and record the service [1].",
+    "Fix a calibration sticker with the due date on the meter, and match it to the register.",
+    "Make the daily check the first item on the job briefing, and log it even when nothing is wrong [2].",
+    "Hold a copy of the latest calibration record at each field station where state rules require it [5]."
+   ]
+  },
+  {
+   "id": "quality",
+   "h2": "Where quality systems overlap with the regulation",
+   "paragraphs": [
+    "Radiation rules sit alongside, not instead of, your quality system. ISO 9001 still expects measuring equipment to be calibrated or verified at specified intervals against traceable standards, identified so its status is visible and safeguarded from damage, and requires a review of earlier results when equipment is found unfit [7]. IAEA quality guidance makes the same point about identifying calibration status and calibrating at specified intervals [8]. For a survey meter, a found-unfit event means asking which surveys, source retrievals and area postings relied on it since the last good check.",
+    "Radiographers and assistants need to understand why these checks exist, not just how to tick them. Formal [NDT training](https://atlantisndt.com/training) covers the RT method; radiation safety training and certification are set by the NRC or the state, so confirm with your Radiation Safety Officer what the licence requires. Where the RT procedure itself needs rewriting to match code and contract, [procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development) by a Level III is the usual route."
+   ]
+  },
+  {
+   "id": "tools",
+   "h2": "Free tools for survey meter due dates and records",
+   "paragraphs": [
+    "NDT-Connect's free [Calibration Reminders](/free-tools/calibration-reminder) sends email reminders before an instrument falls out of calibration, which suits the six-month survey meter cycle and the 12-month dosimeter and ratemeter checks [1][4]. The [Equipment Tracker](/free-tools/equipment-tracker) keeps a register of survey meters, dosimeters, ratemeters and exposure devices with serials, issuance and calibration dates, so you can see which meter went to which crew and field station.",
+    "For the radiographic reports, [Digital NDT Reporting](/free-tools/digital-ndt-reporting) produces RT reports on your letterhead with Word and PDF export. These tools support your records; they do not replace the regulatory records your licence requires you to keep and produce for inspection."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How often must an RT survey meter be calibrated?",
+   "a": "At intervals not to exceed 6 months and after servicing other than battery changes under 10 CFR 34.25 [1]; Texas uses six months as well [5]."
+  },
+  {
+   "q": "What range must the survey meter cover?",
+   "a": "From 0.02 mSv (2 mrem) per hour to 0.01 Sv (1 rem) per hour [1]."
+  },
+  {
+   "q": "What accuracy is required?",
+   "a": "Within ±20 % of the calibration source at each point checked [1]."
+  },
+  {
+   "q": "How long are calibration records kept?",
+   "a": "Three years after the record is made [4]."
+  },
+  {
+   "q": "Is a daily check required?",
+   "a": "Yes. Visual and operability checks before each day's use, using check sources or other appropriate means [2]. Texas requires a check with a radiation source at the start of each day of use and each shift [5]."
+  },
+  {
+   "q": "Does a battery change require recalibration?",
+   "a": "No. Battery changes are excepted from the after-servicing calibration requirement [1]."
+  },
+  {
+   "q": "Who regulates radiography in Agreement States?",
+   "a": "The state licenses and inspects the material used within its borders, and applications go to state officials [6]."
+  },
+  {
+   "q": "What must a problem record contain?",
+   "a": "Date, inspector name, equipment, problems found and repair or maintenance done, kept 3 years [3]."
+  }
+ ],
+ "references": [
+  {
+   "title": "eCFR — 10 CFR 34.25 Radiation survey instruments",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34/subpart-C/section-34.25"
+  },
+  {
+   "title": "eCFR — 10 CFR 34.31 Inspection and maintenance of radiographic exposure devices and survey instruments",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34/subpart-C/section-34.31"
+  },
+  {
+   "title": "eCFR — 10 CFR 34.73 Records of daily checks and quarterly inspections",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34/subpart-D/section-34.73"
+  },
+  {
+   "title": "eCFR — 10 CFR Part 34 Licenses for industrial radiography (incl. 34.47, 34.49, 34.65)",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34"
+  },
+  {
+   "title": "Cornell LII — 25 Tex. Admin. Code § 289.255 Radiation safety requirements for industrial radiography",
+   "url": "https://www.law.cornell.edu/regulations/texas/25-Tex-Admin-Code-SS-289-255"
+  },
+  {
+   "title": "US NRC — Agreement States",
+   "url": "https://www.nrc.gov/agreement-states.html"
+  },
+  {
+   "title": "Auditor Training Online — ISO 9001 clause 7.1.5.2 measurement traceability",
+   "url": "https://blog.auditortrainingonline.com/blog/iso-9001-7-1-5-2-measurement-traceability"
+  },
+  {
+   "title": "IAEA — Control of monitoring and measuring devices (TCS-33 guidance)",
+   "url": "https://www-pub.iaea.org/mtcd/publications/pdf/tcs-33_cd_web/hmtl/_pur/content/41.html"
+  }
+ ],
+ "related": [
+  {
+   "label": "Calibration Reminders (free)",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Equipment Tracker (free)",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Digital NDT Reporting (free)",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "NDT equipment register guide",
+   "href": "/blog/ndt-equipment-register-guide"
+  },
+  {
+   "label": "NDT inspection services in Houston",
+   "href": "/ndt-services/houston-tx"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ]
+}
