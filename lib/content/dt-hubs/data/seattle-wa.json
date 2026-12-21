@@ -1,0 +1,325 @@
+{
+ "slug": "seattle-wa",
+ "kind": "city",
+ "city": "Seattle",
+ "region": "Washington",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Tank, Piping and Boiler Reporting in Seattle, Washington",
+ "metaTitle": "Digital Twin Tank & Boiler Reports in Seattle, WA",
+ "description": "Digital twin thickness reporting for Puget Sound refinery tanks, piping and Washington boilers. Upload UT readings as CSV and see wall loss on a 3D model.",
+ "quickAnswer": "Around Seattle, the fixed equipment that suits a thickness twin sits mostly at the edges of Puget Sound: the Tacoma refinery of U.S. Oil & Refining, with 42,000 barrels per day of capacity and 2.9 million barrels of storage [3], plus the larger Anacortes plants to the north [4]. Their tanks, piping and exchangers are inspected under OSHA process safety rules [8], and Washington power boilers get an annual internal and external inspection [5]. Digital Twin Reporting by Atlantis NDT is free to try: load UT readings as CSV and see wall loss color-coded on a 3D model.",
+ "keyFacts": [
+  {
+   "label": "Tacoma refinery",
+   "value": "U.S. Oil & Refining: 42,000 bpd, 2.9 million bbl storage [3]"
+  },
+  {
+   "label": "Regional refining",
+   "value": "Pacific Northwest refineries about 650,000 b/cd, 27% of West Coast capacity [4]"
+  },
+  {
+   "label": "Boilers",
+   "value": "Power boilers inspected annually, internally and externally, RCW 70.79.240 [5]"
+  },
+  {
+   "label": "Process safety",
+   "value": "OSHA 29 CFR 1910.119 mechanical integrity records [8]"
+  },
+  {
+   "label": "Breakout tanks",
+   "value": "Inspected each calendar year, at most 15 months apart; API Std 653 [9]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery storage tanks",
+  "Process piping",
+  "Heat exchangers",
+  "Industrial boilers",
+  "Terminals"
+ ],
+ "sections": [
+  {
+   "id": "fit",
+   "h2": "Which Seattle-area assets belong in a thickness twin",
+   "paragraphs": [
+    "Seattle is better known for building aircraft and repairing ships than for refining, and that shapes where a thickness twin is useful. Boeing assembles the 737 MAX and the P-8 at Renton [1], and Puget Sound Naval Shipyard across the water in Bremerton is the biggest of the Navy's four public yards [2]. Neither is a natural customer for this tool. Aircraft parts and airframes are inspected for cracks and disbonds against aerospace specifications, and naval hulls follow Navy requirements; the twin's built-in shapes are a storage tank, a heat exchanger, a pipeline, a boiler and a condenser, so it is not built for airframes or warship structure.",
+    "The equipment that does fit is the plant that stores and processes fuel and raises steam. In Tacoma, Par Pacific's U.S. Oil & Refining runs a 42,000 barrel-per-day refinery with 2.9 million barrels of tank storage [3]. By EIA's count, the region's refineries together hold about 650,000 barrels per calendar day of crude distillation, a little over a quarter of all West Coast capacity [4]. Add the boilers in hospitals, universities, food plants and factories across King and Pierce counties, and there is a steady flow of wall thickness data that can be shown on a 3D model instead of a table."
+   ],
+   "table": {
+    "caption": "Puget Sound assets and twin fit",
+    "head": [
+     "Asset",
+     "Where",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Refinery tanks and piping",
+      "Tacoma, 42,000 bpd [3]",
+      "Storage tank, pipeline"
+     ],
+     [
+      "Refinery exchangers",
+      "Tacoma and Anacortes [3][4]",
+      "Heat exchanger"
+     ],
+     [
+      "Power and heating boilers",
+      "Across the metro, under L&I [5][6]",
+      "Boiler"
+     ],
+     [
+      "Airframes and aerospace parts",
+      "Renton and Everett [1]",
+      "Not a thickness-twin use"
+     ],
+     [
+      "Naval ships",
+      "Bremerton [2]",
+      "Not a thickness-twin use"
+     ],
+     [
+      "Concrete floating bridges",
+      "SR 520, 77 pontoons [7]",
+      "Not a thickness-twin use"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tanks",
+   "h2": "Refinery and terminal tank shells",
+   "paragraphs": [
+    "With nearly three million barrels of storage at one Tacoma site [3], tank shell surveys are a large share of the region's thickness work. A shell survey records readings at fixed heights and at fixed points around the tank. The storage tank model reads that grid from a CSV file: a Location column with rows h1, h2 and so on, then reading columns S1, S2 and onward for each position around the shell.",
+    "Settle the grid before the first survey. Decide whether each h row is a shell course or a measured height band, and tie S1 to a marked datum such as the manway centerline, then move clockwise. Enter the nominal thickness for each course you report. When the next crew returns in a few years, the same grid lets the new file land on the same model so the two color maps can be compared point for point.",
+    "Breakout tanks on regulated liquid lines have a federal clock. 49 CFR 195.432 calls for an inspection of each in-service breakout tank at least once each calendar year with no more than 15 months between them, and points to API Std 653 for the physical integrity of atmospheric and low-pressure steel tanks [9]. Tanks inside the refinery fence are handled through the plant's own mechanical integrity program instead [8]. The twin does not decide which rule applies; it only shows where the measured metal is thin."
+   ]
+  },
+  {
+   "id": "psm",
+   "h2": "What the process safety records need to show",
+   "paragraphs": [
+    "Refinery units are covered by OSHA's process safety management standard, whose mechanical integrity paragraph lists pressure vessels, storage tanks, piping, relief systems, emergency shutdown systems, controls and pumps [8]. For every inspection or test the employer keeps a record of the date, the name of the person who did it, the equipment identifier, a description of the work and the results [8].",
+    "A twin export does not replace that record, but it can sit inside it. Name each twin with the plant equipment number, put the survey date and technician in the exported PDF, and attach it to the signed thickness report that carries the gauge serial number and calibration check. An auditor looking at the file then sees the color map and the evidence behind it in one place.",
+    "Inspectors who sign off piping and vessel work at the refineries usually hold API certifications. Technicians working toward that step can use [API 570 piping inspector exam preparation](https://atlantisndt.com/api-570-training)."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Process piping circuits on the pipeline model",
+   "paragraphs": [
+    "Plant piping is inspected circuit by circuit, with condition monitoring locations marked on isometric drawings. The pipeline model suits one circuit at a time: rows follow the line in order, and each reading is colored by its loss against the nominal wall you enter. Keep the CSV rows in the same order as the CML numbers on the isometric so anyone checking a red spot can find it on the drawing.",
+    "Damp, salty air around the Sound means corrosion under insulation is a standing concern on outdoor lines. When insulation is stripped at supports, low points or damaged jacketing to take readings, give those locations their own rows rather than averaging them into a nearby straight run. A twin that shows a cluster of loss at every support tells an inspector more than one average number.",
+    "Where a circuit has an unusual layout, such as a header with many branches, a custom GLB model built from the drawing can carry the readings so the 3D view matches what the crew sees in the field."
+   ]
+  },
+  {
+   "id": "exchangers",
+   "h2": "Exchanger tube data at turnaround",
+   "paragraphs": [
+    "During a refinery turnaround, bundles are pulled, cleaned and tested tube by tube with eddy current, remote field or IRIS techniques. The heat exchanger model reads a CSV with five columns: tube ID, axial position, clock position, nominal and measured. That lets wall loss be placed along the tube length and around its circumference, not just flagged as a bad tube.",
+    "Give each bundle its own twin and keep tube numbering identical to the tubesheet map used on site. At the next turnaround, the new file on the same model shows whether damage is bunching in one pass, near the inlet or at baffle supports, and where newly thinned tubes sit next to tubes plugged last time."
+   ],
+   "table": {
+    "caption": "Tube CSV layout",
+    "head": [
+     "Column",
+     "What goes in it"
+    ],
+    "rows": [
+     [
+      "Tube ID",
+      "Row and tube number from the tubesheet map"
+     ],
+     [
+      "Axial position",
+      "Distance from the reference tubesheet"
+     ],
+     [
+      "Clock position",
+      "Angle around the tube wall"
+     ],
+     [
+      "Nominal",
+      "Design tube wall thickness"
+     ],
+     [
+      "Measured",
+      "Wall thickness reported by the technique"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "boilers",
+   "h2": "Boilers under Washington L&I",
+   "paragraphs": [
+    "Outside the refineries, boilers are the most common fit for the twin in the Seattle area. Under RCW 70.79.240 a power boiler gets both an internal and an external look once a year with the boiler shut down, and only the state Board of Boiler Rules can stretch that cycle [5]. The Department of Labor & Industries administers those rules, and an amended set covering inspection, operation and maintenance took effect on 2 October 2026 [6].",
+    "Thickness readings on drums, headers and tube walls can be loaded onto the boiler model so the owner sees the same unit year after year. That gives the commissioned inspector a visual history to read alongside the certificate inspection. It does not stand in for that inspection, and it does not judge whether a tube can stay in service.",
+    "Where a site has a steam surface condenser, its tube readings can go on the condenser model in the same way, one twin per shell, with a stable tube numbering scheme."
+   ]
+  },
+  {
+   "id": "rain",
+   "h2": "Wet weather and readings worth trusting",
+   "paragraphs": [
+    "Months of rain change how field data is collected. Couplant washes off, wet scale traps air under the probe, and readings taken through damaged paint can drift. A twin will display a bad reading in the same bright color as a real one, so the quality of the CSV matters more than the 3D view.",
+    "Note in the report whether readings were taken through paint or on bare metal, which gauge mode was used, and the surface temperature. When a reading jumps by more than the crew expected compared with the last survey, mark it for a recheck rather than leaving it to stand on the model as an apparent finding."
+   ]
+  },
+  {
+   "id": "crews",
+   "h2": "Keeping data consistent when crews change",
+   "paragraphs": [
+    "Refinery and terminal owners around the Sound often use different contractors from one survey to the next, and each crew tends to bring its own sheet layout. That is the main reason thickness histories fall apart: readings exist, but nobody can line up point 14 from one report with point 14 from the next. A saved twin fixes the reference. If the owner hands every contractor the same CSV template, with the same Location and S columns for tanks or the same tube numbering for bundles, each new file drops onto the existing model and the change is visible at a glance.",
+    "Put the template, the datum and the band thresholds into the purchase order or work instruction rather than leaving them to the crew lead. A short clause such as 'thickness data shall be delivered as CSV in the attached layout' costs nothing and saves days of rework when an inspector later tries to compare surveys."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Setting the color bands",
+   "paragraphs": [
+    "Every reading is colored by its wall loss against nominal in four bands you can adjust: minor, moderate, severe and critical. Agree the thresholds with the owner's inspection group before work starts, record them in the PDF, and keep them the same for each survey of the same asset.",
+    "The bands are only a display. The tool does not calculate remaining life, corrosion rate, minimum required thickness or the next inspection date. Under API 510, 570 and 653 those decisions belong to the qualified inspector working from the readings and the code. A critical color tells the inspector where to look first, not that a part has failed."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A Puget Sound survey from field sheet to twin",
+   "paragraphs": [
+    "A typical job runs like this:"
+   ],
+   "bullets": [
+    "Collect equipment numbers, drawings and nominal thicknesses from the owner before mobilizing.",
+    "Fix the grid, datum and band thresholds and write them into the work instruction.",
+    "Record readings in a spreadsheet laid out for the model, then save it as CSV; direct .xlsx upload is not supported.",
+    "Upload the CSV to the named twin and scan the map for keying errors before leaving site.",
+    "Export the PDF report, the data as CSV or JSON, and the 3D model as GLB for the client.",
+    "Leave the twin saved in the account so the next survey can be compared against it."
+   ]
+  },
+  {
+   "id": "start",
+   "h2": "Getting started and finding help in Seattle",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT is free to try for NDT companies and oil and gas asset owners. Open [Digital Twin Reporting](https://dt.atlantisndt.com) or [create a free Atlantis account](https://portal.atlantisndt.com/web/signup), pick a built-in model or upload your own GLB, and load a CSV. Twins stay saved in the account.",
+    "Contractors that want one written method for gathering twin-ready thickness data across clients can get [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) support; the employer's own Level III still approves and controls the procedure. For local inspection capacity see [NDT services in Seattle](/ndt-services/seattle-wa), browse [find providers](/find-providers) or [request an inspection](/request-service). Seattle NDT firms can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Seattle companies?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I use it for Boeing parts or airframes?",
+   "a": "No. The built-in models are a storage tank, heat exchanger, pipeline, boiler and condenser, plus custom GLB upload for fixed equipment. Aerospace parts made at Renton or Everett [1] are inspected to aerospace specifications and are not a thickness-twin use."
+  },
+  {
+   "q": "Which local plant fits it best?",
+   "a": "Refinery and terminal equipment, such as the 2.9 million barrels of storage at the Tacoma refinery [3], plus boilers across the metro."
+  },
+  {
+   "q": "How often are Washington power boilers inspected?",
+   "a": "Once a year, inside and out, with the boiler off pressure; the Board of Boiler Rules can approve a longer cycle [5]."
+  },
+  {
+   "q": "Does the twin calculate remaining life or corrosion rate?",
+   "a": "No. It shows wall loss against nominal in adjustable bands. Remaining life, corrosion rate, minimum thickness and intervals are the qualified inspector's work."
+  },
+  {
+   "q": "Can I upload an Excel file directly?",
+   "a": "No. Save the sheet as CSV first."
+  },
+  {
+   "q": "What does the client receive?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as a GLB file."
+  }
+ ],
+ "references": [
+  {
+   "title": "Boeing — Renton Production Facility",
+   "url": "https://www.boeing.com/company/about-bca/renton-production-facility"
+  },
+  {
+   "title": "NAVSEA — PSNS & IMF cultural resources fact sheet",
+   "url": "https://www.navsea.navy.mil/Portals/103/Documents/SIOP/PSNSYIMF-History-FS.pdf"
+  },
+  {
+   "title": "Par Pacific — U.S. Oil, Tacoma refinery",
+   "url": "https://parpacific.com/operations/refining-logistics/washington"
+  },
+  {
+   "title": "US EIA — Pacific Northwest refineries",
+   "url": "https://eia.gov/todayinenergy/detail.php?id=68584"
+  },
+  {
+   "title": "RCW 70.79.240 — Inspection of boilers and unfired pressure vessels",
+   "url": "https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2070%20%20TITLE/RCW%20%2070%20.%2079%20%20CHAPTER/RCW%20%2070%20.%2079%20.240.pdf"
+  },
+  {
+   "title": "Washington L&I — Boiler laws and rules",
+   "url": "https://lni.wa.gov/licensing-permits/boilers/laws-rules"
+  },
+  {
+   "title": "WSDOT — SR 520 Pontoon Construction Project",
+   "url": "https://wsdot.wa.gov/construction-planning/search-projects/sr-520-pontoon-construction-project"
+  },
+  {
+   "title": "OSHA — Process Safety Management, 29 CFR 1910.119",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Everett",
+   "href": "/digital-twin-reporting/everett-wa"
+  },
+  {
+   "name": "Anacortes",
+   "href": "/digital-twin-reporting/anacortes-wa"
+  },
+  {
+   "name": "Portland",
+   "href": "/digital-twin-reporting/portland-or"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Seattle",
+   "href": "/ndt-services/seattle-wa"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "slug": "st-louis-mo",
+ "kind": "city",
+ "city": "St. Louis",
+ "region": "Missouri",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery, Power Plant and Terminal Reporting in St. Louis, Missouri",
+ "metaTitle": "Digital Twin Refinery & Boiler Reports in St. Louis, MO",
+ "description": "Digital twin thickness reporting for Wood River refinery piping, Ameren boilers and condensers, and St. Louis terminal tanks. Load UT CSVs, see wall loss in 3D.",
+ "quickAnswer": "St. Louis thickness twins draw on two big asset groups across the river from each other. On the Illinois side, the Wood River plant carries an EIA rating of 345,000 barrels per calendar day [2], covered by OSHA process safety management [7]. On the Missouri side, Ameren's Labadie and Sioux coal plants and the Callaway nuclear plant run large steam cycles [3]. Terminal breakout tanks are inspected yearly to API Std 653 [12]. Digital Twin Reporting by Atlantis NDT lets contractors load UT readings as CSV and see wall loss on 3D tank, exchanger, pipeline, boiler and condenser models, free with an Atlantis account.",
+ "keyFacts": [
+  {
+   "label": "Refining",
+   "value": "Wood River, Illinois: 345,000 b/cd (EIA, January 2025) [2]"
+  },
+  {
+   "label": "Coal power",
+   "value": "Labadie 2,372 MW; Sioux 972 MW [3]"
+  },
+  {
+   "label": "Nuclear",
+   "value": "Callaway 1,194 MW, licensed to October 18, 2044 [3][9]"
+  },
+  {
+   "label": "Boiler programs",
+   "value": "Missouri about 25,000 certificates a year [5]; Illinois 100,000+ objects [6]"
+  },
+  {
+   "label": "Tanks",
+   "value": "Breakout tanks inspected yearly, max 15 months; API Std 653 [12]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery piping",
+  "Heat exchangers",
+  "Coal plant boilers",
+  "Condensers",
+  "Terminal tanks"
+ ],
+ "sections": [
+  {
+   "id": "scope",
+   "h2": "Two states, one set of thickness problems",
+   "paragraphs": [
+    "St. Louis's best-known factory is Boeing's defense site, where F-15EX fighters, T-7A trainers and MQ-25 drones are produced [1]. Aircraft structure is inspected for cracks and disbonds, not for wall thinning over decades, so it is not a thickness-twin use. The twin belongs with the metro's fixed equipment: a very large refinery on the Illinois bank, coal and nuclear power stations in Missouri, petroleum terminals, and thousands of boilers on both sides of the river.",
+    "Those assets share one need. Their walls are measured at the same points year after year, and someone has to see whether the readings are falling. A twin holds each survey on the same 3D model so that comparison takes seconds rather than an afternoon with two spreadsheets."
+   ],
+   "table": {
+    "caption": "St. Louis equipment and the matching model",
+    "head": [
+     "Equipment",
+     "Context",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Refinery piping circuits",
+      "Wood River, 345,000 b/cd [2]",
+      "Pipeline"
+     ],
+     [
+      "Refinery exchangers",
+      "Crude preheat, coolers, reboilers",
+      "Heat exchanger"
+     ],
+     [
+      "Refinery and terminal tanks",
+      "Including breakout tanks [12]",
+      "Storage tank"
+     ],
+     [
+      "Coal plant boilers",
+      "Labadie and Sioux [3]",
+      "Boiler"
+     ],
+     [
+      "Turbine condensers",
+      "Coal and nuclear units [3]",
+      "Condenser"
+     ],
+     [
+      "Aircraft structure",
+      "Boeing St. Louis [1]",
+      "Not a thickness-twin use"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "woodriver",
+   "h2": "Wood River: refinery-scale thickness data",
+   "paragraphs": [
+    "EIA lists WRB Refining's Wood River plant at 345,000 barrels per calendar day as of January 2025, the biggest of the four Illinois refineries, whose combined rating comes to roughly 1.12 million barrels per calendar day [2]. A plant that size monitors thousands of piping locations, hundreds of exchangers and a large tank farm, and its turnarounds bring in contractors from across the Midwest.",
+    "With several crews collecting data, consistency is the problem. If every contractor delivers thickness readings in its own spreadsheet layout, the owner's inspectors spend days reformatting before any comparison is possible. When the owner names one CSV layout per model type in every scope, each crew's survey lands directly on the existing twin for that equipment, and the change since the last turnaround is visible straight away.",
+    "Shutdown schedules make this more pressing. During a turnaround the inspection group must decide quickly which components to repair, replace or leave, and every hour spent cleaning data is an hour not spent reviewing it. A twin that already holds the previous survey turns the new readings into a side-by-side picture on the day they are uploaded.",
+    "Inspectors moving into piping roles at a plant like this can prepare for the exam with [API 570 inspector exam preparation](https://atlantisndt.com/api-570-training)."
+   ]
+  },
+  {
+   "id": "psm",
+   "h2": "Process safety fields every report needs",
+   "paragraphs": [
+    "Refinery units fall under OSHA process safety management, whose mechanical integrity paragraph covers vessels, tanks, piping, relief systems, shutdown systems, controls and pumps [7]. Each inspection or test must be documented with the date, the name of the person who performed it, the equipment's serial number or other identifier, a description of the inspection and its results [7].",
+    "A twin report covers those points only if they are entered. Use the equipment tag as the twin name, put the survey date and technician's name in the report, and attach the signed NDT report listing gauge, probe and calibration block. API 510 inspector certification, which many vessel inspectors at the plant hold, runs for three years at a time [8]; the inspector reviewing the twin is the person who turns readings into corrosion rates and intervals."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Piping circuits and exchangers",
+   "paragraphs": [
+    "On the pipeline model, readings run along a circuit in the order recorded, each shaded by loss against the nominal wall you enter. Keep the CSV order identical to the isometric and use the plant's own location labels. When a spool is replaced, start a new twin or note it, because new pipe measured against the old nominal would erase the history.",
+    "Injection points, mix points and dead legs deserve their own small twins with dense readings. A hot spot is easier to spot on a short model than among hundreds of ordinary locations in a long line.",
+    "Exchanger tube data from eddy current, IRIS or remote field testing loads on the heat exchanger model with five columns: tube ID, axial position, clock position, nominal and measured. One twin per bundle, with tube numbers from the tubesheet map, lets the next turnaround show whether damage is clustering in one pass or near the inlet."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Refinery and terminal tanks",
+   "paragraphs": [
+    "A refinery of Wood River's size depends on tank farms at both ends of its supply lines, and pipelines carrying crude and products pass through the region. Where a tank is an in-service breakout tank on a regulated line, it must be inspected at least once each calendar year at intervals not over 15 months, with API Std 653 governing steel atmospheric and low-pressure tanks [12]. Hazardous liquid lines in high consequence areas are also reassessed on a cycle that normally does not exceed five years [10].",
+    "The storage tank model reads shell readings as a Location column for height (h1, h2 and so on) with reading columns S1, S2 and onward around the shell. Decide whether each h row is a course or a fixed elevation, tie S1 to a marked datum, and enter the nominal per course. Save field sheets as CSV, because direct .xlsx upload is not supported.",
+    "Floor maps from out-of-service inspections are usually reported separately. Keep the twin to the shell unless a custom GLB model with a floor grid is available.",
+    "River terminals add their own pattern. Tanks close to the Mississippi see wide swings in temperature and humidity, and dock and transfer piping is exposed to splash and wet insulation. Record the surface temperature at the time of reading and whether insulation was removed, so later surveys are compared on the same basis."
+   ]
+  },
+  {
+   "id": "power",
+   "h2": "Ameren coal plants: boiler tube surveys",
+   "paragraphs": [
+    "According to Ameren Missouri, its Labadie plant in Franklin County has burned coal since 1970 and is rated at 2,372 MW, while the 972 MW Sioux plant in St. Charles County dates from 1967 [3]. Units of that age generate boiler tube thickness surveys at nearly every outage, with waterwall, superheater and reheater tubes gridded and measured at agreed elevations.",
+    "The boiler model gives those grids a fixed 3D layout. Use one twin per unit, keep the elevations and tube counts the same between outages, and the new survey shows at once where wastage or erosion has advanced. Outage windows are short, so agree the grid, file layout and band thresholds before scaffolding goes up.",
+    "Recording which tubes were replaced since the previous outage matters as much as the readings. A replaced panel measured against the original nominal will look perfect and can mask a pattern that continues in the tubes next to it.",
+    "Coal plants also run large heat exchangers, air heaters and ash and water handling piping. Exchangers go on the heat exchanger model; long ash and water lines go on the pipeline model, split into named runs so each run can be followed between outages."
+   ]
+  },
+  {
+   "id": "callaway",
+   "h2": "Callaway and condenser tube data",
+   "paragraphs": [
+    "Ameren's Callaway Energy Center in Callaway County is a 1,194 MW nuclear plant that began operating in 1984 [3], and its operating licence runs to October 18, 2044 [9]. Reactor examinations sit within the plant's own in-service inspection program. Balance-of-plant equipment such as condensers and feedwater heaters produces tube data that suits a twin, as do the condensers at the coal units.",
+    "Condenser tubes load on the condenser model in the same five-column layout as exchangers. Keep plugged tubes in the file with a note, enter the nominal for each tube gauge, and check a few rows of the eddy current export against the tubesheet drawing before uploading thousands of tubes. A one-row offset in numbering moves every finding to the wrong tube, and that kind of error is far easier to catch before the upload than after the report has gone to the plant. Keep the eddy current software's original files with the signed report as well."
+   ]
+  },
+  {
+   "id": "boilers",
+   "h2": "Boiler certificates on both banks",
+   "paragraphs": [
+    "Missouri's Division of Fire Safety issues about 25,000 boiler and pressure vessel certificates a year, with most objects inspected every two years [5]. Across the river, the Illinois State Fire Marshal reports more than 100,000 registered boilers and pressure vessels inspected by commissioned inspectors [6]. Factories, hospitals, universities and offices on both sides hold boilers that sometimes need thickness checks during those inspections.",
+    "Use the boiler model for tube and shell grids, one twin per object, named with the state object number or the owner's tag. Record the state and governing program in each report so Missouri and Illinois files never mix. Owners who change service companies keep the history if the twin sits in their own account, with exported CSV or JSON copies on file. Illinois regulates radioactive materials itself as an Agreement State, whereas in Missouri the NRC does [4], which matters for radiography crews but not for ultrasonic thickness gauging."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Color bands and the inspector's role",
+   "paragraphs": [
+    "Readings are shaded in four adjustable bands, minor, moderate, severe and critical, by wall loss against nominal. Agree the thresholds with the owner, write them into the report and keep them the same for every survey of the same equipment.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Under API 510, 570 and 653, and under boiler and plant programs, those calculations belong to the qualified inspector. A critical reading is a pointer to look first, not an acceptance decision."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A St. Louis survey from sheet to twin",
+   "paragraphs": [
+    "A typical sequence for a refinery turnaround or a plant outage:"
+   ],
+   "bullets": [
+    "Collect equipment tags, nominal thicknesses and previous survey files from the owner.",
+    "Agree the reading grid and band thresholds before mobilizing.",
+    "Record readings in the model layout and save the sheet as CSV.",
+    "Upload to the named twin, check for keying errors and compare with the last survey.",
+    "Export the PDF report, the data as CSV or JSON, and the model as a GLB download.",
+    "Deliver with the signed NDT report; the twin stays saved in the account."
+   ]
+  },
+  {
+   "id": "start",
+   "h2": "Start free and find providers",
+   "paragraphs": [
+    "Digital Twin Reporting is free to try for NDT providers and oil and gas asset owners. [Create a free Atlantis account](https://portal.atlantisndt.com/web/signup) and open [dt.atlantisndt.com](https://dt.atlantisndt.com). Built-in models cover storage tanks, heat exchangers, pipelines, boilers and condensers, and a custom GLB upload handles unusual equipment.",
+    "Under SNT-TC-1A, the employer certifies its own technicians through a written practice approved by its Level III [11]. Firms setting up a thickness-survey service can get help with [written practice development](https://atlantisndt.com/ndt-written-practice-development). See [NDT services in St. Louis](/ndt-services/st-louis-mo), [find providers](/find-providers) or [request an inspection](/request-service); local firms can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free in St. Louis?",
+   "a": "Yes. It is free to try for NDT providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Is the Wood River refinery in Missouri?",
+   "a": "No. The refinery sits across the Mississippi in Illinois. Its EIA crude rating is 345,000 barrels per calendar day [2]."
+  },
+  {
+   "q": "Can coal plant boiler surveys go on a twin?",
+   "a": "Yes, on the boiler model, one twin per unit with the same grid each outage. Ameren lists Labadie at 2,372 MW and Sioux at 972 MW [3]."
+  },
+  {
+   "q": "Does the twin calculate corrosion rates or intervals?",
+   "a": "No. It shows wall loss against nominal. Corrosion rate, remaining life, minimum thickness and intervals stay with the qualified inspector."
+  },
+  {
+   "q": "Can I model Boeing aircraft parts?",
+   "a": "No. The tool is for thickness data on fixed equipment: tanks, exchangers, pipelines, boilers, condensers and custom GLB models of plant equipment."
+  },
+  {
+   "q": "Can I upload an .xlsx file?",
+   "a": "No. Save the sheet as CSV first."
+  },
+  {
+   "q": "What can I export?",
+   "a": "A PDF report, the readings as CSV or JSON, and the model as a GLB download."
+  }
+ ],
+ "references": [
+  {
+   "title": "Boeing — Boeing to relocate F/A-18 Service Life Modification work to support St. Louis site expansion (Sept. 24, 2025)",
+   "url": "https://boeing.mediaroom.com/news-releases-statements?item=131585"
+  },
+  {
+   "title": "US EIA — Refinery Capacity Report 2025 (data as of January 1, 2025)",
+   "url": "https://www.eia.gov/petroleum/refinerycapacity/refcap25.pdf"
+  },
+  {
+   "title": "Ameren Missouri — Fact sheet",
+   "url": "https://www.ameren.com/-/media/missouri-site/Files/AboutUs/AmerenMissouriFactSheet.pdf"
+  },
+  {
+   "title": "US NRC — Agreement States",
+   "url": "https://www.nrc.gov/agreement-states.html"
+  },
+  {
+   "title": "Missouri Division of Fire Safety — Boiler & Pressure Vessel Safety",
+   "url": "https://dfs.dps.mo.gov/programs/bpv/"
+  },
+  {
+   "title": "Illinois Office of the State Fire Marshal — Boiler and Pressure Vessel Safety",
+   "url": "https://sfm.illinois.gov/about/divisions/boilers-pressure-vessels"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119 Process safety management of highly hazardous chemicals",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "API — API 510 Pressure Vessel Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api510"
+  },
+  {
+   "title": "US NRC — Callaway Plant, Unit 1",
+   "url": "https://www.nrc.gov/info-finder/reactors/call.html"
+  },
+  {
+   "title": "LII / eCFR — 49 CFR 195.452 Pipeline integrity management in high consequence areas",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.452"
+  },
+  {
+   "title": "ASNT — Explaining employer-based certification programs",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Kansas City",
+   "href": "/digital-twin-reporting/kansas-city-mo"
+  },
+  {
+   "name": "Louisville",
+   "href": "/digital-twin-reporting/louisville-ky"
+  },
+  {
+   "name": "Joliet",
+   "href": "/digital-twin-reporting/joliet-il"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in St. Louis",
+   "href": "/ndt-services/st-louis-mo"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "slug": "gdansk-pl",
+ "kind": "city",
+ "city": "Gdańsk",
+ "region": "Pomeranian Voivodeship",
+ "country": "Poland",
+ "countrySlug": "poland",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Crude Terminal and Refinery Reporting in Gdańsk, Poland",
+ "metaTitle": "Digital Twin NDT Reporting in Gdańsk, Poland",
+ "description": "Load Naftoport tank shells, refinery piping and exchanger UT readings onto 3D twins with adjustable wall-loss bands. Free to try for NDT firms and owners.",
+ "quickAnswer": "Gdańsk is a Baltic energy gateway: Naftoport's 2025 crude volume of 37.4 million tonnes was its highest ever [2], and the Orlen-operated refinery at Płonia Mała runs about 210,000 barrels a day [3]. Tank shells, transfer lines, hydroprocessing exchangers and utility boilers all produce repeat ultrasonic thickness data. Digital Twin Reporting by Atlantis NDT loads that data from CSV onto built-in tank, pipeline, exchanger, boiler and condenser models and colours loss against nominal. The UDT inspector and the owner's engineers still decide fitness [5]; the tool does not calculate remaining life, corrosion rate, minimum thickness or inspection intervals.",
+ "keyFacts": [
+  {
+   "label": "Crude through Naftoport",
+   "value": "Record 37.4 million t in 2025 [2]"
+  },
+  {
+   "label": "Liquid fuels share",
+   "value": "49.3% of port cargo in 2025 [2]"
+  },
+  {
+   "label": "Refinery",
+   "value": "About 210,000 b/d on a 220 ha site; Orlen 70%, Aramco 30% [3]"
+  },
+  {
+   "label": "Supervision",
+   "value": "UDT technical supervision of boilers, vessels and pipelines [5]"
+  },
+  {
+   "label": "Upload",
+   "value": "CSV readings; tank shell grid uses Location (h1, h2 ...) and S1...Sn"
+  },
+  {
+   "label": "Outputs",
+   "value": "PDF report, CSV or JSON data, GLB model"
+  }
+ ],
+ "industries": [
+  "Crude terminals",
+  "Refining",
+  "Storage tanks",
+  "Heat exchangers",
+  "Transfer pipelines",
+  "Shipbuilding"
+ ],
+ "sections": [
+  {
+   "id": "data",
+   "h2": "The thickness data a Baltic crude hub produces",
+   "paragraphs": [
+    "Liquid fuels were almost half of everything the Port of Gdańsk handled in 2025, 39.6 million tonnes of a total close to 80 million [1][2]. Behind that tonnage sit berths, loading arms, transfer lines and large crude tanks at Naftoport, then a refinery that turns the crude into fuels. Every one of those steps has steel that thins in service and is measured again and again.",
+    "That makes Gdańsk a market where the same assets are gauged repeatedly by different crews over many years. The weak point is rarely the measurement itself. It is getting this year's readings into the same layout as the last set so that the owner can see change. A digital twin is a way to fix that layout once and reuse it.",
+    "The table maps the main Gdańsk asset types to the built-in models."
+   ],
+   "table": {
+    "caption": "Gdańsk assets and the twin model that fits their readings",
+    "head": [
+     "Asset",
+     "What is gauged",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Naftoport crude tanks [2]",
+      "Shell courses, nozzles",
+      "Storage tank"
+     ],
+     [
+      "Jetty and terminal transfer lines",
+      "Fixed points along each line",
+      "Pipeline"
+     ],
+     [
+      "Refinery hydrocracker and hydrotreaters [3]",
+      "Exchanger tubes, piping circuits",
+      "Heat exchanger, pipeline"
+     ],
+     [
+      "Delayed coker area [3]",
+      "Associated piping and exchangers",
+      "Pipeline, heat exchanger"
+     ],
+     [
+      "Steam and cooling systems",
+      "Boiler tubes, condenser tubes",
+      "Boiler, condenser"
+     ],
+     [
+      "Ship hulls at Remontowa [4]",
+      "Plating and structure",
+      "Not built in; custom GLB at most"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tool",
+   "h2": "How Digital Twin Reporting handles a survey",
+   "paragraphs": [
+    "The product is Digital Twin Reporting by Atlantis NDT at dt.atlantisndt.com. It is free to try for NDT companies and for oil and gas asset owners; an Atlantis account is opened at portal.atlantisndt.com. Users pick one of five built-in models, storage tank, heat exchanger, pipeline, boiler or condenser, or upload their own GLB model.",
+    "Readings arrive as a CSV file. Polish crews who keep readings in Excel need to save the sheet as CSV, because .xlsx files are not read directly. The user enters the nominal thickness, and each reading is compared with it. Loss shows on the 3D model in four colour bands, minor, moderate, severe and critical, and the band limits can be set to the client's own alert levels.",
+    "Saved twins stay in the account. Exports are a PDF report, CSV or JSON data, and a GLB download of the model. What the tool leaves out is equally important: it gives no remaining life, no corrosion rate, no minimum required thickness and no inspection interval. Those belong to the engineer and, for supervised equipment, to the process the UDT oversees [5]."
+   ]
+  },
+  {
+   "id": "naftoport",
+   "h2": "Naftoport tank shells and berth lines",
+   "paragraphs": [
+    "Naftoport served 379 crude tankers in 2025 on the way to its record [2]. Every cargo is pumped through berth piping into storage, so the terminal's tank shells and transfer lines are its main thickness-survey population.",
+    "For a tank shell, the CSV starts with a Location column naming each height or course, h1 at the bottom and upward, followed by S1, S2 and further columns for the stations around the circumference. Enter the plate's nominal thickness and upload. A thin area at the lowest course, where water and sludge settle, or a ring of loss at a recurring liquid level, then stands out on the model in a way a column of numbers does not.",
+    "Berth and transfer piping is better on the pipeline model, one line per twin. Long Baltic jetty runs pass through supports, clamps and insulated sections where corrosion concentrates, and fixed monitoring points at those spots give the cleanest comparison from year to year.",
+    "Floor scans from magnetic flux leakage tools stay in their own report. The twin is for shell and nozzle readings that match the Location and S-column grid."
+   ]
+  },
+  {
+   "id": "refinery",
+   "h2": "Refinery hydroprocessing, coker and exchanger bundles",
+   "paragraphs": [
+    "The Gdańsk refinery added a 27,300 barrel-a-day hydrocracker at the end of the 1990s, and its EFRA project completed in 2019 added coking, hydrotreating of coker naphtha, high vacuum distillation and hydrogen production [3]. Each of those units has exchangers and piping that are opened or gauged at planned stops.",
+    "When a bundle is pulled, tube readings can be loaded on the heat exchanger model using a five-column CSV: tube ID, axial position, clock position, nominal and measured. The model then shows whether loss sits at the inlet end, in particular rows or around a particular clock position, which is the picture the unit engineer wants before deciding on plugging or retubing.",
+    "The newer EFRA units are a good place to start a twin library. Their early surveys are close to baseline condition, so a twin made from those readings becomes the reference that later turnarounds are measured against.",
+    "Readings across all of this should follow one written method. ASTM E797 covers manual pulse-echo contact thickness measurement [8], and a project note recording probe, couplant, calibration and surface condition lets the next crew repeat the job."
+   ]
+  },
+  {
+   "id": "utilities",
+   "h2": "Boilers and condensers in the refinery utilities",
+   "paragraphs": [
+    "A refinery of this size needs steam and cooling. Where boiler tubes or condenser tubes are gauged, the built-in boiler and condenser models hold those readings without a custom model, and the same elevations or tube positions can be read at each outage.",
+    "Utilities are often surveyed by a different contractor from the process units. Keeping their twins in the owner's account, rather than in each contractor's files, means the next crew starts from the same layout."
+   ]
+  },
+  {
+   "id": "udt",
+   "h2": "UDT supervision and where the twin fits",
+   "paragraphs": [
+    "Polish boilers, pressure vessels and pipelines are overseen by the Office of Technical Inspection, the Urząd Dozoru Technicznego (UDT), which sorts devices into groups with full or limited supervision [5]. Ahead of first use of a supervised device, a UDT inspector checks it and runs technical tests in the operator's presence, and the protocols go into the device's revision book [5]. Only a valid administrative decision allows operation [5].",
+    "A twin PDF does not replace any of that. It can be attached to the NDT results that the inspector reviews, and it can help explain where readings were taken. Agree with the operator in advance whether the UDT inspector wants the raw readings, the twin output or both.",
+    "At manufacture, new pressure equipment above 0.5 bar falls under the EU Pressure Equipment Directive, which does not cover ships or pipelines beyond an installation's last isolation device [6]. In-service thickness monitoring, which is what the twin presents, sits under national supervision instead."
+   ]
+  },
+  {
+   "id": "ships",
+   "h2": "Shipyards and port cranes: outside the built-in models",
+   "paragraphs": [
+    "Remontowa Shipbuilding has delivered more than a thousand vessels from Gdańsk, including ferries and naval ships [4], and the Baltic Hub terminal handled most of the port's 2.8 million TEU in 2025 [1]. Hull gauging and crane inspection are important local markets, but neither a hull nor a crane is one of the five built-in models.",
+    "A user with a suitable GLB of a structure can upload it as a custom model. Test how readings appear on that model before offering it to a client, and expect a classification society to want its own gauging report format for class work."
+   ]
+  },
+  {
+   "id": "cycle",
+   "h2": "From field readings to the review meeting",
+   "paragraphs": [
+    "A typical Gdańsk tank campaign starts on the shell in the warmer months, with readings logged on the gauge or a data logger. At the end of each shift the technician cleans the export, checks the h-numbering against last year's sheet and saves the CSV. That evening the twin is built and opened on a laptop, and obvious outliers, a reading at half the wall next to normal values, are flagged for a re-check while the scaffold is still up.",
+    "The PDF goes to the terminal's inspection engineer with the raw CSV and the ultrasonic report. In the review meeting the model is the starting point of the conversation: which courses or stations fall in the severe band, whether those match previous findings, and where the next survey should add points. The engineer then works through the numbers against the design and the supervision requirements.",
+    "For refinery stops the rhythm is faster. Bundles are pulled, cleaned and gauged in days, so the twin is built as each bundle is released. A unit engineer who can see each bundle on screen within hours of the readings is better placed to decide on plugging before the box-up deadline."
+   ]
+  },
+  {
+   "id": "winter",
+   "h2": "Winter surveys and data hygiene",
+   "paragraphs": [
+    "Baltic winters push outdoor tank and jetty gauging into the warmer months, and the backlog then has to be processed quickly. The checks below keep uploads clean when several crews feed one owner."
+   ],
+   "bullets": [
+    "Agree h-numbering and S-column start point with the owner once, and reuse it.",
+    "Use one CSV per tank or per line; never mix assets with different nominal walls.",
+    "Save the gauge export as CSV before upload; .xlsx will not load.",
+    "Record readings in one unit and check for decimal comma errors from Polish locale settings.",
+    "Note probe, couplant and any coating allowance with the job.",
+    "Hold the uploaded CSV with the inspection file as the raw record."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Setting colour bands with the owner's inspector",
+   "paragraphs": [
+    "Band limits are a display choice and should never be mistaken for acceptance criteria. A large crude tank shell and a hydrotreater exchanger shell carry very different design margins, so the same percentage loss can be trivial on one and serious on the other.",
+    "Ask the refinery or terminal inspection engineer for the alert thresholds they use, set the minor, moderate, severe and critical limits to match, and print those limits on the exported PDF. When the asset is surveyed again, build a new twin and set it beside the saved one. The comparison is visual; the rate and its consequences are worked out by the engineer."
+   ]
+  },
+  {
+   "id": "firms",
+   "h2": "For Gdańsk NDT companies and asset owners",
+   "paragraphs": [
+    "Polish NDT technicians normally hold certification to ISO 9712, which covers ultrasonic and other methods [7]. A twin report should name the technician and the certificate behind the readings, so the reviewer can trace them.",
+    "Employers training new thickness technicians can use [online Level I and II NDT theory courses](https://atlantisndt.com/ndt-training-online), with practical training and examination through an ISO 9712 route. Contractors that need a written technique for repeat tank and line surveys can ask Atlantis NDT, NDT-Connect's owner, for remote [procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development); Atlantis has no office in Poland, and any Level 3 approval the client requires must come from a suitably certified person.",
+    "Terminal and refinery owners can keep twins in their own free account and require the CSV with every report. Buyers can [request a service](/request-service), and local providers can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free to use in Gdańsk?",
+   "a": "NDT providers and oil and gas asset owners can try it free at dt.atlantisndt.com, after signing up at https://portal.atlantisndt.com/web/signup."
+  },
+  {
+   "q": "Can I load an Excel workbook from the gauge?",
+   "a": "Not directly. Export or save it as CSV first, and check that Polish decimal commas have not split the columns."
+  },
+  {
+   "q": "Which model suits a Naftoport crude tank?",
+   "a": "The storage tank model, with Location rows (h1, h2 ...) and S1 to Sn columns for the stations around the shell [2]."
+  },
+  {
+   "q": "Does the twin decide whether a UDT-supervised vessel can keep operating?",
+   "a": "No. Operation depends on UDT supervision and a valid administrative decision [5]. The twin only shows loss against the nominal you enter."
+  },
+  {
+   "q": "Can it calculate corrosion rate between two surveys?",
+   "a": "No. It does not calculate corrosion rate, remaining life, minimum thickness or intervals. The engineer works those out from the readings."
+  },
+  {
+   "q": "Can I model a ship or a container crane?",
+   "a": "Neither is built in. A custom GLB can be uploaded; test how readings display before committing to it on a job."
+  },
+  {
+   "q": "Can several contractors feed one owner's twins?",
+   "a": "Yes, if they all deliver CSV files in the agreed layout. The owner can hold the twins in its own account and build each new survey on the same model."
+  },
+  {
+   "q": "What files come out of a twin?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "Port Technology: Port of Gdańsk posts strong cargo growth in 2025",
+   "url": "https://www.porttechnology.org/port-of-gdansk-posts-strong-cargo-growth-in-2025/"
+  },
+  {
+   "title": "Daily Mare: Port of Gdańsk posts strong 2025 performance as liquid fuels dominate",
+   "url": "https://dailymare.com/news/port-of-gdansk-posts-strong-2025-performance-as-liquid-fuels-dominate-and-container-volumes-hit-record-high,2192"
+  },
+  {
+   "title": "Wikipedia: Gdańsk Refinery",
+   "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk_Refinery"
+  },
+  {
+   "title": "Remontowa Shipbuilding: about the shipyard",
+   "url": "https://remontowa-rsb.pl/en/about-the-shipyard/"
+  },
+  {
+   "title": "UDT: FAQ, technical supervision and inspection",
+   "url": "https://www.udt.gov.pl/faq/faq-najczesciej-zadawane-pytania/dozor-techniczny/inspekcja"
+  },
+  {
+   "title": "Directive 2014/68/EU (Pressure Equipment Directive), Article 1: scope",
+   "url": "https://www.legislation.gov.uk/eudr/2014/68/article/1/data.htm"
+  },
+  {
+   "title": "ISO 9712:2021 Non-destructive testing: qualification and certification of NDT personnel",
+   "url": "https://www.iso.org/standard/75614.html"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Hamburg",
+   "href": "/digital-twin-reporting/hamburg-de"
+  },
+  {
+   "name": "Wilhelmshaven",
+   "href": "/digital-twin-reporting/wilhelmshaven-de"
+  },
+  {
+   "name": "Gothenburg",
+   "href": "/digital-twin-reporting/gothenburg-se"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Gdańsk",
+   "href": "/ndt-services/gdansk-pl"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  }
+ ]
+}

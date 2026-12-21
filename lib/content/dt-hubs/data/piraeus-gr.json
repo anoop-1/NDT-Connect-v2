@@ -1,0 +1,306 @@
+{
+ "slug": "piraeus-gr",
+ "kind": "city",
+ "city": "Piraeus",
+ "region": "Attica",
+ "country": "Greece",
+ "countrySlug": "greece",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery and Tank Farm Reporting in Piraeus, Greece",
+ "metaTitle": "Digital Twin NDT Reporting in Piraeus, Greece",
+ "description": "Show Aspropyrgos and Elefsina refinery tank, piping and exchanger thickness surveys on colour-coded 3D twins near Piraeus. Free to try for NDT firms and owners.",
+ "quickAnswer": "West of Piraeus, HELLENiQ ENERGY's Aspropyrgos and Elefsina refineries hold about 5.5 million cubic metres of storage between them, including the Megara crude facility [1]. Their tank shells, piping circuits, hydrocracker and coker exchangers and utility boilers are gauged at every turnaround. Digital Twin Reporting by Atlantis NDT loads those UT readings from CSV onto built-in tank, pipeline, heat exchanger, boiler and condenser models, colours wall loss against nominal, and exports PDF, CSV, JSON or GLB. Ship hulls are not a built-in model. The tool does not calculate remaining life, corrosion rate, minimum thickness or inspection intervals.",
+ "keyFacts": [
+  {
+   "label": "Aspropyrgos refinery",
+   "value": "148,000 b/d, 1.4 million m³ of storage [1]"
+  },
+  {
+   "label": "Elefsina refinery",
+   "value": "106,000 b/d, 4.1 million m³ of storage incl. Megara [1]"
+  },
+  {
+   "label": "Refining system",
+   "value": "Three HELLENiQ refineries, 344,000 b/d, run as one system [1]"
+  },
+  {
+   "label": "Port",
+   "value": "Container throughput now above 5.6 million TEU annually [2]; PPA revenue €250.8 million in 2025 [4]"
+  },
+  {
+   "label": "Built-in models",
+   "value": "Storage tank, heat exchanger, pipeline, boiler, condenser; custom GLB upload"
+  },
+  {
+   "label": "Outputs",
+   "value": "PDF report, CSV or JSON data, GLB model"
+  }
+ ],
+ "industries": [
+  "Refining",
+  "Crude and product storage",
+  "Heat exchangers",
+  "Hydrocracking and coking",
+  "Ship repair",
+  "Port terminals"
+ ],
+ "sections": [
+  {
+   "id": "where",
+   "h2": "Where the Piraeus area's thickness surveys happen",
+   "paragraphs": [
+    "Piraeus is best known for ships. Container volumes have risen roughly eightfold since 2016, to over 5.6 million TEU annually [2], and Perama's floating docks handle a steady flow of repair calls [3]. Most of that inspection is structural gauging on hulls, docks and cranes, which the twin's built-in models do not cover.",
+    "The repeat thickness surveys that fit a digital twin most naturally sit a few kilometres west, on the Thriasian plain. HELLENiQ ENERGY runs its Aspropyrgos and Elefsina refineries there, and together with the group's Thessaloniki plant they form a 344,000 barrel-a-day system that the company operates as one [1]. Tanks, piping circuits, exchangers and utilities on those two sites are gauged again and again.",
+    "The table pairs the area's asset groups with the matching model."
+   ],
+   "table": {
+    "caption": "Piraeus-area assets and the twin model that fits their readings",
+    "head": [
+     "Asset",
+     "Readings",
+     "Model"
+    ],
+    "rows": [
+     [
+      "Aspropyrgos and Elefsina tankage, incl. Megara [1]",
+      "Shell courses, nozzles",
+      "Storage tank"
+     ],
+     [
+      "Refinery process piping",
+      "Condition monitoring locations by circuit",
+      "Pipeline"
+     ],
+     [
+      "Hydrocracker and coker exchangers at Elefsina [1]",
+      "Tube readings at turnaround",
+      "Heat exchanger"
+     ],
+     [
+      "Steam and cooling utilities",
+      "Boiler and condenser tubes",
+      "Boiler, condenser"
+     ],
+     [
+      "Ship hulls at Perama [3]",
+      "Plate and structure gauging",
+      "Not built in; custom GLB at most"
+     ],
+     [
+      "Container cranes and quays [4]",
+      "Structural gauging",
+      "Not built in; custom GLB at most"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tool",
+   "h2": "What the tool does and does not do",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT is at dt.atlantisndt.com. NDT firms and oil and gas asset owners can use it free after creating an Atlantis account at portal.atlantisndt.com. It includes five asset models, storage tank, heat exchanger, pipeline, boiler and condenser, and accepts a custom GLB model for other equipment.",
+    "Thickness data goes in as a CSV file. Readings kept in Excel must be saved as CSV, since .xlsx files cannot be uploaded. The user sets the nominal thickness, and loss against it appears on the model in minor, moderate, severe and critical colours, with band limits the user can adjust.",
+    "Each twin is saved to the account and can be exported as a PDF report, as CSV or JSON, or as a GLB 3D file. There is no calculation of remaining life, corrosion rate, minimum required thickness or inspection interval. On a Greek refinery those decisions belong to the operator's inspection engineers working under its programme and national rules."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Aspropyrgos and Elefsina tank shells",
+   "paragraphs": [
+    "Aspropyrgos lists about 1.4 million cubic metres of storage, and Elefsina, counting the Megara crude facility, about 4.1 million [1]. That is a large population of shells to survey, and each survey only becomes useful when it can be set against the last.",
+    "The storage tank model takes a CSV with a Location column for courses or heights, h1, h2 and upward, and S1, S2 and onward for the stations around the shell. Upload it, enter the plate's nominal thickness, and the twin shows where loss gathers: perhaps the lowest course, perhaps a band at a frequent liquid level, perhaps the side most exposed to salt air from the Saronic Gulf.",
+    "Magnetic flux leakage floor maps are normally reported separately and are best kept that way. Use the twin for shell and nozzle readings that follow the Location and S-column layout. For context on how shell data is evaluated, EEMUA Publication 159 is one published guide on tank inspection; its contents include tank shell measurement and the evaluation of shell inspection data [8].",
+    "With tankage split between Aspropyrgos, Elefsina and Megara, a common layout matters. If each site's tanks are numbered and gridded the same way, an engineer can open twins from all three and read them without relearning each contractor's conventions.",
+    "Many shell readings are taken from outside while the tank stays in service, and others during an internal inspection when the tank is empty. Both can go onto the same twin layout, provided the job notes say which kind of survey it was and whether readings were taken through paint. An engineer comparing an external in-service survey with an internal one needs to know that before reading anything into small differences."
+   ]
+  },
+  {
+   "id": "process",
+   "h2": "Hydrocracker, coker and exchanger bundles at Elefsina",
+   "paragraphs": [
+    "Elefsina was upgraded in 2012 to hydrocracking and coking and now has a Nelson complexity index of 12 [1]. Aspropyrgos, built in 1958 and converted to a cracking refinery in 1986, has an index of 9.7 [1]. Both sites carry piping circuits and exchanger bundles that are measured at turnarounds.",
+    "Exchanger bundles fit the heat exchanger model through a five-column CSV: tube ID, axial position, clock position, nominal and measured. Loaded that way, the bundle shows whether wall loss sits at one end, in certain rows or at a particular clock position, which helps the unit engineer focus plugging and retubing decisions.",
+    "Process piping fits the pipeline model, one circuit per twin, so that each file carries a single nominal wall. Mixing circuits of different schedules in one file gives colours that reflect wall size rather than corrosion.",
+    "Coking and hydrocracking add hot, heavy-wall equipment to the inspection list. Where those circuits are gauged at fixed points, the twin gives the unit engineer a quick view of which points moved since the last turnaround, and a reason to ask for extra readings around them before the unit restarts.",
+    "Readings should follow a written method. ASTM E797 is the standard practice for manual ultrasonic pulse-echo contact thickness measurement [7]. Recording the probe, couplant, calibration block and surface condition with each twin makes the next survey a fair comparison."
+   ]
+  },
+  {
+   "id": "system",
+   "h2": "One refining system, one reporting format",
+   "paragraphs": [
+    "Because the three HELLENiQ refineries are operated as one system [1], inspection engineers may compare data from Attica with data from Thessaloniki. A consistent twin layout helps them do that quickly.",
+    "The practical step is to agree, once, how tanks are gridded, how circuits are split and how bundles are numbered, then require every contractor to deliver CSV files in that form. The owner can keep the twins in its own free account, so the history stays with the asset whichever contractor holds the next turnaround. Without that agreement, each new contractor tends to start its own numbering, and the first job of every turnaround becomes reconciling last time's sketches with this time's spreadsheet."
+   ]
+  },
+  {
+   "id": "utilities",
+   "h2": "Boilers and condensers",
+   "paragraphs": [
+    "Refineries need steam generation and cooling. Boiler tube and condenser tube readings fit the built-in boiler and condenser models, so utility surveys can be shown in 3D without a custom model.",
+    "Utilities are often inspected on a different schedule from the process units. A saved twin lets the next crew read the same elevations or tube positions at the next outage, which is what makes a comparison possible. A boiler twin built in one outage becomes the checklist for the next: same rows, same elevations, same nominal."
+   ]
+  },
+  {
+   "id": "ships",
+   "h2": "Perama ship repair and port steel: outside the built-in models",
+   "paragraphs": [
+    "PPA's floating docks at Perama took an expected 150 vessels in 2022, up from 69 in 2016, and maintenance of the Piraeus I dock alone replaced nearly 400 tonnes of plates and stiffeners [3]. In 2025, ship repair revenue fell 7.2% after one dock spent four months in maintenance [4]. Hull and dock gauging is therefore a steady local market.",
+    "Ship hulls, floating docks and container cranes are not among the five built-in models. A contractor holding a suitable GLB model can upload it as a custom model, but how readings are placed on a custom model is not described here, so test it with a trial file first. For class work, the classification society will normally still require its own gauging report format, and ships fall outside the EU Pressure Equipment Directive in any case [5]."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Rules, programmes and where the twin fits",
+   "paragraphs": [
+    "New onshore pressure equipment above 0.5 bar is designed and built under Directive 2014/68/EU, which does not cover ships or pipelines beyond an installation's last isolation device [5]. Once a refinery vessel or line is in service, its inspection is governed by Greek national requirements together with the operator's integrity programme; confirm the applicable intervals with the operator rather than assuming them.",
+    "Within that framework the twin is presentation, not judgement. It can accompany the NDT report into the operator's review, but the decision on what a reading means stays with the inspection engineer. Ask the operator early whether it wants the twin PDF, the raw CSV or both.",
+    "Equally, the twin cannot stand in for a technician's report. The ultrasonic report still records the instrument, probe, calibration and procedure; the twin is a visual layer laid over the same numbers, and both should reach the operator together."
+   ]
+  },
+  {
+   "id": "files",
+   "h2": "Keeping turnaround uploads clean",
+   "paragraphs": [
+    "Turnarounds on the Thriasian plain run against tight deadlines. Build each twin the evening the readings are taken, so that a value wildly out of line with its neighbours can be re-read before the equipment is closed. The rules below cover most upload problems."
+   ],
+   "bullets": [
+    "Agree course numbering (h1, h2 ...) and the S1 position with the owner, and do not change them between surveys.",
+    "One file per tank, circuit or bundle, each with its own nominal.",
+    "Save to CSV; the upload does not read .xlsx.",
+    "Check that Greek locale settings have not turned decimal points into commas.",
+    "Take nominal thickness from design data, not from the thinnest reading.",
+    "Keep the uploaded CSV with the job file as the raw record."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Setting the bands with the operator's inspector",
+   "paragraphs": [
+    "The minor, moderate, severe and critical limits are colours, not acceptance criteria. Ask the refinery's inspection engineer which alert thresholds the site uses, set the bands to those values, and state them on the PDF so nobody reads a default as a verdict.",
+    "For a repeat survey, build a new twin and set it beside the saved one. Each shows loss against nominal; the rate between them, remaining life and the next inspection date are for the engineer to determine."
+   ]
+  },
+  {
+   "id": "firms",
+   "h2": "For Attica NDT firms and asset owners",
+   "paragraphs": [
+    "Greek technicians are normally certified to ISO 9712 [6], and each twin PDF should name the technician and certificate behind the readings. Firms bringing new staff into thickness work can use [online Level I and II NDT courses](https://atlantisndt.com/ndt-training-online) to cover theory, then sit the practical and written examinations with an ISO 9712 certification body.",
+    "Contractors asked for a written technique for repeat tank or bundle surveys can commission remote [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) from Atlantis NDT, which owns NDT-Connect and has no office in Greece. Buyers can [find NDT providers](/find-providers) or [request a service](/request-service), and local firms can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Piraeus-area contractors?",
+   "a": "NDT providers and oil and gas asset owners can try it free at dt.atlantisndt.com after signing up at https://portal.atlantisndt.com/web/signup."
+  },
+  {
+   "q": "Can I gauge a ship hull and show it on the twin?",
+   "a": "Ship hulls are not a built-in model. A custom GLB can be uploaded, but test how readings display before offering it, and expect class to want its own report format."
+  },
+  {
+   "q": "Which model suits a Megara crude tank?",
+   "a": "The storage tank model, with Location rows (h1, h2 ...) and S1 to Sn columns around the shell [1]."
+  },
+  {
+   "q": "Can I upload an Excel file?",
+   "a": "No. Save it as CSV first."
+  },
+  {
+   "q": "Does the twin calculate remaining life or corrosion rate?",
+   "a": "No. It does not calculate remaining life, corrosion rate, minimum thickness or inspection intervals; the operator's engineer does."
+  },
+  {
+   "q": "How should exchanger tube readings be laid out?",
+   "a": "Five columns: tube ID, axial position, clock position, nominal and measured."
+  },
+  {
+   "q": "Can the owner keep the twins rather than the contractor?",
+   "a": "Yes. The owner can open its own free account and require contractors to deliver CSV files in an agreed layout, then build or check each twin itself."
+  },
+  {
+   "q": "Do the colour bands show whether a tank passes?",
+   "a": "No. The bands are adjustable display limits. Acceptance is decided by the operator's inspection engineer under its programme."
+  },
+  {
+   "q": "What exports are available?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "HELLENiQ ENERGY: Refining, supply and trading",
+   "url": "https://www.helleniqenergy.com/en/energeia/diylisi-efodiasmos-emporia-himika"
+  },
+  {
+   "title": "FreshPlaza: Piraeus port container volumes rise to 5.6 million TEUs",
+   "url": "https://www.freshplaza.com/asia/article/9837143/piraeus-port-container-volumes-rise-to-5-6-million-teus/"
+  },
+  {
+   "title": "Hellenic Shipping News: PPA infrastructure upgrade works at the Perama Ship Repair Zone completed",
+   "url": "https://www.hellenicshippingnews.com/ppa-s-a-infrastructure-upgrade-and-reconstruction-works-at-the-perama-ship-repair-zone-successfully-completed/"
+  },
+  {
+   "title": "PPA S.A.: Financial results for fiscal year 2025",
+   "url": "https://www.olp.gr/en/news/press-releases/ppa-s-a-financial-results-for-fiscal-year-2025-further-increase-in-revenue-and-ebitda-stable-dividend-policy"
+  },
+  {
+   "title": "Directive 2014/68/EU (Pressure Equipment Directive), Article 1: scope",
+   "url": "https://www.legislation.gov.uk/eudr/2014/68/article/1/data.htm"
+  },
+  {
+   "title": "ISO 9712:2021 Non-destructive testing: qualification and certification of NDT personnel",
+   "url": "https://www.iso.org/standard/75614.html"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "EEMUA Publication 159 — Above ground flat bottomed storage tanks: a guide to inspection, maintenance and repair (contents)",
+   "url": "https://eemua.org/getattachment/fd947871-3ac5-40cc-86d8-28f00a82d9fe/Contents-EEMUA-Publication-159-Edition6-April-2025.pdf"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Genoa",
+   "href": "/digital-twin-reporting/genoa-it"
+  },
+  {
+   "name": "Trieste",
+   "href": "/digital-twin-reporting/trieste-it"
+  },
+  {
+   "name": "Marseille",
+   "href": "/digital-twin-reporting/marseille-fr"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Piraeus",
+   "href": "/ndt-services/piraeus-gr"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  }
+ ]
+}

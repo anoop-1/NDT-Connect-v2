@@ -1,0 +1,294 @@
+{
+ "slug": "fort-worth-tx",
+ "kind": "city",
+ "city": "Fort Worth",
+ "region": "Texas",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Gas Pipeline, Boiler and Tank Reporting in Fort Worth, Texas",
+ "metaTitle": "Digital Twin Gas & Boiler Reporting in Fort Worth, TX",
+ "description": "Digital twin thickness reporting for Barnett Shale gas lines, compressor stations, tanks and plant boilers in Fort Worth. Load UT CSVs, see wall loss in 3D.",
+ "quickAnswer": "Fort Worth is known for aerospace, but the equipment that suits a thickness twin here is mostly underground and in utility plants. The Barnett Shale lies beneath the city and covers about 5,000 square miles [8], with gathering lines, compressor stations and tanks serving its wells. Factories, hospitals and plants also run boilers that Texas inspects on 12-, 24- or 36-month certificate cycles [7]. Digital Twin Reporting by Atlantis NDT lets contractors load UT readings as CSV and see wall loss on 3D pipeline, tank, boiler, exchanger and condenser models, free with an Atlantis account.",
+ "keyFacts": [
+  {
+   "label": "Gas field",
+   "value": "Barnett Shale: about 5,000 sq mi under Fort Worth and at least 17 counties [8]"
+  },
+  {
+   "label": "Wells",
+   "value": "More than 16,000 producing wells in the field [8]"
+  },
+  {
+   "label": "Aerospace",
+   "value": "Lockheed Martin F-35 plant, about 19,000 employees [1]"
+  },
+  {
+   "label": "Boiler rule",
+   "value": "Texas certificate inspections every 12, 24 or 36 months [7]"
+  },
+  {
+   "label": "Training",
+   "value": "Tarrant County College NDT program at Alliance [4]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Gas gathering",
+  "Compressor stations",
+  "Storage tanks",
+  "Industrial boilers",
+  "Chillers and condensers"
+ ],
+ "sections": [
+  {
+   "id": "scope",
+   "h2": "Where thickness twins fit in an aerospace city",
+   "paragraphs": [
+    "Fort Worth's best-known inspection work is on flight hardware. Lockheed Martin's F-35 plant has about 19,000 local employees and delivered 191 jets in 2025 [1], and Bell is putting up a new Alliance plant, about $632 million, to make MV-75 rotor blades and transmissions [2][3]. Parts like these are inspected for cracks, disbonds and porosity to aerospace specifications. They are not thinning assets, and they are not what a thickness twin is for.",
+    "The twin is for fixed equipment whose wall gets thinner over years of service: pipelines, storage tanks, heat exchangers, boilers and condensers. Fort Worth has a large amount of that equipment, much of it tied to natural gas and to the utility plants that keep factories, campuses and hospitals running. This page covers how those surveys are loaded, compared and reported."
+   ],
+   "table": {
+    "caption": "Fort Worth equipment and twin fit",
+    "head": [
+     "Equipment",
+     "Context",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Gas gathering and transmission lines",
+      "Barnett Shale field under the city [8]",
+      "Pipeline"
+     ],
+     [
+      "Compressor station piping",
+      "Serving field production",
+      "Pipeline or custom GLB"
+     ],
+     [
+      "Condensate and produced water tanks",
+      "Well sites and stations",
+      "Storage tank"
+     ],
+     [
+      "Plant and campus boilers",
+      "Texas certificate program [7]",
+      "Boiler"
+     ],
+     [
+      "Chiller and turbine condensers",
+      "Factory and power utilities",
+      "Condenser"
+     ],
+     [
+      "Airframes, rotor blades, gears",
+      "Lockheed, Bell [1][2]",
+      "Not a thickness-twin use"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "barnett",
+   "h2": "The Barnett Shale under the city",
+   "paragraphs": [
+    "The Barnett Shale underlies Fort Worth itself and spreads across about 5,000 square miles and at least 17 counties [8]. Much of its gas sits beneath the city, and large parts of the field lie in the urban Dallas-Fort Worth area [8]. The field has had more than 16,000 producing wells [8], and a 42-inch transmission line through Hill County was built to help move its gas [8].",
+    "Every one of those wells feeds a network of gathering lines, separators, dehydrators, compressor stations and tanks. Much of that equipment is now well into its service life. Gas with water, carbon dioxide or sand in it can thin pipe walls at low points, bends and control valves, and the only way to see the trend is to measure the same places again and again. That repeated measurement is exactly what a saved twin is good at holding.",
+    "Ownership changes add a records problem. Gathering systems and stations in older fields are often bought and sold, and survey files do not always travel with the assets. An operator that keeps its thickness history in saved twins, with exported CSV or JSON copies in its own files, can hand a complete history to the next owner or reload old data into a fresh account without retyping it."
+   ]
+  },
+  {
+   "id": "lines",
+   "h2": "Gathering and transmission pipe on the pipeline model",
+   "paragraphs": [
+    "Field crews in the Barnett typically measure pipe at excavations, at above-ground risers and at station tie-ins. The pipeline model takes those readings in the order they are recorded along the pipe. Set a convention for each job: start at a girth weld or flange, step along at a fixed spacing and read at set clock positions around the circumference.",
+    "Name each twin by line identifier and location, for example a valve site or station number. If the same spot is measured again after a few years, upload the new survey to the same model and the comparison is immediate. Keep the nominal wall honest: if a section was replaced with heavier pipe, record that, because loss is always calculated against the nominal you enter.",
+    "Urban drilling adds a practical constraint. Many Fort Worth pads and lines sit near homes and roads, so excavations are short and access windows tight. Recording readings straight into a CSV layout on site saves a second visit when something was missed. Add a photograph of each excavation with the start point marked, and note the coating type and its condition, since both affect how readings are taken and how the next crew finds the same spots."
+   ]
+  },
+  {
+   "id": "stations",
+   "h2": "Compressor and processing station piping",
+   "paragraphs": [
+    "Compressor discharge piping, scrubbers, coolers and dehydration skids concentrate damage in a small footprint. Readings are dense and the geometry is busy, which makes a generic straight-pipe model a poor fit. If the operator has a 3D layout of the station, export the relevant spools as GLB and load the readings onto that model so the reviewer sees the real header and branch arrangement.",
+    "Gas processing plants that hold 10,000 pounds or more of flammable gas or liquid in one place fall under OSHA process safety management [6]. The rule asks that each inspection be documented with its date, the name of the person who did it, the equipment's identifier, a description of the test and the results [6]. Build those fields into every twin report: equipment tag as the twin name, date and technician in the report, and the signed NDT report with gauge and calibration details alongside the PDF.",
+    "Air coolers and shell-and-tube gas coolers at these sites can go on the heat exchanger model, with tube ID, axial position, clock position, nominal and measured columns in the CSV."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Condensate and water tanks",
+   "paragraphs": [
+    "Well pads and stations store condensate and produced water in steel tanks, and water service in particular attacks shell and floor plates. The storage tank model reads shell data as a Location column (h1, h2 and so on) with reading columns S1, S2 and onward around the shell.",
+    "For small field tanks, a simple grid works: one row per course or fixed height, a handful of bearings starting from the inlet nozzle. Write the datum in the report. Save the spreadsheet as CSV before uploading, because .xlsx files are not accepted directly.",
+    "Floor data from out-of-service inspections is usually reported separately as a plate map. If the owner wants floor results shown in 3D, a custom GLB model of the tank with a defined floor grid can carry them; otherwise keep the twin to the shell and attach the floor map to the signed report. Either way, write down which tanks were measured full and which empty, because liquid level can affect access to the lower courses."
+   ]
+  },
+  {
+   "id": "boilers",
+   "h2": "Boilers in factories, campuses and hospitals",
+   "paragraphs": [
+    "Fort Worth's factories, universities, hospitals and office campuses run steam and hot water boilers. In Texas, certificate inspections come every 12, 24 or 36 months depending on boiler type, and certificates of operation run from one to three years [7]. Each boiler is inspected internally where applicable and externally at installation and after, and non-certificate inspections can be more frequent [7].",
+    "When an inspector or owner asks for tube or shell thickness checks, the boiler model gives those readings a 3D home. Use one twin per boiler, keep the reading grid the same each cycle, and send the PDF report into the boiler file. The comparison with the previous cycle is then ready before the next certificate inspection.",
+    "Fire-tube and water-tube boilers need different grids. On a fire-tube unit, shell and tube sheet readings are taken from outside or from the water side during an internal; on a water-tube unit, readings run along waterwall tubes at fixed elevations. Decide which you are recording and keep it the same each cycle, so the color map compares like with like."
+   ]
+  },
+  {
+   "id": "condensers",
+   "h2": "Chillers and condensers",
+   "paragraphs": [
+    "Large factories and campuses cool with chillers whose condensers are shell-and-tube units with copper or copper-alloy tubes. Eddy current surveys of those tubes produce wall loss values per tube and per position, which load on the condenser model in the same five-column layout used for exchangers.",
+    "Plugged tubes should stay in the file with a note rather than disappearing from the CSV, so the next survey does not look like data is missing. Keep one twin per condenser and the tube numbering identical to the tubesheet map.",
+    "Turbine condensers at any on-site cogeneration or power plant follow the same pattern on a larger scale. Their tube counts run into the thousands, so a consistent CSV export from the eddy current software, with tube IDs matching the plant's map, matters more than any other step. Check a few rows by hand against the tubesheet drawing before the full upload, because a numbering offset of one row moves every finding to the wrong tube."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Band thresholds and what the tool does not do",
+   "paragraphs": [
+    "Each reading is shaded by wall loss against nominal in four adjustable bands: minor, moderate, severe and critical. Agree the thresholds with the owner, print them in the report and keep them the same for every survey of the same equipment.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals, and it does not stand in for anyone's engineering judgment. Those calculations belong to the qualified inspector or engineer under the code or procedure that applies. A critical reading flags where to look first; it does not decide whether equipment stays in service."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A field survey that ends in a twin",
+   "paragraphs": [
+    "For a Barnett station or a plant boiler, the sequence is much the same:"
+   ],
+   "bullets": [
+    "Collect the asset list, identifiers and nominal thicknesses from the owner.",
+    "Agree the grid, datum and band thresholds before the crew leaves the yard.",
+    "Record readings in the layout for the chosen model and save the sheet as CSV.",
+    "Upload to the named twin and compare with the previous survey.",
+    "Export the PDF report, the data as CSV or JSON, and the model as a GLB download.",
+    "Send everything with the signed NDT report and keep the twin saved for the next round."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Procedures, people and records",
+   "paragraphs": [
+    "Fort Worth has a local NDT training pipeline: Tarrant County College teaches NDT at its Alliance campus near the airport, and it points out that certification itself is handled by each employer [4]. Firms building a thickness-survey service around gas and utility work need a [written practice](https://atlantisndt.com/ndt-written-practice-development) that covers how technicians are qualified, and smaller companies without their own Level III can use an [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) to set up and audit that program.",
+    "Any radiography on these jobs requires Texas DSHS licensing and certified radiographers under 25 TAC §289.255 [5]. Ultrasonic thickness gauging itself does not involve any radiation source, which is one reason UT surveys are often the first data loaded into a twin."
+   ]
+  },
+  {
+   "id": "start",
+   "h2": "Start free in Fort Worth",
+   "paragraphs": [
+    "Digital Twin Reporting is free to try for NDT providers and oil and gas asset owners. [Create a free Atlantis account](https://portal.atlantisndt.com/web/signup) and open the tool at [dt.atlantisndt.com](https://dt.atlantisndt.com). Twins are saved to your account, and a custom GLB upload covers equipment the built-in models do not.",
+    "To find local capacity, see [NDT services in Fort Worth](/ndt-services/fort-worth-tx), use [find providers](/find-providers) or [request an inspection](/request-service). Fort Worth inspection companies can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Fort Worth users?",
+   "a": "Yes. It is free to try for NDT providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I use it for F-35 or rotor blade parts?",
+   "a": "No. It holds thickness readings on fixed equipment: tanks, exchangers, pipelines, boilers, condensers and custom GLB models of plant equipment."
+  },
+  {
+   "q": "Is the Barnett Shale really under Fort Worth?",
+   "a": "Yes. The formation underlies the city and about 5,000 square miles across at least 17 counties [8]."
+  },
+  {
+   "q": "How often are boilers inspected in Texas?",
+   "a": "Certificate inspections come every 12, 24 or 36 months depending on boiler type [7]."
+  },
+  {
+   "q": "Does the twin calculate corrosion rate or remaining life?",
+   "a": "No. It shows wall loss against nominal. Corrosion rate, remaining life, minimum thickness and intervals are the qualified inspector's calculations."
+  },
+  {
+   "q": "Can I upload .xlsx files?",
+   "a": "No. Save the sheet as CSV first."
+  },
+  {
+   "q": "What does the client receive?",
+   "a": "A PDF report, the data as CSV or JSON, and the 3D model as a GLB download."
+  }
+ ],
+ "references": [
+  {
+   "title": "Lockheed Martin — Secretary of War visits F-35 production facility (19,000 Fort Worth employees, 191 jets in 2025)",
+   "url": "https://news.lockheedmartin.com/2026-01-12-Secretary-of-War-Visits-Lockheed-Martin-F-35-Production-Facility"
+  },
+  {
+   "title": "Hillwood — Bell prepares to begin construction on Alliance factory for Army helicopter parts",
+   "url": "https://www.hillwood.com/?p=2314"
+  },
+  {
+   "title": "Dallas Innovates — Bell Textron set to build $632M Army assault aircraft parts factory in north Fort Worth",
+   "url": "https://dallasinnovates.com/bell-textron-all-set-to-build-a-632m-army-assault-aircraft-parts-factory-in-north-fort-worth/"
+  },
+  {
+   "title": "Tarrant County College — Nondestructive Inspection, Testing and Evaluation (Alliance)",
+   "url": "https://www.tccd.edu/academics/courses-and-programs/programs-a-z/credit/nondestructive-inspection-testing-evaluation/index.html"
+  },
+  {
+   "title": "Texas DSHS — 25 TAC §289.255, industrial radiography rules (PDF)",
+   "url": "https://www.dshs.texas.gov/sites/default/files/radiation/pdffiles/Rules/289.255%20Radiation%20Safety%20Requirements%20and%20Licensing%20and%20Registration%20Procedures%20for%20Industrial%20Radiography.pdf"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119, Process safety management of highly hazardous chemicals",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "Texas Department of Licensing and Regulation — Boiler Safety Frequently Asked Questions",
+   "url": "https://www.tdlr.texas.gov/boilers/blrfaq.htm"
+  },
+  {
+   "title": "Wikipedia — Barnett Shale",
+   "url": "https://en.wikipedia.org/wiki/Barnett_Shale"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Oklahoma City",
+   "href": "/digital-twin-reporting/oklahoma-city-ok"
+  },
+  {
+   "name": "Wichita",
+   "href": "/digital-twin-reporting/wichita-ks"
+  },
+  {
+   "name": "San Antonio",
+   "href": "/digital-twin-reporting/san-antonio-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Fort Worth",
+   "href": "/ndt-services/fort-worth-tx"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

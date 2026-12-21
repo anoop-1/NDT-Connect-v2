@@ -1,0 +1,318 @@
+{
+ "slug": "halifax-ns",
+ "kind": "city",
+ "city": "Halifax",
+ "region": "Nova Scotia",
+ "country": "Canada",
+ "countrySlug": "canada",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Boiler, Tank and Pipe Reporting in Halifax, Nova Scotia",
+ "metaTitle": "Digital Twin Boiler & Tank Reports in Halifax, NS",
+ "description": "Digital twin thickness reporting for Halifax boilers, pressure systems, harbour fuel tanks and Atlantic refinery work. Upload UT CSVs and see wall loss in 3D.",
+ "quickAnswer": "Halifax has no refinery cluster, so its thickness-twin work is spread across boilers and pressure systems regulated under Nova Scotia's Technical Safety Act [4], fuel and terminal tanks around the harbour, and turnaround work at Irving Oil's 318,000 barrel-per-day Saint John refinery in New Brunswick [7]. The city's largest inspection employer, Irving's Halifax Shipyard [1], builds naval ships, which are not a twin use. Digital Twin Reporting by Atlantis NDT is free to try: load UT readings as CSV and see wall loss colour-coded on a 3D model.",
+ "keyFacts": [
+  {
+   "label": "Pressure equipment",
+   "value": "Boiler systems, pressure systems and refrigeration under the Technical Safety Act [4]"
+  },
+  {
+   "label": "Regional refinery",
+   "value": "Irving Oil Saint John, 318,000 b/d [7]"
+  },
+  {
+   "label": "Shipyard",
+   "value": "Irving Halifax Shipyard, 2,400+ shipbuilders [1]"
+  },
+  {
+   "label": "Port",
+   "value": "13 fixed-day weekly services [2]"
+  },
+  {
+   "label": "Certification",
+   "value": "CAN/CGSB-48.9712 through NRCan [5]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Boilers and pressure systems",
+  "Harbour fuel tanks",
+  "Refinery turnarounds",
+  "Steam and process piping",
+  "Condensers"
+ ],
+ "sections": [
+  {
+   "id": "fit",
+   "h2": "What a thickness twin is for in Halifax",
+   "paragraphs": [
+    "Halifax's industrial base is maritime. The biggest industrial employer on the harbour is Irving's shipyard, which builds warships for the Royal Canadian Navy and counts upward of 2,400 shipbuilders on staff [1]; the container port beside it offers 13 scheduled weekly services [2]. Most of the NDT done for those customers is weld examination on new hull blocks and fatigue checks on cranes, which are not wall-thickness jobs and do not belong on a tank or pipeline twin.",
+    "The thickness work that does suit the tool is quieter and more scattered. Hospitals, universities, food and fish plants, utilities and factories across the region run boilers, pressure vessels and refrigeration systems. Fuel and chemical terminals around the harbour have storage tanks and transfer piping. And many Halifax crews travel for refinery and mill turnarounds elsewhere in Atlantic Canada. Each of those produces readings that can be loaded onto the twin's storage tank, heat exchanger, pipeline, boiler or condenser models."
+   ],
+   "table": {
+    "caption": "Halifax-area assets and twin fit",
+    "head": [
+     "Asset",
+     "Detail",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Boilers and pressure systems",
+      "Regulated under the Technical Safety Act [4]",
+      "Boiler, custom GLB"
+     ],
+     [
+      "Harbour fuel and chemical tanks",
+      "Port terminals",
+      "Storage tank"
+     ],
+     [
+      "Transfer and steam piping",
+      "Terminals and plants",
+      "Pipeline"
+     ],
+     [
+      "Refinery equipment",
+      "Saint John, 318,000 b/d [7]",
+      "Pipeline, heat exchanger, storage tank, boiler"
+     ],
+     [
+      "Naval hull blocks",
+      "Halifax Shipyard [1]",
+      "Not a thickness-twin use"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tsa",
+   "h2": "Boilers and pressure systems under the Technical Safety Act",
+   "paragraphs": [
+    "Pressure equipment in the province is governed by the Technical Safety Act of 2008, whose scope runs from boiler plants and pressure systems to refrigeration, cranes and fuel systems [4]. In practice that brings the steam plants of institutions and industry across the Halifax region into a cycle of jurisdictional inspection, repairs and alterations.",
+    "NDT companies supply the thickness readings and weld examinations that support those inspections. The boiler model lets each unit keep its own twin, with drum, header and tube readings loaded after every outage. An owner who has faced a surprise tube failure can then see at a glance which tube rows or header sections have lost the most metal over several years, and plan the next survey around them.",
+    "Older steam distribution systems, hot water boilers and air receivers are common around the harbour. A first baseline survey loaded onto a twin gives the owner something to compare against next time, instead of a one-off list of numbers in a file nobody can find. Odd-shaped receivers and refrigeration vessels can be modelled with a custom GLB built from the drawing."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Harbour tanks and transfer lines",
+   "paragraphs": [
+    "Fuel and chemical terminals around the harbour hold storage tanks and the piping that links them to ships and trucks. Shell surveys record thickness by height and position. The storage tank model reads a Location column with rows h1, h2 and onward and reading columns S1 to Sn. Fix S1 to a marked datum, decide whether each h row is a course or a height band, and enter the nominal thickness for each course.",
+    "Salt air and fog work hardest on the outside of tanks and lines near the water, at the bottom course where water sits, and under damaged insulation. Give supports, clamps and low points their own rows in the pipeline CSV so a cluster of loss at supports shows clearly on the model instead of being averaged away.",
+    "The owner's integrity program sets the inspection standard for each tank; the twin does not set scope or intervals, it shows where the measured metal is thin."
+   ]
+  },
+  {
+   "id": "refinery",
+   "h2": "Saint John turnarounds and Atlantic work",
+   "paragraphs": [
+    "Many Halifax technicians spend weeks each year away from home. Across the Bay of Fundy, Irving Oil's Saint John plant is the biggest refinery in Atlantic Canada, listed at 318,000 barrels per day [7]. Its turnarounds, along with pulp mills and power stations around the Atlantic provinces, draw crews from Nova Scotia.",
+    "Refinery work maps directly onto the twin. Piping circuits go on the pipeline model in CML order, one circuit per twin. Exchanger tube results go on the heat exchanger model as a CSV with five columns: tube ID, axial position, clock position, nominal and measured. Tank shell grids go on the storage tank model. A contractor that delivers data in that shape gives the refinery a set of files that drop straight onto existing models at the next turnaround."
+   ],
+   "table": {
+    "caption": "Tube CSV columns",
+    "head": [
+     "Column",
+     "Content"
+    ],
+    "rows": [
+     [
+      "Tube ID",
+      "Number from the tubesheet map"
+     ],
+     [
+      "Axial position",
+      "Distance from the reference tubesheet"
+     ],
+     [
+      "Clock position",
+      "Angle around the tube"
+     ],
+     [
+      "Nominal",
+      "Design wall"
+     ],
+     [
+      "Measured",
+      "Reported wall"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "outage",
+   "h2": "Planning a boiler outage survey for a twin",
+   "paragraphs": [
+    "Many Halifax boilers are small to medium units in institutions and plants that can only come offline for a few days a year. That makes the survey plan important: decide in advance which drum sections, headers and tube rows will be read, mark the points on a sketch, and number them the same way every time. The boiler model will then show each year's readings at the same places.",
+    "A useful starting grid covers the areas where damage usually concentrates: tubes nearest the burner, the lower waterwall, the steam drum near the waterline and the economizer inlet. Add points where earlier surveys found low values or where repairs were made. Record the nominal for each component so wall loss is measured against the right figure.",
+    "After the outage, export the PDF report and data files for the owner and the inspector. Over three or four outages the twin becomes a clear record of which parts of the boiler are wearing, which helps the owner budget for tube replacements before they become emergencies."
+   ]
+  },
+  {
+   "id": "condensers",
+   "h2": "Condensers and coolers on salt water",
+   "paragraphs": [
+    "Plants near the harbour often cool with sea water, and condenser and cooler tubes see erosion, pitting and fouling as a result. Eddy current or IRIS results can be loaded onto the condenser model in the same five-column layout used for exchangers, one twin per shell, with tube numbering copied exactly from the tubesheet map.",
+    "When the next outage's survey goes on the same model, it is easy to see whether damage is bunching at the inlet end, in one pass or near the support plates, and whether newly thinned tubes sit next to tubes plugged last time. That makes plugging and retubing decisions easier to explain to the owner, though the decision itself rests with the owner's engineer."
+   ]
+  },
+  {
+   "id": "ships",
+   "h2": "Shipyard and offshore: where the tool stops",
+   "paragraphs": [
+    "Naval construction at the Halifax Shipyard produces weld inspection records tied to procedures, welders and acceptance criteria [1]. Hull thickness gauging for class surveys on visiting ships is done by firms the classification society has approved, to its own rules. The twin has no built-in hull model, and it is not a substitute for a class report or a naval inspection record.",
+    "Since early 2025 the offshore regulator has carried the name Canada-Nova Scotia Offshore Energy Regulator, with a remit that now takes in renewables as well as petroleum [3]. Onshore fabrication yards and support bases serving offshore projects have boilers, tanks and piping that fit the twin, but offshore structures and subsea equipment are outside its built-in models."
+   ]
+  },
+  {
+   "id": "weather",
+   "h2": "Weather, data quality and changing crews",
+   "paragraphs": [
+    "Halifax's maritime climate makes outdoor readings harder. Wet surfaces wash couplant away, condensation forms on cold steel, and readings through damaged coating can drift. A twin shows a bad reading in the same strong colour as a real one, so the quality of the CSV matters more than the 3D view.",
+    "Note on the report whether readings were taken through paint or on bare metal, the gauge mode used and the surface temperature. When a value jumps sharply against the previous survey, mark it for a recheck rather than letting it stand on the model as a finding. Plan outdoor tank and piping surveys for calmer months where the owner's program allows.",
+    "Because Atlantic Canada's NDT workforce moves between jobs and provinces, an owner rarely sees the same crew twice. That is the main reason thickness histories fall apart. The fix is to keep the reference fixed: issue a CSV template, a datum for each tank, a tube map for each bundle and agreed band thresholds, and write them into the purchase order. Each new crew then uploads to the existing twin and the comparison with last time is immediate.",
+    "At handover, ask for the PDF report, the readings as CSV or JSON and the 3D model as GLB, filed with the signed NDT reports and the technicians' certificates. Contractors can keep their own copies of the twins in their accounts so a return visit starts with the grid already in place."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Colour bands, certification and the inspector's job",
+   "paragraphs": [
+    "Each reading is coloured by wall loss against nominal in four adjustable bands: minor, moderate, severe and critical. Agree thresholds with the owner, record them in the report and keep them the same for each survey. The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals; those belong to the qualified inspector working under the code and the jurisdiction's rules.",
+    "The technicians taking these readings hold NRCan certification to CAN/CGSB-48.9712, Canada's version of ISO 9712 [5]. The closure of the standards board that published it has not stopped the scheme, according to NRCan [8], and CWB Group, the other accredited body, has told certificate holders the same [9]. Candidates from Nova Scotia train and sit exams out of province, since NRCan's lists show no recognized school or exam centre in the province itself [10][11]. If profile radiography supplies readings, the operator needs a CNSC exposure device operator certificate [6]. Candidates who want to study method theory before travelling for practical training can use Atlantis NDT's [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online), confirming first with NRCan how the hours count."
+   ]
+  },
+  {
+   "id": "start",
+   "h2": "Workflow and getting started in Halifax",
+   "paragraphs": [
+    "A typical job: collect tags, drawings and nominal thicknesses; fix the grid, datum and bands; record readings in the model layout and save the spreadsheet as CSV (direct .xlsx upload is not supported); upload to the named twin and check for keying errors on site; then export the PDF report, data files and GLB model. Leave the twin saved for the next survey.",
+    "Digital Twin Reporting by Atlantis NDT is free to try for NDT providers and asset owners. Open [Digital Twin Reporting](https://dt.atlantisndt.com) or [create a free Atlantis account](https://portal.atlantisndt.com/web/signup). Halifax companies that also run an employer-based ASNT program for defence or export work can get [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) support remotely; Atlantis has no Halifax office. For local capacity see [find providers](/find-providers) or [request an inspection](/request-service); Halifax NDT firms can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free in Nova Scotia?",
+   "a": "Yes. NDT providers and asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Which Halifax equipment fits it?",
+   "a": "Boilers, pressure vessels and refrigeration systems under the Technical Safety Act [4], harbour tanks and piping, condensers, and refinery equipment on Atlantic turnarounds such as Saint John [7]."
+  },
+  {
+   "q": "Can I use it for naval ships or class hull gauging?",
+   "a": "No. The models are a storage tank, heat exchanger, pipeline, boiler and condenser, plus custom GLB upload for fixed equipment. Class gauging is done by society-approved firms to class rules."
+  },
+  {
+   "q": "Does it calculate remaining life or corrosion rate?",
+   "a": "No. It shows wall loss against nominal. Those calculations belong to the qualified inspector."
+  },
+  {
+   "q": "Who regulates offshore energy in Nova Scotia?",
+   "a": "The Canada-Nova Scotia Offshore Energy Regulator, formerly the CNSOPB [3]."
+  },
+  {
+   "q": "Where do Nova Scotia technicians take NRCan exams?",
+   "a": "Out of province. the NRCan examination centre list shows none in Nova Scotia, so candidates travel to New Brunswick or Newfoundland and Labrador [11]."
+  },
+  {
+   "q": "Can I upload .xlsx files?",
+   "a": "No. Save the sheet as CSV first."
+  },
+  {
+   "q": "What does the client receive?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "Irving Shipbuilding — Halifax Shipyard (Ships for Canada)",
+   "url": "https://shipsforcanada.ca/"
+  },
+  {
+   "title": "Port of Halifax",
+   "url": "https://www.porthalifax.ca/"
+  },
+  {
+   "title": "Canada-Nova Scotia Offshore Energy Regulator (CNSOER)",
+   "url": "https://cnsoer.ca/"
+  },
+  {
+   "title": "Nova Scotia Legislature — Technical Safety Act (Chapter 10 of the Acts of 2008)",
+   "url": "https://nslegislature.ca/sites/default/files/legc/statutes/technical%20safety.pdf"
+  },
+  {
+   "title": "Natural Resources Canada — NRCan NDT Certification Body: about certification",
+   "url": "https://natural-resources.canada.ca/science-data/non-destructive-testing/about-certification-ndt"
+  },
+  {
+   "title": "Canadian Nuclear Safety Commission — Exposure device operators",
+   "url": "https://www.cnsc-ccsn.gc.ca/eng/nuclear-substances/exposure-device-operators/"
+  },
+  {
+   "title": "Canadian Fuels Association — Refineries in Canada map (November 2025)",
+   "url": "https://www.canadianfuels.ca/wp-content/uploads/2025/12/6934_FUEL_Refineries-Maps-Canada-2025Nov_Eng_final.pdf"
+  },
+  {
+   "title": "NRCan NDTCB — Official clarification concerning the changes at the CGSB (2026)",
+   "url": "https://natural-resources.canada.ca/sites/admin/files/documents/2026-05/8.2.1-083-NRCan-NDTCB-official-clarification-concerning-the-changes-at-the-CGSB-1.pdf"
+  },
+  {
+   "title": "CWB Group — Notice regarding upcoming closure of CGSB",
+   "url": "https://www.cwbgroup.org/about/news/notice-regarding-upcoming-closure-of-cgsb"
+  },
+  {
+   "title": "NRCan — Recognized Training Organizations for NDT certification",
+   "url": "https://natural-resources.canada.ca/science-data/non-destructive-testing/recognized-training-organizations-ndt-certification"
+  },
+  {
+   "title": "NRCan — Authorized Examination Centres for NDT certification",
+   "url": "https://natural-resources.canada.ca/science-data/non-destructive-testing/authorized-examination-centres-ndt-certification"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "New York",
+   "href": "/digital-twin-reporting/new-york-ny"
+  },
+  {
+   "name": "Baltimore",
+   "href": "/digital-twin-reporting/baltimore-md"
+  },
+  {
+   "name": "Sarnia",
+   "href": "/digital-twin-reporting/sarnia-on"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Halifax",
+   "href": "/ndt-services/halifax-ns"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

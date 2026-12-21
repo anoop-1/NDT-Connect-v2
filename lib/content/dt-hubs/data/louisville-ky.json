@@ -1,0 +1,318 @@
+{
+ "slug": "louisville-ky",
+ "kind": "city",
+ "city": "Louisville",
+ "region": "Kentucky",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Chemical Plant and Boiler Reporting in Louisville, Kentucky",
+ "metaTitle": "Digital Twin Chemical & Boiler Reports in Louisville, KY",
+ "description": "Digital twin thickness reporting for Rubbertown chemical plants, boilers, condensers and tanks in Louisville. Upload UT readings as CSV and see wall loss in 3D.",
+ "quickAnswer": "In Louisville the best fit for a thickness twin is Rubbertown, the Ohio River district with 11 large chemical plants [3], where pressure vessels, tanks, piping and relief systems fall under OSHA's mechanical integrity rules [9]. Boilers and condensers at factories, utilities and distilleries add steady outage data. Digital Twin Reporting by Atlantis NDT is free to try: load UT readings as CSV, see wall loss color-coded on a 3D tank, exchanger, pipeline, boiler or condenser model, and export a PDF. Aircraft at UPS Worldport [4] are not a thickness-twin use.",
+ "keyFacts": [
+  {
+   "label": "Chemical district",
+   "value": "Rubbertown: 11 large chemical plants on the Ohio River [3]"
+  },
+  {
+   "label": "History",
+   "value": "Refineries from 1918; WWII synthetic rubber plant [8]"
+  },
+  {
+   "label": "Manufacturing",
+   "value": "About 2,400 manufacturers, 82,500+ employees in the region [5]"
+  },
+  {
+   "label": "Process safety",
+   "value": "OSHA 29 CFR 1910.119 mechanical integrity [9]"
+  },
+  {
+   "label": "Radiography",
+   "value": "Kentucky Radiation Health Branch, 902 KAR 100:100 [6]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Chemical plant piping",
+  "Pressure vessels and tanks",
+  "Industrial boilers",
+  "Condensers and exchangers",
+  "Distillery equipment"
+ ],
+ "sections": [
+  {
+   "id": "fit",
+   "h2": "Louisville plant that suits a thickness twin",
+   "paragraphs": [
+    "Louisville does not have a refinery today, but it has a dense chemical district and a very large base of factories that raise steam. The district's story starts with refineries in 1918 and a synthetic rubber works opened in the war years to supply tire makers [8]. It now counts 11 large chemical plants on the riverbank [3]. Their reactors, columns, storage tanks, piping and heat exchangers are exactly the kind of fixed equipment the twin's built-in models describe.",
+    "The rest of the metro adds boilers and condensers. Some 2,400 manufacturers operate in greater Louisville, with a combined payroll of over 82,500 workers, by the regional development group's tally [5]. Ford's Kentucky Truck Plant covers 500 acres [1] and its Louisville Assembly Plant another 180 next to the airport [2], and GE Appliances is among Kentucky's largest manufacturers [7]. Car bodies and appliances are not twin subjects, but the boiler houses, compressed air receivers and chilled water systems that keep those plants running are.",
+    "Two big local inspection markets fall outside the tool. The UPS air hub at the airport [4] is an aviation operation, and aircraft structure is inspected to manufacturer manuals for cracks and corrosion, not mapped on a tank or pipeline model. Bridges, locks and dams on the river are structural work. The twin is for wall thickness on pressure equipment."
+   ],
+   "table": {
+    "caption": "Louisville assets and twin fit",
+    "head": [
+     "Asset",
+     "Where",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Chemical plant piping and vessels",
+      "Rubbertown, 11 plants [3]",
+      "Pipeline, heat exchanger, custom GLB"
+     ],
+     [
+      "Chemical and fuel storage tanks",
+      "Rubbertown and river terminals",
+      "Storage tank"
+     ],
+     [
+      "Plant boilers",
+      "Ford, GE Appliances and other factories [1][7]",
+      "Boiler"
+     ],
+     [
+      "Steam surface condensers",
+      "Utility and industrial sites",
+      "Condenser"
+     ],
+     [
+      "Aircraft at UPS Worldport",
+      "Airport [4]",
+      "Not a thickness-twin use"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "psm",
+   "h2": "Rubbertown and OSHA mechanical integrity",
+   "paragraphs": [
+    "Where a chemical plant holds a listed highly hazardous chemical above its threshold quantity, the process falls under OSHA's process safety management standard [9]. Its mechanical integrity paragraph covers pressure vessels and storage tanks, piping and valves, relief and vent systems, shutdown systems, controls and pumps, and it expects inspections and tests to follow recognized and generally accepted good engineering practice [9]. For each one, the plant records the date, the inspector, the equipment identifier, what was done and the results [9].",
+    "A twin export is a good way to present the results part of that record, provided the rest travels with it. Use the plant's equipment tag as the twin name, put the survey date and technician in the exported PDF, and file it with the signed UT report listing the gauge, probe and calibration check. An auditor then sees the color map and the evidence for each reading together.",
+    "Plants with a residential neighborhood next to the fence, as Rubbertown has, tend to scrutinize their integrity data closely. A twin that shows several surveys of the same vessel on one model makes it easy to show a review board that thinning at a nozzle has been watched over time, not discovered by surprise."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Corrosive-service piping on the pipeline model",
+   "paragraphs": [
+    "Chemical plant piping often fails in narrow zones: downstream of an injection point, at a mixing tee, on the outside of an elbow, or under wet insulation at a support. Spot readings at a handful of CMLs can miss those patterns. The pipeline model holds one circuit per twin, with readings in line order, so a dense grid of points around an elbow shows up as a colored patch rather than a single number in a table.",
+    "Keep CSV rows in the same order as the CML numbers on the isometric. When a crew adds extra points around a suspect area, give them their own rows with clear location labels instead of merging them into the nearest existing CML. If a section is replaced, start a new twin or label the change, because new pipe against the old history looks like loss has disappeared.",
+    "For complicated layouts, such as a reactor with many nozzles or a column with side draws, a custom GLB model built from the plant's own drawing can carry the readings so the 3D view matches what operators see on site."
+   ]
+  },
+  {
+   "id": "exchangers",
+   "h2": "Heat exchanger and condenser tubes",
+   "paragraphs": [
+    "Chemical plants run many shell-and-tube exchangers, and their tubes see corrosive process fluids on one side and cooling water on the other. When bundles come out for cleaning, eddy current, remote field or IRIS testing reports wall loss by tube and position. The heat exchanger model takes a CSV with five columns: tube ID, axial position, clock position, nominal and measured.",
+    "Steam surface condensers at power and industrial sites use the condenser model in the same way. Ohio River cooling water carries silt and biological fouling, so condenser tube damage often bunches at the inlet end or in particular passes. With one twin per bundle or condenser shell and tube numbering copied exactly from the tubesheet map, the next outage's survey lands on the same model and those clusters are obvious."
+   ],
+   "table": {
+    "caption": "Tube CSV columns",
+    "head": [
+     "Column",
+     "Content"
+    ],
+    "rows": [
+     [
+      "Tube ID",
+      "Row and tube number from the tubesheet map"
+     ],
+     [
+      "Axial position",
+      "Distance from the reference tubesheet"
+     ],
+     [
+      "Clock position",
+      "Orientation around the tube"
+     ],
+     [
+      "Nominal",
+      "Design wall"
+     ],
+     [
+      "Measured",
+      "Wall reported by the technique"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "boilers",
+   "h2": "Factory and utility boilers",
+   "paragraphs": [
+    "With thousands of manufacturers in the region [5], boilers are the most common piece of pressure equipment a Louisville NDT crew will measure. Drum shells, headers, economizer tubes and waterwall tubes are surveyed during planned outages, often in the spring and fall when steam demand drops. The boiler model lets each unit keep its own twin so that every outage's readings sit on the same picture.",
+    "Utility and large industrial boilers also see tube surveys with UT or EMAT across whole waterwall panels. Agree a panel and elevation grid with the owner and keep it fixed, so that a later survey shows whether a band of thinning near the burners or a sootblower lane is getting wider. The boiler's jurisdictional inspection and any decision to replace tubes stay with the commissioned inspector and the owner's engineer."
+   ]
+  },
+  {
+   "id": "distilleries",
+   "h2": "Distilleries, food and beverage plants",
+   "paragraphs": [
+    "Distilleries and food plants around the city run boilers, stills, cookers, heat exchangers, condensers and long steam lines. During the Second World War, alcohol from Louisville distilleries was even piped to a Union Carbide plant in Rubbertown to make butadiene [3], a reminder of how closely the two industries have been tied.",
+    "For these sites the twin's value is mostly in boilers and exchangers: copper and stainless condensers can be loaded tube by tube, and steam piping can go on the pipeline model. Thickness readings on copper stills themselves are possible with the right gauge settings, and a custom GLB model can represent the still's shape. Keep couplant off product-contact surfaces and record any cleaning done after the survey in the report."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Storage tanks, and readings from radiography",
+   "paragraphs": [
+    "Chemical tanks in Rubbertown and fuel tanks at river terminals carry shell thickness data by height and position around the shell. The storage tank model reads a Location column with rows h1, h2 and onward and reading columns S1 to Sn. Decide what each h row means, a course or a height band, fix S1 to a marked datum, and enter the nominal for each course.",
+    "Tanks inside a covered process are part of the plant's mechanical integrity program [9]. Where a tank is a breakout tank on a regulated liquid pipeline, 49 CFR 195.432 adds an inspection at least each calendar year, with no more than 15 months between them, and calls up API Std 653 for the steel tank's integrity [11]. Either way, save the field spreadsheet as CSV before upload; direct .xlsx files are not accepted.",
+    "On insulated small-bore lines, profile radiography is sometimes used to estimate remaining wall without stripping insulation. The twin accepts those values if they are entered as thickness in the CSV, but note the method beside each reading set because its uncertainty differs from a contact UT reading.",
+    "Kentucky licenses radiography crews through its Radiation Health Branch, and 902 KAR 100:100 holds the licensing and safety rules for that work [6]. A crew licensed in another state can work here by reciprocity, paying the same fee a Kentucky licensee would [10]. Check the licence or reciprocity before radiography crews arrive."
+   ]
+  },
+  {
+   "id": "outages",
+   "h2": "Spring and fall outage crunch",
+   "paragraphs": [
+    "Chemical turnarounds and power outages in the Ohio Valley tend to cluster in the milder months, so the same technicians are often booked by plants in three states at once. Under that pressure, thickness data is the first thing to get messy: different crews, different sheet layouts, readings typed up days later. A shared CSV template issued by the owner is a cheap fix. Each crew fills the same columns, uploads to the existing twin, and the owner can compare this year's map with last year's before the unit is boxed up.",
+    "Ask for preliminary uploads daily during the outage rather than one batch at the end. If a band of thinning appears on day two, there is still time to add readings around it or to plan a repair before start-up. Cold surfaces late in the fall season also change ultrasonic velocity, so the report should note surface temperature with each reading set."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Color bands and the inspector's role",
+   "paragraphs": [
+    "Each reading is colored by wall loss against nominal in four adjustable bands: minor, moderate, severe and critical. Set the thresholds with the plant inspection group before the survey, state them in the report, and keep them the same for every survey of that asset.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Under API 510 and 570, or the plant's own standards, those calculations belong to the qualified inspector. Inspectors working toward vessel certification can use [API 510 exam preparation](https://atlantisndt.com/api-510-training). A critical color tells the inspector where to look first; it is not a verdict on the part."
+   ]
+  },
+  {
+   "id": "start",
+   "h2": "Workflow and getting started in Louisville",
+   "paragraphs": [
+    "A typical job: collect tags, drawings and nominal thicknesses from the owner; agree the grid, datum and bands; record readings in the model layout and save as CSV; upload to the named twin and check for keying errors on site; then export the PDF report, the data as CSV or JSON and the model as GLB. Leave the twin saved in the account for the next outage.",
+    "Digital Twin Reporting by Atlantis NDT is free to try for NDT providers and asset owners. Open [Digital Twin Reporting](https://dt.atlantisndt.com) or [create a free Atlantis account](https://portal.atlantisndt.com/web/signup). Contractors that need a written practice to certify the technicians collecting this data can get [written practice development](https://atlantisndt.com/ndt-written-practice-development) support. For local capacity see [NDT services in Louisville](/ndt-services/louisville-ky), use [find providers](/find-providers) or [request an inspection](/request-service), and Louisville NDT firms can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Louisville users?",
+   "a": "Yes. NDT providers and asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Which Louisville assets fit it best?",
+   "a": "Chemical plant piping, vessels, tanks and exchangers in Rubbertown [3], plus boilers and condensers at factories and utilities."
+  },
+  {
+   "q": "Can it be used for aircraft at UPS Worldport?",
+   "a": "No. The models are a storage tank, heat exchanger, pipeline, boiler and condenser, plus custom GLB upload for fixed equipment."
+  },
+  {
+   "q": "Does it calculate remaining life for PSM records?",
+   "a": "No. It shows wall loss against nominal. Remaining life, corrosion rate, minimum thickness and intervals are the inspector's calculations. PSM requires each inspection to be documented with date, inspector, equipment, work and results [9]."
+  },
+  {
+   "q": "How do I load condenser tube data?",
+   "a": "Use a CSV with tube ID, axial position, clock position, nominal and measured columns, one twin per condenser shell."
+  },
+  {
+   "q": "Who licenses radiography in Kentucky?",
+   "a": "The state Radiation Health Branch; its industrial radiography rules are in 902 KAR 100:100 [6]."
+  },
+  {
+   "q": "Can I upload an Excel workbook?",
+   "a": "No. Save it as CSV first."
+  },
+  {
+   "q": "What can I send the client?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "Wikiwand — Kentucky Truck Assembly (employees, area)",
+   "url": "https://wikiwand.com/en/Kentucky_Truck_Plant"
+  },
+  {
+   "title": "Wikipedia — Louisville Assembly Plant",
+   "url": "https://en.wikipedia.com/wiki/Louisville_Assembly_Plant"
+  },
+  {
+   "title": "Wikipedia — Rubbertown, Louisville",
+   "url": "https://en.wikipedia.org/wiki/Rubbertown,_Louisville"
+  },
+  {
+   "title": "Progressive Railroading — UPS freight at its Louisville air hub",
+   "url": "https://progressiverailroading.com/shippers/article.aspx?id=40371"
+  },
+  {
+   "title": "AOL / Courier Journal — Biggest manufacturing businesses in Kentucky",
+   "url": "https://www.aol.com/10-biggest-manufacturing-businesses-kentucky-222403096.html"
+  },
+  {
+   "title": "Kentucky Legislature — 902 KAR 100:100, industrial radiography",
+   "url": "https://apps.legislature.ky.gov/law/kar/902/100/100.pdf"
+  },
+  {
+   "title": "IndustrySelect — Top manufacturing companies in Kentucky",
+   "url": "https://industryselect.com/blog/top-10-manufacturing-companies-in-kentucky"
+  },
+  {
+   "title": "Wikipedia — Rubbertown history",
+   "url": "https://Www.Wikipedia.org/wiki/Rubbertown"
+  },
+  {
+   "title": "OSHA — Process Safety Management, 29 CFR 1910.119",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "Kentucky Legislature — 902 KAR 100:012, fee schedule (reciprocity)",
+   "url": "https://apps.legislature.ky.gov/law/kar/902/100/012reg.pdf"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "St. Louis",
+   "href": "/digital-twin-reporting/st-louis-mo"
+  },
+  {
+   "name": "Chicago",
+   "href": "/digital-twin-reporting/chicago-il"
+  },
+  {
+   "name": "Cleveland",
+   "href": "/digital-twin-reporting/cleveland-oh"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Louisville",
+   "href": "/ndt-services/louisville-ky"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

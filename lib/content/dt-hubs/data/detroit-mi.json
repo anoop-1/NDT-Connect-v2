@@ -1,0 +1,307 @@
+{
+ "slug": "detroit-mi",
+ "kind": "city",
+ "city": "Detroit",
+ "region": "Michigan",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery, Steel and Power Plant Reporting in Detroit, Michigan",
+ "metaTitle": "Digital Twin Refinery & Plant Reports in Detroit, MI",
+ "description": "Digital twin thickness reporting for Marathon Detroit piping and tanks, Dearborn Works pickling lines, Fermi 2 condensers and Michigan boilers. Free to try.",
+ "quickAnswer": "Michigan has one petroleum refinery, Marathon's plant in southwest Detroit, which Marathon rates at 146,000 barrels per calendar day [1]. Its coker, crude and sour-service units, plus the acid pickling line at Cleveland-Cliffs' Dearborn Works [2], the condensers at Fermi 2 [3] and boilers under Michigan's inspection rules [4], produce repeat thickness surveys. Digital Twin Reporting by Atlantis NDT takes those surveys as CSV files and paints the loss onto a 3D shape of the equipment. Trying it costs nothing; working out remaining life or corrosion rate stays with the inspector, because the tool does neither.",
+ "keyFacts": [
+  {
+   "label": "Refinery",
+   "value": "Marathon Detroit, Michigan's only refinery, 146,000 b/cd per Marathon [1]"
+  },
+  {
+   "label": "Crude",
+   "value": "Sweet and heavy sour, including Canadian crude since 2012 [1]"
+  },
+  {
+   "label": "Steel",
+   "value": "Dearborn Works: pickling line, cold mill and galvanizing line running [2]"
+  },
+  {
+   "label": "Nuclear",
+   "value": "Fermi 2 BWR, 3,486 MWt, licensed to March 20, 2045 [3]"
+  },
+  {
+   "label": "Boilers",
+   "value": "Annual internal inspection, extendable to 24 or 36 months with approval [4]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery piping",
+  "Coker units",
+  "Storage tanks",
+  "Pickling lines",
+  "Condensers",
+  "Boilers"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "Detroit equipment that gets surveyed again and again",
+   "paragraphs": [
+    "Thickness data in Detroit comes from a short list of large sites. The biggest is Marathon's refinery at 1001 South Oakwood Avenue, the only petroleum refinery in Michigan [1]. Marathon gives its capacity as 146,000 barrels per calendar day [1]; other published figures for the plant differ, and this page uses the company's own number. The refinery has a coker, runs Canadian heavy crude after a 2012 upgrade, and ships by pipeline, truck, rail and barge [1].",
+    "Next is steelmaking. Dearborn Works, as Cleveland-Cliffs describes it, takes iron from a blast furnace through oxygen steelmaking and casting to a cold mill fed by an acid pickling line, and finishes strip on a galvanizing line. The company says the iron and steelmaking side is idle for now, while cold rolling and galvanizing carry on [2]. Then power: DTE's Fermi 2 on Lake Erie [3], and boilers across the region's plants.",
+    "The car industry is huge here, with nearly 19% of US vehicle output [5], but most automotive NDT is on parts and welds in production. The twin's built-in shapes are for fixed plant, so in an assembly or supplier plant it applies to boilers, air receivers and tanks rather than to the product."
+   ],
+   "table": {
+    "caption": "Detroit assets and the twin model",
+    "head": [
+     "Asset",
+     "Context",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Crude, vacuum and coker piping",
+      "Marathon Detroit [1]",
+      "Pipeline"
+     ],
+     [
+      "Exchanger bundles",
+      "Marathon Detroit [1]",
+      "Heat exchanger"
+     ],
+     [
+      "Refinery and terminal tanks",
+      "Crude and product storage",
+      "Storage tank"
+     ],
+     [
+      "Pickle tanks and acid lines",
+      "Dearborn Works pickling line [2]",
+      "Storage tank, pipeline"
+     ],
+     [
+      "Condensers and feedwater heaters",
+      "Fermi 2 balance of plant [3]",
+      "Condenser, heat exchanger"
+     ],
+     [
+      "Power and process boilers",
+      "Michigan boiler rules [4]",
+      "Boiler"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sour",
+   "h2": "Heavy sour crude and why trend data matters",
+   "paragraphs": [
+    "A refinery that processes heavy sour crude has to watch for sulfidation in hot crude and vacuum service, naphthenic acid attack in some streams, and wet H2S damage in sour water and amine systems. The coker adds thermal cycling. Some of these mechanisms thin pipe slowly and evenly; others take a narrow band out of one elbow. A single survey cannot tell the two apart. Several surveys on the same grid can.",
+    "That is where a twin pays off at a plant like Marathon Detroit. Each circuit keeps its own model, each new survey goes onto the same points, and the color map shows at a glance whether low readings are spreading or new. The qualified inspector still works out rates and intervals from the numbers; the picture tells them where to start. It also helps the people who plan turnarounds, who need to know which circuits are likely to want replacement spools and which can wait, long before the unit comes down."
+   ]
+  },
+  {
+   "id": "psm",
+   "h2": "What the process safety record must show",
+   "paragraphs": [
+    "OSHA's process safety management rule applies to the refinery. Paragraph (j) asks for written mechanical integrity procedures and for inspection and testing of vessels, tanks, piping, relief systems and pumps at frequencies drawn from manufacturer advice and operating experience [6]. Records of those tests are expected to say when, by whom, on what equipment, what was done and what was found [6].",
+    "A twin report that leaves out any of those five items is a picture, not a record. Name twins by the plant's equipment number, write the technician and survey date into the PDF, and send it as an attachment to the signed NDT report. In refinery practice the codes behind those inspections are API 510 for vessels, 570 for piping and 653 for tanks. Inspectors working toward the vessel credential, a three-year certification with a 170-question exam [7], can prepare through [API 510 exam preparation](https://atlantisndt.com/api-510-training)."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Coker and crude unit piping on the pipeline model",
+   "paragraphs": [
+    "Piping circuits are defined on isometrics with numbered condition monitoring locations. On the twin, each circuit is a pipeline model and the CSV lists readings in CML order. Keep that order and numbering identical every survey so the 3D map can be checked against the isometric in the field.",
+    "Coker piping and transfer lines often have shapes a straight pipe model shows poorly. Upload a custom GLB built from the drawing for those, and keep the same reading layout. When a section is replaced, start a new twin or note the replacement, so new pipe does not appear to have gained metal."
+   ]
+  },
+  {
+   "id": "exchangers",
+   "h2": "Exchanger and condenser tube data",
+   "paragraphs": [
+    "Refinery bundles and the condensers and feedwater heaters at Fermi 2 [3] produce the same type of data: wall loss by tube and position from eddy current, IRIS or remote field testing. In the twin, both go into the exchanger or condenser model through a CSV that gives, row by row, the tube number, the distance along the tube, the clock angle, the design wall and the wall measured.",
+    "Use the plant's tubesheet numbering without change, one bundle or waterbox per twin. Comparing outages on the same model shows clustering in a pass or near supports quickly. Reactor-side work at Fermi 2 stays inside the plant's own qualified examination program. Condenser and heater results are another matter, though even those should go online only if DTE's data rules permit it."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Refinery tanks and breakout storage",
+   "paragraphs": [
+    "Tanks inside the refinery fall under its mechanical integrity program [6]. For breakout tanks serving regulated liquid pipelines, the federal rule asks for a look every calendar year with a 15-month ceiling, and sends low-pressure steel tanks to API Std 653 without the risk-based interval of its section 6.4.3 [8].",
+    "The tank model wants shell data as a table whose first column, Location, lists heights h1, h2 and so on, with the bearings across the top as S1, S2 and further. Decide whether h stands for a course or a set height, fix bearing S1 to a marked point on the shell, and enter the nominal wall of each course. Only CSV is accepted; save any .xlsx workbook as CSV first."
+   ]
+  },
+  {
+   "id": "pickling",
+   "h2": "Acid pickling tanks and lines at Dearborn Works",
+   "paragraphs": [
+    "The pickling line at Dearborn Works [2] uses acid to clean strip before cold rolling, and the tanks, piping and fume equipment around it corrode steadily. Many are lined, so thickness work concentrates on unlined steel, nozzles, supports and any area where a lining has failed. Readings repeated at each outage on the same grid suit the storage tank model for tanks and the pipeline model for acid lines.",
+    "Because linings are often repaired in patches, record where linings were renewed in the report. Otherwise a reading on a newly relined area and one on bare steel sit side by side on the map with no explanation. The idled hot end [2] is a separate case: shells, stoves and gas mains need condition surveys before any restart, and a custom GLB is the right carrier for furnace shapes."
+   ]
+  },
+  {
+   "id": "boilers",
+   "h2": "Michigan boilers and power piping",
+   "paragraphs": [
+    "Michigan requires annual internal inspection of boilers, but a utility or industrial owner can apply to extend that to 24 months, and a power boiler already on 24 months can apply for 36, given documented training, maintenance, water chemistry and relief valve testing; external inspection under pressure stays at 12 months [4]. Longer gaps between internal inspections make a clean comparison more valuable, because more change can build up between looks.",
+    "Michigan's Boiler Section has told owners plainly that non-boiler external piping built to B31.1 is theirs to inspect; the state's own inspectors will not do it [9]. Owners who survey that piping themselves get no state record to lean on, so a saved twin per line with each survey added is a simple way to keep the history in one place."
+   ]
+  },
+  {
+   "id": "pipelines",
+   "h2": "Pipeline integrity digs",
+   "paragraphs": [
+    "The refinery moves crude and products by pipeline among other modes [1]. In high consequence areas, hazardous liquid lines are reassessed about every five years and never later than 68 months [10]; gas transmission operators must address anomalies on set schedules and examine cracks needing repair with validated tools [11]. Dig sites produce short grids of thickness readings that fit the pipeline model if recorded in a fixed order. Name each twin by line and station so the next dig on that line can be compared directly.",
+    "Dig data has quirks of its own. Readings near a girth weld, a sleeve or an old repair clamp do not describe the pipe body, so flag or leave out those points rather than letting them color the map. Record the coating condition and whether the surface was blasted, because readings through sound coating and on bare steel are not the same measurement. The operator's integrity engineers decide what any reading means for repair; the twin gives them a clear picture of where the low points sit."
+   ]
+  },
+  {
+   "id": "mixed",
+   "h2": "One data layout across very different sites",
+   "paragraphs": [
+    "Detroit crews often move from a refinery turnaround to a mill outage to a power station within a few months. Each owner has its own spreadsheet habits, and thickness data delivered in three formats is hard to compare even within one company. Agreeing a single layout for each built-in model, and using it everywhere, is the simplest benefit of working with a twin.",
+    "The same applies when several contractors survey one owner's equipment over the years. Write the CSV layout, the point numbering and the band thresholds into the purchase order. When the next firm uploads its readings to the saved twin, the comparison is with the previous survey, not with somebody else's naming scheme.",
+    "Winter matters too. Detroit outages in cold months mean cold steel and cold gauges; note the surface temperature with each set of readings so a reviewer can tell a calibration effect from real loss."
+   ],
+   "bullets": [
+    "Scope: equipment numbers, drawings, nominal walls and the governing code from the owner.",
+    "Plan: grid, tube or CML numbering and band thresholds fixed before mobilizing.",
+    "Field: readings typed into the model layout, saved as CSV.",
+    "Office: upload to the named twin, check for entry errors, compare with the last survey.",
+    "Handover: PDF, CSV or JSON and GLB attached to the signed NDT report; twin kept for next time."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Thresholds, colors and what the tool leaves out",
+   "paragraphs": [
+    "Readings are shaded by wall loss against nominal into minor, moderate, severe and critical bands, each adjustable. Set them with the inspector for each asset family and keep them fixed between surveys. Remaining life, corrosion rate, minimum required thickness and the next inspection date are not computed by the tool at all. The inspector qualified under the code does those sums.",
+    "Detroit users begin by [registering a free Atlantis account](https://portal.atlantisndt.com/web/signup); the tool itself is at [dt.atlantisndt.com](https://dt.atlantisndt.com). Every survey can leave as a PDF, as CSV or JSON, and as a GLB file of the shaded model. Firms without a Level III to set data and reporting rules can get [NDT consulting](https://atlantisndt.com/consulting) support; under SNT-TC-1A the employer still certifies its own staff [12]. For local capacity see [NDT services in Detroit](/ndt-services/detroit-mi), [find providers](/find-providers) or [list your company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Detroit companies?",
+   "a": "Yes. NDT firms and plant owners can try it at no cost with an Atlantis account."
+  },
+  {
+   "q": "What capacity does the Detroit refinery have?",
+   "a": "Marathon rates its Detroit refinery at 146,000 barrels per calendar day [1]. Other sources quote different figures; this page uses the company's."
+  },
+  {
+   "q": "Will the twin tell me when a coker line needs replacing?",
+   "a": "No. It shows wall loss against nominal. Corrosion rate, remaining life, minimum thickness and replacement timing are decided by the inspector and engineers."
+  },
+  {
+   "q": "Can I use it for automotive parts?",
+   "a": "There is no built-in shape for a car part. The five shapes cover tanks, exchangers, pipelines, boilers and condensers, and a custom GLB can be uploaded for other fixed plant such as an air receiver."
+  },
+  {
+   "q": "How should Fermi 2 condenser data be loaded?",
+   "a": "Get the plant's permission first. Then set up a twin for each waterbox or bundle and load the five tube columns from the outage results."
+  },
+  {
+   "q": "Does a 36-month boiler extension change anything?",
+   "a": "It lengthens the gap between internal inspections [4], so keeping each survey on the same twin makes the comparison clearer."
+  },
+  {
+   "q": "Can I upload .xlsx files?",
+   "a": "No. Save as CSV first."
+  }
+ ],
+ "references": [
+  {
+   "title": "Marathon Petroleum — Detroit Refinery",
+   "url": "https://www.marathonpetroleum.com/Operations/Refining/Detroit-Refinery/"
+  },
+  {
+   "title": "Cleveland-Cliffs — Dearborn Works",
+   "url": "https://www.clevelandcliffs.com/operations/steelmaking/dearborn-works"
+  },
+  {
+   "title": "US NRC — Fermi 2 power reactor information",
+   "url": "https://www.nrc.gov/info-finder/reactors/ferm2.html"
+  },
+  {
+   "title": "Mich. Admin. Code R 339.5214 — Extension of internal inspection certificate to 24 or 36 months",
+   "url": "https://www.law.cornell.edu/regulations/michigan/Mich-Admin-Code-R-339-5214"
+  },
+  {
+   "title": "Michigan Economic Development Corporation — Mobility and automotive industry",
+   "url": "https://www.michiganbusiness.org/industries/mobility/"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119 Process safety management of highly hazardous chemicals",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "API — API 510 Pressure Vessel Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api510"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "Michigan LARA Boiler Section — Notice to owners and installers of B31.1 non-boiler external piping",
+   "url": "https://www.michigan.gov/lara/bureau-list/bcc/sections/boiler-section/division/notice-to-owners-and-installers-of-b31-1-non-boiler-external-pipe"
+  },
+  {
+   "title": "LII / eCFR — 49 CFR 195.452 Pipeline integrity management in high consequence areas",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.452"
+  },
+  {
+   "title": "LII / eCFR — 49 CFR 192.933 Addressing integrity issues (gas transmission)",
+   "url": "https://www.law.cornell.edu/cfr/text/49/192.933"
+  },
+  {
+   "title": "ASNT — Explaining employer-based certification programs",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Toledo",
+   "href": "/digital-twin-reporting/toledo-oh"
+  },
+  {
+   "name": "Cleveland",
+   "href": "/digital-twin-reporting/cleveland-oh"
+  },
+  {
+   "name": "Chicago",
+   "href": "/digital-twin-reporting/chicago-il"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Detroit",
+   "href": "/ndt-services/detroit-mi"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

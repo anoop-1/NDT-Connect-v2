@@ -1,0 +1,300 @@
+{
+ "slug": "fort-mcmurray-ab",
+ "kind": "city",
+ "city": "Fort McMurray",
+ "region": "Alberta",
+ "country": "Canada",
+ "countrySlug": "canada",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Oil Sands Upgrader, Tank and Slurry Line Reporting in Fort McMurray, Alberta",
+ "metaTitle": "Digital Twin NDT Reporting in Fort McMurray, AB",
+ "description": "Put oil sands upgrader, tank farm, slurry line and boiler UT thickness grids onto colour-coded 3D twins. Free to try for NDT firms and asset owners in Alberta.",
+ "quickAnswer": "Fort McMurray serves the only mineable part of Alberta's oil sands, where output now tops 3.7 million barrels a day [1][3]. Upgraders, tank farms, hydrotransport and tailings lines, exchangers and steam plant at sites run by Suncor, Syncrude, Imperial and Canadian Natural [1][2] are gauged on fixed grids year after year. Digital Twin Reporting by Atlantis NDT loads those UT readings from CSV onto built-in tank, pipeline, heat exchanger, boiler and condenser models and colours loss against nominal. ABSA-regulated owners and their inspectors still judge fitness [4]; the tool does not calculate remaining life, corrosion rate, minimum thickness or inspection intervals.",
+ "keyFacts": [
+  {
+   "label": "Oil sands output",
+   "value": "Above 3.7 million barrels a day as of 2026 [1]"
+  },
+  {
+   "label": "Mineable area",
+   "value": "Roughly 4,800 km², all of it in the Athabasca deposit [3]"
+  },
+  {
+   "label": "Operators",
+   "value": "Suncor, Syncrude, Imperial (Kearl), Canadian Natural (Horizon, Albian) [1][2]"
+  },
+  {
+   "label": "Pressure equipment",
+   "value": "ABSA under the Safety Codes Act [4]"
+  },
+  {
+   "label": "Pipelines in Alberta",
+   "value": "Alberta Energy Regulator, about 433,000 km [6]"
+  },
+  {
+   "label": "Upload",
+   "value": "CSV only; five built-in models plus custom GLB"
+  }
+ ],
+ "industries": [
+  "Oil sands mining",
+  "Upgrading",
+  "Storage tanks",
+  "Slurry and tailings lines",
+  "Heat exchangers",
+  "Steam generation"
+ ],
+ "sections": [
+  {
+   "id": "grids",
+   "h2": "An industry built on thickness grids",
+   "paragraphs": [
+    "Bitumen near enough to the surface to mine, down to about 75 metres, exists only in the Athabasca area, across roughly 4,800 square kilometres [3]. Fort McMurray is the service town for those mines and for the upgraders and in situ plants around them, and oil sands output has climbed to more than 3.7 million barrels a day [1].",
+    "Few industries run as many repeat thickness surveys. Sand-laden slurry wears pipe from the inside, upgraders behave like refineries, and tank farms, exchangers and steam plant follow the usual integrity cycle. Owners gauge the same points on the same grids, outage after outage, and the value is in the comparison. A digital twin is one way to keep that comparison visual and consistent between crews.",
+    "The table maps oil sands assets to the built-in models."
+   ],
+   "table": {
+    "caption": "Oil sands assets and the twin model that fits their readings",
+    "head": [
+     "Asset",
+     "Readings",
+     "Model"
+    ],
+    "rows": [
+     [
+      "Hydrotransport and tailings lines",
+      "Wear grids on straights, elbows, reducers",
+      "Pipeline"
+     ],
+     [
+      "Upgrader process piping",
+      "Fixed monitoring points by circuit",
+      "Pipeline"
+     ],
+     [
+      "Upgrader exchanger bundles",
+      "Tube wall readings at turnaround",
+      "Heat exchanger"
+     ],
+     [
+      "Site tank farms",
+      "Shell courses, nozzles",
+      "Storage tank"
+     ],
+     [
+      "Boilers and steam generators",
+      "Tube readings at set elevations",
+      "Boiler"
+     ],
+     [
+      "Surface condensers in utilities",
+      "Condenser tube readings",
+      "Condenser"
+     ],
+     [
+      "Shovels, trucks, crushers, coke drums",
+      "Structural or special data",
+      "Not built in; custom GLB at most"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tool",
+   "h2": "Digital Twin Reporting by Atlantis NDT in brief",
+   "paragraphs": [
+    "The tool lives at dt.atlantisndt.com and is free to try for NDT providers and oil and gas asset owners who open an Atlantis account at portal.atlantisndt.com. Five models come built in: storage tank, heat exchanger, pipeline, boiler and condenser. Equipment outside those five can be represented with an uploaded GLB file.",
+    "Readings are uploaded as CSV. Data loggers and site spreadsheets often export to Excel, so save as CSV first; direct .xlsx upload is not supported. Enter the nominal wall, and the model is coloured by loss in minor, moderate, severe and critical bands whose limits the user sets.",
+    "Twins are saved to the account and export as a PDF report, as CSV or JSON data, and as a GLB model. The tool does not calculate remaining life, corrosion rate, minimum required thickness or an inspection interval. At ABSA-regulated sites those determinations belong to the owner's certified inspectors and integrity engineers [4][5]."
+   ]
+  },
+  {
+   "id": "slurry",
+   "h2": "Hydrotransport and tailings lines: wear on the pipeline model",
+   "paragraphs": [
+    "Crushed ore travels to extraction as a hot-water slurry, and the leftover sand and water travel on as tailings. The internal wear on those lines is the defining thickness problem of the region, and owners answer it with dense, frequent grids of ultrasonic readings.",
+    "The pipeline model suits a straight spool or run read at fixed points. Give each spool or line its own CSV and its own nominal, and name points consistently from survey to survey. The bottom of a slurry line usually wears faster than the crown, and on the model that pattern stands out as a coloured stripe along the run.",
+    "Spool rotation complicates the record. When a spool is turned to spread wear, the old bottom becomes a side. Record the rotation and the date in the job notes, and start a fresh twin after the rotation rather than mixing pre- and post-rotation readings on one model.",
+    "Elbows, reducers and pump-adjacent sections often wear fastest. If the straight-run pipeline model does not represent a fitting well enough, a contractor with a suitable GLB of the fitting can upload it as a custom model, but should test how readings display before promising that output.",
+    "Rubber-lined and other lined pipe brings a further complication: the reading may measure the steel, the lining or both depending on technique. Note in the job record which was measured, and keep lined and unlined spools in separate twins so the nominal entered matches what the gauge actually reads."
+   ]
+  },
+  {
+   "id": "upgraders",
+   "h2": "Upgrader circuits and exchanger bundles",
+   "paragraphs": [
+    "Suncor opened the first large mine and upgrader in 1967, and Syncrude followed in 1978 about half an hour north of town [1]. Upgraders turn bitumen into synthetic crude and look much like refineries, with process piping and exchanger bundles that are measured on-stream and during turnarounds.",
+    "Exchanger bundles fit the heat exchanger model through a five-column CSV: tube ID, axial position, clock position, nominal and measured. The model then shows where in the bundle loss is concentrated, at one end, along certain rows or around a particular clock position, which is the picture a unit engineer wants before choosing to plug or retube.",
+    "Process circuits fit the pipeline model, one circuit per twin. A file mixing heavy-wall and light-wall pipe colours by size, not by corrosion, so splitting by circuit keeps the bands meaningful.",
+    "Coke drums are a special case. Their bulging and cracking are usually tracked with laser scanning or specialised ultrasonic techniques rather than spot thickness grids, and they are not a built-in model."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank farms on site",
+   "paragraphs": [
+    "Mines, upgraders and in situ plants hold bitumen, diluent, products and water in above-ground tanks. Shell surveys fit the storage tank model, which reads a CSV with a Location column for heights or courses, h1, h2 and upward, and S1, S2 and further columns for stations around the circumference.",
+    "Uploaded against the nominal plate thickness, the shell shows where loss concentrates, whether at the bottom course, at a frequent liquid level or on one side. Floor scan results from magnetic flux leakage tools normally stay in their own report; the twin is meant for shell and nozzle readings that follow the grid. Diluent and product tanks may be surveyed by a different contractor from the mine-side crews, which is one more reason to fix the grid naming in the owner's account.",
+    "Inspectors preparing for the API tank credential can study through [API 653 exam preparation](https://atlantisndt.com/api-653-training) online, alongside site experience."
+   ]
+  },
+  {
+   "id": "steam",
+   "h2": "Boilers, steam generators and condensers",
+   "paragraphs": [
+    "Upgraders need utility steam, and in situ thermal plants inject steam into wells to free deeper bitumen [3]. Boiler and steam generator tubes are gauged at planned outages at the same elevations and tube positions each time, which is exactly the repeat pattern the built-in boiler model is designed to show.",
+    "Surface condensers in the utility systems fit the condenser model. Utility outages often run to a different calendar from the process units, so a saved twin gives the next crew a ready layout and the owner a way to see change at a glance.",
+    "Hot readings on steam service need a temperature-corrected procedure. ASTM E797 is the standard practice for manual ultrasonic pulse-echo contact thickness measurement [9]; record the probe, couplant, calibration block, surface temperature and any correction applied with the twin, so the next survey can match it."
+   ]
+  },
+  {
+   "id": "absa",
+   "h2": "ABSA, AB-512 and the owner's inspectors",
+   "paragraphs": [
+    "ABSA is Alberta's pressure equipment safety authority, running the province's programs for boilers, vessels and pressure piping under the Safety Codes Act [4]. The big operators hold owner-user status, meaning their integrity management systems follow ABSA document AB-512 and are audited by ABSA, and the in-service inspectors who work within them carry Alberta inspector credentials, with API certification central to obtaining one [5].",
+    "The twin sits underneath that system as a presentation layer. It can accompany the thickness data into the owner's integrity review, but the inspector decides what the readings mean for the equipment. Inspectors working toward the API piping credential can use [API 570 exam preparation](https://atlantisndt.com/api-570-training) online.",
+    "The Alberta Energy Regulator is responsible for pipelines that stay inside the province, some 433,000 km in all, while lines crossing provincial borders fall to the Canada Energy Regulator [6]. Readings on regulated pipelines feed the operator's own integrity program; the twin does not change who makes the call."
+   ]
+  },
+  {
+   "id": "rotation",
+   "h2": "Rotations, camps and winter: keeping the data clean",
+   "paragraphs": [
+    "Oil sands crews commonly work fixed rotations, often living in camp, and Kearl is far enough north that workers live in camp rather than commute [1]. Winter lows average around minus 20 °C [1]. When a crew changes over halfway through a campaign, the twin layout is what keeps the second crew reading the same points as the first.",
+    "Upload at the end of every shift. A single point far below its neighbours on the model is usually a keying error, a cold-soaked probe or a poor surface, and finding it while the crew is still on site saves a return trip. A daily upload also protects the data if a crew has to leave at short notice, as happened across the region during the 2016 wildfire, when some 90,000 people were evacuated [1]."
+   ],
+   "bullets": [
+    "Fix grid names, h-numbering and the S1 position with the owner, and never renumber.",
+    "One CSV per spool, line, tank or bundle, each with its own nominal.",
+    "Save as CSV; .xlsx will not load.",
+    "Log spool rotations and start a new twin afterwards.",
+    "Archive the exact uploaded file with the inspection record."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Who sets the colour bands",
+   "paragraphs": [
+    "The minor, moderate, severe and critical limits are display settings, not acceptance criteria. Slurry pipe designed with a large wear allowance and a thin-walled utility line can show the same percentage loss with very different meaning. Ask the owner's integrity group for its alert thresholds, set the bands to match, and print those limits on every PDF.",
+    "For repeat surveys, build a new twin each campaign and open it beside the saved one. The tool shows loss against nominal for each set; wear rates, rotation timing, replacement dates and inspection intervals are worked out by the owner's inspector or engineer."
+   ]
+  },
+  {
+   "id": "crews",
+   "h2": "For NDT companies and owners in the Wood Buffalo region",
+   "paragraphs": [
+    "In Alberta, NDT certification is to CAN/CGSB-48.9712, Canada's version of ISO 9712, issued by the NRCan NDT Certification Body [7]. NRCan has confirmed that the standard remains valid and its certification programs continue after the Canadian General Standards Board wound down in April 2026 [8]. Every twin PDF should name the technician and certificate behind the readings.",
+    "Canadian Natural's Horizon and Albian sites [2] and the other operators combine their own inspection staff with contractor crews for routine surveys and turnarounds. When several contractors gauge the same site over a year, a shared twin layout is what stops each crew from inventing its own point names. Owners can keep twins in their own free account and require contractors to deliver CSV files in the agreed layout, so wear history stays with the asset. Buyers can [find NDT providers](/find-providers) or [request a service](/request-service), and local firms can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Fort McMurray contractors?",
+   "a": "NDT providers and oil and gas asset owners can try it free at dt.atlantisndt.com after signing up at https://portal.atlantisndt.com/web/signup."
+  },
+  {
+   "q": "Which model suits a hydrotransport line?",
+   "a": "The pipeline model, with one CSV per spool or line and its own nominal wall. Start a new twin after a spool rotation."
+  },
+  {
+   "q": "Will the twin tell me when to rotate or replace a slurry spool?",
+   "a": "No. It shows loss against the nominal you enter. Wear rate, rotation timing and replacement are decided by the owner's inspector or engineer."
+  },
+  {
+   "q": "Can I upload the data logger's Excel export?",
+   "a": "No. Save it as CSV first; direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Can coke drums be modelled?",
+   "a": "Coke drums are not a built-in model, and their bulging is usually tracked with laser scanning or specialised ultrasonic methods. A custom GLB can be uploaded if needed."
+  },
+  {
+   "q": "Does the twin replace an ABSA-required inspection?",
+   "a": "No. Pressure equipment falls under ABSA's programs [4], and the owner's certified inspectors make the judgements [5]."
+  },
+  {
+   "q": "How should in situ well pad steam lines be handled?",
+   "a": "Fixed points on steam and emulsion lines fit the pipeline model, one line per twin. Record the temperature correction used for hot readings with the job."
+  },
+  {
+   "q": "What exports are available?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "Institute for Research on Public Policy — Fort McMurray: the heart of the Alberta oil sands",
+   "url": "https://irpp.org/research-studies/fort-mcmurray/"
+  },
+  {
+   "title": "Canadian Natural — Oil sands operations (Horizon and Albian)",
+   "url": "https://www.cnrl.com/how-we-operate/oil-sands-operations"
+  },
+  {
+   "title": "Government of Alberta — Oil sands facts and statistics",
+   "url": "https://www.alberta.ca/oil-sands-facts-and-statistics"
+  },
+  {
+   "title": "ABSA, the pressure equipment safety authority",
+   "url": "https://www.absa.ca/"
+  },
+  {
+   "title": "Inspectioneering Journal — ABSA’s unique approach to pressure equipment safety",
+   "url": "https://inspectioneering.com/journal/2014-08-27/4118/absa-s-unique-approach-to-pres"
+  },
+  {
+   "title": "Canada Energy Regulator — Market Snapshot: Canada’s pipeline system, who regulates what?",
+   "url": "https://neb-one.gc.ca/en/data-analysis/energy-markets/market-snapshots/2022/market-snapshot-canadas-pipeline-system-who-regulates-what.html"
+  },
+  {
+   "title": "Natural Resources Canada — NRCan NDT Certification Body: about certification",
+   "url": "https://natural-resources.canada.ca/science-data/non-destructive-testing/about-certification-ndt"
+  },
+  {
+   "title": "NRCan NDTCB — Official clarification concerning the changes at the CGSB (2026)",
+   "url": "https://natural-resources.canada.ca/sites/admin/files/documents/2026-05/8.2.1-083-NRCan-NDTCB-official-clarification-concerning-the-changes-at-the-CGSB-1.pdf"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Edmonton",
+   "href": "/digital-twin-reporting/edmonton-ab"
+  },
+  {
+   "name": "Calgary",
+   "href": "/digital-twin-reporting/calgary-ab"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Fort McMurray",
+   "href": "/ndt-services/fort-mcmurray-ab"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  }
+ ]
+}

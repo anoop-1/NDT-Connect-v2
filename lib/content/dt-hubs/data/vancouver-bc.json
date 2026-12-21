@@ -1,0 +1,332 @@
+{
+ "slug": "vancouver-bc",
+ "kind": "city",
+ "city": "Vancouver",
+ "region": "British Columbia",
+ "country": "Canada",
+ "countrySlug": "canada",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Terminal Tank and Pipeline Reporting in Vancouver, British Columbia",
+ "metaTitle": "Digital Twin Tank & Pipeline Reports in Vancouver, BC",
+ "description": "Digital twin thickness reporting for Burnaby terminal tanks, refinery piping, pipelines and BC boilers. Upload UT readings as CSV and see wall loss in 3D.",
+ "quickAnswer": "Around Vancouver, the plant that suits a thickness twin is concentrated in Burnaby: Trans Mountain's Burnaby Terminal holds 26 tanks with about 5.5 million barrels of storage [12] and feeds the Westridge Marine Terminal [2], and the Burnaby refinery runs 55,000 barrels per day [7]. BC boilers and pressure vessels need operating permits [5]. Digital Twin Reporting by Atlantis NDT is free to try: load UT readings as CSV and see wall loss colour-coded on a 3D tank, pipeline, exchanger, boiler or condenser model.",
+ "keyFacts": [
+  {
+   "label": "Crude tank farm",
+   "value": "Burnaby Terminal: 26 tanks, about 5.5 million barrels [12]"
+  },
+  {
+   "label": "Export dock",
+   "value": "Westridge Marine Terminal, three berths [2]"
+  },
+  {
+   "label": "Refinery",
+   "value": "Burnaby refinery, 55,000 b/d [7]"
+  },
+  {
+   "label": "Pressure equipment",
+   "value": "B.C. Reg. 104/2004 operating permits [5]"
+  },
+  {
+   "label": "Certification",
+   "value": "CAN/CGSB-48.9712 through NRCan [6]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Terminal storage tanks",
+  "Crude and product pipelines",
+  "Refinery piping",
+  "Boilers and pressure vessels",
+  "LNG plant"
+ ],
+ "sections": [
+  {
+   "id": "fit",
+   "h2": "The Lower Mainland assets that fit a thickness twin",
+   "paragraphs": [
+    "The port sets the tone for inspection work here; 2025 was its busiest year on record at 170.4 million tonnes of cargo [1]. Much of that steel is cranes, conveyors and ship loaders, where fatigue cracking at welds matters more than wall loss. For a thickness twin, the useful equipment is narrower: crude and product tanks, the pipelines and piping that connect them, the Burnaby refinery's process units, and the boilers and pressure vessels found in every industrial site in the region.",
+    "Burnaby is the centre of that group. Trans Mountain's Burnaby Terminal lists 26 tanks with combined storage of about 5.5 million barrels [12], and a tunnel carries oil from it to the Westridge Marine Terminal, whose expansion added a three-berth dock [2]. Metro Vancouver's only refinery, per the Canadian Fuels Association map, is also in Burnaby, rated at 55,000 barrels per day [7]."
+   ],
+   "table": {
+    "caption": "Vancouver assets and twin fit",
+    "head": [
+     "Asset",
+     "Detail",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Crude tank farm",
+      "Burnaby Terminal, 26 tanks [12]",
+      "Storage tank"
+     ],
+     [
+      "Terminal transfer lines",
+      "Burnaby to Westridge [2]",
+      "Pipeline"
+     ],
+     [
+      "Refinery units",
+      "55,000 b/d [7]",
+      "Pipeline, heat exchanger, boiler"
+     ],
+     [
+      "Industrial boilers and vessels",
+      "Permitted under B.C. Reg. 104/2004 [5]",
+      "Boiler, custom GLB"
+     ],
+     [
+      "Ship hulls at Seaspan",
+      "Vancouver yards [3]",
+      "Not a built-in model; class rules apply"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank shell surveys at Burnaby",
+   "paragraphs": [
+    "With 26 tanks on one terminal [12], shell thickness data piles up quickly, and comparing surveys years apart is where most of the value lies. The storage tank model reads shell data from a CSV with a Location column (h1, h2 and onward) and reading columns S1 to Sn around the shell. Decide whether each h row is a shell course or a height band, tie S1 to a marked datum such as the manway, and record the nominal thickness for each course.",
+    "Keep the same grid for every survey of a tank. When a new crew uploads the next survey to the saved twin, the colour map shows at once whether thinning near the bottom course or at the wind girder is spreading. For a large crude tank, a practical grid is a reading at each course near the bottom, middle and top, at equal spacing around the circumference, with extra points wherever earlier surveys found low values. Floor data from magnetic flux leakage scans is a different data set; record it in its own report and keep the twin for the shell readings the model is built for.",
+    "The inspection standard for each tank is set by the owner's integrity program. The twin does not decide inspection scope or intervals; it shows where the measured metal is thin."
+   ]
+  },
+  {
+   "id": "pipelines",
+   "h2": "Pipelines: federal and provincial",
+   "paragraphs": [
+    "Trans Mountain crosses a provincial boundary, so the Canada Energy Regulator oversees it; pipe that stays inside BC is provincial, and the CER's own summary puts that provincial network at roughly 50,813 km [8]. The BC Energy Regulator now oversees oil and gas wells, pipelines and facilities through their whole life cycle [9].",
+    "Integrity digs and facility piping surveys give thickness grids on exposed pipe. The pipeline model can carry a dig's readings if the crew records them in a fixed order from a marked reference point, and a terminal transfer line can be modelled from valve to valve. Name each twin by line and location so a later survey nearby is easy to find. Whether the pipe needs repair is decided by the operator's engineers under its program and the regulator's rules."
+   ]
+  },
+  {
+   "id": "refinery",
+   "h2": "Refinery piping and exchangers",
+   "paragraphs": [
+    "The Burnaby refinery's turnarounds [7] bring the usual refinery mix: piping circuit surveys at condition monitoring locations, exchanger tube testing and corrosion under insulation checks. On the pipeline model, keep one circuit per twin and order the CSV rows by CML number so the model matches the isometric.",
+    "Exchanger tubes go on the heat exchanger model as a CSV with five columns: tube ID, axial position, clock position, nominal and measured. One twin per bundle, with tube numbering copied from the tubesheet map, means the next turnaround's file lands on the same picture and new damage near the inlet, in one pass or at baffles stands out."
+   ],
+   "table": {
+    "caption": "Tube CSV columns",
+    "head": [
+     "Column",
+     "Content"
+    ],
+    "rows": [
+     [
+      "Tube ID",
+      "Number from the tubesheet map"
+     ],
+     [
+      "Axial position",
+      "Distance from the reference tubesheet"
+     ],
+     [
+      "Clock position",
+      "Angle around the tube"
+     ],
+     [
+      "Nominal",
+      "Design wall"
+     ],
+     [
+      "Measured",
+      "Reported wall"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "boilers",
+   "h2": "Boilers and pressure vessels under B.C. Reg. 104/2004",
+   "paragraphs": [
+    "B.C. Reg. 104/2004, made under the Safety Standards Act, covers boilers, vessels, pressure piping and refrigeration plant. Each boiler, vessel or refrigeration system needs its own operating permit, and a safety officer can call for inspection or testing at any time [5].",
+    "Pulp mills, cold storage plants, food processors, hospitals and terminals across the Lower Mainland hold permitted equipment. Boiler drum, header and tube readings can be loaded onto the boiler model, one twin per unit, and steam surface condensers onto the condenser model. A twin gives the owner a colour history to share with the safety officer, but it does not replace the inspection or decide whether a tube stays in service.",
+    "Ammonia refrigeration receivers and odd-shaped vessels do not match a built-in model; a custom GLB built from the vessel drawing can carry their readings instead."
+   ]
+  },
+  {
+   "id": "lng",
+   "h2": "LNG Canada and northern projects managed from Vancouver",
+   "paragraphs": [
+    "Up the coast at Kitimat, LNG Canada began exporting in 2025; Shell reports its two trains can produce 14 million tonnes a year between them [4]. Many engineering and inspection teams supporting it work from the Lower Mainland. In its first years of operation, owners gather baseline thickness data on piping and vessels; every later corrosion rate depends on that first set being good.",
+    "A twin is a sensible home for a baseline survey. Load the first readings onto pipeline or custom GLB models with the nominal values from the design, export the PDF and data files, and keep the twins saved. When the first outage comes, the new survey is compared with the baseline on the same model. Cryogenic stainless sections see little general wall loss, so the twin will be most useful on warm-end piping, utilities and water systems."
+   ]
+  },
+  {
+   "id": "ships",
+   "h2": "Shipyards and the limits of the tool",
+   "paragraphs": [
+    "Seaspan builds federal ships at Vancouver Shipyards and repairs vessels at Vancouver Drydock [3]. Hull plating thickness gauging for class surveys is done by firms the classification society has approved, to that society's rules and report formats. The twin has no built-in hull model, and it is not a substitute for a class gauging report.",
+    "Owners can still use a custom GLB model for their own records of a tank, sea chest or piping system on board, provided the class report remains the record of compliance. For most shipyard work, the twin's role is limited to shore equipment such as boilers, tanks and yard piping."
+   ]
+  },
+  {
+   "id": "weather",
+   "h2": "Coastal rain and data quality",
+   "paragraphs": [
+    "Months of rain and salt air near the water drive atmospheric corrosion and corrosion under insulation on outdoor lines. Supports, clamps and low points need their own rows in the CSV, not averaging into nearby straight runs, so that a cluster of loss at supports shows on the model.",
+    "Rain also affects the readings. Couplant washes away, wet scale traps air under the probe and readings through damaged coating can drift. Note on the report whether readings were taken through paint or on bare metal, which gauge mode was used and the surface temperature. Mark unexpected jumps for a recheck instead of letting them stand on the model as findings."
+   ]
+  },
+  {
+   "id": "handoff",
+   "h2": "Keeping terminal data consistent across contractors",
+   "paragraphs": [
+    "Terminal and refinery owners in the Lower Mainland often change inspection contractors between survey cycles, and each crew brings its own spreadsheet habits. One numbers a tank grid from the manway, another from true north; one reports to two decimals, another to one. The result is a stack of reports that cannot be compared without retyping. A saved twin only works if the reference stays fixed, so the owner should issue the CSV template, the datum for each tank, the tube map for each bundle and the band thresholds, and write them into the purchase order.",
+    "With those set, each crew uploads to the existing model and the owner sees the change between cycles straight away. Ask for daily uploads during a turnaround rather than one batch at the end; a new patch of loss found on day two can still be investigated before the unit closes. At handover the client should receive the PDF report, the readings as CSV or JSON and the 3D model as GLB, filed with the signed NDT reports and the technicians' certificates.",
+    "Contractors can keep their own copies of twins in their accounts too. When the same crew returns for monitoring between turnarounds, the grid and nominal values are already in place and only new readings need loading."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Colour bands and certification",
+   "paragraphs": [
+    "Each reading is coloured by wall loss against nominal in four adjustable bands: minor, moderate, severe and critical. Agree thresholds with the owner, record them in the report and keep them the same for each survey. The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals; those belong to the qualified inspector under the code and the owner's program.",
+    "In Canada, the people taking the readings are certified by NRCan's certification body to CAN/CGSB-48.9712, the national version of ISO 9712 [6]. NRCan has confirmed that the closure of the Canadian General Standards Board in April 2026 does not end the standard or its certification programs [10]. If profile radiography supplies any readings, the crew needs CNSC exposure device operator certification [11]. For theory study before practical training, Atlantis NDT offers [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online); check with NRCan which training counts toward certification."
+   ]
+  },
+  {
+   "id": "start",
+   "h2": "Workflow and getting started in Vancouver",
+   "paragraphs": [
+    "A typical job: collect tags, drawings and nominal thicknesses from the owner; fix the grid, datum and bands; record readings in the model layout and save the spreadsheet as CSV (direct .xlsx upload is not supported); upload to the named twin and check for keying errors on site; then export the PDF report, the data as CSV or JSON and the 3D model as GLB. Leave the twin saved for the next survey.",
+    "Digital Twin Reporting by Atlantis NDT is free to try for NDT providers and oil and gas asset owners. Open [Digital Twin Reporting](https://dt.atlantisndt.com) or [create a free Atlantis account](https://portal.atlantisndt.com/web/signup). Contractors that want a written method for twin-ready data collection can get [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) support, delivered remotely; Atlantis has no Vancouver office. For local capacity see [find providers](/find-providers) or [request an inspection](/request-service); Vancouver NDT firms can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free in British Columbia?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Which Vancouver assets fit it best?",
+   "a": "Terminal tanks such as the 26 at Burnaby Terminal [12], pipelines and transfer lines, refinery piping and exchangers, and permitted boilers and pressure vessels."
+  },
+  {
+   "q": "Can I use it for class hull gauging?",
+   "a": "No. Class gauging is done by society-approved firms to class rules. The twin has no hull model and does not replace a class report."
+  },
+  {
+   "q": "Does it calculate remaining life or corrosion rates?",
+   "a": "No. It shows wall loss against nominal. Those calculations are the qualified inspector's work."
+  },
+  {
+   "q": "Who regulates pipelines inside BC?",
+   "a": "The BC Energy Regulator [9]; interprovincial lines fall to the Canada Energy Regulator [8]."
+  },
+  {
+   "q": "Can I upload .xlsx files?",
+   "a": "No. Save the sheet as CSV first."
+  },
+  {
+   "q": "What certification do Canadian technicians hold?",
+   "a": "NRCan certification to CAN/CGSB-48.9712, which is ISO 9712 as adopted in Canada [6]."
+  },
+  {
+   "q": "Can I store a baseline survey for a new plant?",
+   "a": "Yes. Load the first readings onto a model with the design nominal values and keep the twin saved; later surveys are compared against it on the same model."
+  },
+  {
+   "q": "What does the client receive?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "Port Technology International — Port of Vancouver posts record 170m metric tonnes in 2025",
+   "url": "https://www.porttechnology.org/news/ports-and-terminals/port-of-vancouver-posts-record-170m-metric-tonnes-in-2025/"
+  },
+  {
+   "title": "Trans Mountain — Westridge Marine Terminal",
+   "url": "https://www.transmountain.com/westridge-marine-terminal"
+  },
+  {
+   "title": "Seaspan Shipyards",
+   "url": "https://www.seaspan.com/"
+  },
+  {
+   "title": "Shell — First cargo leaves LNG Canada (2025)",
+   "url": "https://www.shell.com/news-and-insights/newsroom/news-and-media-releases/2025/first-cargo-leaves-lng-canada.html"
+  },
+  {
+   "title": "BC Laws — Power Engineers, Boiler, Pressure Vessel and Refrigeration Safety Regulation (B.C. Reg. 104/2004)",
+   "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/104_2004"
+  },
+  {
+   "title": "Natural Resources Canada — NRCan NDT Certification Body: about certification",
+   "url": "https://natural-resources.canada.ca/science-data/non-destructive-testing/about-certification-ndt"
+  },
+  {
+   "title": "Canadian Fuels Association — Refineries in Canada map (November 2025)",
+   "url": "https://www.canadianfuels.ca/wp-content/uploads/2025/12/6934_FUEL_Refineries-Maps-Canada-2025Nov_Eng_final.pdf"
+  },
+  {
+   "title": "Canada Energy Regulator — Market Snapshot: Canada’s pipeline system, who regulates what?",
+   "url": "https://neb-one.gc.ca/en/data-analysis/energy-markets/market-snapshots/2022/market-snapshot-canadas-pipeline-system-who-regulates-what.html"
+  },
+  {
+   "title": "BC Energy Regulator",
+   "url": "https://www.bc-er.ca/"
+  },
+  {
+   "title": "NRCan NDTCB — Official clarification concerning the changes at the CGSB (2026)",
+   "url": "https://natural-resources.canada.ca/sites/admin/files/documents/2026-05/8.2.1-083-NRCan-NDTCB-official-clarification-concerning-the-changes-at-the-CGSB-1.pdf"
+  },
+  {
+   "title": "Canadian Nuclear Safety Commission — Exposure device operators",
+   "url": "https://www.cnsc-ccsn.gc.ca/eng/nuclear-substances/exposure-device-operators/"
+  },
+  {
+   "title": "Trans Mountain — Burnaby Terminal",
+   "url": "https://www.transmountain.com/burnaby-terminal"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Seattle",
+   "href": "/digital-twin-reporting/seattle-wa"
+  },
+  {
+   "name": "Everett",
+   "href": "/digital-twin-reporting/everett-wa"
+  },
+  {
+   "name": "Anacortes",
+   "href": "/digital-twin-reporting/anacortes-wa"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Vancouver",
+   "href": "/ndt-services/vancouver-bc"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "slug": "kansas-city-mo",
+ "kind": "city",
+ "city": "Kansas City",
+ "region": "Missouri",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Pipeline, Boiler and Tank Reporting in Kansas City, Missouri",
+ "metaTitle": "Digital Twin Pipeline & Boiler Reports in Kansas City, MO",
+ "description": "Digital twin thickness reporting for Kansas City pipeline digs, boilers, air receivers, tanks and Kansas refinery equipment. Load UT CSVs, see wall loss in 3D.",
+ "quickAnswer": "Kansas City has no refinery of its own, so its thickness twins are built around pipelines, boilers, pressure vessels and tanks. Hazardous liquid lines in high consequence areas must be reassessed on a cycle of about five years with a hard cap of 68 months [8], and Missouri boilers and large air receivers are generally inspected every two years [7]. Kansas refineries at McPherson, Coffeyville and El Dorado are a drive away [4]. Digital Twin Reporting by Atlantis NDT lets contractors load UT readings as CSV and see wall loss on 3D pipeline, tank, boiler, exchanger and condenser models, free with an Atlantis account.",
+ "keyFacts": [
+  {
+   "label": "Pipelines",
+   "value": "HCA liquid line assessments: normally 5 years, never over 68 months [8]"
+  },
+  {
+   "label": "Gas transmission",
+   "value": "Metal loss over 80% of wall needs immediate repair [9]"
+  },
+  {
+   "label": "Missouri boilers",
+   "value": "Boilers and air tanks over 10 cu ft or 200 psi, generally every two years [7]"
+  },
+  {
+   "label": "Kansas refining",
+   "value": "McPherson 114,200, Coffeyville 132,000, El Dorado 162,000 b/cd [4]"
+  },
+  {
+   "label": "Nuclear",
+   "value": "Wolf Creek PWR, Burlington KS, licence runs to 2045 [5]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Pipeline integrity",
+  "Boilers",
+  "Air receivers",
+  "Storage tanks",
+  "Refinery turnarounds"
+ ],
+ "sections": [
+  {
+   "id": "scope",
+   "h2": "What Kansas City measures, and what the twin holds",
+   "paragraphs": [
+    "Kansas City's industry is broad rather than dominated by one plant. Honeywell operates the NNSA's National Security Campus, which produces nonnuclear parts for weapons programs [1] and has more than 7,000 people at work each day [2]. At Claycomo, Ford assembles F-150 pickups and Transit vans [3]. Their product inspection is about welds, castings and precision parts, not years of wall thinning, so it is not what a thickness twin is for.",
+    "The fit is in the infrastructure: pipelines crossing the metro, boilers and air receivers in factories and buildings, tank farms at terminals, and the refineries and power plants that local crews travel to. Each of these produces repeated thickness surveys on the same points, which is the data the twin is designed to display and compare."
+   ],
+   "table": {
+    "caption": "Kansas City equipment and the matching model",
+    "head": [
+     "Equipment",
+     "Context",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Liquid and gas pipelines",
+      "Integrity digs after in-line inspection [8][9]",
+      "Pipeline"
+     ],
+     [
+      "Terminal and station tanks",
+      "Breakout tanks on liquid lines [13]",
+      "Storage tank"
+     ],
+     [
+      "Factory and building boilers",
+      "Missouri certificate program [7]",
+      "Boiler"
+     ],
+     [
+      "Air receivers and process vessels",
+      "Over 10 cu ft or 200 psi [7]",
+      "Custom GLB"
+     ],
+     [
+      "Refinery equipment in Kansas",
+      "Three operating refineries [4]",
+      "Pipeline, heat exchanger, storage tank"
+     ],
+     [
+      "Power plant condensers",
+      "Outages at regional plants [5]",
+      "Condenser"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "digs",
+   "h2": "Pipeline digs on the pipeline model",
+   "paragraphs": [
+    "Operators of hazardous liquid lines have to reassess pipe that could affect high consequence areas, using in-line tools, a pressure test, direct assessment of external corrosion or another equivalent method, on a cycle that normally runs five years and may never pass 68 months [8]. On gas transmission lines, metal loss deeper than 80% of the wall is one of the conditions that calls for immediate repair [9]. Both rules generate excavations where a crew measures the exposed pipe to confirm what the in-line tool reported.",
+    "The pipeline model takes dig readings in the order they were recorded along the pipe. Fix a convention for every dig: start at the upstream girth weld, step along at a set spacing and read at fixed clock positions. Copy the tool's anomaly number, distance from the weld and reported orientation into the twin's name or notes. When the operator later compares field and tool data, the link is written down rather than remembered.",
+    "The twin shows measured loss against the nominal wall you enter. It does not decide whether the pipe is repaired, recoated or left alone. Those decisions belong to the operator's engineers under the integrity rules that govern the line.",
+    "Digs around Kansas City are often short, wet in spring and hard to open in a frozen winter. Recording straight into the CSV layout on site, with a photograph of the exposed pipe and a tape laid from the weld, saves a second excavation when a reading is missing or a reference point is in doubt."
+   ]
+  },
+  {
+   "id": "stations",
+   "h2": "Pump and compressor stations",
+   "paragraphs": [
+    "Stations concentrate piping, scraper traps, meters and small vessels in a small footprint. Readings tend to cluster around elbows, tees and valves where flow changes, which a long straight-pipe model shows poorly. If the operator has a 3D station layout, export the relevant spool as GLB and load the readings onto it.",
+    "Where no 3D model exists, split the station into short runs on the pipeline model and name each by its line designation. A saved baseline taken after a station change, such as a new pump or connection, gives a fair comparison point for later surveys.",
+    "Rail yards, river terminals and industrial parks around the metro also hold transfer piping and small tank farms. The same approach applies: short named runs on the pipeline model, or a custom GLB where geometry matters, with the owner's line designations used as twin names."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Terminal tanks and breakout tanks",
+   "paragraphs": [
+    "Tanks that serve as breakout tanks on regulated liquid lines must be inspected at least once each calendar year, never more than 15 months apart, and steel atmospheric and low-pressure tanks are inspected for physical integrity under API Std 653 [13]. Out-of-service inspections add full shell and floor thickness surveys.",
+    "The storage tank model reads shell data with a Location column for height (h1, h2 and so on) and reading columns S1, S2 and onward around the shell. Decide whether each h row is a course or a fixed elevation, mark the S1 datum on the tank, and enter the nominal per course. Save the spreadsheet as CSV before upload; .xlsx files are not accepted.",
+    "Floor plate maps from scanning are usually reported separately. Keep the twin to the shell unless a custom GLB model with a defined floor grid is available, and attach the floor map to the signed report."
+   ]
+  },
+  {
+   "id": "boilers",
+   "h2": "Missouri boilers and air receivers",
+   "paragraphs": [
+    "Missouri's Boiler and Pressure Vessel Safety program covers heating and process boilers, power boilers, large water heaters and air tanks above 10 cubic feet or 200 psi [7]. The usual cycle is two years, and steam boilers above 15 psi also need an internal inspection every two years [7]. Running a covered object with no current certificate counts as a Class A misdemeanor, and the state can fine up to $10,000 per object for each day [7]. That is a strong reason for owners to keep inspection evidence, including any thickness surveys, organized and easy to find.",
+    "That program creates a steady rhythm of inspections in Kansas City's factories, warehouses, hospitals and offices. Where the owner or inspector asks for thickness checks, the boiler model holds tube and shell readings in the same layout each cycle. Air receivers and other small vessels have no built-in model, so a simple custom GLB of the vessel carries the readings instead.",
+    "Name each twin with the state object number or the owner's tag, and keep the reading points the same each cycle. Before the next certificate inspection, the last two surveys can be compared on one screen.",
+    "Insurers may inspect the objects they cover, and building owners often switch insurers or service companies. A twin saved in the owner's own account, with exported CSV or JSON copies on file, keeps the thickness history with the equipment rather than with whichever firm took the last readings."
+   ]
+  },
+  {
+   "id": "refineries",
+   "h2": "Kansas refineries: turnaround data",
+   "paragraphs": [
+    "EIA's 2025 report puts Kansas refining in three plants, rated in barrels per calendar day: McPherson (CHS) 114,200, Coffeyville (CVR) 132,000 and El Dorado (HF Sinclair) 162,000 [4]. Kansas City crews often travel to them for turnarounds, where piping circuits, exchanger bundles and tanks are surveyed in volume.",
+    "These plants fall under OSHA process safety management, which asks that each inspection or test be documented with the date, the name of the person who performed it, the equipment identifier, a description and the results [10]. Every twin report should carry those five items. Use the equipment tag as the model name, put the date and technician in the report, and send the signed NDT report with gauge serial and calibration reference alongside the PDF.",
+    "Exchanger tube data loads on the heat exchanger model with five columns: tube ID, axial position, clock position, nominal and measured. Use one twin per bundle and the same tube numbering as the site's tubesheet map."
+   ]
+  },
+  {
+   "id": "power",
+   "h2": "Power plant outages and condensers",
+   "paragraphs": [
+    "The Wolf Creek nuclear unit at Burlington, Kansas, holds a renewed licence that runs to March 11, 2045 [5]. Reactor examinations sit inside its own in-service inspection program, but balance-of-plant work such as condenser and feedwater heater tube testing is the kind of data that suits a twin. Fossil and gas plants around the metro add boiler tube surveys during outages.",
+    "Condenser tube data goes on the condenser model in the same five-column layout used for exchangers. Keep plugged tubes in the file with a note, so the next survey does not show them as gaps, and enter the nominal for each tube gauge.",
+    "Outage windows are short, so agree the tube numbering, file format and band thresholds before the unit comes off line. Checking a few rows of the eddy current export against the tubesheet drawing before the full upload catches numbering offsets that would otherwise move every finding to the wrong tube."
+   ]
+  },
+  {
+   "id": "stateline",
+   "h2": "Working both sides of State Line Road",
+   "paragraphs": [
+    "Kansas has signed an agreement with the NRC to regulate radioactive materials, but Missouri has not [6]. For radiography, that changes who licenses the sources on each side of the metro; radiographers working under NRC jurisdiction need classroom subjects, a minimum of two months of supervised field training and certification [11]. Ultrasonic thickness gauging uses no radiation source, so twin data is not affected by the state line.",
+    "What does change is the boiler program and the owner's paperwork. Record the state, the site and the governing program in each twin report, so the same contractor's Missouri and Kansas jobs are never confused in the files."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Color bands and what stays with the inspector",
+   "paragraphs": [
+    "Each reading is shaded in one of four adjustable bands, minor, moderate, severe and critical, by its wall loss against nominal. Agree the thresholds with the owner, print them in the report, and keep them fixed for every survey of the same equipment so colors keep their meaning.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Those belong to the qualified inspector or engineer under the code or procedure that applies. A critical reading tells the inspector where to look first; it is not an acceptance decision."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From field sheet to delivered twin",
+   "paragraphs": [
+    "A Kansas City job that ends in a twin usually runs like this:"
+   ],
+   "bullets": [
+    "Collect the asset list, tags or line references and nominal thicknesses from the owner.",
+    "Agree the grid, datum and band thresholds before mobilizing.",
+    "Record readings in the model layout and save the sheet as CSV.",
+    "Upload to the named twin, check for keying errors and compare with the previous survey.",
+    "Export the PDF report, the data as CSV or JSON, and the model as a GLB download.",
+    "Deliver with the signed NDT report and keep the twin saved for the next round."
+   ]
+  },
+  {
+   "id": "start",
+   "h2": "Start free and find help in Kansas City",
+   "paragraphs": [
+    "Digital Twin Reporting is free to try for NDT providers and oil and gas asset owners. [Create a free Atlantis account](https://portal.atlantisndt.com/web/signup) and open [dt.atlantisndt.com](https://dt.atlantisndt.com). Twins are saved to the account, so later surveys can be added to the same model.",
+    "Under SNT-TC-1A the employer certifies its own technicians through a written practice [12]. New technicians can learn method theory through [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online), and smaller firms without their own Level III can use an [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) to set up procedures for thickness surveys. Browse [NDT services in Kansas City](/ndt-services/kansas-city-mo), [find providers](/find-providers) or [request an inspection](/request-service); local firms can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free in Kansas City?",
+   "a": "Yes. It is free to try for NDT providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Are there refineries in Kansas City?",
+   "a": "Not in the metro. EIA lists three in Kansas: McPherson, Coffeyville and El Dorado [4]."
+  },
+  {
+   "q": "Can pipeline dig readings go on a twin?",
+   "a": "Yes, on the pipeline model, recorded in a fixed order along the pipe. Repair decisions stay with the operator under rules such as 49 CFR 195.452 and 192.933 [8][9]."
+  },
+  {
+   "q": "How often are Missouri boilers inspected?",
+   "a": "Usually on a two-year cycle; steam boilers above 15 psi also get an internal inspection every two years [7]."
+  },
+  {
+   "q": "Does the twin calculate corrosion rates?",
+   "a": "No. It shows wall loss against nominal. Corrosion rate, remaining life, minimum thickness and intervals are the qualified inspector's calculations."
+  },
+  {
+   "q": "Can I upload .xlsx files?",
+   "a": "No. Save the sheet as CSV first."
+  },
+  {
+   "q": "What does the client receive?",
+   "a": "A PDF report, the data as CSV or JSON, and the 3D model as a GLB download."
+  }
+ ],
+ "references": [
+  {
+   "title": "US DOE / NNSA — Kansas City National Security Campus",
+   "url": "https://www.energy.gov/nnsa/kansas-city-national-security-campus"
+  },
+  {
+   "title": "Kansas City National Security Campus — About us",
+   "url": "https://kcnsc.doe.gov/missions/about-us"
+  },
+  {
+   "title": "Ford Careers — Kansas City Assembly Plant",
+   "url": "https://www.careers.ford.com/kc-assembly-plant"
+  },
+  {
+   "title": "US EIA — Refinery Capacity Report 2025 (data as of January 1, 2025)",
+   "url": "https://www.eia.gov/petroleum/refinerycapacity/refcap25.pdf"
+  },
+  {
+   "title": "US NRC — Wolf Creek Generating Station, Unit 1",
+   "url": "https://www.nrc.gov/info-finder/reactors/wc.html"
+  },
+  {
+   "title": "US NRC — Agreement States",
+   "url": "https://www.nrc.gov/agreement-states.html"
+  },
+  {
+   "title": "Missouri Division of Fire Safety — Boiler & Pressure Vessel Safety",
+   "url": "https://dfs.dps.mo.gov/programs/bpv/"
+  },
+  {
+   "title": "LII / eCFR — 49 CFR 195.452 Pipeline integrity management in high consequence areas",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.452"
+  },
+  {
+   "title": "LII / eCFR — 49 CFR 192.933 Addressing integrity issues (gas transmission)",
+   "url": "https://www.law.cornell.edu/cfr/text/49/192.933"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119 Process safety management of highly hazardous chemicals",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "eCFR — 10 CFR 34.43 Training (industrial radiography)",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34/subpart-D/section-34.43"
+  },
+  {
+   "title": "ASNT — Explaining employer-based certification programs",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "St. Louis",
+   "href": "/digital-twin-reporting/st-louis-mo"
+  },
+  {
+   "name": "Wichita",
+   "href": "/digital-twin-reporting/wichita-ks"
+  },
+  {
+   "name": "Tulsa",
+   "href": "/digital-twin-reporting/tulsa-ok"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Kansas City",
+   "href": "/ndt-services/kansas-city-mo"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

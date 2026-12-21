@@ -1,0 +1,297 @@
+{
+ "slug": "gothenburg-se",
+ "kind": "city",
+ "city": "Gothenburg",
+ "region": "Västra Götaland",
+ "country": "Sweden",
+ "countrySlug": "sweden",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery, Biorefinery and Tank Reporting in Gothenburg, Sweden",
+ "metaTitle": "Digital Twin NDT Reporting in Gothenburg, Sweden",
+ "description": "Turn St1, Preem and energy port tank, piping and exchanger thickness surveys into colour-coded 3D twins with PDF export. Free to try for NDT firms and owners.",
+ "quickAnswer": "Gothenburg's energy harbour moved 20.7 million tonnes of oil, fuels and other energy cargo during 2025 [1] and hosts two refineries: St1's plant, which runs roughly 11,500 tonnes of crude daily [2], and Preem's Gothenburg refinery, in operation since 1967 [3], plus a 200,000-tonne biorefinery beside St1 [2]. Their tanks, piping, exchangers and utilities are gauged at every outage. Digital Twin Reporting by Atlantis NDT loads those UT readings from CSV onto built-in tank, pipeline, exchanger, boiler and condenser models and colours loss against nominal. Under AFS 2023:11 the accredited inspection body judges classed equipment [4]; the tool calculates no remaining life, corrosion rate, minimum thickness or intervals.",
+ "keyFacts": [
+  {
+   "label": "Energy port",
+   "value": "20.7 million t of energy products in 2025; Sweden's largest public energy port [1]"
+  },
+  {
+   "label": "St1 refinery",
+   "value": "Roughly 30 million bbl of crude yearly; about a quarter of Sweden's oil product needs [2]"
+  },
+  {
+   "label": "Preemraff Gothenburg",
+   "value": "Refining since 1967; crude arrives by pipeline from a port about 6 km west [3]"
+  },
+  {
+   "label": "Biorefinery",
+   "value": "St1 and SCA, 200,000 t a year of HVO, SAF and bio-naphtha [2]"
+  },
+  {
+   "label": "In-service rules",
+   "value": "AFS 2023:11, applying from 1 January 2025 [4]"
+  },
+  {
+   "label": "Upload",
+   "value": "CSV readings; five built-in models plus custom GLB"
+  }
+ ],
+ "industries": [
+  "Refining",
+  "Renewable fuels",
+  "Storage tanks",
+  "Heat exchangers",
+  "Crude pipelines",
+  "Port terminals"
+ ],
+ "sections": [
+  {
+   "id": "harbour",
+   "h2": "Two refineries and an energy harbour on one estuary",
+   "paragraphs": [
+    "The port authority presents Gothenburg as the biggest port in Scandinavia and the leading public energy port in Sweden [1]. In 2025 energy cargo through the harbour eased by 5% to 20.7 million tonnes [1], still a volume that keeps berths, loading arms, transfer lines and tanks in constant use.",
+    "Two refineries draw on that harbour. St1's plant turns roughly 30 million barrels of crude a year into petrol, jet fuel, diesel, marine fuels and LPG and employs more than 200 people in production and maintenance [2]. Preemraff Gothenburg, built by BP and refining since 1967, receives crude by pipeline from a tanker port about six kilometres to the west [3]. Beside St1 sits the Gothenburg Biorefinery, run with SCA, with capacity for 200,000 tonnes a year of renewable fuels [2].",
+    "Each of these sites produces repeat ultrasonic thickness data. The table shows which built-in twin model suits each kind."
+   ],
+   "table": {
+    "caption": "Gothenburg assets and the twin model that fits their readings",
+    "head": [
+     "Asset",
+     "Readings",
+     "Model"
+    ],
+    "rows": [
+     [
+      "Energy harbour tanks [1]",
+      "Shell courses, nozzles",
+      "Storage tank"
+     ],
+     [
+      "Preem crude pipeline from the tanker port [3]",
+      "Points along the line",
+      "Pipeline"
+     ],
+     [
+      "St1 and Preem process piping [2][3]",
+      "Condition monitoring locations by circuit",
+      "Pipeline"
+     ],
+     [
+      "Refinery and biorefinery exchangers",
+      "Tube readings during outages",
+      "Heat exchanger"
+     ],
+     [
+      "Steam and cooling utilities",
+      "Boiler and condenser tubes",
+      "Boiler, condenser"
+     ],
+     [
+      "Container cranes, ro-ro ramps, quay steel",
+      "Structural gauging",
+      "Custom GLB only"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tool",
+   "h2": "What Digital Twin Reporting by Atlantis NDT provides",
+   "paragraphs": [
+    "The tool runs at dt.atlantisndt.com and is free to try for NDT providers and oil and gas asset owners who create an Atlantis account at portal.atlantisndt.com. Five asset models are included, storage tank, heat exchanger, pipeline, boiler and condenser, and any other shape can be brought in as a custom GLB model.",
+    "Readings are uploaded as a CSV file; a workbook has to be saved as CSV first, as direct .xlsx upload is not supported. After the nominal thickness is entered, the model is coloured by wall loss in four adjustable bands: minor, moderate, severe and critical.",
+    "Twins are saved in the user's account and can be exported as a PDF report, as CSV or JSON data, and as a GLB 3D file. The tool does not estimate remaining life, corrosion rate, minimum required thickness or the next inspection date. Under Swedish rules the accredited inspection body and the owner's engineers make those judgements for classed equipment [4]."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Energy harbour tank shells",
+   "paragraphs": [
+    "Tanks in the energy harbour store crude, products and renewable feedstocks, and their shells are surveyed course by course at planned intervals. The storage tank model expects a CSV with a Location column for heights or courses (h1, h2 and upward) and reading columns S1, S2 and onward for stations around the circumference.",
+    "With the plate's nominal thickness entered, the model shows the pattern of loss: a weak bottom course, a band where liquid level sits, or a side facing the prevailing weather off the Kattegat. A terminal manager can see that pattern in seconds, which is the point of building the twin. It also helps when tanks change service, for example from fossil product to a renewable feedstock, because the last survey in the old service becomes the reference for the new one.",
+    "Floor scan results from magnetic flux leakage tools are normally kept in their own report. The twin is intended for shell and nozzle readings laid out on the Location and S-column grid. For context on how shell data is evaluated, EEMUA Publication 159 is one published guide on tank inspection; its contents include tank shell measurement and the evaluation of shell inspection data [8]."
+   ]
+  },
+  {
+   "id": "preem",
+   "h2": "Preem's crude line and refinery piping",
+   "paragraphs": [
+    "Crude reaches Preemraff Gothenburg through a pipeline from its tanker port about six kilometres west [3]. A buried or above-ground transfer line of that length is surveyed at accessible points, supports and crossings, and each set of readings fits the pipeline model if the same points are named the same way every time.",
+    "Inside the refinery fence, piping circuits carry their own nominal walls. Keep one twin per circuit, so the colours mean something. A file that mixes a heavy line with a thin one gives a misleading picture.",
+    "Preemraff Gothenburg and Preemraff Lysekil together hold about 80% of Sweden's refining capacity [3], so inspection data from Gothenburg is part of a larger national picture. Presenting each campaign the same way helps engineers who compare the two sites."
+   ]
+  },
+  {
+   "id": "st1",
+   "h2": "St1 refinery, biorefinery and exchanger bundles",
+   "paragraphs": [
+    "St1 says its Gothenburg refinery covers about a quarter of Swedish oil product demand [2], and its neighbour, the Gothenburg Biorefinery, produces HVO renewable diesel, sustainable aviation fuel, bio-naphtha and bio-LPG [2]. Its Etanolix unit turns waste from bakeries and shops into advanced ethanol [2].",
+    "Renewable feeds can change where corrosion shows up, so exchangers and feed-section piping in converted or new service deserve a well-documented baseline. The heat exchanger model takes a five-column CSV, tube ID, axial position, clock position, nominal and measured, and shows where in the bundle loss concentrates. A baseline twin built from early surveys makes every later bundle survey easier to read.",
+    "Whatever the feed, the measurement must be repeatable. ASTM E797 is the standard practice for manual ultrasonic pulse-echo contact thickness measurement [7]; note probe, couplant, calibration block and coating with each job so the next crew can match it."
+   ]
+  },
+  {
+   "id": "utilities",
+   "h2": "Boilers and condensers",
+   "paragraphs": [
+    "Refineries and biorefineries both need steam and cooling. Boiler tube and condenser tube readings fit the built-in boiler and condenser models, so utility surveys can be shown in 3D without building a custom model.",
+    "Utility outages often run on a different calendar from the process units. Keeping utility twins in the owner's account lets the next crew read the same elevations and tube positions, even when the contractor changes."
+   ]
+  },
+  {
+   "id": "afs",
+   "h2": "AFS 2023:11 and the accredited inspection body",
+   "paragraphs": [
+    "Since 1 January 2025 the use and inspection of Swedish pressure equipment has been governed by AFS 2023:11, the successor to AFS 2017:3 [4]. Devices are sorted into inspection classes, and devices in classes A and B must be inspected by an accredited inspection body [4].",
+    "The twin is supporting material for that inspection, not part of it. Ask the owner and the inspection body whether they want the twin PDF, the raw CSV or both with the NDT report, and agree that before an outage so the crew knows what to deliver.",
+    "New pressure equipment above 0.5 bar is designed and built under the EU Pressure Equipment Directive, whose scope leaves out ships and pipelines downstream of the installation's final isolating device [5]. In-service thickness monitoring falls to the Swedish regulation instead."
+   ]
+  },
+  {
+   "id": "campaign",
+   "h2": "A Gothenburg outage, before, during and after",
+   "paragraphs": [
+    "Refinery stops on the Göta älv estuary are short, so the twin is most useful when it is already in place before the first flange is opened. The owner can send the contractor PDFs of the previous campaign's twins plus the raw CSV files. A crew lead who can see that a particular exchanger bundle or tank course sat in the severe band last time will bring the right probes and ask for the right scaffold on day one.",
+    "While equipment is open, readings should be tidied and uploaded at the end of every shift. The model makes a stray value obvious: one point reading half the wall in a field of normal values is usually a keying slip or a rough surface. Finding it that evening means a re-read the next morning rather than a doubtful number in the permanent record.",
+    "After box-up, the final twins travel to the owner with the ultrasonic report and the CSV files, ready for the review with the inspection body. Outdoor shell and jetty work in Sweden tends to be scheduled for the lighter months, while exchanger and indoor work runs through winter, so twins for one site may be built months apart. The file rules below keep them comparable."
+   ],
+   "bullets": [
+    "Fix the h-numbering of courses and the position of S1 at the first survey, and never renumber.",
+    "Keep each tank, line or bundle in its own file with its own nominal wall.",
+    "Export as CSV; the upload does not read .xlsx workbooks.",
+    "Swedish locale settings use a decimal comma, so check that values have not split across columns.",
+    "Store the exact uploaded file with the job record."
+   ]
+  },
+  {
+   "id": "logistics",
+   "h2": "Container, ro-ro and quay steel: outside the built-in models",
+   "paragraphs": [
+    "Gothenburg handled a record 934,000 TEU in 2025, along with 525,000 ro-ro units and 251,000 new cars [1]. Ship-to-shore cranes, ro-ro ramps and quay piling on the logistics side of the port are real inspection markets, but none of them is a storage tank, exchanger, pipeline, boiler or condenser.",
+    "If a contractor already holds a GLB model of a crane or a ramp, it can be uploaded as a custom model. How readings are placed onto a custom model is not described on this page, so check the behaviour with a trial file in the tool before promising a 3D deliverable for structural work. For piling surveys, many port owners will still expect a drawing-based grid report."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Who sets the colour limits",
+   "paragraphs": [
+    "Minor, moderate, severe and critical are labels on a colour scale whose limits the user chooses. They carry no code meaning. Because a thin product tank shell and a thick exchanger channel have very different margins, a single default can mislead. The cleanest approach is for the refinery or terminal inspection engineer to name the alert thresholds, for the twin to use them, and for the PDF to say so.",
+    "Repeat surveys are handled by building a new twin for each campaign and opening it next to the earlier one. The tool reports loss against nominal for each set; it does not derive a rate. The engineer, with the full readings, decides what the change means and when the asset is next examined."
+   ]
+  },
+  {
+   "id": "firms",
+   "h2": "For Gothenburg NDT companies and owners",
+   "paragraphs": [
+    "ISO 9712 is the usual certification basis for Swedish NDT technicians [6]. Put the technician's name and certificate on every twin PDF so a reviewer can trace each reading to a qualified person. Firms bringing new staff into thickness work can cover method theory with [Level I and II NDT courses online](https://atlantisndt.com/ndt-training-online), leaving the practical and the examination to an ISO 9712 route.",
+    "For an independent look at a repeat-survey technique, Atlantis NDT, which owns NDT-Connect, offers remote [outsourced Level III consulting](https://atlantisndt.com/consulting/ndt-consulting-level-iii). It has no Swedish office, and where a client insists on ISO 9712 Level 3 approval that has to come from a person holding that certification.",
+    "Terminal and refinery owners get the most from twins they hold themselves: a free owner account, and a contract line asking every contractor for the CSV in the agreed layout. Buyers can [find NDT providers](/find-providers) or [request a service](/request-service), and Gothenburg firms can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free in Gothenburg?",
+   "a": "NDT providers and oil and gas asset owners can try it free at dt.atlantisndt.com after signing up at https://portal.atlantisndt.com/web/signup."
+  },
+  {
+   "q": "Can I upload an Excel sheet?",
+   "a": "No. Save it as CSV first; direct .xlsx upload is not supported."
+  },
+  {
+   "q": "Does the twin replace the accredited inspection body's check?",
+   "a": "No. Under AFS 2023:11, class A and B equipment is inspected by an accredited inspection body [4]. The twin only presents readings against nominal."
+  },
+  {
+   "q": "Which model suits Preem's crude line?",
+   "a": "The pipeline model, with the same named points read at every survey [3]."
+  },
+  {
+   "q": "Can the tool calculate remaining life?",
+   "a": "No. It does not calculate remaining life, corrosion rate, minimum thickness or inspection intervals."
+  },
+  {
+   "q": "Can I model a container crane or ro-ro ramp?",
+   "a": "Neither is built in. A custom GLB model can be uploaded; test how readings appear before using it for a client."
+  },
+  {
+   "q": "What exports are available?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "Port of Gothenburg: Record year 2025, Port of Gothenburg handled more containers than ever",
+   "url": "https://www.mynewsdesk.com/goteborgs_hamn/pressreleases/record-year-2025-port-of-gothenburg-handled-more-containers-than-ever-3430268"
+  },
+  {
+   "title": "St1: St1 Refinery",
+   "url": "https://st1.com/about-us/company-info/areas-of-operation/st1-refinery"
+  },
+  {
+   "title": "Wikipedia: Preemraff Gothenburg",
+   "url": "https://en.wikipedia.org/wiki/Preemraff_Gothenburg"
+  },
+  {
+   "title": "Kiwa Sweden: Vanliga frågor om AFS 2023:11 Trycksatta anordningar",
+   "url": "https://www.kiwa.com/se/sv/tjanster/provning/afs-trycksatta-anordningar/vanliga-fragor-om-afs-202311-trycksatta-anordningar/"
+  },
+  {
+   "title": "Directive 2014/68/EU (Pressure Equipment Directive), Article 1: scope",
+   "url": "https://www.legislation.gov.uk/eudr/2014/68/article/1/data.htm"
+  },
+  {
+   "title": "ISO 9712:2021 Non-destructive testing: qualification and certification of NDT personnel",
+   "url": "https://www.iso.org/standard/75614.html"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "EEMUA Publication 159 — Above ground flat bottomed storage tanks: a guide to inspection, maintenance and repair (contents)",
+   "url": "https://eemua.org/getattachment/fd947871-3ac5-40cc-86d8-28f00a82d9fe/Contents-EEMUA-Publication-159-Edition6-April-2025.pdf"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Bergen",
+   "href": "/digital-twin-reporting/bergen-no"
+  },
+  {
+   "name": "Esbjerg",
+   "href": "/digital-twin-reporting/esbjerg-dk"
+  },
+  {
+   "name": "Gdańsk",
+   "href": "/digital-twin-reporting/gdansk-pl"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Gothenburg",
+   "href": "/ndt-services/gothenburg-se"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  }
+ ]
+}

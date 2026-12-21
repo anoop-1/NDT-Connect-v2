@@ -37,6 +37,7 @@ for p in files:
     cites = {int(x) for t in texts(c) for x in re.findall(r'\[(\d+)\]', t)}
     bad = sorted(x for x in cites if x < 1 or x > refs)
     if bad: errs.append(f'bad cites {bad}')
+    if re.search(r'\[\[[^\]]*\]\]', json.dumps(c, ensure_ascii=False).replace('[["', '').replace('"]]', '')): errs.append('unresolved [[placeholder]] citation')
     unused = sorted(set(range(1, refs + 1)) - cites)
     if unused: errs.append(f'unused refs {unused}')
     if len(c['description']) > 160: errs.append(f"description {len(c['description'])} chars")

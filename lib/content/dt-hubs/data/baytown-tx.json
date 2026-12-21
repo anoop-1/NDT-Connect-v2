@@ -1,0 +1,331 @@
+{
+ "slug": "baytown-tx",
+ "kind": "city",
+ "city": "Baytown",
+ "region": "Texas",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery and Olefins Plant Reporting in Baytown, Texas",
+ "metaTitle": "Digital Twin Refinery Reporting in Baytown, TX",
+ "description": "Digital twin thickness reporting for Baytown refinery, olefins and chemical plant piping, exchangers, tanks and boilers. Upload UT CSVs, see wall loss in 3D.",
+ "quickAnswer": "Baytown's thickness data comes mostly from one integrated site: a 3,400-acre ExxonMobil site on the Houston Ship Channel that holds a refinery, an olefins plant and a chemical plant [1]. EIA rates the refinery at 564,500 barrels per calendar day [10], and the complex runs its own cogeneration [4]. Covered units fall under OSHA process safety management, which requires each inspection to be documented [8]. Digital Twin Reporting by Atlantis NDT lets contractors and owners load UT surveys of that piping, exchangers, tanks and boilers as CSV files and see wall loss on a 3D model, free with an Atlantis account.",
+ "keyFacts": [
+  {
+   "label": "Refining",
+   "value": "ExxonMobil Baytown: 564,500 b/cd, 588,000 b/sd (EIA, January 2026) [10]"
+  },
+  {
+   "label": "Chemicals",
+   "value": "Chemical plant capacity above 8 billion lb of product per year [2]"
+  },
+  {
+   "label": "Utilities",
+   "value": "Cogeneration of about 550 MW for power and steam [4]"
+  },
+  {
+   "label": "Other operators",
+   "value": "Chevron Phillips Cedar Bayou, Covestro [3]"
+  },
+  {
+   "label": "Records rule",
+   "value": "OSHA 29 CFR 1910.119(j): date, inspector, equipment ID, test, results [8]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery piping",
+  "Olefins and chemicals",
+  "Heat exchangers",
+  "Storage tanks",
+  "Cogeneration boilers"
+ ],
+ "sections": [
+  {
+   "id": "assets",
+   "h2": "What Baytown surveys, and which twin model fits",
+   "paragraphs": [
+    "Most thickness readings taken in Baytown end up describing equipment inside a single fence line. ExxonMobil's complex, founded in 1919, brings refining, olefins production and chemical manufacturing together [1], and the refinery feeds the other two with feedstock [2]. EIA lists the refinery at 564,500 barrels per calendar day and 588,000 per stream day as of January 2026 [10]. The chemical side can make more than eight billion pounds of product a year [2], and the area is also a large producer of lube basestocks [4].",
+    "Outside that fence, Chevron Phillips Chemical operates its Cedar Bayou olefins and resins complex and Covestro runs a chemical site of its own [3]. Every one of these plants has the same broad mix of equipment that a thickness twin is built for: process piping, shell-and-tube exchangers, storage tanks, and steam-raising plant.",
+    "The table maps that equipment to the five built-in models. Anything with an unusual shape, such as a quench tower section or a reactor nozzle cluster, can be loaded as a custom GLB model instead."
+   ],
+   "table": {
+    "caption": "Baytown equipment and the matching twin model",
+    "head": [
+     "Equipment",
+     "Where it sits",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Crude, vacuum and conversion piping",
+      "ExxonMobil refinery [1]",
+      "Pipeline"
+     ],
+     [
+      "Shell-and-tube exchangers",
+      "Refinery, chemical and olefins units [1]",
+      "Heat exchanger"
+     ],
+     [
+      "Feed, intermediate and product tanks",
+      "Refinery and chemical tank farms",
+      "Storage tank"
+     ],
+     [
+      "Cogeneration and steam plant",
+      "About 550 MW serving the complex [4]",
+      "Boiler"
+     ],
+     [
+      "Surface condensers on turbines",
+      "Steam and power systems",
+      "Condenser"
+     ],
+     [
+      "Olefins and resins piping",
+      "Cedar Bayou, Covestro [3]",
+      "Pipeline or custom GLB"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "scale",
+   "h2": "Why a site this size needs one data layout",
+   "paragraphs": [
+    "ExxonMobil's own fact sheet counts about 1,966 employees at the complex and an average of 2,647 contract personnel on top [1]. In practice that means many inspection crews, often from different companies, measuring the same circuits in different years. If each crew delivers thickness data in its own spreadsheet style, the owner's inspectors spend days lining columns up before they can compare one survey with the last.",
+    "A twin forces a single layout. When every contractor uploads readings in the same CSV structure to the same named model, a survey from this spring sits directly on top of the one from three years ago. The color map then shows which locations moved, which stayed flat and which are new low points. Owners who write that layout into their contractor scope documents get the benefit regardless of which firm wins the work."
+   ]
+  },
+  {
+   "id": "psm",
+   "h2": "Process safety records the twin report should carry",
+   "paragraphs": [
+    "The OSHA process safety rule applies to processes holding a flammable liquid or gas in one location at 10,000 pounds or more [8], a threshold the units on the Ship Channel pass many times over. Its mechanical integrity paragraph covers pressure vessels and storage tanks, piping, relief systems, emergency shutdown systems, controls and pumps [8]. Every inspection or test has to be written up with the date, the name of the person who did it, the equipment's serial number or other identifier, a description of the work and the results [8].",
+    "A 3D picture alone meets none of those five points. Build them into the twin from the start: name each model with the plant's equipment tag, enter the survey date and the technician's name in the report fields, and send the PDF together with the signed NDT report that lists the gauge, probe and calibration block. Done that way, the twin export becomes part of the mechanical integrity file rather than a separate graphic.",
+    "In refinery practice the 'recognized and generally accepted good engineering practice' the rule refers to [8] usually means API 510 covers the vessels, API 570 the piping and API 653 the tanks. Technicians stepping up from data collection to inspector roles can prepare for the vessel exam with [API 510 inspector exam preparation](https://atlantisndt.com/api-510-training)."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Loading piping circuits, including insulated lines",
+   "paragraphs": [
+    "Between turnarounds, Baytown piping is monitored at fixed condition monitoring locations. The pipeline model works for one circuit at a time: readings run along the line in the order they are recorded, and each location is shaded by its loss against the nominal wall you enter. Keep the CSV row order identical to the isometric so the inspector can move between drawing and model without guessing.",
+    "Two habits avoid false trends. First, when a spool is replaced, record it, because new pipe measured against the original nominal will appear to have healed. Second, keep the reading grid fixed. If a crew moves a reading a few inches along an elbow, the twin will show a change that is really a change of position.",
+    "Injection points, mix points and dead legs often deserve their own small twin rather than being buried in a long circuit. A focused model with dense readings around the hot spot is easier to review than a long line where the problem occupies two rows.",
+    "Baytown's warm, wet air and frequent rain keep insulated carbon steel wet more often than in drier inland regions, which is why corrosion under insulation features heavily in Ship Channel inspection plans. Thickness readings taken through inspection ports, or after insulation is stripped, are loaded the same way as any other piping data.",
+    "The practical point for a twin is labeling. Record whether each reading came from an inspection port, stripped insulation or bare pipe. When the next survey arrives, the inspector can then tell whether an apparent change reflects real metal loss or a change in access."
+   ]
+  },
+  {
+   "id": "exchangers",
+   "h2": "Exchanger bundles across three kinds of plant",
+   "paragraphs": [
+    "Refining, olefins and chemical units [1] use exchangers in very different services, from crude preheat trains to cooling water coolers. When bundles are pulled at turnaround, tube inspection by eddy current, IRIS or remote field produces wall thickness or loss values per tube and per position.",
+    "The heat exchanger model reads a CSV with five columns, listed below. One twin per bundle, with tube numbers taken straight from the tubesheet map used on site, lets the next survey show whether damage is clustering at the inlet pass, at baffles or around tubes already plugged."
+   ],
+   "table": {
+    "caption": "Exchanger tube CSV columns",
+    "head": [
+     "Column",
+     "What goes in it"
+    ],
+    "rows": [
+     [
+      "Tube ID",
+      "Number from the tubesheet map"
+     ],
+     [
+      "Axial position",
+      "Distance from the reference tubesheet"
+     ],
+     [
+      "Clock position",
+      "Orientation of the reading around the tube"
+     ],
+     [
+      "Nominal",
+      "Design wall thickness"
+     ],
+     [
+      "Measured",
+      "Recorded wall thickness"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "olefins",
+   "h2": "Olefins and chemical units: same tool, different damage",
+   "paragraphs": [
+    "The olefins and chemical units around Baytown [1][3] wear metal in different ways from the crude side. Cracking furnaces, quench systems, compressor interstage piping and polymer plant lines each have their own damage patterns, and some of them, such as cracking, are found by methods other than thickness gauging. The twin only handles thickness, so treat it as one record among several, not as the whole inspection file.",
+    "Where thickness does matter, the habits are the same. Quench and transfer line spools with complex geometry suit a custom GLB model exported from the plant's 3D design data, so the readings sit on the shape the unit inspector recognizes. Cooling water and process coolers go on the heat exchanger model. Long interconnecting runs between units go on the pipeline model, split at the unit boundary so each owner group sees its own lines.",
+    "Because these sites belong to different operators [3], keep each operator's twins in a separate account or clearly separated naming scheme. A contractor serving two neighboring plants should never risk sending one client a model that carries another client's equipment tags."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank shells in the Baytown tank farms",
+   "paragraphs": [
+    "Tanks inside a covered process fall under the plant's mechanical integrity program [8]. Where a tank serves as a breakout tank on a regulated liquid pipeline, the federal rule asks for an inspection at least once each calendar year at intervals not over 15 months, and points to API Std 653 for steel atmospheric and low-pressure tanks [7].",
+    "The storage tank model reads shell readings with a Location column (h1, h2 and so on) and reading columns S1, S2 and onward. Decide before mobilizing whether each h row is a shell course or a fixed elevation, and tie S1 to a marked datum such as the manway. Excel sheets need to be saved as CSV first, because direct .xlsx upload is not supported."
+   ]
+  },
+  {
+   "id": "steam",
+   "h2": "Boilers, cogeneration and condensers",
+   "paragraphs": [
+    "The complex's cogeneration units, about 550 megawatts in total, supply electricity and steam [4]. Boilers and heat recovery tube banks are surveyed by gridding the walls and taking ultrasonic thickness readings at set elevations, the kind of data the boiler model is meant to display. Texas certificate inspections fall every 12, 24 or 36 months depending on boiler type [9], so a saved twin can hold each certificate-cycle survey on the same layout.",
+    "Turbine surface condensers produce tube data much like exchangers do. Load them on the condenser model with the same discipline: one twin per unit, tube numbering that matches the plant's map, and the nominal entered per tube gauge."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Setting color bands and keeping calculations with the inspector",
+   "paragraphs": [
+    "Each reading is shaded by its wall loss against nominal in four bands: minor, moderate, severe and critical. The thresholds are adjustable. Agree them with the owner's inspection group, print them in the report and do not change them between surveys of the same equipment, or the colors will stop meaning the same thing.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Under API 510, 570 and 653 those belong to the qualified inspector, working from the readings, dates and design data. A critical-band reading tells the inspector where to look first; it is not an acceptance decision."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A turnaround job that ends in a twin",
+   "paragraphs": [
+    "A typical sequence for a Baytown survey:"
+   ],
+   "bullets": [
+    "Collect equipment tags, nominal thicknesses and previous survey files from the owner.",
+    "Agree the reading grid and the four band thresholds before the crew starts.",
+    "Record readings in a sheet laid out for the chosen model and save it as CSV.",
+    "Upload to the named twin, scan the map for keying errors, and compare with the last survey.",
+    "Export the PDF report, the readings as CSV or JSON, and the model as a GLB download.",
+    "Send them with the signed NDT report and leave the twin saved in the account for next time."
+   ]
+  },
+  {
+   "id": "start",
+   "h2": "Getting started in Baytown",
+   "paragraphs": [
+    "Digital Twin Reporting is free to try for NDT service companies and oil and gas asset owners. [Create a free Atlantis account](https://portal.atlantisndt.com/web/signup), then open the tool at [dt.atlantisndt.com](https://dt.atlantisndt.com). Twins are saved to the account, so each survey can be added to the same model later.",
+    "Contractors whose procedures do not yet specify a reading grid or data format can get help from an [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii), with the employer's own written practice still governing who is certified. Radiography crews also need Texas DSHS licensing and radiographer certification [5][6]. Buyers can browse [NDT services in Baytown](/ndt-services/baytown-tx), use [find providers](/find-providers) or [request an inspection](/request-service), and local firms can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Baytown contractors?",
+   "a": "Yes. It is free to try for NDT providers and oil and gas asset owners with a free Atlantis account, at dt.atlantisndt.com."
+  },
+  {
+   "q": "How big is the Baytown refinery?",
+   "a": "EIA lists ExxonMobil Baytown at 564,500 barrels per calendar day and 588,000 per stream day as of January 1, 2026 [10]."
+  },
+  {
+   "q": "Does the twin calculate corrosion rates for PSM files?",
+   "a": "No. It shows wall loss against nominal. Corrosion rate, remaining life, minimum thickness and intervals stay with the qualified inspector. PSM requires each inspection to be documented with date, inspector, equipment ID, description and results [8]."
+  },
+  {
+   "q": "Can I upload my Excel thickness sheet directly?",
+   "a": "No. Save it as CSV first; .xlsx files are not accepted."
+  },
+  {
+   "q": "How should tank shell data be laid out?",
+   "a": "A Location column with rows h1, h2 and so on, and reading columns S1, S2 and onward, tied to a marked datum."
+  },
+  {
+   "q": "Can cogeneration boiler surveys go on a twin?",
+   "a": "Yes. Use the boiler model. Texas certificate inspections fall every 12, 24 or 36 months depending on boiler type [9]."
+  },
+  {
+   "q": "What does the client receive?",
+   "a": "A PDF report, the data as CSV or JSON, and the 3D model downloaded as GLB, alongside the signed NDT report."
+  }
+ ],
+ "references": [
+  {
+   "title": "ExxonMobil — Baytown Complex company profile 2023 (fact sheet)",
+   "url": "https://corporate.exxonmobil.com:443/-/media/global/files/locations/united-states-operations/baytown/btcx-2023-fact-sheet.pdf"
+  },
+  {
+   "title": "ExxonMobil — Baytown Area company profile 2023",
+   "url": "https://corporate.exxonmobil.com:443/-/media/global/files/locations/united-states-operations/baytown/baytown-area-2023-fact-sheet.pdf"
+  },
+  {
+   "title": "Industrial Info — Baytown, Texas brims with nearly $5 billion in project activity",
+   "url": "https://www.industrialinfo.com/news/article/baytown-texas-brims-with-nearly-5-billion-in-project-activity--273241"
+  },
+  {
+   "title": "ExxonMobil — Baytown Area company profile 2022 (cogeneration, lube basestocks)",
+   "url": "https://corporate.exxonmobil.com/-/media/global/files/locations/united-states-operations/baytown/baytown-area-2022-fact-sheet.pdf"
+  },
+  {
+   "title": "Texas DSHS — 25 TAC §289.255, industrial radiography rules",
+   "url": "https://www.dshs.texas.gov/sites/default/files/radiation/pdffiles/Rules/289.255%20Radiation%20Safety%20Requirements%20and%20Licensing%20and%20Registration%20Procedures%20for%20Industrial%20Radiography.pdf"
+  },
+  {
+   "title": "Texas DSHS — Industrial radiographer certification requirements",
+   "url": "https://www.dshs.state.tx.us/radiation/ir.shtm"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119, Process safety management of highly hazardous chemicals",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "Texas Department of Licensing and Regulation — Boiler Safety Frequently Asked Questions",
+   "url": "https://www.tdlr.texas.gov/boilers/blrfaq.htm"
+  },
+  {
+   "title": "US EIA — Refinery Capacity 2026, Table 3: Capacity of operable petroleum refineries by state as of January 1, 2026",
+   "url": "https://www.eia.gov/petroleum/refinerycapacity/table3.pdf"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Texas City",
+   "href": "/digital-twin-reporting/texas-city-tx"
+  },
+  {
+   "name": "Galveston",
+   "href": "/digital-twin-reporting/galveston-tx"
+  },
+  {
+   "name": "Beaumont",
+   "href": "/digital-twin-reporting/beaumont-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Baytown",
+   "href": "/ndt-services/baytown-tx"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

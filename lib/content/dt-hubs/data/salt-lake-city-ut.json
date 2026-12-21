@@ -1,0 +1,290 @@
+{
+ "slug": "salt-lake-city-ut",
+ "kind": "city",
+ "city": "Salt Lake City",
+ "region": "Utah",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery Thickness Reporting in Salt Lake City, Utah",
+ "metaTitle": "Digital Twin Refinery Reports in Salt Lake City, UT",
+ "description": "Digital twin thickness reporting for the four Wasatch Front refineries: tanks, piping, exchangers and boilers. Upload UT readings as CSV, see wall loss in 3D.",
+ "quickAnswer": "Salt Lake City's thickness-twin work centers on four refineries packed into a few miles north of downtown: Marathon at 70,000 barrels per calendar day [3], HF Sinclair Woods Cross at 45,000 barrels per day [4], Big West at 36,000 [5] and Chevron's Salt Lake plant [6]. Their tanks, piping and exchangers fall under OSHA process safety rules [9]. Digital Twin Reporting by Atlantis NDT lets Utah contractors and owners upload UT readings as CSV and see wall loss color-coded on a 3D model, free to try with an Atlantis account.",
+ "keyFacts": [
+  {
+   "label": "Largest refinery",
+   "value": "Marathon Salt Lake City, 70,000 b/cd, about 300 employees [3]"
+  },
+  {
+   "label": "Other refineries",
+   "value": "Woods Cross 45,000 b/d [4]; Big West 36,000 b/d [5]; Chevron Salt Lake [6]"
+  },
+  {
+   "label": "Process safety",
+   "value": "OSHA 29 CFR 1910.119 mechanical integrity [9]"
+  },
+  {
+   "label": "Breakout tanks",
+   "value": "Yearly, at most 15 months apart; API Std 653 [10]"
+  },
+  {
+   "label": "Radiography",
+   "value": "Isotopes R313-36 [7]; X-ray R313-35 [8]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery piping",
+  "Storage tanks",
+  "Heat exchangers",
+  "Boilers",
+  "Product pipelines"
+ ],
+ "sections": [
+  {
+   "id": "cluster",
+   "h2": "Four refineries in one short corridor",
+   "paragraphs": [
+    "Few US cities have this many refineries this close together. Marathon's Salt Lake City plant processes 70,000 barrels per calendar day with about 300 staff [3]. HF Sinclair's Woods Cross site in West Bountiful has 45,000 barrels per day of crude capacity [4]. Big West's plant in North Salt Lake has been running since 1948 and handles 36,000 barrels a day [5]. Chevron opened its Salt Lake refinery that same year and still ships fuel to Utah and neighboring Mountain West states [6].",
+    "For thickness reporting that density has a practical side. The same contractors move between the four sites, often within one season, and each owner has its own drawing standards and report layout. A twin built from a shared CSV template gives every survey the same shape no matter which crew collects it, which makes it easier to compare one turnaround with the next at the same plant."
+   ],
+   "table": {
+    "caption": "Wasatch Front refineries",
+    "head": [
+     "Refinery",
+     "Capacity",
+     "Twin models used"
+    ],
+    "rows": [
+     [
+      "Marathon Salt Lake City",
+      "70,000 b/cd [3]",
+      "Pipeline, heat exchanger, storage tank, boiler"
+     ],
+     [
+      "HF Sinclair Woods Cross",
+      "45,000 b/d [4]",
+      "Pipeline, heat exchanger, storage tank, boiler"
+     ],
+     [
+      "Big West North Salt Lake",
+      "36,000 b/d [5]",
+      "Pipeline, heat exchanger, storage tank, boiler"
+     ],
+     [
+      "Chevron Salt Lake",
+      "Est. 1948 [6]",
+      "Pipeline, heat exchanger, storage tank, boiler"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "defense",
+   "h2": "Where the twin does not apply: aircraft and rocket motors",
+   "paragraphs": [
+    "Much of the region's NDT work is defense aerospace. North of the city, the Air Force depot at Hill supports four fighter and attack fleets, from the A-10 to the F-35, with a workforce above 8,100 [1]. Northrop Grumman's motors of 24 inches and larger come out of its Promontory and Bacchus plants [2]. That work relies on eddy current, composite ultrasonics, radiography and computed tomography against military and aerospace acceptance criteria.",
+    "None of it is a fit for a wall-thickness twin. The built-in models are a storage tank, a heat exchanger, a pipeline, a boiler and a condenser, and the custom GLB option is meant for fixed plant equipment. Aircraft structure and motor cases need their own inspection records. The connection to Hill and the motor plants is their utilities: boilers, steam lines and fuel tanks that keep the sites running."
+   ]
+  },
+  {
+   "id": "psm",
+   "h2": "Process safety and the records behind each survey",
+   "paragraphs": [
+    "Each refinery holds flammable liquids far above the 10,000-pound threshold that brings a process under OSHA's process safety standard [9]. Its mechanical integrity paragraph covers pressure vessels, storage tanks, piping, relief and vent systems, shutdown systems, controls and pumps, and every inspection must be recorded with the date, the inspector's name, the equipment identifier, a description and the results [9].",
+    "Build those five items into every twin export. Use the plant tag as the twin name, show the survey date and the technician in the PDF, and send it with the signed UT report that lists the gauge and the calibration check. The 3D map makes the pattern easy to see; the record around it is what an auditor relies on.",
+    "Refinery inspectors usually hold API 510, 570 or 653 certification. Technicians preparing for the vessel exam can use [API 510 exam preparation](https://atlantisndt.com/api-510-training)."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Piping circuits and the pipeline model",
+   "paragraphs": [
+    "Refinery piping is surveyed circuit by circuit at condition monitoring locations drawn on isometrics. The pipeline model holds one circuit per twin, with readings in line order and each one colored against the nominal wall you enter. Keep the CSV rows in CML order so a reader can match the model to the drawing.",
+    "Small refineries often run wide crude slates, and some circuits thin faster than others. A single survey shows today's low spots; two or three surveys on the same model show whether the loss is spreading along a run, staying at one elbow or turning up somewhere new. The inspector still calculates the rate from the numbers and dates; the twin just makes the trend hard to miss.",
+    "When a section of line is replaced during a turnaround, start a new twin or label the change clearly. New pipe compared with the old history will look like loss has vanished."
+   ]
+  },
+  {
+   "id": "exchangers",
+   "h2": "Exchanger bundles during turnarounds",
+   "paragraphs": [
+    "Four refineries with overlapping turnaround windows can mean dozens of bundles tested in a short spring or autumn season. The heat exchanger model takes eddy current, remote field or IRIS results as a CSV with tube ID, axial position, clock position, nominal and measured columns, so each tube is shown along its length and around its wall.",
+    "Keep one twin per bundle and use the tubesheet numbering from the plant map. When the bundle is tested again, the new survey on the same model shows whether damage sits in one pass, at the inlet end or at the baffles, and whether new problem tubes sit beside ones plugged last time."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank farms, breakout tanks and pipeline digs",
+   "paragraphs": [
+    "Crude and product tanks at the refineries and at terminals on the pipelines that serve them carry shell thickness data by height and position. On regulated liquid lines, 49 CFR 195.432 requires each in-service breakout tank to be inspected at least once each calendar year with no more than 15 months between inspections, and it calls up API Std 653 for steel atmospheric and low-pressure tanks [10]. Tanks inside the plant fence come under the refinery's own integrity program [9].",
+    "The storage tank model reads shell data with a Location column (h1, h2 and so on) and reading columns S1 to Sn. Fix S1 to a marked datum, decide whether each h row is a course or a height band, and enter the nominal for each course. Save the spreadsheet as CSV before upload; direct .xlsx upload is not supported.",
+    "Crude reaches the Wasatch Front refineries by pipeline and truck, and refined products leave by pipeline to markets across the Intermountain West. Integrity digs on those lines produce short grids of readings on exposed pipe, usually around and along the excavation. The pipeline model can carry a dig's readings if the crew records them in a fixed order from a marked reference point.",
+    "Name each twin by line and station so a later dig nearby is easy to find. Decisions on repair or pressure reduction stay with the operator's engineers under its own procedures and the federal rules that apply; the twin is a clear picture of what was measured at that spot on that day."
+   ]
+  },
+  {
+   "id": "rt",
+   "h2": "Data quality: radiography, cold mornings and hot lines",
+   "paragraphs": [
+    "On insulated small-bore piping, wall loss is sometimes measured with profile radiography rather than a UT probe. Any method works with the twin as long as the result is a thickness value in the CSV. If the readings come from radiography, the crew needs the right Utah authorization: rule R313-36 covers industrial radiography with radioactive sources [7], while X-ray equipment for non-medical uses falls under R313-35 [8].",
+    "Note the method beside each reading set in the report. An inspector reading the twin later should know whether a value came from a contact gauge or from a radiograph, because the measurement uncertainty is different.",
+    "Wasatch Front winters are cold and snowy and summers are hot. Both affect readings: ultrasonic velocity shifts with temperature, so a gauge checked on a warm block and used on a frozen shell can read off, and hot lines need correction too. Snowmelt getting under damaged insulation is a common route to corrosion under insulation on outdoor piping.",
+    "Record surface temperature and gauge mode with each survey. When a winter survey shows a jump in loss compared with a summer one, check the temperature notes before treating the color change as real."
+   ]
+  },
+  {
+   "id": "boilers",
+   "h2": "Boilers, condensers and site utilities",
+   "paragraphs": [
+    "Every refinery on the corridor raises steam, and so do the hospitals, universities, food plants and military sites around the valley. Boiler drums, headers and tube walls are measured during outages, and those readings can go on the boiler model so the owner keeps one picture of the unit from year to year. Where a plant has a steam surface condenser or a large cooler, tube results can be loaded on the condenser or heat exchanger model in the same five-column layout used for bundles.",
+    "Boiler thickness data supports, but does not replace, the jurisdictional inspection of the boiler itself. The commissioned inspector decides whether a thin tube stays in service. What the twin adds is a color history that makes it obvious which tube rows or header sections have been losing metal across several outages, so the next survey can be focused there."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Color bands and what the tool does not do",
+   "paragraphs": [
+    "Each reading is colored by wall loss against nominal in minor, moderate, severe and critical bands that you set. Agree the thresholds with the refinery inspection group, record them in the report, and keep them fixed across surveys of the same asset.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Under API 510, 570 and 653 those belong to the qualified inspector. A reading in the critical band means look here first; it is not an acceptance decision."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "Workflow and naming on a Wasatch Front turnaround",
+   "paragraphs": [
+    "Because contractors rotate between the four refineries, the owner should own the naming scheme, not the crew. A simple rule works: twin name equals plant equipment tag, and each upload is labeled with the survey date. Contractors can create twins in their own accounts and send the exported PDF, CSV or JSON and GLB to the owner, or the owner can hold the twins and give each crew a template to fill.",
+    "Whichever way the work is split, write the CSV layout and band thresholds into the purchase order. Data that arrives in the agreed format lands on the existing model in minutes; data in a new layout has to be retyped, and that is where transcription errors creep in.",
+    "A survey that ends in a twin usually follows these steps:"
+   ],
+   "bullets": [
+    "Get circuit, vessel, bundle and tank lists with tags and nominal thicknesses from the owner.",
+    "Agree the grid, datum and band thresholds before mobilizing.",
+    "Record readings in the model layout and save as CSV.",
+    "Upload to the named twin and check for keying errors on site.",
+    "Export the PDF report, the data as CSV or JSON and the model as GLB.",
+    "Keep the twin saved for the next turnaround."
+   ]
+  },
+  {
+   "id": "start",
+   "h2": "Getting started in Salt Lake City",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT is free to try for NDT providers and oil and gas asset owners. Open [Digital Twin Reporting](https://dt.atlantisndt.com) or [sign up for a free Atlantis account](https://portal.atlantisndt.com/web/signup), choose a built-in model or upload a GLB, and load your CSV. Twins stay saved in your account.",
+    "Contractors that want a written method for collecting twin-ready data can get [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) support, approved by the employer's own Level III. For local capacity see [NDT services in Salt Lake City](/ndt-services/salt-lake-city-ut), use [find providers](/find-providers) or [request an inspection](/request-service). Utah NDT firms can [list themselves free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the tool free for Utah users?",
+   "a": "Yes, free to try for NDT providers and oil and gas asset owners with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Which refineries are near Salt Lake City?",
+   "a": "Marathon (70,000 b/cd) [3], HF Sinclair Woods Cross (45,000 b/d) [4], Big West (36,000 b/d) [5] and Chevron Salt Lake [6]."
+  },
+  {
+   "q": "Can I model F-35 parts or rocket motor cases?",
+   "a": "No. The models are a storage tank, heat exchanger, pipeline, boiler and condenser, plus custom GLB upload for fixed equipment."
+  },
+  {
+   "q": "Does the twin calculate corrosion rates?",
+   "a": "No. It shows wall loss against nominal. Corrosion rate, remaining life, minimum thickness and intervals are the qualified inspector's calculations."
+  },
+  {
+   "q": "Can readings from profile radiography be loaded?",
+   "a": "Yes, if they are entered as thickness values in the CSV. The radiography itself must meet Utah rules R313-36 or R313-35 [7][8]."
+  },
+  {
+   "q": "Can I upload .xlsx files?",
+   "a": "No. Save the sheet as CSV first."
+  },
+  {
+   "q": "What does the client get?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "Hill AFB — Ogden Air Logistics Complex fact sheet",
+   "url": "https://www.hill.af.mil/About-Us/Fact-Sheets/Display/Article/397018/ogden-air-logistics-complex/"
+  },
+  {
+   "title": "Northrop Grumman — Propelling space and defense missions: solid rocket motor expertise",
+   "url": "https://www.northropgrumman.com/what-we-do/space/propulsion/propelling-space-and-defense-missions-solid-rocket-motor-expertise"
+  },
+  {
+   "title": "Marathon Petroleum — Salt Lake City refinery fact sheet",
+   "url": "https://www.marathonpetroleum.com/content/documents/fact_sheets/Salt_Lake_City_Refinery_fact_sheet.pdf"
+  },
+  {
+   "title": "HF Sinclair — Woods Cross refinery",
+   "url": "https://www.hfsinclair.com/operations/facilities/us/woods-cross-ut/default.aspx"
+  },
+  {
+   "title": "Big West Oil — About us",
+   "url": "https://www.bigwestoil.com/about-us"
+  },
+  {
+   "title": "Chevron — Salt Lake Refinery, about",
+   "url": "https://saltlakecity.chevron.com/about"
+  },
+  {
+   "title": "Utah Admin. Code R313-36-1 — Purpose and authority",
+   "url": "https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R313-36-1"
+  },
+  {
+   "title": "Utah Admin. Code R313-35-1 — X-ray equipment for non-medical applications",
+   "url": "https://www.law.cornell.edu/regulations/utah/Utah-Code-R313-35-1"
+  },
+  {
+   "title": "OSHA — Process Safety Management, 29 CFR 1910.119",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Denver",
+   "href": "/digital-twin-reporting/denver-co"
+  },
+  {
+   "name": "Phoenix",
+   "href": "/digital-twin-reporting/phoenix-az"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Salt Lake City",
+   "href": "/ndt-services/salt-lake-city-ut"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

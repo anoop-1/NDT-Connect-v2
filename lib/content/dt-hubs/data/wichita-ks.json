@@ -1,0 +1,307 @@
+{
+ "slug": "wichita-ks",
+ "kind": "city",
+ "city": "Wichita",
+ "region": "Kansas",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery, Tank and Plant Utility Reporting in Wichita, Kansas",
+ "metaTitle": "Digital Twin Refinery & Tank Reports in Wichita, KS",
+ "description": "Digital twin thickness reporting for El Dorado refinery piping, Kansas pipeline tanks and Wichita plant boilers. Upload UT CSVs and see wall loss in 3D.",
+ "quickAnswer": "Wichita's aircraft work is crack inspection on parts, not thickness trending, so its thickness twins center on other assets. The largest sits roughly 30 miles to the northeast at El Dorado, where HF Sinclair runs a refinery [5] which EIA lists at 162,000 barrels per calendar day [11] and which falls under OSHA process safety management [10]. Pipeline breakout tanks across Kansas are inspected yearly to API Std 653 [9], and factory utilities add boilers and condensers. Digital Twin Reporting by Atlantis NDT lets contractors load UT readings as CSV and see wall loss on 3D models, free with an Atlantis account.",
+ "keyFacts": [
+  {
+   "label": "Refining",
+   "value": "HF Sinclair El Dorado: 162,000 b/cd, 165,000 b/sd (EIA, January 2026) [11]"
+  },
+  {
+   "label": "Location",
+   "value": "About 30 miles northeast of Wichita [5]"
+  },
+  {
+   "label": "Process safety",
+   "value": "OSHA 29 CFR 1910.119 mechanical integrity records [10]"
+  },
+  {
+   "label": "Tanks",
+   "value": "Breakout tanks inspected yearly, max 15 months; API Std 653 [9]"
+  },
+  {
+   "label": "Aviation base",
+   "value": "More than 450 aerospace suppliers in the area [2]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery piping",
+  "Heat exchangers",
+  "Storage tanks",
+  "Plant boilers",
+  "Condensers"
+ ],
+ "sections": [
+  {
+   "id": "scope",
+   "h2": "Thickness twins in the Air Capital",
+   "paragraphs": [
+    "Most of Wichita's NDT hours go into aircraft. Boeing completed its purchase of Spirit AeroSystems in December 2025 [1], Textron Aviation runs its headquarters and a major service center in the city [2], and the area counts more than 450 aerospace suppliers [2]. That work looks for cracks, disbonds and porosity in parts and structures. It does not produce the repeated wall thickness surveys a thickness twin is built to display, and aircraft parts are not a use for the tool.",
+    "The fit is in the fixed equipment around those industries: a large refinery within commuting distance, crude and product pipelines with tank farms, and the boilers, chillers and condensers that keep factories, campuses and an air base running. The table maps them to the twin's built-in models."
+   ],
+   "table": {
+    "caption": "Wichita-area equipment and the matching model",
+    "head": [
+     "Equipment",
+     "Context",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Refinery process piping",
+      "HF Sinclair El Dorado [5]",
+      "Pipeline"
+     ],
+     [
+      "Refinery exchangers",
+      "Crude preheat, coolers, reboilers",
+      "Heat exchanger"
+     ],
+     [
+      "Refinery and terminal tanks",
+      "Feed, product and breakout tanks [9]",
+      "Storage tank"
+     ],
+     [
+      "Steam plant",
+      "Refinery utilities and factory boilers",
+      "Boiler"
+     ],
+     [
+      "Turbine and chiller condensers",
+      "Power and cooling systems",
+      "Condenser"
+     ],
+     [
+      "Airframes and aerostructures",
+      "Boeing, Textron, suppliers [1][2]",
+      "Not a thickness-twin use"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "eldorado",
+   "h2": "El Dorado: the region's largest thickness-survey customer",
+   "paragraphs": [
+    "HF Sinclair's refinery at El Dorado lies some 30 miles from Wichita, and the company ranks it among the biggest refineries of the Plains and Mid-Continent [5]. EIA's January 2026 table lists the plant at 162,000 barrels per calendar day and 165,000 per stream day [11]. A refinery of that size carries thousands of condition monitoring locations on piping, hundreds of exchangers and a large tank farm.",
+    "Those are exactly the assets the twin's built-in models cover. Each piping circuit, exchanger bundle and tank gets its own named model, and each survey is uploaded onto it. When the next round comes in, the color map shows whether low readings are spreading, holding or appearing somewhere new. The inspector still works out the rate; the model makes the pattern easy to see and to explain to the people who approve repair budgets.",
+    "Turnarounds at a plant this size bring several contractors on site at once, each measuring different units. If the owner sets one CSV layout and one naming convention in every scope, all of those crews deliver data that lands on the same set of models. That removes days of reformatting after the shutdown, when the inspection group most needs to finish its reviews and close out the turnaround records."
+   ]
+  },
+  {
+   "id": "psm",
+   "h2": "What process safety asks of the record",
+   "paragraphs": [
+    "A refinery's units hold far more than the 10,000-pound flammable threshold that brings a process under OSHA process safety management [10]. The mechanical integrity paragraph covers pressure vessels and storage tanks, piping, relief and vent systems, emergency shutdown systems, controls and pumps, and asks that inspections follow recognized and generally accepted good engineering practice [10].",
+    "Each inspection must be documented with its date, the name of the person who performed it, the equipment's serial number or other identifier, a description of the work and the results [10]. A twin report should carry all five: the equipment tag as the model name, the survey date and the technician's name in the report, and the signed NDT report with gauge serial and calibration reference attached. Without those, a 3D picture is a graphic, not a record."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Piping circuits on the pipeline model",
+   "paragraphs": [
+    "Refinery piping is surveyed by circuit, with condition monitoring locations marked on isometrics. On the pipeline model, readings run along the line in the order recorded, and each one is shaded by its loss against the nominal wall you enter. Keep the CSV rows in isometric order and the location labels identical to the plant's inspection database so nobody has to translate between them.",
+    "Circuits with tees, headers or nozzle clusters can be modeled more faithfully with a custom GLB export from the plant's 3D design data. When a spool is replaced at turnaround, start a new twin or note the change, because new pipe measured against the old nominal would hide the history of the old one.",
+    "Injection points, mix points and dead legs often thin faster and in a tighter area than the rest of the circuit. Give them their own small twins with dense readings, so a hot spot is not lost among hundreds of ordinary locations in a long line. The same applies to small-bore connections that the plant tracks separately."
+   ]
+  },
+  {
+   "id": "exchangers",
+   "h2": "Exchanger and condenser tube data",
+   "paragraphs": [
+    "Turnarounds bring bundles out for eddy current, IRIS or remote field testing, which gives wall loss or thickness per tube. The heat exchanger model reads a five-column CSV: tube ID, axial position, clock position, nominal and measured. Use one twin per bundle and the same tube numbering as the tubesheet map on site.",
+    "The condenser model takes the same layout. Enter the nominal for each tube gauge rather than one value for the whole unit, because mixed gauges are common after retubing. The same layout suits turbine condensers in the refinery's steam system and the chiller condensers that cool Wichita's large factories. Keep plugged tubes in the file with a note so the next survey does not show them as gaps.",
+    "Load the next turnaround's survey onto the same model and the comparison shows whether damage concentrates near the inlet, along a pass or at baffle supports."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Refinery and pipeline tanks across Kansas",
+   "paragraphs": [
+    "Crude and product pipelines cross Kansas, and tanks at their stations and terminals are often breakout tanks. Federal rules require each in-service breakout tank to be inspected at least once each calendar year at intervals not over 15 months, and point to API Std 653 for steel atmospheric and low-pressure tanks [9]. Refinery tanks inside a covered process are handled in the plant's mechanical integrity program instead [10].",
+    "On the storage tank model, shell readings use a Location column (h1, h2 and so on) and reading columns S1, S2 and onward. Choose whether each h row is a shell course or a fixed elevation, tie S1 to a marked datum, and enter the nominal per course. Save field sheets as CSV, since .xlsx files cannot be uploaded directly.",
+    "Out-of-service inspections add floor plate data, usually from scanning and follow-up UT. Keep the twin to the shell unless a custom GLB model with a defined floor grid has been built; otherwise attach the floor map to the signed report. Record which tanks were measured in service and which empty, since access to the lower courses differs.",
+    "Technicians preparing to move into tank inspector roles can use [API 653 exam preparation](https://atlantisndt.com/api-653-training)."
+   ]
+  },
+  {
+   "id": "utilities",
+   "h2": "Factory, campus and air base utilities",
+   "paragraphs": [
+    "Large aerostructure and business-jet plants, Wichita State's research campus, home to the NIAR research institute and its labs [3], and McConnell Air Force Base, home to KC-135 and KC-46 tankers [4], all depend on boilers, chillers, fuel storage and piping. Those utility assets thin over time just as refinery equipment does.",
+    "For boiler tube and shell surveys, the boiler model gives readings a fixed 3D layout from one survey to the next. Chiller condensers go on the condenser model. Fuel storage tanks and hydrant piping, where an owner asks for thickness checks, use the tank and pipeline models. In each case the twin is a way to hold repeated surveys on one picture, not a substitute for the owner's inspection program.",
+    "Utility surveys are often done by smaller local firms rather than the refinery contractors. Using the same CSV layouts and the same twin naming as the larger jobs makes their data just as easy for the owner to review, and lets one firm hand a site to another without losing the history."
+   ]
+  },
+  {
+   "id": "weather",
+   "h2": "Plains weather and survey planning",
+   "paragraphs": [
+    "Kansas winters bring cold steel, and summers bring hot steel. Ultrasonic velocity changes with temperature, so readings taken on a cold tank shell with a gauge calibrated at room temperature can drift. Record the surface temperature and any correction method in the report so the inspector reading the twin knows the conditions.",
+    "Severe storms and hail can damage tank roofs, insulation jacketing and coatings. After such an event, owners often add thickness checks to the next survey. A saved twin makes the before-and-after comparison immediate, provided the same reading points are used. When outdoor tank and piping campaigns are planned for milder months, agree the grids, datums and band thresholds beforehand rather than on the first morning of the job."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Color bands and the inspector's calculations",
+   "paragraphs": [
+    "Readings are shaded in four adjustable bands, minor, moderate, severe and critical, by loss against nominal. Agree the thresholds with the owner, write them into the report and keep them fixed across surveys of the same equipment.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Under API 510, 570 and 653 those are the qualified inspector's calculations. A reading in the critical band shows where to look first; it is not an acceptance decision.",
+    "If the owner later changes its thresholds, for example after adopting a new corporate standard, re-export earlier surveys with the new bands before comparing them. Otherwise two reports of the same equipment will show different colors for the same wall loss, and a reviewer may read a change that never happened in the metal."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A turnaround survey from sheet to twin",
+   "paragraphs": [
+    "A typical sequence for a Wichita-area contractor on a refinery, terminal or plant utility job:"
+   ],
+   "bullets": [
+    "Get equipment tags, nominal thicknesses and the previous survey files from the owner.",
+    "Agree the reading grid and band thresholds before mobilizing.",
+    "Record readings in the model layout and save the sheet as CSV.",
+    "Upload to the named twin, check for keying errors, compare with the last survey.",
+    "Export the PDF report, the data as CSV or JSON, and the model as a GLB download.",
+    "Deliver with the signed NDT report; the twin stays saved for the next turnaround."
+   ]
+  },
+  {
+   "id": "start",
+   "h2": "Start free and find local providers",
+   "paragraphs": [
+    "Digital Twin Reporting is free to try for NDT providers and oil and gas asset owners. [Create a free Atlantis account](https://portal.atlantisndt.com/web/signup) and open [dt.atlantisndt.com](https://dt.atlantisndt.com). Built-in models cover storage tanks, heat exchangers, pipelines, boilers and condensers, and a custom GLB upload covers the rest.",
+    "Many Wichita technicians trained through WSU Tech's NDT certificate [8] work in aerospace; firms adding refinery and tank survey services can get [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) support, approved by their own Level III. Kansas radiography licences come from the state health department under its K.A.R. 28-35 regulations [6], with on-the-job training rules for radiographers [7]. See [NDT services in Wichita](/ndt-services/wichita-ks), [find providers](/find-providers) or [request an inspection](/request-service); local firms can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Wichita users?",
+   "a": "Yes. It is free to try for NDT providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I put aircraft parts or aerostructures on a twin?",
+   "a": "No. The tool holds thickness readings on fixed equipment: tanks, exchangers, pipelines, boilers, condensers and custom GLB models of plant equipment."
+  },
+  {
+   "q": "Which refinery is near Wichita?",
+   "a": "HF Sinclair runs a refinery at El Dorado, roughly 30 miles to the northeast [5]. EIA lists it at 162,000 barrels per calendar day [11]."
+  },
+  {
+   "q": "Does the twin calculate corrosion rates?",
+   "a": "No. It shows wall loss against nominal. Corrosion rate, remaining life, minimum thickness and intervals are the qualified inspector's calculations."
+  },
+  {
+   "q": "How often are breakout tanks inspected?",
+   "a": "At least once each calendar year, not more than 15 months apart, with API Std 653 for atmospheric and low-pressure steel tanks [9]."
+  },
+  {
+   "q": "Can I upload an .xlsx file?",
+   "a": "No. Save it as CSV first."
+  },
+  {
+   "q": "What does a client receive?",
+   "a": "A PDF report, the readings as CSV or JSON, and the model as a GLB download, alongside the signed NDT report."
+  }
+ ],
+ "references": [
+  {
+   "title": "Boeing — Boeing completes acquisition of Spirit AeroSystems",
+   "url": "https://investors.boeing.com/investors/news/press-release-details/2025/Boeing-Completes-Acquisition-of-Spirit-AeroSystems/default.aspx"
+  },
+  {
+   "title": "Site Selection — How Kansas keeps its aviation industry aloft",
+   "url": "https://siteselection.com/how-kansas-keeps-its-aviation-industry-aloft/"
+  },
+  {
+   "title": "NIAR — National Institute for Aviation Research",
+   "url": "https://niar.wichita.edu"
+  },
+  {
+   "title": "McConnell AFB — About us",
+   "url": "https://www.mcconnell.af.mil/ABOUT-US"
+  },
+  {
+   "title": "HF Sinclair — El Dorado refinery",
+   "url": "https://www.hfsinclair.com/operations/facilities/us/el-dorado-ks/default.aspx"
+  },
+  {
+   "title": "K.A.R. 28-35-181g — Licensing for industrial radiography operations",
+   "url": "https://regulations.justia.com/states/kansas/agency-28/article-35/section-28-35-181g"
+  },
+  {
+   "title": "K.A.R. 28-35-289 — Training requirements (Cornell LII)",
+   "url": "https://www.law.cornell.edu/regulations/kansas/K-A-R-28-35-289"
+  },
+  {
+   "title": "WSU Tech catalog — Nondestructive Testing, TC",
+   "url": "https://catalog.wsutech.edu/programs/TC-NDT"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119, Process safety management of highly hazardous chemicals",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "US EIA — Refinery Capacity 2026, Table 3: Capacity of operable petroleum refineries by state as of January 1, 2026",
+   "url": "https://www.eia.gov/petroleum/refinerycapacity/table3.pdf"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Oklahoma City",
+   "href": "/digital-twin-reporting/oklahoma-city-ok"
+  },
+  {
+   "name": "Tulsa",
+   "href": "/digital-twin-reporting/tulsa-ok"
+  },
+  {
+   "name": "Kansas City",
+   "href": "/digital-twin-reporting/kansas-city-mo"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Wichita",
+   "href": "/ndt-services/wichita-ks"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "slug": "san-antonio-tx",
+ "kind": "city",
+ "city": "San Antonio",
+ "region": "Texas",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Pipeline, Power Plant and Refinery Reporting in San Antonio, Texas",
+ "metaTitle": "Digital Twin Pipeline & Plant Reports in San Antonio, TX",
+ "description": "Digital twin thickness reporting for Eagle Ford pipelines, San Antonio power plant boilers and condensers, refinery piping and tanks. Upload UT CSVs, see 3D.",
+ "quickAnswer": "San Antonio's fixed equipment for thickness twins sits in three groups: Eagle Ford pipelines and terminals south and east of the city [4][5], CPS Energy's Calaveras power plants [7], and a small refinery that EIA lists at 20,000 barrels per calendar day [13]. Breakout tanks on regulated lines are checked yearly to API Std 653 [10], and Texas boilers carry certificate inspections every 12 to 36 months [12]. Digital Twin Reporting by Atlantis NDT lets local contractors load UT surveys as CSV and see wall loss color-coded on 3D models, free with an Atlantis account.",
+ "keyFacts": [
+  {
+   "label": "Shale",
+   "value": "Eagle Ford reaches roughly 400 miles inland from the Mexico border [4]"
+  },
+  {
+   "label": "Takeaway",
+   "value": "A dozen crude lines, about 2.1 million b/d of takeaway to the coast [5]"
+  },
+  {
+   "label": "Power",
+   "value": "CPS Energy Calaveras complex: Deely, Sommers and Spruce plants [7]"
+  },
+  {
+   "label": "Refining",
+   "value": "The San Antonio Refinery LLC, 20,000 b/cd (EIA, January 2026) [13]"
+  },
+  {
+   "label": "Boiler rule",
+   "value": "Texas certificate inspections every 12, 24 or 36 months [12]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Crude and gas pipelines",
+  "Terminals and tanks",
+  "Power plant boilers",
+  "Condensers",
+  "Refinery piping"
+ ],
+ "sections": [
+  {
+   "id": "assets",
+   "h2": "Which San Antonio assets suit a thickness twin",
+   "paragraphs": [
+    "Ask a San Antonio technician about NDT and the first answer is usually aircraft. Port San Antonio's Kelly Field hosts airframe and engine overhaul for commercial and defense customers [1],, with Boeing among the large tenants [2]. That work runs on eddy current, penetrant and ultrasonic crack checks of parts, which is not what a thickness twin is for. The twin is built for fixed equipment that thins over years: pipelines, tanks, exchangers, boilers and condensers.",
+    "The region has plenty of that. The Eagle Ford Shale runs for roughly 400 miles from the Mexican border into East Texas [4], and San Antonio is the largest city near it. CPS Energy, owned by the city, runs generating plants southeast of town [6][7]. EIA's 2026 capacity table lists The San Antonio Refinery LLC at 20,000 barrels per calendar day [13]. Each of these produces thickness data that can be loaded, compared and reported on a 3D model."
+   ],
+   "table": {
+    "caption": "San Antonio-area equipment and the matching model",
+    "head": [
+     "Asset group",
+     "Example",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Crude and condensate pipelines",
+      "Eagle Ford lines to the coast [5]",
+      "Pipeline"
+     ],
+     [
+      "Terminal and station tanks",
+      "Breakout tanks on regulated lines [10]",
+      "Storage tank"
+     ],
+     [
+      "Coal and gas generating units",
+      "Calaveras complex [7]",
+      "Boiler, condenser"
+     ],
+     [
+      "Refinery process equipment",
+      "20,000 b/cd refinery [13]",
+      "Pipeline, heat exchanger, storage tank"
+     ],
+     [
+      "Aircraft and engine parts",
+      "Kelly Field MRO [1]",
+      "Not a thickness-twin use"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "eagleford",
+   "h2": "Eagle Ford pipelines: dig data on the pipeline model",
+   "paragraphs": [
+    "Industrial Info reported a dozen crude pipelines out of the play, giving roughly 2.1 million barrels per day of export capacity toward Houston and the Corpus Christi coast [5]. Closer to the city, a TexStar system was built to carry Eagle Ford crude to the refinery at Elmendorf [3]. Lines like these generate a steady flow of integrity digs, where a crew exposes a few joints, cleans the coating and grids the pipe wall.",
+    "A dig grid maps naturally onto the pipeline model if the crew records it in a fixed order: start at a girth weld, step along the pipe, and read around the circumference at set clock positions. Name each twin by line, station or milepost and dig number. If the same joint is exposed again years later, its readings go onto the same model and the change is visible at once.",
+    "Most digs follow an in-line inspection run, so the dig sheet already carries the tool's anomaly number, its distance from the nearest girth weld and its reported clock position. Copy those references into the twin's name or report notes. When the operator compares field readings with the tool call, the link between the two is then written down rather than remembered, and a later dig on the same feature can be matched to the first one without argument. Photographs of the exposed pipe with a tape along the weld help the same way.",
+    "The twin shows measured wall loss against the nominal wall you enter. It does not judge whether the pipe needs repair; that decision sits with the operator's engineers under its integrity procedures and the federal rules that govern the line."
+   ]
+  },
+  {
+   "id": "stations",
+   "h2": "Pump stations, compressor stations and gathering lines",
+   "paragraphs": [
+    "Between the wellheads and the long-haul lines sit gathering systems, compressor stations and pump stations. Their piping is short, full of fittings and often subject to erosion at elbows, tees and control valves where flow changes direction or speed. Thickness surveys of station piping are usually dense: many readings packed around a few components rather than a few readings spread over miles.",
+    "That data suits a custom GLB model more often than the generic pipeline shape. If the operator has a 3D layout of the station, export the relevant spool as GLB and load the readings onto it, so the person reviewing the report sees the actual header, scraper trap or discharge spool. Where no model exists, split the station into short runs on the pipeline model and name each by its line designation.",
+    "Station surveys are often repeated after a change in throughput, for example when a new well pad or a new connection raises flow. A saved baseline twin gives the operator a direct before-and-after comparison at the same points."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Breakout and terminal tanks",
+   "paragraphs": [
+    "Pipelines moving Eagle Ford crude toward the coast need tankage at stations and terminals. Where a tank is an in-service breakout tank, the operator must inspect it at least once each calendar year, never more than 15 months apart, and atmospheric and low-pressure steel tanks are inspected for physical integrity under API Std 653 [10]. Those yearly checks sit alongside the fuller out-of-service inspections where shell and floor thickness are measured in detail.",
+    "On the storage tank model, shell readings use a Location column for height (h1, h2 and so on) and reading columns S1, S2 and onward around the tank. Choose whether each h is a course or a fixed elevation, mark the S1 datum on the tank, and enter the nominal per course. Save the field sheet as CSV before upload, because .xlsx files are not accepted.",
+    "Inspectors working toward tank certification can prepare with [API 653 exam preparation](https://atlantisndt.com/api-653-training)."
+   ]
+  },
+  {
+   "id": "power",
+   "h2": "CPS Energy plants: boilers and condensers",
+   "paragraphs": [
+    "CPS Energy serves more than 996,000 electric customers [6]. The Calaveras complex, southeast of San Antonio, brings three plants together: Deely, Sommers and Spruce [7]. The utility's board has approved retiring Spruce Unit 1 in 2027 and converting Spruce Unit 2 from coal to gas starting in 2028 [8].",
+    "For thickness twins, the interesting equipment is the steam cycle. Boiler waterwall and superheater tubes are surveyed by grids of UT readings at agreed elevations, and the boiler model gives those readings a place on a 3D shape. Turbine condensers and feedwater heaters produce tube-by-tube data from eddy current or similar methods, which go on the condenser or heat exchanger model.",
+    "Condenser tube surveys deserve the same care as exchanger work: keep the tube numbering identical to the plant's tubesheet map, enter the nominal wall for each tube gauge, and keep plugged tubes recorded so they are not mistaken for missing data. A coal-to-gas conversion is a good moment to start a twin. A baseline survey before conversion, saved to the account, gives the plant a reference to compare against once the unit runs on a different fuel and duty cycle."
+   ]
+  },
+  {
+   "id": "boilerrules",
+   "h2": "Texas boiler certificates and survey timing",
+   "paragraphs": [
+    "The Texas Department of Licensing and Regulation says boiler certificate inspections come every 12, 24 or 36 months depending on boiler type, with certificates of operation issued for one to three years [12]. Each boiler is inspected internally, where applicable, and externally at installation and afterward, and non-certificate inspections may happen more often [12].",
+    "Thickness surveys that support those inspections fit a simple rhythm in the twin: one model per boiler, one upload per survey, same grid every time. When the authorized inspector arrives, the comparison between the last two surveys is already on screen, and the PDF export goes into the boiler file."
+   ]
+  },
+  {
+   "id": "refinery",
+   "h2": "Refinery piping, exchangers and tanks",
+   "paragraphs": [
+    "A 20,000 barrel-a-day refinery [13] is small by Gulf Coast standards, but its circuits, exchangers and tanks still need thickness monitoring. Where its units hold 10,000 pounds or more of flammable liquid in one location, OSHA process safety management applies [11]. The rule asks that each inspection be documented with the date, the inspector's name, the equipment identifier, a description of the test and the results [11].",
+    "Put those items in every twin report. Name the model after the equipment tag, enter the date and technician, and send the signed NDT report with the gauge serial and calibration record alongside it. Piping circuits load on the pipeline model in the same order as the condition monitoring locations on the isometric. Exchanger bundles load with five columns: tube ID, axial position, clock position, nominal and measured.",
+    "Technicians moving from data collection into piping inspection can prepare for the exam with [API 570 inspector exam preparation](https://atlantisndt.com/api-570-training)."
+   ]
+  },
+  {
+   "id": "heat",
+   "h2": "Summer heat and readings you can trust",
+   "paragraphs": [
+    "South Texas summers push steel surface temperatures well above what standard couplants and calibration assume. Ultrasonic velocity changes with temperature, so a reading taken on hot pipe with a gauge calibrated on a cool block can drift. Note the surface temperature and the temperature correction method in the report so the inspector reviewing the twin knows how the data was taken.",
+    "Heavy rain and flash floods also interrupt dig programs. When a dig is abandoned and reopened later, check that the reading start point matches the original before uploading to the same twin, or the comparison will be shifted. The same applies to tank and station surveys interrupted by storms: confirm that the datum mark and the first reading location are unchanged, and note any repainting or coating repair done since the previous visit, because coating thickness affects some gauge modes."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Color bands are a display, not a verdict",
+   "paragraphs": [
+    "Readings are shaded in four bands, minor, moderate, severe and critical, based on loss against nominal. Set the thresholds with the owner's inspection group, write them into the report and keep them fixed for every survey of that asset.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Under API 510, 570 and 653, and under pipeline operators' own procedures, those calculations belong to the qualified inspector or engineer. A reading in the critical band is a pointer to look closely, nothing more."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "From field sheet to twin report",
+   "paragraphs": [
+    "A San Antonio contractor's sequence usually runs like this:"
+   ],
+   "bullets": [
+    "Get the asset list, equipment tags or line and milepost references, and nominal thicknesses.",
+    "Fix the grid, the datum and the band thresholds before mobilizing.",
+    "Record readings in the model layout and save the sheet as CSV.",
+    "Upload to the named twin, check for keying errors and compare with the previous survey.",
+    "Export the PDF report, the data as CSV or JSON, and the model as a GLB download.",
+    "Deliver with the signed NDT report; the twin stays saved in the account."
+   ]
+  },
+  {
+   "id": "start",
+   "h2": "Start free and find local help",
+   "paragraphs": [
+    "Digital Twin Reporting is free to try for NDT companies and oil and gas asset owners. [Sign up for a free Atlantis account](https://portal.atlantisndt.com/web/signup), then open [dt.atlantisndt.com](https://dt.atlantisndt.com). Besides the built-in tank, exchanger, pipeline, boiler and condenser models, you can upload a custom GLB model for unusual equipment.",
+    "Companies whose procedures do not yet define reading grids or data formats can get [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) support, with their own Level III approving the result. Radiography in Texas needs DSHS licensing and certified radiographers [9]. Find [NDT services in San Antonio](/ndt-services/san-antonio-tx), use [find providers](/find-providers) or [request an inspection](/request-service); local firms can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free in San Antonio?",
+   "a": "Yes. It is free to try for NDT providers and oil and gas asset owners with a free Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can I put aircraft parts from Kelly Field on a twin?",
+   "a": "No. The tool is for thickness data on fixed equipment: tanks, exchangers, pipelines, boilers and condensers, plus custom GLB models of plant equipment."
+  },
+  {
+   "q": "How often are breakout tanks inspected?",
+   "a": "At least once each calendar year, at intervals not over 15 months, with API Std 653 for atmospheric and low-pressure steel tanks [10]."
+  },
+  {
+   "q": "Does the twin decide if a pipeline anomaly needs repair?",
+   "a": "No. It shows measured wall loss against nominal. Repair decisions, corrosion rates and remaining life stay with the operator and its qualified people."
+  },
+  {
+   "q": "How often are Texas boilers inspected?",
+   "a": "Certificate inspections come every 12, 24 or 36 months depending on boiler type [12]."
+  },
+  {
+   "q": "Can I upload an Excel file?",
+   "a": "Save it as CSV first. Direct .xlsx upload is not supported."
+  },
+  {
+   "q": "What can I export?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as a GLB download."
+  }
+ ],
+ "references": [
+  {
+   "title": "Port San Antonio — Aerospace",
+   "url": "https://portsanantonio.us/aerospace"
+  },
+  {
+   "title": "Wikipedia — Port San Antonio",
+   "url": "https://en.wikipedia.org/wiki/Port_San_Antonio"
+  },
+  {
+   "title": "EagleFordShale.com — TexStar pipeline to Calumet San Antonio refinery",
+   "url": "https://eaglefordshale.com/efs-news/tag/Bexar+County+TX"
+  },
+  {
+   "title": "Hart Energy — Transforming South Texas midstream",
+   "url": "https://hartenergy.com/news/transforming-south-texas-midstream-81694"
+  },
+  {
+   "title": "Industrial Info — Eagle Ford's takeaway capacity",
+   "url": "https://www.industrialinfo.com/news/article/energy-play-highlight-eagle-fords-takeaway-capacity-far-exceeds-demand--248540"
+  },
+  {
+   "title": "CPS Energy — Who we are",
+   "url": "https://cpsenergy.com/en/about-us/who-we-are.html"
+  },
+  {
+   "title": "Wikipedia — Calaveras Power Station",
+   "url": "https://en.wikipedia.org/wiki/Calaveras_Power_Station"
+  },
+  {
+   "title": "POWER magazine — Texas utility will close remaining coal-fired units",
+   "url": "https://www.powermag.com/texas-utility-will-close-remaining-coal-fired-units/"
+  },
+  {
+   "title": "Texas DSHS — 25 TAC §289.255, industrial radiography rules",
+   "url": "https://www.dshs.texas.gov/sites/default/files/radiation/pdffiles/Rules/289.255%20Radiation%20Safety%20Requirements%20and%20Licensing%20and%20Registration%20Procedures%20for%20Industrial%20Radiography.pdf"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119, Process safety management of highly hazardous chemicals",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "Texas Department of Licensing and Regulation — Boiler Safety Frequently Asked Questions",
+   "url": "https://www.tdlr.texas.gov/boilers/blrfaq.htm"
+  },
+  {
+   "title": "US EIA — Refinery Capacity 2026, Table 3: Capacity of operable petroleum refineries by state as of January 1, 2026",
+   "url": "https://www.eia.gov/petroleum/refinerycapacity/table3.pdf"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Corpus Christi",
+   "href": "/digital-twin-reporting/corpus-christi-tx"
+  },
+  {
+   "name": "Midland",
+   "href": "/digital-twin-reporting/midland-tx"
+  },
+  {
+   "name": "Fort Worth",
+   "href": "/digital-twin-reporting/fort-worth-tx"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in San Antonio",
+   "href": "/ndt-services/san-antonio-tx"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

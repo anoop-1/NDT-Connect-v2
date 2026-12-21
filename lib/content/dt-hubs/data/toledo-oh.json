@@ -1,0 +1,333 @@
+{
+ "slug": "toledo-oh",
+ "kind": "city",
+ "city": "Toledo",
+ "region": "Ohio",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery, Tank and Exchanger Reporting in Toledo, Ohio",
+ "metaTitle": "Digital Twin Refinery & Tank Reports in Toledo, OH",
+ "description": "Digital twin reporting for Toledo refinery piping, exchanger bundles, terminal tanks and nuclear condensers. Upload UT thickness CSVs and track wall loss in 3D.",
+ "quickAnswer": "Toledo is home to two refineries: Toledo Refining Co, rated by EIA at 172,800 barrels per calendar day, and Ohio Refining Company at 150,800 [1]. Add port terminals moving over 11 million short tons a year [2] and the Davis-Besse and Fermi 2 reactors within about 25 miles [3][4], and the region produces a steady flow of thickness data on piping, exchangers, tanks and condensers. Digital Twin Reporting by Atlantis NDT loads that data as CSV and colors wall loss on a 3D model. It is free to try and does not calculate remaining life or corrosion rate.",
+ "keyFacts": [
+  {
+   "label": "Refineries",
+   "value": "Toledo Refining Co 172,800 b/cd; Ohio Refining Company 150,800 b/cd [1]"
+  },
+  {
+   "label": "PBF Toledo units",
+   "value": "FCC, hydrocracker, alkylation, UDEX aromatics [5]"
+  },
+  {
+   "label": "Port",
+   "value": "11,715,814 short tons, 18 marine terminals, two dry docks [2]"
+  },
+  {
+   "label": "Nuclear",
+   "value": "Davis-Besse ~21 miles ESE; Fermi 2 ~25 miles NE [3][4]"
+  },
+  {
+   "label": "Breakout tanks",
+   "value": "Inspected each calendar year, max 15 months; API Std 653 [6]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery piping",
+  "Heat exchangers",
+  "Storage tanks",
+  "Condensers",
+  "Liquid pipelines",
+  "Port terminals"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "Two refineries and what they generate in survey data",
+   "paragraphs": [
+    "The 2025 EIA capacity report places two operating refineries inside Toledo city limits, at 172,800 and 150,800 barrels per calendar day of crude distillation, out of four in the whole of Ohio [1]. Few cities of Toledo's size carry that much refining. Each plant has hundreds of piping circuits, dozens of exchanger bundles and a tank farm, and every one of those items gets thickness readings on a schedule.",
+    "In PBF's own description the Toledo plant covers 282 acres, scores 11.0 on the Nelson complexity index and is built around a cat cracker, a hydrocracker, alkylation and a UDEX aromatics unit [5]. The plant buys light sweet grades from four regions, including Canada and the Bakken, and relies mainly on pipelines in both directions [5]. That unit list sets the damage mechanisms, and the mechanisms decide where surveys are dense.",
+    "Outside the fences are the port terminals, the pipelines feeding the plants and two nuclear stations with large condensers. All of it fits the five built-in twin shapes or a custom GLB."
+   ],
+   "table": {
+    "caption": "Toledo asset families and twin fit",
+    "head": [
+     "Asset family",
+     "Toledo context",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Unit piping circuits",
+      "FCC, hydrocracker, alkylation, aromatics [5]",
+      "Pipeline"
+     ],
+     [
+      "Exchanger bundles",
+      "Both refineries",
+      "Heat exchanger"
+     ],
+     [
+      "Refinery and terminal tanks",
+      "Refinery tank farms and terminals",
+      "Storage tank"
+     ],
+     [
+      "Crude and product pipelines",
+      "Pipeline supply and shipment [5]",
+      "Pipeline"
+     ],
+     [
+      "Station condensers",
+      "Davis-Besse and Fermi 2 [3][4]",
+      "Condenser"
+     ],
+     [
+      "Utility boilers",
+      "Ohio ORC 4104 [7]",
+      "Boiler"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "units",
+   "h2": "Unit by unit: where the dense grids go",
+   "paragraphs": [
+    "Alkylation units corrode in narrow, acid-wetted zones, so inspectors ask for tight grids at known spots and want to see the same points every time. FCC catalyst lines thin by erosion at bends and changes of direction. Hydrocracker piping and vessels are judged largely on crack and hydrogen damage examinations, but their thickness points still go on the record. Aromatics service brings stainless and alloy lines where a mix-up of material, not loss of wall, is often the bigger worry.",
+    "A twin is most useful where the same grid is read many times. In practice that means the alkylation circuits, the FCC lines and the tank shells, where a color map of three or four surveys shows a pattern a table of numbers hides. Build those twins first and add the rest as surveys come due. A plant with two hundred circuits does not need two hundred twins on day one; it needs the twenty where the trend matters most, set up properly, with a naming scheme that will still make sense when the rest are added."
+   ]
+  },
+  {
+   "id": "psm",
+   "h2": "Mechanical integrity records at the two plants",
+   "paragraphs": [
+    "Both refineries sit under OSHA process safety management. The rule's mechanical integrity section wants written procedures, and it wants tanks, vessels, piping, relief and shutdown systems and pumps tested to recognized and generally accepted good engineering practice [8]. Each test record has to carry the date, the name of whoever did it, the equipment identifier, what was done and the result [8].",
+    "In a refinery that good practice is API 510, 570 and 653, and the people who judge the results hold API certifications; the API 510 pressure vessel inspector credential, for example, runs three years and is earned through a 170-question exam [9]. A twin report earns its place in that system only if it is tied to a named piece of equipment and a signed NDT report. Tag each twin with the plant equipment number and circuit name, and do not send the PDF on its own."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Loading piping circuits onto the pipeline model",
+   "paragraphs": [
+    "Refinery lines are grouped into circuits, and each circuit's CMLs are numbered on an isometric drawing. On the twin, a circuit becomes one pipeline model with readings laid out along its length. Put the CSV rows in CML order, carry the CML number in the sheet, and keep the order fixed for later surveys, so a reader can walk the isometric and the 3D map together.",
+    "Where a circuit includes a manifold or a nozzle cluster that a straight pipe cannot show, upload a custom GLB of that piece instead. When a spool is replaced in a turnaround, start a fresh twin or note the change; new pipe compared with the old readings looks like metal came back. Inspectors preparing to sign circuits under the piping code can study through [API 570 exam preparation](https://atlantisndt.com/api-570-training)."
+   ]
+  },
+  {
+   "id": "exchangers",
+   "h2": "Exchanger bundles in a two-refinery turnaround market",
+   "paragraphs": [
+    "When both refineries plan outages in the same season they draw on the same tube-testing crews, and exchangers are often the critical path. Data handover is part of that problem. Eddy current, IRIS and remote field results arrive in each contractor's own format, which slows review when bundles are coming out and going back on a fixed schedule.",
+    "Agreeing a twin-ready layout in the contract cuts that delay. Each row of the exchanger CSV is one reading: which tube, how far along it, where around it, the design wall and the wall found. Use the tubesheet numbering the plant already uses, one bundle per twin, and the next outage's data lands on the same picture, showing whether damage is gathering in one pass or around the baffles."
+   ],
+   "table": {
+    "caption": "Exchanger CSV columns",
+    "head": [
+     "Column",
+     "What goes in it"
+    ],
+    "rows": [
+     [
+      "Tube ID",
+      "Row and tube number from the plant tubesheet map"
+     ],
+     [
+      "Axial position",
+      "Distance from the reference tubesheet"
+     ],
+     [
+      "Clock position",
+      "Orientation of the reading around the tube"
+     ],
+     [
+      "Nominal",
+      "Design wall thickness of the tube"
+     ],
+     [
+      "Measured",
+      "Wall thickness recorded by the technician"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tanks",
+   "h2": "Refinery and terminal tanks",
+   "paragraphs": [
+    "For breakout tanks on regulated liquid lines, 49 CFR 195.432 sets a check every calendar year, never more than 15 months apart, and points steel atmospheric and low-pressure tanks to API Std 653 while ruling out its risk-based internal interval in section 6.4.3 [6]. Tanks inside the refinery fence are handled by the plant's mechanical integrity program instead [8]. Terminals elsewhere in the city may keep storage of their own under different rules, so confirm which regime applies before the survey.",
+    "Shell readings go into the tank model as a grid: rows labeled h1, h2 and upward in a Location column, readings across in columns S1, S2 and beyond. Agree whether each h is a course or a height band and mark a zero bearing on the shell so S1 is in the same place every time. Enter the nominal thickness for each course. The upload accepts CSV only, so export the workbook to CSV on the way out of Excel. Tank inspectors working toward certification can use [API 653 exam preparation](https://atlantisndt.com/api-653-training)."
+   ]
+  },
+  {
+   "id": "pipelines",
+   "h2": "Pipeline digs feeding the plants",
+   "paragraphs": [
+    "Because crude arrives and product leaves mainly by pipeline [5], integrity digs on liquid lines are part of Toledo work. In high consequence areas operators assess line pipe by in-line inspection, pressure test, direct assessment or an equivalent method, normally every five years and never past 68 months [10]. A dig produces a short grid of thickness readings around the exposed pipe.",
+    "Recorded in a fixed order along and around the pipe, that grid fits the pipeline model. Label the twin with the line name and milepost; a dig five years later on the same stretch then has a ready comparison. The operator's engineers decide what the readings mean for repair."
+   ]
+  },
+  {
+   "id": "port",
+   "h2": "Port terminals and the shipyard",
+   "paragraphs": [
+    "The Port of Toledo reported 11,715,814 short tons in its latest year, its best since 2007, across 18 marine terminals, and it runs a full-service shipyard with two dry docks [2]. In 2022, 73.9% of what came in by water was iron ore [2], so the port is mainly a dry bulk operation; where a terminal does hold liquids in tanks, its shell surveys load the same way as refinery tanks.",
+    "At the shipyard, hull gauging during dry-docking follows the class society's report format, and the twin does not replace it. Where an owner wants a visual record of a hull area or a ballast tank across several dockings, a custom GLB of that area can carry the readings. Many of the ships are US-flag lakers, a fleet that carries more than 90 million tons a year [11], and some stay in service for decades, which makes a long, comparable record worth having."
+   ]
+  },
+  {
+   "id": "nuclear",
+   "h2": "Condensers at Davis-Besse and Fermi 2",
+   "paragraphs": [
+    "Davis-Besse, a Babcock & Wilcox pressurized water reactor about 21 miles east-southeast of Toledo, holds a renewed license to April 22, 2037 [3]; Fermi 2 sits about 25 miles to the northeast across the Michigan line [4]. Reactor coolant examinations belong to each plant's in-service inspection program. Condensers and feedwater heaters on the balance of plant are surveyed during outages and fit the condenser and heat exchanger models.",
+    "Load each condenser waterbox or tube bundle as its own twin, using the plant's tube numbering. Ask the plant first which data may be uploaded to an outside web service; nuclear owners often have firm rules.",
+    "Fossil and industrial boilers in the area fall under Ohio's boiler chapter, which calls for yearly internal and external inspection of power boilers, stretched to two years only where a registered engineer supervises approved water treatment [7]. Tube thickness surveys done for those inspections suit the boiler model, with the tube numbering agreed once and reused."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Bands, thresholds and the inspector's calculations",
+   "paragraphs": [
+    "Loss against nominal is shaded minor, moderate, severe or critical, and the user sets where each shade begins. Fix those break points with the unit inspector and leave them alone between surveys of a circuit; a moved threshold changes the colors even when the steel has not changed.",
+    "Nothing in the tool works out remaining life, a corrosion rate, a minimum required thickness or an inspection interval. Under API 510, 570 and 653 those are the qualified inspector's work. A red point marks where to look first, not a verdict."
+   ]
+  },
+  {
+   "id": "firms",
+   "h2": "Using the twin on a Toledo job",
+   "paragraphs": [
+    "On a Toledo turnaround the order of work is simple. Before mobilizing, get the equipment list and nominal walls and settle the grid and band thresholds. In the field, record into the model's column layout. Back at the trailer, save to CSV, upload to the twin named for the item, look for keying errors and set the result beside last time. The handover is a PDF, the readings as CSV or JSON and a GLB of the model, all clipped to the signed NDT report, and the twin remains in the account until the plant comes down again.",
+    "Under SNT-TC-1A the employer certifies its own people through a written practice [12]; firms whose written practice does not yet cover data recording and reporting can get help with [written practice development](https://atlantisndt.com/ndt-written-practice-development). To start, [open a free Atlantis account](https://portal.atlantisndt.com/web/signup) and go to [dt.atlantisndt.com](https://dt.atlantisndt.com). For local capacity see [NDT services in Toledo](/ndt-services/toledo-oh) or [request an inspection](/request-service); Toledo firms can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free in Toledo?",
+   "a": "Yes. Toledo inspection companies and asset owners can try it without charge once they register an Atlantis account."
+  },
+  {
+   "q": "Which refineries are in Toledo?",
+   "a": "Toledo Refining Co (172,800 barrels per calendar day) and Ohio Refining Company (150,800), according to the 2025 EIA capacity report [1]."
+  },
+  {
+   "q": "Can the twin set the next inspection date for an alkylation circuit?",
+   "a": "No. It displays wall loss against nominal. Intervals, corrosion rates, remaining life and minimum thickness are the API inspector's calculations."
+  },
+  {
+   "q": "What file format do tank readings need?",
+   "a": "A CSV laid out as heights down the side (h1, h2 ...) and bearings across the top (S1, S2 ...). Export Excel sheets to CSV first."
+  },
+  {
+   "q": "Can two contractors' exchanger data share one twin?",
+   "a": "Yes, if both deliver the same five columns and use the plant tubesheet numbering. That is the main reason to write the layout into the contract."
+  },
+  {
+   "q": "Does it cover breakout tank rules?",
+   "a": "It helps present the readings. The inspection itself must meet 49 CFR 195.432 and API Std 653 [6]."
+  },
+  {
+   "q": "Can condenser data from Davis-Besse or Fermi 2 outages go in?",
+   "a": "Technically yes, through the condenser model, but only if the plant allows that data to be uploaded to an outside service. Ask before the outage, not after."
+  },
+  {
+   "q": "What do I hand over at the end?",
+   "a": "A PDF report, the readings in CSV or JSON, and a GLB file of the model, together with the signed NDT report."
+  }
+ ],
+ "references": [
+  {
+   "title": "US EIA — Refinery Capacity Report 2025 (data as of January 1, 2025)",
+   "url": "https://www.eia.gov/petroleum/refinerycapacity/refcap25.pdf"
+  },
+  {
+   "title": "Ohio Department of Transportation — Port of Toledo maritime profile (July 2025)",
+   "url": "https://dam.assets.ohio.gov/image/upload/transportation.ohio.gov/statewide-planning/maritime/Toledo_071525.pdf"
+  },
+  {
+   "title": "US NRC — Davis-Besse Nuclear Power Station, Unit 1",
+   "url": "https://www.nrc.gov/info-finder/reactors/davi.html"
+  },
+  {
+   "title": "US NRC — Fermi 2 power reactor information",
+   "url": "https://www.nrc.gov/info-finder/reactors/ferm2.html"
+  },
+  {
+   "title": "PBF Energy — Refineries (Toledo)",
+   "url": "https://www.pbfenergy.com/refineries/"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  },
+  {
+   "title": "Ohio Revised Code — Chapter 4104 Boilers",
+   "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4104"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119 Process safety management of highly hazardous chemicals",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "API — API 510 Pressure Vessel Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api510"
+  },
+  {
+   "title": "LII / eCFR — 49 CFR 195.452 Pipeline integrity management in high consequence areas",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.452"
+  },
+  {
+   "title": "Lake Carriers' Association — US-flag Great Lakes fleet",
+   "url": "https://www.lcaships.com/"
+  },
+  {
+   "title": "ASNT — Explaining employer-based certification programs",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Detroit",
+   "href": "/digital-twin-reporting/detroit-mi"
+  },
+  {
+   "name": "Cleveland",
+   "href": "/digital-twin-reporting/cleveland-oh"
+  },
+  {
+   "name": "Chicago",
+   "href": "/digital-twin-reporting/chicago-il"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Toledo",
+   "href": "/ndt-services/toledo-oh"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

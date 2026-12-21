@@ -1,0 +1,297 @@
+{
+ "slug": "southampton-uk",
+ "kind": "city",
+ "city": "Southampton",
+ "region": "England",
+ "country": "United Kingdom",
+ "countrySlug": "united-kingdom",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery, Tank and Terminal Reporting in Southampton, England",
+ "metaTitle": "Digital Twin NDT Reporting in Southampton, UK",
+ "description": "Put Fawley tank, piping and exchanger thickness surveys onto colour-coded 3D twins, export a PDF for the PSSR competent person. Free to try for NDT firms.",
+ "quickAnswer": "Southampton Water's biggest thickness-survey customer is Fawley, a 3,250-acre refinery and chemical complex fed through its own marine terminal [1], with a newer hydrotreater and hydrogen plant still building its inspection history [3]. Digital Twin Reporting by Atlantis NDT takes those UT readings as a CSV, places them on built-in tank, exchanger, pipeline, boiler or condenser models, and shades wall loss against the nominal you enter. The PDF, CSV, JSON or GLB output supports the competent person working to the PSSR written scheme [4][5]; the tool does not calculate remaining life, corrosion rate, minimum thickness or intervals.",
+ "keyFacts": [
+  {
+   "label": "Main data source",
+   "value": "Fawley complex, opened 1951, about 2,500 staff and contractors [1]"
+  },
+  {
+   "label": "Newest baselines",
+   "value": "Hydrotreater plus hydrogen plant adding about 38,000 b/d of ULSD [3]"
+  },
+  {
+   "label": "Port",
+   "value": "Five-berth DP World container terminal and five cruise terminals [2]"
+  },
+  {
+   "label": "Who judges the readings",
+   "value": "PSSR competent person; written report normally within 28 days [5]"
+  },
+  {
+   "label": "Upload format",
+   "value": "CSV only (save .xlsx as CSV first)"
+  },
+  {
+   "label": "Outputs",
+   "value": "PDF report, CSV or JSON data, 3D model as GLB"
+  }
+ ],
+ "industries": [
+  "Refining",
+  "Petrochemicals",
+  "Storage tanks",
+  "Heat exchangers",
+  "Marine terminals",
+  "Port infrastructure"
+ ],
+ "sections": [
+  {
+   "id": "sources",
+   "h2": "Where Southampton's thickness readings come from",
+   "paragraphs": [
+    "Most repeat ultrasonic thickness work on Southampton Water traces back to one fence line. ExxonMobil's Fawley site on the western shore combines a refinery and a chemical plant, runs around the clock, and receives its crude through the Fawley Marine Terminal [1]. That single complex generates tank shell surveys, piping circuit readings, exchanger tube data and utility plant measurements every year, and much of it is compared survey against survey.",
+    "Across the water, Associated British Ports operates container, cruise and vehicle terminals [2]. Those assets produce structural rather than process data: crane steel, quay piling, linkspans. They matter for inspection firms, but they do not fit the five built-in twin models in the same way that a tank or a pipe circuit does, so this page concentrates on the process side and is honest about where the port side needs a different approach.",
+    "The table pairs common Southampton asset groups with the twin model that suits their readings."
+   ],
+   "table": {
+    "caption": "Southampton asset groups and the matching twin model",
+    "head": [
+     "Asset group",
+     "Typical thickness data",
+     "Model to use"
+    ],
+    "rows": [
+     [
+      "Fawley crude and product tankage [1]",
+      "Shell course readings, nozzle checks",
+      "Storage tank"
+     ],
+     [
+      "Refinery and chemical plant piping",
+      "Fixed condition monitoring locations by circuit",
+      "Pipeline"
+     ],
+     [
+      "Hydrotreater and hydrogen plant [3]",
+      "First in-service readings against baselines",
+      "Pipeline, heat exchanger"
+     ],
+     [
+      "Exchanger bundles pulled at turnaround",
+      "Tube-by-tube wall readings",
+      "Heat exchanger"
+     ],
+     [
+      "Steam raising and cooling water plant",
+      "Boiler tube and condenser readings",
+      "Boiler, condenser"
+     ],
+     [
+      "Port cranes, piles and ships [2]",
+      "Structural gauging",
+      "Custom GLB only, if a suitable model exists"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tool",
+   "h2": "What the twin does, and where its job ends",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT is hosted at dt.atlantisndt.com. NDT providers and oil and gas asset owners can try it free after opening an Atlantis account at portal.atlantisndt.com. Five asset models are built in: storage tank, heat exchanger, pipeline, boiler and condenser. Other equipment can be represented by uploading a custom GLB file.",
+    "Readings are uploaded as CSV. A spreadsheet from the gauge software must be saved as CSV before upload, because the tool does not accept .xlsx files directly. Once the nominal thickness is entered, each reading is compared with it and the loss is painted on the model in four bands, minor, moderate, severe and critical, whose limits the user can change.",
+    "Each twin is stored in the user's account. From it you can export a PDF report, the readings as CSV or JSON, and the 3D model as a GLB file. The tool stops there. It does not work out remaining life, corrosion rate, minimum required thickness or the date of the next examination. At Fawley those decisions sit with the competent person and the site's inspection engineers under the written scheme [4][5]."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Fawley tankage and marine terminal shell surveys",
+   "paragraphs": [
+    "Crude reaches Fawley by sea through the Fawley Marine Terminal [1], and a refinery fed that way holds crude, intermediates and products in above-ground tankage. Shell surveys on those tanks are the most natural fit for the twin, because the same grid is read course by course at each campaign.",
+    "The storage tank model reads a CSV whose first column is Location, holding heights or course labels such as h1, h2, h3, followed by reading columns S1, S2 and onward around the shell. Upload the file, enter the nominal plate thickness for the course, and the shell lights up where loss concentrates. A cluster in the bottom course, a band at the liquid line or a strip on the weather side is easy to see and easy to point at in a review meeting.",
+    "Floor scanning data is a different product. Magnetic flux leakage results normally arrive as a floor map with their own software, and they are best left in the floor report. The twin earns its place on shell and nozzle readings that follow the Location and S-column grid.",
+    "UK tank owners often refer to EEMUA Publication 159, whose contents include tank shell measurement, tank bottom measurement and the evaluation of shell inspection data [7]. A twin built from the shell readings gives a visual summary to sit alongside that evaluation, which remains the job of the engineer."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Hydrotreater baselines, piping circuits and exchanger bundles",
+   "paragraphs": [
+    "ExxonMobil's diesel expansion at Fawley added a hydrotreater backed by a new hydrogen plant, lifting ultra-low sulphur diesel output by roughly 38,000 barrels a day [3]. New units are where a digital twin pays back quickest. The first survey after start-up becomes the reference, and a twin built from that baseline lets the next survey be uploaded on the same model with the same nominal values.",
+    "For piping, the pipeline model suits runs where fixed points are read campaign after campaign. Keep one CSV per circuit or per line, so the twin for a given circuit always holds the same points. Mixing two circuits in one file makes the shading meaningless, because each line may have a different nominal wall.",
+    "Exchanger bundles pulled during a turnaround suit the heat exchanger model. The tube CSV has five columns: tube ID, axial position, clock position, nominal and measured thickness. Loaded that way, the bundle shows which rows or which end of the tubes lost most wall, which helps the unit engineer decide where the retube or plugging discussion should start."
+   ]
+  },
+  {
+   "id": "utilities",
+   "h2": "Boilers, condensers and utility plant",
+   "paragraphs": [
+    "Any large process site depends on steam raising and cooling systems. Where a Southampton client surveys boiler tubes or surface condenser tubes, the built-in boiler and condenser models give those readings a 3D home without building a custom model.",
+    "Utility plant tends to be inspected on a different calendar from the process units, so the value of the twin here is continuity, and a boiler tube survey taken two years apart only means something if both sets of readings sit on the same layout. A twin saved after one outage can be opened at the start of the next, and the crew can read the same elevations and tube positions again rather than starting a fresh layout."
+   ]
+  },
+  {
+   "id": "port",
+   "h2": "Port steel and ships: where the built-in models stop",
+   "paragraphs": [
+    "ABP's Southampton estate includes five cruise terminals, a vehicle operation with room for over 50,000 cars at once, and a container terminal whose deepest berth, SCT 5, is dredged to 16.5 m [2]. Cranes, piles, linkspans and hulls are real inspection markets, but none of them is one of the five built-in models.",
+    "A contractor who already holds a suitable GLB model of a structure can upload it as a custom model. How readings are placed on a custom model is not covered here, so check that in the tool with a trial file before promising a client a 3D deliverable. For ship hull gauging in particular, the classification society's own reporting format will normally still be required."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "PSSR, COMAH and who reads the twin",
+   "paragraphs": [
+    "Regulation 8 of the Pressure Systems Safety Regulations 2000 requires a written scheme of examination, prepared or certified by a competent person, before an installed system is run [4]. Under regulation 9, the competent person examines the parts in the scheme within the set intervals and sends a signed report, normally within 28 days, stating condition and any repairs needed [5]. A twin PDF can travel with the thickness data into that process. It is supporting evidence, not the report.",
+    "Fawley is also a major hazard site. In England, HSE and the Environment Agency act together as the competent authority under COMAH 2015, and upper-tier operators keep a safety report that is reviewed at least every five years [6]. Thickness findings that are presented the same way each year are easier to show in that review than a stack of differently formatted spreadsheets.",
+    "Readings should be taken to a written procedure. ASTM E797 covers manual ultrasonic pulse-echo contact thickness measurement [8], and noting the probe, couplant, calibration block and coating condition in the twin's job notes keeps the next survey comparable."
+   ]
+  },
+  {
+   "id": "csv",
+   "h2": "Building a clean CSV on a Solent job",
+   "paragraphs": [
+    "Most errors in a repeat thickness comparison are labelling errors, not gauge errors. Agree the location naming with the client's inspection engineer once and keep it for every survey.",
+    "The checklist below covers the points that most often spoil an upload."
+   ],
+   "bullets": [
+    "Tank shells: Location column (h1, h2 and so on), then S1, S2 and onward around the circumference.",
+    "Exchanger tubes: tube ID, axial position, clock position, nominal, measured.",
+    "Save the workbook as CSV; .xlsx files are not accepted.",
+    "Take nominal thickness from design or plate data, not from the lowest reading.",
+    "Check units before upload; a mix of millimetres and inches ruins the shading.",
+    "File the exact CSV that was uploaded with the job, so the twin can always be traced to raw data."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Colour bands, repeat surveys and the review meeting",
+   "paragraphs": [
+    "The four bands are a display setting. A 25% loss on a thin tank shell and a 25% loss on a heavy exchanger shell do not carry the same meaning, so the limits should come from the client's alert levels rather than from whatever the last user left. Ask the competent person or site inspection engineer which thresholds they work to, set the bands, and state those limits in the exported PDF.",
+    "When the same asset is surveyed again, upload the new file to a new twin and compare it with the saved one. The tool shows loss against nominal for each survey; working out the rate between them, and what that means for the next examination, stays with the inspector."
+   ]
+  },
+  {
+   "id": "firms",
+   "h2": "For Solent NDT firms and Fawley's contractors",
+   "paragraphs": [
+    "UK operators normally ask for technicians certified to EN ISO 9712 under PCN, run by BINDT with UKAS accreditation [9]. HSE has warned about fraudulent PCN certificates and advises checking certificate numbers with BINDT [10], so a twin report should name the technician and certificate behind the readings.",
+    "A Solent firm growing its UT team can cover method theory using [online Level 1 and 2 NDT courses](https://atlantisndt.com/ndt-training-online), then put candidates through PCN examinations for certification. Clients increasingly ask for a written technique covering grid layout, probe, couplant and coating allowance for repeat surveys; Atlantis NDT, which owns NDT-Connect, offers [NDT procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development) remotely, though the client's Level 3 or competent person may still need to accept the document.",
+    "Plant owners gain most by holding the twins themselves: a free account on the owner's side, plus a contract clause asking each contractor to deliver the CSV, keeps the survey history with the asset when frame agreements change hands. Owners can also [find NDT providers](/find-providers) or [request a service](/request-service), and Hampshire contractors can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Southampton contractors?",
+   "a": "Yes. NDT providers and oil and gas asset owners can try it free at dt.atlantisndt.com after signing up at https://portal.atlantisndt.com/web/signup."
+  },
+  {
+   "q": "Can I upload the gauge software's Excel file?",
+   "a": "No. The upload accepts CSV only, so use Save As CSV in the spreadsheet before loading it."
+  },
+  {
+   "q": "Will the twin tell me when a Fawley tank shell needs repair?",
+   "a": "No. It shows loss against the nominal thickness you enter. Minimum thickness, remaining life, corrosion rate and examination intervals are decided by the competent person under the written scheme [4][5]."
+  },
+  {
+   "q": "Which model suits the new hydrotreater at Fawley?",
+   "a": "Piping circuits fit the pipeline model and pulled bundles fit the heat exchanger model. The first in-service survey of the new units [3] makes a useful baseline twin."
+  },
+  {
+   "q": "Can I model a container crane or a ship hull?",
+   "a": "Neither is a built-in model. A custom GLB model can be uploaded, but test how your readings will be presented before offering it to a client."
+  },
+  {
+   "q": "What can I export for the competent person?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as a GLB file."
+  },
+  {
+   "q": "Does EEMUA 159 call for a 3D model?",
+   "a": "No. Its contents deal with taking and evaluating shell and bottom measurements [7]. A twin is an optional presentation layer for the shell data."
+  }
+ ],
+ "references": [
+  {
+   "title": "ExxonMobil — Fawley, United Kingdom",
+   "url": "https://corporate.exxonmobil.com/locations/united-kingdom/fawley"
+  },
+  {
+   "title": "Associated British Ports — Port of Southampton",
+   "url": "https://www.abports.co.uk/locations/southampton/"
+  },
+  {
+   "title": "ExxonMobil — ExxonMobil to expand ultra-low sulfur diesel production at Fawley refinery",
+   "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/198/exxonmobil-to-expand-ultra-low-sulfur-diesel-production-at"
+  },
+  {
+   "title": "legislation.gov.uk — Pressure Systems Safety Regulations 2000, regulation 8 (written scheme of examination)",
+   "url": "https://www.legislation.gov.uk/uksi/2000/128/regulation/8"
+  },
+  {
+   "title": "legislation.gov.uk — Pressure Systems Safety Regulations 2000, regulation 9 (examination and report)",
+   "url": "https://www.legislation.gov.uk/uksi/2000/128/regulation/9"
+  },
+  {
+   "title": "HSE — The Control of Major Accident Hazards Regulations 2015",
+   "url": "https://www.hse.gov.uk/comah/background/comah15.htm"
+  },
+  {
+   "title": "EEMUA Publication 159 — Above ground flat bottomed storage tanks: a guide to inspection, maintenance and repair (contents)",
+   "url": "https://eemua.org/getattachment/fd947871-3ac5-40cc-86d8-28f00a82d9fe/Contents-EEMUA-Publication-159-Edition6-April-2025.pdf"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "BINDT — Personnel certification (PCN)",
+   "url": "https://www.bindt.org/Certification/general-information/Personnel-Certification/"
+  },
+  {
+   "title": "HSE safety alert — PCN scheme fraud and certificate verification",
+   "url": "https://www.hse.gov.uk/safetybulletins/pcn-scheme-fraud.htm"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Milford Haven",
+   "href": "/digital-twin-reporting/milford-haven-uk"
+  },
+  {
+   "name": "Grangemouth",
+   "href": "/digital-twin-reporting/grangemouth-uk"
+  },
+  {
+   "name": "Teesside",
+   "href": "/digital-twin-reporting/teesside-uk"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Southampton",
+   "href": "/ndt-services/southampton-uk"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  }
+ ]
+}

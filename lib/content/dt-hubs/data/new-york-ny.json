@@ -1,0 +1,306 @@
+{
+ "slug": "new-york-ny",
+ "kind": "city",
+ "city": "New York City",
+ "region": "New York",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Steam, Gas and Bridge Steel Reporting in New York City",
+ "metaTitle": "Digital Twin Steam & Bridge Reports in New York City",
+ "description": "Digital twin thickness reporting for NYC steam mains, generating station boilers, gas piping and bridge steel. Upload UT CSVs and compare surveys in 3D.",
+ "quickAnswer": "New York City has little heavy process plant, so its thickness data comes from utilities and infrastructure. Below the streets, Con Edison's steam utility, the biggest of its kind in the country [1], pushes steam from six plants through roughly 105 miles of mains [2], and the company's gas pipe totals close to 7,200 miles [3]. Bridge owners measure section loss on steel members [4]. Digital Twin Reporting by Atlantis NDT colors those CSV readings on 3D models. It is free to try; remaining life and corrosion rate stay with the inspector.",
+ "keyFacts": [
+  {
+   "label": "District steam",
+   "value": "Con Edison: about 105 miles of mains, six generating stations [2]"
+  },
+  {
+   "label": "Steam customers",
+   "value": "About 1,555, largest US district steam system [1]"
+  },
+  {
+   "label": "Gas network",
+   "value": "Nearly 7,200 miles of pipe [3]"
+  },
+  {
+   "label": "Building piping welds",
+   "value": "High-pressure steam, hot water and fuel-gas piping welds get special inspection [5]"
+  },
+  {
+   "label": "Bridges",
+   "value": "NYC DOT in-depth inspections beyond the biennial cycle [4]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Steam distribution",
+  "Generating stations",
+  "Gas mains",
+  "Building piping",
+  "Bridge steel",
+  "Facade steel"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "Which New York assets suit a thickness twin",
+   "paragraphs": [
+    "A digital twin built on thickness readings needs metal that is measured more than once at the same points. In New York City that means utility networks and the plants behind them, steel bridges, and to a smaller degree building systems. It does not mean concrete garages or masonry facades, which are assessed with other methods. For most owners the sensible start is small: the few main sections, boilers or bridge details that are measured most often, set up carefully, rather than an attempt to model a whole network at once.",
+    "The steam network is the clearest case. About 1,555 buildings take steam from Con Edison, which calls the network the country's largest district energy steam system [1]. The steam is raised at six plants, mainly gas-fired, and travels through around 105 miles of mains [2]. Its gas system adds nearly 7,200 miles of pipe across Westchester, the Bronx, Manhattan and parts of Queens [3]."
+   ],
+   "table": {
+    "caption": "New York assets and twin fit",
+    "head": [
+     "Asset",
+     "Context",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Steam mains and vault piping",
+      "About 105 miles of mains [2]",
+      "Pipeline"
+     ],
+     [
+      "Generating station boilers",
+      "Six steam plants [2]",
+      "Boiler"
+     ],
+     [
+      "Station heaters and condensers",
+      "Steam generation plant",
+      "Heat exchanger, condenser"
+     ],
+     [
+      "Gas mains at excavations",
+      "Nearly 7,200 miles [3]",
+      "Pipeline"
+     ],
+     [
+      "Building steam, hot water and fuel-gas piping",
+      "Special inspection of welds [5]",
+      "Pipeline (baseline)"
+     ],
+     [
+      "Bridge members and connections",
+      "DOT in-depth inspections [4]",
+      "Custom GLB"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "steam",
+   "h2": "Steam mains under the street",
+   "paragraphs": [
+    "Steam mains run hot and under pressure beneath busy streets, and they can be reached only at manholes, vaults and excavations. That makes every thickness reading expensive and every repeat reading valuable. The pipeline model in the twin is a good fit for a main section opened at one location: readings recorded in order along the exposed length and at fixed clock positions, uploaded as CSV.",
+    "Name each twin with the main's identifier and the street location, so that when a crew opens the same vault years later the new readings land on the old picture. Over a decade that builds a record of a main that is otherwise visible only for a few days at a time. Note condensate conditions, insulation state and whether the pipe was cleaned before reading. Those details explain readings that a color map alone cannot.",
+    "Vault piping with valves, anchors and branch connections rarely looks like a straight run. A custom GLB drawn from the utility's records can carry the readings on a recognizable shape. The data and nominal values load the same way either way."
+   ]
+  },
+  {
+   "id": "stations",
+   "h2": "Generating station boilers and heat exchange equipment",
+   "paragraphs": [
+    "Six generating stations supply the steam [2], and each has boilers, feedwater heaters and other exchangers that are inspected during planned outages. Boiler tube thickness surveys suit the boiler model: agree a tube numbering scheme with the station, keep it fixed, and load each outage's readings to the same twin so thinning near burners or sootblowers can be followed.",
+    "Heater and condenser tube results go in one reading per row, each row carrying the tube number, its distance from the tubesheet, the clock angle, the design wall and the measured wall. One bundle per twin, with the station's tubesheet numbering, makes outage-to-outage comparison quick. Ask the station which survey method produced each set of numbers, because results from different tube methods are not always directly comparable, and note the method in the report alongside the twin export."
+   ]
+  },
+  {
+   "id": "gas",
+   "h2": "Gas mains and short excavation grids",
+   "paragraphs": [
+    "With nearly 7,200 miles of gas pipe in the Con Edison service area [3], much thickness work happens at small excavations for repairs, tie-ins and condition checks. Each dig gives a short grid of readings on exposed pipe. Recorded in a consistent order, that grid suits the pipeline model, and naming the twin by main and location lets a later excavation nearby be compared with it.",
+    "Readings near couplings, service tees or repair sleeves describe the fitting, not the main. Flag them or leave them out so they do not distort the color map. The utility's engineers decide what readings mean for repair or replacement; the twin only presents them.",
+    "Small excavations are also where data gets lost most easily. A crew may take a dozen readings, write them on a sketch and move to the next job. Asking for the readings in the model's CSV layout at the end of each shift, with the excavation reference and pipe size in the file name, keeps them usable. Over many digs on the same main, the saved twins become a map of where the pipe has been seen and what it looked like."
+   ]
+  },
+  {
+   "id": "buildings",
+   "h2": "Special inspection and baseline readings in buildings",
+   "paragraphs": [
+    "Chapter 17 work in the city includes special inspection of welding on high-pressure steam, high-temperature hot water and high-pressure gas piping [5], and the owner has to retain a registered Special Inspection Agency before DOB issues the permit [5]; the contractor cannot hire the special inspector [6]. Those inspections examine welds, which is not what the twin displays.",
+    "The twin's role in a building is later. On new steam or hot water risers, a one-time set of readings at the points the building engineer plans to watch turns the drawing nominal into a measured first entry. Load it as the first survey of a pipeline twin and keep the point numbering for every later visit.",
+    "Technicians moving into building welding inspection often add a welding credential; [AWS CWI exam preparation](https://atlantisndt.com/aws-cwi-training) is one route."
+   ]
+  },
+  {
+   "id": "bridges",
+   "h2": "Section loss on bridge steel",
+   "paragraphs": [
+    "NYC DOT's bridge reports describe in-depth inspections that go further than the federally mandated biennial and interim cycles [4], and the department has a long record of using NDT and monitoring on sensitive components of the East River bridges, including strain gauges and X-ray diffraction stress measurement [7]. Capital work such as a $103 million structural steel repair project on the Manhattan Bridge [8] adds more.",
+    "Thickness readings on corroded girders, floor beams, stringers and gusset plates feed load rating. For a girder or a gusset there is no stock shape in the tool; an uploaded GLB of that piece of steel takes its place. Use one twin per member or detail and the same grid every time, and a repeat inspection shows at once whether loss at a deck drain or a bearing has grown. The rating itself remains the bridge engineer's call."
+   ]
+  },
+  {
+   "id": "facades",
+   "h2": "Facade steel and what the twin does not replace",
+   "paragraphs": [
+    "FISP puts every building over six stories on a five-year facade cycle [9]. The person in charge is a Qualified Exterior Wall Inspector, and that has to be a licensed engineer or registered architect in New York State [10]. Ultrasonic thickness readings on corroded lintels and relieving angles sometimes support those reports.",
+    "A twin can hold such readings on a custom GLB of a facade bay, but it is not a FISP filing and does not replace the inspector's report. Parking structures under Local Law 126 and Local Law 71 [11][12] are concrete assessments and fall outside what a thickness twin shows."
+   ]
+  },
+  {
+   "id": "waterfront",
+   "h2": "Salt, cold and waterfront steel",
+   "paragraphs": [
+    "New York's climate is hard on exposed metal. De-icing salt on streets and bridge decks reaches steel through joints and drains, and waterfront structures take salt spray and tidal wetting. Loss on that kind of steel is rarely uniform: it concentrates where water lies, under debris, at bearing seats and along the splash zone. A single average thickness hides that; a grid of readings shown on a model of the member does not.",
+    "For piers, bulkheads and waterfront steel, choose the grid before the first survey and keep it. Mark reference points on the steel where possible. Record whether the surface was cleaned to bare metal, since readings through rust scale differ from readings on cleaned plate, and note the tide level for splash-zone work.",
+    "A custom GLB of the structure is the carrier here, as with bridge members. The value builds over time: the first survey gives a picture, the second and third show where the loss is moving."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Color bands, thresholds and calculations",
+   "paragraphs": [
+    "Loss is measured against whatever nominal the user types in, then shaded into four steps from minor to critical, with the step boundaries left to the user. For steam mains, gas pipe and bridge steel those thresholds should come from the owner's engineering standards, be written into the report and stay fixed between surveys.",
+    "Outputs stop at the shaded loss. No remaining life, corrosion rate, minimum required thickness or inspection interval comes out of the tool; the qualified inspector or responsible engineer derives those from the readings. A critical color marks a priority for review, not a finding of failure."
+   ]
+  },
+  {
+   "id": "logistics",
+   "h2": "City logistics and data handling",
+   "paragraphs": [
+    "Access drives cost in New York. Vault entries, lane closures and night work windows are booked well in advance, and a crew may get only one chance at a location for years. Fix the reading grid and the CSV layout before the crew goes out so nothing is missed, and check the upload for entry errors before the excavation is closed.",
+    "Utilities often control what data can be placed in outside systems. Confirm the owner's rules before any readings are uploaded. Public agencies and utilities may also want the exported files kept in their own document systems; the PDF, CSV or JSON and GLB exports are plain files that can be filed wherever the owner keeps inspection records. If the upload is allowed, the deliverable set is the exported PDF, a CSV or JSON copy of the readings and the GLB model, filed together with the signed NDT report."
+   ]
+  },
+  {
+   "id": "start",
+   "h2": "Getting started",
+   "paragraphs": [
+    "New York users start with a [free Atlantis sign-up](https://portal.atlantisndt.com/web/signup), after which the tool opens at [dt.atlantisndt.com](https://dt.atlantisndt.com). Choose a pipeline, boiler, heat exchanger, condenser or storage tank model, or upload a custom GLB, then load a CSV. Excel sheets must be saved as CSV first. Twins stay saved in the account.",
+    "Inspection firms that need a Level III to approve thickness procedures and reporting formats can use an [outsourced ASNT NDT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii). To find local capacity see [NDT services in New York City](/ndt-services/new-york-ny), [find providers](/find-providers) or [request an inspection](/request-service). New York firms can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for New York users?",
+   "a": "Yes. Registration for an Atlantis account is free, and so is trying the tool."
+  },
+  {
+   "q": "Can it map a steam main opened at a vault?",
+   "a": "Yes. Record readings in a fixed order along the exposed length and at set clock positions, and load them to a pipeline twin named for that main and location."
+  },
+  {
+   "q": "Does it replace a FISP report?",
+   "a": "No. Facade reports are filed by a Qualified Exterior Wall Inspector [10]. The twin can only display thickness readings on a custom model."
+  },
+  {
+   "q": "Can it show concrete garage data?",
+   "a": "No. It displays wall thickness loss on metal; parking structure assessments are concrete condition work."
+  },
+  {
+   "q": "Does it calculate corrosion rate on bridge steel?",
+   "a": "No. It shows wall loss against nominal. Rates, remaining life, minimum thickness and intervals are the engineer's or inspector's calculations."
+  },
+  {
+   "q": "What files come out of it?",
+   "a": "Three exports per survey: a PDF for the record, the readings as CSV or JSON for analysis, and a GLB of the colored model for anyone who wants to turn it around."
+  },
+  {
+   "q": "Is the twin useful for a building's own steam risers?",
+   "a": "Yes, mainly as a record over time. A baseline survey at fixed points on new risers, followed by repeat surveys at the same points, shows where wall is being lost."
+  },
+  {
+   "q": "Who decides whether a bridge member needs repair?",
+   "a": "The bridge engineer, from the inspection findings and a load rating. The twin presents thickness readings on a model of the member; it does not rate or assess it."
+  },
+  {
+   "q": "Can I upload .xlsx files?",
+   "a": "No. Save as CSV first."
+  }
+ ],
+ "references": [
+  {
+   "title": "Con Edison — Corporate facts (steam system)",
+   "url": "https://coned.com/en/about-us/corporate-facts"
+  },
+  {
+   "title": "Con Edison — Steam system and clean energy (105 miles of mains)",
+   "url": "https://www.coned.com/en/about-us/media-center/news/2022/03-23/con-edisons-steam-system-will-become-nycs-hottest-new-clean-energy-solution"
+  },
+  {
+   "title": "Wikipedia — Consolidated Edison (gas system)",
+   "url": "https://en.wikipedia.org/wiki/Consolidated_Edison"
+  },
+  {
+   "title": "NYC DOT — Bridges and tunnels annual condition report (in-depth inspections)",
+   "url": "https://www.nyc.gov/html/dot/downloads/pdf/dot_bridgereport17_part2.pdf"
+  },
+  {
+   "title": "NYC Buildings — Registrant project requirements (SIA engagement, piping welding)",
+   "url": "https://www.nyc.gov/site/buildings/industry/project-requirements-registrant-loft-n-insp.page"
+  },
+  {
+   "title": "NYC Buildings — Project requirements (contractor cannot hire special inspector)",
+   "url": "https://www.nyc.gov/site/buildings/industry/project-requirements-registrant-manufacturing-n-insp.page"
+  },
+  {
+   "title": "NYC DOT — Bridges and tunnels annual condition report 2008 (monitoring and X-ray diffraction)",
+   "url": "https://www.nyc.gov/html/dot/downloads/pdf/bridgerpt08_1.pdf"
+  },
+  {
+   "title": "NYC DOT — Bridges and tunnels annual condition report 2017, part 1 (capital projects)",
+   "url": "https://www.nyc.gov/html/dot/downloads/pdf/dot_bridgereport17_part1.pdf"
+  },
+  {
+   "title": "Thornton Tomasetti — NYC updates FISP (five-year cycle)",
+   "url": "https://www.thorntontomasetti.com/news/new-york-city-updates-fisp-reducing-sidewalk-sheds-and-enhancing-facade-safety"
+  },
+  {
+   "title": "NYC Buildings — Façade and Local Law (QEWI requirements)",
+   "url": "https://www.nyc.gov/site/buildings/safety/facade-local-law.page"
+  },
+  {
+   "title": "NYC Buildings — New periodic inspection requirements for parking structures",
+   "url": "https://www.nyc.gov/assets/buildings/pdf/parking_structures_followup1_sn.pdf"
+  },
+  {
+   "title": "NYC — Local Law 71 of 2024 (parking structure assessment interval)",
+   "url": "https://www.nyc.gov/assets/buildings/local_laws/ll71of2024.pdf"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Baltimore",
+   "href": "/digital-twin-reporting/baltimore-md"
+  },
+  {
+   "name": "Pittsburgh",
+   "href": "/digital-twin-reporting/pittsburgh-pa"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in New York City",
+   "href": "/ndt-services/new-york-ny"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

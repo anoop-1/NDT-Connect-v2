@@ -1,0 +1,296 @@
+{
+ "slug": "cleveland-oh",
+ "kind": "city",
+ "city": "Cleveland",
+ "region": "Ohio",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Steel Mill, Boiler and Hull Thickness Reporting in Cleveland, Ohio",
+ "metaTitle": "Digital Twin Steel & Boiler Reports in Cleveland, OH",
+ "description": "Digital twin thickness reporting for Cleveland Works gas mains, Ohio boilers, Perry condensers and lake vessels. Load UT CSV data and compare wall loss in 3D.",
+ "quickAnswer": "Cleveland's thickness data comes mostly from steel and power, not refining. The Cleveland Works steel plant has two blast furnaces in service [1], Ohio's boiler chapter calls for power boilers to be opened and checked every year [2], and the Perry reactor lies roughly 35 miles up the lakeshore [3]. Digital Twin Reporting by Atlantis NDT puts those ultrasonic readings on 3D boiler, pipeline, exchanger, condenser and tank models, or on a custom GLB, so repeat surveys line up. It is free to try at dt.atlantisndt.com. It does not calculate remaining life or corrosion rate.",
+ "keyFacts": [
+  {
+   "label": "Steel",
+   "value": "Cleveland Works: 2 blast furnaces, 4 BOFs, about 4.1 Mt/yr crude steel [1]"
+  },
+  {
+   "label": "Plant age",
+   "value": "Blast furnaces No. 5 (1942) and No. 6 (1952) [1]"
+  },
+  {
+   "label": "Boilers",
+   "value": "Ohio: power boilers inspected internally and externally at least yearly [2]"
+  },
+  {
+   "label": "Nuclear",
+   "value": "Perry BWR, 3,758 MWt, about 35 miles northeast [3]"
+  },
+  {
+   "label": "Shipping",
+   "value": "About 13 million tons a year through Cleveland Harbor [4]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Integrated steel",
+  "Power boilers",
+  "Condensers",
+  "Gas mains",
+  "Lake vessels",
+  "Research facilities"
+ ],
+ "sections": [
+  {
+   "id": "assets",
+   "h2": "Which Cleveland assets produce thickness data",
+   "paragraphs": [
+    "Thickness surveys in Cleveland follow the steel. The plant on Eggers Road makes iron in blast furnaces No. 5 and No. 6 and refines it in basic oxygen furnaces; Global Energy Monitor puts its capacity near 4.1 million tonnes of crude steel a year [1]. Around the furnaces sit hot blast stoves, gas cleaning plant and long runs of gas mains, all of which lose wall to heat, abrasion and condensate.",
+    "Power is the second source. Ohio's boiler chapter requires power boilers to be inspected inside and out at least once a year, with longer intervals only under approved water treatment [2]. The Perry plant, licensed for 3,758 megawatts thermal and run by Vistra Operations Company [3], has condensers, feedwater heaters and service water piping that outside crews survey alongside the plant's own program.",
+    "The third is the lake trade. The port authority counts roughly 13 million tons a year through the harbor [4], and the Lake Carriers' Association puts the yearly haul of the US-flag lakes fleet above 90 million tons [5]. Hulls, holds and ballast tanks on those vessels are gauged during winter lay-up."
+   ],
+   "table": {
+    "caption": "Cleveland assets and the twin model that fits",
+    "head": [
+     "Asset",
+     "Context",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Blast furnace gas mains and stove piping",
+      "Cleveland Works [1]",
+      "Pipeline, or custom GLB"
+     ],
+     [
+      "Furnace shells and stoves",
+      "Two blast furnaces in service [1]",
+      "Custom GLB from drawings"
+     ],
+     [
+      "Utility and process boilers",
+      "Ohio ORC 4104 intervals [2]",
+      "Boiler"
+     ],
+     [
+      "Condensers and feedwater heaters",
+      "Perry balance of plant [3]",
+      "Condenser, heat exchanger"
+     ],
+     [
+      "Fuel, acid and water tanks",
+      "Mills, docks and utilities",
+      "Storage tank"
+     ],
+     [
+      "Lake freighter structure",
+      "US-flag lakes fleet [5]",
+      "Custom GLB of the area gauged"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "oldplant",
+   "h2": "Old plant, many repairs, and why the grid matters",
+   "paragraphs": [
+    "No. 5 furnace dates from 1942 and No. 6 from 1952 [1]. Equipment that old has been patched, sleeved and replated many times, so a gas main or stove shell is rarely one plate of one nominal thickness. A survey that ignores the repair history will show false loss where a thinner patch was fitted, or hide loss where a doubler sits over a thin area.",
+    "The twin only compares readings with the nominal you type in. For Cleveland Works equipment that means building the reading grid around the repair map: one twin per main or shell section, a note of where plate changes, and a separate nominal for each zone where the drawing says so. Done that way, the color map shows real wall loss rather than the patchwork of past repairs.",
+    "When a section is renewed during an outage, close the old twin or mark the change clearly. New plate read against the old history looks like a sudden gain in thickness, which can mislead the next reader."
+   ]
+  },
+  {
+   "id": "mains",
+   "h2": "Gas mains and stove piping on the pipeline model",
+   "paragraphs": [
+    "Blast furnace gas mains are large, long and often hard to reach. Thickness points tend to be taken at fixed rings along the main, with several clock positions per ring because condensate and dust settle at the bottom while the crown corrodes differently. The pipeline model in the twin takes readings in order along the run, so keep the CSV rows in the same ring order every year.",
+    "Write the ring number and the clock positions into the sheet header so that a planner can match the color map to the walkdown drawing. Where a main has bends, tees and dust catchers that a straight pipe shape cannot show, a custom GLB model drawn from the plant layout carries the same readings on a recognizable shape. The data stays the same; only the picture changes.",
+    "Furnace shells and hot blast stoves are a similar case. They are not tanks, so a custom GLB is the honest choice rather than forcing readings onto a storage tank model and calling the courses something they are not."
+   ]
+  },
+  {
+   "id": "boilers",
+   "h2": "Ohio boiler certificates and the boiler model",
+   "paragraphs": [
+    "Ohio's boiler chapter, ORC 4104, puts power boilers on a yearly cycle, gives process boilers a three-year cycle, and bars any boiler from running until it holds a certificate of operation [2]. Those inspections are made by state general inspectors or by insurer-employed special inspectors [2]. NDT crews support them with tube thickness readings and weld checks.",
+    "The boiler model suits waterwall and tube surveys that are repeated at each certificate inspection. Agree a tube numbering scheme with the plant, keep it fixed, and load each year's readings to the same twin. The inspector reviewing the certificate can then see whether thinning near burners or sootblowers is spreading, holding or new.",
+    "The twin is a record aid, not a certificate. The special or general inspector decides what the readings mean for the boiler [2], and any calculation of remaining life, corrosion rate or minimum required thickness stays with that inspector or the owner's engineer."
+   ]
+  },
+  {
+   "id": "perry",
+   "h2": "Perry condensers and feedwater heaters",
+   "paragraphs": [
+    "Perry is a General Electric boiling water reactor with Mark III containment [3]. Examinations inside its in-service inspection program are done by personnel qualified under that program, so a free web tool is not part of that work. Balance-of-plant equipment is different: condenser tubes, feedwater heater bundles and service water piping are surveyed during outages, and owners often want a clear picture of where damage clusters.",
+    "For tubes, the condenser and heat exchanger models read a five-column CSV in which each row gives the tube ID, the axial and clock positions of the reading, the nominal wall and the measured wall. Keep tube IDs identical to the tubesheet map. One bundle per twin, one upload per outage, and the comparison between outages shows whether loss sits in one pass, near the inlet or around support plates.",
+    "Plants with strict quality programs may decide what data can leave site. Check the owner's rules on data handling before any reading is uploaded to an outside service."
+   ]
+  },
+  {
+   "id": "lakes",
+   "h2": "Lay-up gauging on lake vessels",
+   "paragraphs": [
+    "Lake freighters are gauged in winter, and the layout of a hull gauging report is set by the vessel's class society and flag administration rather than by the NDT company. The twin does not replace that format. What it can add is a picture: a custom GLB of a hold, a ballast tank or a hatch coaming area with the readings placed on it, exported alongside the class-format report.",
+    "That is most useful to owners who keep the same vessel for decades and want to see where gauging has been repeated. The Lake Carriers' Association, based in Westlake, Ohio, represents the US-flag lakes fleet [5], and many of its vessels are old; a saved twin per vessel area keeps several winters of data together."
+   ]
+  },
+  {
+   "id": "psm",
+   "h2": "Chemical plants, research vessels and tanks",
+   "paragraphs": [
+    "Chemical and industrial-gas sites in northeast Ohio that hold enough flammable material come under OSHA's process safety rule, whose mechanical integrity paragraph reaches vessels, tanks and piping. Each such record names the date, the inspector, the equipment, the work and the outcome [6]. A twin-based report should carry all five. Name each twin by equipment number, put the technician and date in the PDF, and attach it to the signed NDT report rather than sending it alone.",
+    "For storage tanks, the tank model reads shell data with a Location column (h1, h2 and on) and reading columns S1, S2 and onward. Decide what each h row means, a course or a fixed height band, and keep that choice for every survey. Save Excel files as CSV first; .xlsx uploads are not accepted.",
+    "NASA Glenn, beside Cleveland Hopkins airport, operates test facilities such as wind tunnels and vacuum chambers, and its Sandusky test site spreads over 6,700 acres [7]. Pressure and vacuum vessels at research sites rarely match a standard shape. Where an owner wants survey results on a 3D picture, a custom GLB of the actual vessel is the route; the readings and nominal values load the same way as for any other model."
+   ]
+  },
+  {
+   "id": "winter",
+   "h2": "Hot surfaces, cold winters and data you can trust",
+   "paragraphs": [
+    "Thickness readings at a steel works are often taken on warm or hot steel during short outage windows, and lay-up gauging on the lakefront happens in deep winter. Sound velocity in steel changes with temperature, so a gauge calibrated on a block at room temperature reads slightly off on a hot main or a frozen hull unless the procedure corrects for it. Record surface temperature with every set of readings, and say in the report whether a correction was applied.",
+    "Couplant choice matters too: high-temperature couplant on hot plant, cold-rated couplant on the docks. None of that is visible on a color map, which is why the twin's PDF should travel with the signed NDT report that names the procedure, gauge serial number and calibration block. A reader who sees a sudden jump in loss on one ring can then check whether the conditions changed before assuming the steel did.",
+    "Different contractors on the same asset is the other common source of noise. Ask every crew for the same CSV layout and the same point numbering, and the saved twin becomes the common record rather than one firm's spreadsheet."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Color bands and what they do not decide",
+   "paragraphs": [
+    "Wall loss against nominal is shown in four adjustable bands: minor, moderate, severe and critical. For a steel works, agree thresholds with the maintenance engineer per asset family, because a gas main, a boiler tube and an acid tank have very different tolerance for loss. Record the thresholds in the report.",
+    "The bands are a way to sort what to look at first. The tool does not calculate remaining life, corrosion rate, minimum thickness or inspection intervals. Those belong to the qualified inspector working to the governing code or, at a mill, to the owner's engineering standard."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A Cleveland survey from scope to export",
+   "paragraphs": [
+    "A typical job that ends in a saved twin runs like this:"
+   ],
+   "bullets": [
+    "Get the equipment numbers, drawings, repair history and nominal thicknesses from the owner.",
+    "Fix the reading grid, ring or tube numbering and band thresholds before the outage starts.",
+    "Record readings in a sheet laid out for the chosen model and save it as CSV.",
+    "Load the file to the twin named for that asset, scan the map for typing slips, then set it beside the previous year.",
+    "Download the PDF, the data file in CSV or JSON, and the 3D model in GLB.",
+    "Send those with the signed NDT report and leave the twin saved in the account."
+   ]
+  },
+  {
+   "id": "firms",
+   "h2": "For Cleveland NDT firms and plant owners",
+   "paragraphs": [
+    "Under SNT-TC-1A the employer, not ASNT, certifies its own technicians through a written practice its Level III approves [8]. A Cleveland firm without its own Level III to sign off thickness procedures and the CSV layout can bring in an [outsourced ASNT NDT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) rather than hiring one, and new technicians can take [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online) before building supervised hours.",
+    "To try the twin, [create a free Atlantis account](https://portal.atlantisndt.com/web/signup) and open [dt.atlantisndt.com](https://dt.atlantisndt.com). For local capacity see [NDT services in Cleveland](/ndt-services/cleveland-oh), [find providers](/find-providers) or [request an inspection](/request-service). Cleveland firms can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Cleveland users?",
+   "a": "Yes. Cleveland providers and plant owners can use it at no charge after opening an Atlantis account; the tool runs at dt.atlantisndt.com."
+  },
+  {
+   "q": "Can it model a blast furnace or hot blast stove?",
+   "a": "Not with a built-in shape. The built-in models are tank, heat exchanger, pipeline, boiler and condenser. For a furnace shell or stove, upload a custom GLB and place the readings on it."
+  },
+  {
+   "q": "Does it replace the Ohio boiler certificate inspection?",
+   "a": "No. Certificate inspections are made by state general inspectors or insurer special inspectors under ORC Chapter 4104 [2]. The twin only displays thickness data for them."
+  },
+  {
+   "q": "Will it calculate corrosion rate on a gas main?",
+   "a": "No. It shows wall loss against the nominal you enter. Rate, remaining life, minimum thickness and the next due date are worked out by the inspector or the mill engineer."
+  },
+  {
+   "q": "How do I load condenser tube data from Perry outages?",
+   "a": "First confirm the owner lets the data leave site. Then build one twin per bundle and load a CSV whose rows carry tube ID, axial position, clock position, nominal and measured wall."
+  },
+  {
+   "q": "Can I upload an Excel file?",
+   "a": "Save it as CSV first. Direct .xlsx upload is not supported."
+  },
+  {
+   "q": "What can I send to the client?",
+   "a": "Typically three files: a PDF, the survey readings in CSV or JSON, and a GLB copy of the colored model, sent with the signed NDT report."
+  }
+ ],
+ "references": [
+  {
+   "title": "Global Energy Monitor — Cleveland-Cliffs Cleveland steel plant",
+   "url": "https://www.gem.wiki/Cleveland-Cliffs_Cleveland_steel_plant"
+  },
+  {
+   "title": "Ohio Revised Code — Chapter 4104 Boilers",
+   "url": "https://codes.ohio.gov/ohio-revised-code/chapter-4104"
+  },
+  {
+   "title": "US NRC — Perry Nuclear Power Plant, Unit 1",
+   "url": "https://www.nrc.gov/info-finder/reactors/perr1.html"
+  },
+  {
+   "title": "Port of Cleveland — Home",
+   "url": "https://www.portofcleveland.com/"
+  },
+  {
+   "title": "Lake Carriers' Association — US-flag Great Lakes fleet",
+   "url": "https://www.lcaships.com/"
+  },
+  {
+   "title": "eCFR — 29 CFR 1910.119 Process safety management of highly hazardous chemicals",
+   "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119"
+  },
+  {
+   "title": "NASA — Glenn Research Center",
+   "url": "https://www.nasa.gov/glenn/"
+  },
+  {
+   "title": "ASNT — Explaining employer-based certification programs",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Toledo",
+   "href": "/digital-twin-reporting/toledo-oh"
+  },
+  {
+   "name": "Pittsburgh",
+   "href": "/digital-twin-reporting/pittsburgh-pa"
+  },
+  {
+   "name": "Detroit",
+   "href": "/digital-twin-reporting/detroit-mi"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Cleveland",
+   "href": "/ndt-services/cleveland-oh"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

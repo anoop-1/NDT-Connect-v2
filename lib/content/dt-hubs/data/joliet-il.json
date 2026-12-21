@@ -1,0 +1,321 @@
+{
+ "slug": "joliet-il",
+ "kind": "city",
+ "city": "Joliet",
+ "region": "Illinois",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery and Power Plant Reporting in Joliet, Illinois",
+ "metaTitle": "Digital Twin Refinery Reports in Joliet, IL",
+ "description": "Digital twin thickness reporting for the ExxonMobil Joliet refinery, its tanks and cogeneration, and Will County plants. Upload UT CSVs and see wall loss in 3D.",
+ "quickAnswer": "Most thickness-twin work near Joliet comes from one plant: ExxonMobil's refinery just west of the city, which processes 275,000 barrels a day across a 1,400-acre site [1] and was laid out for Canadian crude [2], with 12 major units, cogeneration, tankage and a barge dock [3]. Its vessels, piping and tanks fall under OSHA mechanical integrity rules [7]. Digital Twin Reporting by Atlantis NDT lets contractors and owners upload UT readings as CSV and see wall loss color-coded on a 3D model, free to try with an Atlantis account. Dresden nuclear station sits about 23 miles southwest [8].",
+ "keyFacts": [
+  {
+   "label": "Refinery",
+   "value": "ExxonMobil Joliet: 275,000 bpd on 1,400 acres, started 1972 [1]"
+  },
+  {
+   "label": "Crude",
+   "value": "Designed to receive and process Canadian crude by pipeline [2]"
+  },
+  {
+   "label": "Site",
+   "value": "12 major units, cogeneration, tankage, LPG storage, barge dock [3]"
+  },
+  {
+   "label": "Nuclear nearby",
+   "value": "Dresden, Morris IL, about 23 miles southwest of Joliet [8]"
+  },
+  {
+   "label": "Breakout tanks",
+   "value": "Each calendar year, at most 15 months apart; API Std 653 [9]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Refinery piping",
+  "Storage tanks",
+  "Heat exchangers",
+  "Cogeneration boilers",
+  "Power plant condensers"
+ ],
+ "sections": [
+  {
+   "id": "site",
+   "h2": "One very large refinery and the plant around it",
+   "paragraphs": [
+    "Joliet's thickness work starts with a single site. The plant first ran in August 1972 under Mobil. ExxonMobil's current profile gives it about 6 percent of the Midwest's refining capacity, at 275,000 barrels a day [1]. ExxonMobil describes it as one of the newest refineries in the country, designed to take Canadian crude by pipeline with equipment built for that slate [2].",
+    "ExxonMobil's fact sheet lists a dozen main units plus cogeneration, tank storage, LPG storage, rail service and a dock for loading barges [3]. Every one of those maps onto a twin model: units onto pipeline and heat exchanger twins, cogeneration onto the boiler model, tankage onto the storage tank model, and dock lines onto the pipeline model. Spheres, columns and odd vessels can be represented by a custom GLB model built from the plant drawing."
+   ],
+   "table": {
+    "caption": "Joliet assets and twin fit",
+    "head": [
+     "Asset",
+     "Detail",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Process units",
+      "12 major units [3]",
+      "Pipeline, heat exchanger, custom GLB"
+     ],
+     [
+      "Tankage and LPG storage",
+      "On site [3]",
+      "Storage tank, custom GLB for spheres"
+     ],
+     [
+      "Cogeneration",
+      "On site [3]",
+      "Boiler, condenser"
+     ],
+     [
+      "Barge dock piping",
+      "Des Plaines River dock [3]",
+      "Pipeline"
+     ],
+     [
+      "Nuclear station",
+      "Dresden, Morris [8]",
+      "Condenser only, under plant QA"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "crude",
+   "h2": "Heavy crude and why trends beat snapshots",
+   "paragraphs": [
+    "A refinery designed around Canadian crude [2] handles feed with more sulfur and acid than a light sweet slate. That shows up in crude and vacuum unit piping, coker circuits and sour water and amine systems, where some damage thins metal evenly and some cuts deep in a small area. One survey tells you where the wall is thin now. Several surveys on the same grid tell the inspection team where it is getting thinner, and that is what they plan repairs and turnaround scope around.",
+    "A twin turns that comparison into a picture. Each circuit or vessel keeps its own model; each survey is uploaded to the same layout; and the color map shows whether low readings are spreading, holding steady or appearing in a new spot. The twin does not compute the rate. The inspector does that from the readings and dates under the governing code."
+   ]
+  },
+  {
+   "id": "psm",
+   "h2": "Mechanical integrity records under OSHA",
+   "paragraphs": [
+    "Illinois has no state plan for private refineries, so the federal process safety standard applies. Its mechanical integrity section reaches vessels, tanks, piping, relief devices, shutdown systems, controls and pumps, and asks that inspections follow good engineering practice [7]. Each inspection record carries the date, the name of the inspector, the equipment identifier, a description of the inspection and the results [7].",
+    "Build those items into every export. Name the twin with the plant equipment number, put the survey date and technician in the PDF, and attach it to the signed thickness report that lists the gauge and calibration check. The 3D picture is useful only when it can be traced back to a specific inspection, inspector and piece of equipment.",
+    "Joliet inspectors usually hold API 510, 570 or 653 certification. Technicians preparing for the piping exam can use [API 570 exam preparation](https://atlantisndt.com/api-570-training)."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Process piping on the pipeline model",
+   "paragraphs": [
+    "Refinery piping is surveyed circuit by circuit at condition monitoring locations shown on isometrics. The pipeline model holds one circuit per twin, with readings in line order and each value colored against the nominal wall you enter. Keep the CSV rows in the same sequence as the CML numbers so a reader can move from the model to the drawing without guessing.",
+    "Where a crew adds extra readings around a suspect elbow or injection point, give those their own rows with clear labels instead of folding them into a nearby CML. When a section is replaced during a turnaround, start a fresh twin or label the change, because new pipe against the old history looks like loss has disappeared.",
+    "Coke drums and other large vessels with complex geometry are better represented by a custom GLB model. Bulging and crack sizing on drums need laser profiling, PAUT and TOFD outside this tool; the twin is for the thickness readings that go with them."
+   ]
+  },
+  {
+   "id": "exchangers",
+   "h2": "Exchanger bundles at turnaround",
+   "paragraphs": [
+    "A refinery of this size pulls many bundles each turnaround. Eddy current, remote field and IRIS results go on the heat exchanger model as a CSV with five columns: tube ID, axial position, clock position, nominal and measured. That places each indication along the tube and around its wall, not just as a pass or fail.",
+    "One twin per bundle, tube numbering copied from the tubesheet map, and the next turnaround's file lands on the same model. Damage that bunches in one pass, at the inlet or at baffle supports shows up immediately, as do new problem tubes next to tubes plugged last time."
+   ],
+   "table": {
+    "caption": "Tube CSV columns",
+    "head": [
+     "Column",
+     "Content"
+    ],
+    "rows": [
+     [
+      "Tube ID",
+      "Number from the tubesheet map"
+     ],
+     [
+      "Axial position",
+      "Distance from the reference tubesheet"
+     ],
+     [
+      "Clock position",
+      "Angle around the tube"
+     ],
+     [
+      "Nominal",
+      "Design wall"
+     ],
+     [
+      "Measured",
+      "Reported wall"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tanks",
+   "h2": "Tankage, breakout tanks and the barge dock",
+   "paragraphs": [
+    "The refinery's tank farm and LPG storage [3] generate shell surveys by height and position. The storage tank model reads a Location column (h1, h2 and so on) and reading columns S1 to Sn. Fix S1 to a marked datum, decide whether each h row is a course or a height band, and enter the nominal for each course. Spheres do not match the cylindrical tank model, so use a custom GLB for them.",
+    "Tanks inside the plant fence sit in the refinery's own integrity program [7]. Breakout tanks on regulated liquid pipelines in the corridor have a federal requirement: inspection each calendar year with no more than 15 months between inspections, and API Std 653 for the integrity of steel atmospheric and low-pressure tanks [9].",
+    "Dock piping at the barge loading dock [3] sees atmospheric corrosion and occasional impact. A pipeline twin with readings in order from the shore valve to the loading arm makes it easy to see whether loss is worst at supports or at the river end."
+   ]
+  },
+  {
+   "id": "power",
+   "h2": "Cogeneration, power stations and condensers",
+   "paragraphs": [
+    "The refinery's cogeneration plant [3] and gas-fired stations in the region have boilers and steam surface condensers. Boiler drum, header and tube readings can go on the boiler model, one twin per unit, with a fixed panel and elevation grid. Condenser tube eddy current results use the condenser model in the same five-column layout as an exchanger.",
+    "Dresden, a boiling water reactor station operated by Constellation at Morris, about 23 miles southwest of Joliet [8], is a different case. Nuclear in-service inspection runs under ASME Section XI and the plant's quality assurance program, and any software used for records must be accepted under that program. Treat the twin as a possible visual aid for non-safety-related equipment such as condenser tubes, only if the plant's QA organization agrees."
+   ]
+  },
+  {
+   "id": "storms",
+   "h2": "Storms, cold and post-event surveys",
+   "paragraphs": [
+    "A July 2024 tornado knocked out power across the area and left the refinery shut down until supply returned [4]. After events like that, owners often add thickness checks on exposed piping and tank shells where insulation or jacketing was damaged. With a saved twin, those readings land on the same model as the last routine survey and any change stands out.",
+    "Northern Illinois winters also matter. Ultrasonic velocity changes with temperature, so readings on a frozen shell and a gauge checked on a warm block can disagree. Record surface temperature and gauge mode in the report so the inspector viewing the twin knows how the data was taken."
+   ]
+  },
+  {
+   "id": "handoff",
+   "h2": "Handing data between contractors and the refinery",
+   "paragraphs": [
+    "A refinery this size uses several inspection contractors over a turnaround, often working shifts around the clock. That is when thickness data breaks down: one crew numbers a tank grid from the north, another from the manway; one types readings to two decimals, another to one. A saved twin needs the opposite. The owner should issue a CSV template per equipment type, a datum for each tank, a tube map for each bundle and the band thresholds, and write them into the purchase order.",
+    "With that in place each crew can upload to the existing model during the turnaround, and the inspection group can compare the new map with the last cycle while the unit is still open. Ask for daily uploads rather than one batch at the end. If a new patch of loss shows up early, there is time to add readings around it, call in an engineer, and plan a repair before start-up. At the end of the job the client receives the PDF report, the readings as CSV or JSON and the 3D model as GLB, alongside the signed NDT reports.",
+    "Contractors can also keep their own copies of the twins in their accounts. That helps when the same crew returns for on-stream monitoring between turnarounds, because the CML grid and nominal values are already set up and only the new readings need to be loaded."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Color bands and what the tool leaves to the inspector",
+   "paragraphs": [
+    "Each reading is colored by wall loss against nominal in four adjustable bands: minor, moderate, severe and critical. Agree the thresholds with the refinery inspection group, put them in the report and keep them the same for each survey of an asset.",
+    "The tool does not calculate remaining life, corrosion rate, minimum required thickness or inspection intervals. Under API 510, 570 and 653 those calculations belong to the qualified inspector. Critical means look here first, not reject."
+   ]
+  },
+  {
+   "id": "start",
+   "h2": "Workflow and getting started in Joliet",
+   "paragraphs": [
+    "A typical job: gather tags, drawings and nominal thicknesses; agree grid, datum and bands; record readings in the model layout and save as CSV (direct .xlsx upload is not supported); upload to the named twin and check for keying errors; export the PDF report, the data as CSV or JSON and the model as GLB. If profile radiography supplies some of the readings, remember that every Illinois radiographer and trainee needs an IEMA-issued certification [5] and must carry the card at the job site [6].",
+    "Digital Twin Reporting by Atlantis NDT is free to try for NDT providers and asset owners. Open [Digital Twin Reporting](https://dt.atlantisndt.com) or [create a free Atlantis account](https://portal.atlantisndt.com/web/signup); twins stay saved in the account. Contractors short of procedure capacity can get [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development) support, approved by the employer's own Level III. For local capacity see [NDT services in Joliet](/ndt-services/joliet-il), use [find providers](/find-providers) or [request an inspection](/request-service). Joliet NDT firms can [list themselves free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Joliet companies?",
+   "a": "Yes. NDT providers and asset owners can try it free with an Atlantis account at dt.atlantisndt.com."
+  },
+  {
+   "q": "How big is the Joliet refinery?",
+   "a": "It processes about 275,000 barrels a day and covers 1,400 acres; it first operated in 1972 [1]."
+  },
+  {
+   "q": "Can the twin model LPG spheres?",
+   "a": "Not with the built-in tank shape. Upload a custom GLB model of the sphere and load the readings onto it."
+  },
+  {
+   "q": "Does it calculate corrosion rates or remaining life?",
+   "a": "No. It shows wall loss against nominal. Corrosion rate, remaining life, minimum thickness and intervals are the qualified inspector's work."
+  },
+  {
+   "q": "Can it be used at Dresden?",
+   "a": "Only if the plant's QA program accepts it, and only as a visual aid, for example on non-safety condenser tubes. Dresden is about 23 miles southwest of Joliet [8]."
+  },
+  {
+   "q": "Do Illinois radiographers need a state card?",
+   "a": "Yes. Industrial radiographers and trainees need certification issued by IEMA [5] and must carry the card on the job site [6]. That matters if profile radiography supplies some of the thickness readings you load."
+  },
+  {
+   "q": "Can contractors and the refinery share the same twin data?",
+   "a": "Yes. The owner issues one CSV template per equipment type; each crew uploads to the same model and exports PDF, CSV or JSON and GLB files for the client."
+  },
+  {
+   "q": "Can I upload .xlsx files?",
+   "a": "No. Save the sheet as CSV first."
+  },
+  {
+   "q": "What does the client receive?",
+   "a": "A PDF report, the readings as CSV or JSON, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "ExxonMobil — Joliet facility profile 2026",
+   "url": "https://corporate.exxonmobil.com/-/media/global/files/locations/united-states-operations/exxonmobil-joliet-2026-fact-sheet.pdf"
+  },
+  {
+   "title": "ExxonMobil — Joliet operations overview",
+   "url": "https://corporate.exxonmobil.com/locations/united-states/joliet-operations-overview"
+  },
+  {
+   "title": "ExxonMobil — Joliet refinery fact sheet (2024)",
+   "url": "https://origin-corporate.exxonmobil.com/-/media/global/files/locations/united-states-operations/joliet-refinery-fact-sheet_082024.pdf"
+  },
+  {
+   "title": "S&P Global — ExxonMobil still without power at Joliet refinery after tornado",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/071824-refinery-news-exxonmobil-says-still-without-power-at-joliet-refinery-after-tornado-hits-region"
+  },
+  {
+   "title": "Illinois Administrative Code — 32 Ill. Adm. Code 350.2010, training and testing",
+   "url": "https://my.ilga.gov/ftp/JCAR/AdminCode/032/032003500C20100R.html"
+  },
+  {
+   "title": "Illinois Administrative Code — 32 Ill. Adm. Code 350, Subpart D (job site certification cards)",
+   "url": "https://ilga.gov/ftp/JCAR/AdminCode/032/032003500D30450R.html"
+  },
+  {
+   "title": "OSHA — Process Safety Management, 29 CFR 1910.119",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "US NRC — Dresden Nuclear Power Station, Unit 2",
+   "url": "https://www.nrc.gov/info-finder/reactors/dres2.html"
+  },
+  {
+   "title": "eCFR — 49 CFR 195.432, Inspection of in-service breakout tanks",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.432"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Chicago",
+   "href": "/digital-twin-reporting/chicago-il"
+  },
+  {
+   "name": "St. Louis",
+   "href": "/digital-twin-reporting/st-louis-mo"
+  },
+  {
+   "name": "Toledo",
+   "href": "/digital-twin-reporting/toledo-oh"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Joliet",
+   "href": "/ndt-services/joliet-il"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

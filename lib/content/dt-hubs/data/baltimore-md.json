@@ -1,0 +1,292 @@
+{
+ "slug": "baltimore-md",
+ "kind": "city",
+ "city": "Baltimore",
+ "region": "Maryland",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Port Structure, Plant and Bridge Steel Reporting in Baltimore, Maryland",
+ "metaTitle": "Digital Twin Port & Plant Reports in Baltimore, MD",
+ "description": "Digital twin reporting for Baltimore bulkheads, sheet piling, port steel, plant piping, boilers and tanks. Upload UT thickness CSVs and compare wall loss in 3D.",
+ "quickAnswer": "Infrastructure sets the pace of inspection in Baltimore. The Key Bridge replacement alone is now costed by MDTA between $4.3 and $5.2 billion [1], while Tradepoint Atlantic is converting the former Bethlehem Steel works at Sparrows Point into a large maritime and logistics campus with deep-water berths [2]. Thickness surveys there fall on waterfront steel, sheet piling, terminal structures and the boilers, piping and tanks of the region's plants. Digital Twin Reporting by Atlantis NDT turns a CSV of readings into a shaded 3D record for comparison. It is free to try; remaining life and corrosion rate stay with the inspector.",
+ "keyFacts": [
+  {
+   "label": "Sparrows Point",
+   "value": "Tradepoint Atlantic: 3,300 acres, 50-ft deep-water berths [2]"
+  },
+  {
+   "label": "New terminal",
+   "value": "Sparrows Point Container Terminal broke ground 2026, due 2029 [3]"
+  },
+  {
+   "label": "Key Bridge",
+   "value": "Cable-stayed, 1,665-ft main span; forecast $4.3–5.2 billion, 2030 [4][1]"
+  },
+  {
+   "label": "Offshore wind",
+   "value": "Sparrows Point positioned for the offshore wind supply chain [5]"
+  },
+  {
+   "label": "Process safety",
+   "value": "OSHA PSM applies at 10,000 lb of flammable liquid or gas [6]"
+  },
+  {
+   "label": "Tool",
+   "value": "Digital Twin Reporting by Atlantis NDT, free to try at dt.atlantisndt.com"
+  }
+ ],
+ "industries": [
+  "Port structures",
+  "Sheet piling",
+  "Bridge steel",
+  "Boilers",
+  "Plant piping",
+  "Storage tanks"
+ ],
+ "sections": [
+  {
+   "id": "base",
+   "h2": "Where a thickness twin fits in Baltimore",
+   "paragraphs": [
+    "Baltimore is not a refinery town, and most of its headline inspection work is new construction. The Maryland Transportation Authority split the Key Bridge rebuild into four procurements in May 2026, with construction expected to start in summer 2027 [7]; the main span is a cable-stayed design with a 1,665-foot span and a 3,365-foot total length [4]. That is weld and fabrication inspection, mostly under bridge welding rules, and it is not what a thickness twin is for.",
+    "A twin earns its keep on steel that stays in service and loses metal: bulkheads, sheet piling, piers and crane structures along the waterfront, older bridges and highway steel, and the boilers, piping, tanks and heat exchange equipment in the region's power, utility and manufacturing plants. Those assets are surveyed again and again at the same points, which is exactly what the tool compares."
+   ],
+   "table": {
+    "caption": "Baltimore assets and twin fit",
+    "head": [
+     "Asset",
+     "Context",
+     "Twin model"
+    ],
+    "rows": [
+     [
+      "Bulkheads and sheet piling",
+      "Port and Sparrows Point waterfront [2]",
+      "Custom GLB"
+     ],
+     [
+      "Piers, wharves and crane structures",
+      "Terminals and new berths [2][3]",
+      "Custom GLB"
+     ],
+     [
+      "Older bridge and highway steel",
+      "Regional infrastructure",
+      "Custom GLB"
+     ],
+     [
+      "Plant and utility piping",
+      "Power, water and manufacturing sites",
+      "Pipeline"
+     ],
+     [
+      "Boilers and heaters",
+      "Plant steam systems",
+      "Boiler, heat exchanger"
+     ],
+     [
+      "Fuel, chemical and water tanks",
+      "Plant and utility storage",
+      "Storage tank"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sparrows",
+   "h2": "Sparrows Point and the working waterfront",
+   "paragraphs": [
+    "Tradepoint Atlantic bought the former Bethlehem Steel plant at Sparrows Point in 2014 and now presents it as a 3,300-acre logistics and maritime site with port, rail and highway access and 50-foot deep-water berths [2]. A joint venture with Terminal Investment Limited began work on the Sparrows Point Container Terminal in 2026, aiming to finish in 2029 with two new deep berths [3]. The EPA has also described the site as positioned for the Eastern Seaboard offshore wind supply chain [5].",
+    "That mix gives a waterfront of very different ages: new berths going in beside steel that dates from the mill era. Sheet piling, bulkheads, fender supports and pile caps on older frontage lose section in the splash zone and at the waterline, and owners measure that loss to plan repairs. New frontage is a chance to start a record from day one.",
+    "The container terminal will add two new deep berths [3]. Because the terminal sits southeast of the main harbor, ships can reach it without passing the bridge site [3]. For an owner that intends to monitor the new frontage over decades, a set of thickness readings taken at agreed stations when the steel is accepted, loaded as the first survey on a custom model, gives every future inspection a measured starting line."
+   ]
+  },
+  {
+   "id": "piling",
+   "h2": "Sheet piling and bulkheads on a custom model",
+   "paragraphs": [
+    "No built-in shape is a bulkhead, so the route is a custom GLB of the wall or a representative bay, with readings placed on it. Set the grid before the first survey: stations along the wall, elevations relative to a tidal datum, and the pan and flange positions on each pile. Keep that grid for every later survey.",
+    "Record the tide level, whether the steel was cleaned to bare metal, and which readings came from divers below the waterline. Readings through marine growth or heavy scale are not the same as readings on cleaned steel, and a reviewer needs to know which is which. Underwater readings are often sparser; mark them so the color map is not read as complete where it is not.",
+    "Loss on waterfront steel concentrates in bands, at the splash zone and just below low water. Shown on a model of the wall, repeat surveys make it clear whether those bands are widening. The engineer responsible for the structure decides what that means for capacity and repair."
+   ]
+  },
+  {
+   "id": "bridges",
+   "h2": "Older bridge steel and a new bridge's baseline",
+   "paragraphs": [
+    "Most of Baltimore's bridge NDT at present is fabrication inspection for the new Key Bridge, whose total cost MDTA now forecasts at $4.3 billion to $5.2 billion with completion in 2030 [1]. Its design uses a steel edge girder and floor beam system with vessel collision pier protection [8]. None of that needs a thickness twin during construction.",
+    "Older bridges and highway structures in the region are different. When a girder or floor beam has rusted, the engineer doing the rating needs measured thickness, and those numbers sit naturally on an uploaded model of that member. For new steel, an owner that plans to monitor specific details, such as drainage points or bearing areas, can take a one-time set of readings at handover and load it as the first survey. Later surveys then start from measured metal, not a drawing value.",
+    "Welding inspectors on bridge and terminal construction often hold a welding inspector credential; [AWS CWI exam preparation](https://atlantisndt.com/aws-cwi-training) is one way to prepare."
+   ]
+  },
+  {
+   "id": "plants",
+   "h2": "Plant piping, boilers and tanks",
+   "paragraphs": [
+    "Power stations, water and wastewater plants, manufacturers and chemical users around Baltimore all run boilers, pressure vessels, piping and tanks. Where a site holds 10,000 pounds or more of a flammable liquid or gas in a process, OSHA's process safety rule applies, and its mechanical integrity paragraph covers vessels, tanks, piping, relief systems and pumps [6]. The written record of each check has to say when it happened, who did it, on what, how, and with what outcome [6].",
+    "A twin export can sit inside that record if the twin carries the plant's tag number and the PDF rides with the signed report from the technician. For piping, use one pipeline twin per circuit with readings in condition monitoring location order. For boilers, agree a tube numbering scheme and keep it. Tank shells use a grid in which heights are labeled down a Location column as h1, h2 and so on and bearings across as S1, S2 and onward. Give each course its own nominal. The file must be CSV; a workbook in .xlsx form will not load."
+   ]
+  },
+  {
+   "id": "exchangers",
+   "h2": "Heat exchanger and condenser tube data",
+   "paragraphs": [
+    "Exchanger and condenser tube results come in one reading per row, each row naming the tube, its axial and clock position, the design wall and the measured wall. Use the plant's tubesheet numbering, one bundle per twin, and add each outage's results to the same model. Over time the picture shows whether damage is clustering in one pass, near the inlet or at the supports.",
+    "Utilities and water plants in the region often keep tube and pipe data in different places from their boiler records. Putting all three onto twins named by the plant's own equipment tags is a cheap way to get one view of a site's metal loss without changing anyone's inspection program."
+   ]
+  },
+  {
+   "id": "climate",
+   "h2": "Brackish water, road salt and cycling loads",
+   "paragraphs": [
+    "Baltimore's waterfront sits on brackish tidal water, and its roads and bridges see de-icing salt each winter. Both drive corrosion that is patchy rather than even. On piles it gathers in the splash and tidal zones; on bridges it gathers at leaking joints, drains and bearings; in plants it gathers under wet insulation and at supports. A thickness grid that is too coarse can miss those patches entirely.",
+    "Cyclic loading from traffic, cranes and machinery adds fatigue cracking at welded details, which is found with crack-detection methods rather than thickness gauging. The twin displays thickness only, so crack findings belong in the signed NDT report alongside it, not on the color map.",
+    "When planning a grid on such steel, put extra points where water collects and keep spacing tight in known bands. It costs a little more on the first survey and makes every later comparison worth more."
+   ]
+  },
+  {
+   "id": "workflow",
+   "h2": "A waterfront survey from planning to handover",
+   "paragraphs": [
+    "A typical Baltimore job that ends in a saved twin follows these steps:"
+   ],
+   "bullets": [
+    "Get drawings, the structure or equipment reference and nominal thicknesses from the owner.",
+    "Build or obtain a custom GLB for walls, piers or members; pick a built-in model for plant equipment.",
+    "Fix stations, elevations or tube numbering and the band thresholds before the crew mobilizes.",
+    "Record tide level, surface preparation and diver readings with the data; save the sheet as CSV.",
+    "Upload to the named twin, check for keying errors and compare with the previous survey.",
+    "Export PDF, CSV or JSON and GLB, attach them to the signed NDT report, and keep the twin for next time."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Bands and the decisions the tool leaves alone",
+   "paragraphs": [
+    "Every point is shaded by how much wall it has lost relative to nominal, on a four-step scale from minor to critical whose breaks the user chooses. For marine steel and plant equipment the right thresholds differ; agree them with the owner's engineer per asset type, state them in the report and keep them fixed between surveys. A wall survey colored on one scale and repeated on another tells the reader nothing, so if thresholds must change, say so plainly on the first page and re-export the earlier survey on the new scale for comparison.",
+    "There is no remaining life, corrosion rate, minimum required thickness or inspection interval calculation anywhere in the tool. The qualified inspector or the engineer responsible for the structure works those out under the governing code or standard."
+   ]
+  },
+  {
+   "id": "wind",
+   "h2": "Offshore wind fabrication, if it comes",
+   "paragraphs": [
+    "If offshore wind fabrication takes hold at Sparrows Point [5], the NDT it brings is mostly weld inspection on thick plate during manufacture. The twin is not built for that. Its likely role would be later, for owners who want thickness records on secondary steel or support structures that stay at the port, loaded onto custom models. Market conditions for offshore wind have been unsettled, so this is a possibility rather than a plan."
+   ]
+  },
+  {
+   "id": "firms",
+   "h2": "For Baltimore inspection firms and owners",
+   "paragraphs": [
+    "Most of the value comes from consistency. Ask every contractor that surveys the same wall, line or tank for the same CSV layout and point numbering, and write both into the purchase order. The saved twin then becomes the owner's record rather than one firm's spreadsheet. A Baltimore firm whose procedures say nothing about how readings are captured and handed over can tighten that through [written practice development](https://atlantisndt.com/ndt-written-practice-development).",
+    "To try the tool, [register a free Atlantis account](https://portal.atlantisndt.com/web/signup) and open [dt.atlantisndt.com](https://dt.atlantisndt.com). Saved twins wait in the account for the next visit; out of each survey comes a PDF, a data file in CSV or JSON, and a GLB of the shaded model. For local capacity see [NDT services in Baltimore](/ndt-services/baltimore-md), [find providers](/find-providers) or [request an inspection](/request-service); Baltimore firms can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free in Baltimore?",
+   "a": "Yes. It is free to try for NDT providers and asset owners with an Atlantis account."
+  },
+  {
+   "q": "Can it model a bulkhead or sheet pile wall?",
+   "a": "Not with a built-in shape. Upload a custom GLB of the wall or a bay and load the readings onto it as CSV."
+  },
+  {
+   "q": "Is it used on the Key Bridge rebuild?",
+   "a": "That project is new construction, where the NDT is mainly weld inspection. A thickness twin fits better on steel in service, or as a baseline at handover."
+  },
+  {
+   "q": "Does it calculate section loss for a load rating?",
+   "a": "It shows loss against nominal. The load rating, and any corrosion rate or remaining life, is the engineer's calculation."
+  },
+  {
+   "q": "Is it worth setting up a twin for new berth steel?",
+   "a": "If the owner plans to monitor the frontage, yes. A baseline survey at agreed stations, loaded as the first entry, means later losses are measured against real thickness rather than a drawing value."
+  },
+  {
+   "q": "What file format do readings need?",
+   "a": "CSV. Save Excel sheets as CSV first; .xlsx uploads are not supported."
+  },
+  {
+   "q": "What does the owner receive?",
+   "a": "Normally the exported PDF, a CSV or JSON copy of the data and a GLB of the model, bundled with the technician's signed report."
+  }
+ ],
+ "references": [
+  {
+   "title": "WYPR — Maryland takes big step in selecting company for main part of the Key Bridge rebuild",
+   "url": "https://www.wypr.org/wypr-news/2026-07-21/maryland-takes-big-step-in-selecting-company-for-the-main-part-of-the-key-bridge-rebuild"
+  },
+  {
+   "title": "Tradepoint Atlantic — Development",
+   "url": "https://www.tradepointatlantic.com/development/"
+  },
+  {
+   "title": "Maryland Matters — Work begins on new shipping terminal at former Bethlehem Steel site",
+   "url": "https://marylandmatters.org/2026/05/01/shipping-terminal-tradepoint-atlantic-sparrows-point/"
+  },
+  {
+   "title": "Construction Dive — Maryland Key Bridge contracts (May 2026)",
+   "url": "https://www.constructiondive.com/news/maryland-key-bridge-contracts-may-2026/820788/"
+  },
+  {
+   "title": "EPA — Sparrows Point Terminal economic profile",
+   "url": "https://www.epa.gov/system/files/documents/2022-05/Sparrows%20Point%20Terminal%20Econ%20Profile_05202022_508.pdf"
+  },
+  {
+   "title": "Maryland Department of the Environment — Radioactive materials license",
+   "url": "https://mde.State.md.us/programs/air/radiologicalhealth/documents/www.mde.state.md.us/assets/document/air/1.16.pdf"
+  },
+  {
+   "title": "MDTA — Four separate procurements for Key Bridge rebuild construction",
+   "url": "https://mdta.maryland.gov/blog-category/mdta-news-releases/maryland-transportation-authority-announces-four-separate"
+  },
+  {
+   "title": "Equipment World — Key Bridge rebuild split into four contracts",
+   "url": "https://www.equipmentworld.com/roadbuilding/article/15826310/mdta-to-rebid-key-bridge-rebuild-with-4-contracts"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "New York City",
+   "href": "/digital-twin-reporting/new-york-ny"
+  },
+  {
+   "name": "Pittsburgh",
+   "href": "/digital-twin-reporting/pittsburgh-pa"
+  },
+  {
+   "name": "Norfolk",
+   "href": "/digital-twin-reporting/norfolk-va"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Baltimore",
+   "href": "/ndt-services/baltimore-md"
+  },
+  {
+   "label": "Digital twin reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  },
+  {
+   "label": "Request an inspection quote",
+   "href": "/request-service"
+  }
+ ]
+}

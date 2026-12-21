@@ -1,0 +1,304 @@
+{
+ "slug": "sines-pt",
+ "kind": "city",
+ "city": "Sines",
+ "region": "Alentejo",
+ "country": "Portugal",
+ "countrySlug": "portugal",
+ "wave": 2,
+ "updated": "2026-12-20",
+ "title": "Digital Twin Refinery, LNG and Tank Reporting in Sines, Portugal",
+ "metaTitle": "Digital Twin NDT Reporting in Sines, Portugal",
+ "description": "Show Galp refinery tank, piping and exchanger thickness surveys and LNG terminal pipework readings on colour-coded 3D twins. Free to try for NDT companies.",
+ "quickAnswer": "Sines concentrates Portugal's refining and gas import in one industrial zone: Galp's 226,000 barrel-a-day refinery [2] and REN's LNG terminal, which met 96% of national gas needs in 2025 [1]. Their tanks, piping circuits, exchanger bundles and utility boilers are gauged at every outage. Digital Twin Reporting by Atlantis NDT loads those UT readings from CSV onto built-in tank, pipeline, heat exchanger, boiler and condenser models, colours wall loss against nominal, and exports PDF, CSV, JSON or GLB. It does not calculate remaining life, corrosion rate, minimum thickness or inspection intervals; licensing decisions stay under Decreto-Lei 131/2019 [3].",
+ "keyFacts": [
+  {
+   "label": "Refinery",
+   "value": "Galp Sines, 226,000 b/d distillation; only Galp refinery since 2021 [2]"
+  },
+  {
+   "label": "Outage effect",
+   "value": "Q4 2025 refinery stop cut port liquid bulk by about 3 million t [1]"
+  },
+  {
+   "label": "LNG terminal",
+   "value": "900th ship operation July 2025; supplies mainland Portugal and Madeira [4]"
+  },
+  {
+   "label": "Licensing",
+   "value": "Pressure equipment above 0.5 bar licensed under DL 131/2019 [3]"
+  },
+  {
+   "label": "Upload",
+   "value": "CSV only; tank grid Location h1.. with S1..Sn columns"
+  },
+  {
+   "label": "Limits",
+   "value": "No remaining life, corrosion rate, minimum thickness or intervals"
+  }
+ ],
+ "industries": [
+  "Refining",
+  "LNG import",
+  "Storage tanks",
+  "Heat exchangers",
+  "Biofuels and hydrogen",
+  "Marine terminals"
+ ],
+ "sections": [
+  {
+   "id": "zone",
+   "h2": "Sines: one refinery stop that shows up in national statistics",
+   "paragraphs": [
+    "Few places show the weight of an inspection outage as clearly as Sines. The port's liquid bulk traffic fell by about three million tonnes in 2025, and the port linked the drop mainly to Galp shutting the refinery for a technical stop late in the year [1]. That stop was also the busiest period of the year for thickness gauging, exchanger testing and weld inspection on the site.",
+    "Galp closed its Matosinhos refining activities in 2021 and concentrated refining at Sines [2], so the inspection history of the company's Portuguese refining assets now sits in one place. Around the refinery are the LNG terminal, crude and product jetties and tank farms. Repeat thickness data from all of them is the raw material a digital twin works with.",
+    "The table pairs Sines asset groups with the built-in model that suits their readings."
+   ],
+   "table": {
+    "caption": "Sines assets and the matching twin model",
+    "head": [
+     "Asset",
+     "Readings typically taken",
+     "Model"
+    ],
+    "rows": [
+     [
+      "Galp crude and product tanks",
+      "Shell courses, nozzles",
+      "Storage tank"
+     ],
+     [
+      "Refinery piping: crude, vacuum, FCC, hydrocracker [2]",
+      "Fixed monitoring points per circuit",
+      "Pipeline"
+     ],
+     [
+      "Refinery exchanger bundles",
+      "Tube wall readings at outages",
+      "Heat exchanger"
+     ],
+     [
+      "LNG terminal warm pipework and seawater systems [4]",
+      "Points along lines and headers",
+      "Pipeline, heat exchanger"
+     ],
+     [
+      "Steam and cooling utilities",
+      "Boiler and condenser tubes",
+      "Boiler, condenser"
+     ],
+     [
+      "Jetties, cranes, quay steel",
+      "Structural gauging",
+      "Custom GLB only"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tool",
+   "h2": "Digital Twin Reporting in brief",
+   "paragraphs": [
+    "Digital Twin Reporting by Atlantis NDT runs in the browser at dt.atlantisndt.com. NDT service companies and oil and gas asset owners can try it free with an Atlantis account created at portal.atlantisndt.com. It offers five ready-made models, storage tank, heat exchanger, pipeline, boiler and condenser, and accepts a custom GLB model for anything else.",
+    "Thickness readings are loaded from a CSV file. A sheet kept in Excel has to be saved as CSV, because .xlsx is not accepted. With a nominal thickness entered, the tool paints loss on the model in minor, moderate, severe and critical colours, and the thresholds for each band can be changed.",
+    "Twins are kept in the account and can be exported as a PDF report, as CSV or JSON data, or as a GLB model. They do not include a remaining life, a corrosion rate, a minimum required thickness or a recommended interval. In Portugal those judgements belong to the owner's inspection engineers and to the licensing process for pressure equipment [3]."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Refinery tank shells",
+   "paragraphs": [
+    "A coastal refinery receiving crude by sea holds large volumes in tanks, and shell surveys are repeated at each inspection. The storage tank model takes a CSV whose first column, Location, lists heights or courses as h1, h2 and so on, followed by S1, S2 and more columns for stations around the circumference.",
+    "Once uploaded against the nominal plate thickness, the shell shows clusters of loss that are hard to see in a table: the lowest course where water collects, a band where product level sits for long periods, or a sector facing the Atlantic wind. The twin gives the inspection engineer a fast way to ask whether this year's pattern matches the last one.",
+    "Tank floor data from magnetic flux leakage scanning is usually delivered as its own map and is better left there. Use the twin for shell and nozzle readings laid out in the Location and S-column grid. For context on how shell data is evaluated, EEMUA Publication 159 is one published guide on tank inspection; its contents include tank shell measurement and the evaluation of shell inspection data [8]."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Process circuits, exchanger bundles and the new units",
+   "paragraphs": [
+    "Galp's Sines process runs crude through atmospheric distillation, sends residues to vacuum distillation and on to fluid catalytic cracking, hydrocracking or visbreaking [2]. Each section has piping circuits with fixed condition monitoring locations that are gauged on-stream and at outages.",
+    "The pipeline model suits those circuits when each twin holds one line with one nominal wall. Splitting by circuit keeps the colour bands honest. A twin that mixes a thin-walled line with a heavy one shows the heavy line as healthy and the thin one as alarming for reasons that have nothing to do with corrosion.",
+    "Exchanger bundles pulled during the stop fit the heat exchanger model. The tube file needs five columns, tube ID, axial position, clock position, nominal and measured, and the model then shows where loss clusters along and around the tubes. That helps the unit engineer focus retube or plugging decisions in a short outage window.",
+    "Consistency between crews comes from a written method. ASTM E797 is the standard practice for manual ultrasonic pulse-echo contact thickness measurement [7]; recording the probe, couplant, calibration block and coating condition with each twin makes the next comparison fair.",
+    "Galp took final investment decisions in 2023 to build, at Sines, an advanced biofuels unit producing HVO and SAF in partnership with Mitsui, and a 100 MW electrolyser plant for green hydrogen [2]. New units give owners a rare chance to start their thickness record from the beginning.",
+    "If the first readings after commissioning are taken at marked locations and loaded into a twin, every later survey can be built on the same model with the same nominal values. Without that baseline, the first in-service survey can only show what the wall is, not how it has changed."
+   ]
+  },
+  {
+   "id": "lng",
+   "h2": "The LNG terminal: pipework around the tanks",
+   "paragraphs": [
+    "REN's Sines terminal has operated since 2004 and reached 900 ship operations in July 2025, counting unloading, loading, cooling and gasification operations [4]. It also loads road tankers, reaching its 90,000th in June 2025, and supplies Madeira as well as the mainland [4].",
+    "Full-containment LNG tanks are not inspected by routine shell gauging the way a carbon steel crude tank is, so the twin's value here lies in the plant around them. Warm-side carbon steel lines, headers and seawater systems are good candidates for the pipeline model, and exchangers in utility service can go on the heat exchanger model.",
+    "Permits on an LNG site are tight. A twin from the previous campaign, opened with the area authority before work starts, makes it easy to agree exactly which points will be read and where scaffolding or insulation removal is needed."
+   ]
+  },
+  {
+   "id": "outage",
+   "h2": "How a Sines outage could use the twin",
+   "paragraphs": [
+    "Before the stop, the owner exports last outage's twins as PDF and shares them with the NDT contractor together with the CSV files. Crews then know which tank courses, circuits and bundles carried the worst readings last time and can plan probes, scaffolds and insulation removal around them rather than discovering the hot spots on day three.",
+    "During the stop, readings are cleaned at the end of each shift and uploaded the same evening. A value far from its neighbours on the model is often a typing slip or a poor surface, and catching it while the equipment is still open lets the crew re-read the point instead of carrying a doubtful number into the record.",
+    "After the stop, the final twins, the CSV files and the ultrasonic reports go to the owner together. The inspection engineers then do the code work, rates, remaining life and next dates, with a visual summary already prepared for the review meeting. A refinery stop that can shift a port's annual liquid bulk total [1] is expensive enough that saving even one day of reporting matters."
+   ]
+  },
+  {
+   "id": "port",
+   "h2": "Jetties and Terminal XXI: outside the built-in models",
+   "paragraphs": [
+    "Terminal XXI handled 1.7 million TEU of containers in 2025 [1], and the liquid bulk jetties serve the refinery and LNG terminal. Crane steel, jetty heads and quay structures are real inspection work in Sines, but none matches one of the five built-in models.",
+    "A user who already holds a GLB model of a structure can upload it as a custom model. How readings are placed on such a model is not described here, so test it with a trial file before offering a 3D deliverable for structural work."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Licensing under Decreto-Lei 131/2019",
+   "paragraphs": [
+    "Portuguese pressure equipment and assemblies working above 0.5 bar must be licensed before start-up, which means obtaining approval to operate and, for some items, approval of the installation itself [3]. The government guide also lists renewal of operation approval, intermediate inspection communications and reassessment of conformity [3].",
+    "A twin PDF can travel with the NDT results that support those steps. It does not replace the inspection body's assessment or the owner's records. Ask the owner which format its inspection body wants before deciding whether to attach the twin, the raw readings, or both.",
+    "The EU Pressure Equipment Directive governs design and manufacture of new equipment above 0.5 bar and excludes ships and pipelines beyond an installation's last isolation device [6]. In-service thickness monitoring, the subject of the twin, falls to national rules."
+   ]
+  },
+  {
+   "id": "csv",
+   "h2": "File rules that keep Sines comparisons valid",
+   "paragraphs": [
+    "Most failed comparisons trace back to file handling. These checks prevent the common ones."
+   ],
+   "bullets": [
+    "Fix h-numbering and the S1 start point with the owner at the first survey and keep them.",
+    "One CSV per tank, line or bundle, each with its own nominal.",
+    "Save as CSV before upload; .xlsx files are rejected.",
+    "Watch for decimal commas from Portuguese locale settings splitting columns.",
+    "Record probe, couplant and coating condition with the job.",
+    "Archive the uploaded CSV with the inspection file."
+   ]
+  },
+  {
+   "id": "bands",
+   "h2": "Agreeing colour bands before the outage",
+   "paragraphs": [
+    "The minor, moderate, severe and critical limits are display settings, not acceptance limits. Agree them with the owner's inspection engineer before the stop, so the first twins produced during the outage already match the alert levels the site uses, and state those limits on every exported PDF.",
+    "When the asset is gauged again, build a fresh twin and open it beside the saved one. The difference is visible at a glance. Turning it into a rate and an interval is the engineer's task, using the full readings and the governing code."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "For NDT firms and asset owners in Sines",
+   "paragraphs": [
+    "Portuguese NDT technicians are generally certified to EN ISO 9712; one Portuguese certification scheme issues five-year certificates and requires visual acuity to be confirmed every year [5]. A twin report should identify the technician and certificate behind the readings.",
+    "Candidates can study method theory with [online Level I and II NDT courses](https://atlantisndt.com/ndt-training-online), then sit examinations with an accredited ISO 9712 body. Contractors that want an independent review of a repeat-survey technique can use Atlantis NDT's remote [outsourced Level III consulting](https://atlantisndt.com/consulting/ndt-consulting-level-iii); Atlantis, which owns NDT-Connect, has no office in Portugal, and any ISO 9712 Level 3 sign-off a client requires must come from an appropriately certified person.",
+    "Owners can keep twins in their own free account and ask every contractor for the CSV alongside the report. Buyers can [request a service](/request-service), and local providers can [list their company free](/claim)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is Digital Twin Reporting free for Sines contractors?",
+   "a": "NDT providers and oil and gas asset owners can try it free at dt.atlantisndt.com after signing up at https://portal.atlantisndt.com/web/signup."
+  },
+  {
+   "q": "Can I upload an Excel file directly?",
+   "a": "No. Save it as CSV first and check the column separator."
+  },
+  {
+   "q": "Does the twin decide whether equipment can be relicensed?",
+   "a": "No. Licensing under Decreto-Lei 131/2019 follows its own process [3]. The twin only shows loss against the nominal you enter."
+  },
+  {
+   "q": "Can the LNG storage tanks be modelled?",
+   "a": "They are full-containment tanks and are not surveyed like carbon steel product tanks. The surrounding pipework and exchangers suit the pipeline and heat exchanger models."
+  },
+  {
+   "q": "Does it calculate remaining life or corrosion rate?",
+   "a": "No. It does not calculate remaining life, corrosion rate, minimum thickness or inspection intervals."
+  },
+  {
+   "q": "What about jetty structures and cranes?",
+   "a": "They are not built-in models. A custom GLB can be uploaded; test how readings display before using it on a job."
+  },
+  {
+   "q": "Can the twin help plan the next refinery stop?",
+   "a": "Yes, as a visual record. Sharing last outage's twins with the contractor shows where the worst readings were, so scope can be planned around them; the inspection plan itself remains the engineer's."
+  },
+  {
+   "q": "What can I export?",
+   "a": "A PDF report, CSV or JSON data, and the 3D model as GLB."
+  }
+ ],
+ "references": [
+  {
+   "title": "ECO: Porto de Sines fecha 2025 com quebra de 12%",
+   "url": "https://eco.sapo.pt/2026/02/05/porto-de-sines-fecha-2025-com-quebra-de-12-instabilidade-laboral-nao-foi-alheia-a-descida/"
+  },
+  {
+   "title": "Galp: Industrial and Midstream (Sines refinery)",
+   "url": "https://www.galp.com/corp/en/about-us/what-we-do/refining-midstream"
+  },
+  {
+   "title": "gov.pt: Equipamentos sob pressão (Decreto-Lei 131/2019)",
+   "url": "https://www.gov.pt/guias/equipamentos-sob-pressao"
+  },
+  {
+   "title": "REN: Sines LNG terminal achieves two significant milestones",
+   "url": "https://www.ren.pt/en-gb/media/news/sines-lng-terminal-achieves-two-significant-milestones"
+  },
+  {
+   "title": "SGS ICS Portugal: certification scheme for NDT technicians (EN ISO 9712)",
+   "url": "https://www.sgs.com/-/media/sgscorp/documents/corporate/technical-documents/portugal-certification-body-documents/esquema-de-certificacao-de-pessoas-requisitos-gerais-e-especificos-para-tecnicos-de-ensaios-nao-dest.cdn.pt-PT.1.pdf"
+  },
+  {
+   "title": "Directive 2014/68/EU (Pressure Equipment Directive), Article 1: scope",
+   "url": "https://www.legislation.gov.uk/eudr/2014/68/article/1/data.htm"
+  },
+  {
+   "title": "ASTM E797/E797M — Measuring thickness by manual ultrasonic pulse-echo contact method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "EEMUA Publication 159 — Above ground flat bottomed storage tanks: a guide to inspection, maintenance and repair (contents)",
+   "url": "https://eemua.org/getattachment/fd947871-3ac5-40cc-86d8-28f00a82d9fe/Contents-EEMUA-Publication-159-Edition6-April-2025.pdf"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Algeciras",
+   "href": "/digital-twin-reporting/algeciras-es"
+  },
+  {
+   "name": "Le Havre",
+   "href": "/digital-twin-reporting/le-havre-fr"
+  },
+  {
+   "name": "Marseille",
+   "href": "/digital-twin-reporting/marseille-fr"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT services in Sines",
+   "href": "/ndt-services/sines-pt"
+  },
+  {
+   "label": "Digital Twin Reporting overview",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  },
+  {
+   "label": "List your company free",
+   "href": "/claim"
+  }
+ ]
+}
