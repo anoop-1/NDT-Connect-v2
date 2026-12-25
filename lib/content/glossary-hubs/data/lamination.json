@@ -1,0 +1,375 @@
+{
+ "slug": "lamination",
+ "term": "Lamination",
+ "updated": "2026-12-25",
+ "category": "Material discontinuities",
+ "title": "Lamination in Steel: Definition, Causes, Detection and When It Matters",
+ "metaTitle": "Lamination in Steel: Definition, Causes, UT Testing",
+ "description": "A lamination is a flat discontinuity inside rolled steel, parallel to the surface. How it forms, how UT finds it in plate and pipe, and when it matters.",
+ "shortDefinition": "A **lamination** is a flat, thin separation inside rolled metal that lies parallel, or nearly parallel, to the surface. It forms at the mill when inclusions, gas pockets or shrinkage pipe in the original slab or ingot are flattened and spread out by rolling [1]. Straight beam ultrasonic testing is the usual way to find it [2].",
+ "keyFacts": [
+  {
+   "label": "Type",
+   "value": "Material discontinuity from the mill, not a welding defect [1]"
+  },
+  {
+   "label": "Cause",
+   "value": "Inclusions, porosity or pipe flattened during rolling or forging [1]"
+  },
+  {
+   "label": "Orientation",
+   "value": "Usually parallel to the plate or pipe surface [3]"
+  },
+  {
+   "label": "Best NDT method",
+   "value": "Straight beam (0 degree) ultrasonic testing [2]"
+  },
+  {
+   "label": "Poor choice",
+   "value": "Radiography, because the flaw lies flat to the beam [2]"
+  },
+  {
+   "label": "Assessment in service",
+   "value": "API 579 has a part for laminations, Part 13 [4]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "definition",
+   "h2": "What is a lamination in steel?",
+   "paragraphs": [
+    "A lamination is a layer inside the steel where the metal is not bonded to itself. Think of two sheets of paper pressed together so well that the page looks solid from above. From the surface the plate looks normal, but inside there is a flat gap or a thin band of non-metallic material.",
+    "The IAEA training course on NDT puts the cause simply: large porosity, pipe and non-metallic inclusions in slabs or billets are flattened and spread out during rolling and forging, and the flattened discontinuities are called laminations [1].",
+    "So the exam-style statement that a lamination is a discontinuity resulting from non-metallic inclusions trapped in steel during manufacturing is right, but not complete. Trapped gas and shrinkage pipe can lead to the same result [1][5]."
+   ]
+  },
+  {
+   "id": "cause",
+   "h2": "What causes laminations?",
+   "paragraphs": [
+    "The story starts before the plate exists. When molten steel solidifies, it can trap slag, oxides, sulfides and gas, and shrinkage can leave a cavity called pipe. Rolling then makes the slab thinner and much larger in area, and whatever was trapped inside gets thinner and wider too [6]."
+   ],
+   "bullets": [
+    "**Non-metallic inclusions** are pressed into thin sheets or stringers along the rolling direction [6].",
+    "**Porosity and entrapped gas** flatten into thin voids whose faces do not bond [5].",
+    "**Shrinkage pipe** that was not cropped off can roll out into a central plane of separation [1].",
+    "**Folds** rolled into the plate can also leave layers that do not bond [6]."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "Lamination, inclusion, delamination, lamellar tear and blister",
+   "paragraphs": [
+    "These words are often mixed up in reports. The difference matters, because one is a mill condition, one is a welding crack and one is damage that may still be growing."
+   ],
+   "table": {
+    "caption": "Similar looking conditions and how they differ",
+    "head": [
+     "Condition",
+     "When it forms",
+     "What it is"
+    ],
+    "rows": [
+     [
+      "Lamination",
+      "At the mill, during rolling [1]",
+      "Flat separation parallel to the surface"
+     ],
+     [
+      "[Inclusion](/glossary/inclusion)",
+      "When the steel solidifies",
+      "Trapped non-metallic material, small and often in stringers [5]"
+     ],
+     [
+      "[Delamination](/glossary/delamination)",
+      "In service or fabrication",
+      "Layers that were bonded and later separated; the usual term for composites and coatings"
+     ],
+     [
+      "Lamellar tear",
+      "During or after welding [7]",
+      "Stepped crack in the plate beneath a T or corner weld"
+     ],
+     [
+      "Hydrogen blister or HIC",
+      "In service, in wet hydrogen sulfide [8]",
+      "Internal cracking and bulging driven by trapped hydrogen"
+     ],
+     [
+      "Seam",
+      "At the mill, during rolling [1]",
+      "Surface discontinuity along the rolling direction"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "matters",
+   "h2": "Is a lamination serious?",
+   "paragraphs": [
+    "Often it is not. In a pressure vessel or pipe, pressure stresses act in the plane of the plate. A flat lamination in that same plane barely reduces the area carrying the load, so on its own it is usually benign [3]. Layered pressure vessels are even built on purpose from many separate shells [3].",
+    "The picture changes when the load, the shape or the location changes. Treat a lamination as a concern until it has been assessed when any of these apply:"
+   ],
+   "bullets": [
+    "**It slopes or breaks the surface.** Surface-breaking laminations can start fatigue cracks and hydrogen cracking in pipe [9].",
+    "**It touches or lies near a weld.** Where the two coincide, cracking can develop in the weld [9].",
+    "**The part is loaded through its thickness.** Lifting lugs, T joints and corner joints pull the layers apart, and the plate has little strength in that direction [6].",
+    "**It is in hydrogen or wet hydrogen sulfide service.** A blister can develop and grow [8][9].",
+    "**It bulges.** Bulging points to pressure inside the separation or to other damage [10].",
+    "**It interacts with another flaw** such as corrosion or a crack [10]."
+   ]
+  },
+  {
+   "id": "ut",
+   "h2": "How ultrasonic testing finds laminations",
+   "paragraphs": [
+    "A lamination is close to a perfect target for a straight beam probe. The sound travels straight down, meets a flat reflector at right angles and comes straight back. An AISC engineering paper calls this kind of flaw a prime example of one oriented for maximum ultrasonic detection and in the poorest position for X-ray [2].",
+    "On the screen, look for an echo before the back wall and watch what happens to the [back wall echo](/glossary/back-wall-echo). If the lamination is larger than the probe, the back wall signal disappears completely, and the lamination signal can look very much like a back wall [5]. The danger is obvious: a thickness gauge may report the depth of the lamination as if it were the wall thickness."
+   ],
+   "table": {
+    "caption": "Straight beam clues, based on API's thickness examination procedure",
+    "head": [
+     "Condition",
+     "Typical signal behavior"
+    ],
+    "rows": [
+     [
+      "Large lamination",
+      "Back wall lost; steady echo at a shallower depth that resembles a back wall [5]"
+     ],
+     [
+      "Inclusions",
+      "Small scattered echoes at varying depths; back wall still present [5]"
+     ],
+     [
+      "Corrosion",
+      "Back wall moves, is hard to hold, and thickness changes irregularly [5]"
+     ],
+     [
+      "Sound plate",
+      "Regular back wall echoes at the expected thickness"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "thickness",
+   "h2": "Lamination or wall loss? How to avoid a false low reading",
+   "paragraphs": [
+    "A sudden reading near half the nominal thickness is a classic trap. Before reporting heavy corrosion, use an A-scan display instead of a number-only gauge and work through a few checks:"
+   ],
+   "bullets": [
+    "Move the probe slowly. A lamination tends to hold one depth and end suddenly. Corrosion changes depth as you move [5].",
+    "Map the edges and see whether the full back wall returns outside them.",
+    "Measure from the opposite side if you can reach it. For a mid-wall separation, the depths measured from both sides should add up to about the full thickness.",
+    "Check the calibration and the coating before trusting any single value.",
+    "Record both the depth and the area, and ask for a scan rather than more spot readings."
+   ]
+  },
+  {
+   "id": "methods",
+   "h2": "Which NDT methods work for lamination testing?",
+   "paragraphs": [
+    "Ultrasonic testing is the standard choice. Other methods help only in particular cases."
+   ],
+   "table": {
+    "caption": "NDT methods for laminations",
+    "head": [
+     "Method",
+     "Useful for laminations?",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Straight beam UT",
+      "Yes, first choice [2]",
+      "The flaw faces the beam"
+     ],
+     [
+      "[Phased array UT](/services/phased-array-ut) and C-scan mapping",
+      "Yes",
+      "Shows area and depth, and helps separate linked cracking from flat laminations [8]"
+     ],
+     [
+      "Angle beam or shear wave UT",
+      "Support only",
+      "Better for sloping parts; one pipeline inspection company says it cannot size laminations accurately [10]"
+     ],
+     [
+      "Radiography",
+      "No [2]",
+      "Almost no thickness change along the beam"
+     ],
+     [
+      "Magnetic particle or penetrant",
+      "Only at a surface or cut edge",
+      "The flaw must reach, or for MT lie close to, the surface [6]"
+     ],
+     [
+      "Visual",
+      "Only at cut edges or bulges",
+      "A line along the plate edge can be the first sign"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "plate",
+   "h2": "Plate and pipe checks at the mill and on receipt",
+   "paragraphs": [
+    "Laminations are cheapest to deal with before fabrication. Buyers can order plate with ultrasonic examination to a stated specification and level. General plate specifications also deal with laminations visible on a cut edge. One training provider, summarizing SA-20, says edge laminations up to 1 inch (25 mm) long are acceptable without further exploration and longer ones must be explored [6]. Check the edition named in your order before using that figure.",
+    "US gas pipeline rules give a concrete example. For steel pipe designed for the alternative maximum allowable operating pressure, 49 CFR 192.112 calls for ultrasonic testing of the ends and at least 35 percent of the surface of the plate, coil or pipe, to find imperfections such as laminations, cracks and inclusions. At least 95 percent of the pipe lengths made must be tested [11]. That rule covers this design option, not every gas line."
+   ]
+  },
+  {
+   "id": "welding",
+   "h2": "Laminations and welding",
+   "paragraphs": [
+    "A lamination is not caused by welding, but welding can expose it. It may show up as a line on a cut bevel, or open up under heat and shrinkage. It can also spoil the weld inspection. The AISC paper warns that a lamination in the parent metal can contribute to a faulty weld and stop the inspector from finding or correctly locating other flaws [2].",
+    "The reason is geometry. Angle beam testing sends sound through the plate next to the weld. If that plate is laminated, the beam reflects early and never reaches the area of interest. This is why a straight beam scan of the parent metal comes before the angle beam scan in many [weld inspection](/blog/weld-inspection-complete-guide) procedures.",
+    "Lamellar tearing is a separate problem. TWI explains that it needs shrinkage strain through the plate thickness, a fusion line roughly parallel to the inclusions and a plate with poor through-thickness ductility. Plate with more than 20 percent short transverse reduction in area is essentially resistant [7]."
+   ]
+  },
+  {
+   "id": "pipe",
+   "h2": "Pipe laminations in pipeline inspection",
+   "paragraphs": [
+    "In pipelines, laminations are mostly found by ultrasonic in-line inspection tools, and more often in older pipe. NDT Global says they are most frequent in lines made before the 1980s [10]. It sorts them into three groups, which gives a useful picture of how operators think about priority:"
+   ],
+   "bullets": [
+    "**Insignificant:** flat, parallel to the surface, with no contact with welds or other features [10].",
+    "**Assessment required:** sloping, possibly surface-breaking, touching or next to a weld, or related to hydrogen [10].",
+    "**Immediate action:** interacting with other significant anomalies such as metal loss or cracking [10]."
+   ]
+  },
+  {
+   "id": "report",
+   "h2": "What to put in a lamination report",
+   "paragraphs": [
+    "A report that only says \"lamination found\" leaves the engineer guessing. Record enough for someone to find the area again and judge it without another visit:"
+   ],
+   "bullets": [
+    "Component, plate or pipe number, nominal thickness and material, and the examination procedure used",
+    "Location from a fixed datum, with a sketch or C-scan image showing the outline",
+    "Length and width, and how the edges were defined, for example by the return of the back wall echo",
+    "Minimum and maximum depth from the scanned surface, which shows whether the lamination is flat, sloping or stepped",
+    "Sound thickness on both sides of the separation",
+    "Distance to the nearest weld. NDT Global treats a lamination within 1 inch (25 mm) or twice the wall thickness of a weld as interacting with it [10]",
+    "Any bulging, surface opening, corrosion or other flaw close by",
+    "Probe, instrument, calibration block and examiner qualification"
+   ]
+  },
+  {
+   "id": "examples",
+   "h2": "Lamination examples",
+   "paragraphs": [
+    "**Storage tank shell plate.** A spot thickness survey gives one low reading in the middle of a sound plate. A scan shows a flat reflector at one depth with clean edges and the full back wall around it. The likely answer is a mill lamination, not corrosion.",
+    "**Vessel in wet hydrogen sulfide service.** A straight beam scan finds many small flat reflectors at different depths. Here the question is whether they are linking up. Evident describes using a 0 degree scan to find the areas and then a phased array sweep from -30 to +30 degrees to see whether the separate flaws are connected [8].",
+    "**Beam flange under a T joint.** A lamination or a band of inclusions sits where the joint will pull the flange through its thickness. It is better to scan the plate before welding than to find a tear afterward."
+   ]
+  },
+  {
+   "id": "assess",
+   "h2": "Accept, repair or reject: how the decision is made",
+   "paragraphs": [
+    "No single rule makes every lamination a reject. For new material, the purchase specification and construction code decide. For equipment already in service, the fitness-for-service standard API 579-1/ASME FFS-1 has a separate part for laminations [4]. See our [fitness-for-service guide](/glossary/fitness-for-service) for how the assessment levels work.",
+    "An engineer will normally need the length and width, the depth from both surfaces, whether the lamination is flat or stepped, the distance to the nearest weld and to other flaws, any bulging and the service fluid. If hydrogen is possible, repeat scans help show whether the area is growing. A good [corrosion mapping](/services/corrosion-mapping) or C-scan record answers most of these at once.",
+    "Do not grind, drill or weld over a suspected lamination on pressurized equipment to see what is there. Report it and let the responsible engineer decide."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the definition of a pipe lamination?",
+   "a": "A flat discontinuity inside the pipe wall, usually parallel to the surface, caused by inclusions, blowholes or pipe in the parent steel being rolled out at the mill [9]."
+  },
+  {
+   "q": "Is lamination a welding defect?",
+   "a": "No. It is a base metal discontinuity from steelmaking and rolling [1]. Welding can expose it, and it can interfere with inspection of the weld [2]."
+  },
+  {
+   "q": "How do you test for lamination in steel plate?",
+   "a": "Scan with a straight beam ultrasonic probe and look for an echo before the back wall, with loss of the back wall echo over larger areas [5]."
+  },
+  {
+   "q": "Can radiography detect laminations?",
+   "a": "Not reliably. A lamination lies across the beam and hardly changes the thickness the radiation passes through, which makes it a poor target for X-ray [2]."
+  },
+  {
+   "q": "What is the difference between a lamination and lamellar tearing?",
+   "a": "A lamination is in the plate before welding. A lamellar tear is a crack that forms when weld shrinkage pulls a susceptible plate through its thickness [7]."
+  },
+  {
+   "q": "Are laminations always rejected?",
+   "a": "No. Flat laminations parallel to the surface and away from welds are often acceptable, but the governing code or a fitness-for-service assessment decides [3][4]."
+  },
+  {
+   "q": "Can a lamination grow?",
+   "a": "A flat mill lamination in dry, non-hydrogen service is generally stable. In wet hydrogen sulfide service, hydrogen can collect inside the steel, form blisters and link cracks at different depths [8][9]."
+  }
+ ],
+ "references": [
+  {
+   "title": "IAEA Training Course Series No. 11: Liquid Penetrant and Magnetic Particle Testing at Level 2",
+   "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TCS-11.pdf"
+  },
+  {
+   "title": "AISC Engineering Journal: Use of Ultrasonic Testing in the Structural Steel Industry",
+   "url": "https://ej.aisc.org/index.php/engj/article/download/119/118"
+  },
+  {
+   "title": "Inspectioneering Journal: FFS Forum, Laminations, How Big of a Problem Are They Really?",
+   "url": "https://inspectioneering.com/journal/2022-06-30/10173/ffs-forum-laminations-how-big-of-a-problem-are-they-really"
+  },
+  {
+   "title": "Inspectioneering Journal: FFS Forum, Remaining Strength Factors",
+   "url": "https://inspectioneering.com/journal/2022-10-27/10328/fitness-for-service-forum-remaining-strength-factors"
+  },
+  {
+   "title": "API: Procedure API-UT-21, ultrasonic thickness examination",
+   "url": "https://www.api.org/~/media/files/certification/icp/icp-certification-programs/ut%20programs/qutetm/api_ut21_thicknessprocedure_20190304.pdf"
+  },
+  {
+   "title": "Inspection for Industry: What is Plate Lamination Defect?",
+   "url": "https://www.inspection-for-industry.com/plate-lamination-defect.html"
+  },
+  {
+   "title": "TWI Job Knowledge 47: Defects, Lamellar Tearing",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/defects-lamellar-tearing-047"
+  },
+  {
+   "title": "Evident: Detection of Hydrogen-Induced Cracking (HIC)",
+   "url": "https://ims.evidentscientific.com/en/applications/detection-hydrogen-induced-cracking-hic"
+  },
+  {
+   "title": "ROSEN Group glossary: Cracking",
+   "url": "https://www.rosen-group.com/en/expertise/glossary/cracking"
+  },
+  {
+   "title": "NDT Global: Addressing Laminations in Pipeline Integrity",
+   "url": "https://www.ndt-global.com/resources/blog/addressing-laminations-in-pipeline-integrity-the-ndt-global-approach/"
+  },
+  {
+   "title": "49 CFR 192.112, Cornell Legal Information Institute",
+   "url": "https://www.law.cornell.edu/cfr/text/49/192.112"
+  }
+ ],
+ "related": [
+  {
+   "label": "Ultrasonic testing services",
+   "href": "/services/ultrasonic-testing"
+  },
+  {
+   "label": "Ultrasonic vs radiographic testing",
+   "href": "/compare/ultrasonic-testing-vs-radiographic-testing"
+  },
+  {
+   "label": "UT thickness calculator",
+   "href": "/tools/ut-thickness"
+  },
+  {
+   "label": "C-scan",
+   "href": "/glossary/c-scan"
+  }
+ ]
+}

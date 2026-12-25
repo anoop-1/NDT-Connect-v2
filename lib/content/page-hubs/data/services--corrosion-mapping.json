@@ -1,0 +1,313 @@
+{
+ "slug": "services--corrosion-mapping",
+ "path": "/services/corrosion-mapping",
+ "section": "services",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "NDT services",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "Corrosion Mapping Services: Scope, Resolution, Crew Options and C-Scan Deliverables",
+ "metaTitle": "Corrosion Mapping Services: Scope, Cost and Deliverables",
+ "description": "How to buy ultrasonic corrosion mapping for piping, vessels, tanks and hulls: area, resolution, scanner choice, access, cost drivers and data to demand.",
+ "quickAnswer": "Corrosion mapping services scan an area with position-encoded ultrasonic probes and return a color-coded map of remaining wall, called a C-scan. Use one when corrosion may be localized, when an engineer needs a thickness profile, or when you want to compare the same area later. For a quote, define **the area in square feet, the smallest pit that matters, nominal and minimum wall, surface and coating condition, metal temperature and access**. Then compare bids on resolution, coverage and data files, not on day rate alone [1][2][3].",
+ "keyTakeaways": [
+  "Resolution is a purchase decision: it trades scan time against the largest flaw you are prepared to miss [2].",
+  "Manual, semi-automated and crawler systems suit different areas. A crawler is wasted on six elbows, and a hand scanner is wasted on a tank shell [1].",
+  "If the map feeds a fitness-for-service assessment, agree the grid with the engineer before anyone mobilizes [4].",
+  "Hull thickness work for a classed ship needs a firm approved by that classification society [8].",
+  "DNVGL-RP-G103, still quoted in many scopes, was retired in March 2020 [6]. Ask for its successor, HOIS-RP-103 [7]."
+ ],
+ "sections": [
+  {
+   "id": "buy",
+   "h2": "What you are buying: a map, not a list of readings",
+   "paragraphs": [
+    "A thickness survey gives numbers at chosen points. Mapping ties each ultrasonic reading to an X-Y position, so the output shows where the metal is thin, how far the thin area extends and what shape it is. Waygate Technologies puts the choice simply: to verify ten known locations, manual ultrasonic testing (UT) may be most practical, while finding the extent of corrosion over a large vessel area calls for encoded mapping [3].",
+    "The gap between the two is easy to underestimate. In Waygate's worked example, a 3 ft by 3 ft area on a 4 in grid gives about 100 readings, and half-inch probes touch only about 2% of the surface [3]. A pit can sit between the points and leave no trace in the report. Waygate also cautions that this is not a probability-of-detection figure, which depends on the probe, surface, procedure and shape of the corrosion [3].",
+    "This page covers scoping and purchasing. For how each technique works, read the [corrosion mapping guide](/blog/corrosion-mapping-guide) and the [ultrasonic testing method page](/methods/ultrasonic-testing)."
+   ]
+  },
+  {
+   "id": "when",
+   "h2": "When mapping is worth paying for, and when it is not",
+   "paragraphs": [
+    "Order a map when the answer will change a decision. If the line will be replaced regardless of the result, or if corrosion is known to be uniform and slow, spot readings are enough."
+   ],
+   "table": {
+    "caption": "Matching the question to the service",
+    "head": [
+     "Your question",
+     "Service to request",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Is general corrosion on trend at our monitoring points?",
+      "Manual UT at fixed locations",
+      "Fast, repeatable, low setup cost"
+     ],
+     [
+      "A spot reading came back low. How big is the thin area?",
+      "Local encoded map around the reading",
+      "Gives extent and shape for repair or assessment"
+     ],
+     [
+      "Is there pitting below the product level in this tank shell?",
+      "Crawler map in vertical strips, or a band at the interface",
+      "Large area at height; corrosion is often tied to the interface [2]"
+     ],
+     [
+      "Can this vessel run on without internal entry?",
+      "Planned non-intrusive inspection that includes mapping",
+      "Needs an integrity review, not just scanning [5]"
+     ],
+     [
+      "Where under insulation should we look?",
+      "Pulsed eddy current or another screening method first",
+      "Conventional mapping needs the probe on the metal or bonded coating"
+     ],
+     [
+      "How worn is the ship's plating?",
+      "Class thickness measurement survey",
+      "Extent and supplier are controlled by class rules [8]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "scanners",
+   "h2": "Scanner options and what each does to your schedule",
+   "paragraphs": [
+    "**Hand-guided encoded scanners.** One person can operate them, and they suit pipework, dished ends and restricted spaces. Eddyfi, a manufacturer, describes them as the option for targeted inspection [1]. Where a two-axis scanner will not fit, single-axis strips can be joined into one map, but Waygate notes that stitching strips offline adds effort and a chance of error [9].",
+    "**Wheel probes.** A water-filled or soft-tire wheel needs little couplant and covers medium areas quickly. The limits matter. Evident tested one model and reported a practical near-surface resolution of 3 mm in steel and a smallest detectable defect of 2 mm in the thickness view. It recommended a more precise method for critical defects [10].",
+    "**Motorized crawlers.** Magnetic, remotely operated units climb tank and vessel shells, which can reduce scaffold or rope work. Eddyfi gives a vendor figure of 1.5 to 2 minutes for a 1,000 mm by 600 mm patch at 1 mm by 1 mm with phased array, against about 27 minutes for a single-element probe [2]. That is time on the wall under good conditions. It does not include rigging, moving between strips, cleaning, coupling faults or analysis.",
+    "Ask the bidder to name the scanner, probe, instrument and index step in the offer. \"Automated UT\" can mean any of these."
+   ]
+  },
+  {
+   "id": "scope",
+   "h2": "Corrosion mapping scope checklist",
+   "paragraphs": [
+    "Two bidders given a vague request will price two different jobs. Fill in every line below, or write \"unknown\" so that everyone makes the same allowance. You can load the answers into the [NDT RFQ builder](/tools/ndt-rfq-builder)."
+   ],
+   "bullets": [
+    "**Areas to map**, marked on a drawing with dimensions, elevation and total square footage. Separate must-scan from nice-to-have.",
+    "**Nominal thickness, material and any cladding or lining**, with the minimum required thickness from your engineer.",
+    "**Expected damage**: internal pitting, erosion at a bend, under-deposit attack, laminations or hydrogen damage.",
+    "**Smallest pit diameter and depth that matters.** This sets the step size.",
+    "**External condition**: paint type and thickness, scale, weld seams, external corrosion, insulation.",
+    "**Metal temperature** during the scan and whether the item is in service.",
+    "**Obstructions**: nozzles, saddles, pads, stiffeners, ladder clips and minimum clearance.",
+    "**Access**: scaffold, rope, lift or crawler; who supplies it; permits and confined space rules.",
+    "**Water supply and drainage**, since many scanners need a steady water feed.",
+    "**Earlier data**, including the reference point, so the new map can be laid over it.",
+    "**Result needed on site**: same-shift minimum thickness, or a full report later."
+   ]
+  },
+  {
+   "id": "resolution",
+   "h2": "Setting resolution and coverage in the contract",
+   "paragraphs": [
+    "Resolution is the spacing between recorded readings. Phased array maps are typically collected at about 1 mm by 1 mm [1], and an automated system can be set anywhere from 0.5 mm by 0.5 mm to 50 mm by 50 mm [2]. Eddyfi describes the choice as a compromise between the time available and the largest flaw the owner is willing to miss [2]. That is a decision for the owner, so do not leave it blank.",
+    "A two-pass plan often works well on large surfaces: a quick coarse scan to find areas of interest, then a fine scan over those areas [2]. Price both passes, with the fine scan as a rate per square foot so that the extent can follow the findings.",
+    "Coverage needs its own line. State the percentage of accessible area, the overlap between strips, and the maximum lost data allowed before a rescan. Weld caps, pads and nozzles leave gaps on every map. Require those gaps to be marked as **not inspected**, in a color that cannot be mistaken for good wall. For a surface area with a representative-sample approach, have the engineer state how the unscanned remainder will be treated."
+   ]
+  },
+  {
+   "id": "ffs",
+   "h2": "If the data will feed a fitness-for-service assessment",
+   "paragraphs": [
+    "API 579-1/ASME FFS-1 metal-loss assessments use thickness measured on a grid and a \"critical thickness profile\" taken from it. An Inspectioneering article by an engineer at Stress Engineering Services describes both as fundamental to Level 1 and Level 2 assessments of general and local metal loss. It advises a grid spacing fine enough to capture the variation in thickness, without needing to catch every peak and low point [4].",
+    "In practice this means the assessor should approve the grid orientation, spacing and export format in advance. A colorful image is hard to calculate from. Ask for the thickness matrix as CSV with row and column positions, longitudinal and circumferential directions labelled, and the distance to the nearest weld, nozzle or other discontinuity.",
+    "Mapping does not make the decision. The provider reports thickness; the owner's engineer or a [qualified assessor](/standards/api-579) decides whether the component stays in service. For a first look at thinning rate between two surveys, use the [corrosion rate and remaining life calculator](/tools/corrosion-rate-remaining-life)."
+   ]
+  },
+  {
+   "id": "nii",
+   "h2": "Mapping from outside in place of internal entry",
+   "paragraphs": [
+    "External mapping is one of the main tools in non-intrusive inspection (NII) of pressure vessels, which can avoid draining, cleaning, blinding and entering the vessel. MISTRAS Group, an inspection contractor, stresses that the first step is a suitability review of the vessel, process and history, to judge whether outside data would be at least as good as an internal inspection [5].",
+    "That review also sets how much must be scanned. The published categories depend on whether damage is expected, how quickly it grows and whether its location can be predicted [5]. A vessel with unpredictable, fast-moving damage needs far more coverage than one where the scan only confirms that nothing has started.",
+    "Check the document named in your scope. DNVGL-RP-G103 is marked retired by DNV, which says it should not be referenced in future projects [6]. The practice is now published as HOIS-RP-103, with guidance notes in HOIS-G-103; both are free to download [7]. Confirm too that your jurisdiction and inspection code accept the substitution; the decision belongs to the owner-user and authorized inspector."
+   ]
+  },
+  {
+   "id": "surface",
+   "h2": "Surface, coating and temperature: agree these before the crew arrives",
+   "paragraphs": [
+    "Most lost time on mapping jobs comes from the surface. Loose scale and rough external corrosion stop the probe seating, and a rough outside makes a good inside look bad. State who cleans, to what standard and who pays if the surface is not ready.",
+    "Coatings are not automatically a problem. An EPRI laboratory study of coated pipe found accurate wall measurement was possible on every coating it tested with the right combination of hardware and technique. It also found limits, notably with coal tar enamel and structural coatings [11]. The test plates were new and not heavily corroded, so real pipe may be harder. Ask for a trial on your coating.",
+    "Heat limits the equipment. The soft-tire scanner Evident tested tolerated 80°C (176°F) for up to two minutes before cooling [10], while Eddyfi rates one hand-guided scanner to 150°C (302°F) [1]. Sound velocity changes with temperature as well, so readings need correcting; see the [UT temperature correction tool](/tools/ut-temperature-correction)."
+   ]
+  },
+  {
+   "id": "hull",
+   "h2": "Hull corrosion mapping and ship thickness surveys",
+   "paragraphs": [
+    "Marine buyers use the same words for two services. One is an engineering map of a suspect plate, tank top or sea chest. The other is a class thickness measurement survey, which follows a prescribed extent.",
+    "For the second, supplier approval comes first. IACS Unified Requirement Z17 lists firms that measure thickness on ships and mobile offshore units among those needing approval when the results are used by a class surveyor, with exceptions for fishing vessels and some ships under 500 gross tonnage. The copy we read, Rev. 15 of 2020, also sets renewal of that approval at no more than three years [8]. Check for a later revision and confirm the firm on your society's approved list.",
+    "An encoded map can still help within a class survey, for example to define the edge of heavy wastage before steel is cropped. Agree with the attending surveyor how it will be used."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "What drives the price of corrosion mapping",
+   "paragraphs": [
+    "Day rates differ less than productivity does. Waygate advises against universal claims of speed because output depends on surface, resolution, access, coupling and geometry, and it counts total cost as labor, equipment, access, reporting, downtime and reinspection [3]. In a request for quotation, ask for these to be shown separately:"
+   ],
+   "bullets": [
+    "**Setup and moves.** Many small areas cost more per square foot than one large one.",
+    "**Resolution.** Halving the step in both directions produces four times as many points.",
+    "**Access and cleaning**, which may cost more than the scanning.",
+    "**Crew and scanner type**, including a spare probe and water system.",
+    "**Analysis time**, priced per area or per map.",
+    "**Standby rate** and who declares it.",
+    "**Follow-up**: hand UT prove-up of the lowest readings and extra area found on site."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Checking the crew and proving the setup",
+   "paragraphs": [
+    "Ask for ultrasonic Level II certification plus phased array training where phased array is used, and a named Level III for the procedure. For US refinery and chemical work, look also at API's QUTE-TM, a hands-on thickness test covering metals from 0.160 to 2.00 in. API says its 510 and 570 inspection codes now identify certain applications that need examiners who have passed a performance demonstration. The QUTE-TM procedure applies to manual, non-encoded work only [12], so it supports a technician's skill but does not qualify a mapping system.",
+    "Prove the system on site. Before production, have the crew scan a step wedge and a plate with flat-bottom holes of the size you said matters, at the resolution in the contract. Then have them hand-check two or three low spots on the actual component. If map and gauge disagree beyond the agreed tolerance, stop and find out why. Keep gauge and scanner certificates current with a [calibration reminder](/free-tools/calibration-reminder)."
+   ]
+  },
+  {
+   "id": "deliverables",
+   "h2": "The deliverable package to require",
+   "paragraphs": [
+    "Write these into the purchase order. They cost little to provide at the time and are hard to recover later."
+   ],
+   "bullets": [
+    "C-scan for each area with a fixed color scale used on every map, a datum, orientation arrow and scale.",
+    "Minimum thickness, its coordinates and the hand UT check of that point.",
+    "Average thickness and percent of area below agreed limits.",
+    "Cross-section views through the lowest areas, with the original A-scans saved so the reading can be rechecked.",
+    "Thickness matrix in CSV plus native scan files, with the software name and version.",
+    "Map of areas not inspected, with reasons.",
+    "Procedure, calibration records, resolution, probe, operator and analyst names.",
+    "Photographs of the datum marks, so the next crew can start from the same point."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is a corrosion mapping system?",
+   "a": "A probe, an ultrasonic instrument, an encoder or scanner that records position, and software that turns the readings into a thickness C-scan. Systems range from hand-guided scanners to remotely driven crawlers [1]."
+  },
+  {
+   "q": "Which corrosion mapping equipment should I specify?",
+   "a": "Specify performance rather than a brand: area, resolution, smallest pit, temperature, access and data format. Then ask bidders to name their equipment and show a trial scan."
+  },
+  {
+   "q": "What is the CorMap corrosion mapping system?",
+   "a": "CorMap is used as a product name, but we could not confirm a current manufacturer page for it. If a bid names it, ask for the maker's data sheet, stated resolution and data export format before comparing it with other scanners."
+  },
+  {
+   "q": "How much area can be mapped in a day?",
+   "a": "There is no reliable general figure. Vendor speeds describe scanning only; surface, access, geometry and resolution control the rest [3]. Ask for a production rate based on your drawing, with assumptions."
+  },
+  {
+   "q": "Can corrosion be mapped while equipment is running?",
+   "a": "Often, if temperature, surface and safety conditions allow. Scanner limits vary widely [1][10], and the site must approve the work."
+  },
+  {
+   "q": "Is corrosion mapping the same as a corrosion survey?",
+   "a": "No. A survey may be spot readings, visual inspection or coating and cathodic protection checks. Mapping means position-referenced thickness data over an area."
+  }
+ ],
+ "references": [
+  {
+   "title": "Eddyfi Technologies: Phased array corrosion mapping, from spot readings to full coverage",
+   "url": "https://blog.eddyfi.com/en/phased-array-corrosion-mapping-the-pick-a-mix-of-customer-driven-solution-packages"
+  },
+  {
+   "title": "Eddyfi Technologies: The efficiency of phased array UT for corrosion mapping",
+   "url": "https://blog.eddyfi.com/en/the-efficiency-of-phased-array-ut-for-corrosion-mapping"
+  },
+  {
+   "title": "Inspenet / Waygate Technologies (October 2026): Manual UT vs. Krautkrämer PAXYS",
+   "url": "https://inspenet.com/en/articles/manual-ut-vs-krautkramer-paxys/"
+  },
+  {
+   "title": "Inspectioneering Journal: FFS Forum, thickness grids and critical thickness profiles",
+   "url": "https://inspectioneering.com/journal/2019-12-26/8936/ffs-forum-thickness-grids--critical-thickness-profiles"
+  },
+  {
+   "title": "MISTRAS Group / Hydrocarbon Engineering (November 2019): External inspection, an inside look",
+   "url": "https://www.mistrasgroup.com/media/n2seevaj/non-intrusive-inspections-nii.pdf"
+  },
+  {
+   "title": "DNV: DNVGL-RP-G103 Non-intrusive inspection (retired)",
+   "url": "https://www.dnv.com/energy/standards-guidelines/dnvgl-rp-g103-non-instrusive-inspection/"
+  },
+  {
+   "title": "Net Zero Technology Centre: Publication of HOIS recommended practice for non-intrusive inspection",
+   "url": "https://www.netzerotc.com/news-insights/publication-of-hois-recommended-practice-for-non-intrusive-inspection-and-hois-ogtc-guidance-notes/"
+  },
+  {
+   "title": "IACS Unified Requirement Z17 Rev. 15 (copy hosted by Roxtec): Procedural requirements for service suppliers",
+   "url": "https://www.roxtec.com/globalassets/03.-files/tecnical-specification/new-iacs-requirements/iacs-ur_z17_rev_15.pdf"
+  },
+  {
+   "title": "Waygate Technologies: Corrosion mapping with single-axis scanner",
+   "url": "https://www.waygatetechnologies.com/case-study/corrosion-mapping-singleaxis-scanner"
+  },
+  {
+   "title": "Evident: Corrosion mapping on carbon steel using the RollerFORM scanner",
+   "url": "https://ims.evidentscientific.com/en/applications/corrosion-mapping-on-carbon-steel-using-the-rollerform-scanner"
+  },
+  {
+   "title": "EPRI 3002008067: Ultrasonic pipe wall thickness measurement of coated buried pipe, Phase II",
+   "url": "https://restservice.epri.com/publicdownload/000000003002008067/0/Product"
+  },
+  {
+   "title": "American Petroleum Institute: API QUTE-TM, Thickness Measurement",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/apiqute-tm"
+  }
+ ],
+ "related": [
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Guided wave vs corrosion mapping",
+   "href": "/compare/guided-wave-testing-vs-corrosion-mapping"
+  },
+  {
+   "label": "CML selection and monitoring locations",
+   "href": "/blog/cml-selection-and-thickness-monitoring-locations"
+  },
+  {
+   "label": "Corrosion rate and remaining life calculator",
+   "href": "/tools/corrosion-rate-remaining-life"
+  },
+  {
+   "label": "Tank inspection",
+   "href": "/pillars/tank-inspection-pillar"
+  },
+  {
+   "label": "NDT RFQ builder",
+   "href": "/tools/ndt-rfq-builder"
+  }
+ ]
+}

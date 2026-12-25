@@ -1,0 +1,299 @@
+{
+ "slug": "flaw",
+ "term": "Flaw",
+ "updated": "2026-12-25",
+ "category": "Defects",
+ "title": "Flaw Meaning in Materials and NDT: Definition, Examples, Size and Significance",
+ "metaTitle": "Flaw Meaning in Materials and NDT: Definition",
+ "description": "Flaw meaning in everyday English and in engineering: an imperfection that may or may not be rejectable. Flaw vs defect, examples, flaw sizing and critical size.",
+ "shortDefinition": "A **flaw** is an imperfection. In everyday English it is a weakness or fault in a thing, an idea or a person. In engineering it is an imperfection or discontinuity in a material that a nondestructive test may detect, and it is **not necessarily rejectable** [1]. A flaw that fails the acceptance criteria is called a defect [1].",
+ "keyFacts": [
+  {
+   "label": "Everyday meaning",
+   "value": "A fault, weakness or imperfection"
+  },
+  {
+   "label": "NASA usage",
+   "value": "An imperfection or discontinuity that may be detectable by NDT and is not necessarily rejectable [1]"
+  },
+  {
+   "label": "Flaw vs defect",
+   "value": "A defect is one or more flaws that do not meet acceptance criteria [1]"
+  },
+  {
+   "label": "Material examples",
+   "value": "Cracks, forging laps, inclusions, incomplete fusion [1]"
+  },
+  {
+   "label": "What engineers ask",
+   "value": "How long, how deep, where, and is it growing?"
+  },
+  {
+   "label": "Key idea",
+   "value": "Critical size: the flaw size at which a part can no longer do its job safely"
+  }
+ ],
+ "sections": [
+  {
+   "id": "meaning",
+   "h2": "What does flaw mean?",
+   "paragraphs": [
+    "In ordinary use, a flaw is something that makes a thing less than perfect: a scratch in a glass, a gap in an argument, a weakness in a plan. The plural is **flaws**, and the adjective is **flawed**. Something with none is flawless.",
+    "Engineering keeps the basic idea and makes it measurable. NASA's definition, adapted from its inspection standard, is an imperfection or discontinuity that may be detectable by nondestructive testing and is not necessarily rejectable [1]. The last part matters. In everyday speech, calling something flawed is a criticism. In a structural integrity report, \"flaw\" is close to neutral, and is followed by dimensions."
+   ]
+  },
+  {
+   "id": "sentence",
+   "h2": "Flaw in a sentence: everyday and technical examples",
+   "paragraphs": [
+    "The same word shifts meaning with context. These original examples show the difference."
+   ],
+   "bullets": [
+    "**Everyday:** \"The plan had one flaw: nobody had checked the delivery date.\"",
+    "**Product:** \"The glaze has a small flaw near the rim, so the bowl was sold at a discount.\"",
+    "**Inspection:** \"Ultrasonic testing found a surface flaw 12 mm long and 2 mm deep.\"",
+    "**Engineering:** \"The flaw is below the allowable size, so the vessel can stay in service until the next inspection.\"",
+    "**Aircraft maintenance:** \"A flaw of any size in this zone requires the part to be replaced.\""
+   ]
+  },
+  {
+   "id": "material",
+   "h2": "Material flaw meaning, with examples",
+   "paragraphs": [
+    "A **material flaw** is an imperfection in the metal, composite or weld itself, as opposed to a mistake in the design or a wrong dimension. NASA's list for metals includes cracks, deep scratches and sharp notches that behave like cracks, inclusions, forging laps, incomplete fusion or penetration in welds, and slag or porosity with a crack-like tail. For metal 3D printing it adds skipped layers [1].",
+    "The FAA uses \"flaw\" more broadly in its aircraft inspection guidance. Its list runs from corrosion and ingot pipe to grinding cracks, disbonds and delamination [2]. Our [discontinuity](/glossary/discontinuity) page sorts these by the stage of manufacture or service in which they form."
+   ]
+  },
+  {
+   "id": "terms",
+   "h2": "Is a flaw the same as a defect or a discontinuity?",
+   "paragraphs": [
+    "It depends on who is writing, and the published sources do not agree. Magnaflux observes that flaw and blemish are commonly used as synonyms for defect, then points out that a part may have a flaw and still not be defective for its purpose [3]. API 1104 remarks that all welds contain features variously described as artifacts, imperfections, discontinuities or flaws [4].",
+    "A question that circulates in welding quizzes says that \"flaw\" and one other word are slang terms for a discontinuity, with defect, inconsistency, error and imperfection as the choices. We have not found the original answer key. **Defect** is the likeliest intended answer, because it is the word most often swapped with flaw. The premise is loose, though: flaw is a defined term in NASA's inspection vocabulary [1], and defect has a stricter meaning in codes."
+   ],
+   "table": {
+    "caption": "How published sources use the word flaw",
+    "head": [
+     "Source",
+     "Sense of \"flaw\"",
+     "Rejectable?"
+    ],
+    "rows": [
+     [
+      "NASA definitions [1]",
+      "Imperfection or discontinuity that NDT may detect",
+      "Not necessarily"
+     ],
+     [
+      "FAA AC 43.13-1B [2]",
+      "Broad label for damage and manufacturing faults",
+      "Depends on the evaluation"
+     ],
+     [
+      "Magnaflux [3]",
+      "Common synonym for defect, but not interchangeable in NDT",
+      "Only if it impairs intended use"
+     ],
+     [
+      "API 1104 (1999) [4]",
+      "One of several names for weld features; prefers \"imperfection\"",
+      "Only if limits are exceeded"
+     ],
+     [
+      "Everyday English",
+      "A fault or weakness",
+      "Usually implies criticism"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "size",
+   "h2": "Why flaw size matters more than the name",
+   "paragraphs": [
+    "Two flaws of the same type can lead to opposite decisions because of size, depth and position. Structural engineers want three dimensions: length, through-wall height and distance from the surface. Height is usually the hardest to measure and the most influential for strength.",
+    "Workmanship rules tend to rely on length. API 1104 explains that its standard acceptance limits are empirical and place most importance on imperfection length, whereas its alternative fracture mechanics method evaluates both height and length. That alternative allows larger imperfections, but only with additional procedure tests, stress analysis and inspection [4]. In short, the better you know a flaw, the more precisely you can judge it."
+   ]
+  },
+  {
+   "id": "sizing",
+   "h2": "How flaws are sized by ultrasonic testing",
+   "paragraphs": [
+    "In the 6 dB drop method, the operator finds the peak echo, then moves the probe to each side until the echo falls to half its height. At each of those points the beam axis is taken to be at the edge of the reflector [5]. It is quick, but it assumes a fairly large, uniform reflector.",
+    "EWI, a US welding research organization, reports the well-known weakness: a flaw that varies along its length can be significantly undersized, because only its strongest part drives the measurement. EWI prefers time-based methods using phased array or time-of-flight diffraction, which can distinguish crack-tip signals [6]. See [TOFD defect sizing](/glossary/tofd-defect-sizing) for how that works, and [phased array versus TOFD](/compare/phased-array-ut-vs-tofd-testing) for choosing between them."
+   ],
+   "bullets": [
+    "State which sizing method was used, because results differ.",
+    "Give length and height separately, never one combined \"size\".",
+    "Include the measurement tolerance if the procedure provides one.",
+    "Use the same method at the next inspection, or growth cannot be judged."
+   ]
+  },
+  {
+   "id": "pod",
+   "h2": "Detectable flaw size: what an inspection can promise",
+   "paragraphs": [
+    "No inspection finds every flaw. The honest question is how large a flaw must be before it is found reliably. NASA expresses this as 90/95 probability of detection: at least a 90 percent chance of detection, shown with 95 percent confidence [1].",
+    "One common demonstration presents an inspector with 29 flaws of the same nominal size mixed with unflawed specimens. Finding all 29 shows the 90/95 level for that size. If one is missed, the test can be extended, and 45 found out of 46 also qualifies [1]. The arithmetic explains why the smallest flaw anyone has ever found is a poor guide to what will be found next time.",
+    "NASA's active standard on the subject, NASA-STD-5009C, sets requirements for hardware where fracture control and a quantitative demonstration of detection are needed [7]. Most industrial work has no such requirement, but asking a provider what flaw size the procedure was qualified on is always reasonable."
+   ]
+  },
+  {
+   "id": "critical",
+   "h2": "Critical flaw size and fitness for service",
+   "paragraphs": [
+    "A flaw is tolerable while it is smaller than the size that would cause failure under the expected load, with a margin for growth and measurement error. The upper limit is the **critical flaw size**. It depends on stress, material toughness, temperature and flaw shape, so it has to be calculated for the case and cannot be read from a general chart.",
+    "Published procedures exist for this. TWI lists BS 7910, the joint API 579-1/ASME FFS-1 fitness-for-service document, and rules in ASME Sections III and XI among others [8]. The [fitness for service](/glossary/fitness-for-service) entry introduces the topic. The inspector supplies the measurements; a qualified engineer performs the assessment and owns the decision."
+   ]
+  },
+  {
+   "id": "cracklike",
+   "h2": "Crack-like flaws and blunt flaws",
+   "paragraphs": [
+    "Structural assessments divide flaws by how sharply they concentrate stress. NASA defines **crack-like flaws** as discontinuities assumed to behave like a crack when integrity is assessed. That can take in a deep scratch or a sharp notch as well as a true crack [1]. The assumption is deliberately cautious: if you cannot show that the tip is blunt, treat it as sharp.",
+    "Blunt flaws, such as rounded pores or smooth corrosion pits, usually do less harm at the same depth. They reduce the load-bearing area but give a crack fewer places to start. The boundary is not fixed, though. A pore with a crack-like tail is on NASA's list of flaws for that reason [1], and a corrosion pit can become the starting point for a fatigue crack.",
+    "Cosmetic flaws form a third group. A stain or shallow mark may have no effect on strength, yet still fail a specification in which appearance is a requirement [3]. When a drawing calls for a surface \"free from flaws\", ask the customer for a measurable limit, because the phrase on its own cannot be inspected consistently."
+   ]
+  },
+  {
+   "id": "ask",
+   "h2": "What to ask when a report says a flaw was found",
+   "paragraphs": [
+    "Asset owners often receive a report with the word \"flaw\" and no clear action. Before approving a repair or shutting equipment down, get these points in writing. If there is any sign of leakage, rapid growth or a crack in pressure equipment, bring in the responsible engineer at once and follow site safety rules while you wait for answers."
+   ],
+   "bullets": [
+    "What type of flaw is it, and how confident is the inspector in that identification?",
+    "What are its length, depth and position, and how was each one measured?",
+    "Which acceptance standard and edition was it compared with?",
+    "Did it exceed the limit, or was it recorded for information only?",
+    "Was it present in earlier inspection records, and has it changed?",
+    "Would a second method reduce the uncertainty before a decision is made?",
+    "Who will decide between repair, monitoring and replacement, and by what date?"
+   ]
+  },
+  {
+   "id": "example",
+   "h2": "Worked example: the same flaw at two inspections",
+   "paragraphs": [
+    "This example uses invented numbers to show the reasoning. A surface flaw is measured at 2.0 mm deep. The engineer's assessment gives a critical depth of 8.0 mm and sets an allowable depth of 5.0 mm after margins. Two years later the same method reports 2.6 mm.",
+    "The apparent growth is 0.6 mm in two years, or 0.3 mm per year. At that rate the remaining 2.4 mm to the allowable depth would take eight years. If the sizing tolerance is plus or minus 0.5 mm, however, the growth might be close to zero, or roughly twice as fast as it appears. A cautious plan would set the next inspection well inside eight years and use a more accurate sizing method.",
+    "Straight-line growth is itself an assumption. Fatigue cracks tend to speed up as they lengthen, so growth of a crack needs a proper calculation, not a ruler."
+   ]
+  },
+  {
+   "id": "where",
+   "h2": "Where flaws come from",
+   "paragraphs": [
+    "Flaws arise at every stage. TWI notes that the number in a weld depends on the welder's skill, the process and the procedure, and that automated welding with controlled setup would be expected to produce fewer than manual work. New flaws can also form later through fatigue, creep or stress corrosion cracking, so the flaw population in a weld changes with time [9]."
+   ],
+   "bullets": [
+    "**Raw material:** [inclusions](/glossary/inclusion), segregation, laminations.",
+    "**Fabrication:** lack of fusion, porosity, hydrogen cracks, grinding cracks.",
+    "**Handling:** dents, gouges and arc strikes.",
+    "**Service:** fatigue, corrosion, creep and overload."
+   ]
+  },
+  {
+   "id": "method",
+   "h2": "Choosing a method to find a flaw",
+   "paragraphs": [
+    "Start from the flaw you fear, not the equipment you have. FAA guidance says radiography is more effective when flaws are not planar and ultrasonic testing when they are planar [2]. Penetrant and magnetic particle testing are for flaws at or near the surface.",
+    "Instruments called **flaw detectors** are normally portable ultrasonic units. The name is slightly generous: they display echoes, and a trained person decides whether an echo is a flaw. That echo is an [indication](/glossary/indication) until it has been interpreted. The [NDT method selector](/tools/ndt-method-selector) can narrow the options."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What does flaw mean?",
+   "a": "A fault or imperfection. In NDT, an imperfection or discontinuity that may be detectable and is not necessarily rejectable [1]."
+  },
+  {
+   "q": "What is a material flaw?",
+   "a": "An imperfection in the material itself, such as a crack, inclusion, forging lap or lack of fusion [1]."
+  },
+  {
+   "q": "Is a flaw always a defect?",
+   "a": "Not in technical use. It becomes a defect when its size, shape, location or other properties fail the acceptance criteria [1]."
+  },
+  {
+   "q": "What is a critical flaw size?",
+   "a": "The size at which a flaw could cause failure under the expected conditions. It is calculated for each case."
+  },
+  {
+   "q": "What is the smallest flaw NDT can find?",
+   "a": "There is no single figure. It depends on method, procedure, material, access and inspector, which is why detection capability is demonstrated on known flaws."
+  },
+  {
+   "q": "What is a flaw detector?",
+   "a": "Usually a portable ultrasonic instrument that shows echoes from inside a material for a trained operator to interpret."
+  },
+  {
+   "q": "Can a part with a flaw stay in service?",
+   "a": "Sometimes. An engineer can assess it to a recognized procedure such as API 579-1/ASME FFS-1 or BS 7910 [8]."
+  }
+ ],
+ "references": [
+  {
+   "title": "NASA/TM-20220013820, survey of NASA's Standard NDE flaw sizes (definitions adapted from NASA-STD-5009B)",
+   "url": "https://ntrs.nasa.gov/api/citations/20220013820/downloads/20220013820.pdf"
+  },
+  {
+   "title": "FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices: Aircraft Inspection and Repair, Chapter 5 and glossary",
+   "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43.13-1B_w-chg1.pdf"
+  },
+  {
+   "title": "Magnaflux, Magnetic Particle Defect Encyclopedia",
+   "url": "https://magnaflux.com/Files/Brochures/Magnetic-Particle-Defect-Encyclopedia.pdf"
+  },
+  {
+   "title": "API 1104, Welding of Pipelines and Related Facilities, 19th ed., September 1999 (public copy)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.1104.1999.pdf"
+  },
+  {
+   "title": "Baker Hughes Waygate, How do I evaluate reflectors by scanning?",
+   "url": "https://www.bakerhughes.com/waygate-technologies/blog/how-do-i-evaluate-reflectors-scanning"
+  },
+  {
+   "title": "EWI, Improving Flaw Sizing with Ultrasonic Testing",
+   "url": "https://ewi.org/improving-flaw-sizing-with-ultrasonic-testing/"
+  },
+  {
+   "title": "NASA Technical Standards, NASA-STD-5009 Rev. C, NDE Requirements for Fracture Critical Metallic Components",
+   "url": "https://standards.nasa.gov/standard/nasa/nasa-std-5009"
+  },
+  {
+   "title": "TWI, Codified procedures to evaluate the significance of weld flaws",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-are-there-any-codified-procedures-to-evaluate-the-significance-of-weld-flaws-in-metallic-structures-and-components"
+  },
+  {
+   "title": "TWI, How many flaws can I expect in a weld?",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-how-many-flaws-can-i-expect-in-a-weld"
+  }
+ ],
+ "related": [
+  {
+   "label": "Defect",
+   "href": "/glossary/defect"
+  },
+  {
+   "label": "Discontinuity",
+   "href": "/glossary/discontinuity"
+  },
+  {
+   "label": "Relevant indication",
+   "href": "/glossary/relevant-indication"
+  },
+  {
+   "label": "Fitness for service",
+   "href": "/glossary/fitness-for-service"
+  },
+  {
+   "label": "API 579 overview",
+   "href": "/standards/api-579"
+  },
+  {
+   "label": "UT flaw detector performance checks",
+   "href": "/blog/ut-flaw-detector-performance-checks-astm-e317"
+  }
+ ]
+}

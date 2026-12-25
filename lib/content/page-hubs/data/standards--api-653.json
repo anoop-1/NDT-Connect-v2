@@ -1,0 +1,355 @@
+{
+ "slug": "standards--api-653",
+ "path": "/standards/api-653",
+ "section": "standards",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Tanks & storage",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "API 653: Tank Inspection Intervals, Repairs, NDE and Who Must Comply",
+ "metaTitle": "API 653 Tank Inspection: Intervals, NDE and Current Edition",
+ "description": "API 653 explained: fifth edition with Addendum 4, external inspection intervals, repair NDE, hydrotest triggers, inspectors, and EPA and PHMSA rules.",
+ "quickAnswer": "**API 653** is the US standard for inspecting, repairing, altering and reconstructing aboveground steel storage tanks already in service. The current text is the **fifth edition (2014) with Addendum 4, July 2025** [1]. A formal external inspection by an authorized inspector is due every **5 years or RCA/4N years, whichever is less** [2][3]. Internal inspection timing depends on bottom condition. The standard is mandatory for pipeline breakout tanks under 49 CFR 195.432 [5], and is widely used to meet EPA's tank integrity testing rule [4].",
+ "keyTakeaways": [
+  "API 653 covers tanks in service; API 650 covers building them [3].",
+  "The current text is the fifth edition with four addenda and two errata [1].",
+  "Federal pipeline rules still name the third edition; a June 2026 proposal would change that [2][9].",
+  "External inspection, shell UT and internal inspection each have a separate interval [3].",
+  "NDE examiners need method qualification, but an API 653 inspector must evaluate the results [3]."
+ ],
+ "sections": [
+  {
+   "id": "scope",
+   "h2": "What API 653 covers, and what it does not",
+   "paragraphs": [
+    "API 653 takes over where the construction standard ends. API 650 tells you how to build a welded oil storage tank; API 653 sets minimum requirements for keeping that tank fit for service, including inspection, repair, alteration, relocation and reconstruction. If the two conflict for a tank already in service, API 653 governs [3].",
+    "The boundary is physical. It covers the foundation, bottom, shell, structure, roof, attached appurtenances, and nozzles out to the first flange face, first threaded joint or first weld-end connection [3]. Piping beyond that point belongs to another program, normally [API 570](/standards/api-570). Pressure vessels go to [API 510](/standards/api-510).",
+    "The standard was written for carbon and low alloy steel tanks built to API 650 or the older API 12C. An owner may apply it to other steel tanks [3]. It is less natural for small shop-built tanks, where the Steel Tank Institute's SP001 is widely used; the EPA names SP001 and API 653 as two commonly used industry standards for steel oil tanks [4]."
+   ],
+   "table": {
+    "caption": "Which document fits which tank question",
+    "head": [
+     "Question",
+     "Document to start with"
+    ],
+    "rows": [
+     [
+      "How do I build a new field-erected oil tank?",
+      "API 650 [3]"
+     ],
+     [
+      "Is my in-service API 650 tank still acceptable?",
+      "API 653 [3]"
+     ],
+     [
+      "What should I look at, and with which technique?",
+      "API RP 575, inspection practices for tanks [1]"
+     ],
+     [
+      "My tank is a small shop-fabricated unit",
+      "STI SP001 may fit better; confirm with the engineer who certifies the SPCC Plan [4]"
+     ],
+     [
+      "The damage is not covered by API 653 rules",
+      "API 579 fitness-for-service [8]; see our [API 579 page](/standards/api-579)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "edition",
+   "h2": "Current edition: fifth edition with Addendum 4",
+   "paragraphs": [
+    "The current text is the **fifth edition, November 2014**, with Addendum 1 (April 2018), Addendum 2 (May 2020), Addendum 3 (November 2023) and Addendum 4 (July 2025), plus Errata 1 (March 2020) and Errata 2 (February 2025). API lists this set for its 2027 inspector exams [1]. A 2014 copy without the later pages is out of date, even though the edition number is still right.",
+    "Compared with the third edition, PHMSA highlights new rules for door sheets, meaning the openings cut in a shell for access, redrafted bearing plate rules for new bottoms, an overhauled settlement annex and stricter requirements for risk-based inspection [2]. If your company procedure was written around an older edition, start the gap review there.",
+    "This page uses the public third edition copy, with its 2003 addendum, to illustrate details, and says so where it does. Work from a purchased current copy for any real decision."
+   ]
+  },
+  {
+   "id": "law",
+   "h2": "When API 653 is a legal requirement in the US",
+   "paragraphs": [
+    "API 653 is a voluntary standard until something makes it binding. Three routes are common."
+   ],
+   "bullets": [
+    "**Oil storage under EPA's SPCC rule.** The rule requires integrity testing of aboveground bulk containers on a regular schedule and after material repairs, with test type, frequency and personnel qualifications set in line with industry standards. The Plan must record those choices. EPA describes API 653 as one of the commonly used standards for this [4].",
+    "**Breakout tanks on hazardous liquid pipelines.** 49 CFR 195.432 requires operators to inspect the physical integrity of in-service steel aboveground breakout tanks to API 653, and to inspect each in-service breakout tank at least once each calendar year, at intervals not exceeding 15 months [5]. Repairs, alterations and reconstruction are covered in 49 CFR 195.205 [6].",
+    "**State or local rules, permits, insurers and contracts.** These vary widely. Check the actual permit text and the edition it names."
+   ]
+  },
+  {
+   "id": "phmsa",
+   "h2": "The 2026 PHMSA proposal: which edition applies to breakout tanks",
+   "paragraphs": [
+    "This catches people out. The federal pipeline rules still list the **third edition** of API 653, issued in December 2001, with addenda and errata through April 2008 [9]. A breakout tank program written only around the newest edition can miss the text that the regulation names.",
+    "On June 2, 2026 PHMSA proposed to replace it with the fifth edition, including Addendum 4. The proposal would also allow risk-based inspection (RBI) to set internal intervals for breakout tanks, which the rule prohibits today. PHMSA proposed caps of 20 years for the first internal inspection and 25 years for reinspection [2].",
+    "The comment deadline was August 3, 2026 [2]. We found no final rule when this page was written, so treat the third edition as the regulatory text until the Federal Register shows otherwise. Our article on [tank bottom remaining life](/blog/api-653-tank-bottom-remaining-life) covers the interval calculation itself."
+   ]
+  },
+  {
+   "id": "intervals",
+   "h2": "Which code governs external inspection intervals, and how API 653 frames them",
+   "paragraphs": [
+    "For atmospheric tanks in petroleum service, API 653 is the usual answer. It separates the work done from outside the tank into different tasks, each with its own clock and its own person. PHMSA states that the requirements for routine, external and ultrasonic thickness inspections have not changed since the third edition [2], so the public copy is a fair guide to them.",
+    "In that copy, the formal external inspection is due at least every 5 years or RCA/4N years, whichever is less [3]. RCA is the remaining corrosion allowance, meaning measured shell thickness less minimum required thickness, and N is the corrosion rate, both in mils. Ultrasonic shell readings have their own limit: a fixed maximum when the corrosion rate is unknown, and a longer one, still tied to RCA and N, once the rate is known [3].",
+    "Two points matter in practice. First, the calendar limit is a ceiling, not a target: if the shell is corroding quickly, the calculated interval is shorter and it controls. Second, the extent of ultrasonic readings is left to the owner or operator [3], so it must be written into the inspection plan. How to find the minimum thickness is explained in our [shell minimum thickness article](/blog/api-653-shell-minimum-thickness-explained)."
+   ],
+   "table": {
+    "caption": "Tank inspection tasks: what drives the date and who does the work, based on the public copy [3]",
+    "head": [
+     "Task",
+     "What drives the due date",
+     "Who does it"
+    ],
+    "rows": [
+     [
+      "Routine walk-around from the ground",
+      "Site conditions, at least monthly",
+      "Owner's staff who know the tank and product"
+     ],
+     [
+      "Formal external visual inspection",
+      "Calendar ceiling or shell corrosion rate",
+      "Authorized inspector"
+     ],
+     [
+      "External UT of the shell",
+      "Whether the corrosion rate is known, then the rate itself",
+      "Qualified NDE personnel; inspector evaluates"
+     ],
+     [
+      "Cathodic protection survey, if fitted",
+      "The cathodic protection practice, API RP 651",
+      "Competent CP personnel; owner reviews"
+     ],
+     [
+      "Internal inspection",
+      "Bottom condition and corrosion rates",
+      "Authorized inspector, with NDE support"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "example",
+   "h2": "A quick interval example",
+   "paragraphs": [
+    "Take invented numbers. A shell course measures 0.340 in, the calculated minimum is 0.260 in, and the corrosion rate is 4 mils per year. The remaining allowance is 80 mils. Dividing 80 by 4 x 4 gives 5 years, the same as the calendar ceiling.",
+    "Now double the corrosion rate to 8 mils per year. The formula gives 80 / (4 x 8) = 2.5 years, so the next external inspection is due in half the time. The plate thickness is the same; only the rate changed.",
+    "That is why repeatable reading locations matter more than a large number of random ones. A gauge error of a few mils between two surveys can halve or double the calculated rate. The [corrosion rate calculator](/tools/corrosion-rate-remaining-life) handles the rate step, but it cannot rescue readings taken in different places."
+   ]
+  },
+  {
+   "id": "nde",
+   "h2": "What NDE API 653 asks for after a repair",
+   "paragraphs": [
+    "Many tank NDE disputes concern repairs, not routine inspection. The examination, personnel and acceptance rules refer back to API 650, and API 653 adds its own requirements [3]. The table gives examples in our words from the public copy; the current text may differ, so read the clause before you write the procedure.",
+    "Note the pattern. Surface methods, [magnetic particle](/methods/magnetic-particle-testing) or penetrant, are used on gouged cavities and fillet welds. Volumetric methods are used on butt welds. Leak tests are used where the weld's main job is to hold liquid."
+   ],
+   "table": {
+    "caption": "Examples of repair NDE, summarized from the public third edition copy [3]",
+    "head": [
+     "Work done",
+     "Why it is examined",
+     "Typical examination"
+    ],
+    "rows": [
+     [
+      "Hot tap or reinforcing plate added to the shell",
+      "A lamination in old plate could tear under the new weld",
+      "UT of the affected plate before welding"
+     ],
+     [
+      "Nozzle and reinforcing plate welds",
+      "Surface cracks at a stress concentration",
+      "Magnetic particle or liquid penetrant"
+     ],
+     [
+      "Repaired shell butt weld",
+      "The weld carries hoop stress",
+      "Radiography or UT of the repair"
+     ],
+     [
+      "New shell-to-bottom weld",
+      "Leaks at the most heavily strained corner",
+      "Vacuum box or light oil, or an air test between the welds"
+     ],
+     [
+      "Weld repair on a bottom plate",
+      "Leaks and surface cracks",
+      "Magnetic particle or penetrant, plus vacuum box or tracer gas"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hydro",
+   "h2": "Hydrostatic testing: when a repair becomes a major repair",
+   "paragraphs": [
+    "The words \"major repair\" and \"major alteration\" have a defined meaning because they can trigger a full hydrostatic test. The definition turns on how much of the shell, annular plate or shell-to-bottom weld is cut, added or replaced, and it includes large new nozzles below the liquid level, shell jacking and many new bottom installations. A reconstructed tank also needs the test [3].",
+    "Exemptions exist, but they are conditional. In the public copy, an engineer experienced in tank design must agree in writing, and the owner must authorize the exemption in writing [3]. PHMSA notes that later revisions made this section simpler and clearer, so use the current wording [2]. Decide on the test before the outage starts, because water supply, disposal, foundation condition and schedule all depend on it.",
+    "Brittle fracture belongs in the same conversation. Section 5 of the standard assesses whether older or colder tanks can be used safely, and a change of service must be evaluated too [3]."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Who may do the work: inspector, examiner and engineer",
+   "paragraphs": [
+    "Three roles are often confused. The **authorized inspector** holds API 653 certification and works for an authorized inspection agency, which can be a jurisdiction, an insurer, an owner's own inspection group or an independent contractor [3]. The **NDE examiner** needs qualification for the method, but does not need the API 653 certificate; the inspector must still take the NDE results into account [3]. The **storage tank engineer** handles design judgments.",
+    "API 653 certification runs for three years. The exam has 170 questions, of which 140 are scored. Renewal calls for proof of recent tank inspection work, 24 hours of professional development in each cycle and an online quiz every six years [7]. See the [API 653 certification guide](/certifications/api-653) for eligibility.",
+    "Floor scanning deserves special care. An annex of the standard gives guidance on qualifying tank bottom examination procedures and operators, noting that effectiveness varies greatly with the equipment, procedure and examiner skill [3]. Ask for that evidence before you accept a magnetic flux leakage (MFL) map as the basis for a long interval."
+   ]
+  },
+  {
+   "id": "buy",
+   "h2": "Buying API 653 inspection services",
+   "paragraphs": [
+    "A price request that says \"API 653 inspection\" is not enough. State whether you need an external, an internal or both, and separate the inspector's evaluation from the NDE and the cleaning. The EPA describes a formal external as visual inspection plus UT of the shell, and says the out-of-service inspection typically includes floor scanning, vacuum box testing of floor welds, thickness readings and settlement measurement [4]. Send this with the enquiry:"
+   ],
+   "bullets": [
+    "Tank number, diameter, height, year, construction standard, roof type and product with specific gravity.",
+    "Last external and internal reports, with thickness data and location drawings.",
+    "Edition of API 653 required, and any permit, SPCC or 49 CFR 195 obligation.",
+    "Condition at handover: in service, cleaned, gas-free, lined, insulated, heated.",
+    "Extent of UT, floor scan coverage, detection threshold and how indications will be proved up.",
+    "Deliverables: marked-up drawings, raw data, calculations, next due dates and a repair list.",
+    "Name and certificate number of the authorized inspector, and method certificates for each examiner."
+   ]
+  },
+  {
+   "id": "records",
+   "h2": "Records that support the next decision",
+   "paragraphs": [
+    "The standard expects the owner to keep a complete file of three record types: construction records, inspection history, and repair or alteration history. The inspection file includes corrosion rate and interval calculations, not only the readings [3]. EPA requires SPCC testing and inspection records to be kept for three years and recommends keeping formal reports for the life of the tank [4].",
+    "Keep the data in a form that can be compared. A table of thickness values without location, date, instrument and temperature is almost useless at the next outage. Linking readings and photographs to a model of the tank is one option; see [storage tank digital twin reporting](/digital-twin-reporting/storage-tank-digital-twin). Track gauge calibration in the [calibration reminder tool](/free-tools/calibration-reminder)."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common mistakes with API 653",
+   "paragraphs": [
+    "The same errors are easy to make in programs of every size:"
+   ],
+   "bullets": [
+    "Counting the monthly walk-around as the formal external inspection, or the reverse.",
+    "Using the calendar ceiling and never running the corrosion rate formula.",
+    "Assuming that the newest edition is the one named in the pipeline rules [9].",
+    "Setting a corrosion rate from two sets of readings taken at different spots.",
+    "Planning a door sheet or nozzle without checking whether it triggers a hydrostatic test.",
+    "Treating settlement as an afterthought; the [settlement article](/blog/tank-shell-settlement-api-653-annex-b) explains the survey.",
+    "Accepting an NDE report as the tank inspection report. The authorized inspector's evaluation is a separate document."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is API 653?",
+   "a": "It is the American Petroleum Institute standard for inspecting, repairing, altering and reconstructing aboveground steel storage tanks after they have entered service [3][8]."
+  },
+  {
+   "q": "What is the current edition of API 653?",
+   "a": "The fifth edition, November 2014, with Addenda 1 to 4 and Errata 1 and 2. Addendum 4 is dated July 2025 [1]."
+  },
+  {
+   "q": "What code governs external inspection intervals for atmospheric storage tanks?",
+   "a": "Usually API 653. Its public third edition copy sets a formal external inspection at 5 years or RCA/4N years, whichever is less [3]. PHMSA says the external inspection requirements are unchanged in the fifth edition [2]."
+  },
+  {
+   "q": "Does every oil tank need an API 653 inspection?",
+   "a": "No. EPA's SPCC rule asks for integrity testing in line with industry standards that suit the container. Small shop-built tanks are often handled under STI SP001 instead [4]."
+  },
+  {
+   "q": "Is API 653 required by law?",
+   "a": "It is for in-service steel breakout tanks on regulated hazardous liquid pipelines, through 49 CFR 195.432 [5]. Elsewhere it usually applies through an SPCC Plan, a permit, a state rule or a contract."
+  },
+  {
+   "q": "Can a tank be inspected without taking it out of service?",
+   "a": "The external inspection and shell UT can be done in service [3]. EPA notes that an internal inspection normally means taking the tank out of service and cleaning it, although robotic UT and acoustic emission can be used in service [4]."
+  },
+  {
+   "q": "Does the NDT technician need API 653 certification?",
+   "a": "No. The examiner needs method qualification. An API 653 authorized inspector must evaluate the tank using those results [3]."
+  }
+ ],
+ "references": [
+  {
+   "title": "API: API 653 exam publications effectivity sheet for March, July and November 2027 (PDF)",
+   "url": "https://www.api.org/-/media/Files/Certification/ICP/ICP-Certification-Programs/653/2026%20files/March%202027_653_Publications%20Effectivity%20sheet_final.pdf"
+  },
+  {
+   "title": "PHMSA: Pipeline Safety, Breakout Tank Inspection Rule, notice of proposed rulemaking, 91 FR 32919, June 2, 2026",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-02/html/2026-10969.htm"
+  },
+  {
+   "title": "API Std 653, 3rd ed. December 2001 with Addendum 1, September 2003 (public copy, law.resource.org)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.653.2003.pdf"
+  },
+  {
+   "title": "EPA: SPCC Bulk Storage Container Inspection Fact Sheet, August 2013 (PDF)",
+   "url": "https://www.epa.gov/sites/default/files/2014-05/documents/bulk_storage_container_integrity-testing-factsheet.pdf"
+  },
+  {
+   "title": "49 CFR 195.432, Inspection of in-service breakout tanks (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.432"
+  },
+  {
+   "title": "49 CFR 195.205, Repair, alteration and reconstruction of aboveground breakout tanks (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.205"
+  },
+  {
+   "title": "API: API 653 Aboveground Storage Tank Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api653"
+  },
+  {
+   "title": "Inspectioneering: Overview of API 653",
+   "url": "https://inspectioneering.com/tag/api+653"
+  },
+  {
+   "title": "49 CFR 195.3, What documents are incorporated by reference (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.3"
+  }
+ ],
+ "related": [
+  {
+   "label": "API 653 certification",
+   "href": "/certifications/api-653"
+  },
+  {
+   "label": "Tank inspection guide",
+   "href": "/pillars/tank-inspection-pillar"
+  },
+  {
+   "label": "Shell minimum thickness explained",
+   "href": "/blog/api-653-shell-minimum-thickness-explained"
+  },
+  {
+   "label": "Tank bottom remaining life",
+   "href": "/blog/api-653-tank-bottom-remaining-life"
+  },
+  {
+   "label": "Example UT procedure for a tank",
+   "href": "/tools/ndt-procedure-generator/examples/ut-storage-tank-api-653"
+  },
+  {
+   "label": "NDT RFQ builder",
+   "href": "/tools/ndt-rfq-builder"
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "slug": "indication",
+ "term": "Indication",
+ "updated": "2026-12-25",
+ "category": "Inspection results",
+ "title": "Indication in NDT: What It Means, Types, and How to Evaluate and Record One",
+ "metaTitle": "Indication in NDT: Meaning, Types and Evaluation",
+ "description": "An NDT indication is a response that needs interpretation, not proof of a defect. Linear, rounded and internal types, plus how to locate, size and record one.",
+ "shortDefinition": "An **indication** is the evidence an NDT method gives you: a dye bleed-out, a line of magnetic particles, an echo on a screen or a dark mark on a radiograph [1]. It is not yet a defect. Each indication is first interpreted as false, nonrelevant or relevant, and only relevant ones are evaluated for acceptance or rejection [2][4].",
+ "keyFacts": [
+  {
+   "label": "Definition in API 1104 (1999)",
+   "value": "Evidence obtained by nondestructive testing [1]"
+  },
+  {
+   "label": "What happens next",
+   "value": "Interpretation, then evaluation, then accept or reject [2]"
+  },
+  {
+   "label": "Linear",
+   "value": "Length more than three times width, in API 1104 surface testing [1]"
+  },
+  {
+   "label": "Rounded",
+   "value": "Length three times width or less [1]"
+  },
+  {
+   "label": "Acceptable indication",
+   "value": "A relevant indication that stays within the acceptance limits"
+  },
+  {
+   "label": "Not the same as",
+   "value": "A discontinuity (the physical condition) or a defect (a rejected one)"
+  }
+ ],
+ "sections": [
+  {
+   "id": "meaning",
+   "h2": "What an indication is, and what it is not",
+   "paragraphs": [
+    "An indication belongs to the test, not to the part. The part may contain a crack; the test shows you a red line in white developer. The line is the indication. Keeping the two apart is the most useful habit in inspection, because a test can show a line with no crack behind it and a crack can exist with no line showing.",
+    "API 1104 defines it briefly as evidence obtained by nondestructive testing [1]. Evidence has to be weighed. Magnaflux describes the sequence for magnetic particle work: everything found starts as an indication, it is classed as relevant or nonrelevant according to its cause, and a relevant one is checked against the acceptance criteria to decide whether the part is rejected [2]. TWI adds a class for spurious, or false, indications [4]."
+   ]
+  },
+  {
+   "id": "chain",
+   "h2": "Indication, discontinuity, flaw and defect: who says what",
+   "paragraphs": [
+    "These four words are often swapped in conversation, yet each answers a different question. Using the right one in a report prevents arguments later."
+   ],
+   "table": {
+    "caption": "Four terms, four questions",
+    "head": [
+     "Term",
+     "Question it answers",
+     "Example wording"
+    ],
+    "rows": [
+     [
+      "**Indication**",
+      "What did the test show?",
+      "Linear PT indication, 6 mm long, at the weld toe"
+     ],
+     [
+      "[Discontinuity](/glossary/discontinuity)",
+      "What interrupts the material?",
+      "Toe crack in the heat-affected zone"
+     ],
+     [
+      "[Flaw](/glossary/flaw)",
+      "How big is it, and can we detect and tolerate it?",
+      "Surface flaw 6 mm long, depth not yet sized"
+     ],
+     [
+      "[Defect](/glossary/defect)",
+      "Does it fail the acceptance criteria?",
+      "Crack rejected under the project code"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "methods",
+   "h2": "What indications look like in each method",
+   "paragraphs": [
+    "Every method produces its own kind of evidence, and each kind has typical traps. Penetrant shows where liquid seeped back out of a surface opening, so the stain grows with time and is wider than the opening itself. Magnetic particles gather where the field leaks from the surface. Ultrasonic and eddy current instruments show signals that only make sense against a calibration."
+   ],
+   "table": {
+    "caption": "Indications by NDT method",
+    "head": [
+     "Method",
+     "The indication",
+     "Watch for"
+    ],
+    "rows": [
+     [
+      "Penetrant",
+      "Colored or fluorescent bleed-out in the developer",
+      "Poor removal of excess penetrant, which reduces contrast [3]"
+     ],
+     [
+      "Magnetic particle",
+      "Particles held by a leakage field [4]",
+      "Keyways, threads and section changes [4]"
+     ],
+     [
+      "Radiography",
+      "Lighter or darker area on film or detector",
+      "Diffraction mottling mistaken for casting flaws [5]"
+     ],
+     [
+      "Ultrasonic",
+      "Echo above the evaluation level",
+      "Echoes from root shape, cap profile and mode conversion [1]"
+     ],
+     [
+      "Eddy current",
+      "Change in signal phase or amplitude",
+      "Lift-off, edges and conductivity changes"
+     ],
+     [
+      "Visual",
+      "A visible mark, line or shape",
+      "Scratches misread as cracks [3]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "shape",
+   "h2": "Linear, round, transverse and volumetric indications",
+   "paragraphs": [
+    "Shape is recorded because codes set different limits for different shapes. For magnetic particle and penetrant testing, the 1999 edition of API 1104 calls an indication **linear** when its length is more than three times its width and **rounded** when the length is three times the width or less [1]. A round indication 3 mm across suggests a pore; a line 3 mm long may be a small crack. Our [linear indication](/glossary/linear-indication) entry covers that case.",
+    "In ultrasonic testing the same document sorts by direction. Linear indications have their greatest dimension along the weld, transverse indications run across it, and volumetric indications are three-dimensional, from causes such as pores, voids or isolated slag [1] (see [inclusion](/glossary/inclusion)). The word \"linear\" therefore depends on the method, so always read the definition in the code you are using."
+   ]
+  },
+  {
+   "id": "internal",
+   "h2": "Internal and surface indications",
+   "paragraphs": [
+    "An **internal indication** comes from inside the material, so only volumetric methods such as ultrasonic testing or radiography can produce it. API 1104 separates linear surface indications, which are open to the inside or outside pipe surface, from linear buried indications, which are not connected to either. The limits differ: in any 12 in. of weld, surface indications other than cracks may total no more than 1 in., while buried ones may total up to 2 in. [1].",
+    "That difference reflects a general principle. A surface-breaking condition usually sees higher stress and contact with the service fluid. When reporting an internal indication, give its depth and the surface you measured from, because a length with no depth is hard to act on."
+   ]
+  },
+  {
+   "id": "acceptable",
+   "h2": "What is an acceptable indication?",
+   "paragraphs": [
+    "An acceptable indication has been interpreted, measured and found to be within the limits of the governing code. It may still be recorded. No universal size is acceptable. Magnaflux makes the point that a discontinuity which makes one part defective may be entirely harmless in another part designed for a different service [2].",
+    "The same mark can therefore pass on one job and fail on another. Ask for the [acceptance criteria](/glossary/acceptance-criteria) before testing starts. The opposite case is covered under [rejectable indication](/glossary/rejectable-indication), and the first screening step, deciding whether the indication counts at all, is on our [relevant indication](/glossary/relevant-indication) page."
+   ]
+  },
+  {
+   "id": "evaluate",
+   "h2": "How to evaluate an indication, step by step",
+   "paragraphs": [
+    "The Iowa State University course breaks radiographic work into three steps: detection, interpretation and evaluation [6]. The same order works for every method. The sequence below is a practical version that fits most procedures; the written procedure always takes priority."
+   ],
+   "bullets": [
+    "**Establish it.** Confirm the test was valid: calibration in date, reference standard shown, surface clean, lighting correct.",
+    "**Repeat it.** Clean and retest, or rescan from another direction. An indication that never returns needs an explanation.",
+    "**Pinpoint it.** Measure from a fixed datum such as a weld number or stamped zero.",
+    "**Characterize it.** Note the shape, direction, sharpness and whether it breaks the surface.",
+    "**Interpret it.** Decide false, nonrelevant or relevant [2][4].",
+    "**Size it.** Use the dimension the code asks for, often the maximum dimension.",
+    "**Compare it.** Apply the acceptance table, including rules for spacing and accumulation.",
+    "**Record it.** Write the result and the criterion used."
+   ]
+  },
+  {
+   "id": "doubt",
+   "h2": "When you doubt an indication",
+   "paragraphs": [
+    "Doubt is normal, and good procedures plan for it. FAA guidance notes that a first inspection may show the presence of a possible flaw while other inspections are needed to confirm it [3]. API 1104 likewise allows other NDT methods to be used when the type of imperfection behind an indication is uncertain [1].",
+    "Choose a second method that fails in a different way from the first. If a radiograph shows a faint line, ultrasonic testing can check for a planar reflector. If magnetic particles show a fuzzy line, penetrant can show whether anything is open to the surface. For suspected surface cracks found by eye, the FAA suggests a 10-power magnifier first, then penetrant, magnetic particle or eddy current testing [3]. The [method selector](/tools/ndt-method-selector) can help with the choice.",
+    "Radiographic mottling is a good lesson. It is a diffraction effect, seen most often in thin austenitic stainless sections, that inexperienced interpreters may read as unacceptable casting flaws. A second exposure from a slightly different angle settles it, because mottling shifts strongly while true discontinuities barely change [5]."
+   ]
+  },
+  {
+   "id": "record",
+   "h2": "How to number and record indications",
+   "paragraphs": [
+    "Numbering turns a list of marks into data that can be tracked through repair and future inspections. A simple scheme combines the weld, the method and a running number, for example W12-UT-03. Keep the number when the area is retested, and add a suffix such as R1 after the first repair instead of issuing a new one.",
+    "The military inspection manual TM 1-1500-335-23 says the simplest record is a sketch showing the location and extent of indications. It also describes fixing magnetic particle indications with clear lacquer, covering them with transparent tape, transferring them to a record sheet and photographing them [7]. Digital photographs with a scale in view now do most of that work."
+   ],
+   "bullets": [
+    "Unique number, component and weld identification.",
+    "Distance from datum, distance from weld centerline, and depth if known.",
+    "Length, width or height, and orientation.",
+    "Method, technique, equipment and calibration reference.",
+    "Interpretation, criterion applied and result.",
+    "Photograph, screen capture or sketch with a scale."
+   ]
+  },
+  {
+   "id": "example",
+   "h2": "Worked example: one line, three possible outcomes",
+   "paragraphs": [
+    "A penetrant test on a steel pipe weld shows a red line 5 mm long and under 1 mm wide at the weld toe. Length is more than three times width, so it is linear. The technician cleans the area, dresses it lightly as the procedure allows, and tests again.",
+    "**Outcome one:** nothing returns. The line came from a surface condition, and the record says so. **Outcome two:** the line returns, and a magnifier shows a smooth groove that the procedure identifies as undercut. It is a relevant indication, evaluated against undercut limits. **Outcome three:** the line returns sharp and branching, and is evaluated as a crack. Under API 1104 (1999), linear penetrant indications evaluated as cracks other than crater or star cracks are defects at any length above the 1/16 in. threshold used to screen indications [1].",
+    "The first photograph was identical in all three cases. Only the interpretation differed, which is why a report should never jump from \"indication found\" to \"defect found\" without showing the steps between."
+   ]
+  },
+  {
+   "id": "threshold",
+   "h2": "Why some indications never appear, and others appear for nothing",
+   "paragraphs": [
+    "Whether an instrument reports an indication often depends on a threshold. NASA separates two kinds of inspection data. In **hit-miss** data the only thing recorded is whether an indication is present or not. In **signal response** data the sensor gives a measured output, such as a voltage, and an indication is called when that output passes a set value [8]. Penetrant is usually the first kind; eddy current and ultrasonic testing are often the second.",
+    "Set the threshold too high and small real conditions go unreported. Set it too low and noise is called as an indication. NASA guidance on inspection reliability studies treats a call at a place with no flaw as a false positive and recommends that individual inspectors show a false call probability of no more than 1 percent, demonstrated at 50 percent confidence [9]. That figure applies to those studies and is not a general rule for field work, but the idea travels well: a clean result only means something if the test was sensitive enough to have shown the condition.",
+    "For that reason a report of \"no recordable indications\" should always state the sensitivity used, the area covered and any restrictions. See our notes on [sensitivity](/glossary/sensitivity) for how each method proves it."
+   ]
+  },
+  {
+   "id": "utcase",
+   "h2": "Reading an ultrasonic indication: a second example",
+   "paragraphs": [
+    "An angle-beam scan of a pipe weld gives a steady echo near the root along most of the circumference. Three explanations compete: incomplete penetration, a sound but heavy root bead, or misaligned pipe ends. API 1104 warns that offset between pipe ends, changes in root and cap profile, internal chamfers and wave mode conversion can all produce geometric indications that look like those from imperfections [1].",
+    "The technician plots the echo using the measured wall thickness, the true probe angle and the surface distance. If the position falls on the root bead surface, appears from both sides at matching positions and follows the visible shape of the root, geometry is the likely cause. If it plots at the root face, appears stronger from one side and changes abruptly along the weld, an imperfection is more likely and the indication goes forward for evaluation.",
+    "The plotting only works if the inputs are right. Check actual thickness instead of using the nominal figure, and use a [skip distance calculation](/tools/skip-distance) to confirm where in the weld the beam should be."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common mistakes with indications",
+   "paragraphs": [
+    "Most disputes over indications come from wording or missing data, not from the instrument. These errors cause the most rework."
+   ],
+   "bullets": [
+    "Writing \"defect\" before evaluation is complete.",
+    "Reporting ultrasonic amplitude without the reference level or calibration block.",
+    "Measuring penetrant bleed-out late, after it has spread beyond the developing time in the procedure.",
+    "Reporting \"no indications\" when an area was not accessible. Say \"not examined\" instead.",
+    "Leaving out the code edition, which decides the limits."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What does indication mean in NDT?",
+   "a": "It is evidence produced by a nondestructive test, such as an echo, a stain or a particle line, that must be interpreted before any decision is made [1][2]."
+  },
+  {
+   "q": "Is an indication a defect?",
+   "a": "Not by itself. It becomes associated with a defect only if it is relevant and the condition behind it fails the acceptance criteria [2]."
+  },
+  {
+   "q": "What is an acceptable indication?",
+   "a": "One that has been evaluated and falls within the limits of the governing code or specification."
+  },
+  {
+   "q": "What is a round indication?",
+   "a": "In API 1104 surface testing, one whose length is three times its width or less [1]."
+  },
+  {
+   "q": "What is a linear indication?",
+   "a": "In the same document, one whose length is more than three times its width [1]."
+  },
+  {
+   "q": "What is an internal indication?",
+   "a": "One that comes from inside the material, found by ultrasonic testing or radiography, not by surface methods."
+  },
+  {
+   "q": "How do you confirm a doubtful indication?",
+   "a": "Clean and retest, change the angle or technique, then verify with a different NDT method."
+  },
+  {
+   "q": "Do you have to record acceptable indications?",
+   "a": "That depends on the procedure or contract. Recording them gives a baseline for later inspections."
+  }
+ ],
+ "references": [
+  {
+   "title": "API 1104, Welding of Pipelines and Related Facilities, 19th ed., September 1999 (public copy)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.1104.1999.pdf"
+  },
+  {
+   "title": "Magnaflux, Magnetic Particle Defect Encyclopedia",
+   "url": "https://magnaflux.com/Files/Brochures/Magnetic-Particle-Defect-Encyclopedia.pdf"
+  },
+  {
+   "title": "FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices: Aircraft Inspection and Repair, Chapter 5 and glossary",
+   "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43.13-1B_w-chg1.pdf"
+  },
+  {
+   "title": "TWI, What are the subclasses of magnetic particle indications?",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-are-the-subclasses-of-magnetic-particle-indications"
+  },
+  {
+   "title": "Iowa State University Center for NDE, Radiograph Interpretation: Castings",
+   "url": "https://www.nde-ed.org/NDETechniques/Radiography/TechCalibrations/RadiographInterp_Castings.xhtml"
+  },
+  {
+   "title": "Iowa State University Center for NDE, Radiograph Interpretation: Welds",
+   "url": "https://www.nde-ed.org/NDETechniques/Radiography/TechCalibrations/RadiographInterp.xhtml"
+  },
+  {
+   "title": "TM 1-1500-335-23 / T.O. 33B-1-1, Nondestructive Inspection Methods: types of records and preserving indications",
+   "url": "https://chemical-biological.tpub.com/TM-1-1500-335-23/css/TM-1-1500-335-23_310.htm"
+  },
+  {
+   "title": "NASA/TM-20220013820, survey of NASA's Standard NDE flaw sizes (definitions adapted from NASA-STD-5009B)",
+   "url": "https://ntrs.nasa.gov/api/citations/20220013820/downloads/20220013820.pdf"
+  },
+  {
+   "title": "NASA/TM-20220013822, guidebook for Standard NDE probability of detection studies",
+   "url": "https://ntrs.nasa.gov/api/citations/20220013822/downloads/20220013822.pdf"
+  }
+ ],
+ "related": [
+  {
+   "label": "Relevant indication",
+   "href": "/glossary/relevant-indication"
+  },
+  {
+   "label": "Discontinuity",
+   "href": "/glossary/discontinuity"
+  },
+  {
+   "label": "Interpretation",
+   "href": "/glossary/interpretation"
+  },
+  {
+   "label": "Rejectable indication",
+   "href": "/glossary/rejectable-indication"
+  },
+  {
+   "label": "Digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Calibration reminder",
+   "href": "/free-tools/calibration-reminder"
+  }
+ ]
+}

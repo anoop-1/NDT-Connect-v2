@@ -1,0 +1,403 @@
+{
+ "slug": "magnetic-particle-testing-vs-visual-testing",
+ "methodA": "Magnetic Particle Testing",
+ "methodB": "Visual Testing",
+ "shortA": "MT",
+ "shortB": "VT",
+ "updated": "2026-12-25",
+ "title": "Magnetic Particle Testing vs Visual Testing (MT vs VT)",
+ "metaTitle": "MT vs VT: Magnetic Particle vs Visual Testing",
+ "description": "MT and VT in NDT compared: what each finds, crack detection rates from US government trials, lighting, cost, codes and when a visual check is not enough.",
+ "quickAnswer": "**Visual testing (VT)** comes first on almost every job. It checks size, shape, profile, corrosion and open defects on any material, with little equipment. **Magnetic particle testing (MT)** comes second, where tight cracks matter and the part is ferromagnetic steel. MT turns a crack too fine to see into a visible line of particles. In US tank car trials, trained staff found clearly more weld cracks with MT than by eye in most comparisons. Neither method sees deep inside the part, and MT cannot judge weld size or profile, so one does not replace the other.",
+ "keyFacts": [
+  {
+   "label": "What the letters mean",
+   "value": "MT is magnetic particle testing. VT is visual testing. Both are recognized NDT methods."
+  },
+  {
+   "label": "What each finds",
+   "value": "VT: visible surface conditions and dimensions. MT: surface and slightly subsurface cracks, laps and seams."
+  },
+  {
+   "label": "Materials",
+   "value": "VT: any. MT: ferromagnetic only, so not austenitic stainless steel, aluminum or copper [1]."
+  },
+  {
+   "label": "Fillet weld trial, 1 in cracks",
+   "value": "VT detected 48 and 62 percent for two companies; MT 66 and 69 percent [2]."
+  },
+  {
+   "label": "Usual order",
+   "value": "VT before MT. Fix profile, spatter and undercut first."
+  },
+  {
+   "label": "Certification",
+   "value": "Separate methods. A CWI credential is not an MT Level II."
+  }
+ ],
+ "matrix": {
+  "caption": "Magnetic particle testing vs visual testing",
+  "rows": [
+   [
+    "Tight fatigue crack at a weld toe",
+    "Good, if the field crosses it",
+    "Unreliable; often missed"
+   ],
+   [
+    "Undercut, overlap, poor profile",
+    "May give a confusing indication",
+    "The right method"
+   ],
+   [
+    "Weld size and dimensions",
+    "No",
+    "Yes, with gauges"
+   ],
+   [
+    "Corrosion and mechanical damage",
+    "Not its purpose",
+    "Yes, including extent"
+   ],
+   [
+    "Slightly subsurface flaw",
+    "Sometimes, near the surface [1]",
+    "No"
+   ],
+   [
+    "Internal flaw",
+    "No",
+    "No"
+   ],
+   [
+    "Stainless steel, aluminum, copper",
+    "No [1]",
+    "Yes"
+   ],
+   [
+    "Painted parts",
+    "Thin coatings only, if qualified",
+    "Sees the paint; rust bleeding or cracked paint is a clue"
+   ],
+   [
+    "Equipment",
+    "Yoke or bench, particles, field indicator, suitable light",
+    "Good light, gauges, mirror, magnifier, borescope"
+   ],
+   [
+    "Remote access",
+    "Limited to where the yoke and eye can reach",
+    "Borescopes and cameras extend reach"
+   ],
+   [
+    "Cleaning afterward",
+    "Remove particles; demagnetize if required",
+    "None"
+   ],
+   [
+    "Record",
+    "Photo or sketch of each indication",
+    "Report, measurements, photos or video"
+   ]
+  ]
+ },
+ "chooseA": [
+  "The part is carbon or low alloy steel and cracks are the concern.",
+  "The part sees cyclic load, impact, or a crack-prone welding process.",
+  "VT found a suspicious line and you need to know if it is a crack.",
+  "You must confirm that a ground-out crack is completely gone.",
+  "The code, drawing or client calls for a surface method beyond visual."
+ ],
+ "chooseB": [
+  "You are checking fit-up, weld size, profile, alignment or surface finish.",
+  "The material is not ferromagnetic.",
+  "You need a fast first pass over a large area.",
+  "Corrosion, wear, distortion or damage is the question.",
+  "Access is only possible with a borescope or camera."
+ ],
+ "sections": [
+  {
+   "id": "difference",
+   "h2": "The real difference: contrast",
+   "paragraphs": [
+    "Both methods end with a person looking at a surface. What changes is how easy the flaw is to see. In VT the inspector looks for the crack itself, which may be a dark hairline on dark steel. In MT the steel is magnetized, flux leaks out at the crack, and particles collect there. The mark is wider than the crack and contrasts with the background.",
+    "The Federal Railroad Administration made the same point after its tank car trials. White background paint with dark magnetic powder gave the operator a better chance to separate cracked from uncracked areas [2]. The American Society for Nondestructive Testing (ASNT) describes VT as the simplest and most fundamental form of NDT, often done before more complex methods [3]."
+   ]
+  },
+  {
+   "id": "data",
+   "h2": "How many cracks does each one find?",
+   "paragraphs": [
+    "The tank car trials are useful because the panels had real fatigue cracks at the welds and the technicians used their own companies' procedures. The surfaces were sand blasted, so conditions were better than on a dirty car in service [2]."
+   ],
+   "table": {
+    "caption": "Combined detection rate by crack length in FRA tank car trials, companies A and B [2]",
+    "head": [
+     "Weld and crack length",
+     "VT, A",
+     "VT, B",
+     "MT, A",
+     "MT, B"
+    ],
+    "rows": [
+     [
+      "Fillet, 0.25 in",
+      "36%",
+      "58%",
+      "48%",
+      "52%"
+     ],
+     [
+      "Fillet, 1 in",
+      "48%",
+      "62%",
+      "66%",
+      "69%"
+     ],
+     [
+      "Fillet, 3 in",
+      "57%",
+      "64%",
+      "75%",
+      "79%"
+     ],
+     [
+      "Butt, 0.25 in",
+      "34%",
+      "38%",
+      "27%",
+      "38%"
+     ],
+     [
+      "Butt, 1 in",
+      "43%",
+      "58%",
+      "54%",
+      "81%"
+     ],
+     [
+      "Butt, 3 in",
+      "50%",
+      "73%",
+      "75%",
+      "91%"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "reading",
+   "h2": "Reading those results fairly",
+   "paragraphs": [
+    "The report concluded that dry powder MT detected a higher percentage than direct visual testing on both weld types [2]. The table also shows limits. At a quarter inch, MT had no advantage on butt welds. MT was not perfect at 3 inches either. And company B's butt weld scores came with many false calls, 169 for VT and 68 for MT, which the report flags as skewing the results.",
+    "The lesson is not that MT is guaranteed to find a crack. Operators differed widely in both methods. Training, lighting, cleaning and time on task matter as much as the choice of method."
+   ]
+  },
+  {
+   "id": "bridges",
+   "h2": "What happens to visual detection on real structures",
+   "paragraphs": [
+    "A Purdue University study for the Indiana Department of Transportation tested bridge inspectors on known fatigue cracks. During routine inspection from the ground, 11 inspectors found about 4 percent of the cracks. In arm's-length inspection of painted steel, 30 inspectors averaged 65 percent, with individuals ranging from 31 to 86 percent. The average inspector also made 90 false calls [4].",
+    "In the same painted steel trial, a crack about 1 inch long had an even chance of being found, and it took about 5.5 inches to reach 90 percent [4]. Distance, therefore, matters as much as eyesight. Federal bridge rules reflect this: a hands-on inspection means within arm's length, and it may be supplemented by nondestructive evaluation [5].",
+    "Magnetic particle was not part of that trial, so it does not give a direct MT score. It shows why a visual result of no cracks seen is weak evidence on a fatigue-prone detail."
+   ]
+  },
+  {
+   "id": "vtwins",
+   "h2": "What VT does that MT cannot",
+   "paragraphs": [
+    "It is easy to read crack statistics and undervalue VT. Many weld rejections have nothing to do with cracks. An undersized fillet, missing weld, poor fit-up or excessive reinforcement is found with a gauge and a trained eye. MT will not report any of these."
+   ],
+   "bullets": [
+    "Before welding: joint preparation, root gap, alignment, cleanliness and material identity.",
+    "During welding: root pass, interpass cleaning and sequence.",
+    "After welding: size, profile, undercut, overlap, surface porosity, craters and spatter.",
+    "In service: corrosion, wear, leakage, distortion, loose bolts and impact damage.",
+    "Remote areas: a borescope can look inside pipes, vessels and castings."
+   ]
+  },
+  {
+   "id": "doing",
+   "h2": "Doing each one properly",
+   "paragraphs": [
+    "**For VT**, clean the area and control the light. ASNT material suggests viewing from within 24 inches and at an angle of at least 30 degrees to the surface [3]. The Purdue team recommended a flashlight of at least 100 lumens, 5x and lighted 10x magnifiers, and a wire brush for hands-on work [4]. Low-angle light helps because a crack edge throws a shadow. Our [bolted joint VT example](/tools/ndt-procedure-generator/examples/vt-bolted-joint-aws-d1-1) shows how to write this down.",
+    "**For MT**, the field must cross the crack. Magnetize in two directions roughly at right angles, apply particles while the field is on for the continuous technique, and confirm the field with a suitable indicator. TWI warns that field strength is sometimes uncertain, that thick paint is a problem and that spurious indications are likely [1]. See the [structural weld MT example](/tools/ndt-procedure-generator/examples/mt-structural-weld-aws-d1-1) and the [field strength calculator](/tools/mt-field-strength).",
+    "Lighting differs by particle type. Visible particles need strong white light. Fluorescent particles need a darkened area and an ultraviolet lamp of verified intensity. Follow the written procedure for both values."
+   ]
+  },
+  {
+   "id": "order",
+   "h2": "Why VT comes before MT",
+   "paragraphs": [
+    "The usual sequence is clean, look, correct, look again, then magnetize. There are practical reasons for it."
+   ],
+   "bullets": [
+    "Undercut and sharp corners can hold particles and look like cracks, so correct them first.",
+    "A weld that fails on size will be rewelded, which wastes an MT done too early.",
+    "VT shows where the geometry will make the field weak or the yoke legs lift.",
+    "Open cracks found by eye can be sent straight to repair, with MT used to trace the ends.",
+    "Some steels need a delay after welding before final testing, because hydrogen cracks may form later. The code or procedure sets the time."
+   ]
+  },
+  {
+   "id": "scenarios",
+   "h2": "Four common jobs and what to choose",
+   "paragraphs": [
+    "The general rules are easier to apply to a specific part. In each case the governing code or client specification still decides."
+   ],
+   "table": {
+    "caption": "Typical jobs and a sensible combination",
+    "head": [
+     "Job",
+     "Start with",
+     "Then"
+    ],
+    "rows": [
+     [
+      "New structural fillet welds",
+      "VT of every weld with gauges",
+      "MT on the joints and percentages the drawing names"
+     ],
+     [
+      "Crane hook or lifting lug",
+      "VT for wear, twist and throat opening",
+      "MT for fatigue cracks at periodic inspection, after removing paint and grease"
+     ],
+     [
+      "Fatigue-prone bridge or machine detail",
+      "Close VT at arm's length",
+      "MT at any suspect line, and at known hot spots even when nothing is seen"
+     ],
+     [
+      "Stainless steel piping weld",
+      "VT",
+      "Penetrant testing, because MT will not work on austenitic grades [1]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "weathering",
+   "h2": "Rust and rough steel hide cracks from the eye",
+   "paragraphs": [
+    "Surface texture changes the result. In the Purdue work, inspectors examining weathering steel specimens at arm's length found only about 11 percent of the cracks, and six of the 11 inspectors found none [4]. The brown, uneven patina on that steel gives a crack nothing to stand out against.",
+    "MT can help on such surfaces, but only after preparation. Loose rust and scale hold particles and dull the indication, so the area is cleaned to sound metal and often given a thin white contrast coat. Wipe that coat on evenly, let it dry, and remove it afterward. If heavy cleaning would damage a protective finish, agree on the repair of that finish before work starts."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "What rules and codes ask for",
+   "paragraphs": [
+    "Codes generally require visual inspection of all welds and add MT for selected joints, percentages or load categories. The engineer's drawing, not the inspector's preference, sets the extent.",
+    "Tank car rules are more flexible than most. 49 CFR 180.509 lists penetrant, radiographic, magnetic particle, ultrasonic and visual inspection as permitted methods for structural integrity checks of specified welds, using one or more of them [6]. Overhead crane rules go the other way. OSHA's 29 CFR 1910.179 calls for daily visual inspection of hooks for deformation or cracks, plus a monthly inspection with a certification record [7]. It does not name MT in that item, though manufacturers and site rules often add it.",
+    "When a specification says only visually inspect, ask whether cracking is a credible failure. If it is, agree on MT for those locations in writing."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "Cost, time and scope",
+   "paragraphs": [
+    "VT costs less per weld because it needs little equipment and no consumables. A Federal Aviation Administration report calls it quick and inexpensive, but says it lacks the sensitivity of other surface methods [8]. MT adds particles, a power source or battery yoke, cleaning and more time at each location.",
+    "On most sites, access costs more than either method. If scaffold or rope access is already in place, adding MT to critical welds is usually a small increase compared with returning later. Ask for separate unit rates for VT and MT, and use the [weld sampling planner](/tools/weld-nde-sampling-planner) or the [RFQ builder](/tools/ndt-rfq-builder) to define quantities.",
+    "A clear scope lists weld numbers, the percentage for each method, surface condition, who cleans, particle type, acceptance standard, and what happens when a crack is found."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Qualifications for MT and VT",
+   "paragraphs": [
+    "VT and MT are certified separately. A welding inspector credential, such as AWS CWI, covers visual weld inspection and more, but does not certify someone in MT. An MT Level II likewise is not automatically a visual weld inspector. Many inspectors hold both, and NDT training courses often teach them close together.",
+    "In the United States, employers commonly certify under SNT-TC-1A or CP-189. ISO 9712 is a different system, with certificates from an independent body. Check that each person's certificate names the method, level and expiry date. The [CWI and visual testing pathway](/learn/cert-record-cwi-visual-testing-pathway) explains the visual side, and the [certificate manager](/free-tools/certificate-manager) helps track renewals and eye examinations."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What do VT and MT mean in NDT?",
+   "a": "VT is visual testing: examining a surface by eye, with or without optical aids. MT is magnetic particle testing: magnetizing steel so that iron particles gather at cracks."
+  },
+  {
+   "q": "Is MT more sensitive than VT?",
+   "a": "For tight cracks in ferromagnetic steel, usually yes. In FRA tank car trials MT detected 66 to 69 percent of 1 inch fillet weld cracks and direct visual 48 to 62 percent [2]. For size and profile, VT is the correct method."
+  },
+  {
+   "q": "Can MT replace visual inspection?",
+   "a": "No. MT does not measure weld size, profile, alignment or corrosion. Codes normally expect the visual inspection to be done and accepted first."
+  },
+  {
+   "q": "Can MT be done through paint?",
+   "a": "Sometimes, through a thin coating and where the procedure has been qualified for it. TWI states that MT is not suitable with thick paint [1]."
+  },
+  {
+   "q": "How is an MT test carried out?",
+   "a": "Clean the part, magnetize it, apply particles, inspect under the right light, then repeat with the field turned about 90 degrees. Record indications, clean the part, and demagnetize it if required."
+  },
+  {
+   "q": "Which one works on stainless steel?",
+   "a": "VT works on any material. MT does not work on austenitic stainless steel [1]. Penetrant testing is the common choice for surface cracks there."
+  },
+  {
+   "q": "Does either method find internal defects?",
+   "a": "No, apart from flaws just under the surface that MT may reveal. Use ultrasonic or radiographic testing for the inside of a weld."
+  }
+ ],
+ "related": [
+  {
+   "label": "Magnetic particle testing method",
+   "href": "/methods/magnetic-particle-testing"
+  },
+  {
+   "label": "Visual testing method",
+   "href": "/methods/visual-testing"
+  },
+  {
+   "label": "Penetrant vs visual testing",
+   "href": "/compare/penetrant-testing-vs-visual-testing"
+  },
+  {
+   "label": "MT vs penetrant testing",
+   "href": "/compare/magnetic-particle-testing-vs-penetrant-testing"
+  },
+  {
+   "label": "MT vs phased array UT",
+   "href": "/compare/magnetic-particle-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "Weld inspection guide",
+   "href": "/blog/weld-inspection-complete-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "TWI: Advantages and disadvantages of magnetic particle inspection",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-are-the-advantages-and-disadvantages-of-magnetic-particle-inspection-mpi-in-non-destructive-examination-nde"
+  },
+  {
+   "title": "Federal Railroad Administration, DOT/FRA/ORD-16/13: Probability of Detection Evaluation Results for Railroad Tank Cars (PDF)",
+   "url": "https://rosap.ntl.bts.gov/view/dot/31185/dot_31185_DS1.pdf"
+  },
+  {
+   "title": "ASNT: Visual Testing method overview",
+   "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/visual-testing"
+  },
+  {
+   "title": "Purdue University and INDOT, FHWA/IN/JTRP-2019/21: Probability of Detection Study for Visual Inspection of Steel Bridges, Volume I (PDF)",
+   "url": "https://rosap.ntl.bts.gov/view/dot/55508/dot_55508_DS1.pdf"
+  },
+  {
+   "title": "LII: 23 CFR 650.305, bridge inspection definitions",
+   "url": "https://www.law.cornell.edu/cfr/text/23/650.305"
+  },
+  {
+   "title": "LII: 49 CFR 180.509, Requirements for inspection and test of specification tank cars",
+   "url": "https://www.law.cornell.edu/cfr/text/49/180.509"
+  },
+  {
+   "title": "LII: 29 CFR 1910.179, Overhead and gantry cranes",
+   "url": "https://www.law.cornell.edu/cfr/text/29/1910.179"
+  },
+  {
+   "title": "Federal Aviation Administration, DOT/FAA/CT-91/5: Current Nondestructive Inspection Methods for Aging Aircraft (PDF)",
+   "url": "https://rosap.ntl.bts.gov/view/dot/93243/dot_93243_DS1.pdf"
+  }
+ ]
+}

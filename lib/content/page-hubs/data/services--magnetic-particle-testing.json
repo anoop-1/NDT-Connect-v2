@@ -1,0 +1,347 @@
+{
+ "slug": "services--magnetic-particle-testing",
+ "path": "/services/magnetic-particle-testing",
+ "section": "services",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "NDT services",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "Magnetic Particle Testing (MT) Services: Bench, Yoke and Field Work, and How to Order Each",
+ "metaTitle": "Magnetic Particle Testing (MT) Services: How to Order",
+ "description": "Buying magnetic particle testing: bench or yoke, MT weld inspection timing, paint limits, demagnetization, procedure checks, cost drivers and records.",
+ "quickAnswer": "Magnetic particle testing (MT, MPT or MPI) finds cracks, laps, seams and other flaws at or just below the surface of ferromagnetic steel and iron. You can buy it three ways: a **wet fluorescent bench** for machined and forged parts, a **portable yoke crew** for welds and structures, or **field wet fluorescent MT** for fine service cracks. Before you ask for a price, confirm the material is magnetic, name the code and acceptance criteria, say whether paint stays on, and state whether parts must be demagnetized [1][2][3].",
+ "keyTakeaways": [
+  "A magnet that sticks is a quick first check. Austenitic stainless steel, aluminum and copper cannot be tested with MT [3].",
+  "Each area needs magnetizing in two directions about 90 degrees apart, because a crack lying along the field can be missed [1][4].",
+  "MT straight after welding can be too early. Hold times for delayed cracking vary by standard and steel grade [6].",
+  "Demagnetization is not automatic. One public laboratory procedure treats it as optional unless the requester asks for it [1].",
+  "Paint does not always have to come off, but the provider must show the test still works through it [1]."
+ ],
+ "sections": [
+  {
+   "id": "three",
+   "h2": "Three MT services that get quoted as one",
+   "paragraphs": [
+    "\"MT inspection\" on an enquiry can mean very different equipment and very different sensitivity. Decide which one you need, or describe the job well enough for the provider to say. For the physics and the step-by-step technique, see the [magnetic particle method page](/methods/magnetic-particle-testing).",
+    "Magnaflux, which makes the materials, describes the trade: particles in a liquid stay mobile longer, so they find smaller leakage fields on smooth surfaces and suit complex shapes. Dry powder suits rough surfaces such as unground welds and rough castings, and can be used on hot surfaces [3]."
+   ],
+   "table": {
+    "caption": "Choosing between bench, yoke and field wet fluorescent MT",
+    "head": [
+     "Point",
+     "Wet fluorescent bench",
+     "Yoke with visible particles",
+     "Field wet fluorescent"
+    ],
+    "rows": [
+     [
+      "Typical work",
+      "Shafts, gears, pins, fasteners, forgings",
+      "Structural and pipe welds, lifting gear, castings",
+      "Vessel internals, fatigue-prone welds, repairs"
+     ],
+     [
+      "Where",
+      "Provider shop",
+      "Your shop or site",
+      "Your site, area darkened"
+     ],
+     [
+      "Lighting",
+      "UV-A lamp in a booth; one procedure caps white light at 2 footcandles [1]",
+      "White light at the surface",
+      "UV-A lamp plus tenting or night work"
+     ],
+     [
+      "What limits it",
+      "Part length, weight and shape",
+      "Access for both yoke positions",
+      "Darkness, cleaning, ventilation"
+     ],
+     [
+      "Main cost unit",
+      "Per part or lot",
+      "Crew shift",
+      "Crew shift plus surface preparation"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "material",
+   "h2": "Check the material before you send a purchase order",
+   "paragraphs": [
+    "MT only works if the part can be magnetized. It covers plain and low-alloy steels, cast steel and cast iron, cobalt and nickel. It does not cover austenitic stainless steel, aluminum, copper, plastics or composites [3]. TWI adds that joints between ferritic and austenitic steel cannot be tested this way, even though one side is magnetic [4].",
+    "This matters most on mixed scopes. A pipe spool order may hold carbon steel, chrome-moly and stainless welds. Mark each weld with its material so that the stainless ones are quoted for penetrant testing instead. Our [MT and PT comparison](/compare/magnetic-particle-testing-vs-penetrant-testing) explains the choice. If the concern is a flaw deep in the wall, buy ultrasonic or radiographic testing. TWI puts the depth reach of rectified half-wave current with prods at up to perhaps 1 mm below the surface [4]."
+   ]
+  },
+  {
+   "id": "welds",
+   "h2": "MT weld inspection: timing, coverage and stage",
+   "paragraphs": [
+    "**Timing.** Hydrogen cracks can appear after a weld has cooled. TWI's survey of standards shows how much the required delay varies. BS EN 1011-2 generally calls for at least 16 hours, and the 2010 edition of AWS D1.1 called for at least 48 hours for A514, A517 and A709 Grade 100 steels while allowing testing at ambient temperature for other grades. The DNV offshore standard of the same year used 48 hours for structural welds [6]. These are older editions, so take the hold time from the edition in your contract and write it into the order.",
+    "**Coverage.** Say whether the test covers the weld only, or the weld plus base metal. The Los Alamos National Laboratory procedure needs a clean area at least one inch to either side [1]. A yoke must be placed twice at each location, along and across the weld [4], with 25% overlap in the Los Alamos method [1]. If a gusset or flange blocks one yoke position, the crew cannot test in both directions there, so point out tight geometry before bidding.",
+    "**Stage.** Back-gouges, root passes, finished welds and repairs are separate visits. State which ones you want. If hot welds are to be tested between passes, tell the provider. Los Alamos limits wet materials to 120°F, allows visible dry powder up to 600°F, and requires a Level III or subject expert to be consulted above 120°F because some alloys crack as they cool [1]."
+   ]
+  },
+  {
+   "id": "inservice",
+   "h2": "In-service MT: hooks, vessels and bridges",
+   "paragraphs": [
+    "**Lifting gear.** OSHA's overhead crane rule requires a visual check of hooks for deformation or cracks every day and a monthly inspection with a signed record. Hooks found with cracks are to be discarded [7]. The passages we read ask for visual inspection, not MT. MT is therefore usually an owner, manufacturer or engineering decision, for example to settle whether a line on a hook is a crack. Give the lab the hook identity and the maker's criteria.",
+    "**Refinery vessels.** Internal wet fluorescent MT is a common way to look for cracking in wet hydrogen sulfide service. There is a catch. A test program sponsored by the American Petroleum Institute found that removing the protective surface film to do the test can increase hydrogen permeation and lead to new cracking [8]. Have a corrosion engineer approve the blasting plan, the area and what happens before the vessel returns to service.",
+    "**Bridges and sign structures.** The Federal Highway Administration (FHWA) describes MT as low cost and widely available for fabrication welds and service cracks. It normally uses dry powder on steel bridge parts and removes the coating first. It warns that mechanical paint removal can close over a crack opening [5]."
+   ]
+  },
+  {
+   "id": "paint",
+   "h2": "Can the paint stay on?",
+   "paragraphs": [
+    "Public sources give different answers, which is why the question belongs in your enquiry. Magnaflux says a coating under 50 µm (about 0.002 in) will not affect the test, and thicker coatings can reduce sensitivity [3]. Los Alamos does not demand paint removal unless its Level II or III thinks it necessary. Its check is practical: paint the lift weight with the same paint at the same thickness and show that the yoke can still lift it [1]. FHWA's description removes coatings, partly because flaws in the paint can trap particles and give false indications [5].",
+    "For a buyer, the steps are simple. Measure and state the coating thickness. Ask the provider how it will prove the technique on that thickness. Then price stripping and recoating as an option, so the decision can be made without a second bid. Do not accept \"we always test through paint\" without evidence."
+   ]
+  },
+  {
+   "id": "demag",
+   "h2": "Demagnetization: say yes or no in the order",
+   "paragraphs": [
+    "Residual magnetism can attract chips, disturb a later weld or upset nearby instruments. Yet the Los Alamos procedure makes demagnetization of yoke-tested items optional unless the requester or Level III requires it [1]. If your order is silent, you may not get it.",
+    "Ask for it when parts will be machined, welded, plated, assembled with bearings or fitted near sensors. Give a limit and the instrument to be used. A pocket field indicator gives only a relative reading, and Los Alamos calls for a calibrated Hall-effect device or field indicator when a specific value is required [1]. Also ask about the state of parts on arrival, since magnetism left over from welding can weaken the test or create false indications [3]."
+   ]
+  },
+  {
+   "id": "note",
+   "h2": "Writing the inspection note for parts",
+   "paragraphs": [
+    "NASA's 2026 magnetic particle specification is a good free model, even for non-aerospace buyers. It says the drawing or order must state the acceptance criteria and the stage of manufacture. Where criteria differ by area, the drawing should be zoned. If quantity and coverage are not given, every part gets 100% coverage [2]. A usable note follows this pattern:",
+    "**\"Magnetic particle inspect 100% per [specification and revision], wet fluorescent, continuous method, after final grinding and before coating. Accept per [document, class]; zone A [limit], zone B [limit]. Demagnetize to [value]. Clean and apply rust protection. Certificate to list serial numbers.\"**",
+    "Sequence matters more than wording. NASA places final MT after every operation that can create surface or near-surface flaws, including heat treating, plating, grinding, straightening and proof loading. In general it wants parts tested before coatings. High-strength parts that are electroplated are the exception: components at 180 ksi or more, and fasteners at 160 ksi or more, are inspected after plating [2]. These are NASA rules, so check your own specification."
+   ]
+  },
+  {
+   "id": "scope",
+   "h2": "Scope checklist for an MT quote",
+   "paragraphs": [
+    "Send these with the first enquiry. The [NDT RFQ builder](/tools/ndt-rfq-builder) can hold them in one place."
+   ],
+   "bullets": [
+    "**Material grade and heat-treat condition**, with any stainless or dissimilar items listed separately.",
+    "**Quantity and size**: heaviest and longest part, or a weld list with joint type, size and length.",
+    "**Specification, edition and acceptance criteria.** The lab compares results with the criteria you supply [1].",
+    "**Technique, if restricted**: AC yoke only, no prods, fluorescent required. Prods pass current into the part and can leave an arc mark if contact is poor [4]; Los Alamos does not permit them [1].",
+    "**Surface condition**: as-welded, ground, painted (with thickness), galvanized, rusted or oily.",
+    "**Surface temperature** and earliest test time after welding.",
+    "**Access**: height, scaffold, confined space, power supply, hot work permits.",
+    "**Demagnetization, post-cleaning and rust protection.** Water-based materials call for quick drying to avoid corrosion [3].",
+    "**What happens to rejects**: stop, mark and continue, or explore by grinding with approval."
+   ]
+  },
+  {
+   "id": "procedure",
+   "h2": "What to look for in the MT test procedure",
+   "paragraphs": [
+    "Ask for the written procedure and one completed process control sheet. The figures below come from one public procedure, written for one laboratory. Use them to judge whether a bidder's document covers the same ground, not as limits for your job."
+   ],
+   "table": {
+    "caption": "MT procedure checks, using a Los Alamos procedure as the example [1]",
+    "head": [
+     "Item",
+     "What that procedure says",
+     "What to ask your provider"
+    ],
+    "rows": [
+     [
+      "Yoke lifting force",
+      "10 lb for AC and 40 lb for DC at maximum pole spacing, verified within 12 months",
+      "Show the last lift record for the yoke in use"
+     ],
+     [
+      "Field direction and strength",
+      "Two directions; pie gauge used to verify the field",
+      "How is the field checked on my geometry?"
+     ],
+     [
+      "Timing of particles",
+      "Applied while the field is on, held at least two seconds",
+      "Continuous or residual method?"
+     ],
+     [
+      "UV-A intensity",
+      "At least 1,000 µW/cm² at the part",
+      "Meter ID and calibration date"
+     ],
+     [
+      "Visible light",
+      "Minimum raised from 50 to 100 footcandles in the 2025 revision",
+      "Reading taken at the test surface"
+     ],
+     [
+      "Bath strength",
+      "0.3 to 0.5 mL settled in a 100 mL tube",
+      "Today's settling result"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "procedure2",
+   "h2": "Field checks differ by specification",
+   "paragraphs": [
+    "Do not assume one shop's evidence satisfies another customer. Los Alamos uses a pie gauge to confirm the field. NASA says pie gauges are not acceptable for verifying field strength and requires notched shims, called quantitative quality indicators, placed on the part [2]. If you supply aerospace customers, ask to see shims in use. For general welding, the [yoke lift test log](/blog/mt-yoke-lift-test-log) shows what a simple record should contain."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "What moves the price",
+   "paragraphs": [
+    "We found no reliable public US price for contract MT, so none is given here. Compare bids on the items below, and use the [NDT inspection cost guide](/blog/ndt-inspection-cost-guide) for general budgeting."
+   ],
+   "bullets": [
+    "**Setups per part.** Circular and lengthwise fields are separate shots, and awkward shapes may need more than two [9].",
+    "**Lot size and handling.** Heavy parts need lifting; tiny lots may meet a minimum charge.",
+    "**Preparation**: degreasing, paint stripping, grinding of rough welds.",
+    "**Fluorescent work on site**, because of tenting or night shifts.",
+    "**Demagnetizing, cleaning and preserving.**",
+    "**Part-specific techniques**, which need setup time on the first order.",
+    "**Crew time lost** to permits, scaffolds and welds that are not ready or still inside the hold time.",
+    "**Return trips** for repairs. Ask for a rate now."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "People and shop approvals",
+   "paragraphs": [
+    "Most US providers certify technicians through the employer. SNT-TC-1A is a guideline, and the employer's written practice is what governs [10]. Aerospace work normally names NAS 410: NASA requires at least Level 2 under it for acceptance inspection of its higher-class hardware, and does not let a Level 1 accept or reject [2]. Ask for the MT certificate, the current eye exam and the written practice behind them. You can track expiry dates in the free [certificate manager](/free-tools/certificate-manager).",
+    "For aerospace parts, ask whether your customer requires Nadcap. It is an industry accreditation program that includes nondestructive testing, and many aerospace and defense companies make it a condition of business [11]. Check that the scope lists magnetic particle by name."
+   ]
+  },
+  {
+   "id": "records",
+   "h2": "Records, disputes and limits",
+   "paragraphs": [
+    "MT leaves no automatic record. TWI suggests photographs with a scale and reference markers, and notes that an indication can be lifted off on clear tape [4]. Ask for a report with part or weld ID, procedure revision, yoke or bench ID, current type, particle type and batch, light readings, surface condition, areas not tested, each indication's location and length, demagnetization result, and the name and level of the technician.",
+    "Expect some indications that are not flaws. A change in magnetic properties at the heat-affected zone, or between two metals, can draw a clear line. TWI suggests dressing the surface and following with penetrant to decide [4]. Agree on that step in advance.",
+    "Finally, an indication's length is what is compared with the limit, not the size of the flaw below it, and it can be larger than the flaw [1]. MT will not give you crack depth for an engineering assessment. If depth matters, order ultrasonic sizing as a follow-up."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is MT testing in NDT?",
+   "a": "MT stands for magnetic particle testing. A part is magnetized, fine iron particles are applied, and they gather where a flaw disturbs the field. MPI, MPT and mag particle inspection are other names for it."
+  },
+  {
+   "q": "Which materials can be tested with MT?",
+   "a": "Ferromagnetic ones: most carbon and low-alloy steels, cast iron, nickel and cobalt. Austenitic stainless steel, aluminum and copper cannot be tested [3]."
+  },
+  {
+   "q": "How soon after welding can MT be done?",
+   "a": "It depends on the code, steel grade and thickness. Published examples range from testing at ambient temperature to waiting 48 hours for high-strength grades [6]. Follow the edition in your contract."
+  },
+  {
+   "q": "Is magnetic particle testing better than penetrant testing?",
+   "a": "For magnetic steel it can also show flaws slightly below the surface and needs less careful pre-cleaning. For stainless steel, aluminum and other nonmagnetic metals, penetrant is the choice."
+  },
+  {
+   "q": "Can MT be done through paint?",
+   "a": "Sometimes. Thin coatings may be acceptable if the provider demonstrates the technique on the same thickness. Thick paint reduces sensitivity and normally has to be removed [1][3]."
+  },
+  {
+   "q": "Do parts need to be demagnetized after MT?",
+   "a": "Only if your specification or use requires it, so say so in the order. Ask for it before machining, welding or assembly near bearings and sensors."
+  },
+  {
+   "q": "What does an MT test procedure include?",
+   "a": "Scope, personnel level, equipment, particle type, surface preparation, field direction and strength checks, lighting, sequence, evaluation, demagnetization, cleaning and reporting [1]."
+  }
+ ],
+ "references": [
+  {
+   "title": "Los Alamos National Laboratory: ITM-1306-NDE-MT-101 Rev. 0.1, Magnetic particle inspection",
+   "url": "https://engstandards.lanl.gov/esm/welding/vol6/ITM-1306-NDE-MT-101.pdf"
+  },
+  {
+   "title": "NASA Johnson Space Center: PRC-6505 Rev. F, Process specification for magnetic particle inspection (2026)",
+   "url": "https://www.nasa.gov/wp-content/uploads/2026/11/prc-6505-rev-f.pdf"
+  },
+  {
+   "title": "Magnaflux: FAQs, Magnetic particle inspection",
+   "url": "https://magnaflux.com/Magnaflux/Resources/FAQs/FAQs--Magnetic-Particle-Inspection"
+  },
+  {
+   "title": "TWI Job Knowledge 122: Liquid penetrant and magnetic particle inspection",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/non-destructive-examination-nde-part-1-liquid-penetrant-and-magnetic-particle-inspection-122"
+  },
+  {
+   "title": "FHWA InfoTechnology: Magnetic particle testing (MT) for bridges",
+   "url": "https://infotechnology.fhwa.dot.gov/magnetic-particle-testing-mt/"
+  },
+  {
+   "title": "TWI: Which standards stipulate delay time before inspecting welds?",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-which-standards-stipulate-delay-time-before-inspecting-welds"
+  },
+  {
+   "title": "29 CFR 1910.179, Overhead and gantry cranes (Cornell Legal Information Institute)",
+   "url": "https://www.law.cornell.edu/cfr/text/29/1910.179"
+  },
+  {
+   "title": "Inspectioneering Journal: Wet H2S cracking in steel vessels, Part 1, evaluation of WFMPT techniques",
+   "url": "https://inspectioneering.com/journal/1995-05-01/59/wet-h2s-cracking-in-steel-vess"
+  },
+  {
+   "title": "NASA Preferred Reliability Practice PT-TE-1425: Magnetic particle testing of aerospace materials",
+   "url": "https://extapps.ksc.nasa.gov/Reliability/Documents/Preferred_Practices/1425.pdf"
+  },
+  {
+   "title": "ASNT Materials Evaluation (July 2024), page 57: SNT-TC-1A, CP-105 and CP-189 compared",
+   "url": "https://source.asnt.org/22d6m27/59"
+  },
+  {
+   "title": "Performance Review Institute: The Nadcap program",
+   "url": "https://www.p-r-i.org/nadcap"
+  }
+ ],
+ "related": [
+  {
+   "label": "Magnetic particle testing method page",
+   "href": "/methods/magnetic-particle-testing"
+  },
+  {
+   "label": "MT vs PT",
+   "href": "/compare/magnetic-particle-testing-vs-penetrant-testing"
+  },
+  {
+   "label": "MT field strength tool",
+   "href": "/tools/mt-field-strength"
+  },
+  {
+   "label": "MT coil amperage tool",
+   "href": "/tools/mt-coil-amperage"
+  },
+  {
+   "label": "MT vs eddy current testing",
+   "href": "/compare/magnetic-particle-testing-vs-eddy-current-testing"
+  },
+  {
+   "label": "NDT RFQ builder",
+   "href": "/tools/ndt-rfq-builder"
+  }
+ ]
+}

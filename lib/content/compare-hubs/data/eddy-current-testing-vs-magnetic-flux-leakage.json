@@ -1,0 +1,359 @@
+{
+ "slug": "eddy-current-testing-vs-magnetic-flux-leakage",
+ "methodA": "Eddy Current Testing",
+ "methodB": "Magnetic Flux Leakage",
+ "shortA": "ET",
+ "shortB": "MFL",
+ "updated": "2026-12-25",
+ "title": "Eddy Current Testing vs Magnetic Flux Leakage: Tubes, Tank Floors and Pipelines Compared",
+ "metaTitle": "Eddy Current vs MFL (and IRIS): Which Method to Use",
+ "description": "Eddy current vs magnetic flux leakage: which suits stainless or carbon steel tubes, tank floors and pipelines, how each sizes wall loss, and where IRIS fits.",
+ "quickAnswer": "Let the metal decide first. Use **eddy current testing (ET)** for non-magnetic tubes such as stainless steel, brass, copper-nickel and titanium, and for surface cracks in any conductive metal. Use **magnetic flux leakage (MFL)** for fast corrosion screening of carbon steel: tank floors, pipelines and finned air-cooler tubes. Conventional eddy current does not work through the wall of ferromagnetic tubes, where remote field testing, near field testing, MFL and IRIS take over [3]. MFL finds metal loss quickly but sizes it roughly, so important indications are normally checked with ultrasonics [10].",
+ "keyFacts": [
+  {
+   "label": "Works on",
+   "value": "ET: conductive metals. MFL: ferromagnetic metals only, in practice mostly carbon steel [5]."
+  },
+  {
+   "label": "Best at",
+   "value": "ET: cracks, pits and wear in non-magnetic tubing. MFL: corrosion and pitting over large steel areas."
+  },
+  {
+   "label": "Main weakness",
+   "value": "ET: shallow penetration, and noise from permeability changes in steel [2]. MFL: depth sizing depends on defect shape [9]."
+  },
+  {
+   "label": "Couplant",
+   "value": "Neither needs one. IRIS, the ultrasonic alternative for tubes, needs the tube flooded with water [7]."
+  },
+  {
+   "label": "Tank floors",
+   "value": "MFL screens at up to about 1 m/s, with ultrasonic checks of remaining thickness [14]."
+  },
+  {
+   "label": "Pipelines",
+   "value": "MFL tools find and measure metal loss; axial cracks need another tool type [1]."
+  }
+ ],
+ "matrix": {
+  "caption": "Eddy current testing vs magnetic flux leakage: practical comparison",
+  "rows": [
+   [
+    "What it measures",
+    "Change in coil impedance as eddy currents are disturbed [6]",
+    "Magnetic field leaking out of a saturated wall at metal loss [1]"
+   ],
+   [
+    "Material",
+    "Any conductive metal; ferromagnetic steel needs a variant technique",
+    "Ferromagnetic steel only"
+   ],
+   [
+    "Stainless, brass, copper-nickel, titanium tubes",
+    "First choice",
+    "Not applicable to non-magnetic alloys"
+   ],
+   [
+    "Carbon steel tubes",
+    "Only through variants such as remote field or partial saturation",
+    "Possible; good sensitivity to pitting [5]"
+   ],
+   [
+    "Aluminum-finned carbon steel tubes",
+    "Partial saturation or near field variants, screening only [4]",
+    "Screening only, no reliable sizing [4]"
+   ],
+   [
+    "Surface cracks",
+    "Strong, including through thin non-conductive coatings",
+    "Weak unless the crack is favorably oriented and open"
+   ],
+   [
+    "Tank floor corrosion",
+    "Not the usual tool",
+    "Standard screening method"
+   ],
+   [
+    "Wall loss sizing",
+    "Good on non-magnetic tubes with a matching reference tube",
+    "Estimate; affected by shape, saturation and coating [9]"
+   ],
+   [
+    "Near or far side",
+    "Phase analysis helps separate inside from outside flaws",
+    "MFL alone cannot tell top from bottom on a tank floor [11]"
+   ],
+   [
+    "Cleaning",
+    "Probe must pass; light scale is often tolerated",
+    "Debris and scale lift the sensors and must be removed"
+   ],
+   [
+    "Equipment handling",
+    "Light probes",
+    "Strong magnets; heavier to push, pull and lift"
+   ],
+   [
+    "Speed",
+    "Fast",
+    "Fast, but signal depends on pull speed [4]"
+   ]
+  ]
+ },
+ "chooseA": [
+  "The tubes or parts are non-magnetic: austenitic stainless, brass, copper-nickel, titanium, aluminum or Inconel.",
+  "You are looking for surface or near-surface cracks rather than general corrosion.",
+  "You need to separate inside from outside flaws in condenser or chiller tubing.",
+  "You also want conductivity, coating thickness or alloy sorting from the same family of instruments.",
+  "The part is small, curved or finished, and strong magnets would be a problem."
+ ],
+ "chooseB": [
+  "The job is a carbon steel tank floor and the question is where the corrosion is.",
+  "A long steel pipeline needs an in-line survey for metal loss.",
+  "The tubes are finned carbon steel and cannot be cleaned well enough for IRIS.",
+  "You need high coverage quickly and have ultrasonics available to prove up the worst areas.",
+  "Pitting, not cracking, is the expected damage."
+ ],
+ "sections": [
+  {
+   "id": "principle",
+   "h2": "Same family, different physics",
+   "paragraphs": [
+    "Both are electromagnetic methods, and that is why they get confused. ASNT groups eddy current, remote field, pulsed eddy current and alternating current field measurement under electromagnetic testing, the method usually abbreviated ET [13]. Flux leakage is treated as a method of its own.",
+    "In eddy current testing, a coil carrying alternating current creates a changing magnetic field. That field induces small circulating currents in the metal. A crack, a pit or a change in the alloy disturbs those currents, and the instrument reads the effect as a change in coil impedance [6].",
+    "In flux leakage testing, a powerful magnet saturates the steel. While the wall is uniform, the flux stays inside. Where metal is missing, the remaining wall cannot carry it all, and some leaks out to sensors placed between the poles [5]. There are no induced currents to interpret. The question is simply how much field escapes, and where.",
+    "The difference has a practical result. Eddy current responds to anything that changes current flow, including permeability, lift-off and edges. Flux leakage responds mainly to missing steel. One is sensitive and fussy; the other is robust and coarse."
+   ]
+  },
+  {
+   "id": "steel",
+   "h2": "Why carbon steel defeats ordinary eddy current",
+   "paragraphs": [
+    "Penetration depends on frequency, conductivity and permeability. The usual expression puts the standard depth of penetration at 500 divided by the square root of frequency times conductivity times relative permeability, in millimeters, and at that depth the current has fallen to about 37 percent of its surface value [2].",
+    "Put in round, assumed numbers to see the effect. For austenitic stainless with a conductivity near 1.4 m/Ω·mm² and a permeability of 1, a 100 kHz probe reaches about 1.3 mm, enough for a thin tube wall. For carbon steel with a conductivity of 5 and an assumed permeability of 100, even 10 kHz gives only about 0.2 mm. The far side of the wall is invisible. Try your own values in the [skin depth calculator](/tools/ec-skin-depth) and the [frequency selector](/tools/ec-frequency).",
+    "There is a second problem. Permeability in steel varies from place to place, and TWI notes that the resulting noise makes eddy current inspection of ferrous material difficult unless it is countered by magnetic saturation, multi-frequency work or differential coils [2]. Surface crack detection in steel is still practical, because a crack is at the surface. Measuring back-wall corrosion with an ordinary probe is not."
+   ]
+  },
+  {
+   "id": "tubes",
+   "h2": "Heat exchanger tubes: choose by alloy, then by fin",
+   "paragraphs": [
+    "Most searches that compare these methods come from tube inspection, so here is the short version. Non-ferrous tubes, along with stainless and Inconel, are normally tested with eddy current. Carbon steel tubes are tested with remote field, near field, flux leakage or IRIS, often in combination [15].",
+    "For bare carbon steel tubes, one manufacturer of all these systems says remote field testing is generally preferred over MFL and IRIS, because it sizes defects, tolerates less cleaning and runs quickly [3]. For aluminum-finned tubes the fins rule out remote field. MFL, partial saturation eddy current and near field testing are all used there, but the same manufacturer states that none of them sizes the defects [4]. These are vendor statements, although they match common practice."
+   ],
+   "table": {
+    "caption": "Starting point for tube inspection by tube type",
+    "head": [
+     "Tube",
+     "First screen",
+     "Prove-up"
+    ],
+    "rows": [
+     [
+      "Austenitic stainless, titanium, brass, copper-nickel",
+      "Conventional eddy current, bobbin probe",
+      "Array probe or IRIS on selected tubes"
+     ],
+     [
+      "Carbon steel, bare",
+      "Remote field testing",
+      "IRIS on tubes near the plugging limit"
+     ],
+     [
+      "Carbon steel, aluminum fins",
+      "Near field testing or MFL",
+      "IRIS if the bore can be cleaned"
+     ],
+     [
+      "Ferritic or duplex stainless",
+      "Ask for a trial; magnetic saturation may be needed",
+      "IRIS"
+     ],
+     [
+      "Any tube, damage at the tubesheet",
+      "Technique with proven tubesheet response",
+      "IRIS or visual with a borescope"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "iris",
+   "h2": "IRIS vs eddy current: when ultrasound settles it",
+   "paragraphs": [
+    "IRIS stands for internal rotary inspection system. It is not electromagnetic. A small ultrasonic transducer fires at a spinning mirror, which directs the pulse into the tube wall, and the wall thickness comes from the time between the inner and outer echoes [7]. It works on any tube material and keeps its sensitivity beside supports and tubesheets [7].",
+    "The price is preparation and time. The tube has to be flooded and clean. Eddy current and remote field systems can cover several hundred tubes in a day, while IRIS runs far more slowly [8]. That is why a common plan is to screen every tube electromagnetically and send IRIS into the suspect ones.",
+    "How well does the faster method hold up? A Brazilian study of carbon steel refinery tubes compared remote field and IRIS results with 3D scans of tubes that had been cut open. The two techniques found the same discontinuities, and their mean results differed by less than 10 percent, which the authors considered within the measurement error of both [8]. It was a single study on one type of damage, so do not treat it as a guarantee.",
+    "One point catches buyers out: IRIS measures thickness, so it is a poor choice for tight cracks. If cracking is suspected in stainless tubes, eddy current is the better tool, and flooding the bundle for IRIS will not replace it. Our [guide to wall loss and plugging decisions](/blog/heat-exchanger-tube-wall-loss-and-plugging-decisions) explains what to do with the numbers."
+   ]
+  },
+  {
+   "id": "tank",
+   "h2": "Tank floors: why MFL owns this job",
+   "paragraphs": [
+    "A tank floor is a large area of carbon steel plate, usually with access from the top only and corrosion on the hidden underside. MFL suits that well. The scanner saturates the plate and records leakage as it rolls, covering up to about 1 m/s [14].",
+    "The method has two limits that belong in the scope. First, flux leaks on both faces of the plate, so MFL alone cannot say whether the metal loss is on top or underneath; some scanners add a second sensor type for that [11]. Second, the depth figure is an estimate. A scanner manufacturer's own paper reports that MFL traditionally oversizes broad, shallow corrosion and undersizes narrow, deep pits [9]. The undersized ones are the pits that leak.",
+    "The accepted answer is to combine methods. The scanner finds and ranks, and ultrasonics measures a sample of the indications. One industry article gives 20 percent as a typical share [10]. Eddy current has a small part here: array or alternating current field probes can check floor welds for cracks through paint [14]. For the calculation that follows, see the guide to [tank bottom remaining life](/blog/api-653-tank-bottom-remaining-life)."
+   ]
+  },
+  {
+   "id": "pipeline",
+   "h2": "Pipelines: corrosion yes, axial cracks no",
+   "paragraphs": [
+    "The in-line inspection tool that most people call a smart pig is often an MFL tool. The US pipeline regulator describes it as identifying and measuring metal loss such as corrosion and gouges by magnetizing the wall and recording the leakage [1].",
+    "Its blind spot is direction. A conventional tool magnetizes the pipe along its length, so a narrow axial crack or seam flaw barely disturbs the flux. Turning the field through 90 degrees, in a transverse tool, helps with seam corrosion, and may find some axial cracks, though not with the same reliability [1]. The regulator's fact sheet names shear wave ultrasonics as the technique that most reliably detects longitudinal cracks [1].",
+    "This has regulatory weight. For hazardous liquid lines in high consequence areas, where cracking is an identified or probable threat, 49 CFR 195.452 requires an in-line tool that can detect crack anomalies [12]. An MFL run on its own may not satisfy that. After a dig, eddy current or magnetic particle testing is used at the pipe surface to look for cracking around the corrosion."
+   ]
+  },
+  {
+   "id": "errors",
+   "h2": "What spoils the data",
+   "paragraphs": [
+    "Most disputed results trace back to a few causes, and they are different for each method."
+   ],
+   "bullets": [
+    "**ET, wrong reference:** a calibration tube with a different alloy, wall or diameter gives confident but wrong depths.",
+    "**ET, supports and fill factor:** steel support plates can mask flaws beside them [2], and a loose probe loses signal. Check probe size with the [fill factor tool](/tools/ec-fill-factor).",
+    "**Remote field, permeability:** it varies between exchangers, and even within one tube, and shifts the depth reading [3].",
+    "**MFL, under-saturation:** if the magnet cannot saturate a thicker plate, repeat scans of the same defect can differ [9].",
+    "**MFL, coating:** a lining lifts the magnet and sensors and has to be allowed for in calibration [9].",
+    "**MFL, geometry:** a calibration on drilled pits does not match broad, lake-type corrosion [9].",
+    "**Both, coverage:** areas next to shell welds, U-bends and tube ends may not be inspected. The report should say so."
+   ]
+  },
+  {
+   "id": "scope",
+   "h2": "What to put in the scope and the report",
+   "paragraphs": [
+    "State the material, wall thickness, coating or fin type, expected damage and smallest defect that matters. Those five facts let a contractor choose the technique; a request for \"eddy current or equal\" does not. The [RFQ builder](/tools/ndt-rfq-builder) covers the same ground in a form.",
+    "Ask for a written procedure that names the reference standard, the calibration interval and the rule for calling an indication. Ask which indications will be proved up, by what method, and who pays if the number grows. For cost, compare the complete job including cleaning, scaffolding and prove-up. A cheap screen that sends half the bundle to IRIS is not cheap.",
+    "The report should list uninspected areas, give calibration checks before and after, and map every indication to a tube or plate number. Instruments and reference standards need valid calibration on the day; a [calibration reminder](/free-tools/calibration-reminder) avoids the late discovery that a certificate has expired."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Who is qualified to run each method",
+   "paragraphs": [
+    "Check people as well as equipment. Technicians are certified by method and technique under the employer's written practice, or by a central scheme such as ISO 9712. Someone qualified in surface eddy current is not automatically qualified for tube work, and neither covers MFL. A company without its own Level III can use outsourced Level III support to approve the procedure."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between eddy current and magnetic flux leakage testing?",
+   "a": "Eddy current induces electrical currents in the metal and reads how flaws disturb them [6]. Flux leakage saturates steel with a magnet and detects field escaping where metal is missing [5]. Eddy current works on any conductive metal; flux leakage needs ferromagnetic steel."
+  },
+  {
+   "q": "Can eddy current testing be used on carbon steel?",
+   "a": "Yes for surface cracks, with suitable probes. For wall loss in carbon steel tubes, ordinary eddy current does not penetrate, so remote field, near field or partial saturation techniques are used instead [3]."
+  },
+  {
+   "q": "Is IRIS better than eddy current?",
+   "a": "IRIS gives more direct wall thickness readings on any material, but needs clean, water-filled tubes and is slow. Eddy current is faster and better for cracks in non-magnetic tubes. Many jobs screen with one and confirm with the other."
+  },
+  {
+   "q": "Can MFL detect cracks?",
+   "a": "Not reliably. Conventional in-line MFL tools are designed for metal loss. Transverse tools may find some axial cracks, with less reliability [1]."
+  },
+  {
+   "q": "Is eddy current testing the same as magnetic particle testing?",
+   "a": "No. Magnetic particle testing magnetizes steel and uses iron particles to show surface cracks to the eye. Eddy current uses a coil and an instrument, needs no particles, and also works on non-magnetic metals."
+  },
+  {
+   "q": "Does MFL work through paint or lining?",
+   "a": "Within limits. Non-magnetic coating increases the distance to the steel and weakens the signal, so the thickness must be known and allowed for in calibration [9]."
+  },
+  {
+   "q": "How accurate is MFL depth sizing?",
+   "a": "Treat it as a ranking, not a measurement. It depends on saturation, coating and the shape of the corrosion [9]. Use ultrasonic thickness readings for repair or fitness-for-service decisions."
+  }
+ ],
+ "related": [
+  {
+   "label": "Eddy current testing method",
+   "href": "/methods/eddy-current-testing"
+  },
+  {
+   "label": "Magnetic flux leakage services",
+   "href": "/services/magnetic-flux-leakage"
+  },
+  {
+   "label": "UT vs magnetic flux leakage",
+   "href": "/compare/ultrasonic-testing-vs-magnetic-flux-leakage"
+  },
+  {
+   "label": "MT vs eddy current",
+   "href": "/compare/magnetic-particle-testing-vs-eddy-current-testing"
+  },
+  {
+   "label": "Heat exchanger tube inspection",
+   "href": "/pillars/heat-exchanger-tube-inspection-pillar"
+  },
+  {
+   "label": "Tank floor scanner reporting package",
+   "href": "/learn/equipment-record-tank-floor-scanner-reporting-package"
+  }
+ ],
+ "references": [
+  {
+   "title": "PHMSA Fact Sheet: In-Line Inspections (Smart Pig)",
+   "url": "https://primis.phmsa.dot.gov/stakeholder-comms/factsheets/fssmartpig"
+  },
+  {
+   "title": "TWI: What factors affect eddy currents?",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-factors-affect-eddy-currents"
+  },
+  {
+   "title": "Eddyfi Technologies: State-of-the-art RFT, meeting the ferromagnetic tube challenge",
+   "url": "https://eddyfi.com/en/appnote/stateoftheart-rftmeeting-the-ferromagnetic-tube-challenge"
+  },
+  {
+   "title": "Eddyfi Technologies: Sizing small volumetric defects in fin-fan air cooler tubes",
+   "url": "https://eddyfi.com/en/appnote/sizing-small-volumetric-defects-in-finfan-air-cooler-tubes"
+  },
+  {
+   "title": "Eddyfi Technologies: Magnetic Flux Leakage (MFL)",
+   "url": "https://www.eddyfi.com/en/technology/magnetic-flux-leakage-mfl"
+  },
+  {
+   "title": "Eddyfi Technologies: Eddy Current Testing (ECT)",
+   "url": "https://www.eddyfi.com/en/technology/eddy-current-testing-ect"
+  },
+  {
+   "title": "Eddyfi Technologies: Internal Rotary Inspection System (IRIS)",
+   "url": "https://www.eddyfi.com/en/technology/internal-rotary-inspection-system-iris"
+  },
+  {
+   "title": "Soldagem & Inspeção (SciELO): Comparative Analysis of the RFT and IRIS Non-Destructive Testing Techniques, carbon steel shell and tube bundles",
+   "url": "https://scielo.br/j/si/a/jNbJYzJ4L35R43DwhnTdfbN/?lang=en"
+  },
+  {
+   "title": "Boat et al., Silverwing: Factors that affect the defect sizing capabilities of the MFL technique (PDF)",
+   "url": "https://www.eddyfi.com/doc/Downloadables/sizing-capabilities-of-magnetic-flux-leakage-01.pdf"
+  },
+  {
+   "title": "Tank Storage, September 2012: accuracy of measurement and probability of detection in tank inspection (PDF)",
+   "url": "https://www.eddyfi.com/doc/Downloadables/tank-assessment-accuracy-of-measurements-01.pdf"
+  },
+  {
+   "title": "Eddyfi Technologies: MFL tank inspection",
+   "url": "https://www.eddyfi.com/en/technology/magnetic-flux-leakage-mfl-tank-inspection"
+  },
+  {
+   "title": "LII: 49 CFR 195.452, Pipeline integrity management in high consequence areas",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.452"
+  },
+  {
+   "title": "ASNT: Electromagnetic Testing",
+   "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/electromagnetic-testing"
+  },
+  {
+   "title": "Eddyfi Technologies: Inspecting aboveground storage tanks from top to bottom",
+   "url": "https://blog.eddyfi.com/en/inspecting-aboveground-storage-tanks-from-top-to-bottom"
+  },
+  {
+   "title": "Eddyfi Technologies: Heat exchanger tubing defects",
+   "url": "https://eddyfi.com/en/application/heat-exchanger-tubing-defects"
+  }
+ ]
+}

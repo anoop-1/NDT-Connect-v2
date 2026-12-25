@@ -1,0 +1,338 @@
+{
+ "slug": "ultrasonic-testing-vs-eddy-current-testing",
+ "methodA": "Ultrasonic Testing",
+ "methodB": "Eddy Current Testing",
+ "shortA": "UT",
+ "shortB": "ET",
+ "updated": "2026-12-25",
+ "title": "Ultrasonic Testing vs Eddy Current Testing: Depth, Cracks, Coatings and Thickness Compared",
+ "metaTitle": "Ultrasonic vs Eddy Current Testing: How to Choose",
+ "description": "UT vs eddy current testing: which finds surface cracks, buried flaws and thinning, detectable crack sizes from NASA, paint and couplant, tubes, welds and cost.",
+ "quickAnswer": "Choose **ultrasonic testing (UT)** when the flaw is inside the part, when you need remaining wall thickness, or when the material does not conduct electricity. Choose **eddy current testing (ET)** when you need to find small surface or near-surface cracks in metal quickly, through paint and without couplant. UT sends sound through the full section and times the echo. ET induces currents that stay close to the surface. Depth is therefore the deciding question: beyond a few millimeters in most metals, eddy current fades and ultrasound takes over.",
+ "keyFacts": [
+  {
+   "label": "Depth",
+   "value": "UT: from thin sheet to very thick sections. ET: strongest at the surface, fading with depth [1]."
+  },
+  {
+   "label": "Materials",
+   "value": "UT: metals, plastics, composites. ET: electrically conductive materials only [2]."
+  },
+  {
+   "label": "Couplant",
+   "value": "UT normally needs gel, oil or water [3]. ET needs none."
+  },
+  {
+   "label": "Paint",
+   "value": "ET works through normal non-conductive paint, up to about 0.015 in (0.4 mm) with ordinary aircraft procedures [2]."
+  },
+  {
+   "label": "Reliable crack depth, flat aluminum panels",
+   "value": "ET 0.51 mm, UT 0.76 mm for long shallow surface cracks, in NASA's standard values [4]."
+  },
+  {
+   "label": "Output",
+   "value": "UT: distance and echo height. ET: change in coil impedance compared with a reference standard."
+  }
+ ],
+ "matrix": {
+  "caption": "Ultrasonic testing vs eddy current testing: practical comparison",
+  "rows": [
+   [
+    "Energy used",
+    "High-frequency sound, commonly 2 to 5 MHz for welds [3]",
+    "Alternating magnetic field and induced currents"
+   ],
+   [
+    "Surface cracks",
+    "Detectable with angle or surface waves; scanning takes care",
+    "Strong and quick with a small high-frequency probe"
+   ],
+   [
+    "Buried flaws",
+    "Strong, if the flaw faces the beam [3]",
+    "Only near the surface, or in a thin second layer at low frequency [2]"
+   ],
+   [
+    "Wall thickness",
+    "Direct measurement from one side",
+    "Thin non-magnetic sheet and tube, by comparison with a standard"
+   ],
+   [
+    "Non-conductive materials",
+    "Yes: plastics, composites, some ceramics",
+    "No"
+   ],
+   [
+    "Ferromagnetic steel",
+    "Routine",
+    "Surface cracks yes; depth limited, with permeability noise [1]"
+   ],
+   [
+    "Coarse-grained castings and welds",
+    "Difficult; sound scatters [5]",
+    "Affected less by grain size, but still limited to the surface"
+   ],
+   [
+    "Painted surfaces",
+    "Sound, bonded paint can often stay, with correction",
+    "Paint can usually stay; thickness is treated as lift-off"
+   ],
+   [
+    "Rough surface",
+    "Poor coupling and unsteady signal [2]",
+    "Lift-off noise as the probe rocks"
+   ],
+   [
+    "Alloy and heat-treatment sorting",
+    "Not a normal use",
+    "Yes, through conductivity and permeability"
+   ],
+   [
+    "Speed over large areas",
+    "Good when automated or encoded",
+    "Slow with a single probe [2]; better with arrays"
+   ],
+   [
+    "Reference standard",
+    "Calibration block, similar material",
+    "Notched or drilled standard, matching conductivity"
+   ]
+  ]
+ },
+ "chooseA": [
+  "The flaw could be anywhere through the thickness: lamination, lack of fusion, inclusion, internal crack.",
+  "You need remaining wall for a corrosion or fitness-for-service calculation.",
+  "The part is composite, plastic or another non-conductor.",
+  "The section is thick, or the damage is on the far side.",
+  "The specification asks for flaw depth and height, not only detection."
+ ],
+ "chooseB": [
+  "You are looking for fatigue cracks at fastener holes, radii, threads or weld toes.",
+  "Paint has to stay on and the schedule is tight.",
+  "The parts are thin-wall, non-magnetic tubes that can be tested from the inside.",
+  "Couplant is not acceptable, or the surface is hard to keep wet.",
+  "You need to check conductivity, heat treatment, coating thickness or mixed alloys."
+ ],
+ "sections": [
+  {
+   "id": "how",
+   "h2": "Sound against current: how each method works",
+   "paragraphs": [
+    "An ultrasonic probe converts an electrical pulse into a short burst of sound. The burst travels through the part, and part of it returns from any boundary: the back wall, a crack, a pore. The instrument knows the speed of sound in the material, so time becomes distance [3]. That is why UT can give a depth without comparison to another flaw.",
+    "An eddy current probe is a coil fed with alternating current. Held near metal, it drives small circulating currents in the surface. A crack forces them to detour, and the coil senses the change. The reading has no built-in ruler. It only means something when compared with a reference standard of the same type of metal, containing known notches or holes.",
+    "The two methods also react to different features. Ultrasound cares about acoustic boundaries and the angle at which it meets them. TWI points out that a flaw lying parallel to the beam may be missed, which is why welds are scanned with several angles [3]. Eddy current cares about anything that alters current flow, so conductivity, permeability, edges and probe distance all appear in the signal, wanted or not [1]."
+   ]
+  },
+  {
+   "id": "depth",
+   "h2": "The depth question, with numbers",
+   "paragraphs": [
+    "Eddy current strength falls exponentially below the surface. The standard depth of penetration is where it has dropped to about 37 percent, and it gets shallower as frequency, conductivity or permeability rises [1]. Lowering the frequency reaches deeper but blurs small flaws.",
+    "A US Federal Aviation Administration report gives a useful pair of examples for aluminum aircraft structure. A small 250 kHz probe can find surface cracks about 0.030 in deep and 0.040 in long. A half-inch coil at 500 Hz might find a crack 1.0 in long in a splice plate beneath a 0.2 in skin [2]. Same method, but the detectable crack becomes roughly 25 times longer once it is hidden under a thin layer.",
+    "Ultrasound has the opposite pattern. It works well at depth and is awkward right under the probe, where the initial pulse can hide an echo. A common rule of thumb is that a flaw has to be larger than half a wavelength to be readily detected [5]. For a 5 MHz shear wave in steel, assuming a velocity of about 3,240 m/s, that is roughly 0.3 mm. You can check depth of penetration for your own alloy with the [skin depth calculator](/tools/ec-skin-depth), and the ultrasonic near zone with the [near field tool](/tools/ut-near-field)."
+   ]
+  },
+  {
+   "id": "pod",
+   "h2": "Which finds the smaller surface crack?",
+   "paragraphs": [
+    "NASA publishes flaw sizes that its standard methods are assumed to detect with 90 percent probability at 95 percent confidence [4]. They are a rare like-for-like comparison from a public source.",
+    "Eddy current has the edge for shallow surface cracks, though the gap is smaller than many expect. The conditions matter more than the ranking. The underlying trials used flat aluminum panels for these two methods, and NASA warns that the figures may not apply to weldments, thick sections, threads and other special cases [4]. For your part, ask for a demonstration on a representative sample."
+   ],
+   "table": {
+    "caption": "NASA-STD-5009C reliably detectable surface crack sizes, part-through cracks in flat metal parts [4]",
+    "head": [
+     "Method",
+     "Part thickness",
+     "Crack depth",
+     "Total surface length"
+    ],
+    "rows": [
+     [
+      "Eddy current",
+      "Over 1.27 mm",
+      "0.51 mm",
+      "5.08 mm"
+     ],
+     [
+      "Eddy current",
+      "Over 1.27 mm",
+      "1.27 mm",
+      "2.54 mm"
+     ],
+     [
+      "Ultrasonic",
+      "2.54 mm and over",
+      "0.76 mm",
+      "7.62 mm"
+     ],
+     [
+      "Ultrasonic",
+      "2.54 mm and over",
+      "1.65 mm",
+      "3.30 mm"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "thickness",
+   "h2": "Thickness and corrosion: UT measures, ET compares",
+   "paragraphs": [
+    "For remaining wall on pipe, vessels and tanks, UT is the default. It reads from one side and gives a figure in millimeters or inches that goes straight into a [remaining life calculation](/tools/corrosion-rate-remaining-life). It also needs coupling at every point, and a grid of spot readings can step over a pit. For broad coverage use encoded scanning, described in our [corrosion mapping guide](/blog/corrosion-mapping-guide).",
+    "Eddy current can measure thickness too. The inspector sets a frequency that penetrates the part and compares the response with a calibrated thickness standard [2]. This suits thin aluminum skin and non-magnetic tubing. It does not suit a 10 mm carbon steel pipe. Pulsed eddy current is the exception for steel: it reads how the currents decay with time and can work through insulation [6]. It averages the wall under its footprint, so treat it as a screening tool.",
+    "Aircraft lap joints show why both are kept. The FAA report notes that ultrasonic thickness checks are often used to find and monitor corrosion thinning, but that bonded areas can return signals whose origin is hard to determine [2]. Eddy current is not stopped by an air gap between sheets, so it can look at the second layer, where sound would stop."
+   ]
+  },
+  {
+   "id": "welds",
+   "h2": "Welds: volume or toe?",
+   "paragraphs": [
+    "UT examines the whole weld. Angle beams reach the root, sidewalls and centerline, and find lack of fusion, slag and cracks. It needs clean metal on each side for the probe to travel, and an experienced operator.",
+    "ET examines the toes and cap. In carbon steel, permeability changes in the heat-affected zone create noise that defeats simple probes [1]; weld probes and array systems are built to suppress it. One manufacturer states that its tangential array compensates for coatings up to 3 mm thick on carbon steel welds [7]. That makes ET a serious alternative to magnetic particle testing on painted structures, since the paint does not have to be stripped and replaced.",
+    "So the methods answer different questions on the same joint. If the drawing or code calls for volumetric examination, eddy current cannot supply it. If the worry is fatigue at the weld toe under paint, UT is the slower and less certain way to look. For volumetric choices, compare [UT with radiography](/compare/ultrasonic-testing-vs-radiographic-testing)."
+   ]
+  },
+  {
+   "id": "tubing",
+   "h2": "Tubes, bars and production lines",
+   "paragraphs": [
+    "Heat exchanger tubes show the trade-off clearly. For non-ferrous, stainless and Inconel tubes, eddy current is the usual technique, and it finds pits, wear and cracks from inside the bore [8]. The ultrasonic option, IRIS, uses a rotating mirror in a water-filled tube. It works on any material and measures wall accurately [9], but it needs flooding and a clean bore, and is much slower. We cover that choice in [eddy current vs flux leakage and IRIS](/compare/eddy-current-testing-vs-magnetic-flux-leakage).",
+    "On a production line, encircling eddy current coils test small-diameter wire, bar and tube at high speed for surface flaws. Ultrasonic immersion systems test the same products for internal ones. Mills that need both put the stations in series. Neither replaces the other, because a centerline inclusion is invisible to eddy current and a shallow seam is easily lost in the ultrasonic entry echo."
+   ]
+  },
+  {
+   "id": "prep",
+   "h2": "Surface, paint and practical limits",
+   "paragraphs": [
+    "Most field problems come from conditions, not physics. Check these before mobilizing."
+   ],
+   "bullets": [
+    "**Coating:** measure it. Paint thicker or patchier than the reference changes the eddy current response, and loose paint blocks ultrasound completely.",
+    "**Roughness and pitting:** both methods suffer. The FAA report notes the unsteady ultrasonic response on rough, pitted surfaces [2].",
+    "**Temperature:** hot metal needs special couplant and changes sound velocity; see the [temperature correction tool](/tools/ut-temperature-correction).",
+    "**Edges:** eddy current reacts to an edge as if it were a flaw. Keep the probe at a constant distance from it and balance there [1].",
+    "**Access:** ultrasound needs room to move the probe back from a weld. Eddy current needs room only for the probe tip.",
+    "**Grain:** larger grains scatter sound and reduce signal [5]. Ask for trial results on cast stainless or nickel weld metal.",
+    "**Permeability:** stainless steel that has been cold worked, or that contains ferrite, may be slightly magnetic and will not behave like the reference tube."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Training, certification and records",
+   "paragraphs": [
+    "ASNT calls UT a method that demands a high level of expertise [10], and the FAA report says much the same of eddy current: skill and training are among its listed drawbacks [2]. The learning curves differ. Simple thickness gauging can be taught fairly quickly, while angle beam weld work cannot. Eddy current equipment is easy to carry, but the impedance plane takes real practice to read.",
+    "Each is a separate certification method. A UT Level II is not qualified in ET. In the US most employers certify under a written practice based on SNT-TC-1A or CP-189, and aerospace companies commonly work to NAS 410. ISO 9712 is a different, central system. Keep both sets of dates in one place with the [certificate manager](/free-tools/certificate-manager).",
+    "Digital instruments of both kinds store signals. Ask for the raw data, setup file and calibration records, not only a pass or fail sheet. For UT, that means the gain, range, probe and block. For ET, it means frequency, probe, reference standard and lift-off setting."
+   ]
+  },
+  {
+   "id": "both",
+   "h2": "When to use both, and what drives the cost",
+   "paragraphs": [
+    "Using the two together makes sense when each covers a real gap. An aluminum wing fitting may get eddy current at the holes and ultrasound through the lug. A clad vessel may get eddy current on the clad surface for cracks, and ultrasound for depth of any crack found. The order is usually ET first because it is quick and dry, then UT to size what it finds.",
+    "We do not publish prices for either method because they vary with access and volume. The factors are consistent, though: the number of set-ups, reference standards that have to be made, surface cleaning, scaffolding and whether data must be encoded. A custom notched standard for eddy current can take longer to obtain than the inspection takes to perform, so order it early.",
+    "To compare quotes fairly, state the material, thickness, coating, target flaw size and where the flaw is expected. The [method selector](/tools/ndt-method-selector) and [RFQ builder](/tools/ndt-rfq-builder) will help you to set that out."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the main difference between ultrasonic and eddy current testing?",
+   "a": "UT uses sound that travels through the whole thickness. ET uses induced electrical currents that stay near the surface. UT finds and measures flaws at depth; ET finds small surface and near-surface flaws in conductive metal."
+  },
+  {
+   "q": "Is eddy current more sensitive than ultrasonic testing?",
+   "a": "For shallow surface cracks, usually yes. NASA's standard values assume a 0.51 mm deep crack for eddy current and 0.76 mm for ultrasonic testing, on long shallow cracks in flat parts [4]. For buried flaws, UT is the sensitive one."
+  },
+  {
+   "q": "Can eddy current measure thickness?",
+   "a": "Yes, on thin non-magnetic metal, by comparison with a known standard [2]. For thick or carbon steel sections, use UT."
+  },
+  {
+   "q": "Does eddy current testing need couplant?",
+   "a": "No. The probe works through air, paint or a thin plastic film. Ultrasonic testing normally needs a couplant such as gel, paste or water [3]."
+  },
+  {
+   "q": "Can ultrasonic testing be done through paint?",
+   "a": "Often, if the paint is thin, uniform and firmly bonded, and its thickness is allowed for. Loose or thick coating has to come off. The procedure should say which applies."
+  },
+  {
+   "q": "Can either method be used on composites?",
+   "a": "UT is widely used on composites and bonds. Conventional eddy current needs a conductive material, so glass fiber is excluded, and carbon fiber needs specialized probes and trials."
+  },
+  {
+   "q": "Which method is cheaper?",
+   "a": "There is no fixed answer. For spot thickness readings UT is quick. For hundreds of painted weld toes or tube bores, ET often costs less overall because surface preparation is avoided."
+  }
+ ],
+ "related": [
+  {
+   "label": "Ultrasonic testing method",
+   "href": "/methods/ultrasonic-testing"
+  },
+  {
+   "label": "Eddy current testing method",
+   "href": "/methods/eddy-current-testing"
+  },
+  {
+   "label": "Eddy current vs phased array",
+   "href": "/compare/eddy-current-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "Eddy current vs visual testing",
+   "href": "/compare/eddy-current-testing-vs-visual-testing"
+  },
+  {
+   "label": "Eddy current frequency tool",
+   "href": "/tools/ec-frequency"
+  },
+  {
+   "label": "Ultrasonic thickness tool",
+   "href": "/tools/ut-thickness"
+  }
+ ],
+ "references": [
+  {
+   "title": "TWI: What factors affect eddy currents?",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-factors-affect-eddy-currents"
+  },
+  {
+   "title": "FAA Technical Center, DOT/FAA/CT-91/5: Current Nondestructive Inspection Methods for Aging Aircraft (PDF)",
+   "url": "https://rosap.ntl.bts.gov/view/dot/93243/dot_93243_DS1.pdf"
+  },
+  {
+   "title": "TWI Job Knowledge 127: Ultrasonic examination, part 1",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-1-127"
+  },
+  {
+   "title": "NASA-STD-5009C: Nondestructive Evaluation Requirements for Fracture-Critical Metallic Components (PDF)",
+   "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/C/0/2023-08-03-NASA-STD-5009C-Approved.pdf"
+  },
+  {
+   "title": "TWI Job Knowledge 128: Ultrasonic examination, part 2",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-2-128"
+  },
+  {
+   "title": "ASNT: Electromagnetic Testing",
+   "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/electromagnetic-testing"
+  },
+  {
+   "title": "Eddyfi Technologies: Inspecting aboveground storage tanks from top to bottom",
+   "url": "https://blog.eddyfi.com/en/inspecting-aboveground-storage-tanks-from-top-to-bottom"
+  },
+  {
+   "title": "Eddyfi Technologies: Heat exchanger tubing defects",
+   "url": "https://eddyfi.com/en/application/heat-exchanger-tubing-defects"
+  },
+  {
+   "title": "Eddyfi Technologies: Internal Rotary Inspection System (IRIS)",
+   "url": "https://www.eddyfi.com/en/technology/internal-rotary-inspection-system-iris"
+  },
+  {
+   "title": "ASNT: Ultrasonic Testing",
+   "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/ultrasonic-testing"
+  }
+ ]
+}

@@ -1,0 +1,426 @@
+{
+ "slug": "standards--api-1104",
+ "path": "/standards/api-1104",
+ "section": "standards",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Welding codes",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "API 1104: Pipeline Welding Standard, Section 9 Acceptance and Welder Qualification",
+ "metaTitle": "API 1104 Pipeline Welding Standard: NDT and Section 9",
+ "description": "API 1104 explained: 21st vs 22nd edition, section map, welder tests, Section 9 NDT acceptance, and how many pipeline girth welds DOT requires tested.",
+ "quickAnswer": "**API Standard 1104, Welding of Pipelines and Related Facilities**, covers gas and arc welding for building and repairing pipelines that carry crude oil, petroleum products, fuel gases, carbon dioxide and nitrogen [1][2]. Section 5 deals with welding procedures, Section 6 with welders, and **Section 9 with the acceptance standards for nondestructive testing** [9][10][6]. The latest edition is the 22nd, from July 2021, but federal pipeline rules still incorporate the **21st edition** [2][4][5]. Confirm which one your contract and regulator require before you qualify anything.",
+ "keyTakeaways": [
+  "API publishes the 22nd edition; 49 CFR Parts 192 and 195 name the 21st, with its errata and addenda [4][5].",
+  "Section 9 tells you what is acceptable. Federal rules, not API 1104, set how many welds must be tested [6][7][8].",
+  "Gas line sampling runs from 10% of daily field butt welds in Class 1 locations to 100% at tie-ins [7].",
+  "Appendix A, the engineering route for flaws, cannot be used to accept cracks under DOT rules [6][17].",
+  "API 1104 governs welding, not in-service pipeline inspection intervals or refinery piping."
+ ],
+ "sections": [
+  {
+   "id": "covers",
+   "h2": "What API 1104 covers",
+   "paragraphs": [
+    "The standard applies to welding pipes and components used in compression, pumping and transmission. It covers new construction and in-service repair [1]. API calls it its most widely used global standard, with use in nearly 100 countries [2].",
+    "The work it controls runs from the welding procedure to the final decision on a radiograph. In practice it is the book a contractor, a pipeline welder and an NDT crew all share on a right-of-way.",
+    "It does not set inspection intervals for a pipeline already in service, and it is not the construction code for refinery piping. Process piping is normally built to [ASME B31.3](/standards/asme-b31-3) and inspected in service under [API 570](/standards/api-570). For the survey methods used on operating lines, see our guide to [pipeline inspection techniques](/blog/pipeline-inspection-techniques)."
+   ]
+  },
+  {
+   "id": "sections",
+   "h2": "API 1104 section map",
+   "paragraphs": [
+    "People often search for the title of a section by number. This table describes each part by its job, using federal rules and API's published interpretations. Check exact headings in your purchased copy."
+   ],
+   "table": {
+    "caption": "What the main parts of API 1104 deal with",
+    "head": [
+     "Part",
+     "Subject",
+     "Who uses it most"
+    ],
+    "rows": [
+     [
+      "Section 5",
+      "Qualifying welding procedures by destructive testing [9]",
+      "Welding engineer"
+     ],
+     [
+      "Section 6",
+      "Qualifying welders [10]",
+      "Welding inspector, test shop"
+     ],
+     [
+      "Section 7",
+      "Joint preparation and production welding details [3]",
+      "Welding inspector"
+     ],
+     [
+      "Section 8",
+      "Inspection of production welds, including inspector (8.3) and NDT personnel (8.4) qualification [3]",
+      "Operator, NDT manager"
+     ],
+     [
+      "Section 9",
+      "Acceptance standards for visual and NDT results [6][3]",
+      "Film or image interpreter"
+     ],
+     [
+      "Section 10",
+      "Repair of weld defects [3]",
+      "Welding engineer, inspector"
+     ],
+     [
+      "Section 11",
+      "How the NDT methods are carried out, such as IQI placement [3]",
+      "RT and UT technicians"
+     ],
+     [
+      "Section 12",
+      "Automatic and mechanized welding [3]",
+      "Mechanized spread"
+     ],
+     [
+      "Annex A",
+      "Alternative acceptance based on engineering assessment [6]",
+      "Fracture specialist"
+     ],
+     [
+      "Annex B",
+      "In-service welding onto a live line [3]",
+      "Hot-tap and repair crews"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "edition",
+   "h2": "21st or 22nd edition: which one applies",
+   "paragraphs": [
+    "Two editions are in daily use, and this causes real confusion. API released the 22nd in July 2021 with changes to repair, mechanized and in-service welding, welder requalification, and ultrasonic and radiographic inspection of girth welds [2].",
+    "The regulator has not moved with it. The gas and hazardous liquid rules both name the 21st edition of September 2013, with Errata 1 through 5 and Addenda 1 and 2 [4][5]. PHMSA asked for comments on the 22nd, then said in its August 2025 rule that it would decide after further review [13].",
+    "A welder qualified under an edition earlier than the one listed may still weld, but may not requalify under that earlier edition [10]. Do not assume the reverse, that a newer edition satisfies the rule. Get the operator's written position.",
+    "Reseller catalogs also list an Addendum 1 to the 22nd edition dated September 2026. We could not confirm its contents from API, so check the API store before you buy or quote the standard."
+   ]
+  },
+  {
+   "id": "federal",
+   "h2": "How API 1104 becomes law in the United States",
+   "paragraphs": [
+    "API 1104 is a voluntary standard until something makes it mandatory. For US pipelines that is the Pipeline and Hazardous Materials Safety Administration, which writes parts of it into the Code of Federal Regulations.",
+    "For gas lines, welding procedures must be qualified under API 1104 or ASME Section IX [9]. Weld acceptability is judged by Section 9 or Appendix A of API 1104 [6]. The hazardous liquid rules follow the same pattern [16][17]. States may add their own requirements for lines they oversee, so check the state pipeline safety program too."
+   ]
+  },
+  {
+   "id": "howmany",
+   "h2": "How many girth welds must be tested",
+   "paragraphs": [
+    "This is a common gap in bid documents. The rules below apply on gas lines designed to run at 20% or more of specified minimum yield strength, with limited exceptions for pipe under 6 inches and for small numbers of welds on lines below 40% [6]. Selected welds are tested around their full circumference [7].",
+    "Worked example: a crew completes 60 field butt welds in one day in a Class 2 location, none of them tie-ins or crossings. Fifteen percent is 9 welds, chosen at random by the operator. If two of the 60 were tie-ins, both would need testing regardless of the sample. Many operators specify 100% anyway, so read the contract as well as the rule."
+   ],
+   "table": {
+    "caption": "Minimum NDT of field girth welds under federal rules",
+    "head": [
+     "Line and location",
+     "Minimum tested"
+    ],
+    "rows": [
+     [
+      "Gas, Class 1 (not offshore)",
+      "10% of each day's field butt welds [7]"
+     ],
+     [
+      "Gas, Class 2",
+      "15% [7]"
+     ],
+     [
+      "Gas, Class 3 and 4, major river crossings, offshore, rail and highway rights-of-way",
+      "100%; at least 90% if 100% is impracticable [7]"
+     ],
+     [
+      "Gas, pipeline tie-ins",
+      "100% [7]"
+     ],
+     [
+      "Hazardous liquid, general construction",
+      "10% of each welder's girth welds each day [8]"
+     ],
+     [
+      "Hazardous liquid, near water, road and rail rights-of-way, populated areas",
+      "All welds, with up to 10% left untested only where impracticable [8]"
+     ],
+     [
+      "Hazardous liquid, tie-ins and old girth welds in used pipe",
+      "100% [8]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "section9",
+   "h2": "API 1104 Section 9: radiographic acceptance criteria",
+   "paragraphs": [
+    "Section 9 sorts indications by type, then limits the length of each one, the total in any 12 inches of weld and, for some types, the share of the whole weld. An interpreter therefore needs the flaw type right before measuring. The criteria are in the paid standard, so the table below is a teaching aid only.",
+    "These values come from a public Los Alamos National Laboratory document dated 2006 that lists API 1104 criteria for welder test welds [14]. They predate both current editions. Never accept or reject a production weld from this page.",
+    "Editions do differ. API has confirmed that the 22nd edition no longer uses the term cluster porosity and directs users to the general porosity paragraph instead [3]. A report form built for the 21st may have a line that no longer exists. API has also stated that a crack in the heat-affected zone is not acceptable just because the text does not name that location [3]."
+   ],
+   "table": {
+    "caption": "Example radiographic limits quoted by Los Alamos in 2006 [14]",
+    "head": [
+     "Indication",
+     "Single length treated as a defect",
+     "Total in any 12 in"
+    ],
+    "rows": [
+     [
+      "Incomplete penetration, no high-low",
+      "Over 1 in",
+      "Over 1 in"
+     ],
+     [
+      "Incomplete penetration due to high-low",
+      "Over 2 in",
+      "Over 3 in"
+     ],
+     [
+      "Incomplete fusion",
+      "Over 1 in",
+      "Over 1 in"
+     ],
+     [
+      "Incomplete fusion due to cold lap",
+      "Over 2 in",
+      "Over 2 in"
+     ],
+     [
+      "Elongated slag, pipe 2 3/8 in OD and up",
+      "Over 2 in",
+      "Over 2 in"
+     ],
+     [
+      "Cracks other than shallow crater or star cracks",
+      "Any size",
+      "Any size"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "methods",
+   "h2": "NDT methods on pipeline welds",
+   "paragraphs": [
+    "**Radiography** is the traditional choice because it gives an image of the root and a permanent record. Section 11 controls details such as image quality indicators, and API's interpretations show how closely those details are audited [3]. **Ultrasonic testing**, including phased array and automated systems, measures flaw height and is well suited to planar lack of fusion in mechanized welds. **Magnetic particle and penetrant testing** find surface flaws and have their own acceptance rules in Section 9 [3].",
+    "Federal rules do not name a method. They accept any process, other than trepanning, that clearly shows defects affecting weld integrity, and require written procedures and trained, qualified people [7]. Our [UT versus RT comparison](/blog/ut-vs-rt-comparison) covers the tradeoff in more depth.",
+    "For procedure drafting, see the worked [pipeline weld RT example](/tools/ndt-procedure-generator/examples/rt-pipeline-weld-api-1104) and [girth weld MT example](/tools/ndt-procedure-generator/examples/mt-pipeline-girth-api-1104). Both need review by your own Level III. The [geometric unsharpness calculator](/tools/rt-geometric-unsharpness) helps with exposure setup."
+   ]
+  },
+  {
+   "id": "welder",
+   "h2": "API 1104 welder test and qualification",
+   "paragraphs": [
+    "An API 1104 welder test is a pipe weld made to a qualified procedure, then judged visually and by cutting and breaking or bending specimens. For butt welds, radiography can take the place of destructive testing [14]. One important exception for gas work: a welder qualified by NDT may not weld compressor station pipe and components [11].",
+    "There is no universal \"1104 card\". The result belongs to the process, position, diameter, thickness and other variables tested, and the employer or operator must accept it.",
+    "Keeping it current takes planning. For gas lines at 20% or more of yield, a welder needs a weld tested and found acceptable within the preceding six calendar months, or at least twice each calendar year at intervals of no more than 7.5 months. A welder must also have used the process within the preceding six months [11]. Hazardous liquid rules ask for use of the process and one accepted weld within six months [16]."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "NDT technicians and inspectors",
+   "paragraphs": [
+    "Paragraph 8.4.1 covers certification of NDT personnel. In a published interpretation, API said the paragraph does not include Level II limited certifications. It also said the standard is silent on whether the AWS Certified Radiographic Interpreter program qualifies, leaving that choice to the company [3]. Settle both points in writing before mobilizing.",
+    "Employer certification under a written practice based on SNT-TC-1A is common in US work. It is separate from central certification such as ISO 9712. A radiographer using licensed material must also meet radiation safety training and certification rules under 10 CFR 34.43, or the matching Agreement State rule [15]. That radiation safety card does not prove skill at reading weld images.",
+    "API 1169 is a different credential again: it certifies inspectors of new onshore pipeline construction [18]."
+   ]
+  },
+  {
+   "id": "repairs",
+   "h2": "Repairs and removals",
+   "paragraphs": [
+    "On gas lines, a rejected weld must be repaired or removed. Outside offshore lay-vessel work, it must be removed if a crack is longer than 8% of the weld length. Repairs need the defect taken down to sound metal and the repaired segment inspected again [12].",
+    "Fixing a crack, or repairing the same area a second time, needs a qualified written repair procedure [12]. A failed second shot is therefore an engineering step, not a quick regrind."
+   ]
+  },
+  {
+   "id": "records",
+   "h2": "Records to keep",
+   "paragraphs": [
+    "For gas pipelines, the operator must keep, for the life of the line, the number of girth welds made, tested and rejected and what happened to the rejects, by milepost, station or geographic feature [7]. Welder qualification records for newer transmission pipe must be kept at least five years after construction [10].",
+    "A useful weld package goes further."
+   ],
+   "bullets": [
+    "Edition and addenda used, with the operator's approval.",
+    "Welding procedure, qualification results and welder test records.",
+    "Weld map linking weld number, welder ID and station.",
+    "NDT procedure, technician certificates, images and reader sheets.",
+    "Repair number, repair procedure and the new test result.",
+    "Certificate expiry and equipment calibration dates, which the free [certificate manager](/free-tools/certificate-manager) can track."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common mistakes with API 1104",
+   "paragraphs": [
+    "Most disputes start with paperwork rather than with a bad weld."
+   ],
+   "bullets": [
+    "Quoting \"latest edition\" on a DOT-regulated line without checking the edition in the rule.",
+    "Applying Section 9 to refinery or power piping that has a different construction code.",
+    "Treating federal minimum percentages as the project requirement when the contract asks for more.",
+    "Sending a Level II with a limited certificate without the operator's agreement.",
+    "Reading radiographs from a free chart instead of the controlled standard."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is API 1104?",
+   "a": "It is the American Petroleum Institute standard for welding pipelines and related facilities. It covers welding procedures, welder qualification, inspection, NDT acceptance and repair."
+  },
+  {
+   "q": "What is the title of Section 9 of API 1104?",
+   "a": "Section 9 contains the acceptance standards for nondestructive testing. Federal rules point to it when judging whether a weld is acceptable [6]. Check the exact heading in your edition."
+  },
+  {
+   "q": "What is the latest edition of API 1104?",
+   "a": "The 22nd edition, published in July 2021 [2]. US pipeline rules still incorporate the 21st edition [4][5]."
+  },
+  {
+   "q": "How long is an API 1104 welder qualification good for?",
+   "a": "It depends on the rule and operator. For higher-stress gas lines, a tested and accepted weld is needed within six calendar months, or twice a year no more than 7.5 months apart [11]."
+  },
+  {
+   "q": "Does API 1104 require 100% radiography?",
+   "a": "Federal minimums range from 10% to 100% by location and line type [7][8]. Many contracts ask for more, and other methods can be used."
+  },
+  {
+   "q": "What is the difference between API 1104 and ASME Section IX?",
+   "a": "Both can qualify welding procedures and welders for DOT-regulated lines [9][10]. API 1104 is specific to pipelines and also includes acceptance standards for production welds."
+  },
+  {
+   "q": "What is the difference between API 1104 and API 570?",
+   "a": "API 1104 covers welding of pipelines. API 570 covers inspection, repair and rerating of piping already in service, mainly in process plants."
+  },
+  {
+   "q": "Can Appendix A be used to accept a crack?",
+   "a": "Not under the federal gas or hazardous liquid pipeline rules. Both say Appendix A may not be used to accept cracks [6][17]."
+  }
+ ],
+ "references": [
+  {
+   "title": "API: API Standard 1104, 22nd Edition",
+   "url": "https://www.api.org/products-and-services/standards/important-standards-announcements/1104"
+  },
+  {
+   "title": "API: New edition of global pipeline standard, July 27, 2021",
+   "url": "https://www.api.org/news-policy-and-issues/news/2021/07/27/std-1104"
+  },
+  {
+   "title": "API: Std 1104 Interpretations, updated September 2026 (PDF)",
+   "url": "https://mycommittees.api.org/api/documents/download/d450e074-f450-4028-829d-68d9560dffe5/b!dOBQ1FD0KECCnWjZVg3_5e6ZN7Ra--VAtSIc7c1CppOppSonh_l8QZP6VrndHRce/01BQVU5Z2S6FLLPDV5AZG2FH7KXQDGUIWC"
+  },
+  {
+   "title": "49 CFR 192.7: Documents incorporated by reference",
+   "url": "https://www.law.cornell.edu/cfr/text/49/192.7"
+  },
+  {
+   "title": "49 CFR 195.3: Documents incorporated by reference",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.3"
+  },
+  {
+   "title": "49 CFR 192.241: Inspection and test of welds",
+   "url": "https://www.law.cornell.edu/cfr/text/49/192.241"
+  },
+  {
+   "title": "49 CFR 192.243: Nondestructive testing",
+   "url": "https://www.law.cornell.edu/cfr/text/49/192.243"
+  },
+  {
+   "title": "49 CFR 195.234: Nondestructive testing of welds",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.234"
+  },
+  {
+   "title": "49 CFR 192.225: Welding procedures",
+   "url": "https://www.law.cornell.edu/cfr/text/49/192.225"
+  },
+  {
+   "title": "49 CFR 192.227: Qualification of welders",
+   "url": "https://www.law.cornell.edu/cfr/text/49/192.227"
+  },
+  {
+   "title": "49 CFR 192.229: Limitations on welders",
+   "url": "https://www.law.cornell.edu/cfr/text/49/192.229"
+  },
+  {
+   "title": "49 CFR 192.245: Repair or removal of defects",
+   "url": "https://www.law.cornell.edu/cfr/text/49/192.245"
+  },
+  {
+   "title": "Federal Register, August 21, 2025: Pipeline Safety, Periodic Standards Update II",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-08-21/html/2025-15988.htm"
+  },
+  {
+   "title": "Los Alamos National Laboratory GWS 1-05 Attachment 4: Qualification test acceptance criteria (2006)",
+   "url": "https://engstandards.lanl.gov/esm/welding/vol1/GWS%201-05-Att.04-R1.pdf"
+  },
+  {
+   "title": "10 CFR 34.43: Radiographer training",
+   "url": "https://www.law.cornell.edu/cfr/text/10/34.43"
+  },
+  {
+   "title": "49 CFR 195.222: Qualification of welders",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.222"
+  },
+  {
+   "title": "49 CFR 195.228: Standards of acceptability",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.228"
+  },
+  {
+   "title": "API 1169: Pipeline Construction Inspector",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api1169"
+  }
+ ],
+ "related": [
+  {
+   "label": "API 570 piping inspection",
+   "href": "/standards/api-570"
+  },
+  {
+   "label": "ASME B31.3 process piping",
+   "href": "/standards/asme-b31-3"
+  },
+  {
+   "label": "Radiographic testing method",
+   "href": "/methods/radiographic-testing"
+  },
+  {
+   "label": "How to read weld defects on a radiograph",
+   "href": "/learn/how-to-interpret-radiograph-weld-defects"
+  },
+  {
+   "label": "Radiation safe distance calculator",
+   "href": "/tools/radiation-safe-distance"
+  },
+  {
+   "label": "Pipeline inspection techniques",
+   "href": "/blog/pipeline-inspection-techniques"
+  }
+ ]
+}

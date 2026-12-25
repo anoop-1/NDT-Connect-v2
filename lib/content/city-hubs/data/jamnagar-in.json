@@ -1,0 +1,386 @@
+{
+ "slug": "jamnagar-in",
+ "city": "Jamnagar",
+ "region": "Gujarat",
+ "country": "India",
+ "countrySlug": "india",
+ "wave": 8,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Jamnagar: Refinery Turnarounds, Sikka, Vadinar and Brass",
+ "metaTitle": "NDT Services in Jamnagar | Refinery, Port and Brass",
+ "description": "NDT services in Jamnagar: refinery turnaround inspection at Jamnagar and Vadinar, marine terminals, brass parts, Gujarat pressure vessel rules and AERB safety.",
+ "quickAnswer": "NDT services in Jamnagar depend on **refinery turnarounds**. The 2026 shutdown of Nayara's 400,000 barrel-a-day refinery at Vadinar [1] involved more than 34,000 people [2], and Reliance planned a crude unit shutdown at Jamnagar in the same season [3]. Between shutdowns the work moves to tanks, pipelines, the terminals at Sikka and Vadinar, and factories with pressure vessels. Book certified UT and RT crews months ahead, check AERB papers before the source travels, and write down who may accept a result at night.",
+ "keyFacts": [
+  {
+   "label": "Vadinar turnaround 2026",
+   "value": "More than 34,000 people and 180 cranes [2]"
+  },
+  {
+   "label": "Ship repair",
+   "value": "650 m jetty and two floating dry docks approved in May 2026 [4]"
+  },
+  {
+   "label": "Pressure vessels",
+   "value": "External every 6 months, internal every 12, pressure test every 4 years [5]"
+  },
+  {
+   "label": "Brass",
+   "value": "Nearly 8,000 units by one 2026 press estimate [6]"
+  }
+ ],
+ "industries": [
+  "Oil refining",
+  "Petrochemicals",
+  "Marine terminals",
+  "Ship repair",
+  "Brass components",
+  "New energy"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "Two seasons: shutdown and everything else",
+   "paragraphs": [
+    "Few cities have an inspection market with such sharp peaks. In April and May 2026 two large refineries planned major maintenance one after the other. Reports said that Reliance timed its shutdown for the restart at Vadinar, to protect fuel supply [3]. Reliance later confirmed a planned turnaround in that quarter, without naming the units [7].",
+    "For a small factory in Jamnagar this matters, too. When the refineries call, the best technicians are gone. Plan your yearly vessel examinations for the monsoon or autumn, and not for the weeks before a known shutdown."
+   ],
+   "table": {
+    "caption": "Inspection work around Jamnagar",
+    "head": [
+     "Place",
+     "Typical assets",
+     "Methods"
+    ],
+    "rows": [
+     [
+      "Refinery units",
+      "Columns, exchangers, heaters, piping",
+      "UT thickness, PAUT, eddy current, MT, PT, RT"
+     ],
+     [
+      "Tank farms",
+      "Floors, shells, roofs",
+      "Flux leakage floor scan, UT, vacuum box"
+     ],
+     [
+      "Marine terminals",
+      "Jetty piles, loading lines, hoses, moorings",
+      "UT, close visual, diver inspection"
+     ],
+     [
+      "Ships under repair",
+      "Hull plate, rudder, shaft",
+      "UT gauging, MT, PT"
+     ],
+     [
+      "Brass factories",
+      "Rods, forgings, valves, fittings",
+      "Eddy current, penetrant, leak test"
+     ],
+     [
+      "Other plants",
+      "Boilers, air receivers, reactors",
+      "Visual, UT, MT or PT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "vadinar",
+   "h2": "What the 2026 Vadinar turnaround teaches",
+   "paragraphs": [
+    "Nayara reported more than 34,000 people on the job, a peak of over 35,000 on site, about 480 pieces of heavy equipment and dedicated cooling for the teams [2]. In such a crowd the test itself is quick. **Access, permits and decisions** use up the hours.",
+    "Four preparations save the most time:"
+   ],
+   "bullets": [
+    "**Pre-shutdown readings.** Measure the thickness of reachable lines while the plant runs. Then the shutdown list holds only what needs an open unit.",
+    "**Weld maps.** Each weld needs one number that is used by the welder, the inspector and the report.",
+    "**A decision table.** For each damage type, write the limit for accept, repair and call the engineer.",
+    "**Heat.** April and May are hot. Check that couplant, penetrant and probes are suitable for the real metal temperature, and plan breaks for the crew."
+   ]
+  },
+  {
+   "id": "units",
+   "h2": "Refinery units: match the damage to the method",
+   "paragraphs": [
+    "A refinery is not one environment. The right method depends on what runs through the pipe:",
+    "Use the [weld sampling planner](/tools/weld-nde-sampling-planner) for new welds and our guide to [corrosion mapping](/blog/corrosion-mapping-guide) for large thinned areas."
+   ],
+   "table": {
+    "caption": "Common refinery damage and a sensible first test",
+    "head": [
+     "Where",
+     "What to expect",
+     "First test"
+    ],
+    "rows": [
+     [
+      "Crude column overhead",
+      "Local thinning at bends and injection points",
+      "UT grid, or profile radiography on small pipe"
+     ],
+     [
+      "Hot sulphur service",
+      "Even thinning, sometimes in one pipe of a group",
+      "UT thickness plus alloy check"
+     ],
+     [
+      "Hydrogen service",
+      "Cracks and high-temperature hydrogen attack",
+      "Advanced UT by a specialist"
+     ],
+     [
+      "Amine and caustic lines",
+      "Cracks at welds without heat treatment",
+      "Wet fluorescent MT or eddy current"
+     ],
+     [
+      "Coker drums",
+      "Bulging and cracks from heat cycles",
+      "Laser scan, UT, MT at girth welds"
+     ],
+     [
+      "Insulated pipe near the sea",
+      "External rust under insulation",
+      "Pulsed eddy current or profile RT, then strip"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank farms: plan one tank at a time",
+   "paragraphs": [
+    "A tank can come out of service when the refinery keeps running, so tank work fills the months between shutdowns. The floor is the critical part, because its underside cannot be seen.",
+    "A sound order is: clean and gas-free, look, scan the whole floor with magnetic flux leakage, then measure each indication by ultrasonics. Flux leakage finds suspicious places but does not give an exact thickness. Thick coatings reduce its sensitivity, so tell the crew the coating type and thickness in advance.",
+    "Ask for the result as a floor map with plate numbers and the lowest remaining thickness on each plate. Then the engineer can calculate how long the floor will last. On this coast, look closely at the outer edge of the floor plate as well. Rain and salt collect there."
+   ]
+  },
+  {
+   "id": "sea",
+   "h2": "Sikka and Vadinar: inspection in a protected gulf",
+   "paragraphs": [
+    "The refineries receive crude by sea. The clearances for the Reliance complex cover offshore moorings, submarine pipelines, a crude oil terminal and product berths, inside a region with a marine national park. The company reports that the hoses are inspected from time to time and replaced if they show damage [8].",
+    "For an NDT crew this means extra rules: no blasting waste or couplant drums in the water, and time windows set by tide and tanker traffic. Steel in the **splash zone**, where it is wet and dry in turn, normally corrodes fastest. A jetty survey that only covers the dry part and the seabed misses the worst place.",
+    "Buried and subsea lines need another approach. If the line can take an inspection tool, internal inspection gives the full picture. If it cannot, long-range [guided wave testing](/services/guided-wave-testing) from an access point can show where to dig or dive, but it only screens. Follow it with direct UT."
+   ]
+  },
+  {
+   "id": "ship",
+   "h2": "Vadinar ship repair: a new client in a few years",
+   "paragraphs": [
+    "In May 2026 the Union Cabinet approved a ship repair yard at Vadinar, to be built by Deendayal Port Authority and Cochin Shipyard for ₹1,570 crore. The plan has a 650-metre jetty and two large floating dry docks, for ships up to 300 metres long [4].",
+    "It was a plan when we checked, not an open yard. Local NDT firms can use the time. Class societies approve the companies that do hull thickness measurement, and this approval takes preparation: procedures, trained people and sample reports. Dry dock work also needs magnetic testing of rudders and propeller shafts, which is a different skill from pipe welds."
+   ]
+  },
+  {
+   "id": "brass",
+   "h2": "Brass parts: small tests, large numbers",
+   "paragraphs": [
+    "Jamnagar is known for brass. One 2026 report gives nearly 8,000 units and over 300,000 jobs [6]. Another says that nearly 30% of the finished products are exported [9]. Steel methods do not all transfer to this material: **magnetic testing does not work on brass**, because it is not magnetic.",
+    "What does work is simple and quick:",
+    "Watch for **season cracking**. Brass with residual stress from forming can crack months later in the presence of ammonia. The classic check is a chemical test for residual stress on samples from the lot, and researchers have developed an ammonia vapour test to avoid mercury [10]. It destroys the sample, so it is not NDT. But no NDT method can replace it, because on the day of dispatch there may be no crack to find. Stress relief after forming is the real cure."
+   ],
+   "bullets": [
+    "**Eddy current** for sorting alloys and for cracks in rod and turned parts",
+    "**Penetrant** for forgings and castings, with careful cleaning, because rough castings hold dye",
+    "**Air or helium leak tests** for valves and fittings that must hold pressure",
+    "**X-ray** for a few samples when a new casting tool is approved"
+   ]
+  },
+  {
+   "id": "rule61",
+   "h2": "Gujarat rule 61 for pressure vessels",
+   "paragraphs": [
+    "For factories, rule 61 of the Gujarat Factories Rules sets the rhythm. A competent person examines each pressure vessel externally every six months and internally every twelve months, and it gets a pressure test every four years. For continuous process plant that cannot be opened often, the internal interval may be extended to four years [5].",
+    "If the vessel cannot be pressure tested because of its design or use, the rule offers another way that includes a **systematic non-destructive test**, for example ultrasonic thickness, of all parts whose failure could rupture the vessel [5]. We read an online copy of the rules, so confirm the current text with your competent person.",
+    "An idle vessel is a trap. After more than two months out of use, it must be examined and pressure tested again before it returns to service [5]. That affects many units that stop in a slow season."
+   ]
+  },
+  {
+   "id": "rt",
+   "h2": "Radiography in a crowd",
+   "paragraphs": [
+    "A shutdown puts thousands of people close to gamma sources. The regulator AERB asks for open-field work at times of low occupancy, with a cordon, signs and warning lights, a calibrated survey meter and a certified radiographer under the guidance of a safety officer. Two devices must not be used at the same time inside one cordon [11].",
+    "The owner of the site shares the duty. The organisation that awards the contract must admit only authorised agencies, check the certificates and provide an approved, guarded storage room [12].",
+    "Our advice for a turnaround: publish the radiography windows for each area one day ahead, and use ultrasonic testing where the code allows it. The [radiation distance calculator](/tools/radiation-safe-distance) is for a first plan only. The measured dose rate at the barrier decides."
+   ]
+  },
+  {
+   "id": "after",
+   "h2": "After the shutdown: keep the numbers",
+   "paragraphs": [
+    "Most of the value of a turnaround survey is lost when the data stays in a contractor's folder. Before the crew leaves, ask for three things: the readings as a table and not only as a PDF, the exact position of each point, and a list of everything that was planned but **not** tested.",
+    "The third item is often missing. An honest list of skipped points, with the reason, is the start of the next shutdown plan. Free [digital reporting](/free-tools/digital-ndt-reporting) can keep the readings, photos and positions together."
+   ]
+  },
+  {
+   "id": "new",
+   "h2": "New energy: hydrogen and ammonia",
+   "paragraphs": [
+    "Reliance is building a green energy complex at Jamnagar with factories for solar modules, batteries and electrolysers. An agreement with Samsung C&T foresees ammonia supply from the second half of financial year 2029, for 15 years [13].",
+    "Ammonia tanks and hydrogen piping bring their own inspection questions. Carbon steel in ammonia service can crack from stress corrosion, so wet fluorescent magnetic testing of the inside welds is a normal choice. The best moment for a baseline is before the first filling. For hydrogen, see [inspection planning for hydrogen service](/blog/ndt-hydrogen-service-inspection-planning)."
+   ]
+  },
+  {
+   "id": "pay",
+   "h2": "NDT jobs, certificates and pay",
+   "paragraphs": [
+    "No official statistic shows NDT pay in Jamnagar. The salary site AmbitionBox gave a typical range of ₹2.4 to 2.9 lakh a year in November 2026, from 28 reported salaries [14]. Treat it as a rough sign: the sample is small, people enter the figures themselves, and the page also shows employers from other places. Shutdown work is often paid by the day, so ask about overtime, food, housing, travel and days without work.",
+    "For certificates, the Indian Society for Non-destructive Testing offers IS 13805 [15] and a scheme to ISO 9712:2021 [16]. Contractors also use SNT-TC-1A, which is issued by the employer. If you want to work abroad, ask the foreign client which one it accepts **before** you pay for a course. Start with our page on [NDT training in Jamnagar](/training/jamnagar-in)."
+   ]
+  },
+  {
+   "id": "hire",
+   "h2": "How to choose an NDT company in Jamnagar",
+   "paragraphs": [
+    "Compare the crew that will really come, not the company brochure:",
+    "For a bid text that is easy to compare, use the free [RFQ builder](/tools/ndt-rfq-builder)."
+   ],
+   "bullets": [
+    "names, methods, levels and expiry dates for the whole team, with one responsible Level 3",
+    "number of crews already promised to a refinery in your weeks",
+    "calibration certificates for each instrument, not for the type",
+    "a report within hours for a finding that stops work",
+    "radiography: licence, safety officer, storage place and emergency kit",
+    "passes, medical checks and safety training that the site requires, with the days they take"
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which NDT services are used most in Jamnagar?",
+   "a": "Ultrasonic thickness, weld testing by UT, RT, MT and PT, exchanger tube testing and tank floor scans, mostly for the refineries. Brass factories use eddy current, penetrant and leak tests."
+  },
+  {
+   "q": "When is the refinery shutdown season in Jamnagar?",
+   "a": "There is no fixed season. In 2026 the Vadinar turnaround was completed by early June [1], and Reliance planned a crude unit shutdown from around mid-May [3]. Dates change with the market, so ask the owner."
+  },
+  {
+   "q": "How often must a pressure vessel be examined in Gujarat?",
+   "a": "Rule 61 asks for an external examination every six months, an internal one every twelve months and a pressure test every four years, with exceptions [5]."
+  },
+  {
+   "q": "Can brass parts be tested with magnetic particles?",
+   "a": "No. Brass is not magnetic. Use penetrant testing for surface cracks, eddy current for rods and series parts, and a leak test for fittings."
+  },
+  {
+   "q": "Is there ship repair and hull inspection at Vadinar?",
+   "a": "A repair yard with two floating dry docks was approved in May 2026 [4]. We found no report that it is open."
+  },
+  {
+   "q": "What does an NDT technician earn in Jamnagar?",
+   "a": "One salary site shows about ₹2.4 to 2.9 lakh a year from 28 entries [14]. No official figure exists. Shutdown day rates can differ a lot."
+  },
+  {
+   "q": "Does NDT-Connect have an office in Jamnagar?",
+   "a": "No. NDT-Connect is an online directory with free tools, owned by Atlantis NDT. Check each provider yourself, with the list on this page."
+  }
+ ],
+ "references": [
+  {
+   "title": "Hydrocarbon Processing — Nayara says Vadinar refinery turnaround completed (June 2026)",
+   "url": "https://www.hydrocarbonprocessing.com/news/2026/06/indian-refiner-nayara-says-vadinar-refinery-turnaround-completed/"
+  },
+  {
+   "title": "Indian Chemical News — Nayara Energy completes 2026 Vadinar refinery turnaround (June 2026)",
+   "url": "https://www.indianchemicalnews.com/petro-chemical/nayara-energy-completes-major-2026-vadinar-refinery-turnaround-bolstering-energy-security-30702"
+  },
+  {
+   "title": "Whalesbook — Reliance begins refinery maintenance (May 2026)",
+   "url": "https://www.whalesbook.com/news/English/energy/Reliance-Begins-Refinery-Maintenance-Prioritizing-Indias-Fuel-Supply/69f9ac40d87e3288bea9041b"
+  },
+  {
+   "title": "Press Information Bureau — Cabinet approves ship repair facility at Vadinar (May 2026)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2258115"
+  },
+  {
+   "title": "Gujarat Factories Rules 1963, rule 61, pressure vessels or plant (LegitQuest copy)",
+   "url": "https://www.legitquest.com/act/gujarat-factories-rules-1963/D1B1"
+  },
+  {
+   "title": "Lokmat Times, IANS — Jamnagar emerges as global brass manufacturing hub (2026)",
+   "url": "https://www.lokmattimes.com/national/gujarat-jamnagar-emerges-as-global-brass-manufacturing-hub-with-msme-support/amp"
+  },
+  {
+   "title": "Reliance Industries — Transcript of Q1 FY2027 results presentation (July 2026)",
+   "url": "https://www.ril.com/sites/default/files/2026-07/Transcript-Q1FY2027.pdf"
+  },
+  {
+   "title": "Reliance Industries — Jamnagar half-yearly environmental compliance report, April to September 2026",
+   "url": "https://www.ril.com/sites/default/files/2026-12/JMD_RIL.pdf"
+  },
+  {
+   "title": "DeshGujarat — Jamnagar brass units hope for recovery (June 2026)",
+   "url": "https://deshgujarat.com/2026/06/17/jamnagar-brass-units-hope-for-recovery-as-us-iran-set-to-make-a-deal/"
+  },
+  {
+   "title": "AIChE 2005 — Replacement of the mercurous nitrate test of copper alloys",
+   "url": "https://skoge.folk.ntnu.no/prost/proceedings/aiche-2005/non-topical/Non%20topical/papers/542c.pdf"
+  },
+  {
+   "title": "AERB — Leaflet on open-field radiography",
+   "url": "https://aerb.gov.in/images/PDF/Leaflet_NDE_Open-field-radiography.pdf"
+  },
+  {
+   "title": "AERB — Requirements for manufacturer, supplier and contract awarding party",
+   "url": "https://aerb.gov.in/images/PDF/image/RequirementsforManufacturer-supplier-CAP.pdf"
+  },
+  {
+   "title": "Ammonia Energy Association — Reliance ammonia agreement with Samsung C&T (2026)",
+   "url": "https://ammoniaenergy.org/articles/reliance-secures-3-billion-ammonia-offtake-agreement-with-samsung-ct"
+  },
+  {
+   "title": "AmbitionBox — NDT technician salaries in Jamnagar (November 2026)",
+   "url": "https://www.ambitionbox.com/profile/ndt-technician-salary/jamnagar-location"
+  },
+  {
+   "title": "ISNT — IS 13805:2004 certification requirements",
+   "url": "https://isnt.in/certificates/is13805-2004.php"
+  },
+  {
+   "title": "ISNT National Certification Board — Scheme for certification to ISO 9712:2021 (2025)",
+   "url": "https://isnt.in/assets/images/img-assets/certification/ICN/2026/ICNCertification-Scheme-for-ISO9712-PN-25-6-202530thSeprevision.pdf"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Ahmedabad",
+   "href": "/ndt-services/ahmedabad-in"
+  },
+  {
+   "name": "Vadodara",
+   "href": "/ndt-services/vadodara-in"
+  },
+  {
+   "name": "Hazira",
+   "href": "/ndt-services/hazira-in"
+  },
+  {
+   "name": "Mumbai",
+   "href": "/ndt-services/mumbai-in"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT training in Jamnagar",
+   "href": "/training/jamnagar-in"
+  },
+  {
+   "label": "Winning turnaround NDT work",
+   "href": "/blog/winning-turnaround-ndt-work"
+  },
+  {
+   "label": "Corrosion under insulation",
+   "href": "/blog/corrosion-under-insulation-guide"
+  },
+  {
+   "label": "Tank bottom remaining life",
+   "href": "/blog/api-653-tank-bottom-remaining-life"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  }
+ ]
+}

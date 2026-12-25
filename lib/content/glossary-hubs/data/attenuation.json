@@ -1,0 +1,383 @@
+{
+ "slug": "attenuation",
+ "term": "Attenuation",
+ "updated": "2026-12-25",
+ "category": "Physics",
+ "title": "Attenuation: Meaning, Formula and Units in Ultrasound, Radiography and Sound",
+ "metaTitle": "Attenuation Meaning, Formula and Units Explained",
+ "description": "Attenuation is the loss of signal strength as a wave travels. Formula, dB and neper units, worked ultrasonic examples, and what it means in radiology and noise.",
+ "shortDefinition": "**Attenuation** is the gradual loss of strength of a wave or signal as it travels through a material. In ultrasound it is caused by absorption, which turns sound into heat, and scattering, which sends it in other directions [1][3]. It is measured in decibels or nepers per unit length and increases with frequency [3].",
+ "keyFacts": [
+  {
+   "label": "Meaning",
+   "value": "Loss of signal strength with distance [1]"
+  },
+  {
+   "label": "Causes in ultrasound",
+   "value": "Absorption plus scattering [1]"
+  },
+  {
+   "label": "Formula",
+   "value": "A = A₀e^(−αz) [1]"
+  },
+  {
+   "label": "Units",
+   "value": "dB/mm, dB/m or Np/m; 1 Np is about 8.69 dB"
+  },
+  {
+   "label": "Typical carbon steel",
+   "value": "About 0.01 dB/mm at 2 to 4 MHz [4]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "meaning",
+   "h2": "Attenuation meaning: one word, several fields",
+   "paragraphs": [
+    "To attenuate something is to make it weaker. The word is used wherever a wave or signal loses strength on its way from one place to another. The cause and the units change with the field, but the idea is the same: compare what arrives with what set out."
+   ],
+   "table": {
+    "caption": "What attenuation means in different fields",
+    "head": [
+     "Field",
+     "What gets weaker",
+     "Main causes",
+     "Usual unit"
+    ],
+    "rows": [
+     [
+      "Ultrasonic testing",
+      "Sound pulse in a part",
+      "Absorption and scattering [1]",
+      "dB/mm, dB/m or Np/m"
+     ],
+     [
+      "Medical ultrasound",
+      "Sound pulse in tissue",
+      "Partial absorption on the way in and out [15]",
+      "dB per cm"
+     ],
+     [
+      "Radiography and radiology",
+      "X-ray or gamma beam",
+      "Photoelectric absorption and scattering [7]",
+      "Per cm, or half-value layer"
+     ],
+     [
+      "Noise control",
+      "Unwanted sound reaching people",
+      "Barriers, absorbers and distance",
+      "dB"
+     ],
+     [
+      "Cables and electronics",
+      "Electrical or optical signal",
+      "Resistance, leakage and scattering",
+      "dB per unit length"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ultrasound",
+   "h2": "Attenuation in ultrasound: absorption plus scattering",
+   "paragraphs": [
+    "In a perfect material a sound wave would weaken only because it spreads out. Real materials take more away through two processes, and attenuation is the name for their combined effect [1].",
+    "**Absorption** turns the organized vibration of the wave into heat [3]. It dominates in plastics and rubber.",
+    "**Scattering** sends sound off in other directions when it meets small boundaries inside the material, such as grains in a metal or fibers in a composite [2][17]. It dominates in coarse-grained castings and welds. Scattering causes two problems at once. The echo you want gets weaker, and some of the scattered sound returns to the probe as background noise, often called grass."
+   ]
+  },
+  {
+   "id": "spread",
+   "h2": "Attenuation is not the same as beam spread",
+   "paragraphs": [
+    "Echoes also fade because the beam widens with distance, so less energy lands on any one reflector. This is divergence, or beam spread, and it would happen even in a material with no attenuation at all. It does not depend on losing energy to the material.",
+    "The two behave differently. In the far field, divergence loss follows the logarithm of distance, while attenuation loss grows in direct proportion to distance [2]. That is why no single straight line can correct for both over a wide range.",
+    "In ordinary carbon steel, spread is usually the larger effect. A 2017 paper in the CINDE Journal puts combined absorption and scatter at about 0.01 dB/mm for most carbon steels at 2 to 4 MHz, and compares it with the correction of about 0.08 dB/mm built into North American structural welding codes [4]. The code figure is eight times larger because it is mainly allowing for spread."
+   ]
+  },
+  {
+   "id": "formula",
+   "h2": "Attenuation formula and units",
+   "paragraphs": [
+    "For a plane wave, amplitude falls exponentially: **A = A₀e^(−αz)**. A₀ is the starting amplitude, z is distance traveled and α is the attenuation coefficient [1]. In decibels the same loss is simply α × distance, which is why decibels are easier on site.",
+    "The **neper** (Np) is the natural-logarithm unit that comes straight out of the exponential formula. One neper is the level when an amplitude ratio equals e, about 2.718 [6]. To convert, divide nepers per meter by 0.1151 to get decibels per meter [1]. So 1 Np is about 8.69 dB.",
+    "Two details cause most errors. First, use the 20 log form for amplitude or screen height and the 10 log form for intensity or power [1]. Second, in pulse-echo work the sound travels out and back, so the path is twice the depth [2]."
+   ],
+   "table": {
+    "caption": "How attenuation adds up over a 100 mm deep part (200 mm round trip, attenuation only)",
+    "head": [
+     "Coefficient",
+     "Total loss",
+     "Amplitude left"
+    ],
+    "rows": [
+     [
+      "0.01 dB/mm",
+      "2 dB",
+      "79%"
+     ],
+     [
+      "0.03 dB/mm",
+      "6 dB",
+      "50%"
+     ],
+     [
+      "0.1 dB/mm",
+      "20 dB",
+      "10%"
+     ],
+     [
+      "0.2 dB/mm",
+      "40 dB",
+      "1%"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "frequency",
+   "h2": "How frequency changes attenuation",
+   "paragraphs": [
+    "Raising the frequency raises attenuation in any medium [3]. How steeply depends on which process is in charge. Waygate describes pure absorption as rising with the square of frequency and scattering with an even higher power [2]. Evident describes the absorption part as rising linearly with frequency and scattering as passing through three zones set by grain size relative to wavelength [3]. The sources simplify differently, but both lead to the same decision: when the signal dies, go lower.",
+    "The trade-off is resolution. A longer wavelength passes grains more easily but is less able to separate small, close reflectors. The aim is the highest frequency that still leaves a clear back-wall echo above the noise. For thickness gauging, Evident suggests 2.25 MHz and below for thick, highly attenuating or scattering materials, and 5 MHz and above for thinner materials that pass sound easily [10]. Changing frequency means changing the [transducer](/glossary/transducer), so recalibrate afterwards and record the new probe.",
+    "Not every loss depends on frequency in this way. A poor couplant film, a rough surface or a tilted back wall can cut the echo at any frequency. If dropping from 5 to 2.25 MHz makes little difference, look at the surface and the geometry before blaming the material."
+   ]
+  },
+  {
+   "id": "materials",
+   "h2": "Which materials attenuate most",
+   "paragraphs": [
+    "There is no single value for a material, because grain size, heat treatment, resin content and temperature all matter. In practice, coefficients are measured on the material rather than calculated [3]. The table shows the pattern and typical starting points from published guidance."
+   ],
+   "bullets": [
+    "For coarse-grained welds, longitudinal waves help because their longer wavelength reduces grain scattering [18]."
+   ],
+   "table": {
+    "caption": "Attenuation behavior by material",
+    "head": [
+     "Material",
+     "Behavior",
+     "Practical starting point"
+    ],
+    "rows": [
+     [
+      "Most carbon steels",
+      "Low, about 0.01 dB/mm at 2 to 4 MHz [4]",
+      "2 to 5 MHz"
+     ],
+     [
+      "Iron and other castings",
+      "Grain scatter rises with grain size [11]",
+      "Dual element, 1 to 5 MHz [11]"
+     ],
+     [
+      "Cast austenitic stainless steel",
+      "Coarse grains add noise that can hide flaws [14]",
+      "Specialist low-frequency or longitudinal wave techniques"
+     ],
+     [
+      "Fiberglass",
+      "High scattering [12]",
+      "2.25 MHz, 1 MHz or 500 kHz [12]"
+     ],
+     [
+      "Carbon fiber composite",
+      "Usually carries sound better than fiberglass [12]",
+      "Up to 5 MHz [12]"
+     ],
+     [
+      "Soft plastics and rubber",
+      "Strong absorption, rising with temperature [17]",
+      "Low frequency, high-energy pulser"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "measure",
+   "h2": "How to measure attenuation: a worked example",
+   "paragraphs": [
+    "The quick shop method compares repeat back-wall echoes. Place a straight beam probe on a plate with smooth, parallel faces and read the height of the first and second back-wall echoes. The extra drop is caused by one more round trip through the plate.",
+    "Suppose a 50 mm plate gives a first echo at 80% of screen height and a second at 28%. The drop is 20 × log(80 ÷ 28), or 9.1 dB. If both echoes are well into the far field, spread from a large flat back wall accounts for about 6 dB, because the path has doubled and divergence follows a one-over-distance law there [2]. The remaining 3.1 dB is spread over an extra 100 mm of travel, so attenuation is about 0.03 dB/mm.",
+    "Leaving out the 6 dB is a very common mistake. It would give 0.09 dB/mm, three times too high. The result without that correction is still usable, but it should be labeled apparent attenuation.",
+    "Treat the shop figure as a comparison, not a material constant. NDE-Ed notes that relative measurements are much easier than absolute ones, that echo height depends on other factors, and that coupling must be carefully controlled for accurate results [5]. Repeat the reading in several places and take the spread of values as part of the answer."
+   ]
+  },
+  {
+   "id": "correct",
+   "h2": "How inspectors correct for attenuation",
+   "paragraphs": [
+    "**DAC** draws a curve through the echoes from identical reflectors at several depths. An indication is then compared with the curve at its own depth. **TVG or TCG** raises the gain with time so that the same reflectors all reach one height, typically 80% [13]. Both include material loss and beam spread together, as long as the reference block behaves like the part. You can practice the numbers in the [DAC and TCG tool](/tools/dac-tcg).",
+    "**Transfer correction** covers the gap between block and part. If the part is rougher or more attenuating, the same reflector reads lower than on the block. The operator measures the difference in decibels and adds it to the scanning gain, following the procedure.",
+    "**The 2 dB per inch rule** used in AWS D1.1 and CSA W59 takes a different route. It subtracts a fixed allowance for each inch of sound path after the first. Modeling in the CINDE paper matched it to within about 2 dB at 45°, but the gap grew to nearly 6 dB at 60° and 70° on 150 mm sound paths [4]. Use the rule where the code requires it, with the probe sizes the code allows, and do not carry it over to other work."
+   ]
+  },
+  {
+   "id": "radiology",
+   "h2": "Attenuation in radiology and radiography",
+   "paragraphs": [
+    "X-rays and gamma rays are attenuated too. As the beam passes through matter, photons are absorbed or deflected. In the 0.1 to 1.5 MeV range used for most industrial radiography, photoelectric absorption and Compton scattering do most of the work [7]. Differences in attenuation make the image: a void lets more radiation through than sound metal, and bone lets less through than soft tissue.",
+    "The law has the same shape as the one for sound: I = I₀e^(−μx) for a narrow, single-energy beam [8][9]. The half-value layer is the thickness that halves the intensity, equal to 0.693 ÷ μ [8]. NDE-Ed lists about 12.7 mm of steel for iridium-192, so three half-value layers, 38 mm, would leave about one eighth [8]. The [half-value layer calculator](/tools/half-value-layer) runs the same sum.",
+    "Do not use these teaching values to design shielding or set a barrier. The source itself warns against it [8], and real beams include scattered radiation. Shielding and controlled areas are the job of a qualified radiation safety officer working to the rules of the regulator."
+   ]
+  },
+  {
+   "id": "noise",
+   "h2": "Sound and noise attenuation",
+   "paragraphs": [
+    "In building and workplace acoustics, noise attenuation means lowering the sound that reaches people. A wall, an enclosure or hearing protection is described by how many decibels it removes. A 10 dB cut is ten times less sound intensity, and 20 dB is a hundred times less [1].",
+    "The goal is a safe level at the ear. The US National Institutes of Health says long or repeated exposure at or above 85 dBA can cause hearing loss, while sounds at or below 70 dBA are unlikely to, even after long exposure [16]. Rated figures come from laboratory tests, so a badly fitted earplug will give less than the number on the packet."
+   ]
+  },
+  {
+   "id": "field",
+   "h2": "When the back wall disappears: a field checklist",
+   "paragraphs": [
+    "A weak or missing back-wall echo means the beam is not getting through and back. Until you know why, the area has not been inspected. Work from the simple causes to the material."
+   ],
+   "bullets": [
+    "Clean the surface, renew the couplant and check the probe on the reference block.",
+    "Check that the back wall is parallel to the front. A tapered or corroded surface sends the echo away.",
+    "Look for a large reflector, such as a lamination, that could be blocking the beam.",
+    "Try a lower frequency or larger probe and see whether signal improves against the noise.",
+    "Compare with a nearby area and with material of the same grade and heat.",
+    "If nothing works, record the limitation and discuss another method with the responsible Level III."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is attenuation?",
+   "a": "The loss of strength of a wave or signal as it travels. In ultrasound it is the combined effect of absorption and scattering [1]."
+  },
+  {
+   "q": "What is the unit of attenuation?",
+   "a": "Decibels per unit length, such as dB/mm or dB/m, or nepers per meter. One neper is about 8.69 dB. X-ray attenuation coefficients are given per unit length, such as per cm."
+  },
+  {
+   "q": "What does attenuation mean in ultrasound?",
+   "a": "The sound pulse gets weaker as it passes through tissue or a test part. Lower frequencies penetrate further because they are attenuated less [3]."
+  },
+  {
+   "q": "What is attenuation in radiology?",
+   "a": "The reduction of an X-ray beam as photons are absorbed or scattered. Different tissues or materials attenuate by different amounts, and that creates the image [7]."
+  },
+  {
+   "q": "What is sound attenuation?",
+   "a": "The reduction of sound with distance or by a barrier. In noise control it is quoted in decibels; a 10 dB reduction is ten times less intensity [1]."
+  },
+  {
+   "q": "Does attenuation increase with frequency?",
+   "a": "Yes. Higher ultrasonic frequencies are attenuated more quickly in any medium [3], so thick or coarse-grained parts need lower frequencies."
+  },
+  {
+   "q": "Is beam spread part of attenuation?",
+   "a": "Strictly, no. Spread is a geometric loss and attenuation is a material loss [2]. Some codes and tools combine them into one correction, so check which is meant."
+  },
+  {
+   "q": "What is the attenuation of steel?",
+   "a": "For most carbon steels it is about 0.01 dB/mm at 2 to 4 MHz [4]. Coarse-grained and cast steels can be much higher, so measure rather than assume."
+  }
+ ],
+ "references": [
+  {
+   "title": "NDE-Ed (Iowa State University): Attenuation of waves",
+   "url": "https://www.nde-ed.org/Physics/Waves/attenuation.xhtml"
+  },
+  {
+   "title": "Waygate Technologies: What causes attenuation of sound?",
+   "url": "https://www.waygatetechnologies.com/blog/what-causes-attenuation-sound"
+  },
+  {
+   "title": "Evident: Wave front dynamics (beam spreading and attenuation)",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/wave-front"
+  },
+  {
+   "title": "Holloway, CINDE Journal: Structural UT, variables affecting attenuation and review of the 2 dB per inch model (2017)",
+   "url": "https://www.extende.com/files/extende/publications/2017_CINDE_Holloway_Structural_UT.pdf"
+  },
+  {
+   "title": "NDE-Ed: Attenuation measurements",
+   "url": "https://www.nde-ed.org/NDETechniques/Ultrasonics/MeasurementTech/attenuationmeasure.xhtml"
+  },
+  {
+   "title": "NIST Special Publication 811, Chapter 8: logarithmic quantities, neper and bel",
+   "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-8"
+  },
+  {
+   "title": "NDE-Ed: Sources of attenuation (X-rays)",
+   "url": "https://www.nde-ed.org/Physics/X-Ray/attenuation.xhtml"
+  },
+  {
+   "title": "NDE-Ed: Half-value layer",
+   "url": "https://www.nde-ed.org/Physics/X-Ray/HalfValueLayer.xhtml"
+  },
+  {
+   "title": "NIST: X-ray mass attenuation coefficients, section 2",
+   "url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/chap2.html"
+  },
+  {
+   "title": "Evident: Transducer selection for thickness gauging",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/thickness-gauge/transducers/selection"
+  },
+  {
+   "title": "Evident: Ultrasonic testing of castings",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/castings"
+  },
+  {
+   "title": "Evident: Ultrasonic testing of fiberglass and composites",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/fiberglass-composites"
+  },
+  {
+   "title": "Evident: DAC and TVG",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/dac-tvg"
+  },
+  {
+   "title": "PNNL: Assessment of ultrasonic phased array inspection for welds in cast austenitic stainless steel surge line piping (2009)",
+   "url": "https://www.pnnl.gov/publications/technical-letter-report-assessment-ultrasonic-phased-array-inspection-method-welds"
+  },
+  {
+   "title": "OpenStax College Physics 2e: Ultrasound",
+   "url": "https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound"
+  },
+  {
+   "title": "NIDCD (US National Institutes of Health): Noise-induced hearing loss",
+   "url": "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss"
+  },
+  {
+   "title": "Evident: Factors that can impact ultrasonic gauging",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/thickness-gauge/factors"
+  },
+  {
+   "title": "Evident: Dual element angle beams (TRL testing)",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/dual-element-angle-beams"
+  }
+ ],
+ "related": [
+  {
+   "label": "Amplitude",
+   "href": "/glossary/amplitude"
+  },
+  {
+   "label": "Transducer",
+   "href": "/glossary/transducer"
+  },
+  {
+   "label": "Phased array",
+   "href": "/glossary/phased-array"
+  },
+  {
+   "label": "DAC and TCG tool",
+   "href": "/tools/dac-tcg"
+  },
+  {
+   "label": "Half-value layer calculator",
+   "href": "/tools/half-value-layer"
+  },
+  {
+   "label": "Decibel",
+   "href": "/glossary/decibel"
+  }
+ ]
+}

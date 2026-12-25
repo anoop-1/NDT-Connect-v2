@@ -1,0 +1,333 @@
+{
+ "slug": "magnetic-domain",
+ "term": "Magnetic Domain",
+ "updated": "2026-12-25",
+ "category": "Magnetic particle testing",
+ "title": "Magnetic Domain: Definition, Examples and Why It Matters in Magnetic Particle Testing",
+ "metaTitle": "Magnetic Domain: Definition, Examples and Theory",
+ "description": "A magnetic domain is a region of a ferromagnetic material where atomic magnets point the same way. Domain theory, examples, and how it explains MT and demag.",
+ "shortDefinition": "A **magnetic domain** is a small region inside a ferromagnetic material, such as iron or steel, where the magnetic moments of the atoms all point the same way [1]. In unmagnetized steel the domains point in random directions and cancel out. When a magnetic field lines them up, the whole part becomes a magnet [2].",
+ "keyFacts": [
+  {
+   "label": "Found in",
+   "value": "Ferromagnetic materials: iron, nickel, cobalt, gadolinium and many of their alloys [3]"
+  },
+  {
+   "label": "Typical size",
+   "value": "Often quoted as about 0.1 mm to a few mm [4]"
+  },
+  {
+   "label": "Boundary",
+   "value": "Domain wall, where the magnetization direction turns, usually by 180 or 90 degrees [5]"
+  },
+  {
+   "label": "All domains aligned",
+   "value": "Magnetic saturation: more field adds almost no extra magnetization [2]"
+  },
+  {
+   "label": "Domains disappear at",
+   "value": "The Curie temperature, about 770 °C (1,390 °F) for low carbon steel [6]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "definition",
+   "h2": "What is a magnetic domain?",
+   "paragraphs": [
+    "Every electron behaves like a very small magnet. In most materials these tiny magnets pair off and cancel. In a ferromagnetic material, neighboring atoms lock together so that their magnetic moments line up in the same direction [3]. A region where they all agree is a magnetic domain.",
+    "Inside one domain the material is already strongly magnetized. That surprises people, because a plain steel plate does not pick up nails. The reason is that the plate holds a great many domains pointing in different directions, so their effects add up to zero outside the metal [2].",
+    "NDE-Ed, the nondestructive evaluation teaching site, suggests picturing domains as miniature magnets within the material [1]. The picture is simple but good enough to explain most of what an inspector sees in magnetic particle testing."
+   ]
+  },
+  {
+   "id": "theory",
+   "h2": "Domain theory of magnetism in plain terms",
+   "paragraphs": [
+    "Why does iron split itself into domains instead of forming one big magnet? Energy. A single domain would behave like a bar magnet and throw a large field into the space around it, and that external field costs energy. By dividing into domains that point different ways, the material closes the field loops inside itself and lowers the total [7].",
+    "Two effects push the other way. The exchange interaction between neighboring atoms favors parallel alignment, so each boundary has a cost. The crystal lattice also has easy directions along which it prefers to be magnetized [7]. The domain pattern you get is the compromise between all of these."
+   ],
+   "table": {
+    "caption": "The energy balance behind magnetic domains",
+    "head": [
+     "Effect",
+     "What it favors",
+     "Result"
+    ],
+    "rows": [
+     [
+      "Exchange energy [7]",
+      "Neighboring moments parallel",
+      "Fewer boundaries, wide domain walls"
+     ],
+     [
+      "Magnetostatic energy [7]",
+      "No field outside the material",
+      "More domains, closed loops"
+     ],
+     [
+      "Magnetocrystalline energy [7]",
+      "Moments along easy crystal directions",
+      "Large domains, narrow walls"
+     ],
+     [
+      "Applied field [4]",
+      "Domains that already point with the field",
+      "Those domains grow at the expense of others"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "walls",
+   "h2": "Domain walls: the boundaries between domains",
+   "paragraphs": [
+    "Between two domains there is a thin transition zone called a domain wall. Across it, the magnetization turns from one direction to the other, usually through 180 or 90 degrees [5]. A 2026 review of steels gives a typical wall width in iron of 100 to 500 nanometers at room temperature, far thinner than the domains themselves [8].",
+    "Walls can move. When a field is applied, walls shift so that domains already pointing the right way grow and the others shrink [4]. This matters because a wall does not slide freely. Dislocations, grain boundaries and precipitates hold it back until the field is strong enough to pull it loose [8].",
+    "That simple idea explains why hardened, heavily worked or fine-structured steels tend to be harder to magnetize and to demagnetize than soft annealed steel. More obstacles mean more resistance to wall movement."
+   ]
+  },
+  {
+   "id": "magnetize",
+   "h2": "What happens to domains when steel is magnetized",
+   "paragraphs": [
+    "Follow a clean steel bar through one magnetizing shot. The stages match the hysteresis curve taught in every Level II course [9]."
+   ],
+   "table": {
+    "caption": "Domain behavior at each stage of the hysteresis loop",
+    "head": [
+     "Stage",
+     "Domains",
+     "What the inspector sees"
+    ],
+    "rows": [
+     [
+      "Unmagnetized",
+      "Random directions, net zero [2]",
+      "No attraction of particles"
+     ],
+     [
+      "Field rising",
+      "Favorable domains grow and turn toward the field [4]",
+      "Flux rises quickly"
+     ],
+     [
+      "Saturation",
+      "Almost all aligned [9]",
+      "Extra current adds very little flux"
+     ],
+     [
+      "Current off",
+      "Some return, most stay aligned [10]",
+      "Residual magnetism (retentivity)"
+     ],
+     [
+      "Reverse field",
+      "Alignment broken down",
+      "Flux falls to zero at the coercive force [9]"
+     ],
+     [
+      "Decreasing reversals",
+      "Close to random again [6]",
+      "Part is demagnetized to a low level"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "examples",
+   "h2": "Magnetic domain examples",
+   "paragraphs": [
+    "A few everyday and shop-floor examples make the idea easier to hold on to:"
+   ],
+   "bullets": [
+    "**Paper clip on a magnet.** The clip's domains line up while the magnet is near, so it can pick up a second clip. Being soft iron, it loses most of that order when the magnet is removed [2].",
+    "**Permanent magnet.** The material is harder to magnetize, but its domains stay aligned, so it keeps its magnetism [2].",
+    "**Transformer core.** Domains respond to the alternating field 60 times a second. The core changes length very slightly as it is magnetized, which causes the familiar hum [4].",
+    "**Two unmagnetized steel plates.** Each is full of domains, but with no net field they do not attract each other [2].",
+    "**Machined shaft after MT.** Domains left partly aligned hold chips and particles to the surface until the shaft is demagnetized [10].",
+    "**Heat-treated part.** Heating above the Curie temperature and cooling away from any field removes the residual magnetism [6][10]."
+   ]
+  },
+  {
+   "id": "mt",
+   "h2": "How magnetic domains explain magnetic particle testing",
+   "paragraphs": [
+    "Magnetic particle testing works by aligning the domains in a part so that it carries strong magnetic flux, then looking for places where that flux is forced out. At a crack, a north pole forms on one side and a south pole on the other. Air cannot carry as much flux as steel, so the field spreads out of the surface as a leakage field, and iron particles gather there [11].",
+    "One correction is worth making, because it appears in many glossaries, including an older version of this page. **A crack does not create new magnetic domains that attract the particles.** The particles are attracted by the leakage field at the crack. The domains are the reason that the surrounding steel can carry enough flux to produce that leak.",
+    "The same logic shows which materials suit the method. Aluminum, copper and austenitic stainless steel are not ferromagnetic in their usual condition, so there are no domains to align and they need another surface method such as penetrant testing. See [magnetic particle versus penetrant testing](/compare/magnetic-particle-testing-vs-penetrant-testing) for the choice between them."
+   ]
+  },
+  {
+   "id": "direction",
+   "h2": "Field direction, field strength and domain alignment",
+   "paragraphs": [
+    "Aligned domains carry flux in one main direction, and a discontinuity has to cross that direction to disturb it. NDE-Ed notes that discontinuities meeting the field at less than 45 degrees are difficult to detect, and that parts should be magnetized in at least two directions roughly at right angles when the flaw orientation is unknown [12].",
+    "The US military's NDT manual explains the second shot in domain terms. A new field applied at right angles, if it is strong enough, rotates the preferred domain direction by 90 degrees and removes the earlier residual field [10]. If the second shot is too weak, the first direction can survive and the coverage you think you have is not there.",
+    "More current is not always better. Too strong a field holds particles in place or builds up background that hides indications [12]. Check adequacy with a known flaw, a shim or a gaussmeter, as the procedure requires. The [MT field strength](/tools/mt-field-strength) and [coil amperage](/tools/mt-coil-amperage) calculators give starting estimates only."
+   ]
+  },
+  {
+   "id": "residual",
+   "h2": "Continuous and residual methods: soft and hard magnetic steel",
+   "paragraphs": [
+    "In the continuous method, particles are applied while the magnetizing force is on. Domains are held in alignment, flux is at its highest and sensitivity is best [13]. In the residual method, particles go on after the current stops, so the test depends on how many domains stay aligned by themselves.",
+    "High permeability materials do not keep a strong field, so they are not suited to the residual technique [13]. In general, a wide hysteresis loop goes with higher retentivity and coercivity, and a narrow loop with higher permeability and low residual magnetism [9].",
+    "In practical terms, soft low carbon plate is easy to magnetize and quickly forgets it, while hard, high carbon steel keeps a strong field after the current is switched off [10]."
+   ]
+  },
+  {
+   "id": "demag",
+   "h2": "Demagnetization: putting the domains back to random",
+   "paragraphs": [
+    "To demagnetize a part, you apply a field that keeps reversing while it fades to zero. Each cycle traces a smaller hysteresis loop and leaves the domains in a more random arrangement [10]. Drawing a part slowly out of an AC coil does this, and so does an AC yoke moved away from the surface [6].",
+    "Heating above the Curie temperature is the only practical way to remove magnetism completely, but it can damage the part and must not be tried without engineering direction [10]. Everything else leaves a small residual field. NDE-Ed says industry standards usually ask for less than 3 gauss after inspection [6]; follow the limit in your own procedure.",
+    "Residual magnetism causes real trouble if it is ignored:"
+   ],
+   "bullets": [
+    "Arc blow during welding, where the arc wanders or filler metal is repelled [6]",
+    "Chips and abrasive particles clinging to bearings, gears and machined faces [6][10]",
+    "Interference with compasses and electronic instruments [6]",
+    "Poor cleaning, coating or plating because particles stay on the surface [10]"
+   ]
+  },
+  {
+   "id": "barkhausen",
+   "h2": "Listening to domains: Barkhausen noise testing",
+   "paragraphs": [
+    "Domain walls move in jumps. Each time a wall breaks free of an obstacle, it produces a tiny electromagnetic pulse. The effect was first documented in 1919 [8].",
+    "Magnetic Barkhausen noise testing measures those pulses to compare near-surface condition in ferromagnetic steel. The signal responds to residual stress, dislocation density, texture and phase changes, and grinding burn detection is one reported industrial use [8].",
+    "It has limits. The review gives a shallow depth of roughly 10 to 100 micrometers depending on frequency, and warns that one reading cannot be tied to a single cause because stress, texture and microstructure all affect it [8]. It is a comparison tool that needs calibration on the same material."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common misunderstandings about magnetic domains",
+   "paragraphs": [
+    "Most confusion comes from mixing up domains, grains, poles and leakage fields. They are related but not the same thing:"
+   ],
+   "bullets": [
+    "**A domain is not a grain.** A grain is a region of one crystal orientation. A domain is a region of one magnetization direction, and domain walls can move while grain boundaries stay where they are.",
+    "**A domain is not a crack or a defect.** Every healthy piece of carbon steel is full of domains [2].",
+    "**Magnetizing does not add magnetism from outside.** It mostly rearranges alignment that already exists. HyperPhysics notes that annealed iron can reach about 1 tesla in an applied field of only about 0.0002 tesla [4].",
+    "**Domains do not only swing round like compass needles.** Much of the change comes from favorable domains growing [4].",
+    "**Demagnetized does not mean domain-free.** The domains are still there, pointing in random directions [10].",
+    "**A gaussmeter does not see single domains.** It reads the net field at the surface, which is what matters for the demagnetization check."
+   ]
+  },
+  {
+   "id": "see",
+   "h2": "How big are domains, and can you see them?",
+   "paragraphs": [
+    "Published sizes vary with the material and how it was processed. HyperPhysics at Georgia State University quotes 0.1 mm to a few millimeters [4], and NDE-Ed says approximately a millimeter [2]. Treat these as typical figures rather than fixed values.",
+    "You cannot see domains with the naked eye on a normal steel part. They can be shown with fine magnetic colloids that collect along the boundaries, with polarized light or with electron diffraction [4]. Magnetic force microscopy also maps them, and NDE-Ed shows such an image of heat-treated carbon steel [2].",
+    "Do not confuse those laboratory images with particle indications on a test part. MT particles show leakage fields from cracks, seams, sharp changes of section or changes in permeability, not the domain pattern."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is a magnetic domain in simple words?",
+   "a": "A tiny region inside iron, steel or another ferromagnetic material where all the atomic magnets point the same way [1]."
+  },
+  {
+   "q": "What is the domain theory of magnetism?",
+   "a": "It says that ferromagnetic materials are divided into regions that are each fully magnetized. The material becomes a magnet when those regions line up, and loses its magnetism when they become random again [2]."
+  },
+  {
+   "q": "What is an example of a magnetic domain?",
+   "a": "The aligned regions inside a paper clip held against a magnet. They line up while the magnet is close and mostly become random when it is taken away [2]."
+  },
+  {
+   "q": "What materials have magnetic domains?",
+   "a": "Ferromagnetic ones. The National MagLab lists iron, nickel, cobalt and gadolinium as the elements that are ferromagnetic at room temperature [3]. Many of their alloys, including most carbon steels, behave the same way."
+  },
+  {
+   "q": "What is a domain wall?",
+   "a": "The thin boundary between two domains, where the magnetization direction turns, usually by 180 or 90 degrees [5]."
+  },
+  {
+   "q": "What happens to magnetic domains above the Curie temperature?",
+   "a": "The long-range alignment disappears and the material stops being ferromagnetic. For low carbon steel this happens at about 770 °C (1,390 °F) [6]."
+  },
+  {
+   "q": "Do cracks create magnetic domains?",
+   "a": "No. A crack in a magnetized part creates a leakage field at the surface, and that field attracts the particles [11]."
+  },
+  {
+   "q": "Are there domains in unmagnetized steel?",
+   "a": "Yes. Domains are always present in ferromagnetic materials. In unmagnetized steel they point in random directions, so the net field is zero [2]."
+  }
+ ],
+ "references": [
+  {
+   "title": "NDE-Ed: Magnetic Domains",
+   "url": "https://www.nde-ed.org/Physics/Magnetism/magneticdomain.xhtml"
+  },
+  {
+   "title": "NDE-Ed: Ferromagnetic Materials",
+   "url": "https://www.nde-ed.org/Physics/Magnetism/ferromagmaterials.xhtml"
+  },
+  {
+   "title": "National MagLab, Magnet Academy: Magnetic Domains",
+   "url": "https://nationalmaglab.org/magnet-academy/watch-play/interactive-tutorials/magnetic-domains/"
+  },
+  {
+   "title": "HyperPhysics (Georgia State University): Ferromagnetism",
+   "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Solids/ferro.html"
+  },
+  {
+   "title": "DoITPoMS (University of Cambridge): Domain walls",
+   "url": "https://www.doitpoms.ac.uk/tlplib/ferromagnetic/walls.php"
+  },
+  {
+   "title": "NDE-Ed: Demagnetization",
+   "url": "https://www.nde-ed.org/Physics/Magnetism/Demagnetization.xhtml"
+  },
+  {
+   "title": "DoITPoMS (University of Cambridge): Domains",
+   "url": "https://www.doitpoms.ac.uk/tlplib/ferromagnetic/domains.php"
+  },
+  {
+   "title": "Crystals (MDPI): Magnetic Barkhausen Noise in Steels, review",
+   "url": "https://www.mdpi.com/2073-4352/16/2/149"
+  },
+  {
+   "title": "NDE-Ed: The Hysteresis Loop and Magnetic Properties",
+   "url": "https://www.nde-ed.org/Physics/Magnetism/HysteresisLoop.xhtml"
+  },
+  {
+   "title": "US military technical manual TO 33B-1-1, magnetic particle chapter (hosted by NDT Supply)",
+   "url": "https://content.ndtsupply.com/media/Magnetic%20Partice-USAF-Tech-Manual-NR.pdf"
+  },
+  {
+   "title": "NDE-Ed: Basic Principles of Magnetic Particle Inspection",
+   "url": "https://www.nde-ed.org/NDETechniques/MagParticle/Introduction/basicprinciples.xhtml"
+  },
+  {
+   "title": "NDE-Ed: Field Direction and Intensity",
+   "url": "https://www.nde-ed.org/NDETechniques/MagParticle/TestingPractices/FieldDirectionIntensity.xhtml"
+  },
+  {
+   "title": "NDE-Ed: Continuous and Residual Magnetization Techniques",
+   "url": "https://www.nde-ed.org/NDETechniques/MagParticle/TestingPractices/ContinuousResidual.xhtml"
+  }
+ ],
+ "related": [
+  {
+   "label": "Magnetic particle testing guide",
+   "href": "/blog/magnetic-particle-testing-complete-guide"
+  },
+  {
+   "label": "Yoke",
+   "href": "/glossary/yoke"
+  },
+  {
+   "label": "Magnetic particle testing services",
+   "href": "/services/magnetic-particle-testing"
+  },
+  {
+   "label": "MT yoke lift test log",
+   "href": "/blog/mt-yoke-lift-test-log"
+  }
+ ]
+}

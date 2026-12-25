@@ -1,0 +1,342 @@
+{
+ "slug": "standards--dnvgl-st-f101",
+ "path": "/standards/dnvgl-st-f101",
+ "section": "standards",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Codes & standards",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "DNV-ST-F101 (formerly DNVGL-ST-F101): Submarine Pipeline Systems and Girth Weld NDT",
+ "metaTitle": "DNVGL-ST-F101 (DNV-ST-F101): Subsea Pipeline NDT Guide",
+ "description": "DNVGL-ST-F101 is now DNV-ST-F101. Current edition, scope, Appendix D and E NDT rules, AUT qualification, acceptance routes, personnel and US use.",
+ "quickAnswer": "**DNVGL-ST-F101** is DNV's standard for submarine pipeline systems. It is now called **DNV-ST-F101**; the current edition is August 2021, amended December 2021 [1][2]. It covers a subsea pipeline from concept to abandonment. The NDT rules are mainly in **Appendix D** (non-destructive testing) and **Appendix E** (automated ultrasonic testing of girth welds) [1]. AUT systems must be qualified, and DNV-RP-F118 describes how [3]. It applies when a contract or authority calls for it; US federal pipeline rules still apply separately [11][12].",
+ "keyTakeaways": [
+  "The DNVGL name belongs to the October 2017 edition, which the August 2021 edition replaced [1].",
+  "It is a whole-life pipeline standard, not only an inspection code [2].",
+  "Appendix D covers NDT in general; Appendix E covers automated ultrasonic girth weld testing [1].",
+  "A published DNV GL qualification used 16 welds and 189 observations to prove one AUT system [5].",
+  "Flaw limits come from workmanship rules or from an engineering critical assessment under DNV-RP-F108 [4][7]."
+ ],
+ "sections": [
+  {
+   "id": "name",
+   "h2": "DNVGL-ST-F101 or DNV-ST-F101? Names and current edition",
+   "paragraphs": [
+    "The document has had three names. It was DNV-OS-F101 for years, became DNVGL-ST-F101 with the 2017 revision [7], and is now **DNV-ST-F101**. DNV lists the current version as edition 2021-08, amended 2021-12 [2]. The preview copy states that it supersedes the October 2017 edition of DNVGL-ST-F101 [1]. So a contract that still says \"DNVGL-ST-F101\" is, strictly, pointing at the 2017 text unless it adds \"latest edition\".",
+    "The change matters to inspectors because project specifications, weld procedures and AUT qualification reports carry the name that was current when they were written. Record the exact designation and date on every procedure and report. Do not silently update one to the other.",
+    "The standard was first issued in 1976, and the 2017 announcement described a revision roughly every five years [7], so ask DNV or your client whether a newer edition is in preparation before you fix a long project to the 2021 text."
+   ],
+   "table": {
+    "caption": "Document names you will meet in project files",
+    "head": [
+     "Name on the document",
+     "Period",
+     "What to do with it"
+    ],
+    "rows": [
+     [
+      "DNV-OS-F101",
+      "Editions up to 2013",
+      "Legacy projects and older AUT qualifications; confirm which year applies [5]"
+     ],
+     [
+      "DNVGL-ST-F101",
+      "October 2017 edition",
+      "Superseded by the August 2021 edition [1]"
+     ],
+     [
+      "DNV-ST-F101",
+      "August 2021, amended December 2021",
+      "Current edition on DNV's site when this page was checked [2]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "scope",
+   "h2": "What the standard covers",
+   "paragraphs": [
+    "DNV-ST-F101 sets requirements for concept development, design, construction, operation and abandonment of submarine pipeline systems, with the emphasis on structural integrity [2]. It is much wider than an inspection code. Design, materials, line pipe manufacture, coating, installation, welding, testing and documentation all sit in one book, and the text says it is to be applied in its entirety [1].",
+    "The applicability table in the free preview is worth reading before you quote a job. It includes rigid metallic pipelines above 60 mm diameter, pipe-in-pipe and piggyback bundles, with no upper limit on water depth, pressure or temperature. Line pipe can be carbon-manganese steel up to grade X80, duplex and super duplex, 13Cr martensitic steel, and clad or lined pipe [1].",
+    "Some neighbouring items are excluded. Compliant risers belong to DNV-ST-F201. Control umbilicals are outside the scope. For carbon dioxide lines, DNV-RP-F104 applies for material selection, corrosion and operation [1]. Topside and plant piping normally follows a process piping code such as [ASME B31.3](/standards/asme-b31-3)."
+   ]
+  },
+  {
+   "id": "who",
+   "h2": "Who has to use it, and how it fits US rules",
+   "paragraphs": [
+    "DNV is a private publisher, so the standard binds you when a contract, an operator specification or a regulator calls it up. The document describes itself as a technical reference in contracts between purchaser and contractor [1]. When the 2017 revision came out, the publisher put its share at around 65% of new projects worldwide [7]; that is the publisher's own figure.",
+    "In US federal waters the starting point is the regulation. For pipelines under the Department of the Interior, 30 CFR 250.1002 sets a wall thickness formula with a design factor of 0.72 for the submerged part and 0.60 for the riser, using a joint factor from ANSI B31.8 [11]. That is a different design format from the limit-state method in the DNV standard. We did not find DNV-ST-F101 in the list of incorporated documents at 30 CFR 250.198 [13], so a project that wants to use it should settle the point with BSEE early.",
+    "Hazardous liquid lines regulated by the Department of Transportation have their own weld testing rule. Under 49 CFR 195.234, at least 10% of girth welds made by each welder on each welding day must be tested over the full circumference, and all girth welds must be tested in listed locations, including where a release could reasonably be expected to pollute a body of water, subject to a narrow exception where testing is impracticable [12]. US onshore and nearshore jobs usually pair that rule with [API 1104](/standards/api-1104)."
+   ]
+  },
+  {
+   "id": "safety",
+   "h2": "Safety classes: why two identical welds can get different inspection",
+   "paragraphs": [
+    "The standard uses safety classes that link the acceptance criteria to the consequence of failure, in a load and resistance factor design format [1]. A line in a remote area carrying water does not carry the same consequences as a gas line close to a platform.",
+    "For the NDT contractor, the practical effect is that the inspection scope is not something to guess from pipe size. The design premise fixes the safety class, the fluid category, the lay method and the expected strain, and the welding and NDT requirements follow. The 2021 edition made the CO2 fluid classification compulsory, where it had only been recommended before [1]. Ask for these inputs with the enquiry."
+   ]
+  },
+  {
+   "id": "ndt",
+   "h2": "Where the NDT requirements sit: Section 7, Section 10, Appendix D and Appendix E",
+   "paragraphs": [
+    "The live requirements are spread through the book. Pipe mill testing is introduced in Section 7, offshore welding and NDT in Section 10, general NDT in Appendix D and automated ultrasonic testing (AUT) of girth welds in Appendix E [1]. The table below follows the contents list of the official preview.",
+    "Method standards are mostly ISO. The reference list includes ISO 17636 for radiography, ISO 17640 for ultrasonic testing, ISO 16828 for time-of-flight diffraction, ISO 17638 for magnetic particle testing, ISO 22825 for austenitic and nickel alloy welds, and [EN 12668](/standards/en-12668) for checking ultrasonic equipment. ASME Section V and several ASTM practices also appear [1]. A procedure written only to ASME Section V therefore needs a gap check."
+   ],
+   "table": {
+    "caption": "NDT content of DNV-ST-F101, from the preview contents list [1]",
+    "head": [
+     "Part",
+     "Subject",
+     "Main user"
+    ],
+    "rows": [
+     [
+      "Section 7.6",
+      "NDT within line pipe manufacture",
+      "Pipe mill, purchaser's inspector"
+     ],
+     [
+      "Section 10.5",
+      "Welding and NDT during offshore construction",
+      "Installation contractor"
+     ],
+     [
+      "Appendix D.2",
+      "Manual NDT and visual examination of welds",
+      "NDT contractor, Level III"
+     ],
+     [
+      "Appendix D.4 and D.5",
+      "Forgings and castings",
+      "Component supplier"
+     ],
+     [
+      "Appendix D.6",
+      "Automated NDT systems",
+      "System vendor, Level III"
+     ],
+     [
+      "Appendix D.8",
+      "NDT of line pipe at the mill",
+      "Pipe mill"
+     ],
+     [
+      "Appendix E.2 to E.7",
+      "AUT requirements, procedure, calibration, field inspection, re-examination, reporting",
+      "AUT crew and reviewer"
+     ],
+     [
+      "Appendix E.8 to E.10",
+      "AUT qualification, project validation, validity",
+      "AUT vendor, operator, DNV"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "aut",
+   "h2": "AUT of girth welds: how it works on a pipelay project",
+   "paragraphs": [
+    "Most AUT practice is built on the zonal approach developed in the 1990s [9]. The weld is split into depth zones, and focused beams are aimed at each one to find lack of sidewall and root fusion. Phased array probes can do the work of many single probes, which makes the scanner more compact. TOFD is often added to the same scan [8]. Our pages on [phased array testing](/methods/phased-array-ut) and [TOFD](/methods/tofd-testing) explain the physics.",
+    "The narrow beams have a cost: calibration must be done on material that closely matches the production pipe [8]. Appendix E even has its own section on determining sound velocity in pipe steel [1]. A calibration block cut from a different heat or a different mill can put the beams in the wrong zone.",
+    "Newer systems build an image of the weld instead of scoring zones. DNV GL's qualification report on one such system notes that parts of the standard were written with zonal AUT in mind and may not fit imaging methods well [5]. If your vendor offers full matrix capture or another imaging technique, agree in writing how each Appendix E requirement will be met."
+   ]
+  },
+  {
+   "id": "qual",
+   "h2": "AUT qualification: the 90% at 95% rule",
+   "paragraphs": [
+    "An AUT system is not accepted on the strength of a datasheet. DNV-RP-F118 exists to make sure that qualification and project-specific validation of any AUT system meet Appendix E [3]. The published DNV GL reports show what that means in practice.",
+    "One report on the 2017 edition gives the central requirement: 90% probability of detection, at 95% confidence, for a flaw no taller than the smallest allowable one. An alternative route uses the height the system reports and asks for 85% probability of rejection at the same confidence [5]. Check both figures against your own edition before using them in a specification.",
+    "Detection is only part of it. The same report lists the other things that had to be shown: how far the system can under-size a flaw, how accurate the length is, whether results stay stable on hot pipe, and whether repeated scans agree when the pipe position and guide band shift slightly [5]."
+   ]
+  },
+  {
+   "id": "example",
+   "h2": "What a qualification looks like in numbers",
+   "paragraphs": [
+    "The same report gives a feel for the effort. The program covered 16 girth welds with built-in flaws and used 189 observations, checked by cutting and polishing weld sections. DNV GL witnessed the scans and chose where to cut. For that system on carbon steel, the detectable flaw height at 90% detection and 95% confidence was 0.66 mm. Height error ran from -0.76 mm to +1.0 mm at the 5% limits [5].",
+    "Those results belong to one system, one procedure and a stated range: walls from 6 to 42 mm, pipe of 4 inch diameter and larger, carbon steel only [5]. They are not a property of AUT in general. When a vendor sends a qualification report, read the validity section first and compare it with your wall, diameter, material, probes and software version.",
+    "Separate US guidance prepared by EWI for a DOT-funded project makes a useful distinction. Qualification asks whether a system passes, while quantification measures how well it performs, so that the numbers can feed the allowable flaw size [10]."
+   ]
+  },
+  {
+   "id": "criteria",
+   "h2": "Acceptance criteria: workmanship or engineering critical assessment",
+   "paragraphs": [
+    "There are two routes. **Workmanship criteria** are fixed limits that reflect good welding practice. **Engineering critical assessment (ECA)** uses fracture mechanics to work out what flaw the weld can tolerate over its life. Since 2017, the standard has said when an ECA is needed and points to DNV-RP-F108 for how to do it [7]. That recommended practice covers both fatigue (S-N) and fracture mechanics methods [4].",
+    "The route changes the inspection. With ECA limits, flaw height matters and sizing error must be allowed for. With workmanship limits, the DNV GL report explains that reportable indications are judged on both height and length, so a flaw that is too long fails even if it is shallow [5]. The recording threshold and the limits must match the route chosen.",
+    "We do not reproduce the Appendix D and E limit tables here. They depend on edition, method, weld and strain level, and must be read from the licensed document. An ECA is also tied to its inputs: material toughness, weld strength, loads and the fluid carried. If any of them changes, ask the engineer whether the flaw limits still hold."
+   ]
+  },
+  {
+   "id": "rt",
+   "h2": "Radiography, digital radiography and clad pipe",
+   "paragraphs": [
+    "Radiography has not disappeared. Appendix D covers it, and digital systems can replace film if they are shown to be equivalent. DNV GL qualified one real-time radiography system by comparing 11 trial welds with conventional radiography. Its stated range was 2 to 36 inch diameter and 5 to 25 mm wall, including corrosion resistant alloy, clad and lined pipe [6].",
+    "The report bases digital radiography on ISO 17636-2 class B and recommends a technique shot for project validation [6]. That is a sensible habit for any crew: prove image quality on the actual pipe, wall and geometry before production starts. Radiation work also has to meet the rules of the licensing authority and the vessel's own controls. See the [radiographic testing guide](/methods/radiographic-testing)."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Personnel and records",
+   "paragraphs": [
+    "The standard's references include ISO 9712 for certification of NDT personnel, ISO 11484 for employer-based qualification at pipe mills, and ASNT's central certification program [1]. A US technician certified only by an employer under SNT-TC-1A should not assume that this is accepted. Put the question to the client at bid stage, because gaining [ISO 9712 certification](/standards/iso-9712) takes time.",
+    "AUT needs more than a UT certificate. Expect the client to ask for proof that the operator is trained on the exact system, software and flaw types. Keep these together for each project:"
+   ],
+   "bullets": [
+    "Edition of the standard, contract deviations and the agreed acceptance route.",
+    "AUT qualification report, with its validity range compared to the project pipe.",
+    "Project-specific validation results and the approved procedure revision.",
+    "Calibration scans, block drawings and material traceability, in weld order.",
+    "Raw scan files, weld map, repair and re-scan history.",
+    "Certificates and vision tests, tracked in the free [certificate manager](/free-tools/certificate-manager)."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common mistakes, and what to put in an enquiry",
+   "paragraphs": [
+    "Most problems start before the vessel leaves port. A useful enquiry gives the pipe size, wall and tolerance, steel or alloy, weld bevel, lay method, coating cutback, expected pipe temperature at the AUT station, acceptance route, edition and language of the reports. The [NDT RFQ builder](/tools/ndt-rfq-builder) helps to collect this in one place."
+   ],
+   "bullets": [
+    "Quoting \"DNVGL-ST-F101\" with no date, then finding that client and vendor hold different editions.",
+    "Treating a general AUT qualification as if it removed the need for project validation.",
+    "Using reference blocks from different pipe than the production joints.",
+    "Applying ECA flaw heights without subtracting or otherwise accounting for sizing error.",
+    "Assuming that a method accepted under API 1104 is accepted here with the same settings and limits.",
+    "Forgetting the short shore-crossing section, which has its own Appendix F [1]."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is DNVGL-ST-F101?",
+   "a": "It is the 2017 name of DNV's standard for submarine pipeline systems, formerly DNV-OS-F101. The current document is DNV-ST-F101, edition August 2021, amended December 2021 [1][2]."
+  },
+  {
+   "q": "Is DNV-ST-F101 free to download?",
+   "a": "DNV offers a free preview with the scope, contents and references. Its product page says the full document needs a Rules and Standards Explorer+ subscription [2]."
+  },
+  {
+   "q": "Which appendix covers NDT?",
+   "a": "Appendix D covers non-destructive testing in general, including manual testing of welds, forgings, castings and line pipe. Appendix E covers automated ultrasonic testing of girth welds [1]."
+  },
+  {
+   "q": "Does DNV-ST-F101 require phased array and TOFD?",
+   "a": "The preview shows that it covers manual NDT, automated NDT and automated ultrasonic girth weld testing, and references ISO 16828 for TOFD [1]. Which method applies to a given weld depends on the project and the full text, so do not assume that phased array or TOFD is always mandatory."
+  },
+  {
+   "q": "What is the difference between DNV-ST-F101 and DNV-RP-F118?",
+   "a": "F101 states the requirements for the pipeline and its girth weld inspection. F118 is a recommended practice describing how to qualify an AUT system and validate the project procedure so that Appendix E is met [3]."
+  },
+  {
+   "q": "What probability of detection must an AUT system show?",
+   "a": "A DNV GL qualification report to the 2017 edition gives 90% detection at 95% confidence for the smallest allowable flaw height, or 85% probability of rejection at 95% confidence as an alternative [5]. Confirm this in your edition."
+  },
+  {
+   "q": "Can I use DNV-ST-F101 instead of API 1104 in the United States?",
+   "a": "Not automatically. Federal rules set their own design and weld testing requirements for regulated pipelines [11][12]. Use of a different standard has to be agreed with the operator and the responsible agency."
+  }
+ ],
+ "references": [
+  {
+   "title": "DNV-ST-F101 Submarine pipeline systems, edition August 2021, amended December 2021: official preview copy (PDF)",
+   "url": "https://brandcentral.dnv.com/fr/gallery/10651/others/d902abcc63d34c60b49ddffae6ffe6e9_hi.pdf"
+  },
+  {
+   "title": "DNV: DNV-ST-F101 Submarine pipeline systems (product page and current edition)",
+   "url": "https://www.dnv.com/energy/standards-guidelines/dnv-st-f101-submarine-pipeline-systems/"
+  },
+  {
+   "title": "DNV: DNV-RP-F118 Pipe girth weld AUT system qualification and project specific procedure validation",
+   "url": "https://www.dnv.com/energy/standards-guidelines/dnv-rp-f118-pipe-girth-weld-automated-ultrasonic-testing-system-qualification-and-project-specific-procedure-validation/"
+  },
+  {
+   "title": "DNV: DNV-RP-F108 Assessment of flaws in pipeline and riser girth welds",
+   "url": "https://www.dnv.com/energy/standards-guidelines/dnv-rp-f108-assessment-of-flaws-in-pipeline-and-riser-girth-welds/"
+  },
+  {
+   "title": "DNV GL Report 2015-4316 Rev. 2: qualification of an ultrasonic imaging AUT system for carbon steel girth welds (PDF)",
+   "url": "https://www.applus.com/nl/dam/jcr:1a1b8052-a937-4261-9a38-f2a3f4fe20c5/General%20DNV%20GL%20Qualification%20Applus%20RTD%20IWEX%20Cs_2015-4316_Rev.2_signed.pdf"
+  },
+  {
+   "title": "DNV GL Report 2017-4083 Rev. 1: qualification of a real-time radiography system for pipeline girth welds (PDF)",
+   "url": "https://www.applus.com/nl/dam/jcr:ec24d9ff-8f33-442c-9022-103e3b344646/General%20DNV%20GL%20Qualification%202017-4083%20RTD%20RAYSCAN%20RTR_Rev.1%20signed.pdf"
+  },
+  {
+   "title": "BIC Magazine: DNV GL updates pipeline standards (2017 revision)",
+   "url": "https://www.bicmagazine.com/industry/pipelines/dnv-gl-updates-pipeline-standards/"
+  },
+  {
+   "title": "TWI: Reliability of inspection for root flaws in riser girth welds (OMAE 2004)",
+   "url": "https://www.twi-global.com/technical-knowledge/published-papers/reliability-of-inspection-for-root-flaws-in-riser-girth-welds-june-2004"
+  },
+  {
+   "title": "Offshore Magazine: Improved automated ultrasonic testing for deep offshore applications",
+   "url": "https://www.offshore-mag.com/equipment-engineering/article/16754267/improved-automated-ultrasonic-testing-for-deep-offshore-applications"
+  },
+  {
+   "title": "EWI for US DOT PHMSA: Guidance for quantification of AUT systems for pipeline girth welds (PDF)",
+   "url": "https://primis.phmsa.dot.gov/rd/FileGet/6587/Appendix_V_for_DTPH56-07-T000002_Final_Report.pdf"
+  },
+  {
+   "title": "30 CFR 250.1002, Design requirements for DOI pipelines (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/30/250.1002"
+  },
+  {
+   "title": "49 CFR 195.234, Welds: nondestructive testing (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.234"
+  },
+  {
+   "title": "30 CFR 250.198, Documents incorporated by reference (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/30/250.198"
+  }
+ ],
+ "related": [
+  {
+   "label": "API 1104 pipeline welding",
+   "href": "/standards/api-1104"
+  },
+  {
+   "label": "Phased array ultrasonic testing",
+   "href": "/methods/phased-array-ut"
+  },
+  {
+   "label": "TOFD PCS calculator",
+   "href": "/tools/tofd-pcs-calculator"
+  },
+  {
+   "label": "Offshore inspection guide",
+   "href": "/pillars/offshore-inspection-pillar"
+  },
+  {
+   "label": "EN 12668 UT equipment checks",
+   "href": "/standards/en-12668"
+  },
+  {
+   "label": "Certificate manager",
+   "href": "/free-tools/certificate-manager"
+  }
+ ]
+}

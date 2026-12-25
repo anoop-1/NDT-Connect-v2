@@ -1,0 +1,333 @@
+{
+ "slug": "services--penetrant-testing",
+ "path": "/services/penetrant-testing",
+ "section": "services",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "NDT services",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "Liquid Penetrant Testing (PT) Services: Shop Lines, Field Crews and What to Put on the Order",
+ "metaTitle": "Liquid Penetrant Testing (PT) Services: Buyer's Guide",
+ "description": "Order liquid penetrant testing correctly: fluorescent line or field dye, type and method codes, etching, purchase order wording, records and shop checks.",
+ "quickAnswer": "Liquid penetrant testing (PT, also called LPT or dye penetrant inspection) finds cracks, porosity, laps and other flaws that are open to the surface of non-porous parts. Buyers choose between two services: a **shop fluorescent line** for batches of machined, cast or aerospace parts, and a **field crew with solvent-removable visible dye** for welds and repairs on site. Your order should state the penetrant type, removal method, sensitivity level, surface preparation, acceptance criteria and area to test. If parts were machined, ground or blasted, decide on etching before you ship them [1][3][4].",
+ "keyTakeaways": [
+  "A penetrant callout has four parts: type, method, sensitivity level and developer form. Leaving one out invites the shop to guess [3].",
+  "Machining, grinding, blasting and peening can smear metal over a crack. NASA requires etching or electropolishing before final inspection of such surfaces [1].",
+  "Schedule final PT after the last operation that can create or expose flaws, and before paint, plating or anodize [1].",
+  "Sensitivity levels apply to fluorescent penetrant only. Asking for \"Level 3 red dye\" is a mistake [3].",
+  "PT cannot confirm a part is sound inside. It only reports what reaches the surface [4]."
+ ],
+ "sections": [
+  {
+   "id": "two",
+   "h2": "Two different services: the shop line and the field crew",
+   "paragraphs": [
+    "A fluorescent penetrant line is a fixed process: cleaning, penetrant tank, rinse or emulsifier, dryer, developer and a darkened booth with ultraviolet lamps. TWI notes that these flow lines suit factory use, and recommends fluorescent methods for batches because the eye picks up glowing indications more readily and operators tire less [5]. Parts travel to the line.",
+    "A field crew brings aerosol or bulk visible dye, remover, developer, cloths and a light meter. It works at the weld and needs neither darkness nor a water supply, which is why on-site welds are rarely tested with fluorescent or water-washable systems [5]. The trade is lower sensitivity to fine flaws [3].",
+    "Be careful about using red dye as a stopgap on a part that may need fluorescent inspection later. A US Air Force manual prohibits that, because leftover red dye can dim or destroy the fluorescent indication [11].",
+    "Pick the service first, because the rest of the scope differs. The process steps themselves are explained on the [penetrant testing method page](/methods/penetrant-testing)."
+   ],
+   "table": {
+    "caption": "Shop fluorescent line compared with field visible dye",
+    "head": [
+     "Point",
+     "Shop fluorescent (Type 1)",
+     "Field visible dye (Type 2)"
+    ],
+    "rows": [
+     [
+      "Best suited to",
+      "Batches, fine flaws, machined and critical parts",
+      "Welds, repairs, large items that cannot move"
+     ],
+     [
+      "Where it happens",
+      "Provider's facility",
+      "Your site or fabrication shop"
+     ],
+     [
+      "Lighting",
+      "Dark booth and UV-A lamp",
+      "White light; one public procedure requires 100 footcandles at the surface [2]"
+     ],
+     [
+      "Main cost unit",
+      "Per part, per rack or lot minimum",
+      "Crew shift plus travel and consumables"
+     ],
+     [
+      "Typical bottleneck",
+      "Cleaning, etching and queue time",
+      "Access, hot work conflicts and weather"
+     ],
+     [
+      "Send with the job",
+      "Drawing, inspection note, prior processes",
+      "Weld map, access times, permits"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "when",
+   "h2": "When to specify PT, and when to buy something else",
+   "paragraphs": [
+    "PT is the usual choice for surface cracks in stainless steel, aluminum, titanium, nickel alloys, and other materials that cannot be magnetized. Magnaflux, a materials manufacturer, notes that unlike magnetic particle inspection it works on non-ferrous metals, and that it handles large areas and complex shapes well [3].",
+    "Choose magnetic particle testing instead for carbon and low-alloy steel when speed matters or flaws may lie just under the surface; our [MT and PT comparison](/compare/magnetic-particle-testing-vs-penetrant-testing) covers the choice. Choose eddy current when paint has to stay on. Choose ultrasonic or radiographic testing for internal flaws, since NASA's guidance says penetrant sensitivity falls off rapidly for anything below the surface [4].",
+    "Do not send porous parts. Magnaflux advises against penetrant on porous ceramic or composite materials, and warns that some plastics can stain, soften or dissolve [3]. Ask for a compatibility trial on scrap when the material is unusual."
+   ]
+  },
+  {
+   "id": "callout",
+   "h2": "Reading and writing the penetrant callout",
+   "paragraphs": [
+    "Penetrant codes look cryptic but only answer four questions. The classification below follows AMS 2644 as summarized by Magnaflux [3]."
+   ],
+   "table": {
+    "caption": "What each part of a penetrant callout means",
+    "head": [
+     "Part",
+     "Options",
+     "How a buyer chooses"
+    ],
+    "rows": [
+     [
+      "Type",
+      "1 fluorescent; 2 visible",
+      "Drawing or code first. NASA Johnson allows only fluorescent for final inspection of flight hardware [1]"
+     ],
+     [
+      "Method (removal)",
+      "A water washable; B post-emulsifiable lipophilic; C solvent removable; D post-emulsifiable hydrophilic",
+      "A for rough parts and volume; C for local field work; D where over-washing is a concern"
+     ],
+     [
+      "Sensitivity level",
+      "½, 1, 2, 3, 4 (fluorescent only)",
+      "Low for rough castings, medium for general parts, high for polished or precision parts"
+     ],
+     [
+      "Developer form",
+      "a dry; b water soluble; c water suspendible; d and e nonaqueous",
+      "Normally left to the approved procedure"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "po",
+   "h2": "A purchase order note you can adapt",
+   "paragraphs": [
+    "NASA's penetrant specification says the inspection note on a drawing must give at least the type and the level, and that the drawing or referencing document must give the acceptance criteria [1]. It is a sound rule for any buyer. A workable order line looks like this:",
+    "**\"Fluorescent penetrant inspect 100% of machined surfaces after final machining and before anodize. Type 1, Method A or D, Level 3, per [customer specification and revision]. Etch before inspection per [procedure]; remove [amount] per surface; mask [features]. Accept per [document, class]. Supply certificate with part and serial numbers. Return rejects segregated with indications marked and photographed.\"**",
+    "Do not copy the level or method from this example. Take them from your drawing or ask a Level III. If the drawing says only \"dye check\", stop and ask the design owner what is meant, because the shop cannot supply acceptance limits for you. One public Los Alamos National Laboratory procedure makes the point directly: the requester provides the acceptance criteria [2]."
+   ]
+  },
+  {
+   "id": "etch",
+   "h2": "Surface preparation: the decision that most often ruins a PT job",
+   "paragraphs": [
+    "Penetrant can only enter an open crack. NASA lists machining, blasting, sanding, buffing, polishing, lapping, peening, deburring, wire brushing and grinding as processes that disturb the surface, and requires etching or electropolishing before final inspection. It sets minimum removal of 0.0004 in for nonferrous metals such as aluminum and titanium and 0.0002 in for steels, stainless steels and nickel alloys [1]. Those are NASA Johnson requirements, not universal limits, but they show the scale of the step.",
+    "Etching removes metal, so it has to be planned with tolerances. The same specification describes a route for close-tolerance parts: rough machine to within 0.030 in or less of the final size, etch, inspect, then finish machine [1]. Tell the provider about threads, bearing bores, press fits and masked areas. State who owns the risk if a dimension goes out. Ship parts in their protective wrapping, separated from each other, because metal-to-metal contact can also spoil the result [6].",
+    "Also tell them what is already on the part. Oil, coolant or residue from an earlier test can keep penetrant out of a flaw, and poor cleaning also causes false indications [4]. If your cleaning specification still names trichloroethylene, review it: EPA issued a rule to ban TCE in December 2024 and, when it extended some dates in December 2026, kept the ban in place [10]."
+   ]
+  },
+  {
+   "id": "sequence",
+   "h2": "Where PT belongs in your production route",
+   "paragraphs": [
+    "Final inspection comes after every operation that can create or expose a flaw, and before anodize, paint or plating [1]. For welded parts, that usually means after grinding and any heat treatment. For castings, consider one test after fettling to catch repairable defects cheaply and another after machining, when new surfaces have been opened.",
+    "Allow time for repair loops. When an indication is ground out, NASA requires the local area to be etched before the final inspection, though not during intermediate checks, and requires engineering approval to remove it [1]. Agree in advance whether the shop may blend shallow indications or must return the part untouched."
+   ]
+  },
+  {
+   "id": "field",
+   "h2": "Scope for a site PT crew",
+   "paragraphs": [
+    "Give the field contractor these details, using the [RFQ builder](/tools/ndt-rfq-builder) if it helps:"
+   ],
+   "bullets": [
+    "**Weld or area list** with material, joint type and size, including the width of base metal to be tested on each side.",
+    "**Code, edition and acceptance criteria**, and whether root passes and back-gouges are included.",
+    "**Surface temperature.** The Los Alamos procedure works from 40°F to 125°F and calls for separate qualification outside that range [2]. Magnaflux advises a validation test below 50°F and warns about frost and condensation [3].",
+    "**Ignition control.** Penetrants can be flammable and developer vapor is very flammable, so the work must be kept away from ignition sources [2]. Coordinate with welding.",
+    "**Enclosed spaces.** NASA's practice calls for good ventilation, and an individual air supply for work inside a tank [4]. Permit entry needs your site's own program.",
+    "**Low-halogen or low-sulfur materials** for stainless, nickel or titanium. Los Alamos requires material certification and a 1% by weight cap on residual sulfur and halogens [2]. Your code may set its own rule.",
+    "**Who removes scale, paint and spatter**, and who cleans up afterward.",
+    "**Drying and dwell time in the work plan.** Los Alamos sets a 10-minute minimum dwell and final interpretation 10 to 60 minutes after developer [2], so a \"quick dye check\" still takes most of an hour."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "What affects the price of penetrant inspection",
+   "paragraphs": [
+    "PT materials are inexpensive. Labor, handling and preparation are not. We give no prices because we did not find reliable public US rates; use these factors to compare quotes:"
+   ],
+   "bullets": [
+    "**Lot size.** Shops commonly apply a lot minimum, so ask before sending three parts.",
+    "**Part size, weight and shape**, which set the number of parts per rack and the time to inspect each one.",
+    "**Method.** TWI rates water-washable systems as much cheaper than solvent-removable or post-emulsifiable ones [5].",
+    "**Etching and masking**, normally a separate line and sometimes a separate supplier.",
+    "**Written procedure.** NASA requires a detailed procedure for each part, with general procedures allowed under conditions [1]. A new part number may carry a one-time technique charge.",
+    "**Serialization, photographs and special reports.**",
+    "**Rejects.** Each indication takes time to clear, record and discuss.",
+    "**Site time**: travel, permits, standby and return visits for repaired welds."
+   ]
+  },
+  {
+   "id": "provider",
+   "h2": "Checking a penetrant shop before you send parts",
+   "paragraphs": [
+    "For aerospace and defense work, ask first about Nadcap. It is an industry-managed audit program that includes nondestructive testing, and PRI, which runs it, says many aerospace and defense companies require accreditation. Certificates and the Qualified Manufacturers List are kept in its EAN system, formerly eAuditNet [7]. Check that the current scope lists penetrant, not just \"NDT\". If a supplier quotes AS7114/1 as its audit standard, note that SAE cancelled it in 2008 and it was replaced by PRI AC7114/1 [8].",
+    "Next, look at people. NASA requires at least Level 2 under NAS 410 for acceptance inspection of its higher-class hardware, and does not allow a Level 1 to make accept or reject decisions [1]. General industry in the US usually works to SNT-TC-1A, which is a guideline applied through the employer's written practice [9]. Ask which one covers your job, then see the certificate and eye exam for the person who will sign. Our [certificate manager](/free-tools/certificate-manager) can track expiry dates.",
+    "Then visit or ask for photographs. Useful evidence includes daily system performance records using a known-defect panel, penetrant batch certificates within date, UV and white-light meter calibration, a clean and dark booth, and separate areas for parts before and after inspection. Los Alamos forbids expired materials and mixing of brands within a system [2]. A shop that can show this in ten minutes probably does it every day."
+   ]
+  },
+  {
+   "id": "deliverables",
+   "h2": "Records to require",
+   "paragraphs": [
+    "\"PT OK\" on a packing slip is not a report. Ask for:"
+   ],
+   "bullets": [
+    "Part number, serial or lot numbers, quantity received, tested, accepted and rejected.",
+    "Specification, revision, procedure number, type, method, level and developer form.",
+    "Penetrant, remover and developer brand and batch numbers.",
+    "Area tested, areas masked or not accessible, and stage of manufacture.",
+    "Location, size and shape of each indication, whether linear or rounded, with a photograph and scale.",
+    "Surface temperature, dwell and development times for field work.",
+    "Light meter identification and readings.",
+    "Inspector name, certification level, signature and date.",
+    "Confirmation of post-cleaning. Residue attracts moisture and can cause corrosion or upset later processes [4]."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "Limits, false calls and disputes",
+   "paragraphs": [
+    "Two honest shops can disagree on the same part. Residue from poor pre-cleaning or poor penetrant removal creates false indications [4], while over-washing removes penetrant from real flaws. When a result is challenged, the first step is to clean and repeat the test to the same procedure, not to switch to a different type or level.",
+    "Avoid buying the most sensitive penetrant \"to be safe\". On a rough casting it is hard to remove from the background [3], and the booth fills with fluorescence that hides real indications. The better question is what flaw size would matter to the part and whether the shop has shown it can find that size on a similar surface.",
+    "Special detection claims need proof. For NASA's Special NDE, both procedure and operator must demonstrate detection at 90% probability with 95% confidence [1]. A normal PT certificate makes no such claim, so do not base a crack-growth calculation on one without an engineer's review."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What does LPT mean?",
+   "a": "Liquid penetrant testing. PT, LPI (liquid penetrant inspection), FPI (fluorescent penetrant inspection) and dye penetrant testing refer to the same family of methods."
+  },
+  {
+   "q": "Should I ask for fluorescent or visible dye penetrant?",
+   "a": "Follow the drawing or code. If you have a choice, fluorescent suits small flaws and production batches, while visible dye suits outdoor and field work [3]."
+  },
+  {
+   "q": "How long does liquid penetrant testing take?",
+   "a": "Allow for cleaning, dwell, removal, drying, development and interpretation. One public procedure has a 10-minute minimum dwell, 5 to 10 minutes of drying and at least 10 minutes of development [2]."
+  },
+  {
+   "q": "Can PT be done on painted parts?",
+   "a": "No, not reliably. Coatings close off surface flaws, so testing belongs before painting or after stripping [4]. Stripping by blasting may then require etching."
+  },
+  {
+   "q": "Does penetrant testing damage parts?",
+   "a": "The test itself is nondestructive, but etching removes metal and some plastics can be attacked [1][3]. Confirm compatibility, dimensions and post-cleaning."
+  },
+  {
+   "q": "Do I need a Nadcap penetrant supplier?",
+   "a": "Only if your customer or contract requires it. It is common in aerospace and defense [7]. For general fabrication, check procedures, personnel records and system checks yourself."
+  },
+  {
+   "q": "Who sets the acceptance criteria?",
+   "a": "The design owner, code or customer. The lab reports and compares results against criteria you supply [2]."
+  }
+ ],
+ "references": [
+  {
+   "title": "NASA Johnson Space Center: PRC-6506 Rev. F, Process specification for liquid penetrant inspection",
+   "url": "https://www.nasa.gov/wp-content/uploads/2023/03/prc-6506-current.pdf"
+  },
+  {
+   "title": "Los Alamos National Laboratory: ITM-1306-NDE-PT-101 Rev. 1, Visible, solvent-removable penetrant",
+   "url": "https://engstandards.lanl.gov/esm/welding/vol6/ITM-1306-NDE-PT-101-R1.pdf"
+  },
+  {
+   "title": "Magnaflux: FAQs, Liquid penetrant inspection",
+   "url": "https://magnaflux.com/Magnaflux/Resources/FAQs/FAQs--Liquid-Penetrant-Inspection"
+  },
+  {
+   "title": "NASA Preferred Reliability Practice PT-TE-1426: Penetrant testing of aerospace materials",
+   "url": "https://extapps.ksc.nasa.gov/Reliability/Documents/Preferred_Practices/1426.pdf"
+  },
+  {
+   "title": "TWI: What factors influence selection of a penetrant system?",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-factors-influence-selection-of-a-penetrant-system"
+  },
+  {
+   "title": "Aviation Pros (March 2000): Good practices in fluorescent penetrant inspection",
+   "url": "https://www.aviationpros.com/home/article/10388665/good-practices-in-fluorescent-penetrant-inspection"
+  },
+  {
+   "title": "Performance Review Institute: The Nadcap program",
+   "url": "https://www.p-r-i.org/nadcap"
+  },
+  {
+   "title": "SAE International: AS7114/1A, cancelled and superseded by PRI AC7114/1",
+   "url": "https://saemobilus.sae.org/standards/as71141a-nadcap-requirements-nondestructive-testing-facility-penetrant-survey"
+  },
+  {
+   "title": "ASNT Materials Evaluation (July 2024), page 57: SNT-TC-1A, CP-105 and CP-189 compared",
+   "url": "https://source.asnt.org/22d6m27/59"
+  },
+  {
+   "title": "US EPA: Risk management for trichloroethylene (TCE)",
+   "url": "https://www.epa.gov/assessing-and-managing-chemicals-under-tsca/risk-management-trichloroethylene-tce"
+  },
+  {
+   "title": "US Air Force liquid penetrant inspection manual, copy hosted by NDT Supply",
+   "url": "https://content.ndtsupply.com/media/Dye-%20Penetrant-USAF-Tech-Manual-NR.pdf"
+  }
+ ],
+ "related": [
+  {
+   "label": "Penetrant testing method page",
+   "href": "/methods/penetrant-testing"
+  },
+  {
+   "label": "PT dwell time tool",
+   "href": "/tools/pt-dwell-time"
+  },
+  {
+   "label": "MT vs PT",
+   "href": "/compare/magnetic-particle-testing-vs-penetrant-testing"
+  },
+  {
+   "label": "How to perform PT development",
+   "href": "/learn/how-to-perform-pt-development"
+  },
+  {
+   "label": "UV-A and ambient light log",
+   "href": "/blog/uv-a-lamp-intensity-and-ambient-light-log"
+  },
+  {
+   "label": "NDT RFQ builder",
+   "href": "/tools/ndt-rfq-builder"
+  }
+ ]
+}

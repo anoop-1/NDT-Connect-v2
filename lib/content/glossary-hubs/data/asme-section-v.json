@@ -1,0 +1,366 @@
+{
+ "slug": "asme-section-v",
+ "term": "ASME Section V (Nondestructive Examination)",
+ "updated": "2026-12-25",
+ "category": "Codes and standards",
+ "title": "ASME Section V (ASME BPVC.V): What It Covers, Article by Article",
+ "metaTitle": "ASME Section V Explained: Articles, Scope, Edition",
+ "description": "ASME V is the NDE book of the Boiler and Pressure Vessel Code. What each Article covers, the latest edition, personnel rules and where acceptance criteria sit.",
+ "shortDefinition": "**ASME Section V** (ASME V or BPVC.V) is the nondestructive examination volume of the ASME Boiler and Pressure Vessel Code. It sets the requirements and methods for radiographic, ultrasonic, penetrant, magnetic particle, eddy current, visual and leak testing [1][4]. It applies when another code or contract calls for it, and that document supplies the acceptance criteria [2].",
+ "keyFacts": [
+  {
+   "label": "Full name",
+   "value": "ASME Boiler and Pressure Vessel Code, Section V, Nondestructive Examination [1]"
+  },
+  {
+   "label": "Latest edition found",
+   "value": "2025, published July 2025, 1,125 pages [1]"
+  },
+  {
+   "label": "Revision cycle",
+   "value": "New edition every two years [3]"
+  },
+  {
+   "label": "Structure",
+   "value": "Subsection A: ASME methods. Subsection B: adopted ASTM standards [2]"
+  },
+  {
+   "label": "Acceptance criteria",
+   "value": "Not in Section V; they come from the referencing code [2][4]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What is ASME Section V?",
+   "paragraphs": [
+    "ASME calls Section V a service code to the other sections of the Boiler and Pressure Vessel Code [5]. The construction sections say what must be examined and what is acceptable. Section V says how the examination has to be carried out: equipment, technique, calibration, coverage, records and personnel.",
+    "Think of three questions on a vessel weld. **Must it be examined?** The construction code answers that. **How?** Section V. **Does it pass?** The construction code again. Mixing up the second and third questions is a common mistake with ASME V.",
+    "The book covers surface and internal discontinuities in materials, welds and fabricated parts, along with the manufacturer's examination responsibilities and the duties of authorized inspectors [1]. You will see it written as ASME V, ASME Sec V, ASME Section 5, BPVC Section V and BPVC.V. They all mean the same volume."
+   ]
+  },
+  {
+   "id": "articles",
+   "h2": "ASME Section V Articles list: which Article covers which method",
+   "paragraphs": [
+    "Each main method has its own Article in Subsection A. Article 1 holds general requirements that apply across methods. Subsection B groups the ASTM standards that ASME has adopted, and its Articles follow a similar method order [4]. The list below comes from public summaries, so confirm the numbering in your own edition."
+   ],
+   "table": {
+    "caption": "Main ASME Section V Articles and the matching Subsection B Articles [4]",
+    "head": [
+     "Method",
+     "Subsection A",
+     "Subsection B"
+    ],
+    "rows": [
+     [
+      "General requirements",
+      "Article 1 [2]",
+      "Article 21, introduction [2]"
+     ],
+     [
+      "Radiographic (RT)",
+      "Article 2",
+      "Article 22"
+     ],
+     [
+      "Ultrasonic, welds (UT)",
+      "Article 4",
+      "Article 23"
+     ],
+     [
+      "Ultrasonic, materials",
+      "Article 5",
+      "Article 23"
+     ],
+     [
+      "Liquid penetrant (PT)",
+      "Article 6",
+      "Article 24"
+     ],
+     [
+      "Magnetic particle (MT)",
+      "Article 7",
+      "Article 25"
+     ],
+     [
+      "Eddy current (ET)",
+      "Article 8",
+      "Article 26"
+     ],
+     [
+      "Visual (VT)",
+      "Article 9",
+      "Not listed in the source"
+     ],
+     [
+      "Leak testing",
+      "Article 10",
+      "Not listed in the source"
+     ],
+     [
+      "Computed tomography",
+      "Article 20, added in 2021",
+      "Not listed in the source"
+     ],
+     [
+      "Pulsed eddy current",
+      "Article 21, added in 2021",
+      "Not listed in the source"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "a4a5",
+   "h2": "Article 4 versus Article 5: ultrasonic testing of welds and materials",
+   "paragraphs": [
+    "Article 4 covers ultrasonic examination of welds and Article 5 covers materials such as forgings and bars [4][6]. The difference matters more than it looks.",
+    "Hartford Steam Boiler (HSB) answered a client question on this in 2026. Where Section III calls for Article 5 on forgings and bars, writing a phased array procedure to Article 4 does not automatically make it equivalent. The alternative has to be shown to detect and evaluate flaws at least as well as the Article 5 technique [6].",
+    "For encoded phased array on welds, a Sonatest article describes Article 4 Mandatory Appendix V as the source of the linear scanning requirements, including a scan plan and limits on angular steps, overlap and data dropout [7]. The same article says indications above 20 percent of the reference level must be investigated and then judged against the referencing code. That 20 percent is a trigger to evaluate, not a reject level [7].",
+    "Modern techniques sit in appendices rather than separate books. HSB's course outline places phased array, time of flight diffraction and fixed or full matrix capture in the Article 4 appendices, and computed and digital radiography in the Article 2 appendices [8]."
+   ]
+  },
+  {
+   "id": "acceptance",
+   "h2": "Where the acceptance criteria are",
+   "paragraphs": [
+    "Section V does not carry acceptance standards for the methods in Subsection A. They come from the code or standard that references it [4]. This was a design choice. When committee members presented the draft to National Board inspectors in 1970, they explained that acceptance and repair rules differ between codes, so leaving them out of Section V gave each code more flexibility [2].",
+    "So a report that says only \"accepted to ASME V\" is incomplete. It should name the construction code and paragraph used to judge the result."
+   ],
+   "table": {
+    "caption": "How a typical examination requirement is split between documents",
+    "head": [
+     "Question",
+     "Where to look",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Is the examination required?",
+      "Construction code, contract or drawing",
+      "Section VIII, Section I, Section III, B31.1, B31.3"
+     ],
+     [
+      "How is it done?",
+      "Section V Article named by that code",
+      "Article 2 for radiography of some Section III welds [4]"
+     ],
+     [
+      "Who may do it?",
+      "Section V Article 1 plus the construction code",
+      "Employer written practice to SNT-TC-1A [9]"
+     ],
+     [
+      "What is rejectable?",
+      "Construction code",
+      "Section VIII Division 1 Appendix 12 for UT of welds [7]"
+     ],
+     [
+      "How is a defect repaired?",
+      "Construction code",
+      "The referencing code's repair paragraph [2]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "procedures",
+   "h2": "Written procedures and demonstration (T-150)",
+   "paragraphs": [
+    "Section V is not itself a procedure. It gives the limits and options for a method, and the manufacturer has to write a procedure inside those limits [2]. The 1970 presentation used penetrant testing as its example: with several types and methods available, a statement that the work complied with Section V says nothing until you name the specific procedure [2].",
+    "Paragraph T-150 in Article 1 deals with procedures. The National Board and ASME audit guide asks who makes sure that NDE procedures are demonstrated, to the Inspector's satisfaction, as capable of producing meaningful results as specified in T-150 [10]. HSB's course treats demonstration and procedure qualification under T-150(d) as separate topics [8], so check which one your construction code asks for.",
+    "A sound procedure for ASME V work normally records the following. This is a working checklist, not a copy of the code's own tables:"
+   ],
+   "bullets": [
+    "Code, edition, Article and any mandatory appendix that applies",
+    "Material, thickness range, geometry and surface condition",
+    "Equipment, probes or sources, consumables and settings",
+    "Calibration block or image quality indicator, and how often it is checked",
+    "Scan pattern, coverage, overlap and restricted areas",
+    "Evaluation level, plus the paragraph that gives acceptance criteria",
+    "Personnel level needed to perform, interpret and accept",
+    "Record and report requirements, and the demonstration record"
+   ]
+  },
+  {
+   "id": "personnel",
+   "h2": "Personnel qualification: SNT-TC-1A and the 2025 edition",
+   "paragraphs": [
+    "Codes such as Section VIII Divisions 1 and 2 point to Section V Article 1 for examiner qualification. HSB reports that the 2025 edition adopted the 2024 edition of ASNT SNT-TC-1A, through paragraph T-120(e)(1) [9].",
+    "There is a trap here. ASNT later issued errata and an addendum. According to HSB, the Section V committee approved an interpretation in November 2025: the employer's written practice must meet the errata, but does not have to meet the May 2025 addendum [9]. Check which printing your written practice cites.",
+    "SNT-TC-1A is an **employer-based** system. The employer writes the practice and certifies its own people. ISO 9712 and similar schemes are **central certification**, run by an independent body. They are not interchangeable by default, so confirm what the construction code and customer accept. Our [certification schemes comparison](/blog/ndt-certification-schemes-compared) explains the difference.",
+    "Auditors check records too. The ASME and National Board guide looks for an accepted Level III, documented RT and UT certifications, and an annual near-vision test [10]. A free [certificate manager](/free-tools/certificate-manager) can track expiry dates."
+   ]
+  },
+  {
+   "id": "edition",
+   "h2": "Latest edition of ASME Section V, and which edition applies",
+   "paragraphs": [
+    "The Boiler and Pressure Vessel Code is revised every two years [3]. The 2025 edition was issued on July 1, 2025 [9], and LRQA states that the changes became mandatory by January 2026 [11]. HSB authors describe the main Section V changes as many updated standards and a new subsection on inservice NDE [3].",
+    "The newest edition is not always the one that binds you. Regulations adopt a named edition and may lag by years:"
+   ],
+   "bullets": [
+    "The hazardous materials transport rules incorporate **ASME BPVC.V-2017** by reference [12].",
+    "A Coast Guard rule on nondestructive testing of certain liquefied gas tanks still cites Section V **1986**, with SNT-TC-1A 1988 [13].",
+    "Contracts, licenses and state boiler laws can fix other editions. Read the contract first, then the regulation.",
+    "Errata apply from the date they are posted. HSB counted at least 30 separate errata and notices across the 2025 code within months of issue [9]."
+   ]
+  },
+  {
+   "id": "mandatory",
+   "h2": "Is ASME Section V mandatory?",
+   "paragraphs": [
+    "Not by itself. As its authors told inspectors in 1970, nothing in Section V is mandatory until another section references it and says when the examination is needed [2]. The same holds for the ASTM standards in Subsection B, which are non-mandatory unless they are specifically referenced [4].",
+    "Once a construction code, regulation or purchase order invokes an Article, its requirements apply to that work. Section V is also cited outside ASME vessels, in piping codes and purchaser specifications [4], so the wording of the contract decides its reach."
+   ]
+  },
+  {
+   "id": "stamp",
+   "h2": "Is there an ASME V stamp?",
+   "paragraphs": [
+    "No Section V stamp appears in ASME's list of boiler and pressure vessel certifications. The designators belong to construction and relief device sections: H for heating boilers, U for Section VIII Division 1 vessels, and U2 and U3 for Divisions 2 and 3 [14].",
+    "One source of confusion is the **V designator**. It covers boiler pressure relief valves under Section XIII and has nothing to do with Section V [14]. An NDT company that says it is \"ASME V certified\" usually means its procedures and personnel are set up to meet Section V. Ask to see the procedures, demonstration records and examiner certifications instead of a stamp."
+   ]
+  },
+  {
+   "id": "history",
+   "h2": "A short history of Section V",
+   "paragraphs": [
+    "Before Section V, similar NDE rules were repeated in Sections I, III and VIII. Small wording changes crept in, so a manufacturer working to more than one section could need two procedures for the same test [2]. The ASME Subcommittee on Nondestructive Testing was asked to pull them together. A first draft circulated in March 1967, and a January 1970 draft went out widely for comment [2].",
+    "The National Board marked the 50th anniversary of publication in April 2021 by republishing its 1970 and 1971 meeting papers [2]. Some web pages give 1968 as the first publication year; those papers show that Section V was still a draft in 1970."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common ASME V mistakes in procedures and reports",
+   "paragraphs": [
+    "These errors tend to surface in audits and client reviews, and all of them can be caught at the desk before work starts:"
+   ],
+   "bullets": [
+    "Citing Section V as the acceptance standard instead of the construction code.",
+    "Using Article 4 for forgings or bars where the code asks for Article 5, with no demonstration of equivalency [6].",
+    "Treating the Article 4 evaluation level of 20 percent as a reject limit, or ignoring indications above it because they fall below the reference level [7].",
+    "Quoting the newest edition when the contract or regulation fixes an older one [12][13].",
+    "Copying a procedure from another job without a demonstration for the Inspector [10].",
+    "Leaving the SNT-TC-1A edition undated in the employer's written practice, so no one can tell which rules were followed.",
+    "Reporting full coverage when part of the weld was restricted. Article 4 records are expected to identify restricted-access areas [7]."
+   ]
+  },
+  {
+   "id": "use",
+   "h2": "How to use ASME V on a job",
+   "paragraphs": [
+    "Start from the construction code, not from Section V. Find the paragraph that requires the examination, note the Article and edition, and list the acceptance paragraph beside it. Then write or select the procedure, demonstrate it, and check that each examiner's certification covers the method and technique.",
+    "Free tools can help with the paperwork: the [NDT procedure generator](/tools/ndt-procedure-generator) for a first draft, a worked [UT pressure vessel example](/tools/ndt-procedure-generator/examples/ut-pressure-vessel-asme-v), and the [calibration reminder](/free-tools/calibration-reminder). A draft from any tool still needs review and approval by your Level III.",
+    "Teams without a Level III on staff often use an outsourced Level III for procedure approval. The employer remains responsible for its own written practice and certifications."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is ASME Section V?",
+   "a": "It is the nondestructive examination section of the ASME Boiler and Pressure Vessel Code. It gives the methods and requirements that other code sections refer to [1]."
+  },
+  {
+   "q": "Does ASME Section V contain acceptance criteria?",
+   "a": "No, not for the Subsection A methods. Acceptance criteria come from the referencing code, such as Section VIII or B31.3 [4][7]."
+  },
+  {
+   "q": "What is the latest edition of ASME Section V?",
+   "a": "The latest we found is the 2025 edition, published in July 2025 [1]. The code runs on a two-year cycle [3], so check ASME for newer editions."
+  },
+  {
+   "q": "What is ASME Section V Article 4?",
+   "a": "Article 4 covers ultrasonic examination of welds. Its appendices include phased array and TOFD [4][8]."
+  },
+  {
+   "q": "What is ASME Section V Article 5?",
+   "a": "Article 5 covers ultrasonic examination of materials, such as forgings and bars, using straight-beam and angle-beam techniques [4][6]."
+  },
+  {
+   "q": "What does ASME V Article 9 cover?",
+   "a": "Visual examination. The original committee included it to give visual testing the same status as the other methods, with a written procedure [2]."
+  },
+  {
+   "q": "What is the difference between ASME Section V and Section VIII?",
+   "a": "Section VIII gives rules for building pressure vessels, including what to examine and what is acceptable. Section V gives the examination methods it refers to."
+  },
+  {
+   "q": "Can I get an ASME V certification?",
+   "a": "ASME lists no Section V certificate for companies [14]. Individuals are certified by method, often under the employer's SNT-TC-1A written practice [9]."
+  }
+ ],
+ "references": [
+  {
+   "title": "AFNOR Editions: ASME BPVC 2025 Section V, Nondestructive Examination (catalog entry)",
+   "url": "https://www.boutique.afnor.org/en-gb/standard/asme-bpvc-2025-section-v/section-v-nondestructive-examination/as786/447332"
+  },
+  {
+   "title": "National Board: ASME's Section V, 50th Publication Anniversary (1970 and 1971 papers)",
+   "url": "https://www.nationalboard.org/SiteDocuments/ASME_SectionV_50thAnniversary.pdf"
+  },
+  {
+   "title": "ASME PVP Conference: Highlights of Revisions to Reference Codes in the 2025 Edition of BPVC (HSB authors)",
+   "url": "https://pvp.secure-platform.com/a/solicitations/248/sessiongallery/19903/application/154119"
+  },
+  {
+   "title": "OneStopNDT: ASME Section V overview",
+   "url": "https://www.onestopndt.com/ndt-articles/asme-section-v"
+  },
+  {
+   "title": "ASME: 2019 Boiler and Pressure Vessel Code brochure",
+   "url": "https://www.asme.org/getmedia/5e510c9c-7b1d-4b41-b485-8a14de7daf47/bpvc2019_brochure.pdf"
+  },
+  {
+   "title": "HSB Pressure Points, March 2026: UT alternatives to ASME Section V, Article 5",
+   "url": "https://www.munichre.com/hsb/en/services/engineering/global-inspection/resource-center/pressure-points/26q104.en.html"
+  },
+  {
+   "title": "Inspenet / Sonatest: PAUT weld inspection according to ASME Section V Article 4",
+   "url": "https://inspenet.com/en/articles/inspection-paut-asme-section-v-article-4/"
+  },
+  {
+   "title": "HSB: ASME Section V Nondestructive Examination course outline",
+   "url": "https://www.munichre.com/content/dam/munichre/contentlounge/website-pieces/documents/HSB-169-ASME-SectionV-F-E.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/HSB-169-ASME-SectionV-F-E.pdf"
+  },
+  {
+   "title": "HSB Pressure Points, December 2025: ASME Code errata and SNT-TC-1A 2024",
+   "url": "https://www.munichre.com/hsb/en/services/engineering/global-inspection/resource-center/pressure-points/25q402.html"
+  },
+  {
+   "title": "The National Board and ASME Guide (audit guide for certificate applicants)",
+   "url": "https://www.asme.org/wwwasmeorg/media/resourcefiles/shop/certification-accreditation/bpv-certification/bpv-national-board-and-asme-guide.pdf"
+  },
+  {
+   "title": "LRQA: Preparing for the 2025 ASME Code update",
+   "url": "https://www.lrqa.com/en-us/insights/articles/preparing-for-the-2025-asme-code-update/"
+  },
+  {
+   "title": "49 CFR 171.7, Reference material (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/49/171.7"
+  },
+  {
+   "title": "46 CFR 38.25-3, Nondestructive testing (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/46/38.25-3"
+  },
+  {
+   "title": "ASME: Boiler and pressure vessel certification",
+   "url": "https://www.asme.org/certification-accreditation/boiler-and-pressure-vessel-certification"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT certifications explained",
+   "href": "/blog/ndt-certifications-explained"
+  },
+  {
+   "label": "Weld inspection complete guide",
+   "href": "/blog/weld-inspection-complete-guide"
+  },
+  {
+   "label": "Fitness for service",
+   "href": "/glossary/fitness-for-service"
+  }
+ ]
+}

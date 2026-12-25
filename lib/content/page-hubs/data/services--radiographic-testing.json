@@ -1,0 +1,359 @@
+{
+ "slug": "services--radiographic-testing",
+ "path": "/services/radiographic-testing",
+ "section": "services",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "NDT services",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "Radiographic Testing (RT) Services: X-Ray and Gamma Ray Inspection for Welds, Castings and Pipe",
+ "metaTitle": "Radiographic Testing (RT): X-Ray and Gamma Ray Services",
+ "description": "Plan industrial x-ray or gamma ray radiography: choose the source and film or digital, prepare the site, check licenses, and specify images and reports.",
+ "quickAnswer": "Radiographic testing (RT) uses x-rays or gamma rays to make an image of the inside of a weld, casting or pipe. Order it when you need a volumetric image that can be kept, both sides of the item are accessible, and people can be kept clear of the radiation area. Your order should settle four things: **x-ray or gamma source, film or digital imaging, shop vault or field work, and the image quality and acceptance code**. The contractor must control the radiation work under its license or registration, but your site has to make that possible.",
+ "keyTakeaways": [
+  "Send thin parts to an x-ray vault when you can move them. Bring gamma radiography to pipe and vessels that cannot travel.",
+  "For NRC-licensed field gamma work, at least two qualified people must be present, and the area must stay under continuous direct visual watch [1][3].",
+  "RT is good at voids, slag and porosity. Thin flaws lying across the beam can be missed, and both sides need access [7].",
+  "Buy the images and technique data, not only an accept or reject sheet.",
+  "Check the radiation license or state registration as well as the RT inspector's certificate. They are separate things."
+ ],
+ "sections": [
+  {
+   "id": "fit",
+   "h2": "Is radiography the right service?",
+   "paragraphs": [
+    "RT suits internal flaws that change the amount of metal in the beam: porosity, slag, shrinkage, incomplete penetration and burn-through. It also shows internal shape, foreign objects, and corrosion or erosion inside pipe. ASNT lists sensitivity to thickness and density changes down to about 1%, and a permanent record as advantages [7].",
+    "The same source warns that access to both sides is needed, complex shapes are impractical, and small isolated flaws under 2% of total thickness are usually missed. A thin layer lying across the beam may not show at all [7]. That is why a clean radiograph does not rule out laminations or every crack.",
+    "Consider ultrasonic testing where only one side is accessible, the wall is heavy, or the area cannot be cleared. Our [UT and RT comparison](/compare/ultrasonic-testing-vs-radiographic-testing) and [RT and phased array comparison](/compare/radiographic-testing-vs-phased-array-ut) go deeper. Changing method on a code job needs approval first."
+   ]
+  },
+  {
+   "id": "source",
+   "h2": "X-ray or gamma ray service?",
+   "paragraphs": [
+    "An x-ray set runs on electricity and stops producing x-rays when it is switched off. A gamma device is smaller and needs no power, which helps in ships, pipes and tight spaces, but its radioactive source always emits and must return to shielding after each exposure [9].",
+    "The steel ranges below come from QSA Global, a source manufacturer. They are selling guidance and not code limits [8]. Your procedure sets the usable range for the required image quality."
+   ],
+   "table": {
+    "caption": "Common radiation sources and where buyers meet them",
+    "head": [
+     "Source",
+     "Manufacturer steel range [8]",
+     "Typical request"
+    ],
+    "rows": [
+     [
+      "X-ray tube",
+      "Depends on tube voltage and technique",
+      "Shop welds, castings, aluminum and thin parts"
+     ],
+     [
+      "Ytterbium-169",
+      "1 to 20 mm (0.04 to 0.79 in)",
+      "Small-bore and very thin sections"
+     ],
+     [
+      "Selenium-75",
+      "5 to 40 mm (0.20 to 1.57 in)",
+      "Thin-wall pipe where a smaller exclusion zone helps"
+     ],
+     [
+      "Iridium-192",
+      "10 to 90 mm (0.39 to 3.54 in)",
+      "General pipe, fabrication and structural welds"
+     ],
+     [
+      "Cobalt-60",
+      "50 to 150 mm (2 to 6 in)",
+      "Heavy welds and thick castings"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "image",
+   "h2": "Film, computed or digital radiography",
+   "paragraphs": [
+    "Film needs chemical processing before it can be viewed. Computed radiography (CR) uses a reusable phosphor plate that is scanned by laser. Digital radiography (DR) uses a detector panel and shows the image almost at once [7].",
+    "Digital can cut time. Waygate Technologies, which sells digital systems, cites cases where exposure fell from 6 minutes to 36 seconds [12]. Treat that as a supplier example and not a promise for your job. Rigid panels, tight pipe spacing, cables and setup may remove part of the gain.",
+    "Confirm three things before you accept a digital offer: the code and customer allow it, the procedure has been qualified for your thickness, and you can open the files in ten years. Our article on [DICONDE data handover](/blog/diconde-digital-radiography-data-handover) covers file format and metadata. If you need depth or three-dimensional shape, read about [industrial CT compared with radiography](/blog/industrial-ct-vs-radiography-castings)."
+   ]
+  },
+  {
+   "id": "rfq",
+   "h2": "RT request checklist",
+   "paragraphs": [
+    "Radiography is priced by setups, not by part count alone. Give enough detail for the contractor to count exposures:"
+   ],
+   "bullets": [
+    "**Item list:** diameter, wall thickness, material, joint design and quantity for each weld or casting.",
+    "**Contents and condition:** empty, full of liquid, insulated, lined, hot or coated.",
+    "**Extent:** 100%, spot or random, and how extra welds are chosen when one fails.",
+    "**Code and acceptance:** construction code, edition, service class and image quality level.",
+    "**Technique limits:** x-ray only, isotope limits, film class or digital rules.",
+    "**Timing:** before or after heat treatment, and any required delay after welding.",
+    "**Surface:** who grinds ripples that could hide or imitate a flaw.",
+    "**Access:** clearance around the item, scaffold, height and distance to occupied areas.",
+    "**Working window:** night shift, permit hours, and who clears and guards the area.",
+    "**Deliverables:** originals or files, reader sheets, turnaround and retention period.",
+    "**Repairs:** who marks the defect and how repeat shots are charged."
+   ]
+  },
+  {
+   "id": "site",
+   "h2": "Preparing your site for field radiography",
+   "paragraphs": [
+    "The radiographer controls the radiation work. The site must give that person authority to stop work and keep people out. Do not let schedule pressure weaken either.",
+    "For work under US Nuclear Regulatory Commission (NRC) rules outside a permanent installation, the radiographer must be accompanied by another qualified person. Radiography may not go ahead with only one [1]. One of them must keep continuous direct visual watch to prevent entry into the high radiation area [3]. The area must be posted [14], and a survey must confirm that the source is back in its shield after each exposure [4]. NRC limits dose in an unrestricted area to 0.002 rem in any one hour, along with a yearly public limit of 0.1 rem [5].",
+    "There is no single safe distance to copy into a work permit. It depends on the source, activity, time, shielding and direction. The contractor's radiation safety officer should calculate the boundary, and the crew must verify it by survey. Our [radiation safe distance tool](/tools/radiation-safe-distance) can help you prepare questions, not set the barrier."
+   ]
+  },
+  {
+   "id": "site2",
+   "h2": "Site actions to agree before the crew arrives",
+   "paragraphs": [
+    "Hold a short planning meeting and record who does each task:"
+   ],
+   "bullets": [
+    "Give a drawing that shows occupied rooms, roofs, basements, walkways and neighbors.",
+    "List other trades and shifts, and choose a time when the area can be emptied.",
+    "Agree barriers, signs, access points, radio contact and the all-clear signal.",
+    "Tell control rooms about gamma work. Radiation-based level gauges and detectors may react.",
+    "Settle source storage and vehicle parking. Do not store a source on site unless the license holder and site have arranged it.",
+    "Review the contractor's emergency plan. If a source will not retract, your people stay out and the licensee manages the response.",
+    "Never let site staff touch, move or examine radiography equipment."
+   ]
+  },
+  {
+   "id": "license",
+   "h2": "License and personnel checks",
+   "paragraphs": [
+    "Gamma sources require a radioactive material license. NRC issues it, or an Agreement State does. An Agreement State license holder may work in some other areas under reciprocity, with conditions [6]. X-ray machines are normally handled through state radiation programs. Texas, for example, requires a certificate of registration before industrial radiographic operations begin, even when a company leases a machine for one day [10]. Texas also requires crews to keep the license or registration, emergency procedures, survey and dosimeter records, and calibration records at a temporary job site [13]. Ask the radiation control program in the state where the work will take place.",
+    "Under 10 CFR Part 34, a radiographer needs training, at least two months of on-the-job training, and certification by a certifying entity [2]. That covers radiation safety. The person who interprets the image also needs an RT qualification suited to your code, often through an employer program based on SNT-TC-1A or CP-189. One card does not replace the other."
+   ],
+   "table": {
+    "caption": "Documents to check for a field RT crew",
+    "head": [
+     "Ask for",
+     "What to compare"
+    ],
+    "rows": [
+     [
+      "Radioactive material license or x-ray registration",
+      "Company name, state, expiry, source or machine, temporary job sites"
+     ],
+     [
+      "Reciprocity approval or notice, if from another state",
+      "Dates and location of your job"
+     ],
+     [
+      "Radiographer safety certification",
+      "Name, photo ID and expiry"
+     ],
+     [
+      "RT Level II or III certificate and eye exam",
+      "Method, technique, employer and date"
+     ],
+     [
+      "Survey meter calibration",
+      "Serial number and due date"
+     ],
+     [
+      "Operating and emergency procedures",
+      "Named radiation safety officer and phone number"
+     ],
+     [
+      "Current source activity",
+      "Decay chart date and the shot plan"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "quality",
+   "h2": "Image quality: what makes a radiograph acceptable",
+   "paragraphs": [
+    "A radiograph has to pass two reviews. The first asks whether the image is good enough to read. Only then does anyone judge the weld.",
+    "The main proof is the image quality indicator (IQI), a small wire or hole gauge that must be visible at the required level. An older contractor procedure hosted by Princeton Plasma Physics Laboratory gives useful examples. It requires at least one IQI on each radiograph unless the code says otherwise, normally on the source side. It sets film density at 1.8 minimum for x-ray and 2.0 for gamma, up to 4.0, and rejects marks that hide or imitate a flaw [11]. Those are that contractor's 2002 rules. Use the current limits in your own code.",
+    "Also check identification, location markers, coverage and overlap. The [geometric unsharpness tool](/tools/rt-geometric-unsharpness) helps you question a technique with a short source distance."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "What drives the cost of an RT job",
+   "paragraphs": [
+    "We found no reliable public US rates, so we give no prices. ASNT describes RT as relatively expensive [7]. Compare bids on the same basis:"
+   ],
+   "bullets": [
+    "Exposures per weld, which rise with diameter, thickness and access limits.",
+    "Two-person crew, minimum hours, night premium and travel.",
+    "Isotope and activity. A decayed source needs longer exposures; the [source decay tool](/tools/source-decay) shows the effect.",
+    "Clearing the area, guards, scaffold and lost production.",
+    "Film and processing, or digital equipment and data handling.",
+    "Repeat shots. State that image quality retakes are at the contractor's cost, while repair shots are priced separately.",
+    "Level III review, client overview reading and urgent reports.",
+    "Vault size and handling for shop work."
+   ]
+  },
+  {
+   "id": "deliverables",
+   "h2": "What you should receive",
+   "paragraphs": [
+    "The images are the evidence. In the contractor procedure cited above, the client receives the completed radiographs with the original report as standard policy [11]. Put ownership in your contract and ask for:"
+   ],
+   "bullets": [
+    "Radiographs or original digital files with permanent job, weld, date and location identity.",
+    "Technique sheet with source, activity or voltage, focal size, distance, film or detector, IQI and exposure.",
+    "Reader sheet listing each film or image, density or digital quality values, and every relevant indication.",
+    "Code, edition, procedure revision, acceptance decision and extent tested.",
+    "Interpreter name, level, signature and date.",
+    "Weld map linking images to welds, repairs and retests.",
+    "File format, viewer information and a tested copy for digital work.",
+    "Storage time and conditions. Follow your code, contract and records policy."
+   ]
+  },
+  {
+   "id": "review",
+   "h2": "Checking results and handling disputes",
+   "paragraphs": [
+    "Sample the first shift early. Pick a few radiographs, confirm identity and image quality, and compare the reader sheet with the image. An early check can stop the same poor technique from being used on fifty welds.",
+    "If readers disagree, use one agreed Level III and the contract acceptance criteria. Do not ask for repeated shots until someone gets a better answer. Outsourced Level III review can help where the contractor and owner both have an interest in the result. Learn the common image types in our guide to [weld defects on radiographs](/learn/how-to-interpret-radiograph-weld-defects), and see the [radiographic testing method page](/methods/radiographic-testing) for the technique itself."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is RT in NDT?",
+   "a": "RT means radiographic testing. It uses x-rays or gamma rays and a film or digital detector to show internal features without cutting the item [7]."
+  },
+  {
+   "q": "Is gamma radiography better than x-ray?",
+   "a": "Neither is better for every job. X-ray suits shop work and thin parts. Gamma suits field pipe and places without power [9]."
+  },
+  {
+   "q": "Can people work nearby during radiography?",
+   "a": "Only outside the controlled boundary set and surveyed by the radiation safety team. Follow the radiographer's instructions at all times."
+  },
+  {
+   "q": "Does x-ray inspection make metal parts radioactive?",
+   "a": "Ordinary industrial x-ray and the common gamma sources listed here do not leave metal parts radioactive. Ask a radiation safety specialist about high-energy accelerators."
+  },
+  {
+   "q": "Can pipe be radiographed while in service?",
+   "a": "Sometimes, but product, wall thickness, temperature and access affect the image and safety. The owner must approve the work and the contractor must qualify the technique."
+  },
+  {
+   "q": "Is radiopacity testing the same as radiographic testing?",
+   "a": "No. Radiopacity testing measures how strongly a material or medical product shows on x-ray images. It uses different specimens and standards from weld or casting RT."
+  },
+  {
+   "q": "How fast are RT results available?",
+   "a": "DR images can appear almost immediately, while film must be processed [7]. The signed interpretation and report still take time."
+  },
+  {
+   "q": "Which is safer, x-ray or gamma?",
+   "a": "Both can cause serious harm if poorly controlled. X-ray stops when the machine is off, while a gamma source always emits [9]. Both need trained, authorized crews."
+  }
+ ],
+ "references": [
+  {
+   "title": "Cornell LII: 10 CFR 34.41, Conducting industrial radiographic operations",
+   "url": "https://www.law.cornell.edu/cfr/text/10/34.41"
+  },
+  {
+   "title": "Cornell LII: 10 CFR 34.43, Training",
+   "url": "https://www.law.cornell.edu/cfr/text/10/34.43"
+  },
+  {
+   "title": "Cornell LII: 10 CFR 34.51, Surveillance",
+   "url": "https://www.law.cornell.edu/cfr/text/10/34.51"
+  },
+  {
+   "title": "Cornell LII: 10 CFR 34.49, Radiation surveys",
+   "url": "https://www.law.cornell.edu/cfr/text/10/34.49"
+  },
+  {
+   "title": "Cornell LII: 10 CFR 20.1301, Dose limits for individual members of the public",
+   "url": "https://www.law.cornell.edu/cfr/text/10/20.1301"
+  },
+  {
+   "title": "Cornell LII: 10 CFR 150.20, Recognition of Agreement State licenses",
+   "url": "https://www.law.cornell.edu/cfr/text/10/150.20"
+  },
+  {
+   "title": "ASNT: Radiographic testing method",
+   "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/radiographic-testing"
+  },
+  {
+   "title": "QSA Global: Sealed sources for gamma radiography",
+   "url": "https://www.qsa-global.com/gamma-radiography-sources"
+  },
+  {
+   "title": "US EPA: Industrial radiography",
+   "url": "https://www.epa.gov/radtown/industrial-radiography"
+  },
+  {
+   "title": "Texas Department of State Health Services: Industrial x-ray registration",
+   "url": "https://www.dshs.texas.gov/texas-radiation-control/x-ray-machines-x-ray-services/industrial-x-ray-registration"
+  },
+  {
+   "title": "Technico procedure QC-TOP-RT-1 Rev. 3 (2002), hosted by Princeton Plasma Physics Laboratory",
+   "url": "https://ncsx.pppl.gov/NCSX_Construction/VVSA_Contract/Viola%20Local%20Computer%20files/Rohwedder/QC-TOP-Rt-1r3.pdf.pdf"
+  },
+  {
+   "title": "Waygate Technologies: How digital radiography speeds up weld inspection",
+   "url": "https://www.bakerhughes.com/waygate-technologies/blog/how-digital-radiography-speeds-weld-inspection"
+  },
+  {
+   "title": "Cornell LII: 25 Tex. Admin. Code 289.255, Industrial radiography",
+   "url": "https://www.law.cornell.edu/regulations/texas/25-Tex-Admin-Code-SS-289-255"
+  },
+  {
+   "title": "Cornell LII: 10 CFR 34.53, Posting",
+   "url": "https://www.law.cornell.edu/cfr/text/10/34.53"
+  }
+ ],
+ "related": [
+  {
+   "label": "Radiographic testing method page",
+   "href": "/methods/radiographic-testing"
+  },
+  {
+   "label": "Radiation safe distance tool",
+   "href": "/tools/radiation-safe-distance"
+  },
+  {
+   "label": "Source decay tool",
+   "href": "/tools/source-decay"
+  },
+  {
+   "label": "RT survey meter calibration records",
+   "href": "/blog/rt-survey-meter-calibration-records"
+  },
+  {
+   "label": "UT vs RT",
+   "href": "/compare/ultrasonic-testing-vs-radiographic-testing"
+  },
+  {
+   "label": "NDT RFQ builder",
+   "href": "/tools/ndt-rfq-builder"
+  }
+ ]
+}

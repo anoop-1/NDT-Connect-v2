@@ -1,0 +1,289 @@
+{
+ "slug": "services--phased-array-ut",
+ "path": "/services/phased-array-ut",
+ "section": "services",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "NDT services",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "Phased Array Ultrasonic Testing (PAUT) Services: How to Scope, Compare and Accept the Work",
+ "metaTitle": "Phased Array Ultrasonic Testing (PAUT) Services Guide",
+ "description": "Buying PAUT inspection: when to specify it, the weld details to send, scan plans and demonstrations, what drives cost, and the data files to ask for.",
+ "quickAnswer": "Phased array ultrasonic testing (PAUT) services use a multi-element probe that steers and focuses sound electronically, then record the result as images tied to position. Specify PAUT when you need volumetric weld inspection with a stored record, crack or lack-of-fusion detection, or an alternative to radiography that the governing code allows. To get a usable quote, send the code and edition, weld drawings, thickness, bevel, material, access and acceptance criteria. Ask each provider for a **weld-specific scan plan**, proof the procedure was demonstrated, and the **raw data files** as well as the report [1][2][4].",
+ "keyTakeaways": [
+  "The scan plan is the document to judge a PAUT bid on: it must show sound reflecting back from the expected flaws, not just filling the weld [1].",
+  "Encoded scanning and manual phased array are different purchases. State which one the code or your engineer requires [2].",
+  "Austenitic stainless and dissimilar metal welds need a different technique, and often access from both sides or cap removal [1][5].",
+  "Changing an essential variable can mean requalifying the procedure, so late design changes cost money [4].",
+  "Section V tells the provider how to examine. The referencing construction code decides what is rejected [2]."
+ ],
+ "sections": [
+  {
+   "id": "when",
+   "h2": "When phased array UT is the right service to specify",
+   "paragraphs": [
+    "PAUT is worth specifying when the question is about the inside of a weld or component and you want evidence that can be reviewed later. Instead of one fixed angle, a sectorial scan sweeps a range of angles, often about 40° to 70° for shear-wave weld work, and displays a cross-section of the weld [1]. The physics, scan types and code background are on our [phased array method page](/methods/phased-array-ut); this page deals with buying the work.",
+    "Four situations justify the extra setup. The first is a weld that would otherwise be radiographed but sits where an exclusion zone would stop other trades. The second is concern about planar flaws: Evident, an equipment maker, states that ultrasound tends to detect cracks and lack of fusion better than radiography in most studies and also allows flaw height to be measured [3]. The third is a repeat inspection, where stored data from the first scan makes the second one comparable. The fourth is a large number of similar welds, where one scan plan is spread over many joints.",
+    "It is a poor choice for surface-only cracks, which penetrant or magnetic particle testing finds more simply, and for a few thickness readings, which a gauge handles. If you are still choosing, compare [PAUT with conventional UT](/compare/ultrasonic-testing-vs-phased-array-ut) or [PAUT with TOFD](/compare/phased-array-ut-vs-tofd-testing) first."
+   ]
+  },
+  {
+   "id": "types",
+   "h2": "Four different jobs sold as \"PAUT inspection\"",
+   "paragraphs": [
+    "Providers use one label for several services. A quote for one is not comparable with a quote for another, so name the job type in the enquiry."
+   ],
+   "table": {
+    "caption": "PAUT service types and what each delivers",
+    "head": [
+     "Service",
+     "Typical use",
+     "What you receive",
+     "Question to settle first"
+    ],
+    "rows": [
+     [
+      "Encoded weld scan",
+      "New fabrication, work in place of radiography",
+      "Position-stamped data file for each weld plus report",
+      "Does the code require encoded data and a single-line scan?"
+     ],
+     [
+      "Manual (non-encoded) phased array",
+      "Tight access, spot checks, sizing a known indication",
+      "Screen captures and a written result",
+      "Is a record of the whole weld length needed?"
+     ],
+     [
+      "Austenitic or dissimilar-weld scan",
+      "Stainless, nickel alloy, clad or CRA joints",
+      "Encoded data from low-frequency longitudinal-wave probes",
+      "Is there access from both sides, and can the cap be ground?"
+     ],
+     [
+      "Corrosion mapping",
+      "Wall loss on pipe, vessels and tanks",
+      "Thickness C-scan",
+      "See the separate [corrosion mapping service guide](/services/corrosion-mapping)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rt",
+   "h2": "Using PAUT in place of radiography",
+   "paragraphs": [
+    "This is the most common commercial reason to ask for phased array. Ultrasonic inspection brings no radiation hazard, no screened-off area and no film chemistry, and nearby work can continue [3]. Evident lists code routes that have been used for the substitution, including ASME Code Cases 2235, 168, 179 and N-659, and API 620 and 650 Appendix U [3]. That list comes from an older application note. Treat it as a starting point and confirm which route is in force for your edition and jurisdiction.",
+    "**The substitution has to be agreed before scanning.** Ask your engineer, the owner and, for code vessels, the authorized inspector to accept three things in writing: the code paragraph or case that permits ultrasonic examination, the acceptance criteria that go with it, and the form of demonstration. Evident lists performance demonstration of equipment, procedure and operator, full raw A-scan retention, an encoded scanner, and alternative acceptance criteria among the typical requirements [3].",
+    "Bridge work shows why criteria matter. A Purdue University dissertation notes that phased array entered the AWS D1.5 bridge code in its 2015 edition as Annex K, with criteria adapted from conventional UT limits in AWS D1.1 rather than from an engineering analysis of how critical a flaw is. It also reports that rejection results can differ between phased array and conventional UT under that approach [9]. Switching method can change which welds get repaired, so decide on the rules before production starts. The trade-offs are set out in [radiography versus phased array](/compare/radiographic-testing-vs-phased-array-ut)."
+   ]
+  },
+  {
+   "id": "scope",
+   "h2": "PAUT scope checklist: what to send for a quote",
+   "paragraphs": [
+    "A provider cannot choose a probe, wedge or number of passes from \"PAUT on 40 welds\". ASNT's 2026 tutorial says the examiner must understand thickness, bevel angle, cap condition, access, material, expected flaw type and orientation, and acceptance criteria before selecting a setup [1]. Send these items with the first enquiry. The free [RFQ builder](/tools/ndt-rfq-builder) will put them in order."
+   ],
+   "bullets": [
+    "**Code and edition**, plus the referencing construction code, not just \"ASME V\".",
+    "**Weld list** with joint numbers, diameters, thicknesses and joint types. Mark tapers, nozzles, branch connections and thickness changes.",
+    "**Bevel drawing or WPS**: angle, root gap, root face, process and backing.",
+    "**Base and filler metal**, including any stainless, nickel alloy, clad or cast parts.",
+    "**Cap and root condition**, and whether the cap may be ground flush.",
+    "**Access on each side of the weld**, with the clear distance along the pipe or plate to the nearest flange, support or fitting.",
+    "**Surface condition**: bare, primed or painted, with coating thickness and any spatter.",
+    "**Metal temperature** at the time of the scan.",
+    "**Flaws of concern**: general workmanship, or a known mechanism such as fatigue or stress corrosion cracking.",
+    "**Record requirements**: encoded or manual, file format, retention period and who reviews the data.",
+    "**Calibration block material**, if you can supply an offcut of the same pipe or plate."
+   ]
+  },
+  {
+   "id": "scanplan",
+   "h2": "What a credible scan plan looks like",
+   "paragraphs": [
+    "Ask to see a sample scan plan before you award. It is a one- to two-page instruction sheet covering part thickness, weld profile, probe index positions, angle range, active aperture, focal depths, and the calibration block and reflectors [1]. ASNT's tutorial makes the test plain: covering the weld volume with sound does not prove detection, because a beam can pass through a sidewall lack of fusion and reflect away from the probe. The sketch has to show sound returning from the flaws you care about [1].",
+    "You do not need to be a Level III to run a first check. Look for your actual bevel, not a generic V. Look for beams that strike the weld fusion face close to square. Check that both half-vee and full-vee paths are drawn where needed, and that both sides of the weld are scanned or the reason for single-side access is recorded. Then look for the limits: areas the plan admits it cannot cover.",
+    "For encoded work under ASME Section V Article 4, a 2026 article by instrument maker Sonatest describes Mandatory Appendix V as requiring a scan plan, a constant probe standoff from the weld, S-scan steps of no more than 1° or enough for 50% beam overlap, at least 10% overlap between scan lines, and unprocessed A-scan recording [2]. We are relying on that public summary. The provider must work from the purchased code edition. Our [scan plan walkthrough](/learn/how-to-set-up-paut-scan-plan) shows how the inputs fit together."
+   ]
+  },
+  {
+   "id": "demo",
+   "h2": "Procedure demonstration and essential variables",
+   "paragraphs": [
+    "A written procedure lists the settings that cannot be changed without proving the method again. A public Los Alamos National Laboratory procedure for phased array on vessels is a useful model. It names essential and nonessential variables in a table, requires demonstration on blocks containing intentional discontinuities, and says that any change to the scan plan requires the demonstration to be repeated [4].",
+    "For a buyer this has two effects. First, ask **when** the demonstration took place, on what thickness, diameter and material, and with which instrument. A demonstration on 1 in carbon steel plate says little about a 3 in stainless pipe. Second, freeze the weld details early. If a bevel, wall or material changes after qualification, the provider may have a fair claim for extra work.",
+    "If no suitable block exists, somebody must make one. Agree who pays, who owns the block afterwards and how many days it adds. The [calibration and reference block guide](/blog/ut-calibration-reference-blocks-guide) explains the main types."
+   ]
+  },
+  {
+   "id": "stainless",
+   "h2": "Stainless, nickel alloy and dissimilar welds need a separate line item",
+   "paragraphs": [
+    "Coarse, directional grains in austenitic weld metal scatter and bend shear waves. Longitudinal waves travel through them better, but they cannot be bounced off the inside surface to cover the upper weld, which may require removing the cap [1]. Eddyfi describes the same loss of skip coverage and gives two remedies for the near-surface dead zone: scan from both sides, or add a creep-wave setup [5].",
+    "Specialist probes help. Dual matrix array probes separate the transmitting and receiving elements to reduce noise in this material; Evident describes one 2.25 MHz model for thicker, more attenuative welds and one 4 MHz model for thinner ones [6]. Calibration blocks should be made from the same material and weld process [5], and magnetic-wheel scanners made for carbon steel may be unusable on nonmagnetic pipe [5].",
+    "If your weld list mixes carbon and stainless steel, ask for the stainless welds to be priced and planned separately. A single unit rate for both suggests that the difference has not been noticed."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "What drives the cost of a PAUT job",
+   "paragraphs": [
+    "We do not publish a PAUT price here because we found no reliable public US rate source. The main drivers are easier to pin down. Procedure and scan plan work is largely fixed, so ten welds of ten different sizes cost more per weld than a hundred of one size. After that, look at these:"
+   ],
+   "bullets": [
+    "**Number of configurations.** Every distinct thickness, bevel and diameter can need its own setup and calibration.",
+    "**Demonstration and blocks.** New flawed specimens take time to make.",
+    "**Access.** Scaffold, insulation removal, coating removal and permits often sit outside the NDT quote.",
+    "**Surface preparation.** Spatter and rough surfaces interfere with probe movement and coupling [4]. State who grinds.",
+    "**Scan speed and data quality.** The Los Alamos procedure allows no more than two dropped data lines in any inch [4]. Poor coupling means rescanning.",
+    "**Analysis and Level III review.** Reading the files can take as long as collecting them, and may happen off site.",
+    "**Standby.** Welds released late leave a crew and scanner idle."
+   ]
+  },
+  {
+   "id": "personnel",
+   "h2": "Checking the technicians and the provider",
+   "paragraphs": [
+    "In the US most PAUT technicians are certified by their employer. SNT-TC-1A is a guideline that employers use to build a certification program, and the employer's own written practice is what actually governs; ANSI/ASNT CP-189 is a standard with minimum requirements [8]. So a \"Level II\" card alone tells you little. Ask for the written practice, the phased array training and experience record, the practical exam and the current eye test.",
+    "Two pieces of outside evidence are useful. The Los Alamos procedure requires everyone who acquires or evaluates data to have completed the procedure demonstration, and requires training on the specific instrument and software used [4]. The American Petroleum Institute also runs QUTE (PA), a hands-on performance test on carbon steel butt welds that grades missed flaws, position errors and false calls and is valid for three years [7]. It covers manually applied phased array on specified plate and pipe sizes, so it supports a technician's ability but does not qualify your encoded procedure.",
+    "Confirm who signs the procedure. A provider without an in-house Level III may use outsourced Level III support, which is normal as long as the person is named and has reviewed your job. Provider listings can be searched through [find providers](/find-providers); verify certificates, calibration and insurance directly with the company."
+   ]
+  },
+  {
+   "id": "deliverables",
+   "h2": "Deliverables: what the report and data package should contain",
+   "paragraphs": [
+    "Sonatest's summary of Article 4 says the examination record must identify the equipment, calibration, weld or volume scanned, surfaces used, restricted-access areas, and the rejectable indications or cleared areas. Appendix V adds probe element size and pitch, focal-law settings, wedge angle and scan plan variables [2]. Turn that into contract deliverables:"
+   ],
+   "bullets": [
+    "Report for each weld, with indication type, length, depth, height where sized, position from a marked datum, and accept or reject against the named criteria.",
+    "Raw, unthresholded data files, with the reader software named and its free viewer supplied if one exists.",
+    "The approved scan plan and procedure revision used for each weld.",
+    "Calibration and encoder check records from the shift.",
+    "A coverage statement listing any length or volume not examined and the reason.",
+    "Names, certification levels and signatures of the operator, analyst and reviewer."
+   ]
+  },
+  {
+   "id": "accept",
+   "h2": "Accepting the work, and the limits to write down",
+   "paragraphs": [
+    "Before the crew leaves, open three files at random with the provider. Check that the weld number and datum match, that no lengths are missing, that sensitivity settings match the procedure and that recorded indications appear in the report. If a missed scan is found while the scaffold is still up, it costs an hour. After it comes down, it can cost a day.",
+    "Do not read colour as severity. Images need interpretation against the sound path, and ASNT notes that reflected indications can appear as mirror images in the S-scan [1]. Under the Article 4 summary, a signal above 20% of the reference level must be investigated; it is not automatically a reject, and the acceptance limits come from the referencing code [2].",
+    "Finally, record what PAUT did not do. It did not inspect lengths blocked by fittings, it did not prove the absence of tight surface cracks, and it did not decide fitness for service. Those are separate inspections or engineering decisions."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is PAUT testing?",
+   "a": "Phased array ultrasonic testing. A probe with many small elements is pulsed with timed delays to steer and focus sound, producing cross-sectional images of a weld or component [1]."
+  },
+  {
+   "q": "What should a PAUT procedure include?",
+   "a": "The examination scope, equipment, probe and wedge, calibration, scan plan, essential variables, personnel requirements, evaluation rules and records. The public Los Alamos procedure shows a worked example with a table of essential variables [4]."
+  },
+  {
+   "q": "Can PAUT replace radiography on my weld?",
+   "a": "Often, if the governing code or a code case permits it and the parties agree on the demonstration and acceptance criteria first [3]. Check the route in your own code edition."
+  },
+  {
+   "q": "What equipment does a PAUT crew bring?",
+   "a": "A phased array instrument, probes and wedges, an encoded scanner for recorded work, couplant supply, calibration blocks and analysis software [3]. Stainless welds may need dual matrix probes [6]."
+  },
+  {
+   "q": "What software is used for PAUT?",
+   "a": "Usually one package to design the scan plan and another to analyze files. Software revision may be a controlled variable in the procedure [4]. Ask for a file format you can still open without the provider."
+  },
+  {
+   "q": "Does the paint have to come off?",
+   "a": "Not always. It depends on coating type, thickness, bond and what the procedure was qualified for. Tell the provider about the coating and get the answer in the written procedure."
+  },
+  {
+   "q": "Who can interpret PAUT results?",
+   "a": "A qualified Level II or III in the technique, working to the approved procedure. The Los Alamos procedure also requires a UT Level III to review the final data package [4]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ASNT Materials Evaluation (June 2026): Phased array UT weld inspection, from scan plan to reliable evaluation",
+   "url": "https://www.asnt.org/me/26/6/phased-array-ut-weld-inspection-from-scan-plan-to-reliable-evaluation"
+  },
+  {
+   "title": "Inspenet / Sonatest (October 2026): PAUT weld inspection according to ASME Section V Article 4",
+   "url": "https://inspenet.com/en/articles/inspection-paut-asme-section-v-article-4/"
+  },
+  {
+   "title": "Evident: Ultrasonic phased array in lieu of radiography",
+   "url": "https://ims.evidentscientific.com/en/applications/ultrasonic-phased-array-in-lieu-of-radiography"
+  },
+  {
+   "title": "Los Alamos National Laboratory: ITM-1306-NDE-UT-501, PAUT of hemispherical vessels",
+   "url": "https://engstandards.lanl.gov/esm/welding/vol6/ITM-1306-NDE-UT-501.pdf"
+  },
+  {
+   "title": "Eddyfi Technologies: How to implement phased array inspections for stainless steel welds",
+   "url": "https://blog.eddyfi.com/en/how-to-implement-phased-array-inspections-for-stainless-steel-welds"
+  },
+  {
+   "title": "Evident: Dual matrix array for the inspection of acoustically noisy welds",
+   "url": "https://ims.evidentscientific.com/en/applications/dual-matrix-array-inspection"
+  },
+  {
+   "title": "American Petroleum Institute: API QUTE (PA), Ultrasonic Testing Examiners (Phased Array)",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api-qute-pa"
+  },
+  {
+   "title": "ASNT Materials Evaluation (July 2024), page 57: SNT-TC-1A, CP-105 and CP-189 compared",
+   "url": "https://source.asnt.org/22d6m27/59"
+  },
+  {
+   "title": "Purdue University: Inspection of steel bridge welds using phased array ultrasonic testing (abstract)",
+   "url": "https://docs.lib.purdue.edu/dissertations/AAI30501931/"
+  }
+ ],
+ "related": [
+  {
+   "label": "Phased array UT method page",
+   "href": "/methods/phased-array-ut"
+  },
+  {
+   "label": "How to set up a PAUT scan plan",
+   "href": "/learn/how-to-set-up-paut-scan-plan"
+  },
+  {
+   "label": "PAUT vs radiography",
+   "href": "/compare/radiographic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "NDT RFQ builder",
+   "href": "/tools/ndt-rfq-builder"
+  },
+  {
+   "label": "Snell's law angle calculator",
+   "href": "/tools/snells-law-angle"
+  },
+  {
+   "label": "Calibration reminder tool",
+   "href": "/free-tools/calibration-reminder"
+  }
+ ]
+}

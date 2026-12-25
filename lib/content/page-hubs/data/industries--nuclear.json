@@ -1,0 +1,375 @@
+{
+ "slug": "industries--nuclear",
+ "path": "/industries/nuclear",
+ "section": "industries",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Industry",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "Nuclear NDT: Inspection Methods, Codes and Qualification for Nuclear Power Plants",
+ "metaTitle": "Nuclear NDT: Methods, ASME XI Rules & NDE Qualification",
+ "description": "Nuclear NDT explained: how reactor vessels, steam generator tubes, piping, containment and fuel pools are inspected, ASME XI and NRC rules, and NDE staffing.",
+ "quickAnswer": "**Nuclear NDT**, usually called NDE in US plants, checks reactor vessels, piping, steam generator tubes, containment and fuel without damaging them. The main methods are ultrasonic, eddy current, visual, surface and radiographic testing. In the US, **10 CFR 50.55a** makes ASME Section XI inservice inspection mandatory, with NRC conditions [1]. The biggest difference from other industries is proof: many ultrasonic procedures, people and equipment must pass a **performance demonstration** on flawed specimens before use [2].",
+ "keyTakeaways": [
+  "The US had 94 operating commercial reactors at 54 plants as of March 2026, with an average age of about 44 years [3].",
+  "Eddy current testing is the primary way to inspect steam generator tubes [4].",
+  "NRC rules require Level I and II NDE personnel to be recertified every 3 years, not 5, under the Section XI editions they cover [1].",
+  "Nondestructive testing is a \"special process\" that needs qualified people and qualified procedures under a plant's quality program [5].",
+  "Radiation dose shapes the work. Remote tools, mock-ups and short access times are normal planning topics.",
+  "An ordinary Level II certificate is a starting point, not automatic clearance for nuclear work."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What is nuclear NDT?",
+   "paragraphs": [
+    "Nuclear NDT is nondestructive testing applied to nuclear power plants and related facilities, such as fuel storage. It finds and sizes cracks, wall loss, wear, corrosion and leaks. The results help the operator decide whether to keep running, inspect again sooner, repair or replace.",
+    "US documents tend to say **NDE** (nondestructive examination). The methods are the same as in other industries, but the paperwork, qualification and access rules are stricter.",
+    "There are three broad stages. **Fabrication and construction** examinations check new parts and welds. **Preservice inspection** records a baseline before operation. **Inservice inspection (ISI)** repeats selected examinations through the life of the plant. NRC defines the ISI program as the full set of requirements for periodic examination of nuclear components under ASME Section XI and its own rule [1]."
+   ]
+  },
+  {
+   "id": "components",
+   "h2": "What gets inspected in a nuclear power plant?",
+   "paragraphs": [
+    "The table shows typical matches between component, concern and method. It is a guide for planning. The plant's code of record, ISI program and technical specifications decide what is actually required.",
+    "License renewal rules give a good picture of the scope. The passive, long-lived items reviewed for ageing include the reactor vessel, steam generators, pressurizer, piping, pump casings, valve bodies, core shroud, containment and its liner, and electrical cables [6]."
+   ],
+   "table": {
+    "caption": "Typical nuclear NDT by component",
+    "head": [
+     "Component",
+     "Main concern",
+     "Common methods"
+    ],
+    "rows": [
+     [
+      "Reactor pressure vessel",
+      "Flaws in welds; radiation damage near the core",
+      "Remote ultrasonic and visual"
+     ],
+     [
+      "Vessel head and nozzles",
+      "Stress corrosion cracking and leakage",
+      "Bare metal visual, ultrasonic, surface examination"
+     ],
+     [
+      "Steam generator tubes",
+      "Wear, cracking, damage from loose parts",
+      "Eddy current: bobbin and rotating probes [4]"
+     ],
+     [
+      "Reactor coolant piping and dissimilar metal welds",
+      "Stress corrosion cracking",
+      "Qualified ultrasonic, visual, surface examination"
+     ],
+     [
+      "Containment and liner",
+      "Corrosion, degraded concrete, leakage",
+      "Visual examination and leakage rate tests [1][7]"
+     ],
+     [
+      "Fuel assemblies and rods",
+      "Failed cladding, bowing, dimensional change",
+      "Underwater visual, eddy current, ultrasonic, sipping [8]"
+     ],
+     [
+      "Fuel pool liner",
+      "Leaks, corrosion, weld defects",
+      "Underwater cameras, remote ultrasonic [9]"
+     ],
+     [
+      "Balance-of-plant piping, exchangers and structures",
+      "Wall thinning, fatigue, corrosion",
+      "Ultrasonic thickness, eddy current, magnetic particle, penetrant"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rpv",
+   "h2": "Reactor pressure vessel inspection",
+   "paragraphs": [
+    "The reactor vessel is not a routine replacement item, so its welds get close attention. The region around the core is called the **beltline**. NRC rules define it as the area predicted to suffer enough neutron radiation damage to be considered when choosing the limiting material [10].",
+    "NDT does not measure that embrittlement directly. It looks for flaws. Engineers then combine flaw information with material data and neutron exposure to assess the vessel.",
+    "Access may be from only one side of a weld. If so, NRC requires equipment, procedures and personnel with demonstrated proficiency in **single-side examination** [1]. That should be checked when the scope is written, not when the scanner is already on site.",
+    "Vessel heads have extra rules. NRC applies a modified ASME code case that combines visual, volumetric and surface examinations of head penetrations, with intervals affected by operating history and any cracking found [1]."
+   ]
+  },
+  {
+   "id": "sg",
+   "h2": "Steam generator tube inspection with eddy current",
+   "paragraphs": [
+    "In a pressurized water reactor, thin steam generator tubes separate radioactive primary water from the secondary system. An NRC report on one tube alloy describes eddy current testing as the **primary means** of inspecting them [4].",
+    "Two probe types share the work. A **bobbin coil** screens the tube quickly and can exceed 40 inches per second. It is weak at finding circumferential cracks and at geometry changes. A **rotating probe** handles those areas but typically moves at less than 1 inch per second, so it is used at chosen locations [4].",
+    "Tubes beyond the plant's repair limit must be plugged or repaired, for example by sleeving. The report says the limit is typically 40% of wall thickness but varies by plant [4]. Always use the current technical specifications.",
+    "The same report covers 281,262 thermally treated Alloy 600 tubes at 18 plants up to December 2001. Only 0.5% had been plugged, and wear caused about 53% of those [4]. These figures are historical and apply to that alloy only.",
+    "For a worked scenario, see our [steam generator tube case study](/case-studies/nuclear-plant-steam-generator-tubes). The wider [heat exchanger tube inspection guide](/pillars/heat-exchanger-tube-inspection-pillar) explains probe choice outside the nuclear island."
+   ]
+  },
+  {
+   "id": "welds",
+   "h2": "Piping and dissimilar metal welds",
+   "paragraphs": [
+    "Welds that join different alloys are among the hardest nuclear examinations. Some contain nickel alloys that can suffer **primary water stress corrosion cracking (PWSCC)**. NRC sets added examination requirements for these butt welds in Class 1 piping and nozzles, including high volumetric coverage targets [1].",
+    "Detection is never perfect. A Pacific Northwest National Laboratory study compared industry qualification data with NRC-supported round-robin trials. It found **significant variability** in detection results, especially for smaller flaws [11].",
+    "That has practical consequences. Ask how the procedure was demonstrated, what flaw sizes and orientations it covers and what coverage is achievable on your weld shape. [Phased array](/services/phased-array-ut) and automated scanning improve imaging and records, but they do not remove the need for a qualified procedure."
+   ]
+  },
+  {
+   "id": "pools",
+   "h2": "Fuel pool, pond and containment inspection",
+   "paragraphs": [
+    "Nuclear pond or pool inspection is mostly remote. The International Atomic Energy Agency (IAEA) says radiation-resistant underwater cameras can inspect pool liners, with special emphasis on weld joints. Remote ultrasonic testing, including from submersible drones, can add thickness data. Unexplained water loss can also point to a leak [9].",
+    "Fuel is examined underwater too. IAEA lists visual examination, **dimensional measurement**, gamma scanning, eddy current, ultrasonic testing and sipping. Sipping detects gas that has leaked from a failed rod [8].",
+    "Containment has a different test. Under **10 CFR 50 Appendix J**, a Type A test measures the overall leakage rate of the primary containment. Type B and Type C tests look at local boundaries such as penetrations and valves [7]. People often search for this as nuclear pneumatic testing, because leakage is expressed as a loss of containment air over 24 hours [7]. Pressure testing stores a lot of energy, so it belongs under the plant's own procedures and exclusion controls."
+   ]
+  },
+  {
+   "id": "codes",
+   "h2": "Codes and regulations for nuclear NDT",
+   "paragraphs": [
+    "In the US, the regulation comes first and the code second. NRC adopts specific ASME editions, then adds conditions that can be stricter than the printed code. An inspector working only from the ASME book can therefore miss a requirement.",
+    "Which edition applies depends on the plant's **code of record**, not on the newest book on the shelf [1]. For general background, see our pages on the [ASME Boiler and Pressure Vessel Code](/standards/asme-bpvc) and [ASME Section V](/standards/asme-section-v).",
+    "Outside the US, the national regulator and plant license set the rules. Do not assume a US qualification transfers."
+   ],
+   "table": {
+    "caption": "Main US requirements",
+    "head": [
+     "Document",
+     "What it does for NDT"
+    ],
+    "rows": [
+     [
+      "10 CFR 50.55a",
+      "Adopts ASME codes and adds NRC conditions [1]"
+     ],
+     [
+      "ASME Section III",
+      "Construction rules for nuclear components, adopted with conditions [1]"
+     ],
+     [
+      "ASME Section XI",
+      "Inservice inspection rules, adopted with conditions [1]"
+     ],
+     [
+      "Section XI, Appendix VIII",
+      "Performance demonstration for ultrasonic examination [2]"
+     ],
+     [
+      "10 CFR 50 Appendix B",
+      "Quality assurance, including control of nondestructive testing as a special process [5]"
+     ],
+     [
+      "10 CFR 50 Appendix J",
+      "Containment leakage testing [7]"
+     ],
+     [
+      "10 CFR Part 54",
+      "Ageing management for license renewal [6]"
+     ],
+     [
+      "10 CFR Parts 20 and 34",
+      "Radiation protection and industrial radiography rules [12][13]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "people",
+   "h2": "Nuclear NDE qualification: what inspectors need",
+   "paragraphs": [
+    "Nuclear work builds on employer-based certification. NRC's rule refers to skill areas described in [ANSI/ASNT CP-189](/standards/asnt-cp-189) for ultrasonic experience [1]. A central certificate may support the record, but the plant's program decides what is accepted. Our [ASNT certification guide](/certifications/asnt-certification) explains the difference.",
+    "For ultrasonic testing there is a further step. **Appendix VIII** replaced heavily prescriptive rules with proof by demonstration. The change followed field examinations that missed defects and round-robin trials that showed reliability needed to improve [2]. In the US, it is implemented through a pass/fail test run by the industry's **Performance Demonstration Initiative (PDI)** [11].",
+    "The NRC conditions below apply on top of the code. Check the current rule and the plant's program for the full wording.",
+    "Site access is separate again. Expect plant-specific training, security screening and radiation worker requirements, and ask the site for its list early."
+   ],
+   "bullets": [
+    "Level I and II NDE personnel are recertified on a **3-year** interval [1].",
+    "Appendix VIII ultrasonic personnel need **8 hours of annual hands-on training** on specimens containing cracks, with a permitted practice alternative [1].",
+    "Under one NRC-approved option, Level II ultrasonic experience may be cut from **800 to 720 hours**. It needs at least 400 field hours, 320 laboratory hours and a passed performance demonstration [1].",
+    "Personnel doing VT-1 and VT-3 visual examinations of metal containment must meet the Section XI qualification rules. Owner-defined alternatives are not accepted [1]."
+   ]
+  },
+  {
+   "id": "safety",
+   "h2": "Radiation safety and access planning",
+   "paragraphs": [
+    "Dose limits apply to inspectors as they do to other workers. The US annual limit for adult workers includes a total effective dose equivalent of **5 rem (0.05 Sv)** [12]. That is a legal ceiling, not a target. Licensees must also keep doses as low as is reasonably achievable [14].",
+    "Radiography brings its own source. Away from a permanent installation, NRC requires the radiographer to be accompanied by at least one other qualified person, and the work may not go ahead with only one [13]. Nuclear sites also need to control nearby work and radiation monitors.",
+    "Good preparation cuts both dose and outage time:"
+   ],
+   "bullets": [
+    "Rehearse on a mock-up with the same access and geometry.",
+    "Confirm surface condition, insulation removal and scaffolding before the crew arrives.",
+    "Check that probes, cables and scanners suit the temperature, water and radiation conditions.",
+    "Agree how data will be analyzed away from the high-dose area.",
+    "Plan for contaminated equipment that may not leave the site quickly."
+   ]
+  },
+  {
+   "id": "market",
+   "h2": "Nuclear NDT services market: what drives demand",
+   "paragraphs": [
+    "Demand comes mainly from an ageing fleet that is being kept in service. The US Energy Information Administration (EIA) puts nuclear power at 17% of US electricity in 2025 [3]. The Department of Energy says research supports operation for up to 80 years, and that 20 reactors were planning or intending to run that long when its article was written [15].",
+    "Longer operation means more ageing management. Work also comes from steam generator inspections, repairs, new construction, fuel storage and decommissioning.",
+    "Commercial reports publish market values for nuclear NDT, but we could not open their data or methods to check them. We therefore do not quote a market size. For a business case, count the plants, outage dates and components you can actually serve."
+   ]
+  },
+  {
+   "id": "hire",
+   "h2": "How to choose a nuclear NDT services provider",
+   "paragraphs": [
+    "Start with the exact component and code of record. A provider with good refinery experience may still lack the qualifications for a Section XI weld. Ask for evidence, not a general statement that the company is nuclear qualified.",
+    "You can set out the scope with our [NDT RFQ builder](/tools/ndt-rfq-builder). For work outside the reactor systems, see [power generation inspection](/industries/power-generation) and [eddy current testing services](/services/eddy-current-testing)."
+   ],
+   "bullets": [
+    "Which procedures are qualified, for what material, thickness, access and flaw type?",
+    "Who will collect the data, who will analyze it and are their certifications current for this plant?",
+    "Does the quality program meet Appendix B, and has the plant accepted it?",
+    "Are calibration records traceable? A [calibration reminder](/free-tools/calibration-reminder) helps to catch dates that fall inside the outage.",
+    "What coverage is expected, and how will limitations be reported?",
+    "Who resolves disagreements between analysts or unexpected indications?"
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is NDE in the nuclear industry?",
+   "a": "NDE stands for nondestructive examination. It means the same as NDT: checking parts for flaws without damaging them. US nuclear codes and NRC documents commonly use NDE."
+  },
+  {
+   "q": "Which NDT methods are used in nuclear power plants?",
+   "a": "Ultrasonic, eddy current, visual, penetrant, magnetic particle and radiographic testing are common. Acoustic emission and leak testing have narrower uses. The component, material, access and code decide the choice."
+  },
+  {
+   "q": "How often are nuclear plants inspected?",
+   "a": "There is no single interval. Section XI programs spread examinations over inspection intervals, while other items follow technical specifications. An NRC report notes that refueling outages typically come every 12 to 24 months, and plants with extensive tube degradation generally inspected steam generator tubes at each one [4]."
+  },
+  {
+   "q": "What is PDI qualification?",
+   "a": "PDI is the Performance Demonstration Initiative. It qualifies ultrasonic procedures, personnel and equipment to Section XI Appendix VIII through a pass/fail test [11]."
+  },
+  {
+   "q": "Is an ASNT Level II enough for nuclear work?",
+   "a": "Usually not by itself. The employer's program, NRC conditions, any performance demonstration and site access requirements may all apply."
+  },
+  {
+   "q": "Can ultrasonic testing replace radiography at a nuclear plant?",
+   "a": "Not automatically. NRC does not approve certain Section XI provisions that would allow ultrasonic examination in place of radiography required by the construction code [1]. A plant would need another accepted route."
+  },
+  {
+   "q": "What is nuclear equipment qualification testing?",
+   "a": "It is different from NDT. Qualification testing shows that equipment can do its job under set conditions, such as heat, radiation or an earthquake. NDT looks for flaws in a part."
+  }
+ ],
+ "references": [
+  {
+   "title": "10 CFR 50.55a, Codes and standards (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/10/50.55a"
+  },
+  {
+   "title": "NUREG/CR-7165: Technical Basis Supporting ASME Section XI, Appendix VIII",
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-Y3_N88-PURL-gpo38059/pdf/GOVPUB-Y3_N88-PURL-gpo38059.pdf"
+  },
+  {
+   "title": "US Energy Information Administration: US nuclear industry",
+   "url": "https://www.eia.gov/energyexplained/nuclear/us-nuclear-industry.php"
+  },
+  {
+   "title": "NUREG-1771: US Operating Experience With Thermally Treated Alloy 600 Steam Generator Tubes",
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-Y3_N88-PURL-gpo78273/pdf/GOVPUB-Y3_N88-PURL-gpo78273.pdf"
+  },
+  {
+   "title": "10 CFR Part 50, Appendix B: Quality Assurance Criteria (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/10/appendix-B_to_part_50"
+  },
+  {
+   "title": "10 CFR 54.21, Contents of application: technical information (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/10/54.21"
+  },
+  {
+   "title": "10 CFR Part 50, Appendix J: Primary Reactor Containment Leakage Testing (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/10/appendix-J_to_part_50"
+  },
+  {
+   "title": "IAEA-TECDOC-1433: Remote technology applications in spent fuel management",
+   "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TE_1433_web.pdf"
+  },
+  {
+   "title": "IAEA-TECDOC-2059: Long Term Operation of Nuclear Fuel Cycle Facilities",
+   "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TE-2059web.pdf"
+  },
+  {
+   "title": "10 CFR 50.61, Fracture toughness requirements (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/10/50.61"
+  },
+  {
+   "title": "PNNL-28090: Analysis of Empirical Probability of Detection Data for Dissimilar Metal Welds",
+   "url": "https://www.osti.gov/servlets/purl/1648404"
+  },
+  {
+   "title": "10 CFR 20.1201, Occupational dose limits for adults (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/10/20.1201"
+  },
+  {
+   "title": "10 CFR 34.41, Conducting industrial radiographic operations (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/10/34.41"
+  },
+  {
+   "title": "10 CFR 20.1101, Radiation protection programs (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/10/20.1101"
+  },
+  {
+   "title": "US Department of Energy: What's the Lifespan for a Nuclear Reactor?",
+   "url": "https://www.energy.gov/ne/articles/whats-lifespan-nuclear-reactor-much-longer-you-might-think"
+  }
+ ],
+ "related": [
+  {
+   "label": "Power generation inspection",
+   "href": "/industries/power-generation"
+  },
+  {
+   "label": "Steam generator tube case study",
+   "href": "/case-studies/nuclear-plant-steam-generator-tubes"
+  },
+  {
+   "label": "Eddy current testing services",
+   "href": "/services/eddy-current-testing"
+  },
+  {
+   "label": "ASME Section V",
+   "href": "/standards/asme-section-v"
+  },
+  {
+   "label": "ASNT CP-189",
+   "href": "/standards/asnt-cp-189"
+  },
+  {
+   "label": "NDT RFQ builder",
+   "href": "/tools/ndt-rfq-builder"
+  },
+  {
+   "label": "Calibration reminder",
+   "href": "/free-tools/calibration-reminder"
+  }
+ ]
+}
