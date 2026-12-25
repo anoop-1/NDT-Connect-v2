@@ -39,7 +39,7 @@ SMALL_SAMPLE_BOUNCES = 2
 
 UNSUBSCRIBE = "{{amazonSESUnsubscribeUrl}}"  # replaced by SES
 FOOTER = (
-    "NDT-Connect is operated by Atlantis Engineering Consultants LLC (Atlantis NDT), "
+    "NDT-Connect is operated by Atlantis Engineering Consultants LLC, "
     "3 Greenway Plaza #1320, Houston, TX 77046, USA."
 )
 
