@@ -1,0 +1,397 @@
+{
+ "slug": "tyler-tx",
+ "city": "Tyler",
+ "region": "Texas",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Tyler, Texas: Refinery Piping, Foundry and Shop Weld Testing",
+ "metaTitle": "NDT Services in Tyler, TX | Refinery and Foundry Work",
+ "description": "NDT services in Tyler, Texas: the 75,000 b/d Delek refinery, lessons of the 2008 pipe rupture, Tyler Pipe and Trane, plus NDT and API jobs around Longview.",
+ "quickAnswer": "The center of NDT work in Tyler, Texas is the **Delek refinery**, with about **75,000 barrels a day** of crude capacity [1]. Its history explains why piping inspection counts here: in November 2008 a naphtha line ruptured, and two workers died [2]. Outside the fence, the city has a cast iron pipe foundry with a **$36 million** investment and a Trane plant with a **$76.7 million** project [3]. Technicians are usually hired through **Longview**, about 35 miles east, where Acuren looks for radiographers and API inspectors [4][5].",
+ "keyFacts": [
+  {
+   "label": "Refinery",
+   "value": "Delek, 74,000 barrels a calendar day (EIA, January 2026) [1]"
+  },
+  {
+   "label": "Third quarter 2026",
+   "value": "74,817 barrels a day total throughput [1]"
+  },
+  {
+   "label": "Tyler Pipe",
+   "value": "$36 million for new and better equipment [3]"
+  },
+  {
+   "label": "Trane",
+   "value": "$76.7 million, 400 jobs kept [3]"
+  },
+  {
+   "label": "NDT hiring point",
+   "value": "Longview: RT Level II and API 510/570/653 [4][5]"
+  }
+ ],
+ "industries": [
+  "Oil refining",
+  "Cast iron pipe",
+  "Air conditioning equipment",
+  "Oilfield fabrication",
+  "Pipelines"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "A refinery city with a manufacturing side",
+   "paragraphs": [
+    "Tyler is the largest city of East Texas between Dallas and Shreveport. It has something few cities of this size have: a working refinery inside the urban area, on East Commerce Street [2]. Around it there is a mix of foundry, equipment and oilfield shops.",
+    "The refinery sets the rhythm. In a normal month it needs a small nested crew. In a turnaround it needs several times more, and then the shops in the area have trouble to find people. If you own a shop, ask for the refinery's plan once a year and book your own tests around it."
+   ],
+   "table": {
+    "caption": "Buyers of inspection in and around Tyler",
+    "head": [
+     "Buyer",
+     "What needs testing",
+     "Methods"
+    ],
+    "rows": [
+     [
+      "Delek refinery",
+      "Piping, vessels, heaters, tanks",
+      "UT, PAUT, RT, MT, PT, API visual"
+     ],
+     [
+      "Tyler Pipe",
+      "Cast iron soil pipe and fittings [6], plant equipment",
+      "Visual, pressure test, MT on machines"
+     ],
+     [
+      "Trane",
+      "Air conditioning equipment, coils, brazed joints",
+      "Leak test, visual, PT"
+     ],
+     [
+      "Oilfield fabricators",
+      "Separators, treaters, skids",
+      "RT, UT, MT, PT"
+     ],
+     [
+      "Pipeline operators",
+      "Digs, stations, tanks",
+      "UT, MT, coating tests"
+     ],
+     [
+      "Gas plants and compressor stations",
+      "Vessels, small-bore piping",
+      "UT, vibration checks, MT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "refinery",
+   "h2": "What is known about the refinery in 2026",
+   "paragraphs": [
+    "In the third quarter of 2026 the refinery processed 72,653 barrels of crude a day and made 37,261 barrels of gasoline and 32,351 barrels of diesel and jet fuel a day [1].",
+    "In October 2026 there was news about an expansion with help from the Defense Production Act. Management then said on 6 November that Tyler will stay at 75,000 barrels a day of crude. The talks were about a **shift of products**, and there was no material investment to announce [1].",
+    "For inspection this difference matters:",
+    "The second case is quieter, but not without risk. When a unit runs in a new way, the old corrosion rates may be wrong. A management-of-change form should therefore include a question for the inspection group: which lines see a new temperature, a new speed or a new chemical?",
+    "The last big step in capacity was the project of 2015. During that turnaround the plant grew from 60,000 to 75,000 barrels a day, and the reactor of the catalytic cracker was replaced [7]. Equipment from that time is now more than ten years old, so many first internal inspections fall into these years."
+   ],
+   "bullets": [
+    "**More crude** would mean new units, new piping and thousands of new welds.",
+    "**Other products** mean changed temperatures, flows and hydrogen use in units that exist already."
+   ]
+  },
+  {
+   "id": "rupture",
+   "h2": "The rupture of 2008 and what it teaches",
+   "paragraphs": [
+    "On 20 November 2008, a **naphtha discharge line ruptured** at the saturated-gas unit. The vapor ignited. Two workers were killed and three others were injured. The safety agency OSHA proposed penalties of **$217,350** for one alleged willful and 29 alleged serious violations. The willful one concerned poor maintenance and repair of process equipment [2].",
+    "An earlier report of the agency from the same year had listed weak points in the piping program [8]:",
+    "1. There was **no system to rank piping** by the consequence of a failure.",
+    "2. Checks for **corrosion under insulation** were not ensured.",
+    "3. The company could not show that the equipment followed recognized good engineering practice.",
+    "These are the company's problems of 2008, not a statement about today. But the list works as a test for any plant.",
+    "API 570 sorts piping into classes by consequence. Light hydrocarbons that can form a vapor cloud, such as naphtha at high pressure, belong near the top. The interval for thickness readings is the shorter of a fixed maximum and half of the remaining life. The [article on API 570](/blog/api-570-piping-corrosion-rate-and-remaining-life) shows how to calculate it."
+   ],
+   "table": {
+    "caption": "A self-test for a piping program (our own list)",
+    "head": [
+     "Question",
+     "Good answer",
+     "Warning sign"
+    ],
+    "rows": [
+     [
+      "Which ten lines would hurt people first?",
+      "A list, known by operators",
+      "\"All are the same class\""
+     ],
+     [
+      "Where is wet insulation likely?",
+      "Map with temperatures",
+      "No list of insulated lines"
+     ],
+     [
+      "How old is the last reading on each?",
+      "One report, one click",
+      "Paper in a folder"
+     ],
+     [
+      "What happens below minimum thickness?",
+      "Fixed steps and names",
+      "\"We watch it\""
+     ],
+     [
+      "Who can stop the unit?",
+      "A named person on each shift",
+      "Silence"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "discharge",
+   "h2": "Why pump discharge lines fail",
+   "paragraphs": [
+    "A discharge line is the pipe directly after a pump. Several things come together there: high pressure, high speed, turbulence after the valve, and vibration.",
+    "The **spare pump** is often forgotten. Its line stands still for weeks, and water or salts collect at the bottom. So a reading only on the running side gives a false picture. Test both.",
+    "An example with our own numbers: a 6-inch line has readings of 0.270, 0.268, 0.271 and 0.190 inch around one bend. The average is 0.250 inch and looks fine. But the minimum is 0.190. If the needed value is 0.160, there are only 0.030 inch left. With a rate of 0.015 inch a year, this is two years. **Never plan with an average on a line with local attack.**"
+   ],
+   "table": {
+    "caption": "Weak places behind a pump",
+    "head": [
+     "Place",
+     "Mechanism",
+     "Test"
+    ],
+    "rows": [
+     [
+      "First bend after the check valve",
+      "Erosion and corrosion",
+      "UT grid or scan"
+     ],
+     [
+      "Reducer",
+      "Turbulence",
+      "UT rings on both sides"
+     ],
+     [
+      "Small drains and gauges",
+      "Fatigue by vibration",
+      "MT or PT at the weld, bracing check"
+     ],
+     [
+      "Spare pump line",
+      "Stagnant liquid, deposits",
+      "UT at the bottom"
+     ],
+     [
+      "Injection points",
+      "Local attack",
+      "UT scan downstream"
+     ],
+     [
+      "Pipe under a clamp or shoe",
+      "Hidden external corrosion",
+      "Lift and look, UT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "foundry",
+   "h2": "Cast iron pipe and the foundry",
+   "paragraphs": [
+    "Tyler Pipe, a McWane company, makes cast iron soil pipe and fittings in Tyler [6]. The local economic council lists an investment of **$36 million** to replace and improve equipment [3].",
+    "Soil pipe is a mass product. It is not radiographed piece by piece. Quality control uses visual checks, wall thickness, dimension, weight and hydrostatic or air tests. NDT is more useful on the **machines**:",
+    "Replacement of equipment is also a good time for a first record: photos, thickness and weld maps when the machine is new."
+   ],
+   "bullets": [
+    "**Cranes and ladles.** Hooks, pins and trunnions carry liquid iron. MT and UT at fixed intervals are a safety matter.",
+    "**Furnace shells** can get thin or crack behind the lining. UT from outside and an infrared camera show weak places.",
+    "**Molds and dies** get heat cracks. Regular penetrant or MT tests help to decide on repair.",
+    "**Dust and gas ducts** wear at bends. A thickness route finds holes before the air permit does.",
+    "**Pressure vessels** for air need inspection by state rules. See our table of [vessel intervals by state](/blog/boiler-pressure-vessel-inspection-intervals-by-state)."
+   ]
+  },
+  {
+   "id": "trane",
+   "h2": "Trane: joints that must be tight",
+   "paragraphs": [
+    "Trane is building a new hall and assembly lines for **$76.7 million** after its Building 9 collapsed in Winter Storm Uri. The project keeps 400 jobs and adds three assembly lines [3].",
+    "Air conditioning units consist of tubes, fins and hundreds of brazed joints. The main question is not strength but **tightness**. Methods in order of sensitivity:",
+    "1. air under water, which finds larger leaks and is simple,",
+    "2. pressure drop, which gives a number but no place,",
+    "3. electronic sniffer with tracer gas,",
+    "4. helium test in a vacuum chamber, which finds very small leaks at line speed.",
+    "Eddy current tests tubes for cracks before assembly. X-ray of brazed joints shows voids and is used for samples. The hall itself needs normal steel inspection under AWS D1.1, with visual checks of all welds and ultrasonics for full-penetration joints. The storm damage is a reminder: roof loads by ice are part of structural inspection in Texas as well."
+   ]
+  },
+  {
+   "id": "shops",
+   "h2": "Vessel and skid shops",
+   "paragraphs": [
+    "East Texas has a long tradition in small vessel shops. They build separators, heater treaters, filter vessels and pipe skids for gas fields. Their needs are simple but urgent: a truck is waiting, and the radiograph is missing.",
+    "Tips for a shop:",
+    "For the choice between methods, see [UT compared with RT](/blog/ut-vs-rt-comparison)."
+   ],
+   "bullets": [
+    "**Fixed days.** Two test evenings a week cost less than five calls.",
+    "**Joint efficiency.** Decide before welding if you want full or spot radiography. The rule in ASME Section VIII changes the wall thickness.",
+    "**PAUT** instead of film lets other welders continue to work.",
+    "**Welder statistics** by name, monthly. One person with a high repair rate can cost more than the whole test budget.",
+    "**Film quality.** Many rejected films are not bad welds but bad films."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Who is hired, and where",
+   "paragraphs": [
+    "Most job ads name Longview, not Tyler. Acuren, part of TIC Solutions, looked there for a **radiographic Level II** in 2026. The person needs a 40-hour radiation safety course, the state radiographer card, a TWIC card or the ability to get one, and must be ready to travel [4].",
+    "The same company looked for an **API 510/570/653 inspector**, with six years of experience or more than four years on site. Local people within 50 miles were preferred. NACE II or CWI is a plus [5]. Tyler lies within this radius. Neither ad gives a pay figure.",
+    "Texas has its own state program for radiation licenses and cards. Our guide on [becoming a radiographer](/blog/how-to-become-an-industrial-radiographer-usa) explains the steps, and [Atlantis NDT](https://atlantisndt.com/training) offers courses for the classroom part."
+   ],
+   "table": {
+    "caption": "Steps from helper to inspector in East Texas",
+    "head": [
+     "Step",
+     "What you need"
+    ],
+    "rows": [
+     [
+      "Radiographer trainee",
+      "40 h course, trainee status with the state"
+     ],
+     [
+      "Radiographer",
+      "Supervised hours, state exam"
+     ],
+     [
+      "Level II in UT, MT, PT",
+      "Course, hours and exams under the employer's practice"
+     ],
+     [
+      "API inspector",
+      "Experience by API rules, then the exam"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pipelines",
+   "h2": "Pipelines and older fields",
+   "paragraphs": [
+    "The East Texas oil field has been producing since the 1930s. Pipelines of every age cross the region. The **Caddo line**, planned in 2015 with about 80 miles of 12-inch pipe from Longview toward Shreveport, is one of the newer ones [7].",
+    "Red soil, tree roots and acid ground water attack old coatings. A typical dig includes cleaning, a photo record, pit depth measurement, wet magnetic particle testing for cracks and a new coating. The most useful habit is to test the pipe **beyond** the marked anomaly, at least some feet on both sides. The coating failed there for a reason, and the reason rarely ends at the mark.",
+    "Heavy rain in spring makes digs slow. Late summer and autumn are better."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "How to choose a company",
+   "paragraphs": [
+    "1. Ask how far the crew lives from Tyler. Dallas is about 100 miles away, Longview about 35.",
+    "2. Ask for experience with **refinery piping**, not only new welds.",
+    "3. Ask for a sample report with a sketch, not only a table.",
+    "4. Ask for the name of the Level III.",
+    "5. Ask for the reaction time on a Saturday night, and for the price of it.",
+    "6. For radiography in the city, ask for the safety plan. The refinery has neighbors.",
+    "An independent [Level III consultant](https://atlantisndt.com/consulting) can check a piping program or a procedure in a few days. We found no public price list for Tyler. Use the [cost guide](/blog/ndt-inspection-cost-guide) for a range and our [request form](/request-service) for real offers."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How big is the refinery in Tyler, Texas?",
+   "a": "The EIA lists 74,000 barrels per calendar day. Management speaks of 75,000 barrels a day [1]."
+  },
+  {
+   "q": "Will the Tyler refinery be expanded?",
+   "a": "An expansion was announced politically in October 2026. On 6 November, Delek said that crude capacity stays at 75,000 barrels a day and that the talks concern products [1]."
+  },
+  {
+   "q": "What happened at the refinery in 2008?",
+   "a": "A naphtha discharge line ruptured on 20 November 2008. Two workers died and three were injured [2]."
+  },
+  {
+   "q": "Where are NDT jobs for the Tyler area advertised?",
+   "a": "Mostly under Longview. Acuren looked there for RT Level II technicians and API inspectors [4][5]."
+  },
+  {
+   "q": "What does Tyler Pipe make?",
+   "a": "Cast iron soil pipe and fittings. It belongs to McWane [6]."
+  },
+  {
+   "q": "Do I need a Texas card for industrial radiography?",
+   "a": "Yes. The Longview posting names a state radiographer card as a requirement [4]."
+  }
+ ],
+ "related": [
+  {
+   "label": "API 570 corrosion rate and remaining life",
+   "href": "/blog/api-570-piping-corrosion-rate-and-remaining-life"
+  },
+  {
+   "label": "CML selection guide",
+   "href": "/blog/cml-selection-and-thickness-monitoring-locations"
+  },
+  {
+   "label": "UT and RT compared",
+   "href": "/blog/ut-vs-rt-comparison"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Dallas",
+   "href": "/ndt-services/dallas-tx"
+  },
+  {
+   "name": "Fort Worth",
+   "href": "/ndt-services/fort-worth-tx"
+  },
+  {
+   "name": "Shreveport",
+   "href": "/ndt-services/shreveport-la"
+  }
+ ],
+ "references": [
+  {
+   "title": "Energy News Beat — Delek's Tyler refinery reality check (November 2026)",
+   "url": "https://energynewsbeat.co/downstream/product-shift-not-more-crude-deleks-tyler-reality-check/"
+  },
+  {
+   "title": "Claims Journal — OSHA citations after the Delek Tyler explosion (22 May 2009)",
+   "url": "https://www.claimsjournal.com/news/southcentral/2009/05/22/100765.htm"
+  },
+  {
+   "title": "Tyler Economic Development Council — Current projects",
+   "url": "https://tedc.org/success-and-news/current-projects"
+  },
+  {
+   "title": "Acuren (TIC Solutions) — RT Level II Tech, Longview TX (2026)",
+   "url": "https://uscareers-acuren.icims.com/jobs/21103/rt-level-ii-tech/job"
+  },
+  {
+   "title": "Monster — Acuren, API 510/570/653, Longview TX",
+   "url": "https://www.monster.com/job-openings/api-510-570-653-longview-tx--04abdaf1-d009-4bd6-a4bc-b9933845afc0"
+  },
+  {
+   "title": "Built In — Tyler Pipe, Foundry Production Supervisor (2026)",
+   "url": "https://builtin.com/job/tyler-pipe-foundry-production-supervisor/9833620"
+  },
+  {
+   "title": "Hydrocarbon Engineering — Tyler refinery turnaround and expansion (2015)",
+   "url": "https://www.hydrocarbonengineering.com/refining/24032015/Delek-US-provides-update-on-Tyler-refinery-turnaround-and-expansion-508"
+  },
+  {
+   "title": "Claims Journal — Federal report cites safety issues at Texas plant (26 November 2008)",
+   "url": "https://www.claimsjournal.com/news/southcentral/2008/11/26/95864.htm"
+  }
+ ]
+}
