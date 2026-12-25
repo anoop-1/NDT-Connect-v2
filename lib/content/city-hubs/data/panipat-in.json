@@ -1,0 +1,382 @@
+{
+ "slug": "panipat-in",
+ "city": "Panipat",
+ "region": "Haryana",
+ "country": "India",
+ "countrySlug": "india",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Panipat: Refinery Expansion, Petrochemicals and the New Boiler Rules",
+ "metaTitle": "NDT Services in Panipat, Haryana | Refinery and Boilers",
+ "description": "NDT services in Panipat, Haryana: 25 million tonne refinery expansion, thick reactor welds, naphtha cracker, Indian Boiler Regulations 2026 and AERB rules.",
+ "quickAnswer": "Panipat is one of the largest NDT sites in northern India for two reasons. IndianOil is raising its refinery from **15 to 25 million tonnes a year**; the project was **94 percent complete on 30 June 2026**, with full commissioning planned for December 2026 [1]. And since **1 October 2026** the new **Indian Boiler Regulations** apply [2], which ask for a remaining life assessment of hot boilers after 100,000 hours and of others after 25 years [3]. Look for a provider with Level II staff in several methods, refinery experience and an AERB licence for radiography.",
+ "keyFacts": [
+  {
+   "label": "Refinery capacity",
+   "value": "15 million tonnes a year, expansion to 25 [1]"
+  },
+  {
+   "label": "Progress on 30 June 2026",
+   "value": "94 percent, 382.31 billion rupees invested [1]"
+  },
+  {
+   "label": "Heaviest new reactor",
+   "value": "1,600 tonnes, 55 m high, 6 m in diameter [4]"
+  },
+  {
+   "label": "Ethylene capacity",
+   "value": "947,000 tonnes a year after a revamp [5]"
+  },
+  {
+   "label": "Crude unit turnaround 2026",
+   "value": "35 days from mid-July, as reported [6]"
+  },
+  {
+   "label": "Boiler rules",
+   "value": "Indian Boiler Regulations 2026, in force since 1 October 2026 [2]"
+  }
+ ],
+ "industries": [
+  "Oil refining",
+  "Petrochemicals",
+  "Textile and process steam",
+  "Pressure vessels",
+  "Biofuels"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "A refinery, a cracker and hundreds of small boilers",
+   "paragraphs": [
+    "Panipat lies about 100 km north of New Delhi [7]. Most visitors know the city for textiles. For inspection companies, the refinery and petrochemical complex of IndianOil is the center of the market.",
+    "The refinery started in July 1998 with 6 million tonnes a year. It grew to 12 in 2006 and to 15 in 2010 [5]. This means that three generations of equipment stand side by side: units from the nineties, units from the first expansion, and brand new ones. Each needs another kind of inspection.",
+    "The last group is easily overlooked. Dyeing and washing of textiles need steam. A small boiler in a dye house has less money for care and no inspection department, but the danger to people nearby is real."
+   ],
+   "table": {
+    "caption": "The Panipat market in five groups",
+    "head": [
+     "Customer",
+     "Age and condition",
+     "What is asked"
+    ],
+    "rows": [
+     [
+      "Older refinery units",
+      "Up to 28 years in operation",
+      "Thickness, cracks, creep, corrosion under insulation"
+     ],
+     [
+      "New units of the expansion",
+      "Before the first run",
+      "Final weld tests, baseline data"
+     ],
+     [
+      "Naphtha cracker and polymers",
+      "In operation since 2010",
+      "Furnace tubes, cold equipment, tubes"
+     ],
+     [
+      "Ethanol plants",
+      "Since 2023",
+      "Corrosion in new processes"
+     ],
+     [
+      "Textile, sugar and paper plants",
+      "Mixed",
+      "Boilers, dryers, vessels"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "project",
+   "h2": "The expansion: from construction to operation",
+   "paragraphs": [
+    "Oil & Gas Journal reported in August 2026 that the project was 94 percent complete at the end of June. A polybutadiene rubber plant had reached 88.7 percent. Units for polypropylene and maleic anhydride also belong to the program. The cost has risen from 329.46 to 382.31 billion rupees [1]. The original completion date was September 2024 [1]. We did not find a public confirmation that the full commissioning planned for December 2026 has taken place.",
+    "For NDT this phase is special. In the construction years, weld tests were the main business. Now three other tasks move forward:",
+    "1. **Closing the open list.** Every rejected weld needs a repair, a new test and a signature. The last two percent often take longer than the first twenty.",
+    "2. **Baseline measurement.** The first thickness reading must exist before the pipe carries hot product. After the start, insulation and heat make it expensive.",
+    "3. **Check of materials.** A carbon steel elbow in an alloy line can fail within months. Positive material identification finds it in seconds.",
+    "A practical tip for owners: keep the raw data of phased array and TOFD scans, not only the PDF. In ten years someone will find an indication and ask if it was there in 2026. Only the raw data can answer."
+   ]
+  },
+  {
+   "id": "reactor",
+   "h2": "Thick reactors: a weld as tall as a tower",
+   "paragraphs": [
+    "In April 2025 a reactor of 1,600 tonnes was erected for the new hydrotreating unit for vacuum gas oil. It is 55 meters high and 6 meters in diameter, and Engineers India is the consultant [4]. The source does not name the wall thickness. Reactors of this size for hydrogen service usually have walls well above 100 millimeters.",
+    "Thick low-alloy steel for hot hydrogen service brings its own questions:",
+    "**Disbonding** of the overlay appears after a shutdown rather than during operation. Hydrogen in the steel cannot escape fast enough when the wall cools. Therefore the cooling rate and the time of the UT check belong in the shutdown plan.",
+    "Read more in our guide to [high temperature hydrogen attack](/blog/high-temperature-hydrogen-attack-htha-inspection-guide) and in the comparison of [phased array and TOFD](/compare/phased-array-ut-vs-tofd-testing)."
+   ],
+   "table": {
+    "caption": "What to look for in a hydroprocessing reactor",
+    "head": [
+     "Where",
+     "Possible damage",
+     "Method"
+    ],
+    "rows": [
+     [
+      "Main welds",
+      "Flaws from fabrication, later growth",
+      "TOFD with PAUT"
+     ],
+     [
+      "Inner stainless overlay",
+      "Disbonding, cracks",
+      "UT from outside, PT inside"
+     ],
+     [
+      "Nozzle welds",
+      "Cracks from thermal stress",
+      "PAUT, MT"
+     ],
+     [
+      "Base metal",
+      "Hydrogen attack, temper embrittlement",
+      "Special UT, test blocks"
+     ],
+     [
+      "Skirt attachment",
+      "Fatigue from heating and cooling",
+      "MT, PAUT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cracker",
+   "h2": "Naphtha cracker and polymer plants",
+   "paragraphs": [
+    "The naphtha cracker started in March 2010. Its ethylene capacity was raised from 857,000 to 947,000 tonnes a year. The products include polypropylene, polyethylene, glycols, benzene and butadiene. A paraxylene and PTA complex was revamped in 2023 [5].",
+    "A cracker contains the hottest and the coldest metal of the whole site. In the furnace, tubes work at over 1,000 degrees Celsius at the outside. They creep, take up carbon and become brittle. In the cold section, ethylene is stored at about minus 100 degrees. There, the steel must stay tough and the insulation dry.",
+    "Useful inspections are:",
+    "For tube bundles, our article on [wall loss and plugging](/blog/heat-exchanger-tube-wall-loss-and-plugging-decisions) helps with the decision."
+   ],
+   "bullets": [
+    "**Furnace tubes:** diameter measurement for creep, eddy current or magnetic measurement for carburization, ultrasonics for internal cracks.",
+    "**Transfer line exchangers:** eddy current or IRIS for tube walls, PT for tube sheet welds.",
+    "**Cold equipment:** visual check of insulation, then pulsed eddy current or thickness at wet places.",
+    "**PTA plant:** acetic acid with bromide attacks stainless steel and even better alloys. Penetrant testing and visual inspection of welds and linings are the base."
+   ]
+  },
+  {
+   "id": "shutdown",
+   "h2": "Shutdown work: how a season in Panipat looks",
+   "paragraphs": [
+    "A news service reported that the crude units with 7.5 million tonnes a year were restarted after a maintenance shutdown of 35 days that began in the middle of July 2026. The service itself writes that the exact restart data were not independently verified [6].",
+    "Thirty-five days sound long. For inspection they are short, because the first week is needed for cooling, opening and cleaning, and the last one for closing and testing. About three weeks remain for testing, evaluation and repair.",
+    "July and August are also the time of the monsoon. Rain brings water on hot work, wet surfaces for magnetic particles and mist on the film in the darkroom. Plan covers for each work place, dry storage for equipment and extra time for radiography at night.",
+    "An example with our own numbers: a unit has 1,200 thickness points. A team of two reads 90 points in a shift when the scaffolds are ready and 45 when they are not. With four teams, the first case takes 3.3 shifts and the second 6.7. The scaffold plan is worth more than a fifth team."
+   ]
+  },
+  {
+   "id": "boiler",
+   "h2": "Indian Boiler Regulations 2026: what changes for owners",
+   "paragraphs": [
+    "The old regulations of 1950 have been replaced. The new ones were notified on 7 August 2026, published on 1 October 2026 and apply from that date [2]. They were made under the Boilers Act, 2025 [3]. A law firm has summarized points that are important for inspection [3]:",
+    "Two consequences are practical. First, there will be a **queue**. The number of recognized organizations for remaining life assessment is limited [3], and many boilers from the nineties pass the limit of 25 years now. Second, the Level II certificate becomes more valuable for engineers, because it is part of the qualification of a competent person.",
+    "A remaining life assessment for a hot boiler normally contains thickness, hardness, replicas of the microstructure, ultrasonics of header welds, magnetic particle testing and a measurement of the oxide inside tubes. For a small process boiler, the list is shorter. Ask the authority or the recognized organization for the exact scope before you order.",
+    "How the transition works for existing certificates is not described in the summaries that we read. Ask the boiler inspectorate of Haryana and keep the answer in writing."
+   ],
+   "table": {
+    "caption": "Points of the new rules with an effect on NDT",
+    "head": [
+     "Topic",
+     "What the summary says"
+    ],
+    "rows": [
+     [
+      "Remaining life assessment, hot boilers",
+      "After 100,000 operating hours at 400 °C and above"
+     ],
+     [
+      "Remaining life assessment, other boilers",
+      "After 25 years"
+     ],
+     [
+      "Boilers above 100 kg/cm²",
+      "Full inspection once in 24 months"
+     ],
+     [
+      "Competent person",
+      "Engineering qualification, 5 years of experience, Level II NDT certificate, written and oral test"
+     ],
+     [
+      "Authorization",
+      "Valid for three years"
+     ],
+     [
+      "Documents",
+      "Electronic filing with digital signature is possible"
+     ],
+     [
+      "Late authority",
+      "In defined cases approval counts as granted"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "radiation",
+   "h2": "Radiography: AERB rules in short",
+   "paragraphs": [
+    "The Atomic Energy Regulatory Board licenses industrial radiography in India. Its document on personnel names these conditions [8]:",
+    "For work in the open field, ask the provider for the licence, the approval of the safety officer, dose records and the plan for the closed area. In a refinery during a shutdown several radiography teams may work at the same time. One central plan for all exposures of the night prevents that a team walks into the area of another."
+   ],
+   "bullets": [
+    "A **trainee** needs twelve years of school with science and mathematics at least in class ten.",
+    "A **radiographer** needs the same, plus a recognized course in radiography testing and safety at Level I, and six months as a trainee in an approved institution.",
+    "A **radiological safety officer** needs a higher qualification, such as a diploma in engineering or a science degree, plus the Level II course, and a written approval by the authority."
+   ]
+  },
+  {
+   "id": "jobs",
+   "h2": "Work for technicians",
+   "paragraphs": [
+    "Induspect, an inspection company, looked for NDT technicians in Panipat. The page was last updated in August 2026 and is closed now. The job included ultrasonic, radiographic, penetrant, magnetic particle and visual testing on piping, vessels, exchangers and tanks, as well as witnessing tests by others and checking reports. Three to five years of experience were asked. A Level II under ASNT, PCN or ISO 9712 was preferred. The pay was not disclosed [9].",
+    "The words \"perform **or witness**\" show a second career path. A witness for the client must understand each method, read procedures and find mistakes in reports. People who can write clearly and stay polite in a conflict are rare and wanted.",
+    "Training is available in Delhi, Vadodara, Mumbai and other cities. The [NDT training](https://atlantisndt.com/training) of our parent company covers the common methods, and the [comparison of schemes](/blog/ndt-certification-schemes-compared) explains the difference between employer certificates and ISO 9712."
+   ],
+   "table": {
+    "caption": "Which certificate helps where",
+    "head": [
+     "Goal",
+     "Useful certificate"
+    ],
+    "rows": [
+     [
+      "Shutdown technician",
+      "UT and MT at Level II"
+     ],
+     [
+      "Radiography crew",
+      "AERB recognized course, RT Level II"
+     ],
+     [
+      "Client inspector",
+      "Several Level II methods, API 510 or 570"
+     ],
+     [
+      "Boiler competent person",
+      "Engineering degree, NDT Level II, 5 years [3]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "choose",
+   "h2": "Choosing a provider in Panipat",
+   "paragraphs": [
+    "1. **Ask for the group experience.** A company from textile boilers is not automatically ready for a hydrotreater.",
+    "2. **Check the calibration certificates** and see if the laboratory is accredited.",
+    "3. **Ask for the names of the Level II staff** and compare them at the gate. Exchanged staff is a common problem in shutdowns.",
+    "4. **Agree on the number of points per shift** and on what happens if the scaffold is missing.",
+    "5. **Ask for digital results** within 24 hours.",
+    "6. **Use an independent Level III** for procedures on thick welds and for a sample check of films and scans. Our parent company offers such [consulting](https://atlantisndt.com/consulting).",
+    "Prices in the region are often quoted per joint, per meter or per point. This is fair if the conditions are written down. We found no reliable public price list for Panipat. Send the same quantity list to three companies through a [request for service](/request-service) and compare it with our [scorecard](/blog/choosing-ndt-service-provider)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the Panipat refinery expansion finished?",
+   "a": "It was 94 percent complete on 30 June 2026, with full commissioning planned for December 2026 [1]. We found no public confirmation of the completion."
+  },
+  {
+   "q": "When is a remaining life assessment needed for a boiler in India?",
+   "a": "According to a legal summary of the 2026 regulations, after 100,000 operating hours at 400 °C and above, and after 25 years for other boilers [3]."
+  },
+  {
+   "q": "Which NDT certificates are accepted in Panipat?",
+   "a": "A local notice preferred ASNT, PCN or ISO 9712 at Level II [9]. The client's specification decides."
+  },
+  {
+   "q": "Who licenses radiography in Haryana?",
+   "a": "The Atomic Energy Regulatory Board licenses it for all of India. The radiographer needs a recognized course and six months as a trainee [8]."
+  },
+  {
+   "q": "Which method is best for thick reactor welds?",
+   "a": "TOFD together with phased array is a common choice. The code and a qualified procedure decide."
+  },
+  {
+   "q": "What should small factories with steam boilers do now?",
+   "a": "Check the age and the certificate, ask the state inspectorate about the new rules, and measure the thickness of drum and tubes before the next visit."
+  }
+ ],
+ "related": [
+  {
+   "label": "Hydrogen attack inspection guide",
+   "href": "/blog/high-temperature-hydrogen-attack-htha-inspection-guide"
+  },
+  {
+   "label": "Heat exchanger tube decisions",
+   "href": "/blog/heat-exchanger-tube-wall-loss-and-plugging-decisions"
+  },
+  {
+   "label": "Certification schemes compared",
+   "href": "/blog/ndt-certification-schemes-compared"
+  },
+  {
+   "label": "Phased array vs TOFD",
+   "href": "/compare/phased-array-ut-vs-tofd-testing"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Kolkata",
+   "href": "/ndt-services/kolkata-in"
+  },
+  {
+   "name": "Vadodara",
+   "href": "/ndt-services/vadodara-in"
+  },
+  {
+   "name": "Mumbai",
+   "href": "/ndt-services/mumbai-in"
+  }
+ ],
+ "references": [
+  {
+   "title": "Oil & Gas Journal — Indian Oil to commission refinery expansions by yearend (3 August 2026)",
+   "url": "https://www.ogj.com/refining-processing/news/55395162/indian-oil-to-commission-refinery-expansions-by-yearend"
+  },
+  {
+   "title": "King Stubb & Kasiva — Indian Boiler Regulations, 2026",
+   "url": "https://ksandk.com/energy/indian-boiler-regulations-2026/"
+  },
+  {
+   "title": "Khaitan & Co — Indian Boiler Regulations 2026 (23 October 2026, PDF)",
+   "url": "https://www.khaitanco.com/sites/default/files/2026-10/Ergo_Indian%20Boiler_IBR_23%20October%202026.pdf"
+  },
+  {
+   "title": "PSU Connect — 1,600 tonne reactor erected at Panipat Refinery (April 2025)",
+   "url": "https://www.psuconnect.in/psu-news/iocl-p-25-project-1600-mt-reactor-successfully-erected-at-panipat-refinery/48315"
+  },
+  {
+   "title": "IndianOil — Panipat Refinery and Petrochemical Complex",
+   "url": "https://iocl.com/pages/panipat-refinery"
+  },
+  {
+   "title": "Sahi — Panipat Refinery nears completion of phased maintenance turnaround (September 2026)",
+   "url": "https://www.sahi.com/news/indian-oil-panipat-refinery-nears-completion-of-phased-maintenance-turnaround-2808-PE1_COR"
+  },
+  {
+   "title": "Outlook Business — IOC raises Panipat expansion cost (December 2023)",
+   "url": "https://www.outlookbusiness.com/news/ioc-raises-panipat-refinery-expansion-cost-by-10-pushes-completion-deadline-by-a-year"
+  },
+  {
+   "title": "AERB — Qualifications of personnel (PDF)",
+   "url": "https://mgw3.aerb.gov.in/images/PDF/image/qualificationsofpersonnel.pdf"
+  },
+  {
+   "title": "Foundit — Induspect, NDT Technicians, Panipat (August 2026, closed)",
+   "url": "https://www.foundit.in/job/ndt-technicians-induspect-panipat-46832867"
+  }
+ ]
+}
