@@ -346,3 +346,13 @@ def test_campaign_files_follow_the_rules(campaign_id):
     for step in range(len(campaign["steps"])):
         subject, text, body = core.render(campaign, step, {f: "Value" for f in campaign["required"]})
         assert "](" not in text + body
+
+
+def test_load_with_a_start_date_holds_the_first_email(env, tmp_path):
+    tbl, ses = env
+    path = tmp_path / "p.csv"
+    path.write_text("email,company,area,country\ninfo@c0.com,Co 0,Texas,US\n")
+    cli.load(tbl, CID, path, True, mail_check=lambda d: True, start=cli.start_time("2999-01-01"))
+    cli.resume(tbl, CID, 1)
+    sender.handler({}, None)
+    assert ses.sent == []

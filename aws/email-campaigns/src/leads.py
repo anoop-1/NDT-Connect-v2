@@ -110,13 +110,14 @@ def known(tbl, email):
     )
 
 
-def store(tbl, campaign_id, people):
+def store(tbl, campaign_id, people, start=None):
+    """start: ISO time of the first email. Default: now."""
     for person in people:
         fields = {k: v for k, v in person.items() if k != "email"}
         tbl.put_item(
             Item={
                 "pk": f"CAMPAIGN#{campaign_id}", "sk": f"CONTACT#{person['email']}", "status": "active",
-                "step": 0, "next_due": core.iso(core.now()), "added": core.iso(core.now()), **fields,
+                "step": 0, "next_due": start or core.iso(core.now()), "added": core.iso(core.now()), **fields,
             },
             ConditionExpression="attribute_not_exists(pk)",
         )

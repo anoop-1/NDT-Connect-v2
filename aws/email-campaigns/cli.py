@@ -3,7 +3,7 @@
 
   cli.py preview providers                        print the emails
   cli.py test providers --to me@example.com       send every step to one address
-  cli.py load providers people.csv [--apply]      check a list, then store it
+  cli.py load providers people.csv [--apply] [--start 2026-12-28]   check a list, then store it
   cli.py status                                      counts for every campaign
   cli.py resume providers --confirm-people 60        approve the emails, start sending
   cli.py pause providers                          stop sending
@@ -12,6 +12,7 @@
 import argparse
 import collections
 import csv
+import datetime as dt
 import os
 import sys
 from pathlib import Path
@@ -36,7 +37,11 @@ def connect():
     return core.table()
 
 
-def load(tbl, campaign_id, path, apply, mail_check=leads.accepts_mail):
+def start_time(raw):
+    return core.iso(dt.datetime.strptime(raw, "%Y-%m-%d").replace(tzinfo=dt.timezone.utc))
+
+
+def load(tbl, campaign_id, path, apply, mail_check=leads.accepts_mail, start=None):
     with open(path, newline="", encoding="utf-8-sig") as handle:
         good, rejected = leads.check_rows(
             core.load_campaign(campaign_id), csv.DictReader(handle), lambda e: leads.known(tbl, e), mail_check
@@ -47,7 +52,7 @@ def load(tbl, campaign_id, path, apply, mail_check=leads.accepts_mail):
     if not apply:
         print("Nothing stored. Add --apply to store them.")
         return good
-    leads.store(tbl, campaign_id, good)
+    leads.store(tbl, campaign_id, good, start)
     print("Stored. A paused campaign stays paused. A running one starts emailing them.")
     return good
 
@@ -112,6 +117,7 @@ def main():
         if name == "load":
             command.add_argument("csv")
             command.add_argument("--apply", action="store_true")
+            command.add_argument("--start", type=start_time, help="date of the first email, YYYY-MM-DD")
         if name == "resume":
             command.add_argument("--confirm-people", type=int, default=-1)
     commands.add_parser("status")
@@ -128,7 +134,7 @@ def main():
     if args.command == "test":
         send_test(args.campaign, args.to)
     elif args.command == "load":
-        load(tbl, args.campaign, args.csv, args.apply)
+        load(tbl, args.campaign, args.csv, args.apply, start=args.start)
     elif args.command == "resume":
         resume(tbl, args.campaign, args.confirm_people)
     elif args.command == "pause":
