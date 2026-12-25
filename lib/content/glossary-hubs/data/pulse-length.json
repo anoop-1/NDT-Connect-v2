@@ -1,0 +1,264 @@
+{
+ "slug": "pulse-length",
+ "term": "Pulse length",
+ "updated": "2026-12-21",
+ "category": "Ultrasonic testing",
+ "title": "Pulse Length in Ultrasonic Testing: Bandwidth, Damping and Axial Resolution",
+ "metaTitle": "Pulse Length in UT: Bandwidth, Damping and Resolution",
+ "description": "What pulse length means in UT, how it links to bandwidth and damping, how it limits axial and near-surface resolution, and how to work it out in mm.",
+ "shortDefinition": "**Pulse length** is the duration, or the distance in the material, occupied by one ultrasonic pulse. It is measured in microseconds at a stated level below the peak, for example −14 dB (20% of peak), as in ASTM E1065 work [1]. A short, heavily damped pulse has broad bandwidth and good range resolution; a longer pulse carries more cycles, narrower bandwidth and often more amplitude [1][2]. Pulse length sets how close two reflectors can be and still show as separate echoes.",
+ "keyFacts": [
+  {
+   "label": "Measured as",
+   "value": "Waveform duration in µs at −14 dB (20%) or −40 dB (1%) below peak [1]"
+  },
+  {
+   "label": "Bandwidth link",
+   "value": "Narrow bandwidth means more cycles per pulse [2]; a 1 µs −14 dB duration ≈ 1–1.2 MHz bandwidth [1]"
+  },
+  {
+   "label": "Damping",
+   "value": "Heavily damped probes give good range resolution but may lose amplitude [1]"
+  },
+  {
+   "label": "Pulser",
+   "value": "Spike pulsers are broadband; square-wave pulsers are tuned to probe frequency [4]"
+  },
+  {
+   "label": "Test standard",
+   "value": "ASTM E1065 covers frequency and time response of search units [1][5]"
+  },
+  {
+   "label": "System check",
+   "value": "ASTM E317 covers entry-surface and far-surface resolution [6]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What pulse length means",
+   "paragraphs": [
+    "A pulse-echo flaw detector does not send a continuous wave. It excites the transducer with a short electrical pulse, and the element rings for a few cycles before the backing damps it. The result is a burst of ultrasound with a beginning, a peak and a tail. Pulse length describes how long that burst lasts, either in time (microseconds) or as the distance it occupies in the material (millimetres).",
+    "Because a pulse has no sharp ends, its length is always quoted at a stated amplitude level. Evident's transducer notes, which follow ASTM E1065, measure waveform duration in microseconds with the amplitude expressed in dB down from the peak, and use levels of −14 dB, which is 20% of the peak, and −40 dB, which is 1% [1]. A pulse that looks short at −14 dB may still have a long low-level tail at −40 dB, and that tail can hide small echoes close behind a strong one.",
+    "Pulse length is closely tied to the probe's frequency spectrum. Evident notes that a narrow-bandwidth transducer produces more wave cycles in each pulse than a broadband one, and that element diameter, backing material, electrical tuning and excitation method all affect the waveform duration [2]."
+   ]
+  },
+  {
+   "id": "bandwidth",
+   "h2": "Pulse length and bandwidth",
+   "paragraphs": [
+    "Time and frequency are two views of the same pulse. A short pulse contains a wide spread of frequencies; a long pulse with many cycles concentrates its energy near one frequency. Bandwidth is the part of the frequency response within specified amplitude limits, and is normally quoted at the −6 dB (half amplitude) points [2]. Evident gives a practical pairing: a −14 dB waveform duration of 1 µs corresponds to a bandwidth of roughly 1 to 1.2 MHz [1].",
+    "Bandwidth is often expressed as a fraction of the centre frequency. If a probe's −6 dB response runs from a lower frequency fL to an upper frequency fU, the centre frequency is (fL + fU) / 2 and the fractional bandwidth is (fU − fL) divided by that centre frequency. Evident's notes use a nominal 50% fractional bandwidth as an example [1], and its high-frequency application note describes heavily damped broadband probes with −6 dB bandwidths of 70% to 110% [3].",
+    "**Worked example.** A nominal 5 MHz probe has a −6 dB response from 3.5 MHz to 6.5 MHz. The centre frequency is (3.5 + 6.5) / 2 = 5.0 MHz, the bandwidth is 3.0 MHz, and the fractional bandwidth is 3.0 / 5.0 = 60%. A second 5 MHz probe with a response from 4.5 to 5.5 MHz has 20% bandwidth and will ring for noticeably more cycles."
+   ]
+  },
+  {
+   "id": "damping",
+   "h2": "Damping: the design trade-off",
+   "paragraphs": [
+    "The backing material behind the piezoelectric element controls how quickly it stops ringing. Evident explains that a backing whose impedance matches the element gives a heavily damped transducer with good range resolution but possibly lower signal amplitude, while a mismatched backing gives a longer waveform duration and lower resolution but possibly higher amplitude [1]. That is the basic trade-off between resolution and sensitivity in conventional probes.",
+    "Instruments add their own damping. Evident's pulser tutorial describes damping resistors with standard values between 50 and 500 ohms; lower resistance improves near-surface resolution, and higher resistance improves penetration [4]. The high-frequency note recommends low damping resistance, 50 ohms or less, for the best frequency response with broadband probes [3]. On a flaw detector, the damping setting therefore changes the displayed pulse length even with the same probe."
+   ],
+   "table": {
+    "caption": "Short versus long pulses",
+    "head": [
+     "Property",
+     "Short, heavily damped pulse",
+     "Long, lightly damped pulse"
+    ],
+    "rows": [
+     [
+      "Cycles per pulse",
+      "Few [2]",
+      "More [2]"
+     ],
+     [
+      "Bandwidth",
+      "Broad [2][3]",
+      "Narrow [2]"
+     ],
+     [
+      "Range (axial) resolution",
+      "Good [1]",
+      "Lower [1]"
+     ],
+     [
+      "Signal amplitude",
+      "May be lower [1]",
+      "May be higher [1]"
+     ],
+     [
+      "Typical use",
+      "Thickness of thin sections, near-surface flaws, sizing",
+      "Penetration in thick or attenuative material"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "spatial",
+   "h2": "From microseconds to millimetres",
+   "paragraphs": [
+    "Inspectors think in distance, so it helps to convert pulse duration into a length in the material. Spatial pulse length is the duration multiplied by the velocity, or the number of cycles multiplied by the wavelength. In steel, longitudinal waves travel at about 5,900 m/s and shear waves at about 3,250 m/s [9].",
+    "**Worked example.** A 5 MHz pulse lasting three cycles has a duration of 3 / 5 MHz = 0.6 µs. In steel with longitudinal waves (5.9 mm/µs) it occupies about 0.6 × 5.9 ≈ 3.5 mm. In pulse-echo, two reflectors at different depths return echoes separated in time by twice their depth difference divided by velocity. The echoes stop overlapping when that time gap exceeds the pulse duration, so the depth difference needs to be more than about half the spatial pulse length, here roughly 1.8 mm. The same three-cycle pulse as a shear wave at 3.25 mm/µs is about 2.0 mm long, so its separation limit is about 1.0 mm. These are geometric estimates; real separation also depends on amplitude, noise and the display.",
+    "Pulse length can be seen on the instrument itself. Most flaw detectors display rectified signals, and Evident notes that full-wave rectification is the most common format in flaw detection, with RF, half-wave positive and half-wave negative also available [4]. The rectified display smooths the individual cycles into an envelope, which is convenient for reading amplitude but hides how many cycles the pulse contains. Switching to RF mode on a clean back-wall echo shows the cycles directly: count them down to a chosen fraction of the peak, multiply by the period, and the result is a working figure for pulse duration. Doing this when a probe is new and again at each periodic check gives a simple record of whether the waveform is changing. It is not a substitute for a full measurement to ASTM E1065, but it catches a damaged probe before it reaches a job.",
+    "The arithmetic shows why both frequency and damping matter. Doubling frequency at the same number of cycles halves the pulse length. Halving the number of cycles at the same frequency does the same. Evident's general rule that resolution increases with higher frequency while penetration increases with lower frequency [11] is the same trade-off seen from the frequency side."
+   ]
+  },
+  {
+   "id": "resolution",
+   "h2": "Axial and near-surface resolution",
+   "paragraphs": [
+    "Pulse length is what limits two kinds of resolution. Evident defines axial resolution as the ability of a test system to produce simultaneous and distinct indications from reflectors located at nearly the same position with respect to the sound beam, and near-surface resolution as the ability to detect reflectors close to the surface of the test piece [1]. Near the entry surface the problem is the initial pulse and its ringing, which can hide early echoes; dual-element and delay-line probes are used to improve near-surface resolution [1].",
+    "ASTM E317 includes both entry-surface and far-surface resolution among the instrument and system characteristics it evaluates, along with linearity, sensitivity and noise, and gain accuracy [6]. TWI describes resolution more generally as the ability to locate and separate individual flaws [7]. In practice, a resolution check on a block with closely spaced steps or holes is the quickest way to see whether a probe and instrument combination can separate what the procedure needs it to.",
+    "At the extreme, very short pulses give very fine resolution. Evident's high-frequency note reports axial resolution better than 0.025 mm in some cases, and an echo recovery time under 5 ns for a 225 MHz delay-line probe measuring 0.025 mm steel [3]."
+   ]
+  },
+  {
+   "id": "pulser",
+   "h2": "How the pulser shapes the pulse",
+   "paragraphs": [
+    "Flaw detectors use two main pulser types. A spike pulser delivers a fast-rising pulse with an exponential recovery that excites a broad band of frequencies and needs no tuning; a square-wave pulser generally gets more energy out of a given transducer but must be tuned to the transducer's frequency [4]. On a square-wave pulser, the pulse width setting is part of that tuning, and a mistuned width can lengthen the pulse or reduce amplitude.",
+    "Pulser voltage also matters. Evident gives typical ranges of 100 to 400 V or more, with higher voltage helping penetration and lower voltage helping near-surface resolution and battery life [4]. For high-frequency probes, the note on high-frequency transducers states that the excitation rise time must be much shorter than the transducer period, with pulsers reaching about 1 ns rise time [3].",
+    "Receiver filtering is the other half. Bandpass filters can improve signal-to-noise ratio or near-surface resolution, and instruments offer a broadband setting plus narrowband choices [4]. A filter that is too narrow for the probe lengthens the displayed pulse, which defeats the purpose of a broadband probe."
+   ]
+  },
+  {
+   "id": "material",
+   "h2": "The material changes the pulse too",
+   "paragraphs": [
+    "A pulse does not keep its shape as it travels. Absorption rises linearly with frequency and scattering also rises with frequency, so the high-frequency part of the spectrum is lost first [10]. Evident's high-frequency note gives a clear case: a 136 MHz centre frequency fell to 76 MHz after only 0.25 mm of acrylic [3]. As the centre frequency drops, the pulse gets longer and resolution falls with depth, which is why the same note reports axial resolution typically decreasing with depth [3].",
+    "This is why TWI recommends lower frequencies for coarse-grained or rough material and higher frequencies for fine defects such as cracks or lack of fusion, with most weld probes between 2 and 5 MHz [8]. The selection is a balance between a pulse short enough to separate the reflectors of interest and a frequency low enough to reach them."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "Choosing probes and settings for the job",
+   "bullets": [
+    "Thin-wall thickness or near-surface flaws: short, heavily damped, broadband probes, often with a delay line or dual element [1][3].",
+    "Thick or attenuative material: lower frequency and accept a longer pulse for penetration [8].",
+    "Sizing by tip diffraction or closely spaced reflectors: the shortest pulse the material allows.",
+    "Square-wave pulser: tune pulse width to the probe frequency [4].",
+    "Receiver filter: wide enough for the probe's bandwidth.",
+    "Verify with a resolution block and record the result, as ASTM E317 resolution checks allow [6]."
+   ],
+   "paragraphs": [
+    "Pulse length is also worth checking over a probe's life. ASTM E1065 describes procedures for measuring the acoustic and electrical response of search units, including frequency and time response, for incoming inspection, acceptance and periodic checks during service [5]. A probe whose pulse has grown longer than when it was new has usually suffered damage to the element, backing or wear face."
+   ]
+  },
+  {
+   "id": "training",
+   "h2": "Pulse length in procedures and training",
+   "paragraphs": [
+    "Level II candidates are expected to explain the link between damping, bandwidth and resolution and to choose probes on that basis. [Online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online) cover the theory, and procedure authors can specify probe bandwidth, pulser settings and resolution checks in a documented technique with help from [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development).",
+    "NDT-Connect's free [equipment tracker](/free-tools/equipment-tracker) can hold each probe's serial number and periodic check dates so that pulse and bandwidth checks are not forgotten."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is pulse length in ultrasonic testing?",
+   "a": "The duration, or distance in the material, occupied by one ultrasonic pulse, quoted at a level below the peak such as −14 dB [1]."
+  },
+  {
+   "q": "How does pulse length affect resolution?",
+   "a": "Shorter pulses separate closely spaced reflectors better; heavily damped probes give good range resolution but may lose amplitude [1]."
+  },
+  {
+   "q": "What is the relationship between pulse length and bandwidth?",
+   "a": "They are inversely related: narrow-bandwidth probes produce more cycles per pulse [2], and a 1 µs −14 dB duration corresponds to about 1 to 1.2 MHz bandwidth [1]."
+  },
+  {
+   "q": "How do you calculate pulse length in mm?",
+   "a": "Multiply duration by velocity, or cycles by wavelength. Three cycles at 5 MHz is 0.6 µs, about 3.5 mm in steel with longitudinal waves at 5.9 mm/µs [9]."
+  },
+  {
+   "q": "What does the damping control on a flaw detector do?",
+   "a": "It sets a damping resistance, typically 50 to 500 ohms; lower values improve near-surface resolution and higher values improve penetration [4]."
+  },
+  {
+   "q": "Which standard covers transducer pulse and bandwidth measurement?",
+   "a": "ASTM E1065 covers measuring search unit characteristics, including frequency and time response [1][5]."
+  },
+  {
+   "q": "Why does resolution get worse with depth?",
+   "a": "The material absorbs and scatters higher frequencies first, lowering the centre frequency and lengthening the pulse [3][10]."
+  },
+  {
+   "q": "Is a broadband probe always better?",
+   "a": "No. Broadband, heavily damped probes resolve better but may give less amplitude [1]; lightly damped probes can penetrate attenuative material better."
+  }
+ ],
+ "references": [
+  {
+   "title": "Evident (Olympus) — Ultrasonic transducers technical notes (PDF copy)",
+   "url": "https://electronics.physics.helsinki.fi/wp-content/uploads/2019/10/UT-technotes.pdf"
+  },
+  {
+   "title": "Evident — A review of conventional beam characteristics",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/transducers/characteristics"
+  },
+  {
+   "title": "Evident — Application considerations in specifying high-frequency ultrasonic transducers",
+   "url": "https://ims.evidentscientific.com/en/applications/high-frequency"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 3.4: Pulser and receiver operation",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/pulser-and-receiver"
+  },
+  {
+   "title": "ASTM E1065/E1065M-20 — Evaluating characteristics of ultrasonic search units",
+   "url": "https://www.astm.org/e1065_e1065m-20.html"
+  },
+  {
+   "title": "ASTM E317-21 — Evaluating performance characteristics of ultrasonic pulse-echo testing instruments and systems",
+   "url": "https://store.astm.org/e0317-21.html"
+  },
+  {
+   "title": "TWI Job Knowledge — Ultrasonic examination, part 2",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-2-128"
+  },
+  {
+   "title": "TWI Job Knowledge — Ultrasonic examination, part 1",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-1-127"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 2.3: Wave propagation",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/wave-propagation"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 2.5: Wave front dynamics",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/wave-front"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 2.4: Beam characteristics",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/beam-characteristics"
+  }
+ ],
+ "related": [
+  {
+   "label": "Transducer",
+   "href": "/glossary/transducer"
+  },
+  {
+   "label": "Probe",
+   "href": "/glossary/probe"
+  },
+  {
+   "label": "Dead zone",
+   "href": "/glossary/dead-zone"
+  },
+  {
+   "label": "Decibel (dB)",
+   "href": "/glossary/decibel"
+  },
+  {
+   "label": "UT flaw detector checks to ASTM E317",
+   "href": "/blog/ut-flaw-detector-performance-checks-astm-e317"
+  },
+  {
+   "label": "Phased array UT vs TOFD",
+   "href": "/compare/phased-array-ut-vs-tofd-testing"
+  }
+ ]
+}

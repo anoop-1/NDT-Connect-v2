@@ -1,0 +1,281 @@
+{
+ "slug": "penetrant-testing-vs-magnetic-flux-leakage",
+ "methodA": "Liquid Penetrant Testing",
+ "methodB": "Magnetic Flux Leakage Testing",
+ "shortA": "PT",
+ "shortB": "MFL",
+ "updated": "2026-12-21",
+ "title": "Penetrant Testing vs Magnetic Flux Leakage: Different Jobs, One Inspection Program",
+ "metaTitle": "PT vs MFL Testing: Which Method, and When Each Fits",
+ "description": "Penetrant testing vs magnetic flux leakage compared: what each finds, materials, tank floors, pipelines, codes (ASTM E165, E570) and how they work together.",
+ "quickAnswer": "Use **penetrant testing (PT)** to find cracks and other discontinuities that are open to the surface of a nonporous part, metallic or not [1]. Use **magnetic flux leakage (MFL)** to screen large areas of ferromagnetic steel for metal loss: tank floor plates, tubular products and pipelines through in-line inspection tools [2][4][5]. They are rarely alternatives. MFL answers \"where is the corrosion?\" over square metres or kilometres; PT answers \"is there a crack at this weld or this spot?\" Most programs use MFL to find areas, ultrasonic thickness to prove them up, and PT or other surface methods on welds and repairs [4].",
+ "keyFacts": [
+  {
+   "label": "What PT finds",
+   "value": "Discontinuities open to the surface: cracks, seams, laps, cold shuts, shrinkage, laminations, through leaks and lack of fusion [1]."
+  },
+  {
+   "label": "What MFL finds",
+   "value": "Metal loss and other flaws in ferromagnetic steel — pits, gouges, laps, seams, cracks, holes — on outer and inner surfaces of tubes [2]; corrosion and pitting on tank floors [4]."
+  },
+  {
+   "label": "Materials",
+   "value": "PT: nonporous metals (ferrous and nonferrous) and some nonmetallics such as glazed ceramics, certain plastics and glass [1]. MFL: ferromagnetic steel [2]."
+  },
+  {
+   "label": "Governing practices",
+   "value": "PT: ASTM E165/E165M [1]. MFL of tubulars: ASTM E570 [2]. Tank floor MFL: UK HSE RR481 recommended practice [3]."
+  },
+  {
+   "label": "Acceptance criteria",
+   "value": "Neither E165 nor E570 sets them; the code, specification or contract must [1][2]."
+  },
+  {
+   "label": "Typical pairing",
+   "value": "MFL floor scan, then targeted UT (and PAUT where needed) to confirm remaining wall [4]; surface methods on welds and repairs."
+  }
+ ],
+ "matrix": {
+  "caption": "Penetrant testing vs magnetic flux leakage — practical comparison for plant, tank and pipeline work",
+  "rows": [
+   [
+    "Physical principle",
+    "A liquid is drawn into surface openings, then pulled back out by a developer so the indication becomes visible",
+    "A magnet saturates the steel; where wall is lost or a flaw interrupts the field, flux leaks out and sensors record it [5]"
+   ],
+   [
+    "Materials",
+    "Nonporous metals, ferrous and nonferrous, plus some nonporous ceramics, plastics and glass [1]",
+    "Ferromagnetic steel only [2]"
+   ],
+   [
+    "Flaws it is built for",
+    "Surface-breaking cracks, seams, laps, lack of fusion, through leaks [1]",
+    "Volumetric metal loss: corrosion, pitting, gouges [5][4]; some crack-like flaws on tubulars [2]"
+   ],
+   [
+    "Subsurface flaws",
+    "Not detected — the flaw must be open to the surface [1]",
+    "Sensitive to some subsurface flaws but not the primary method; ASTM E570 suggests UT as a secondary method [2]"
+   ],
+   [
+    "Area covered per hour",
+    "Small — one weld, nozzle or component at a time",
+    "Large — floor plates scanned in strips, pipelines inspected end to end by a pig [4][5]"
+   ],
+   [
+    "Surface condition",
+    "Clean, dry, open surface; coatings and contamination must be removed",
+    "Scans over plate surfaces; cleaning still matters on tank floors, and UT pigs need a cleaning run first [5]"
+   ],
+   [
+    "Sizing",
+    "Shows length and location of the opening; no depth",
+    "Estimates severity from signal strength [2]; remaining wall is confirmed with UT [4]"
+   ],
+   [
+    "Acceptance criteria",
+    "Set by the referencing code or contract, not by E165 [1]",
+    "Set by the using parties, not by E570 [2]"
+   ],
+   [
+    "Best fit",
+    "Weld toes, repair grinds, nozzles, stainless and aluminium parts, leak paths",
+    "Tank bottoms, tubular products, piggable pipelines"
+   ]
+  ]
+ },
+ "chooseA": [
+  "You need to know whether a crack or other flaw breaks the surface at a weld, nozzle, repair or machined part.",
+  "The material is nonmagnetic — austenitic stainless steel, aluminium, titanium, glazed ceramic — so magnetic methods do not apply [1].",
+  "The area is small and the question is local: a grind-out, a weld repair, a suspected leak path.",
+  "The specification names a penetrant examination and a code-based acceptance standard for the part."
+ ],
+ "chooseB": [
+  "You must screen a whole ferromagnetic tank floor for underside and topside corrosion during an out-of-service inspection [4].",
+  "You inspect ferromagnetic tubular products for longitudinal or transverse flaws such as pits, seams and laps [2].",
+  "A pipeline must be assessed for metal loss along its length — the in-line inspection tool option in 49 CFR 195.452 calls for tools that detect corrosion and deformation [7].",
+  "You need a map of where wall loss is, so that ultrasonic thickness readings can be targeted rather than taken on a blind grid [4]."
+ ],
+ "sections": [
+  {
+   "id": "why-compared",
+   "h2": "Why people compare PT and MFL at all",
+   "paragraphs": [
+    "Searchers who type \"penetrant testing vs magnetic flux leakage\" usually have one of two situations in mind. The first is a tank bottom: an inspection plan lists MFL for the floor and penetrant for welds, and someone wants to know why both appear. The second is a pipeline or tube program where a contractor offers MFL and the owner wonders whether a cheaper surface method would do. In both cases the honest answer is that the two methods measure different things.",
+    "Penetrant testing is a surface-opening method. ASTM E165/E165M describes it as a practice for finding discontinuities open to the surface — cracks, seams, laps, cold shuts, shrinkage, laminations, through leaks and lack of fusion — in in-process, final and maintenance work [1]. It works on nonporous metals, ferrous or not, and on some nonporous ceramics, plastics and glass [1].",
+    "Magnetic flux leakage is a volume-loss screening method for ferromagnetic steel. PHMSA describes MFL tools as identifying and measuring metal loss such as corrosion and gouges by applying a magnetic field and detecting the flux that leaks out at defects [5]. On tubular products, ASTM E570 covers flux leakage equipment that detects outer and inner surface discontinuities — pits, scabs, slivers, gouges, roll-ins, laps, seams, cracks, holes and improper welds — in ferromagnetic steel tubes of uniform cross section [2]."
+   ]
+  },
+  {
+   "id": "how-they-work",
+   "h2": "How each method actually works",
+   "paragraphs": [
+    "A penetrant examination follows a fixed sequence: clean the surface, apply penetrant, allow a dwell time, remove the excess, apply developer, then inspect under suitable light. The developer draws penetrant back out of any opening and spreads it into a visible indication. Because the liquid has to enter the flaw, anything that blocks the opening — paint, scale, oil, smeared metal from aggressive grinding — can hide it. Penetrant tells you that an opening exists and where; it tells you nothing about how deep it goes.",
+    "MFL works on the opposite principle. Strong magnets or an electromagnet drive flux into the steel close to saturation. Where the wall is thinner or interrupted, the steel cannot carry all of the flux and some of it leaks into the air above the surface, where sensors pick it up [5]. The signal strength gives an estimate of severity, which is why E570 notes that a rejection level can be set on the strength of the indication [2].",
+    "That difference in physics drives everything else. PT needs a clean open surface and patience at one location. MFL needs ferromagnetic steel and a scanner, crawler or pig that can move along it, and it covers far more area per hour."
+   ]
+  },
+  {
+   "id": "tank-floors",
+   "h2": "Tank floors: where MFL leads and surface methods follow",
+   "paragraphs": [
+    "Aboveground storage tank floors are where most people meet MFL. Eddyfi, a manufacturer of tank floor scanners, calls MFL the most common technology for inspecting bottom plates, and notes that pairing it with a complementary sensor technique lets the system tell topside from underside defects [4]. The floor's underside cannot be seen when the tank is open, so a screening method that reads through the plate is the only practical way to map soil-side corrosion over the whole bottom.",
+    "MFL is not a measurement of remaining thickness. The same article recommends targeted UT thickness readings, with phased array UT where needed, to confirm the remaining wall at MFL indications [4]. In the UK, the Health and Safety Executive published RR481, a recommended practice for MFL inspection of atmospheric storage tank floors, written for inspection providers, planners, engineers and asset managers; its capability data came from providers' trials on floor plate samples with implanted defects [3]. Reading that kind of capability data is the starting point for deciding how much floor area an MFL result can be trusted to clear.",
+    "Welds on the floor are a different question. Eddyfi lists ACFM and eddy current array as the usual methods for bottom plate and annular ring welds [4]. Penetrant fits the same role where the surface can be cleaned and the owner's procedure calls for it — typically at repair welds, patch plates and areas ground out to remove a suspected crack. The floor plan therefore uses MFL for the plates and a surface method for the welds. Inspectors preparing for tank work under API 653 can review both roles in [API 653 exam preparation](https://atlantisndt.com/api-653-training)."
+   ],
+   "table": {
+    "caption": "Typical division of work on an aboveground tank floor",
+    "head": [
+     "Zone",
+     "Main question",
+     "Method usually chosen"
+    ],
+    "rows": [
+     [
+      "Bottom plates",
+      "Where is topside or soil-side corrosion?",
+      "MFL scan [4]"
+     ],
+     [
+      "MFL indications",
+      "How much wall is left?",
+      "UT thickness, PAUT where needed [4]"
+     ],
+     [
+      "Floor and annular welds",
+      "Are there cracks at the welds?",
+      "ACFM or eddy current array [4]; PT where the procedure calls for it"
+     ],
+     [
+      "Repairs and grind-outs",
+      "Is the repaired surface free of cracks?",
+      "Surface method such as PT, per the repair procedure"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pipelines",
+   "h2": "Pipelines: MFL pigs and dig-site surface work",
+   "paragraphs": [
+    "On liquid and gas pipelines, MFL usually arrives as an in-line inspection tool. Pigs are launched from a site with a dedicated valve arrangement, carried along by product flow and caught in a downstream receiver with their data [5]. Under 49 CFR 195.452, one of the assessment methods for hazardous liquid lines in high consequence areas is an in-line inspection tool or tools capable of detecting corrosion and deformation anomalies; the others are a pressure test, external corrosion direct assessment, and other technology the operator demonstrates to be equivalent [7].",
+    "PHMSA is plain about MFL's limits: detection of cracks and other defects is less reliable than detection of metal loss [5]. A transverse flux tool, with the field turned 90 degrees, is used to find longitudinally oriented corrosion and some seam defects, while liquid-coupled shear wave UT tools are described as the technique that most reliably detects longitudinal cracks such as stress corrosion cracking [5]. PHMSA notes that six-inch pipe is usually the smallest size for many in-line tools, and that gas lines bring coupling and diameter problems [6].",
+    "Penetrant has no role inside the pipe. Its place is at the excavation, where a crew has exposed a reported anomaly and needs to check whether cracking breaks the surface at a dent, gouge or weld. On ferromagnetic line pipe, magnetic particle testing is often the surface method chosen there; penetrant is the fallback where magnetization is impractical or the material is nonmagnetic. Either way, the surface method confirms what the pig suggested; it never replaces the pig run."
+   ]
+  },
+  {
+   "id": "tubulars",
+   "h2": "Tubular products and heat exchangers",
+   "paragraphs": [
+    "For pipe and tube in manufacture or receiving inspection, ASTM E570 covers flux leakage examination of ferromagnetic steel tubes of uniform cross section, roughly 1/2 to 24 in. outside diameter with walls up to 1/2 in. [2]. Properly applied, it finds longitudinal or transverse flaws and estimates their severity [2]. The standard says that the method is sensitive to subsurface flaws but is not their primary detection method, and suggests UT as a secondary method for them [2]. It also warns that natural flaws respond differently from artificial notches and drilled holes, so supplier and purchaser have to agree detection conditions and acceptance criteria [2].",
+    "Penetrant has a role on tubulars only at specific features: tube ends, weld seams on nonmagnetic tube, fitting welds and machined threads. It cannot scan a length of tube at production speed, and it sees nothing beneath the surface.",
+    "Where long runs of above-ground pipe need screening rather than a pig, guided wave testing is the other option to know about. Like MFL, it is a screening method; ASTM E2775 says suspected areas normally need follow-up with UT or other NDT methods [8]."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "Limits that matter when you write the scope",
+   "paragraphs": [
+    "Penetrant's limits are about the surface. The flaw must be open; a tight crack filled with oxide, paint or smeared metal will not bleed out. Porous materials hold penetrant everywhere and give no usable contrast. Temperature, dwell time, the type of penetrant and the removal method all affect sensitivity, which is why the written procedure has to control them. E165 itself is a reference for writing or reviewing procedures and does not set accept/reject criteria [1].",
+    "MFL's limits are about the steel and the signal. It applies to ferromagnetic material [2]. Its result is an estimate of severity from signal amplitude, not a thickness [2][4]. Crack detection is less reliable than metal-loss detection [5]. Natural corrosion does not respond like a calibration notch, so the agreement on reporting thresholds matters [2]. And on tank floors, how much of the plate near the shell or under obstructions the scanner can reach depends on the equipment and the tank, so the report should state uncovered areas.",
+    "Neither method gives a code acceptance decision on its own. PT feeds a weld or component acceptance standard; MFL feeds a prove-up program and then an engineering assessment by the owner's qualified inspector."
+   ]
+  },
+  {
+   "id": "how-to-specify",
+   "h2": "How to specify PT and MFL in one inspection program",
+   "paragraphs": [
+    "Write the scope by question, not by method. For each zone, state what you need to know — corrosion extent, remaining wall, surface cracking — and then name the method, the governing practice, the reporting threshold and the follow-up. For a tank floor that might read: MFL scan of accessible bottom plates with a stated reporting threshold, UT prove-up of every reportable indication, and a surface method on welds and repairs with the acceptance standard named.",
+    "Ask MFL providers for the coverage map, the uncovered zones, the calibration plate details and how they separate topside from underside indications [4]. Ask penetrant providers for the written procedure, the penetrant system and the acceptance standard. Personnel for both should be qualified under the employer's written practice; if that practice needs review, see [NDT written practice development](https://atlantisndt.com/ndt-written-practice-development), and for an independent check of method selection and procedures, [outsourced ASNT Level III support](https://atlantisndt.com/consulting/ndt-consulting-level-iii).",
+    "Finally, keep the results together. MFL maps, UT prove-up readings and surface-method reports describe the same asset; storing them against one tank or line number makes the next inspection interval decision much easier for the inspector who has to make it."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can penetrant testing replace an MFL tank floor scan?",
+   "a": "No. Penetrant only finds openings on the surface you can reach and clean [1]. Most tank floor corrosion starts on the soil side, which is hidden when the tank is open; MFL reads through the plate to map it [4]."
+  },
+  {
+   "q": "Does MFL work on stainless steel or aluminium?",
+   "a": "Standard flux leakage practices such as ASTM E570 cover ferromagnetic steel [2]. For nonmagnetic materials, surface cracking is checked with PT [1] and wall loss with other methods such as UT."
+  },
+  {
+   "q": "Does MFL measure remaining wall thickness?",
+   "a": "No. It estimates severity from signal strength [2]. Remaining wall at MFL indications is confirmed with UT thickness readings, with PAUT where corrosion shape matters [4]."
+  },
+  {
+   "q": "Is MFL good at finding cracks?",
+   "a": "Less so than for metal loss. PHMSA notes MFL crack detection is less reliable, and that shear wave UT tools most reliably detect longitudinal pipeline cracks [5]."
+  },
+  {
+   "q": "Which standard covers penetrant testing?",
+   "a": "ASTM E165/E165M covers liquid penetrant testing for general industry; it gives no acceptance criteria, which come from the referencing code or contract [1]."
+  },
+  {
+   "q": "Is there guidance for MFL of tank floors?",
+   "a": "Yes. UK HSE Research Report RR481 is a recommended practice for MFL inspection of atmospheric storage tank floors, built on capability trials with implanted defects [3]."
+  },
+  {
+   "q": "Where does penetrant fit on a pipeline?",
+   "a": "At the dig site, after an in-line inspection has located an anomaly, to check for surface-breaking cracks at dents, gouges or welds. In-line assessment itself uses tools that detect corrosion and deformation [7]."
+  }
+ ],
+ "related": [
+  {
+   "label": "Magnetic particle vs penetrant testing",
+   "href": "/compare/magnetic-particle-testing-vs-penetrant-testing"
+  },
+  {
+   "label": "Penetrant vs visual testing",
+   "href": "/compare/penetrant-testing-vs-visual-testing"
+  },
+  {
+   "label": "API 653 tank bottom remaining life",
+   "href": "/blog/api-653-tank-bottom-remaining-life"
+  },
+  {
+   "label": "Digital twin thickness reporting",
+   "href": "/digital-twin-reporting"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ],
+ "references": [
+  {
+   "title": "ASTM E165/E165M-23, Standard Practice for Liquid Penetrant Testing for General Industry — scope",
+   "url": "https://store.astm.org/e0165_e0165m-23.html"
+  },
+  {
+   "title": "ASTM E570-20, Standard Practice for Flux Leakage Examination of Ferromagnetic Steel Tubular Products — scope",
+   "url": "https://store.astm.org/e0570-20.html"
+  },
+  {
+   "title": "UK HSE Research Report RR481 — Recommended practice for magnetic flux leakage inspection of atmospheric storage tank floors",
+   "url": "https://hse.gov.uk/RESEARCH/rrhtm/rr481.htm"
+  },
+  {
+   "title": "Eddyfi Technologies — Inspecting aboveground storage tanks from top to bottom (vendor application article)",
+   "url": "https://blog.eddyfi.com/en/inspecting-aboveground-storage-tanks-from-top-to-bottom"
+  },
+  {
+   "title": "PHMSA Fact Sheet — In-Line Inspections (Smart Pig)",
+   "url": "https://primis.phmsa.dot.gov/stakeholder-comms/factsheets/fssmartpig"
+  },
+  {
+   "title": "PHMSA Fact Sheet — Integrity Assessment",
+   "url": "https://primis.phmsa.dot.gov/stakeholder-comms/factsheets/fsintegrityassessment"
+  },
+  {
+   "title": "49 CFR 195.452 — Pipeline integrity management in high consequence areas (eCFR)",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.452"
+  },
+  {
+   "title": "ASTM E2775-16(2023) — guided wave testing of above-ground steel pipe using piezoelectric transduction (scope page)",
+   "url": "https://store.astm.org/e2775-16r23.html"
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "slug": "ndt-training",
+ "term": "NDT training",
+ "updated": "2026-12-21",
+ "category": "Personnel certification",
+ "title": "NDT Training: Levels, Hours, Classroom vs OJT and How to Choose a Course",
+ "metaTitle": "NDT Training: Levels, Hours and Choosing a Course",
+ "description": "What NDT training involves: Level I, II and III, SNT-TC-1A and ISO 9712 training hours, classroom versus on-the-job experience, and how to pick a course.",
+ "shortDefinition": "**NDT training** is the formal instruction in a non-destructive testing method, such as UT, RT, MT, PT or VT, that a technician must complete, together with documented on-the-job experience, before being examined and certified at Level I, II or III [2][4]. In the US the employer's written practice under SNT-TC-1A sets the hours [1]; under ISO 9712 the certification body sets them, counting a training day as at least seven hours [4]. Training alone never certifies anyone.",
+ "keyFacts": [
+  {
+   "label": "Two components",
+   "value": "Formal training (classroom or online) plus on-the-job experience under supervision [2]"
+  },
+  {
+   "label": "Typical Level II UT/RT",
+   "value": "About 80 formal hours and 840 OJT hours in one SNT-TC-1A-based programme [2]"
+  },
+  {
+   "label": "Typical Level II PT",
+   "value": "About 12 formal hours and 210 OJT hours [2]"
+  },
+  {
+   "label": "ISO 9712 Level II UT",
+   "value": "18 training days of at least 7 hours (ASNT 9712) [5]"
+  },
+  {
+   "label": "Who certifies",
+   "value": "The employer (SNT-TC-1A) [1] or a certification body (ISO 9712) [4]"
+  },
+  {
+   "label": "Radiography",
+   "value": "US radiographers also need radiation safety training and 2 months OJT [6]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What NDT training means",
+   "paragraphs": [
+    "Non-destructive testing training prepares a person to carry out a specific NDT method reliably and to the governing code. It is method-specific: training in ultrasonic testing does not count toward magnetic particle testing, and each method a technician wants to be certified in needs its own hours. Most programmes cover the physics of the method, the equipment and its calibration, techniques for the products the trainee will test, the codes and acceptance criteria that apply, and safety.",
+    "Training is only one of the qualification requirements. Quality Magazine describes NDT qualification as a two-component system: formal training, delivered in a classroom, online or through computer-based study, followed by on-the-job training (OJT), which is practical experience performing examinations under the supervision of a certified Level II or Level III [2]. After both are documented, the candidate sits examinations and is then certified, either by the employer or by a certification body depending on the scheme.",
+    "This distinction matters to anyone buying a course. A certificate of course completion is a training record. It is not an NDT certification, and it does not on its own allow someone to sign inspection reports."
+   ]
+  },
+  {
+   "id": "levels",
+   "h2": "Level I, Level II and Level III training",
+   "paragraphs": [
+    "Training is structured around three certification levels, and the content deepens at each level."
+   ],
+   "bullets": [
+    "**Level I:** the trainee learns to set up equipment, perform the test to written instructions and record results. A Level I works under supervision and does not make accept or reject decisions alone [4].",
+    "**Level II:** training adds technique selection within a procedure, calibration, interpretation and evaluation against codes, writing instructions and supervising Level I personnel [4]. Most field work is reported by Level II technicians, so this is the level most employers train toward.",
+    "**Level III:** training covers the method in depth plus materials, processes, other methods, codes and procedure writing. Level III personnel direct NDT operations and write and validate procedures [4]. In the US, Level III candidates often prepare for the ASNT examinations through dedicated [ASNT Level III exam preparation](https://atlantisndt.com/asnt-level-iii-training)."
+   ]
+  },
+  {
+   "id": "snt",
+   "h2": "Training hours under SNT-TC-1A",
+   "paragraphs": [
+    "In the United States most NDT personnel are certified by their employer under ASNT's Recommended Practice SNT-TC-1A. The employer must establish a written practice that controls training, examination and certification, and the written practice must be reviewed and approved by the employer's NDT Level III [1]. The employer may alter, but not eliminate, basic provisions such as training, experience, testing and recertification [1], and is responsible for making sure outside training meets the written practice [1]. ASNT notes that the minimum hours in the notes to SNT-TC-1A Table 6.3.1 A must be met for each method, along with radiation safety training requirements for radiography [1].",
+    "Because SNT-TC-1A is a recommended practice, employers have latitude, while ANSI/ASNT CP-189 is a standard with firm minimums [2]. Quality Magazine gives typical Level II figures: about 12 formal training hours and 210 OJT hours for liquid penetrant, the most basic method, and about 80 formal hours and 840 OJT hours for ultrasonic and radiographic testing [2]. An employer that only performs a narrow application, such as one penetrant technique, may justify abbreviated training and experience if the limits and rationale are stated in its written practice [2].",
+    "The table shows how one employer's written practice sets the figures. It is taken from the Los Alamos National Laboratory NDE personnel written practice and is shown as an example, not as the SNT-TC-1A table itself [3]. The Level I and Level II columns are separate increments; the Level II total is the sum."
+   ],
+   "table": {
+    "caption": "Example written practice: initial training and method experience in hours (LANL, Rev. 10, 2025) [3]",
+    "head": [
+     "Method",
+     "Training L1 / L2",
+     "Method experience L1 / L2",
+     "Total NDE experience L1 / L2"
+    ],
+    "rows": [
+     [
+      "UT (conventional)",
+      "40 / 40",
+      "210 / 630",
+      "400 / 1200"
+     ],
+     [
+      "RT",
+      "40 / 40",
+      "210 / 630",
+      "400 / 1200"
+     ],
+     [
+      "ET",
+      "40 / 40",
+      "210 / 630",
+      "400 / 1200"
+     ],
+     [
+      "MT",
+      "12 / 8",
+      "70 / 210",
+      "130 / 400"
+     ],
+     [
+      "PT",
+      "4 / 8",
+      "70 / 140",
+      "130 / 270"
+     ],
+     [
+      "VT",
+      "8 / 16",
+      "70 / 140",
+      "130 / 270"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "iso",
+   "h2": "Training hours under ISO 9712",
+   "paragraphs": [
+    "Outside North America, and on many international projects, certification follows ISO 9712:2021, the international standard for qualification and certification of NDT personnel in ten methods [7]. Under ISO 9712 the certification body, not the employer, sets and checks training and experience. PCN, the UK scheme, gives training in days for each level, with one day equal to at least seven hours [4]. ASNT's ISO-based programme, ASNT 9712, gives Level II totals of 18 days for UT, 15 days for RT plus radiation safety training, and 5 days each for MT, PT and VT [5].",
+    "ISO 9712 training totals are higher than many SNT-TC-1A written practices: 18 days of seven hours for UT Level II is 126 hours, against about 80 hours in the US example above. Technicians planning to work internationally should check which scheme their target employers or clients require before choosing a course, because hours completed for one scheme may not be accepted toward the other. The page on [ISO 9712 certification](/glossary/iso-9712-certification) explains that scheme in detail."
+   ],
+   "table": {
+    "caption": "ISO 9712 Level II training (days of at least 7 hours)",
+    "head": [
+     "Method",
+     "PCN Level 1 + Level 2 days [4]",
+     "ASNT 9712 Level II days [5]"
+    ],
+    "rows": [
+     [
+      "UT",
+      "8 + 10",
+      "18"
+     ],
+     [
+      "RT",
+      "5 + 10",
+      "15 plus radiation safety"
+     ],
+     [
+      "MT",
+      "3 + 2",
+      "5"
+     ],
+     [
+      "PT",
+      "3 + 2",
+      "5"
+     ],
+     [
+      "VT",
+      "3 + 2",
+      "5"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ojt",
+   "h2": "Classroom training versus on-the-job experience",
+   "paragraphs": [
+    "Formal training teaches principles; OJT builds the judgement that codes rely on. Formal training can be instructor-led, virtual, computer-based or web-based [2], which is why many technicians now complete theory online and gain practical skill at work. OJT happens in the field or lab while performing real examinations under a certified Level II or Level III [2].",
+    "Each route has limits. Classroom or online theory cannot teach the feel of scanning a rough weld cap or reading a noisy A-scan on coarse-grained material. OJT without structured theory produces technicians who follow a setup without understanding why it works, and who struggle when conditions change. The strongest programmes combine both: theory first, then supervised practice on the products the company actually tests, with the hours logged as they happen.",
+    "Experience hours must be documented and verifiable. Certification bodies and auditors ask for signed records, and missing OJT logs are among the most common reasons applications are delayed. The article on [NDT training hours and experience records](/blog/ndt-training-hours-and-experience-records) shows a log layout that satisfies both SNT-TC-1A and ISO 9712 reviewers."
+   ]
+  },
+  {
+   "id": "rt",
+   "h2": "Extra requirements for radiographic testing",
+   "paragraphs": [
+    "Radiography carries regulatory training on top of NDT method training. Under 10 CFR 34.43, a person must not act as an industrial radiographer until they have received training in radiation safety subjects, completed a minimum of 2 months of on-the-job training and been certified through a recognised radiographer certification programme [6]. The required subjects include fundamentals of radiation safety, radiation detection instruments and personnel monitoring, equipment operation, storage and maintenance, pertinent federal regulations, and case histories of radiography accidents [6].",
+    "Radiographers' assistants need instruction in the regulations, the licence and procedures, with a written test and a practical examination [6]. Annual refresher safety training is required at intervals not exceeding 12 months, and job performance must be observed at intervals not exceeding 6 months [6]. Agreement States apply equivalent rules through their own radiation control programmes, so trainees should confirm the requirements of the state where they will work."
+   ]
+  },
+  {
+   "id": "vision",
+   "h2": "Vision, examinations and certification after training",
+   "paragraphs": [
+    "After training and experience, candidates must pass a vision test and qualification examinations. ISO 9712 schemes such as PCN require near-vision acuity to Jaeger 1 at not less than 30 cm, checked at least every 12 months, and colour vision tested within five years [4]. Under SNT-TC-1A the employer's written practice sets the vision requirements; one written practice, for example, requires Jaeger No. 1 at not less than 12 inches, checked annually [3].",
+    "Examinations normally include general, specific and practical parts. Under SNT-TC-1A, in-house examination questions must be approved by the employer's Level III, and nobody may be examined by themselves or a subordinate [1]. Under ISO 9712 the certification body runs the examinations; PCN requires at least 70% on each element [4]. Once certified, personnel must be recertified periodically: SNT-TC-1A recommends a maximum interval of five years [1]."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "How to choose an NDT training course",
+   "paragraphs": [
+    "The right course depends on the scheme, the method and who is paying. The points below separate useful courses from certificates that will not be accepted."
+   ],
+   "bullets": [
+    "**Match the scheme.** If your employer certifies under SNT-TC-1A, confirm the course outline and hours meet its written practice [1]. If you need ISO 9712, check that the hours meet the certification body's table [4][5].",
+    "**Check the hours on the certificate.** The training certificate should state the method, level, hours and dates; auditors check these against the written practice.",
+    "**Ask about practical content.** Theory-only courses must be followed by supervised OJT [2]. Ask what specimens and equipment trainees use.",
+    "**Ask who teaches.** Instructors should be qualified in the method, normally at Level III or Level II with Level III oversight.",
+    "**Plan OJT before you enrol.** Without an employer or supervisor to sign experience hours, training alone will not lead to certification [2].",
+    "**For RT, add radiation safety.** Method training does not replace the regulatory training in 10 CFR 34.43 [6]."
+   ]
+  },
+  {
+   "id": "content",
+   "h2": "What a method course should cover",
+   "paragraphs": [
+    "ASNT publishes ANSI/ASNT CP-105, which gives minimum topical outlines for each method; Quality Magazine notes, for example, that the magnetic particle outline begins with the principles of magnetism and the selection of a magnetization method [2]. A well-built course follows that outline and then adds the products and codes the trainee will actually meet.",
+    "For ultrasonic testing that usually means sound propagation, probes and couplants, calibration on reference blocks, thickness measurement, angle beam weld examination and the acceptance criteria of the codes in use. For penetrant and magnetic particle testing it means surface preparation, process control checks, viewing conditions and indication evaluation. For visual testing it means lighting, gauges and weld discontinuities. Ask any provider for the outline and the hours assigned to each topic before enrolling, and keep that outline with the training certificate: auditors reviewing a written practice often ask for both."
+   ]
+  },
+  {
+   "id": "employers",
+   "h2": "For employers: building a training programme",
+   "paragraphs": [
+    "An NDT employer needs a written practice that states, for each method and level, the training hours, experience hours, examination content, vision requirements and recertification interval, approved by its Level III [1]. It also needs a way to accept outside training: the employer remains responsible for confirming that courses bought from training providers meet the written practice [1].",
+    "Many companies combine online theory with in-house practical training. Online [NDT Level I and II courses](https://atlantisndt.com/ndt-training-online) can cover formal hours, while the company's own Level II and Level III staff supervise OJT on its products. Companies without a Level III on staff can buy [NDT training courses](https://atlantisndt.com/training) and Level III support externally, but the written practice still has to describe how that outside training is accepted. Tracking every technician's hours, vision dates and certificate expiry in one register, rather than in individual folders, avoids the most common audit findings."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is NDT training?",
+   "a": "Formal instruction in a specific NDT method that, with documented on-the-job experience, qualifies a person to sit certification examinations at Level I, II or III [2]."
+  },
+  {
+   "q": "How many hours of training does NDT Level II need?",
+   "a": "It depends on the method and scheme. One SNT-TC-1A-based example uses about 80 formal hours for UT or RT and 12 for PT [2]; ASNT 9712 requires 18 days for UT Level II [5]."
+  },
+  {
+   "q": "Does an NDT training course certify me?",
+   "a": "No. Training is one requirement. Certification follows experience, vision and examinations, by the employer under SNT-TC-1A [1] or a certification body under ISO 9712 [4]."
+  },
+  {
+   "q": "Can NDT training be done online?",
+   "a": "Formal training can be online, virtual or computer-based [2], but on-the-job experience must be gained performing real examinations under supervision [2]."
+  },
+  {
+   "q": "What is OJT in NDT?",
+   "a": "On-the-job training: practical experience hours performing examinations under a certified Level II or Level III, documented for certification [2]."
+  },
+  {
+   "q": "Do radiography trainees need extra training?",
+   "a": "Yes. In the US, radiographers need radiation safety training, 2 months of OJT and radiographer certification under 10 CFR 34.43, plus annual refresher training [6]."
+  },
+  {
+   "q": "Is training for SNT-TC-1A accepted for ISO 9712?",
+   "a": "Not automatically. ISO 9712 certification bodies set their own minimum days of at least seven hours [4][5], which are often higher than SNT-TC-1A written practices."
+  },
+  {
+   "q": "How often must NDT personnel be recertified?",
+   "a": "SNT-TC-1A recommends a maximum interval of five years [1]; ISO 9712 schemes such as PCN renew at five years and recertify every ten [4]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ASNT — 10 Key SHALLS of SNT-TC-1A",
+   "url": "https://www.asnt.org/standards-publications/blog/10-key-shalls-of-snt-tc-1a"
+  },
+  {
+   "title": "Quality Magazine — NDT Training Programs: Components and Considerations",
+   "url": "https://qualitymag.com/articles/97194-ndt-training-programs-components-and-considerations"
+  },
+  {
+   "title": "Los Alamos National Laboratory — NDE personnel written practice, STD-342-100 Ch. 13 Att. 1, Rev. 10 (2025)",
+   "url": "https://engstandards.lanl.gov/esm/welding/vol6/Ch13-6-02-Att1.pdf"
+  },
+  {
+   "title": "BINDT — PCN24/GEN General requirements for qualification and PCN certification of NDT personnel, Issue 3",
+   "url": "https://www.bindt.org/admin/Downloads/PCN24-GEN-INT.pdf"
+  },
+  {
+   "title": "ASNT — ASNT 9712 Level II certification requirements",
+   "url": "https://certification.asnt.org/certification/asnt-9712-level-ii"
+  },
+  {
+   "title": "eCFR — 10 CFR 34.43 Training (industrial radiography)",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34/subpart-E/section-34.43"
+  },
+  {
+   "title": "ISO — ISO 9712:2021 Non-destructive testing: Qualification and certification of NDT personnel",
+   "url": "https://www.iso.org/standard/75614.html"
+  }
+ ],
+ "related": [
+  {
+   "label": "ISO 9712 certification",
+   "href": "/glossary/iso-9712-certification"
+  },
+  {
+   "label": "NDT training hours and experience records",
+   "href": "/blog/ndt-training-hours-and-experience-records"
+  },
+  {
+   "label": "NDT certification schemes compared",
+   "href": "/blog/ndt-certification-schemes-compared"
+  },
+  {
+   "label": "NDT schools in Houston, TX",
+   "href": "/training/houston-tx"
+  },
+  {
+   "label": "Free certificate manager",
+   "href": "/free-tools/certificate-manager"
+  }
+ ]
+}

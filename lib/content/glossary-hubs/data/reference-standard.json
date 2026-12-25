@@ -1,0 +1,294 @@
+{
+ "slug": "reference-standard",
+ "term": "Reference standard",
+ "updated": "2026-12-21",
+ "category": "NDT calibration",
+ "title": "Reference Standard in NDT: Reference Blocks, Artificial Reflectors and How They Are Used in UT, ET and RT",
+ "metaTitle": "Reference Standard in NDT: UT, ET and RT Explained",
+ "description": "Reference standards in NDT: UT blocks with FBH and SDH reflectors, ET notch standards, RT reference radiographs and IQIs, and how to control them.",
+ "shortDefinition": "A **reference standard** in NDT is a specimen with known, deliberately made features, such as flat-bottom holes, side-drilled holes or notches, used to set and check the sensitivity of an examination so results can be compared with a known response [1][3]. ASTM E127 blocks, for example, check instrument and probe performance and standardise ultrasonic examination of metal products [1]. Radiography uses reference radiographs and image quality indicators for the same purpose [4][5].",
+ "keyFacts": [
+  {
+   "label": "Purpose",
+   "value": "Check instrument and probe performance; standardise and control examinations [1]"
+  },
+  {
+   "label": "UT reflectors",
+   "value": "Flat-bottom holes (ASTM E127, E428) and side-drilled holes (ASME basic calibration blocks) [1][2][7]"
+  },
+  {
+   "label": "ET reflectors",
+   "value": "Drilled holes or notches; natural flaws can respond very differently [3]"
+  },
+  {
+   "label": "RT equivalents",
+   "value": "Reference radiographs (e.g. ASTM E446) and wire IQIs (ASTM E747) [4][5]"
+  },
+  {
+   "label": "Material rule",
+   "value": "Velocity varies with composition and microstructure; calibrate on the actual material [10]"
+  },
+  {
+   "label": "Customer specs",
+   "value": "Under ASTM E127 a conflicting customer specification prevails [1]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "definition",
+   "h2": "What a reference standard is",
+   "paragraphs": [
+    "Most NDT methods do not measure a flaw directly. They measure a signal, such as an echo amplitude, an impedance change or a film density, and the meaning of that signal depends on the instrument, the probe or source, the material and the set-up. A reference standard removes that uncertainty by giving the inspector something known to measure. If a 3 mm flat-bottomed hole at a known depth produces a given echo, an indication in the part can be compared with it. TWI uses exactly that reflector as an example of a reference for building a distance amplitude correction curve [6].",
+    "The term covers several kinds of object. In ultrasonic testing it usually means a reference block of the same or acoustically similar material containing artificial reflectors. In eddy current testing it is a length of tube, bar or plate with drilled holes or machined notches [3]. In radiography the closest equivalents are reference radiographs, which show graded examples of real discontinuities, and image quality indicators, which show whether a radiograph has the sensitivity the job requires [4][5]. ASTM E1316 is the E07 committee's terminology standard for these and other NDT terms across every major method [11].",
+    "A reference standard is not the same as a calibration block in the narrow sense. TWI describes the ISO 2400 No. 1 calibration block, 300 mm long with a 100 mm radius at one end, drilled holes and a notch [6]; blocks of this kind are mainly used to set up the instrument, such as range, probe exit point and beam angle. A reference standard sets sensitivity and gives the comparison level that recording and acceptance decisions are based on. Many procedures use both, and the words are sometimes used loosely; the procedure's own definitions are what count. The [calibration block](/glossary/calibration-block) entry covers the instrument set-up side in more detail."
+   ]
+  },
+  {
+   "id": "ut",
+   "h2": "Ultrasonic reference standards",
+   "paragraphs": [
+    "Two families of reflector dominate ultrasonic reference blocks. Flat-bottom holes (FBH) are drilled from the back of a block so the flat end faces the probe and acts as a disc reflector of known area. Side-drilled holes (SDH) are drilled parallel to the scanning surface and present a cylinder to the beam from any direction, which makes them useful for angle-beam weld examination.",
+    "ASTM E127 sets out how to make and control metal alloy reference blocks containing flat-bottom holes. It states that the blocks are used to check the performance of ultrasonic instruments and search units and to standardise and control ultrasonic examination of metal alloy products, by contact or immersion pulse-echo [1]. It defines three sets for flat-surface entry, Basic, Area-Amplitude and Distance-Amplitude, notes that its area-amplitude and distance-amplitude relationships apply to a 5 MHz immersion test, and leaves reflector sizes and rejection limits to the product specification [1]. ASTM E428 covers the corresponding steel reference blocks, written mainly for carbon and alloy steel blocks used to examine those steels, with extra controls needed for other materials such as nickel-base alloys [2].",
+    "For weld examination under ASME Section V, the basic calibration block contains side-drilled holes and is used to establish the primary reference responses. Suppliers' listings for the T-434.2.1 block show the hole diameter stepping up with block thickness, from 3/32 in. for 0.5 in. and 0.75 in. blocks to 1/4 in. for a 5 in. block [7]. Longer versions allow a full skip to the top notch for 60° and 70° probes and phased array [7]."
+   ],
+   "table": {
+    "caption": "Side-drilled hole diameter by basic calibration block thickness (supplier listing for ASME T-434.2.1 blocks [7])",
+    "head": [
+     "Block thickness",
+     "Side-drilled hole diameter"
+    ],
+    "rows": [
+     [
+      "0.5 in.",
+      "3/32 in."
+     ],
+     [
+      "0.75 in.",
+      "3/32 in."
+     ],
+     [
+      "1.5 in.",
+      "1/8 in."
+     ],
+     [
+      "3 in.",
+      "3/16 in."
+     ],
+     [
+      "5 in.",
+      "1/4 in."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "material",
+   "h2": "Why the block material must match the part",
+   "paragraphs": [
+    "A reference standard only works if sound behaves in it the way it behaves in the component. Velocity and attenuation depend on composition, microstructure, grain orientation, porosity and temperature, and Evident warns that published velocity values are only a guide, especially for cast metals, plastics and composites [10]. A carbon steel block can give a very different echo from the same hole size in a coarse-grained austenitic weld or a cast component.",
+    "For velocity itself, the logic is the same. ASTM E494 determines unknown velocities by comparison with a reference material whose velocities are accurately known, and states that relative results with one fixed set-up should agree within about 1%, while absolute values may vary by up to ±5% [9]. Thickness gauges are therefore best calibrated on a sample of the actual material with a known thickness [10].",
+    "Surface condition and curvature matter as well. A block with a smooth machined face will couple better than a corroded or painted pipe. Procedures handle the difference with a transfer correction or by requiring the block to match the part's curvature and finish within stated limits; the governing code and procedure define which applies."
+   ]
+  },
+  {
+   "id": "et",
+   "h2": "Eddy current reference standards",
+   "paragraphs": [
+    "Eddy current examination of tubes, bar and plate is set up on reference standards containing artificial discontinuities, usually drilled holes and machined notches. ASTM E309 covers eddy current examination of ferromagnetic steel pipe and tubing, about 1/4 to 10 in. outside diameter, made substantially non-magnetic by a strong magnetic field near the coil [3]. It warns that natural discontinuities can respond very differently from artificial ones such as drilled holes or notches, so enough work should be done to establish the sensitivity level and set-up for the natural discontinuities of concern [3].",
+    "Placement matters too. For welded tubing, E309 calls for artificial discontinuities in the weld metal and the parent metal if both are examined and respond differently, with the instrument adjusted for the best signal-to-noise ratio; if only the weld is examined, the discontinuities go only in the weld area [3]. E309 itself sets no acceptance criteria [3], so the product specification decides what response counts as a reject."
+   ]
+  },
+  {
+   "id": "rt",
+   "h2": "Radiography: reference radiographs and IQIs",
+   "paragraphs": [
+    "In radiography a reference standard is more often an image than a block. ASTM E446 provides film reference radiographs for steel castings up to 2 in. (50.8 mm) thick, showing categories and severity levels of casting discontinuities: gas porosity, sand and slag inclusions and shrinkage at severity levels 1 to 5, and single illustrations of cracks, hot tears, inserts and mottling [4]. The radiographs are sold separately as an adjunct, come in three volumes by energy level, and are not for digital radiography, for which E446 points to ASTM E2868 [4]. Production radiographs are compared with the matching volume to grade what they show [4].",
+    "Image quality indicators do a different job: they show whether the radiograph itself is good enough to see what the job requires. ASTM E747 covers the design, material grouping and manufacture of wire IQIs for X-ray and gamma-ray radiography, as the controlling IQI for material thicknesses from 6.4 to 152 mm (0.25 to 6.0 in.) [5]. Choosing an IQI means considering the alloy group and the thickness or thickness range to be represented [5]."
+   ]
+  },
+  {
+   "id": "worked",
+   "h2": "Worked example: from reference block to reporting level",
+   "paragraphs": [
+    "Take an angle-beam weld examination on 1.5 in. plate. The procedure calls for a basic calibration block of the same material group, which for that thickness carries 1/8 in. side-drilled holes [7]. The inspector peaks the echo from each hole in turn at its sound path, marks the peak heights and joins them to form the distance amplitude correction curve, the method TWI describes for building a DAC from reference reflectors at known distances [6]. The highest echo is set to a stated screen height, say 80%, and the gain recorded, for example 38 dB.",
+    "Scanning gain is then the reference gain plus whatever the procedure adds, perhaps 6 dB, so the scan runs at 44 dB. When an indication appears, the inspector peaks it, brings it to the DAC line with the gain control and reports the difference: an indication that reaches the DAC line at 35 dB is 3 dB above DAC, because it needed 3 dB less gain than the 38 dB reference, while one that needs 41 dB is 3 dB below DAC. If a different probe is fitted, a new curve is built, because TWI notes each probe needs its own DAC [6]. Every step traces back to the same holes in the same block, which is the point of a reference standard."
+   ]
+  },
+  {
+   "id": "vs",
+   "h2": "Reference standards compared across methods",
+   "table": {
+    "caption": "How each method uses known features to set or check sensitivity",
+    "head": [
+     "Method",
+     "Typical reference standard",
+     "What it controls"
+    ],
+    "rows": [
+     [
+      "UT, straight beam",
+      "FBH blocks to ASTM E127 or E428 [1][2]",
+      "Instrument and probe performance; area and distance response"
+     ],
+     [
+      "UT, angle beam welds",
+      "Basic calibration block with side-drilled holes [7]",
+      "Primary reference response and DAC [6][7]"
+     ],
+     [
+      "UT, thickness",
+      "Sample of the actual material of known thickness [10]",
+      "Velocity and zero"
+     ],
+     [
+      "ET, tubing",
+      "Tube with drilled holes or notches [3]",
+      "Sensitivity and set-up; weld and parent metal [3]"
+     ],
+     [
+      "RT, castings",
+      "Reference radiographs such as ASTM E446 [4]",
+      "Grading of discontinuity severity"
+     ],
+     [
+      "RT, image quality",
+      "Wire IQIs to ASTM E747 [5]",
+      "Radiographic sensitivity"
+     ]
+    ]
+   },
+   "paragraphs": [
+    "The common thread is traceability. Each reference standard gives a known input, so the response in the part can be stated relative to it rather than as an absolute number that depends on the equipment."
+   ]
+  },
+  {
+   "id": "control",
+   "h2": "Controlling reference standards in a quality system",
+   "paragraphs": [
+    "A reference standard is measuring equipment and should be controlled like any other instrument. ASTM E127 and E428 both address fabrication and control, meaning the blocks have to be made and checked to the stated dimensions and responses, not just machined to a drawing [1][2]. E127 also notes that blocks made to E428 and E1158 comply with it, and that a customer specification prevails if the two conflict [1].",
+    "Instrument performance and reference standards go together. ASTM E317 covers horizontal and vertical linearity, entry-surface and far-surface resolution, sensitivity and noise, and accuracy of calibrated gain controls, without setting limits [8]. A perfect block is no help if the gain control or screen linearity is wrong, so audits usually look at both."
+   ],
+   "bullets": [
+    "Give every block, tube standard and IQI set a unique ID and a record of material, dimensions and reflector details.",
+    "Keep the certificate or dimensional report with the record and note who verified it.",
+    "Inspect for damage, corrosion and wear on scanning faces and reflectors before use.",
+    "Record which reference standard was used on each report so the result can be traced.",
+    "Quarantine any standard that is damaged, lost its identification or fails a check."
+   ]
+  },
+  {
+   "id": "procedures",
+   "h2": "Reference standards in procedures and audits",
+   "paragraphs": [
+    "Auditors often find reports that name a reference block that cannot be traced, or use a carbon steel block on stainless steel without any correction. A written procedure should name the reference standard for each technique, the reflector type and size, the material requirement and how sensitivity is transferred to the part. Companies drafting or revising these documents can get [NDT procedure writing support](https://atlantisndt.com/consulting/ndt-technical-procedure-development), and those needing a Level III to approve techniques and review reference standards can use [outsourced ASNT Level III services](https://atlantisndt.com/consulting/ndt-consulting-level-iii).",
+    "For day-to-day control, NDT-Connect's free [equipment tracker](/free-tools/equipment-tracker) can hold each block's ID, serial and certificate dates, and [calibration reminders](/free-tools/calibration-reminder) send an email before a recheck falls due."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is a reference standard in NDT?",
+   "a": "A specimen with known artificial features, such as holes or notches, used to set and check the sensitivity of an examination so results can be compared with a known response [1][3]."
+  },
+  {
+   "q": "Is a reference standard the same as a calibration block?",
+   "a": "Not always. A calibration block such as ISO 2400 No. 1 [6] mainly sets up range and probe parameters; a reference standard sets sensitivity for the specific material and technique. Procedures define the terms they use."
+  },
+  {
+   "q": "What reflectors are used in UT reference blocks?",
+   "a": "Mainly flat-bottom holes, as in ASTM E127 and E428 blocks [1][2], and side-drilled holes, as in ASME basic calibration blocks [7]."
+  },
+  {
+   "q": "Does ASTM E127 specify flat-bottom hole sizes for acceptance?",
+   "a": "No. It covers fabrication and control of the blocks but does not specify reflector sizes or product rejection limits [1]."
+  },
+  {
+   "q": "What reference standard is used for eddy current tube testing?",
+   "a": "A section of tube with drilled holes or notches; ASTM E309 warns that natural flaws can respond very differently from these artificial ones [3]."
+  },
+  {
+   "q": "What are reference radiographs?",
+   "a": "Sets of radiographs showing graded examples of real discontinuities, such as ASTM E446 for steel castings up to 2 in. thick, used to grade production radiographs [4]."
+  },
+  {
+   "q": "Can I use a carbon steel block on stainless steel?",
+   "a": "Only with care. Velocity and attenuation differ between materials [10], so most procedures require a block of the same or acoustically similar material or a documented correction."
+  },
+  {
+   "q": "How often should reference standards be checked?",
+   "a": "The quality system and procedure set the interval; ASTM E127 and E428 cover fabrication and control of the blocks themselves [1][2]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ASTM E127-20 — Fabrication and control of flat bottom hole ultrasonic standard reference blocks",
+   "url": "https://store.astm.org/e0127-20.html"
+  },
+  {
+   "title": "ASTM E428-00 — Fabrication and control of steel reference blocks used in ultrasonic examination (historical edition)",
+   "url": "https://store.astm.org/e0428-00.html"
+  },
+  {
+   "title": "ASTM E309-16 — Eddy current examination of steel tubular products using magnetic saturation",
+   "url": "https://store.astm.org/e0309-16.html"
+  },
+  {
+   "title": "ASTM E446-20 — Reference radiographs for steel castings up to 2 in. (50.8 mm) in thickness",
+   "url": "https://store.astm.org/e0446-20.html"
+  },
+  {
+   "title": "ASTM E747-18 — Design, manufacture and material grouping classification of wire image quality indicators (IQI)",
+   "url": "https://store.astm.org/e0747-18.html"
+  },
+  {
+   "title": "TWI Job Knowledge — Ultrasonic examination, part 2",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-2-128"
+  },
+  {
+   "title": "PH Tool — ASME Section V basic calibration block T-434.2.1",
+   "url": "https://store.phtool.com/asme-sec-v-calibration-blocks/basic-calibration-block-t-434-2-1"
+  },
+  {
+   "title": "ASTM E317-21 — Evaluating performance characteristics of ultrasonic pulse-echo testing instruments and systems",
+   "url": "https://store.astm.org/e0317-21.html"
+  },
+  {
+   "title": "ASTM E494-20 — Measuring ultrasonic velocity in materials",
+   "url": "https://www.astm.org/e0494-20.html"
+  },
+  {
+   "title": "Evident — Thickness gauge tutorial appendix: sound velocities in common materials",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/thickness-gauge/appendices-velocities"
+  },
+  {
+   "title": "ASTM E1316-24 — Standard terminology for nondestructive examinations",
+   "url": "https://store.astm.org/e1316-24.html"
+  }
+ ],
+ "related": [
+  {
+   "label": "Calibration block",
+   "href": "/glossary/calibration-block"
+  },
+  {
+   "label": "Side-drilled hole",
+   "href": "/glossary/side-drilled-hole"
+  },
+  {
+   "label": "Penetrameter (IQI)",
+   "href": "/glossary/penetrameter"
+  },
+  {
+   "label": "Decibel (dB)",
+   "href": "/glossary/decibel"
+  },
+  {
+   "label": "NDT equipment register guide",
+   "href": "/blog/ndt-equipment-register-guide"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  }
+ ]
+}

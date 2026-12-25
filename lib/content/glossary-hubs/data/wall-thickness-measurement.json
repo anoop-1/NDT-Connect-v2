@@ -1,0 +1,258 @@
+{
+ "slug": "wall-thickness-measurement",
+ "term": "Wall thickness measurement",
+ "updated": "2026-12-21",
+ "category": "Ultrasonic testing",
+ "title": "Wall Thickness Measurement by Ultrasonic Testing: Methods, ASTM E797, CMLs and Accuracy",
+ "metaTitle": "UT Wall Thickness Measurement: Methods and Accuracy",
+ "description": "How ultrasonic wall thickness measurement works: pulse-echo, dual element, echo-echo and through-coat modes, ASTM E797, CML practice and sources of error.",
+ "shortDefinition": "**Wall thickness measurement** in NDT is usually done with ultrasonic testing: a probe on one side times the echo from the back wall and converts it to thickness using the material's sound velocity, so no access to the inside is needed [1]. ASTM E797 covers the manual contact pulse-echo method [1]. Corroded pipe and tanks are measured with dual element probes [5], and coated metal with echo-to-echo or through-coat modes [4].",
+ "keyFacts": [
+  {
+   "label": "Governing practice",
+   "value": "ASTM E797/E797M-21, manual contact pulse-echo, surfaces up to 93 °C (200 °F) [1]"
+  },
+  {
+   "label": "Principle",
+   "value": "Thickness = velocity x round-trip time / 2, after velocity and zero calibration [3]"
+  },
+  {
+   "label": "Best precision",
+   "value": "About ±2 µm (0.0001 in) in some precision applications [2]"
+  },
+  {
+   "label": "Paint error",
+   "value": "Standard mode over paint can add more than twice the paint thickness [4]"
+  },
+  {
+   "label": "Corrosion probes",
+   "value": "Dual element probes, more sensitive to pit bases [5]"
+  },
+  {
+   "label": "Code use",
+   "value": "API 510 uses CML thickness readings to calculate corrosion rates [6]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What ultrasonic wall thickness measurement is",
+   "paragraphs": [
+    "Ultrasonic wall thickness measurement finds how thick a pipe, vessel, tank or plate is by timing sound through it from one side. A transducer sends a short pulse into the part; the pulse reflects from the far wall and returns; the gauge measures the round-trip time and, knowing the speed of sound in the material, calculates thickness. ASTM describes the method's value plainly: it gives an indirect thickness measurement from one side, without access to the rear surface, and it is used both on manufactured products and to find wall thinning in process equipment caused by corrosion and erosion [1].",
+    "In plant inspection the technique is often called UT thickness gauging, UTT or spot thickness readings. It is the most common NDT task in refineries, chemical plants, terminals and power stations, because thickness data is the starting point for corrosion rates and fitness decisions under inspection codes. The measurement looks simple, but the reading is only as good as the calibration, probe choice, surface condition and the location chosen."
+   ]
+  },
+  {
+   "id": "e797",
+   "h2": "ASTM E797: the standard practice",
+   "paragraphs": [
+    "ASTM E797/E797M, Standard Practice for Measuring Thickness by Manual Ultrasonic Pulse-Echo Contact Method, is the reference most procedures cite. The current edition is E797/E797M-21 [1]. Its scope is manual contact pulse-echo thickness measurement at temperatures not exceeding 93 °C (200 °F), on materials in which sound travels at a constant velocity and back-wall reflections can be obtained and resolved [1]. ASTM notes that it is aimed mainly at flat parts with parallel surfaces, and that applicability is limited on components with non-parallel or concentric surfaces [1].",
+    "That last point matters on small-bore pipe and on heavily corroded surfaces, where the front and back walls are neither flat nor parallel. Procedures for those cases add requirements on probe size, orientation and verification against a known reference. Hot surfaces above the E797 limit need high-temperature probes, couplants and a velocity correction, and are normally covered by a separate procedure."
+   ]
+  },
+  {
+   "id": "modes",
+   "h2": "Measurement modes: pulse-echo, delay line and echo-echo",
+   "paragraphs": [
+    "Evident groups precision thickness measurement into three modes by which echoes are timed [2]:"
+   ],
+   "bullets": [
+    "**Mode 1, contact pulse-echo:** times from the excitation pulse to the first back-wall echo. It is usually the simplest choice where metal is not thinner than about 0.5 mm (0.020 in), the precision needed is no better than about ±25 µm (0.001 in), the part is near room temperature and the probe can contact it [2].",
+    "**Mode 2, delay line or immersion:** times from the interface echo to the first back-wall echo. It improves resolution on thin material but is generally poor for thick parts [2].",
+    "**Mode 3, echo-to-echo:** times between two successive back-wall echoes. It gives the highest accuracy and the best thin-wall resolution but needs at least two clean back-wall echoes, so severe roughness or corrosion can rule it out [2].",
+    "**Dual element corrosion gauging:** separate transmit and receive elements, used for corroded pipe and tanks; covered below [5]."
+   ]
+  },
+  {
+   "id": "dual",
+   "h2": "Dual element probes for corroded equipment",
+   "paragraphs": [
+    "Most in-service thickness surveys use dual element transducers. Evident explains that their crossed-beam design gives a pseudo-focusing effect that helps measure minimum remaining wall, that they are more sensitive to echoes from the bases of pits, and that they pick up fewer false echoes from couplant trapped on rough surfaces [5]. Single-element precision gauges, by contrast, are not generally recommended for corrosion work, and dual element probes are not ideal for precision measurement because of possible zero drift and timing errors associated with the V-shaped sound path [2].",
+    "Every dual probe has a minimum measurable thickness, which Evident says should be found experimentally; its table gives approximate values such as 1 mm (0.04 in) for one probe model and 3.8 mm (0.15 in) for another [5]. Below that limit the gauge may lock onto invalid echoes and display a falsely high reading [5], which is the most dangerous kind of error in corrosion monitoring because it hides thinning.",
+    "Evident's practical advice for corrosion gauging is to calibrate velocity and zero, clean loose scale and debris, remove thick paint, press firmly without scraping the probe across rough metal, and take readings at increments no greater than half the transducer diameter when scanning [5]. Unexplained readings should be investigated with a flaw detector that shows the A-scan, because a gauge is not designed for flaw detection [5]."
+   ]
+  },
+  {
+   "id": "coatings",
+   "h2": "Measuring through paint and coatings",
+   "paragraphs": [
+    "Coatings cause a large and often overlooked error. Paint has a much slower sound velocity than steel, so a conventional gauge reads the coating as extra metal, typically increasing the apparent metal thickness by more than twice the thickness of the paint [4]. On a vessel with a thick coating system that error can be larger than the corrosion allowance.",
+    "Two techniques remove it. **Echo-to-echo** times the interval between successive back-wall echoes in the metal, so the coating drops out of the measurement; it works with many common probes and through rough coatings, and up to about 500 °C (930 °F) with suitable probes, but it needs multiple back-wall echoes that may not exist in severely corroded metal [4]. **Through-coat** techniques identify the round trip through the coating and subtract it, need only one back-wall echo, and can measure minimum remaining wall more accurately in pitted metal, but require a nonmetallic coating at least 0.125 mm (0.005 in) thick, a relatively smooth surface, special probes and a surface temperature no higher than 50 °C (125 °F) [4].",
+    "Survey reports should state which mode was used at each location. A change from standard pulse-echo on bare metal to echo-to-echo after repainting, or the reverse, will produce an apparent thickness step that is not real corrosion."
+   ]
+  },
+  {
+   "id": "calibration",
+   "h2": "Calibration: velocity and zero",
+   "paragraphs": [
+    "A thickness gauge calculates thickness from two values: the sound velocity in the material and a zero offset that removes time not spent in the part, such as electronic, cable and couplant delays and, for dual probes, the time sound spends in the probe's delay lines [3]. Evident's two-point calibration uses a thick and a thin sample of known thickness, ideally with a ratio of at least 2:1 and better 5:1, made of exactly the same material as the part [3].",
+    "The pattern of error tells the technician which value is wrong. If the error grows as thickness increases, the velocity is probably wrong; if there is a fixed offset at all thicknesses, the zero is wrong [3]. Velocity varies with material and with temperature, so it should be calibrated at the measurement temperature; measuring a hot part with a room-temperature setting can give significant error [2]. Calibration should be repeated whenever the probe, cable, couplant or material changes, and checked at the start and end of each survey. The [UT thickness gauge calibration log](/blog/ut-thickness-gauge-calibration-log) shows how to record these checks."
+   ]
+  },
+  {
+   "id": "accuracy",
+   "h2": "Sources of error and achievable accuracy",
+   "paragraphs": [
+    "Under good conditions ultrasonic thickness measurement is very precise; Evident reports calibrated accuracy as fine as ±2 µm (0.0001 in) in some precision applications [2]. Field corrosion surveys are much less precise, and the main sources of error are predictable."
+   ],
+   "table": {
+    "caption": "Common error sources in field thickness surveys",
+    "head": [
+     "Source",
+     "Effect",
+     "Control"
+    ],
+    "rows": [
+     [
+      "Wrong velocity",
+      "Error grows with thickness [3]",
+      "Calibrate on same material at measurement temperature [2][3]"
+     ],
+     [
+      "Zero drift",
+      "Fixed offset on every reading [3]",
+      "Re-zero dual probes often; check on a known step"
+     ],
+     [
+      "Paint or coating",
+      "Reading too thick, often more than twice the paint [4]",
+      "Echo-to-echo or through-coat mode [4]"
+     ],
+     [
+      "Below probe minimum",
+      "Falsely high reading [5]",
+      "Know the probe's minimum; verify with A-scan [5]"
+     ],
+     [
+      "Rough or pitted surface",
+      "Higher minimum thickness and scatter [2]",
+      "Clean surface, firm pressure, scan for minimum [5]"
+     ],
+     [
+      "Hot surface",
+      "Velocity change, probe damage [2]",
+      "High-temperature probe, couplant and correction [2]"
+     ],
+     [
+      "Probe tilt",
+      "Distorted echoes [2]",
+      "Uniform pressure, thin couplant layer [2]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cml",
+   "h2": "CMLs: where thickness is measured",
+   "paragraphs": [
+    "In plant inspection, thickness is not measured at random. Inspection codes define condition monitoring locations (CMLs): designated areas where periodic examinations are made to monitor the presence and rate of damage [6]. API 510 states that each pressure vessel shall be monitored by a representative number of examinations at CMLs, that vessels with higher consequences or higher or localised corrosion normally have more CMLs monitored more often, and that CML type, number and placement should consider previous results, expected corrosion patterns and consequence of failure [6].",
+    "API 510 also says the minimum thickness at a CML can be found by ultrasonic measurement or radiography, that localised corrosion calls for scanning methods rather than single spot readings, and that, when scanning with ultrasonics, several readings are taken at the CML to search for thinning [6]. The thinnest reading, or an average of several readings within the examination point, is recorded and used for corrosion rates, and CMLs should be permanently recorded on drawings or the equipment so the same spots are measured each time [6]. The article on [CML selection and thickness monitoring locations](/blog/cml-selection-and-thickness-monitoring-locations) covers placement in more detail."
+   ]
+  },
+  {
+   "id": "rates",
+   "h2": "From thickness readings to corrosion rates",
+   "paragraphs": [
+    "Thickness readings feed the corrosion-rate calculations in the inspection codes. In the 2006 edition of API 510, the corrosion rate is the difference between two thickness readings at the same CML divided by the time between them; the long-term rate uses the initial and most recent readings, the short-term rate uses the two most recent, and the inspector decides which is appropriate [6]. Corrosion rates, remaining life and the next inspection interval are then calculated to find the limiting component [6].",
+    "Those calculations belong to the authorized inspector or engineer under the code, not to the technician taking readings. The technician's job is to deliver readings that are repeatable: the same CML, the same mode, a verified calibration and a clear note of anything unusual, such as a lamination signal, a coating change or a reading near the probe minimum. Two readings at the same CML taken with different modes or slightly different positions can produce a corrosion rate that is pure measurement noise."
+   ]
+  },
+  {
+   "id": "report",
+   "h2": "What a thickness survey report should contain",
+   "paragraphs": [
+    "A useful report lets the next surveyor repeat the work and lets the inspector trust the numbers. Procedures written to E797 and the inspection code normally require the following; companies drafting their own can use [procedure writing support](https://atlantisndt.com/consulting/ndt-technical-procedure-development) if they lack a Level III."
+   ],
+   "bullets": [
+    "Equipment, CML or grid identification, drawing references and nominal thickness [6].",
+    "Instrument, probe model and serial, couplant and measurement mode, including whether readings were through coating [4].",
+    "Calibration blocks used, velocity, and calibration checks before and after the survey [3].",
+    "Surface temperature and any temperature correction [2].",
+    "Readings at each location, flagging minimums, scanned areas and any readings near the probe's minimum [5][6].",
+    "Technician name, certification level and date."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How is wall thickness measured with ultrasonic testing?",
+   "a": "A probe times the echo from the back wall and the gauge converts the round-trip time to thickness using the material's sound velocity, from one side only [1][3]."
+  },
+  {
+   "q": "What standard covers ultrasonic thickness measurement?",
+   "a": "ASTM E797/E797M-21, the manual contact pulse-echo method, for surfaces up to 93 °C (200 °F) [1]."
+  },
+  {
+   "q": "Can you measure thickness through paint?",
+   "a": "Yes, with echo-to-echo or through-coat modes. Standard pulse-echo over paint can overstate metal thickness by more than twice the paint thickness [4]."
+  },
+  {
+   "q": "Why use a dual element probe for corrosion?",
+   "a": "Its crossed beams help find minimum remaining wall and it is more sensitive to pit bases on rough corroded surfaces [5]."
+  },
+  {
+   "q": "How accurate is UT thickness measurement?",
+   "a": "Down to about ±2 µm in precision applications [2]; field corrosion readings are less precise because of roughness, coatings, temperature and calibration [2][5]."
+  },
+  {
+   "q": "What is a CML?",
+   "a": "A condition monitoring location: a designated area where thickness and other examinations are repeated to track damage over time [6]."
+  },
+  {
+   "q": "Why can a thickness gauge read too thick?",
+   "a": "Below the probe's minimum thickness it may lock onto invalid echoes [5], and coatings counted as metal inflate readings [4]."
+  },
+  {
+   "q": "How are corrosion rates calculated from readings?",
+   "a": "API 510 divides the thickness change at a CML by the time between readings, using long-term and short-term rates [6]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ASTM International — E797/E797M-21 Standard Practice for Measuring Thickness by Manual Ultrasonic Pulse-Echo Contact Method",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "Evident — Theory and application of precision ultrasonic thickness gaging (white paper)",
+   "url": "https://ims.evidentscientific.com/en/learn/white-papers/theory-and-application-of-precious-ultrasonic-thickness-gaging"
+  },
+  {
+   "title": "Evident — Velocity and zero calibration (thickness gauge tutorial)",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/thickness-gauge/zero-calibration"
+  },
+  {
+   "title": "Evident — How the echo-to-echo and THRU-COAT techniques measure up for corrosion inspection",
+   "url": "https://ims.evidentscientific.com/en/insights/echo-to-echo-vs-thru-coat"
+  },
+  {
+   "title": "Evident — Corrosion gaging with dual element transducers (application note)",
+   "url": "https://ims.evidentscientific.com/en/applications/corrosion-gaging-dual-element-transducers"
+  },
+  {
+   "title": "API 510, Pressure Vessel Inspection Code, 9th ed. June 2006 (public copy, law.resource.org)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.510.2006.pdf"
+  }
+ ],
+ "related": [
+  {
+   "label": "UT thickness gauge calibration log",
+   "href": "/blog/ut-thickness-gauge-calibration-log"
+  },
+  {
+   "label": "CML selection and thickness monitoring locations",
+   "href": "/blog/cml-selection-and-thickness-monitoring-locations"
+  },
+  {
+   "label": "Nominal thickness",
+   "href": "/glossary/nominal-thickness"
+  },
+  {
+   "label": "Couplant",
+   "href": "/glossary/couplant"
+  },
+  {
+   "label": "Digital twin thickness reporting",
+   "href": "/digital-twin-reporting"
+  }
+ ]
+}

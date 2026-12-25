@@ -1,0 +1,288 @@
+{
+ "slug": "visual-testing-vs-guided-wave-testing",
+ "methodA": "Visual Testing",
+ "methodB": "Guided Wave Testing",
+ "shortA": "VT",
+ "shortB": "GWT",
+ "updated": "2026-12-21",
+ "title": "Visual Testing vs Guided Wave Testing: How They Work Together on Piping",
+ "metaTitle": "VT vs Guided Wave Testing (GWT): Piping Inspection Guide",
+ "description": "Visual testing vs guided wave testing for piping: what each sees, coverage, insulated and buried lines, ASTM E2775/E2929, follow-up UT and how to scope both.",
+ "quickAnswer": "Use **visual testing (VT)** to see the condition of every surface you can reach or reach with a camera: coating damage, leaks, corrosion at supports, weld appearance and mechanical damage [4][5]. Use **guided wave testing (GWT)** to screen long runs of steel pipe from one probe position for changes in cross-section, mainly corrosion or erosion metal loss, including where the surface is hidden [1]. GWT is a screening tool that does not measure wall thickness, and suspected areas normally need follow-up with UT or other methods [1]. On a piping program the two answer different questions and are usually used together, with VT first.",
+ "keyFacts": [
+  {
+   "label": "What VT covers",
+   "value": "Direct or remote examination of accessible surfaces; borescopes, videoscopes and fiberscopes extend it into confined areas, with images recorded for review [4]."
+  },
+  {
+   "label": "What GWT covers",
+   "value": "Changes in pipe cross-section or stiffness, mainly corrosion or erosion metal loss, along the pipe axis [1]."
+  },
+  {
+   "label": "GWT frequency",
+   "value": "About 10 to 250 kHz for magnetostrictive GWT of above-ground piping [2]."
+  },
+  {
+   "label": "GWT pipe range in the ASTM practices",
+   "value": "NPS 2 to 48 carbon or low-alloy steel, wall 3.81 to 25.4 mm, straight, accessible, uncoated except for insulation or paint [1][2]."
+  },
+  {
+   "label": "GWT output",
+   "value": "Qualitative severity; no wall thickness or exact defect size [1]."
+  },
+  {
+   "label": "Follow-up",
+   "value": "UT or other NDT is normally required at GWT indications [1]; VT findings are followed up by the method the defect calls for."
+  }
+ ],
+ "matrix": {
+  "caption": "Visual testing vs guided wave testing — practical comparison for piping programs",
+  "rows": [
+   [
+    "What it detects",
+    "Anything visible: coating breakdown, leaks, external corrosion, deformation, weld surface condition [5]",
+    "Changes in cross-section or stiffness — mainly corrosion and erosion metal loss [1]"
+   ],
+   [
+    "Access needed",
+    "Line of sight, or a path for a borescope or camera [4]",
+    "A clear band of pipe for the probe ring; the waves then travel along the pipe [2]"
+   ],
+   [
+    "Coverage from one position",
+    "The area in view",
+    "Pipe length in both directions; in some cases hundreds of metres [3]"
+   ],
+   [
+    "Hidden surfaces",
+    "Not seen without removing insulation or excavating",
+    "Screens beneath insulation and at buried or road-crossing sections, though these are outside the ASTM practices' basic scope [1]"
+   ],
+   [
+    "Quantitative result",
+    "Measurements possible with gauges or stereo/3D borescopes on borderline cases [5]",
+    "No thickness; qualitative severity only [1]"
+   ],
+   [
+    "Equipment",
+    "Eyes, lighting, magnifiers, gauges, borescopes [4]",
+    "Probe ring, instrument, and an analyst trained to interpret signals [3]"
+   ],
+   [
+    "Main error source",
+    "Lighting, distance, fatigue; misses are common without discipline [6][5]",
+    "Interpretation is highly operator dependent [3]"
+   ],
+   [
+    "Standards",
+    "Set by the referencing code or owner program",
+    "ASTM E2775 (piezoelectric), ASTM E2929 (magnetostrictive), BS 9690 [1][2][3]"
+   ],
+   [
+    "Best fit",
+    "Walkdowns, external inspections, weld acceptance, root checks by borescope",
+    "Insulated lines, pipe racks, sleeved crossings, long runs where full UT is impractical"
+   ]
+  ]
+ },
+ "chooseA": [
+  "You need the overall condition of piping you can see: coating, supports, leaks, vibration damage, misalignment.",
+  "You need a record of a weld root or inside surface, and a borescope can reach it [5].",
+  "The inspection is a periodic walkdown where every visible surface must be looked at, not screened.",
+  "The question is about appearance against a code workmanship standard, such as weld surface profile."
+ ],
+ "chooseB": [
+  "Long runs of insulated or hard-to-reach steel pipe must be screened for metal loss without removing all of the insulation [1].",
+  "You need to decide where to dig, strip insulation or take UT readings, rather than doing it everywhere [1].",
+  "The pipe is within the NPS 2 to 48 range and reasonably straight and uniform, matching the basic configurations of the ASTM practices [1][2].",
+  "A cased road crossing or rack section cannot be pigged and other assessment options are impractical [7]."
+ ],
+ "sections": [
+  {
+   "id": "different-questions",
+   "h2": "Two methods that answer different questions",
+   "paragraphs": [
+    "Visual testing is the oldest NDT method and still the first one used on any inspection. Even outside NDT, looking is described as the most common and readily available method of initial assessment [6]. In plant work it means a trained inspector examining surfaces directly or with aids — lighting, mirrors, magnifiers, gauges, and remote tools such as borescopes, videoscopes and fiberscopes that reach confined or hazardous areas [4].",
+    "Guided wave testing works on a different scale. ASTM E2775 describes GWT, also called long range ultrasonic testing (LRUT) or guided wave ultrasonic testing (GWUT), as a method that sends guided waves along a pipe to locate changes in cross-section or stiffness, mainly metal loss from corrosion or erosion [1]. The magnetostrictive practice, ASTM E2929, gives the operating band as about 10 to 250 kHz, with waves travelling along the pipe axis [2].",
+    "So the comparison is not really either/or. VT tells you what the surface you can see looks like. GWT tells you which sections of a pipe, including sections you cannot see, show a change worth investigating."
+   ]
+  },
+  {
+   "id": "how-gwt-works",
+   "h2": "How guided wave screening works, and what it does not do",
+   "paragraphs": [
+    "A GWT crew clamps a ring of transducers around the pipe at a cleared location and excites waves that travel in both directions. Reflections come back from welds, supports, bends and any metal loss; the analyst separates the expected features from the unexpected ones. Range depends on conditions — higher test frequencies reduce detection range, and in good cases hundreds of metres can be screened from one location [3].",
+    "The ASTM practices are careful about limits. GWT is a screening tool: it does not measure wall thickness or the exact dimensions of a defect, though it can estimate severity, and the severity assessment is qualitative [1][2]. Sensitivity depends on both the circumferential and axial extent of metal loss, and the method gives some information on axial length only when the defect is longer than roughly a quarter of the excitation wavelength [1]. Interpretation is highly operator dependent [3].",
+    "Both practices also limit their own scope to basic configurations: straight pipe of one size and schedule, fully accessible, joined by girth welds, on simple contact supports and free of coatings other than insulation or paint [1][2]. E2775 notes that GWT is also used on insulated, buried, road-crossing and limited-access pipe, but those situations are outside the practice's basic scope [1]. A procedure for them needs its own demonstration and a realistic statement of what range and sensitivity were achieved."
+   ]
+  },
+  {
+   "id": "how-vt-works",
+   "h2": "What a good visual examination looks like",
+   "paragraphs": [
+    "Visual testing looks simple and is easy to do badly. Human inspection is time-intensive and error-prone; one study cited in the general literature found a 23% false negative rate among inspectors of integrated circuits [6]. Plant VT reduces that with discipline: adequate light, a controlled viewing distance and angle, a checklist of what to look for, and a record of what was seen.",
+    "Remote visual tools extend VT to places people cannot reach safely. Videoscopes send images to a monitor and fiberscopes carry the image back along a coherent fibre bundle; image data can be viewed live and recorded for later assessment and reporting [4]. In weld work, an AWS article for certified welding inspectors describes borescopes being used to verify root integrity and identify porosity, incomplete penetration and burn-through, calls lighting the single most critical factor, and recommends capturing three to four images of any relevant indication from slightly different angles or lighting [5]. It also stresses labelling images with date, weld number, clock position and view direction [5]. Inspectors preparing for weld inspection roles can cover this ground in [AWS CWI exam preparation](https://atlantisndt.com/aws-cwi-training).",
+    "What VT cannot do is see through insulation, coatings or soil. That is exactly where GWT earns its place."
+   ]
+  },
+  {
+   "id": "piping-program",
+   "h2": "Using VT and GWT together on a piping program",
+   "paragraphs": [
+    "A practical sequence for an insulated or rack piping circuit runs like this. First, a visual walkdown records the external condition: damaged jacketing, missing sealant, wet insulation, stained areas, corrosion at supports and signs of leaks. Those observations tell the planner where moisture may be getting in. Second, GWT screens the runs from a few clamp locations to rank sections by indication. Third, insulation is removed at the ranked locations and the surface is examined visually and with UT to measure the remaining wall, as E2775 expects for suspected areas [1].",
+    "Each method improves the other. VT findings help the GWT analyst interpret signals near supports and clamps; GWT findings tell the visual inspector where to strip insulation instead of opening the line at random. For equipment where insulation or geometry makes both UT and MFL unusable, pulsed eddy current is another screening option manufacturers describe for corrosion under insulation [9].",
+    "Piping inspectors working to API 570 will recognise this as the logic of external inspection plus targeted thickness measurement; [API 570 exam preparation](https://atlantisndt.com/api-570-training) covers how those inspections are planned and recorded."
+   ],
+   "table": {
+    "caption": "Example division of work on an insulated pipe rack circuit",
+    "head": [
+     "Step",
+     "Method",
+     "Output"
+    ],
+    "rows": [
+     [
+      "1. Walkdown",
+      "VT of jacketing, supports, drains, leaks",
+      "List of suspect locations with photos"
+     ],
+     [
+      "2. Screening",
+      "GWT from accessible clamp positions [1]",
+      "Ranked indications along the run"
+     ],
+     [
+      "3. Prove-up",
+      "Insulation removal, VT and UT [1]",
+      "Remaining wall and corrosion extent"
+     ],
+     [
+      "4. Record",
+      "Combined report against line number",
+      "Data for the inspector's interval decision"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "buried-crossings",
+   "h2": "Buried lines and road crossings",
+   "paragraphs": [
+    "Buried and cased sections are where owners most often ask about GWT, because VT is impossible without excavation and many short crossings cannot be pigged. PHMSA notes that six-inch pipe is usually the smallest size for many in-line tools, and that pressure testing is used in lieu of or to supplement tool runs where risk factors call for it or the pipe is too small for internal tools [7].",
+    "For hazardous liquid lines in high consequence areas, 49 CFR 195.452 lists in-line inspection, pressure testing, external corrosion direct assessment, and other technology that the operator demonstrates provides an equivalent understanding of the pipe condition, with notice to PHMSA's Office of Pipeline Safety 90 days in advance [8]. An operator wanting to rely on GWT as that other technology has to make the equivalence case; it cannot simply be substituted.",
+    "Visual testing still matters at a crossing. When a crossing is excavated or a casing end is exposed, the visual record of coating, casing contact and corrosion is what the integrity engineer reads alongside any GWT and UT data."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "Limits to state in the scope",
+   "paragraphs": [
+    "For GWT, state the pipe size, wall, coating and support conditions, the test frequencies, the range actually achieved from each clamp position and the reporting threshold. Neither E2775 nor E2929 sets acceptance criteria; those come from the contract [1][2]. Data interpretation is excluded from E2775, which gives general procedure only [1], so the analyst's qualification matters.",
+    "For VT, state the viewing conditions, tools, access and what the acceptance standard is. A remote visual examination should state the instrument, the lighting arrangement and how images are labelled and stored [5].",
+    "In both cases, the report should list what was not examined. A GWT dead zone near the clamp, an insulated section that could not be opened, or a support that blocked the view is information the inspector needs."
+   ]
+  },
+  {
+   "id": "choosing-provider",
+   "h2": "Choosing a provider and qualifying the people",
+   "paragraphs": [
+    "GWT is a specialist service, and both ASTM practices expect qualified and certified personnel [2]. Ask providers for their procedure, examples of reports with ranked indications and follow-up results, and how their analysts are qualified under their written practice. For VT, ask how inspectors are qualified, what vision checks they have, and how images and findings are recorded.",
+    "If you are building or reviewing an in-house program that covers both methods, an [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) can review procedures and the written practice. Providers can be compared through the NDT-Connect directory, and thickness data from the follow-up UT can be stored against each line in a digital twin report."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can guided wave testing replace visual inspection?",
+   "a": "No. GWT detects changes in pipe cross-section such as metal loss [1]; it does not see coating damage, leaks, support problems or weld surface condition. VT does."
+  },
+  {
+   "q": "Does guided wave testing measure wall thickness?",
+   "a": "No. It is a screening tool with qualitative severity, and suspected areas normally need follow-up with UT or other NDT methods [1]."
+  },
+  {
+   "q": "How far can GWT see from one position?",
+   "a": "It depends on pipe conditions and frequency; higher frequencies reduce range, and in some cases hundreds of metres can be screened from one location [3]."
+  },
+  {
+   "q": "Which pipe sizes do the ASTM GWT practices cover?",
+   "a": "Carbon or low-alloy steel pipe NPS 2 to 48 with walls from 3.81 to 25.4 mm, in basic straight configurations [1][2]."
+  },
+  {
+   "q": "Can GWT inspect insulated or buried pipe?",
+   "a": "It is used on insulated, buried and road-crossing pipe, but those are outside the basic scope of ASTM E2775, so the procedure must be demonstrated for the conditions [1]."
+  },
+  {
+   "q": "Should VT or GWT come first on an insulated line?",
+   "a": "Usually VT. A walkdown shows where jacketing is damaged or insulation is wet, which helps plan GWT clamp positions and interpret signals near supports. GWT then ranks sections for insulation removal and UT [1]."
+  },
+  {
+   "q": "Does either method give an acceptance decision?",
+   "a": "Not by itself. The GWT practices set no acceptance criteria [1][2]; visual findings are judged against the code or owner standard named in the scope, and wall loss is assessed by the owner's inspector from UT data."
+  },
+  {
+   "q": "What makes remote visual inspection reliable?",
+   "a": "Good lighting, multiple images of each indication from different angles, and clear labelling of date, weld number, clock position and view direction [5]."
+  }
+ ],
+ "related": [
+  {
+   "label": "Phased array UT vs guided wave testing",
+   "href": "/compare/phased-array-ut-vs-guided-wave-testing"
+  },
+  {
+   "label": "Penetrant vs visual testing",
+   "href": "/compare/penetrant-testing-vs-visual-testing"
+  },
+  {
+   "label": "CML selection and thickness monitoring",
+   "href": "/blog/cml-selection-and-thickness-monitoring-locations"
+  },
+  {
+   "label": "Weld profile (glossary)",
+   "href": "/glossary/weld-profile"
+  },
+  {
+   "label": "Digital twin thickness reporting",
+   "href": "/digital-twin-reporting"
+  }
+ ],
+ "references": [
+  {
+   "title": "ASTM E2775-16(2023) — guided wave testing of above-ground steel pipe using piezoelectric transduction (scope page)",
+   "url": "https://store.astm.org/e2775-16r23.html"
+  },
+  {
+   "title": "ASTM E2929-18, Standard Practice for Guided Wave Testing of Above Ground Steel Piping with Magnetostrictive Transduction — scope",
+   "url": "https://store.astm.org/e2929-18.html"
+  },
+  {
+   "title": "Wikipedia — Guided wave testing",
+   "url": "https://en.wikipedia.org/wiki/Guided_wave_testing"
+  },
+  {
+   "title": "Evident — Remote Visual Inspection (RVI)",
+   "url": "https://ims.evidentscientific.com/en/learn/remote-visual-inspection"
+  },
+  {
+   "title": "AWS Inspection Trends — Clearer Views, Better Data: A CWI's Guide to Video Borescope Inspection (May 2026)",
+   "url": "https://www.aws.org/magazines-and-media/inspection-trends/clearer-views-better-data-a-cwis-guide-to-video-borescope-inspection/"
+  },
+  {
+   "title": "Wikipedia — Visual inspection",
+   "url": "https://en.wikipedia.org/wiki/Visual_inspection"
+  },
+  {
+   "title": "PHMSA Fact Sheet — Integrity Assessment",
+   "url": "https://primis.phmsa.dot.gov/stakeholder-comms/factsheets/fsintegrityassessment"
+  },
+  {
+   "title": "49 CFR 195.452 — Pipeline integrity management in high consequence areas (eCFR)",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-F/section-195.452"
+  },
+  {
+   "title": "Eddyfi Technologies — Inspecting aboveground storage tanks from top to bottom (vendor application article)",
+   "url": "https://blog.eddyfi.com/en/inspecting-aboveground-storage-tanks-from-top-to-bottom"
+  }
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "slug": "decibel",
+ "term": "Decibel (dB)",
+ "updated": "2026-12-21",
+ "category": "Ultrasonic testing",
+ "title": "Decibel (dB) in Ultrasonic Testing: Gain, Amplitude Ratios and Worked Calculations",
+ "metaTitle": "Decibel (dB) in Ultrasonic Testing: Formula & Examples",
+ "description": "How decibels work in UT: dB = 20 log10(A2/A1), what 6 dB and 20 dB mean, gain settings, DAC and 6 dB drop sizing, with worked calculations.",
+ "shortDefinition": "In ultrasonic testing a **decibel (dB)** compares two echo amplitudes on a logarithmic scale: dB = 20 log10(A2/A1), where A1 is the reference amplitude [1][2]. A positive value means a stronger signal or more gain; a negative value means a weaker signal or loss [1]. Every 6 dB roughly halves or doubles amplitude, and 20 dB is a factor of ten. Flaw detector gain, DAC curves, attenuation and 6 dB drop sizing are all expressed in dB [3][5].",
+ "keyFacts": [
+  {
+   "label": "Formula",
+   "value": "dB = 20 log10(A2/A1) for amplitudes, pressures or voltages [1][2]"
+  },
+  {
+   "label": "Rules of thumb",
+   "value": "+6 dB ≈ ×2, −6 dB ≈ ×0.5, +20 dB = ×10, −14 dB ≈ 20% [1][6]"
+  },
+  {
+   "label": "Instrument gain",
+   "value": "Flaw detector receivers typically offer 100 dB of gain or more [3]"
+  },
+  {
+   "label": "Sizing",
+   "value": "6 dB drop = half of maximum echo amplitude [5]"
+  },
+  {
+   "label": "Attenuation",
+   "value": "About 0.02–0.03 dB per mm for a 4 MHz signal in steel [5]"
+  },
+  {
+   "label": "Gain accuracy",
+   "value": "ASTM E317 covers accuracy of calibrated gain controls [4]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What a decibel is and why UT uses it",
+   "paragraphs": [
+    "A decibel is not a unit of loudness in ultrasonic testing. It is a ratio. Waygate Technologies puts it plainly: the decibel means nothing other than 20 times the base-10 logarithm of a ratio, and in UT that ratio is usually between two sound pressure amplitudes or two electrical signal voltages [1][2]. Because the echo height on an A-scan is proportional to the received voltage, a dB value tells the inspector how much larger or smaller one echo is than another, or how much the receiver has amplified a signal.",
+    "Echo amplitudes in a single examination can span a very wide range. A back-wall echo from a thin plate may be thousands of times stronger than the echo from a small crack at the far end of a long sound path. Writing those ratios as plain numbers is awkward. On a logarithmic scale the same range becomes a manageable set of values, and the arithmetic becomes simpler: multiplying ratios turns into adding decibels, and dividing turns into subtracting them [2]. That is why gain controls, attenuation figures, transducer bandwidth limits and sizing rules in UT are all written in dB.",
+    "The sign carries meaning. A positive dB value means the signal is stronger than the reference, or that the receiver is amplifying; a negative value means the signal is weaker, or that energy has been lost along the way [1]. Reversing the sign of a dB value reverses the ratio, so +9.5 dB and −9.5 dB describe the same factor of three in opposite directions [1][2]."
+   ]
+  },
+  {
+   "id": "formula",
+   "h2": "The formula: 20 log for amplitude, 10 log for power",
+   "paragraphs": [
+    "For amplitude-type quantities such as sound pressure, voltage or screen height, the definition is dB = 20 log10(A2/A1), where A2 is the measured amplitude and A1 the reference [1]. To go the other way, the ratio is A2/A1 = 10^(dB/20). Waygate's own examples show how this works: a pressure three times the reference gives 20 log10(3), about +9.5 dB; one third of the reference gives about −9.5 dB; and a 3 dB voltage ratio corresponds to a factor of about 1.41 [1].",
+    "The factor 20 comes from the link between amplitude and power. Acoustic intensity and electrical power scale with the square of amplitude, and the power form of the decibel is 10 log10(P2/P1). Squaring the amplitude ratio inside the logarithm doubles the multiplier, giving 20 log10. The practical consequence is simple: when a UT procedure or instrument quotes dB, it is almost always the amplitude form, and the 20 log rule applies.",
+    "Attenuation is sometimes quoted in nepers rather than decibels. Evident notes that attenuation is commonly expressed in nepers per centimetre [7]. One neper corresponds to 20 log10(e), about 8.686 dB, so a value of 0.01 Np/cm is roughly 0.087 dB/cm. Check which unit a data sheet uses before comparing materials."
+   ],
+   "table": {
+    "caption": "Common dB values and the amplitude ratios they represent (20 log10 rule)",
+    "head": [
+     "dB",
+     "Amplitude ratio A2/A1",
+     "What it looks like on the screen"
+    ],
+    "rows": [
+     [
+      "+20",
+      "10",
+      "An echo at 8% screen height rises to 80%"
+     ],
+     [
+      "+12",
+      "about 4.0",
+      "Two 6 dB steps: double, then double again"
+     ],
+     [
+      "+9.5",
+      "about 3.0",
+      "Waygate's worked example for a pressure ratio of three [1]"
+     ],
+     [
+      "+6",
+      "about 2.0",
+      "An echo at 40% rises to about 80%"
+     ],
+     [
+      "+3",
+      "about 1.41",
+      "Waygate's worked example for a voltage ratio [1]"
+     ],
+     [
+      "0",
+      "1",
+      "Same height as the reference"
+     ],
+     [
+      "−6",
+      "about 0.5",
+      "Half amplitude; the 6 dB drop point used in sizing [5]"
+     ],
+     [
+      "−14",
+      "about 0.2",
+      "20% of peak, the level ASTM E1065 work uses for pulse duration [6]"
+     ],
+     [
+      "−20",
+      "0.1",
+      "One tenth"
+     ],
+     [
+      "−40",
+      "0.01",
+      "1% of peak [6]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "gain",
+   "h2": "Gain on a flaw detector",
+   "paragraphs": [
+    "The receiver section of a flaw detector amplifies the returning echoes so they can be displayed and measured. Evident describes receiver gain as typically 100 dB or more, which is a voltage range of 100,000 to one [3]. Gain is often split into a base or reference setting and a separate adjustable setting, so an inspector can lock the calibrated reference and add scanning gain on top of it [3]. Adjusting gain in decibels changes how visible echoes are on the display and lets the inspector set sensitivity for flaws of different sizes and depths [2].",
+    "Gain is added, not multiplied, in everyday use. If a reference echo is set to 80% full screen height at 42 dB and the procedure calls for scanning at reference plus 6 dB, the instrument is set to 48 dB. Every echo on the screen is then about twice the height it would have at the reference level. If an echo saturates at 100% screen height, its amplitude cannot be read; the inspector reduces gain until the peak is back on scale and works out the difference.",
+    "Because so much depends on the gain control being correct, the accuracy of calibrated gain controls is one of the five performance characteristics covered by ASTM E317, alongside horizontal and vertical linearity, resolution, and sensitivity and noise [4]. ASTM E317 sets no pass or fail limits itself; the user or the referencing code chooses them [4]. A gain control that adds 5.4 dB when it reads 6 dB will make every amplitude-based decision on that job slightly wrong."
+   ]
+  },
+  {
+   "id": "worked",
+   "h2": "Worked examples inspectors use every day",
+   "paragraphs": [
+    "**Example 1: comparing an indication with the reference.** A reference reflector is set to 80% screen height at 40.0 dB. During scanning, an indication peaks at 100% screen height at 46.0 dB. First bring the indication back on scale: to move it from 100% to 80% needs 20 log10(80/100) = −1.9 dB, so it would read 80% at 44.1 dB. The indication reaches the reference height with 4.1 dB more gain than the reference needed, so its amplitude is 4.1 dB below the reference, about 62% of it.",
+    "**Example 2: reading the screen without touching gain.** At constant gain, the reference echo is at 80% and an indication at 40%. The ratio is 0.5, and 20 log10(0.5) = −6.0 dB. The indication is 6 dB below the reference. This works only if the instrument's vertical linearity has been checked, which is why linearity appears in ASTM E317 [4].",
+    "**Example 3: from dB back to a ratio.** A procedure states that indications at −14 dB relative to the reference are to be recorded. The ratio is 10^(−14/20), about 0.20, so the recording threshold is about 20% of the reference height. Waygate works the same value as −20 dB plus 6 dB, a factor of 0.1 doubled to about 0.2 [1].",
+    "**Example 4: interface loss.** Evident's transducer notes give a transmission figure of about −9.13 dB for sound passing from water into 1020 steel [6]. Converting, 10^(−9.13/20) ≈ 0.35, so roughly a third of the incident pressure amplitude crosses the boundary. The same notes give the back-wall echo for steel immersed in water as about −0.57 dB, a ratio of about 0.94 [6]."
+   ]
+  },
+  {
+   "id": "attenuation",
+   "h2": "Attenuation, sound path and DAC",
+   "paragraphs": [
+    "Sound weakens as it travels because of beam spread, absorption and scattering. Absorption increases linearly with frequency and scattering also rises with frequency [7]. TWI gives a typical figure of about 0.02 to 0.03 dB per millimetre for a 4 MHz signal in steel [5]. Over a 100 mm metal path in pulse-echo, sound travels 200 mm in total, so at 0.025 dB/mm the material loss alone is about 5 dB, a factor of roughly 0.56. Beam spread adds further loss with distance.",
+    "Because echoes from equal reflectors get smaller with depth, codes use a distance amplitude correction (DAC) curve. TWI describes building it by plotting the signal heights from reference reflectors at known distances and joining the peaks; a 3 mm diameter flat-bottomed hole is one typical reference reflector, and each probe needs its own curve [5]. Indications are then reported as so many dB above or below DAC. Recording and acceptance levels in standards such as ISO 11666 are set relative to such a reference level [5].",
+    "Some procedures add a transfer correction when the reference block and the component differ in surface condition or curvature. The idea is the same dB arithmetic: compare a similar echo on block and part at the same gain, and add the difference to the scanning gain. The procedure defines how it is measured and applied."
+   ]
+  },
+  {
+   "id": "sizing",
+   "h2": "The 6 dB drop and other dB-based sizing",
+   "paragraphs": [
+    "Length and height sizing often use a dB drop from the maximum echo. In the 6 dB drop technique the probe is moved to find the maximum amplitude from the reflector, then moved until the signal has fallen by 6 dB, and that position is marked; the length or height is derived from the marked positions [5]. A 6 dB drop is half the peak amplitude, so in effect the inspector is finding where the beam centre leaves the reflector edge.",
+    "Manual sizing has limits. TWI puts the accuracy of conventional manually scanned pulse-echo inspection by a competent operator at around ±2 mm [5]. Other drop levels, such as 20 dB, are written into some procedures to locate the beam edge rather than its centre; the procedure, not the inspector, chooses the level, and the report should state which was used."
+   ]
+  },
+  {
+   "id": "transducer",
+   "h2": "Decibels in transducer and pulse specifications",
+   "paragraphs": [
+    "Transducer data sheets also speak in decibels. Bandwidth is the part of the frequency response that falls within specified amplitude limits and is quoted at the −6 dB (half amplitude) points [8]. Waveform duration is measured in microseconds at a stated level below the peak; Evident's notes use −14 dB (20% of peak) and −40 dB (1% of peak) levels, following ASTM E1065 practice [6]. ASTM E1065 covers measuring the acoustic and electrical responses of search units, including frequency and time response, for incoming inspection and periodic checks [9].",
+    "High-frequency work shows the same scale at work. Evident's application note on high-frequency transducers recommends a receiver bandwidth of at least twice the received centre frequency and describes heavily damped broadband probes with −6 dB bandwidths of 70% to 110% [10]."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common mistakes with dB",
+   "bullets": [
+    "Using 10 log instead of 20 log for echo heights, which halves every answer.",
+    "Adding percentages instead of decibels: 6 dB plus 6 dB is 12 dB (four times), not 12% of anything.",
+    "Reading amplitude from a saturated echo at 100% screen height instead of reducing gain to bring the peak on scale.",
+    "Comparing amplitudes from two probes or two instruments without a common reference; TWI notes each probe needs its own DAC curve [5].",
+    "Forgetting that reversing the sign reverses the ratio [1].",
+    "Trusting the gain control without a periodic check of gain accuracy and linearity [4]."
+   ],
+   "paragraphs": [
+    "Most dB errors in reports come from arithmetic rather than physics. A short worked line in the report, such as 'reference 80% at 40.0 dB; indication 80% at 44.1 dB; −4.1 dB to reference', lets a reviewer check the result in seconds."
+   ]
+  },
+  {
+   "id": "training",
+   "h2": "Where dB skills are taught and checked",
+   "paragraphs": [
+    "Decibel arithmetic is part of every UT Level I and Level II syllabus, and it comes up again in practical examinations where candidates set reference levels and report indications in dB. Technicians who want to refresh the theory can use [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online). Employers writing scanning sensitivity, recording levels and transfer correction into their own documents can get help with [NDT procedure writing](https://atlantisndt.com/consulting/ndt-technical-procedure-development), so that every inspector applies the same dB rules in the same way.",
+    "Once a procedure is in place, NDT-Connect's free [UT calculators](/tools) help with routine conversions, and the [digital NDT reporting tool](/free-tools/digital-ndt-reporting) gives a consistent place to record reference gain, scanning gain and indication amplitudes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the dB formula in ultrasonic testing?",
+   "a": "dB = 20 log10(A2/A1), where A2 is the measured amplitude and A1 the reference amplitude [1][2]."
+  },
+  {
+   "q": "How much is 6 dB in ultrasonic testing?",
+   "a": "About a factor of two in amplitude. +6 dB doubles echo height and −6 dB halves it; the 6 dB drop sizing method uses the half-amplitude point [5]."
+  },
+  {
+   "q": "How many times bigger is 20 dB?",
+   "a": "Ten times in amplitude, because 10^(20/20) = 10. 40 dB is a factor of one hundred, and −40 dB is 1% [6]."
+  },
+  {
+   "q": "Why does UT use 20 log and not 10 log?",
+   "a": "UT compares amplitudes such as pressure or voltage, and power scales with amplitude squared, so the amplitude form uses 20 log10 [1]."
+  },
+  {
+   "q": "What does negative dB mean on a flaw detector?",
+   "a": "A signal weaker than the reference, or a loss such as attenuation; positive dB means amplification or a stronger signal [1]."
+  },
+  {
+   "q": "How much gain does a flaw detector have?",
+   "a": "Evident describes typical receiver gain of 100 dB or more [3]."
+  },
+  {
+   "q": "How is gain accuracy checked?",
+   "a": "ASTM E317 includes accuracy of calibrated gain controls among the performance characteristics it covers; the code or user sets the limits [4]."
+  },
+  {
+   "q": "What is dB above DAC?",
+   "a": "How far an indication's amplitude is above (positive) or below (negative) the distance amplitude correction curve built from reference reflectors [5]."
+  }
+ ],
+ "references": [
+  {
+   "title": "Waygate Technologies — What is the decibel system in ultrasound?",
+   "url": "https://www.waygatetechnologies.com/blog/what-decibel-system-ultrasound"
+  },
+  {
+   "title": "Waygate Technologies — How does the decibel system work in ultrasonic testing of materials?",
+   "url": "https://www.waygatetechnologies.com/blog/how-does-decibel-system-work-ultrasonic-testing-materials"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 3.4: Pulser and receiver operation",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/pulser-and-receiver"
+  },
+  {
+   "title": "ASTM E317-21 — Evaluating performance characteristics of ultrasonic pulse-echo testing instruments and systems",
+   "url": "https://store.astm.org/e0317-21.html"
+  },
+  {
+   "title": "TWI Job Knowledge — Ultrasonic examination, part 2",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-2-128"
+  },
+  {
+   "title": "Evident (Olympus) — Ultrasonic transducers technical notes (PDF copy)",
+   "url": "https://electronics.physics.helsinki.fi/wp-content/uploads/2019/10/UT-technotes.pdf"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 2.5: Wave front dynamics",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/wave-front"
+  },
+  {
+   "title": "Evident — A review of conventional beam characteristics",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/transducers/characteristics"
+  },
+  {
+   "title": "ASTM E1065/E1065M-20 — Evaluating characteristics of ultrasonic search units",
+   "url": "https://www.astm.org/e1065_e1065m-20.html"
+  },
+  {
+   "title": "Evident — Application considerations in specifying high-frequency ultrasonic transducers",
+   "url": "https://ims.evidentscientific.com/en/applications/high-frequency"
+  }
+ ],
+ "related": [
+  {
+   "label": "Attenuation",
+   "href": "/glossary/attenuation"
+  },
+  {
+   "label": "Amplitude",
+   "href": "/glossary/amplitude"
+  },
+  {
+   "label": "Calibration block",
+   "href": "/glossary/calibration-block"
+  },
+  {
+   "label": "UT flaw detector checks to ASTM E317",
+   "href": "/blog/ut-flaw-detector-performance-checks-astm-e317"
+  },
+  {
+   "label": "Pulse length",
+   "href": "/glossary/pulse-length"
+  },
+  {
+   "label": "Free UT tools",
+   "href": "/tools"
+  }
+ ]
+}

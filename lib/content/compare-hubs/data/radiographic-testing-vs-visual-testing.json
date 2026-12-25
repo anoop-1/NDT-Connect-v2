@@ -1,0 +1,295 @@
+{
+ "slug": "radiographic-testing-vs-visual-testing",
+ "methodA": "Radiographic Testing",
+ "methodB": "Visual Testing",
+ "shortA": "RT",
+ "shortB": "VT",
+ "updated": "2026-12-21",
+ "title": "Radiographic Testing vs Visual Testing: Inside the Weld vs On the Surface",
+ "metaTitle": "RT vs VT: Radiographic vs Visual Testing of Welds",
+ "description": "Radiographic vs visual testing compared: what each finds in welds, records, radiation safety (10 CFR 34), standards and why VT always comes before RT.",
+ "quickAnswer": "Use **visual testing (VT)** on every weld and component first: it checks the surface you can see — profile, undercut, surface porosity, cracks, misalignment, burn-through at a root reached by borescope [6]. Use **radiographic testing (RT)** when you need to see inside the weld or casting for volumetric flaws, with a film or digital image as a lasting record [1][2]. RT struggles with planar cracks and laminations that are not aligned with the beam [2], and it brings radiation safety controls such as licensed, certified radiographers and the two-person rule [3]. The two are not alternatives: VT screens and accepts the surface, RT examines the volume.",
+ "keyFacts": [
+  {
+   "label": "What RT shows",
+   "value": "Density differences on film or a digital detector that let a trained interpreter estimate a flaw's type, size and location [2]."
+  },
+  {
+   "label": "RT weak spot",
+   "value": "Delaminations and planar cracks are difficult to detect with radiography [2]."
+  },
+  {
+   "label": "RT film guide",
+   "value": "ASTM E94/E94M covers film radiography practice; it sets no acceptance criteria and does not cover personnel radiation protection [1]."
+  },
+  {
+   "label": "RT people rules (US)",
+   "value": "10 CFR 34.43: training, at least 2 months on-the-job training and certification before acting as a radiographer [3]."
+  },
+  {
+   "label": "VT tools",
+   "value": "Direct viewing plus borescopes, videoscopes and fiberscopes for confined areas, with images recorded [5]."
+  },
+  {
+   "label": "VT weak spot",
+   "value": "Human inspection is time-intensive and error-prone without discipline [4]; lighting is the most critical factor in borescope work [6]."
+  }
+ ],
+ "matrix": {
+  "caption": "Radiographic testing vs visual testing — practical comparison for weld and casting inspection",
+  "rows": [
+   [
+    "What it examines",
+    "The volume of the part along the beam path [2]",
+    "The accessible surface, directly or through remote optics [5]"
+   ],
+   [
+    "Flaws best found",
+    "Volumetric internal flaws; type, size and location estimated from film density [2]",
+    "Surface conditions: profile, surface porosity, cracks, burn-through, incomplete penetration at a visible root [6]"
+   ],
+   [
+    "Flaws often missed",
+    "Planar cracks and delaminations not aligned with the beam [2]",
+    "Anything below the surface"
+   ],
+   [
+    "Record",
+    "Film or digital image that other interpreters can review later [2]",
+    "Written report; photos or borescope images if captured and labelled [6]"
+   ],
+   [
+    "Equipment",
+    "X-ray tube or Ir-192 / Co-60 source, film or digital detector [2]",
+    "Light, gauges, magnifiers, borescopes [5]"
+   ],
+   [
+    "Safety controls",
+    "Licensing, cleared area, survey meters, dosimetry; two-person rule in the field [3][2]",
+    "Normal site safety; confined-space rules where remote tools are used"
+   ],
+   [
+    "Personnel (US)",
+    "Radiographer training, OJT and certification under 10 CFR 34.43 [3]",
+    "Qualified to the employer's written practice and the referencing code"
+   ],
+   [
+    "Acceptance criteria",
+    "From the product specification or contract; E94 lists reference radiographs only [1]",
+    "From the referencing code or specification"
+   ],
+   [
+    "Cost and speed",
+    "Exposure, processing and interpretation per joint; site disruption from the controlled area",
+    "Lowest cost per joint; done during and after welding"
+   ]
+  ]
+ },
+ "chooseA": [
+  "The code or contract requires volumetric examination of butt welds or castings, and radiography is the named method.",
+  "You need a lasting image of the weld volume that a second interpreter, client or auditor can review [2].",
+  "The concern is internal porosity, slag or incomplete fusion that cannot be seen from the surface.",
+  "Access is from both sides of the joint and the site can be cleared to set up a controlled radiation area [2][3]."
+ ],
+ "chooseB": [
+  "Every weld needs a surface check for profile, undercut, overlap, surface porosity, spatter and cracks before any other method is applied.",
+  "You need to check a pipe root or internal surface through an access port, using a borescope with recorded images [6][5].",
+  "The inspection is during fit-up and welding, where problems are cheapest to fix.",
+  "The structure is in service and the question is about visible condition: corrosion, coating damage, deformation, leaks."
+ ],
+ "sections": [
+  {
+   "id": "not-alternatives",
+   "h2": "Why RT and VT are partners, not rivals",
+   "paragraphs": [
+    "Visual testing and radiographic testing sit at opposite ends of the weld inspection sequence. VT is applied to every weld: it is cheap, immediate and catches the surface problems that make a weld unacceptable before anyone spends money looking inside it. RT is applied to the welds a code or contract selects for volumetric examination, and looks for flaws hidden in the volume.",
+    "Doing RT without VT wastes film or detector time on welds that would have failed on undercut, excessive reinforcement or surface cracks. Doing VT without RT, where RT is required, leaves the internal volume unexamined. The searcher asking \"RT vs VT\" is usually trying to understand why both appear on an inspection and test plan, or whether a visual examination can be accepted in place of radiography. The second answer is no, unless the code governing the weld says so.",
+    "The practical question is therefore not which method to choose, but how much of each, in what order, and who does it."
+   ]
+  },
+  {
+   "id": "how-rt-works",
+   "h2": "How radiography works and what it reveals",
+   "paragraphs": [
+    "Radiography passes X-rays or gamma rays through the part onto film or a digital detector. X-ray generators produce radiation by applying high voltage across a tube; iridium-192 and cobalt-60 are the most common gamma sources, and isotopes cannot be switched off, so they need shielded containers and licensing [2]. Variations in film density let a trained radiographer estimate a defect's type, size and location, and the image is a semi-permanent record that more interpreters can review [2]. Industry is moving from film to digital detectors [2].",
+    "ASTM E94/E94M is the guide for film radiography practice: material types, techniques, film selection, processing, viewing, storage and records [1]. It points to separate standards for digital radiography, does not cover personnel radiation protection, does not set acceptance criteria, and lists reference radiographs only [1]. It also states that image quality is consistent only if geometry, film, filtration and viewing are controlled and maintained [1].",
+    "Radiography's blind spot is orientation. Delaminations and planar cracks are difficult to detect, particularly to an untrained eye [2], because a tight crack lying across the beam changes the transmitted thickness very little. Pipe welds often need double-wall techniques when only the outside is accessible, and these take longer than single-wall panoramic exposures [2]."
+   ]
+  },
+  {
+   "id": "how-vt-works",
+   "h2": "How visual testing works and why discipline matters",
+   "paragraphs": [
+    "Visual testing uses the eye, aided by lighting, magnifiers, mirrors, weld gauges and remote tools. Borescopes, videoscopes and fiberscopes take the inspection into confined or hazardous spaces, and images can be viewed live and recorded for later assessment [5]. On welds, borescopes help inspectors identify porosity, incomplete penetration and burn-through at the root and verify root integrity without destructive testing [6].",
+    "VT's weakness is the human factor. Inspection by eye is time-intensive and error-prone; one widely cited study of integrated-circuit inspectors found a 23% false negative rate [4]. Good practice counters that: the AWS article for welding inspectors calls lighting the single most critical factor in borescope work, recommends three to four images of each relevant indication from different angles or lighting, and requires labels with date, weld number, clock position and view direction [6].",
+    "VT cannot see below the surface, and some surface indications need confirmation. Where a fine crack is suspected, a penetrant examination can confirm a surface-breaking discontinuity on nonporous material [7]; on ferromagnetic welds magnetic particle testing plays the same role. Welding inspectors preparing for certification cover this sequence in [AWS CWI exam preparation](https://atlantisndt.com/aws-cwi-training)."
+   ]
+  },
+  {
+   "id": "sequence",
+   "h2": "A typical weld inspection sequence",
+   "paragraphs": [
+    "On a fabrication or piping job, the two methods usually fall into a fixed order. The welding inspector checks fit-up and preparation, monitors welding, then examines the finished weld visually. Only welds that pass visual go on to radiography or another volumetric method, and repairs go back through VT before they are re-radiographed.",
+    "That order saves money and reduces radiation exposure on site. Every rejected weld caught visually is one fewer exposure, one fewer controlled area and one fewer interpretation."
+   ],
+   "table": {
+    "caption": "Example sequence for a butt weld selected for radiography",
+    "head": [
+     "Stage",
+     "Method",
+     "Purpose"
+    ],
+    "rows": [
+     [
+      "Fit-up",
+      "VT with gauges",
+      "Joint geometry, alignment and cleanliness before welding"
+     ],
+     [
+      "Root pass",
+      "VT, borescope where the inside is inaccessible [6]",
+      "Root fusion, burn-through, internal profile"
+     ],
+     [
+      "Final weld",
+      "VT",
+      "Profile, undercut, surface porosity, cracks"
+     ],
+     [
+      "Volumetric",
+      "RT to the written technique [1]",
+      "Internal porosity, slag, incomplete fusion"
+     ],
+     [
+      "Repair",
+      "VT, surface method if needed [7], then RT again",
+      "Confirm removal and acceptable repair"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "safety",
+   "h2": "Radiation safety changes how and when RT is done",
+   "paragraphs": [
+    "Radiography carries controls that VT does not. In the United States, 10 CFR Part 34 sets licensing and radiation safety requirements for industrial radiography with sealed sources [3]. Before acting as a radiographer, a person must complete the required training, at least two months of on-the-job training and certification by a certifying entity; assistants need instruction and written and practical tests; refresher training is due at intervals not exceeding 12 months [3].",
+    "In the field, radiography may not be performed if only one qualified individual is present: the radiographer must be accompanied by another qualified person who can observe and give immediate help [3]. Survey instruments must be calibrated at intervals not exceeding six months, and after each exposure the device and guide tube must be surveyed to confirm the source has returned to its shielded position [3]. The area around the exposure is cleared of other people beforehand [2].",
+    "These controls are why radiography on a busy site is often scheduled at night or during shutdown windows, and why other volumetric methods are sometimes chosen where the code allows. Evident notes that ultrasonic testing offers better depth penetration than eddy current methods [8]; UT is the usual volumetric alternative to RT where a code permits it. Visual testing needs none of these controls, which is another reason to finish it before the radiographers arrive."
+   ]
+  },
+  {
+   "id": "records",
+   "h2": "Records, review and who signs",
+   "paragraphs": [
+    "A radiograph is a record that can be re-read; a visual report is only as good as what the inspector wrote and photographed. Owners and clients increasingly ask for both to be stored against the weld map: the VT report with labelled photos and the RT images with the interpreter's report. ASTM E94 includes inspection records in its scope [1], and borescope images become useful evidence only when each one is labelled so it cannot be confused with another weld [6].",
+    "Acceptance comes from the governing code or product specification, not from the method standard [1]. The reader of a radiograph and the visual inspector should both be qualified under the employer's written practice. Where a company needs an independent review of radiographic technique sheets or interpretation, [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) support is one route; new technicians usually begin with structured [NDT training](https://atlantisndt.com/training) before supervised field work."
+   ]
+  },
+  {
+   "id": "in-service",
+   "h2": "In-service equipment and castings",
+   "paragraphs": [
+    "Outside new construction the balance shifts. On operating plant, VT is the backbone of external inspections: corrosion, coating breakdown, leaks, deformation and support damage are all visual findings, and remote optics extend the look into vessels and piping through small openings [5]. Radiography appears in-service mainly as profile radiography of small-bore piping or to look at specific features, and every exposure brings the same radiation controls as in construction [3].",
+    "Castings are the other place where RT earns its keep, because shrinkage and gas porosity sit inside the section. E94 lists reference radiograph documents for castings as well as welds [1], but the purchase specification still decides what is acceptable."
+   ]
+  },
+  {
+   "id": "choosing",
+   "h2": "How to scope RT and VT on a contract",
+   "paragraphs": [
+    "State the visual examination requirement for every weld, the acceptance standard and the tools required, including borescopes where roots cannot be seen. State which welds receive radiography, the percentage or selection rule, the technique (single-wall or double-wall, film or digital), the image quality requirements and the acceptance standard. State that repairs go through VT before re-examination.",
+    "Ask RT providers for their license, radiographer certifications and site radiation safety plan [3]. Ask VT providers how inspectors are qualified, what lighting and gauges they use and how images are labelled and stored [6]. Store both results against the same weld numbers so the final dossier reads as one inspection, not two."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can visual testing replace radiography?",
+   "a": "Only if the governing code allows it for that weld. VT examines the surface; RT examines the volume and leaves a reviewable image [2]. Where volumetric examination is required, VT alone does not meet it."
+  },
+  {
+   "q": "Why is VT done before RT?",
+   "a": "Surface defects that fail a weld visually do not need radiography, and catching them first saves exposures, site disruption and repair cycles. Repairs then return to VT before re-radiography."
+  },
+  {
+   "q": "What does radiography miss?",
+   "a": "Delaminations and planar cracks are difficult to detect, especially when not aligned with the beam [2]. Surface profile problems are better judged visually."
+  },
+  {
+   "q": "Does ASTM E94 give accept or reject criteria?",
+   "a": "No. E94 is a practice guide for film radiography and lists reference radiographs; acceptance comes from the product specification or contract [1]."
+  },
+  {
+   "q": "Who can perform industrial radiography in the US?",
+   "a": "Radiographers who meet 10 CFR 34.43 — training, at least two months of OJT and certification — working with at least one other qualified person in the field [3]."
+  },
+  {
+   "q": "Can a borescope inspection count as visual testing?",
+   "a": "Yes, remote visual inspection with borescopes, videoscopes or fiberscopes extends VT to confined areas [5]; welding inspectors use it to verify roots [6]."
+  },
+  {
+   "q": "Is digital radiography the same as film radiography?",
+   "a": "The physics is the same, but the detector differs; E94 covers film and points to other standards for digital methods [1]. Industry is moving toward digital detectors [2]."
+  }
+ ],
+ "related": [
+  {
+   "label": "Radiographic testing vs phased array UT",
+   "href": "/compare/radiographic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "Penetrant vs visual testing",
+   "href": "/compare/penetrant-testing-vs-visual-testing"
+  },
+  {
+   "label": "Penetrameter (IQI) — glossary",
+   "href": "/glossary/penetrameter"
+  },
+  {
+   "label": "Weld profile — glossary",
+   "href": "/glossary/weld-profile"
+  },
+  {
+   "label": "RT survey meter calibration records",
+   "href": "/blog/rt-survey-meter-calibration-records"
+  },
+  {
+   "label": "Slag inclusion — glossary",
+   "href": "/glossary/slag-inclusion"
+  }
+ ],
+ "references": [
+  {
+   "title": "ASTM E94/E94M-17, Standard Guide for Radiographic Examination Using Industrial Radiographic Film — scope",
+   "url": "https://store.astm.org/e0094_e0094m-17.html"
+  },
+  {
+   "title": "Wikipedia — Industrial radiography",
+   "url": "https://en.wikipedia.org/wiki/Industrial_radiography"
+  },
+  {
+   "title": "10 CFR Part 34 — Licenses for Industrial Radiography and Radiation Safety Requirements (eCFR)",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34"
+  },
+  {
+   "title": "Wikipedia — Visual inspection",
+   "url": "https://en.wikipedia.org/wiki/Visual_inspection"
+  },
+  {
+   "title": "Evident — Remote Visual Inspection (RVI)",
+   "url": "https://ims.evidentscientific.com/en/learn/remote-visual-inspection"
+  },
+  {
+   "title": "AWS Inspection Trends — Clearer Views, Better Data: A CWI's Guide to Video Borescope Inspection (May 2026)",
+   "url": "https://www.aws.org/magazines-and-media/inspection-trends/clearer-views-better-data-a-cwis-guide-to-video-borescope-inspection/"
+  },
+  {
+   "title": "ASTM E165/E165M-23, Standard Practice for Liquid Penetrant Testing for General Industry — scope",
+   "url": "https://store.astm.org/e0165_e0165m-23.html"
+  },
+  {
+   "title": "Evident — Introduction to Eddy Current Testing",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/eca-tutorial/intro"
+  }
+ ]
+}

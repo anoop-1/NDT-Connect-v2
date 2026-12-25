@@ -1,0 +1,263 @@
+{
+ "slug": "heat-affected-zone",
+ "term": "Heat-affected zone (HAZ)",
+ "updated": "2026-12-21",
+ "category": "Welding and metallurgy",
+ "title": "Heat-Affected Zone (HAZ): What It Is, Why It Cracks and How to Inspect It",
+ "metaTitle": "Heat-Affected Zone (HAZ) in Welding Explained",
+ "description": "The heat-affected zone is base metal changed, not melted, by welding heat. Its sub-zones, hardness, cracking risks and where NDT should look.",
+ "shortDefinition": "The **heat-affected zone (HAZ)** is the band of base metal next to a weld or thermal cut that did not melt but had its microstructure and properties changed by the heat [1]. In conventional steels it runs from a grain-coarsened zone at the fusion line through grain-refined, intercritically heated and tempered zones [1]. It is often where failures start, because hydrogen cracks, brittle zones and corrosion attack tend to concentrate there [1][2][3].",
+ "keyFacts": [
+  {
+   "label": "Definition",
+   "value": "Non-melted metal whose properties were changed by welding or cutting heat [1]"
+  },
+  {
+   "label": "Width drivers",
+   "value": "Heat input, travel speed, joint geometry and the metal's thermal diffusivity [1]"
+  },
+  {
+   "label": "Steel sub-zones",
+   "value": "Grain coarsened, grain refined, intercritically heated, tempered [1]"
+  },
+  {
+   "label": "Main cracking risk",
+   "value": "Hydrogen (cold) cracking, usually starting in the HAZ of C-Mn steels [3]"
+  },
+  {
+   "label": "Toughness risk",
+   "value": "Local brittle zones in the grain-coarsened HAZ of multipass welds [2]"
+  },
+  {
+   "label": "Stainless risk",
+   "value": "Sensitisation: chromium carbides drop local chromium below 10.5% [1]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What the heat-affected zone is",
+   "paragraphs": [
+    "Every fusion weld has three regions that matter to an inspector: the weld metal that melted and solidified, the unaffected base metal far from the joint, and the band between them that was heated hot enough to change but not hot enough to melt. That band is the heat-affected zone. TWI defines it as a non-melted area of metal that has undergone changes in material properties as a result of being exposed to high temperatures, most often from welding or high-heat cutting [1].",
+    "The HAZ has no clean outer edge. Close to the fusion line the metal saw temperatures just below its melting range; a few millimetres away it saw only a modest temperature rise. Each point along that gradient went through its own heating and cooling cycle, so the HAZ is really a series of overlapping metallurgical zones rather than one uniform layer. On a polished and etched macro section the HAZ shows as a darker or differently textured band hugging the fusion boundary, which is how welding engineers measure its width and check hardness traverses.",
+    "For NDT people the HAZ matters for a simple reason: TWI notes it is often an area where failures can occur [1]. Many of the cracks that inspectors are asked to find, from hydrogen cracks at the weld toe to reheat cracks and intergranular stress corrosion, start in this band, not in the weld metal itself."
+   ]
+  },
+  {
+   "id": "size",
+   "h2": "What controls the size of the HAZ",
+   "paragraphs": [
+    "The width of the HAZ depends on how much heat goes in, how long it stays and how quickly the material conducts it away. TWI identifies thermal diffusivity, which combines thermal conductivity, density and specific heat, as the governing material property: high diffusivity means faster cooling and a narrower HAZ [1]. In welding, low heat input gives a smaller HAZ and slower travel speed gives a larger one, while joint geometry changes the heat sink [1].",
+    "Thermal cutting creates a HAZ too, and the processes rank clearly. TWI lists shearing and waterjet cutting as producing no HAZ, laser cutting a small one, plasma an intermediate one and oxyacetylene the widest [1]. That ranking matters when a fabricator flame-cuts a bevel and then welds it: the cut edge already carries a heat-affected layer before the first weld pass is laid."
+   ],
+   "table": {
+    "caption": "How welding and cutting choices change HAZ width",
+    "head": [
+     "Factor",
+     "Narrower HAZ",
+     "Wider HAZ"
+    ],
+    "rows": [
+     [
+      "Heat input",
+      "Low heat input [1]",
+      "High heat input"
+     ],
+     [
+      "Travel speed",
+      "Faster travel",
+      "Slower travel [1]"
+     ],
+     [
+      "Material",
+      "High thermal diffusivity [1]",
+      "Low thermal diffusivity"
+     ],
+     [
+      "Cutting process",
+      "Shear, waterjet (none), laser (small) [1]",
+      "Plasma (intermediate), oxyacetylene (widest) [1]"
+     ],
+     [
+      "Joint geometry",
+      "Thick section acting as a heat sink",
+      "Thin section, little heat sink [1]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "zones",
+   "h2": "Sub-zones of the HAZ in steel",
+   "paragraphs": [
+    "In conventional carbon and low-alloy steels, which transform between ferrite and austenite on heating, TWI describes four sub-zones moving outward from the fusion line: the grain coarsened zone, the grain refined zone, the partially transformed or intercritically heated zone, and the tempered zone [1]. Materials with no solid-state phase change, such as austenitic stainless steels and many aluminium alloys, show a grain growth zone and a recrystallised zone instead, sometimes with a tempered zone [1].",
+    "The grain-coarsened region nearest the weld is usually the most important. It was held at the highest temperature, its grains grew, and on fast cooling it can form hard, low-toughness microstructures. The grain-refined region a little further out often has good toughness because its grains were reformed fine. The intercritical region was only partly transformed and can end up with small islands of hard constituents. The outer tempered region mainly loses some of the strength from prior processing.",
+    "Multipass welding complicates this map. Each new bead reheats parts of the HAZ left by earlier beads, so one spot can be coarsened by one pass and then intercritically reheated by the next. TWI explains that local brittle zones in multipass ferritic welds are found either in the grain-coarsened HAZ or in the intercritically reheated grain-coarsened HAZ [2]."
+   ],
+   "bullets": [
+    "**Grain coarsened HAZ:** highest peak temperature, largest grains, highest hardness and crack risk [1][3]",
+    "**Grain refined HAZ:** recrystallised to fine grains, usually tough",
+    "**Intercritical HAZ:** partly transformed; in multipass welds it can host brittle zones [2]",
+    "**Tempered HAZ:** heated below transformation; mainly loss of prior strengthening [1]"
+   ]
+  },
+  {
+   "id": "properties",
+   "h2": "How properties change: hardness, strength and toughness",
+   "paragraphs": [
+    "Welding heat can raise or lower strength in the HAZ, and TWI notes it can also reduce toughness and corrosion resistance and increase susceptibility to cracking [1]. Which way it goes depends on the steel and the thermal cycle. A hardenable steel cooled quickly can form martensite in the coarse-grained region and become much harder than the parent plate. A quenched-and-tempered or thermomechanically processed plate can instead soften in the outer HAZ, losing strength that the mill put in.",
+    "Hardness is the property most often specified and checked. Welding procedure qualification for sour service, hydrogen service or high-strength steels commonly includes a hardness traverse across weld metal, HAZ and base metal on a macro section, because high HAZ hardness is a proxy for crack susceptibility. Field hardness testing on production welds uses portable rebound or ultrasonic contact impedance testers, but the readings on a narrow HAZ need careful positioning; an indent that lands in weld metal or base metal will understate the peak.",
+    "Toughness is the harder property to capture. TWI reports that local brittle zones usually give very low crack tip opening displacement (CTOD) values, typically well under 0.1 mm, and that Charpy impact testing does not normally reveal LBZ behaviour because the specimen samples a mix of microstructures [2]. Where fracture toughness of the HAZ is critical, as in offshore structures, procedure testing therefore often adds CTOD tests with the notch deliberately placed in the coarse-grained HAZ."
+   ]
+  },
+  {
+   "id": "cracking",
+   "h2": "Cracking risks in the HAZ",
+   "paragraphs": [
+    "**Hydrogen cracking** is the classic HAZ defect. TWI explains that in carbon-manganese steels these cracks normally originate in the HAZ and may extend into the weld metal, whereas in low-alloy steels the weld metal itself is more susceptible [3]. Three factors have to coincide: hydrogen from the welding process, a hard and brittle microstructure, and tensile stress on the joint [3]. Composition (carbon equivalent), thickness, restraint, poor fit-up and heat input all influence the risk, and TWI notes that steels with a carbon equivalent below 0.4 are generally not susceptible to HAZ cracking when low-hydrogen processes are used [3].",
+    "Hydrogen cracks form at or near ambient temperature and most often immediately on welding or a short time after [3]. That is why many fabrication codes and project specifications impose a hold time before final NDT on susceptible steels: an inspection performed straight after welding may pass a joint that cracks hours later. Metallographically, HAZ hydrogen cracks are usually associated with the coarse-grained region and can be intergranular, transgranular or mixed [3].",
+    "**Sensitisation** is the stainless-steel equivalent risk. TWI explains that in the HAZ of stainless steels chromium carbides can form at grain boundaries, dropping local chromium below 10.5% and leaving the boundaries open to intergranular corrosion [1]. This does not show up as a crack at fabrication; it shows up in service as grain-boundary attack along a band parallel to the weld.",
+    "Other HAZ mechanisms inspectors meet include reheat (stress relief) cracking in some creep-resistant steels during post-weld heat treatment, liquation cracking in the partially melted zone of some nickel alloys and austenitic steels, and lamellar tearing in the plate below a T-joint, which starts beside the HAZ where through-thickness strain is highest. Each has its own susceptible materials and its own preferred NDT approach."
+   ]
+  },
+  {
+   "id": "inspect",
+   "h2": "Where NDT should focus on the HAZ",
+   "paragraphs": [
+    "Because the HAZ is a thin band on each side of the weld, inspection coverage has to be planned for it explicitly rather than assumed. Weld examination volumes in most codes include the weld plus a margin of base metal on each side for exactly this reason. A UT scan plan that covers only the weld crown and root misses the toe and HAZ, which is where hydrogen cracks and fatigue cracks tend to initiate.",
+    "Each method sees HAZ problems differently. Surface methods (MT on ferritic steel, PT on austenitic or non-magnetic material) find toe cracks and HAZ cracks that break the surface. Shear-wave UT and phased array find buried cracks near the fusion line and are better than radiography at detecting planar, tight cracks oriented unfavourably to the beam of an X-ray source. Radiography records volumetric defects well but can miss tight HAZ cracks unless the beam is nearly parallel to the crack plane."
+   ],
+   "table": {
+    "caption": "Matching NDT methods to common HAZ problems",
+    "head": [
+     "HAZ problem",
+     "Typical location",
+     "Methods that suit"
+    ],
+    "rows": [
+     [
+      "Hydrogen (cold) crack",
+      "Coarse-grained HAZ, toe and underbead [3]",
+      "MT/PT if surface-breaking; angle-beam UT or PAUT if buried"
+     ],
+     [
+      "Local brittle zone",
+      "Coarse-grained or intercritically reheated HAZ [2]",
+      "Not an NDT target; found by CTOD testing in procedure qualification [2]"
+     ],
+     [
+      "Sensitisation / intergranular attack",
+      "Band in stainless HAZ parallel to weld [1]",
+      "VT and PT for surface attack; metallography or corrosion tests for confirmation"
+     ],
+     [
+      "Excess hardness",
+      "Coarse-grained HAZ",
+      "Hardness traverse on macro; portable hardness on production welds"
+     ],
+     [
+      "Fatigue crack in service",
+      "Weld toe at the HAZ edge",
+      "MT, PT, eddy current, ACFM, PAUT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "timing",
+   "h2": "Timing and sequence of HAZ inspection",
+   "paragraphs": [
+    "Because hydrogen cracking is delayed, the time between welding and examination is itself a quality variable. Procedures for susceptible steels normally specify a minimum hold after welding, or after cooling to ambient, before the final surface and volumetric examination. The examination record should note when the weld was completed and when it was examined, so that an auditor can see the hold was respected.",
+    "Post-weld heat treatment changes the order too. Some specifications require NDT after PWHT because heat treatment can itself cause reheat cracking in susceptible materials, while others allow or require examination before PWHT so defects can be repaired before the furnace cycle. A clear written procedure from a Level III removes doubt here; teams without one in house often use [outsourced ASNT Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) support to write the sequence into the inspection and test plan.",
+    "Repairs deserve particular attention. A repair weld puts a new thermal cycle into material that already has a HAZ, can harden it further and adds fresh hydrogen. Repaired areas should be examined with at least the same methods and sensitivity as the original weld, after the same hold time."
+   ]
+  },
+  {
+   "id": "control",
+   "h2": "How fabricators control HAZ properties",
+   "paragraphs": [
+    "The welding procedure specification is the main tool. Preheat slows cooling, which softens the coarse-grained HAZ and lets hydrogen diffuse out. Controlled heat input keeps the HAZ narrow without making it too fast-cooled. Low-hydrogen consumables, kept dry, cut the hydrogen supply that drives cold cracking [3]. Interpass temperature limits protect toughness in multipass welds.",
+    "After welding, TWI lists post-weld heat treatment, careful grinding or cutting, and machining as ways to reduce or remove the HAZ, with machining described as the most effective way to remove it entirely where the geometry allows [1]. For stainless steels, low-carbon or stabilised grades reduce carbide precipitation, and pickling or passivation deals with surface heat tint. TWI points out that heat tint, which on AISI 304 ranges from light yellow at about 290 °C (550 °F) to dark blue at about 600 °C (1110 °F), is not the HAZ itself [1]; the metallurgical change runs further than the visible colour."
+   ]
+  },
+  {
+   "id": "records",
+   "h2": "What to record about the HAZ",
+   "paragraphs": [
+    "Good weld inspection reports locate indications relative to the fusion line, not just to the weld centreline. Writing \"crack 2 mm from fusion line on the upstream side, in HAZ\" tells an engineer far more about the likely mechanism than \"crack in weld\". The same applies to hardness readings, which should state whether the indent was in weld metal, HAZ or base metal.",
+    "Records should also tie the examination to the welding procedure, preheat, heat input and hold time, because those variables explain HAZ behaviour when a problem turns up months later. Inspection companies that keep these records digitally can link a report to the weld map and the welder; NDT-Connect's [free digital NDT reporting tool](/free-tools/digital-ndt-reporting) is one way to keep that history in one place.",
+    "Technicians learning to interpret HAZ indications benefit from studying macro sections alongside UT and RT images of the same welds. Structured [NDT training](https://atlantisndt.com/training) that covers welding metallurgy as well as technique makes the link between a signal and a mechanism much easier to see."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the heat-affected zone in welding?",
+   "a": "It is the area of base metal next to the weld that did not melt but had its microstructure and properties changed by the welding heat [1]."
+  },
+  {
+   "q": "How wide is the HAZ?",
+   "a": "It depends on heat input, travel speed, joint geometry and the metal's thermal diffusivity; low heat input and faster travel give a narrower HAZ [1]. It is measured on an etched macro section for each procedure."
+  },
+  {
+   "q": "Why do welds crack in the HAZ?",
+   "a": "In carbon-manganese steels, hydrogen cracks usually start in the HAZ when hydrogen, a hard microstructure and tensile stress combine [3]."
+  },
+  {
+   "q": "Is the HAZ weaker than the base metal?",
+   "a": "Not always. Strength can rise or fall; what usually worsens is toughness, cracking resistance or corrosion resistance [1]."
+  },
+  {
+   "q": "Is heat tint the same as the HAZ?",
+   "a": "No. Heat tint is surface oxide colour; TWI notes it is not the HAZ itself, and the metallurgical change can extend beyond it [1]."
+  },
+  {
+   "q": "Can Charpy tests find brittle zones in the HAZ?",
+   "a": "Usually not. TWI notes Charpy testing does not normally reveal local brittle zone behaviour; CTOD testing with a targeted notch does [2]."
+  },
+  {
+   "q": "When should a weld's HAZ be inspected for hydrogen cracks?",
+   "a": "After a hold time set by the procedure, because hydrogen cracks can form immediately or some time after welding [3]."
+  },
+  {
+   "q": "Which NDT method is best for HAZ cracks?",
+   "a": "MT or PT for surface-breaking cracks; angle-beam UT or phased array for buried planar cracks near the fusion line."
+  }
+ ],
+ "references": [
+  {
+   "title": "TWI — What is the heat affected zone (HAZ)?",
+   "url": "https://twi-global.com/technical-knowledge/faqs/what-is-the-heat-affected-zone"
+  },
+  {
+   "title": "TWI — What are local brittle zones (LBZs)?",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-are-local-brittle-zones-lbzs"
+  },
+  {
+   "title": "TWI Job Knowledge — Defects: hydrogen cracks in steels, identification",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/defects-hydrogen-cracks-in-steels-identification-045"
+  }
+ ],
+ "related": [
+  {
+   "label": "Lack of fusion",
+   "href": "/glossary/lack-of-fusion"
+  },
+  {
+   "label": "Weld profile",
+   "href": "/glossary/weld-profile"
+  },
+  {
+   "label": "Discontinuity",
+   "href": "/glossary/discontinuity"
+  },
+  {
+   "label": "MT vs PT compared",
+   "href": "/compare/magnetic-particle-testing-vs-penetrant-testing"
+  },
+  {
+   "label": "UT vs phased array UT",
+   "href": "/compare/ultrasonic-testing-vs-phased-array-ut"
+  }
+ ]
+}

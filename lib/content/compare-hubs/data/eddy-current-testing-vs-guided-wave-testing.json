@@ -1,0 +1,280 @@
+{
+ "slug": "eddy-current-testing-vs-guided-wave-testing",
+ "methodA": "Eddy Current Testing",
+ "methodB": "Guided Wave Testing",
+ "shortA": "ECT",
+ "shortB": "GWT",
+ "updated": "2026-12-21",
+ "title": "Eddy Current Testing vs Guided Wave Testing: Tubes, Pipes and Surface Cracks",
+ "metaTitle": "Eddy Current vs Guided Wave Testing (ECT vs GWT) Compared",
+ "description": "Eddy current vs guided wave testing: heat exchanger tubes vs process pipe, surface cracks vs metal-loss screening, ASTM E690, E2096, E2775 and when to use each.",
+ "quickAnswer": "Use **eddy current testing (ECT)** for conductive materials where you need surface crack detection, conductivity or coating checks, or tube-by-tube inspection of heat exchanger bundles from the inside with a probe [1][3]. Use **guided wave testing (GWT)** to screen long runs of steel pipe, NPS 2 to 48, from a single clamp position for metal loss [5]. They work at different scales: ECT inspects every tube or a small surface area in detail, GWT screens metres of pipe and points to where follow-up UT is needed [5]. In a refinery or power plant you will often use both, on different equipment.",
+ "keyFacts": [
+  {
+   "label": "ECT principle",
+   "value": "A coil's alternating field induces eddy currents in a conductive part; defects and thickness changes alter the coil impedance [1]."
+  },
+  {
+   "label": "ECT depth",
+   "value": "Current density is highest at the surface and falls exponentially; penetration drops as frequency, conductivity or permeability rise [2]."
+  },
+  {
+   "label": "Tube practices",
+   "value": "ASTM E690 — eddy current of installed nonmagnetic heat exchanger tubes [3]; ASTM E2096 — remote field testing of ferromagnetic tubes 0.500 to 2.000 in. OD [4]."
+  },
+  {
+   "label": "GWT principle",
+   "value": "Guided waves sent along the pipe axis at about 10 to 250 kHz locate changes in cross-section or stiffness [6]."
+  },
+  {
+   "label": "GWT pipe range",
+   "value": "NPS 2 to 48, wall 3.81 to 25.4 mm, in the ASTM practices' basic configurations [5]."
+  },
+  {
+   "label": "Acceptance criteria",
+   "value": "Set by the using parties or contract — not by E690, E2096, E2775 or E2929 [3][4][5][6]."
+  }
+ ],
+ "matrix": {
+  "caption": "Eddy current testing vs guided wave testing — practical comparison for plant equipment",
+  "rows": [
+   [
+    "Physical principle",
+    "Electromagnetic induction; impedance change at a coil [1]",
+    "Low-frequency ultrasonic waves guided along the pipe wall [6]"
+   ],
+   [
+    "Materials",
+    "Conductive metals only; plastics excluded [1]",
+    "Steel pipe — carbon or low-alloy in the ASTM practices [5]"
+   ],
+   [
+    "Typical geometry",
+    "Heat exchanger and condenser tubes, machined parts, welds, sheet [1][3]",
+    "Process and transfer pipe NPS 2 to 48 [5]"
+   ],
+   [
+    "Coverage per set-up",
+    "One tube per probe pull, or the area under a probe or array",
+    "Pipe length in both directions from one ring; in some cases hundreds of metres [7]"
+   ],
+   [
+    "Flaws targeted",
+    "Surface cracks, pitting, wall loss in tubing, conductivity changes [1]",
+    "Corrosion and erosion metal loss changing the cross-section [5]"
+   ],
+   [
+    "Depth",
+    "Shallow; carbon steel limited to surface defects for conventional ECT [1]",
+    "Full wall cross-section, but no thickness value [5]"
+   ],
+   [
+    "Quantitative output",
+    "Indications of cracking and thickness variation in tubing, judged against a reference standard; thin coating thickness on metals [1]",
+    "Qualitative severity only [5]"
+   ],
+   [
+    "Couplant and contact",
+    "No couplant [1]",
+    "Dry-coupled ring or magnetostrictive strip clamped on a cleared band"
+   ],
+   [
+    "Follow-up",
+    "Tube plugging or sleeving decisions by the owner; other methods to confirm unusual signals",
+    "UT or other NDT normally required at suspected areas [5]"
+   ]
+  ]
+ },
+ "chooseA": [
+  "You are inspecting a heat exchanger or condenser bundle tube by tube from the inside [3][4].",
+  "You need to find fine surface-breaking cracks in conductive metal, possibly through a thin nonconductive coating, without couplant [1].",
+  "You need conductivity sorting, heat-treatment verification or coating thickness on a metal substrate [1].",
+  "The part is small, the area of interest is known, and you need a detailed result rather than a screen."
+ ],
+ "chooseB": [
+  "You need to screen long runs of steel pipe for corrosion or erosion from a few access points [5].",
+  "Most of the pipe surface is inaccessible — under insulation, in a rack, or at a sleeved crossing — and you want to decide where to open it [5].",
+  "The pipe is NPS 2 to 48 and reasonably straight and uniform, matching the practices' basic configurations [5][6].",
+  "You accept a ranked screening result that will be followed by UT at the flagged locations [5]."
+ ],
+ "sections": [
+  {
+   "id": "scale",
+   "h2": "The real difference is scale",
+   "paragraphs": [
+    "Eddy current testing and guided wave testing are both electromagnetic or ultrasonic ways of finding damage without contact gels, so they sometimes land on the same shortlist. In practice they are used on different equipment. ECT is a near-surface, close-range method: a coil, or an array of coils, sits on or inside the part, and the instrument reads the change in impedance when eddy currents are disturbed by a crack or wall change [1]. GWT is a long-range screening method: a ring of transducers on one band of pipe sends waves along the pipe and listens for echoes from changes in cross-section [5][6].",
+    "That means ECT is the method for detail over a small area or inside every tube of a bundle, and GWT is the method for deciding where along a long pipe run to look in detail. A plant integrity program typically has both: tube inspection campaigns at shutdowns and pipe screening campaigns on insulated or rack piping.",
+    "Neither method is a substitute for ultrasonic thickness measurement where a code needs a thickness value. Evident notes that UT offers better depth penetration than eddy current and that the two are often used together [1]; ASTM E2775 says GWT indications normally need UT or other follow-up [5]."
+   ]
+  },
+  {
+   "id": "how-ect-works",
+   "h2": "How eddy current testing works",
+   "paragraphs": [
+    "An alternating current in a coil sets up a magnetic field, which induces circulating eddy currents in a nearby conductive part. A crack, a pit or a change in wall thickness disturbs those currents, and the instrument reads the resulting change in coil impedance [1]. ECT needs no couplant and can examine large areas quickly [1].",
+    "Its main constraint is depth. Eddy current density is greatest at the surface and decreases exponentially with depth; the standard depth of penetration is the depth at which density falls to 37% of the surface value, and it decreases as test frequency, conductivity or permeability increase [2]. High frequencies suit shallow defects and thin sheet; lower frequencies are needed for subsurface defects and for highly conductive, magnetic or thick materials [2]. On carbon steel, high permeability limits conventional ECT to surface defects [1].",
+    "Within those limits ECT is very capable. It finds surface cracks in machined parts and metal stock, detects cracking and thickness variation in tubing such as heat exchangers, sorts alloys by conductivity, verifies heat treatment and measures thin nonconductive coatings such as paint on metal [1]. Technicians moving into the method usually start with general [NDT training](https://atlantisndt.com/training) before method-specific eddy current courses."
+   ]
+  },
+  {
+   "id": "tubes",
+   "h2": "Heat exchanger tubes: ECT territory",
+   "paragraphs": [
+    "Heat exchanger and condenser bundles are where eddy current methods dominate. ASTM E690 describes internal, probe-type eddy current examination of nonmagnetic tubing installed in a heat exchanger, mainly for scheduled maintenance, and also for post-installation checks or baseline data [3]. It detects discontinuities on the inner or outer surface or within the wall, though outer-surface signals are weaker because eddy current density drops with distance from the internal probe [3].",
+    "E690 is frank about false calls. Nonrelevant indications can come from lands, dents, scratches, tool chatter, cold-work variation, tube rolling or tube supports, and can mask real defects; any indication above the reject level is treated as unacceptable until shown to be nonrelevant, and end effect means results at tube sheet boundaries may not be valid [3]. The using parties have to set acceptance criteria [3].",
+    "Ferromagnetic tubes need a different technique. ASTM E2096 covers remote field testing of installed ferromagnetic heat-exchanger tubes from 0.500 to 2.000 in. outside diameter with walls of 0.028 to 0.134 in. [4]. Sensitivity is roughly equal for inner and outer wall flaws, results depend on choosing a damage-free nominal reference section, and a complementary technique may be needed to verify it [4]. E2096 evaluates tube condition only and does not assess the likelihood of failure in service [4].",
+    "Guided wave testing has no practical role here. The ASTM GWT practices start at NPS 2 [5], larger than typical exchanger tubes, and a bundle needs a reading in every tube rather than a screen along one."
+   ],
+   "table": {
+    "caption": "Which practice applies to which tube or pipe",
+    "head": [
+     "Item",
+     "Typical technique",
+     "Practice"
+    ],
+    "rows": [
+     [
+      "Nonmagnetic exchanger tubes (in situ)",
+      "Internal bobbin eddy current",
+      "ASTM E690 [3]"
+     ],
+     [
+      "Ferromagnetic exchanger tubes 0.500–2.000 in. OD",
+      "Remote field testing",
+      "ASTM E2096 [4]"
+     ],
+     [
+      "Above-ground steel pipe NPS 2–48, piezoelectric",
+      "Guided wave testing",
+      "ASTM E2775 [5]"
+     ],
+     [
+      "Above-ground steel pipe NPS 2–48, magnetostrictive",
+      "Guided wave testing",
+      "ASTM E2929 [6]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pipe",
+   "h2": "Process pipe: GWT territory",
+   "paragraphs": [
+    "For pipe, the shoe is on the other foot. ECT can check a weld toe or a small area for surface cracking, but it cannot read through the full wall of thick carbon steel pipe [1][2], and walking a probe along kilometres of insulated pipe is not practical.",
+    "GWT is built for that job. The ASTM practices cover carbon or low-alloy steel pipe NPS 2 to 48 with walls of 3.81 to 25.4 mm, in straight, fully accessible runs joined by girth welds on simple supports, uncoated apart from insulation or paint [5][6]. The method finds changes in cross-section or stiffness, mainly corrosion or erosion metal loss, and its sensitivity depends on both the circumferential and axial extent of the damage [5]. In good conditions, hundreds of metres can be screened from one location; higher frequencies reduce range [7].",
+    "The price of that reach is precision. GWT does not measure wall thickness or exact defect size, its severity assessment is qualitative, and interpretation is highly operator dependent [5][7]. That is why a GWT report is the start of a prove-up plan, not the end of the inspection."
+   ]
+  },
+  {
+   "id": "overlap",
+   "h2": "Where the two methods meet",
+   "paragraphs": [
+    "There are a few places where ECT and GWT appear in the same plan. On an insulated line, GWT may rank sections for insulation removal, and at an opened location eddy current array or another surface method may then be used to look for cracking at a weld toe while UT measures wall. On storage tanks, manufacturers describe eddy current array and ACFM for floor and annular welds, and pulsed eddy current for corrosion screening where insulation, coatings or a floating roof make UT or MFL unusable [8]. Pulsed eddy current is a different technique from the conventional ECT described above, and its results should be specified on their own terms.",
+    "In each of those cases the methods are complementary. GWT or another screening method decides where to look; ECT or UT decides what is there."
+   ]
+  },
+  {
+   "id": "specify",
+   "h2": "Writing the scope for each method",
+   "paragraphs": [
+    "For tube inspection, state the tube material, size and count; the practice (E690 or E2096); the reference standard tube and its artificial flaws; the reporting and reject levels; how nonrelevant indications are resolved; and what happens at tube sheet ends where E690 warns results may not be valid [3]. Ask for a tube map showing every tube's status.",
+    "For GWT, state the pipe size, wall, insulation, support type and expected features; the practice (E2775 or E2929); the clamp positions; the range achieved in each direction; the reporting threshold; and the follow-up method at each category of indication [5]. Neither practice sets acceptance criteria, so the contract must [5][6].",
+    "Both methods depend on qualified analysts. If your company needs a written procedure for either, [NDT technical procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development) covers how procedures are structured and qualified."
+   ]
+  },
+  {
+   "id": "records",
+   "h2": "Keeping the results usable",
+   "paragraphs": [
+    "Tube data is only useful if it is tied to the tube map and compared between outages; a tube that has moved from 20% to 40% wall loss between inspections tells a different story from one that has sat at 40% for years. GWT data is only useful if the follow-up results at each indication are stored with it, so the next screen can be compared to known conditions.",
+    "Heat exchanger tube readings and pipe thickness readings can be loaded as CSV into a digital twin report, colour-coded for wall loss against the nominal thickness, so that owners and inspectors see trends rather than separate PDFs. Remaining-life and interval decisions stay with the qualified inspector."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can guided wave testing inspect heat exchanger tubes?",
+   "a": "Not in practice. The ASTM GWT practices cover pipe from NPS 2 to 48 [5]; exchanger tubes are inspected individually from inside with eddy current or remote field probes [3][4]."
+  },
+  {
+   "q": "Can eddy current testing find corrosion on the outside of carbon steel pipe?",
+   "a": "Only near the surface it is applied to. Conventional ECT on carbon steel is limited to surface defects because penetration drops with permeability [1][2]."
+  },
+  {
+   "q": "Which method gives a wall thickness value?",
+   "a": "Neither GWT nor a conventional ECT surface scan gives a code thickness reading for pipe. GWT is qualitative [5]; UT is the usual follow-up [5][1]."
+  },
+  {
+   "q": "What is the difference between E690 and E2096?",
+   "a": "E690 covers eddy current examination of installed nonmagnetic heat exchanger tubes [3]. E2096 covers remote field testing of installed ferromagnetic tubes from 0.500 to 2.000 in. OD [4]."
+  },
+  {
+   "q": "Why do eddy current tube reports have nonrelevant indications?",
+   "a": "Lands, dents, scratches, tube rolling and supports produce signals that can look like defects; E690 treats any indication above the reject level as unacceptable until shown nonrelevant [3]."
+  },
+  {
+   "q": "Does guided wave testing need couplant?",
+   "a": "GWT uses a transducer ring or magnetostrictive strip clamped on a cleared band of pipe and sends waves at about 10 to 250 kHz along it [6]; no couplant is spread along the length screened."
+  },
+  {
+   "q": "Are pulsed eddy current and conventional eddy current the same?",
+   "a": "No. Pulsed eddy current is a separate technique that manufacturers describe for screening corrosion through insulation or coatings where UT or MFL cannot be used [8]."
+  }
+ ],
+ "related": [
+  {
+   "label": "Eddy current vs phased array UT",
+   "href": "/compare/eddy-current-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "Phased array UT vs guided wave testing",
+   "href": "/compare/phased-array-ut-vs-guided-wave-testing"
+  },
+  {
+   "label": "Heat exchanger tube wall loss and plugging decisions",
+   "href": "/blog/heat-exchanger-tube-wall-loss-and-plugging-decisions"
+  },
+  {
+   "label": "Visual testing vs guided wave testing",
+   "href": "/compare/visual-testing-vs-guided-wave-testing"
+  },
+  {
+   "label": "Digital twin thickness reporting",
+   "href": "/digital-twin-reporting"
+  }
+ ],
+ "references": [
+  {
+   "title": "Evident — Introduction to Eddy Current Testing",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/eca-tutorial/intro"
+  },
+  {
+   "title": "Evident — Depth of Penetration in Eddy Current Testing",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/eca-tutorial/what-is-eca/depth"
+  },
+  {
+   "title": "ASTM E690-25, Standard Practice for In Situ Electromagnetic (Eddy Current) Examination of Nonmagnetic Heat Exchanger Tubes — scope",
+   "url": "https://store.astm.org/e0690-25.html"
+  },
+  {
+   "title": "ASTM E2096/E2096M-22, Standard Practice for In Situ Examination of Ferromagnetic Heat-Exchanger Tubes Using Remote Field Testing — scope",
+   "url": "https://store.astm.org/e2096_e2096m-22.html"
+  },
+  {
+   "title": "ASTM E2775-16(2023) — guided wave testing of above-ground steel pipe using piezoelectric transduction (scope page)",
+   "url": "https://store.astm.org/e2775-16r23.html"
+  },
+  {
+   "title": "ASTM E2929-18, Standard Practice for Guided Wave Testing of Above Ground Steel Piping with Magnetostrictive Transduction — scope",
+   "url": "https://store.astm.org/e2929-18.html"
+  },
+  {
+   "title": "Wikipedia — Guided wave testing",
+   "url": "https://en.wikipedia.org/wiki/Guided_wave_testing"
+  },
+  {
+   "title": "Eddyfi Technologies — Inspecting aboveground storage tanks from top to bottom (vendor application article)",
+   "url": "https://blog.eddyfi.com/en/inspecting-aboveground-storage-tanks-from-top-to-bottom"
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "slug": "immersion-testing",
+ "term": "Immersion testing",
+ "updated": "2026-12-21",
+ "category": "Ultrasonic testing",
+ "title": "Immersion Testing in Ultrasonics: Tanks, Squirters and Immersion Transducers",
+ "metaTitle": "Immersion Testing and Immersion Transducers in UT",
+ "description": "Immersion testing couples ultrasound through water. How tanks, squirters and focused immersion transducers work, water path rules, C-scans and ASTM E1001.",
+ "shortDefinition": "**Immersion testing** is ultrasonic testing in which a water bath or water column carries the sound from the transducer to the part instead of a thin contact couplant [1]. The part sits in a tank or under a squirter or bubbler [2], a waterproof **immersion transducer** scans it, usually under automation, and the results are mapped as C-scans [3]. ASTM E1001 covers immersed pulse-echo examination with longitudinal waves [4].",
+ "keyFacts": [
+  {
+   "label": "Couplant",
+   "value": "Water bath or water column [1]; squirters and bubblers use flowing water [2]"
+  },
+  {
+   "label": "Probe",
+   "value": "Single-element longitudinal probe with a 1/4-wave layer matched to water [5]"
+  },
+  {
+   "label": "Frequencies",
+   "value": "Evident standard immersion probes run 1 to 25 MHz, elements 3 to 13 mm [5]"
+  },
+  {
+   "label": "Water path rule",
+   "value": "Set longer in time than the scan, so the second interface echo lands past the back wall [2]"
+  },
+  {
+   "label": "Standard",
+   "value": "ASTM E1001-21, immersed pulse-echo with longitudinal waves [4]"
+  },
+  {
+   "label": "Typical output",
+   "value": "C-scan plan view; B- and D-scans also used [3]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What immersion testing is",
+   "paragraphs": [
+    "In contact testing the probe touches the part through a film of gel or oil. In immersion testing there is a column of liquid, almost always water, between the probe and the part. Evident's glossary defines immersion testing as a method in which a water bath or water column couples sound energy from the transducer to the test piece, and notes it is common in automated scanning [1]. TWI describes the usual arrangement: the part is placed in a water-filled tank and the probe, mounted on a robotic arm with translational and sometimes rotational axes, follows pre-programmed passes over the area [3].",
+    "ASTM E1001 treats both full submersion and a liquid column as immersion testing. Its scope covers examination of bulk materials or parts by pulsed longitudinal waves through a liquid couplant, with one search unit acting as both transmitter and receiver, and includes general procedures for detecting discontinuities and making relative or approximate size evaluations [4]. Through-transmission with separate transmitter and receiver is also done in tanks, but it falls outside E1001's pulse-echo scope."
+   ]
+  },
+  {
+   "id": "forms",
+   "h2": "Tanks, squirters, bubblers and wheels",
+   "paragraphs": [
+    "Not every part fits in a tank, so several ways of making a water path exist. The FAA aircraft ultrasonics manual describes full immersion, flowing-water methods using a squirter or bubbler, and a liquid-filled wheel [2]. A squirter or bubbler couples the beam through a column of flowing water that can meet the surface perpendicularly or at an angle [2]."
+   ],
+   "table": {
+    "caption": "Ways to create a water path",
+    "head": [
+     "Method",
+     "How it couples",
+     "Where it fits"
+    ],
+    "rows": [
+     [
+      "Full immersion tank",
+      "Part and probe submerged [2][3]",
+      "Shop inspection of plates, pipe, composites, forgings"
+     ],
+     [
+      "Squirter / water jet",
+      "Flowing water column from a nozzle [2]",
+      "Large panels, through-transmission of composites"
+     ],
+     [
+      "Bubbler",
+      "Short flowing column around the probe [2]",
+      "Local scanning on parts that cannot be submerged"
+     ],
+     [
+      "Liquid-filled wheel",
+      "Probe inside a fluid-filled tyre rolling on the part [2]",
+      "Fast scanning of plate and rail"
+     ],
+     [
+      "Local water box or boot",
+      "Small trapped water path on the surface",
+      "Field corrosion mapping"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "transducers",
+   "h2": "Immersion transducers",
+   "paragraphs": [
+    "An immersion transducer is built to live in water. Evident defines it as a single element longitudinal wave transducer with a quarter-wavelength layer acoustically matched to water, a layer that increases sound energy output [5]. Its cases are corrosion-resistant stainless steel with sealed connectors [5]. Standard cases cover 1 to 25 MHz with elements of 0.125 to 0.5 in. (3 to 13 mm), large-diameter cases hold 0.75 to 1.5 in. elements, and slim line and pencil cases reach into restricted areas [5].",
+    "Evident lists the applications as automated scanning, on-line thickness gauging, high-speed flaw detection in pipe, bar, tube and plate, time-of-flight and amplitude imaging, through-transmission testing and material and velocity measurement [5]. A practical warning from the same page: transducers should not be submerged for more than 8 hours at a time, and should be given 16 hours to dry [5]. Search queries for \"immersion transducers\" usually come from people choosing a probe, so the selection points below matter as much as the physics."
+   ]
+  },
+  {
+   "id": "focus",
+   "h2": "Focused immersion probes",
+   "paragraphs": [
+    "Water lets a probe carry an acoustic lens. Evident offers spherical (spot) and cylindrical (line) focusing within an allowable focal range that depends on frequency and element size, and notes that every type except a paintbrush probe can be focused [5]. A customer-specified focal length concentrates the beam to improve sensitivity to small reflectors [5]. The lens produces an hourglass-shaped beam that narrows to a small focal zone and then expands [6].",
+    "There is a limit. The near field length N, given by D²f/4c, is the greatest distance at which a beam can be focused by a lens or by phasing [6]. Larger elements have longer near fields and therefore allow longer focal lengths [5]. Focusing is particularly useful on small-diameter tubing and parts with sharp radii, because it concentrates energy in a small area and improves echo response [6]. Remember that the focal length quoted for a probe is normally in water; once the beam enters steel, refraction pulls the focus much closer to the surface."
+   ]
+  },
+  {
+   "id": "waterpath",
+   "h2": "Setting the water path",
+   "paragraphs": [
+    "The first strong echo in immersion testing comes from the front surface of the part, the interface echo. Evident's setup procedure uses that echo as the zero reference for depth or distance measurement, and calibrates on two reference samples of known thickness much as with a contact probe [7]. Because the water-to-steel boundary reflects strongly [8], the interface echo repeats: sound bounces between probe and part and returns again after twice the water path time.",
+    "The FAA manual's rule is to set the water path longer, in time, than the scan length, so the first multiple of the interface signal falls beyond the back reflection on the screen; this keeps the test area clear of false signals, which matters most when the area is gated for automatic recording [2]. Sound travels about four times faster in steel than in water, roughly 5,890 m/s against 1,480 m/s [9], so as a working estimate each unit of steel thickness needs a little over a quarter of that distance in water before the repeat echo clears the back wall. Procedures usually add margin to that estimate."
+   ]
+  },
+  {
+   "id": "calibration",
+   "h2": "Calibration and sensitivity in a tank",
+   "paragraphs": [
+    "Range calibration in immersion follows the contact method with one difference: the interface echo, not the main bang, is the zero point. Evident's procedure sets the delay so the display starts at the interface and then calibrates on two samples of known thickness [7]. Sensitivity is then set on a reference reflector, most often a flat-bottom hole in an ASTM E127 block of the same alloy, at the depth the procedure specifies [10].",
+    "Because echoes from equal reflectors weaken with depth, many immersion procedures apply a distance-amplitude or time-varied gain correction across the part thickness, built from a set of reflectors at several depths [11]. The probe must be normal to the surface when the reference is set, which is done by peaking the interface echo while adjusting the manipulator angles."
+   ]
+  },
+  {
+   "id": "scans",
+   "h2": "C-scans and imaging",
+   "paragraphs": [
+    "Immersion systems record position as well as echoes, so they can draw maps. TWI notes the C-scan is the most common view, with B-scan and D-scan also used [3]. The FAA manual describes a C-scan as a plan view of the part, similar to a radiograph, in which depth cannot be read directly but intensity shows the size and density of defects [2]. Modern systems can map time-of-flight as well as amplitude, so a single scan gives both a thickness map and a flaw map [5].",
+    "TWI lists the advantages as efficient high-resolution inspection of large components, versatility across shapes, sizes and materials, precise automated scanning, high repeatability from consistent water coupling, and a permanent scan record [3]. Repeatability is the real gain: the coupling layer does not change with contact pressure or surface roughness, so two scans of the same part months apart can be compared."
+   ]
+  },
+  {
+   "id": "choosing",
+   "h2": "Choosing an immersion transducer",
+   "paragraphs": [
+    "Probe choice starts with the code or procedure; Evident notes that where no code applies, the inspector selects from the test requirements and sometimes compares several probes on reference standards representative of the part [12]. After that, four choices settle most immersion jobs."
+   ],
+   "bullets": [
+    "Frequency: higher frequencies resolve smaller flaws because of their shorter wavelength, while lower frequencies penetrate further because attenuation falls with frequency [12].",
+    "Element diameter: larger elements scan faster and give longer near fields, which allow longer focal lengths; smaller ones respond better to small reflectors [12][5].",
+    "Bandwidth: narrowband probes penetrate better, broadband probes resolve near-surface reflectors better [12][13].",
+    "Focus: spot focus for small reflectors and tubing, line focus for long seams or bar, unfocused for general bulk scanning [5][6].",
+    "Case and connector: standard, slim line or pencil cases depending on access, with the connector style the manipulator needs [5]."
+   ]
+  },
+  {
+   "id": "contact",
+   "h2": "Immersion versus contact testing",
+   "paragraphs": [
+    "The two approaches use the same physics but suit different work. Contact probes need only a film of couplant and go anywhere a technician can reach; immersion needs water and usually a manipulator, but gives consistent coupling and repeatable scans [3]. Evident's white paper places immersion probes in on-line testing of moving parts, scanned tests and complex geometries, and contact probes in straight beam flaw detection and thickness gauging in the field [13]."
+   ],
+   "table": {
+    "caption": "Immersion and contact UT compared",
+    "head": [
+     "Factor",
+     "Immersion",
+     "Contact"
+    ],
+    "rows": [
+     [
+      "Coupling",
+      "Water bath or column, constant [1][3]",
+      "Thin couplant film, varies with pressure and surface"
+     ],
+     [
+      "Near-surface",
+      "Interface echo separated from part by water path [7]",
+      "Main bang and dead zone near surface"
+     ],
+     [
+      "Focusing",
+      "Lenses easy to fit [5]",
+      "Limited; delay lines or duals used instead [13]"
+     ],
+     [
+      "Records",
+      "Automated C-scan with position [3]",
+      "Mostly manual A-scan unless encoded"
+     ],
+     [
+      "Where",
+      "Shop and production lines [3]",
+      "Field and shop"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "uses",
+   "h2": "Where immersion testing is used",
+   "paragraphs": [
+    "TWI's examples include corrosion mapping of steel sheet and pipe, weld inspection of process piping removed from service, automotive quality control and damage characterisation of impacted composites [3]. Evident adds on-line thickness gauging and high-speed testing of pipe, bar, tube and plate in production [5]. Flat-bottom hole reference blocks made to ASTM E127 suit immersion as well as contact methods, which is why forging and bar mills set immersion sensitivity on them [10].",
+    "Frequency follows the part. TWI notes that higher frequencies suit thin sections and easily penetrated materials such as carbon steel, while lower frequencies suit thick sections and attenuating materials such as stainless steel and plastics [3]."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "Limitations",
+   "paragraphs": [
+    "Immersion testing is a shop method. TWI points out that it is not suited to in-service inspection because a tank is needed, that parts must be submerged and may corrode depending on the material, and that probe access can limit complex geometries [3]. Water temperature changes velocity, and bubbles on the part or lens scatter the beam and create false indications. Large parts need large tanks and manipulators, so the capital cost sits with the inspection company rather than the site.",
+    "Where a part cannot go in a tank, squirters, bubblers, wheels or local water boxes give a partial answer, and contact phased array with a water wedge is another route; see [phased array](/glossary/phased-array) for that comparison."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common mistakes",
+   "paragraphs": [
+    "Most immersion errors come from setup rather than equipment."
+   ],
+   "bullets": [
+    "Water path too short, so the repeat interface echo sits inside the gated region [2].",
+    "Using the in-water focal length as if it applied inside the metal.",
+    "Leaving bubbles on the lens or the part surface.",
+    "Leaving probes submerged beyond the manufacturer's time limit [5].",
+    "Calibrating on a reference block of the wrong alloy, or with the beam not normal to the surface.",
+    "Not recording water temperature for velocity-sensitive measurements."
+   ]
+  },
+  {
+   "id": "procedures",
+   "h2": "Procedures and training",
+   "paragraphs": [
+    "An immersion procedure should state the probe, frequency and focal length, water path, scan index and speed, reference block and reflector, gate settings and recording thresholds. Companies setting up an immersion line or adapting an ASTM E1001-based technique often look for [procedure development support](https://atlantisndt.com/consulting/ndt-technical-procedure-development). Technicians learning the setup can start with [NDT training courses](https://atlantisndt.com/training). The [ultrasonic transducers guide](/blog/ultrasonic-transducers-guide) and the [calibration block](/glossary/calibration-block) entry cover the hardware."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the interface echo?",
+   "a": "The echo from the front surface of the part in immersion testing, used as the zero reference for depth measurement [7]."
+  },
+  {
+   "q": "Is immersion testing better than contact testing?",
+   "a": "It is more repeatable and easier to automate, but it needs a tank or water column, so contact testing remains the field method [3][13]."
+  },
+  {
+   "q": "What is immersion testing in UT?",
+   "a": "Ultrasonic testing in which a water bath or water column couples sound from the transducer to the part [1]."
+  },
+  {
+   "q": "What is an immersion transducer?",
+   "a": "A waterproof single-element longitudinal probe with a quarter-wave layer matched to water, often focused [5]."
+  },
+  {
+   "q": "What frequencies do immersion transducers use?",
+   "a": "Evident's standard immersion probes run 1 to 25 MHz, and its product tables extend down to 0.5 MHz [5]."
+  },
+  {
+   "q": "How long should the water path be?",
+   "a": "Long enough in time that the first repeat of the interface echo falls beyond the back wall echo [2]."
+  },
+  {
+   "q": "Which ASTM standard covers immersion testing?",
+   "a": "ASTM E1001 covers immersed pulse-echo examination using longitudinal waves [4]."
+  },
+  {
+   "q": "What is a squirter?",
+   "a": "A nozzle that couples the beam through a column of flowing water instead of a tank [2]."
+  },
+  {
+   "q": "Can immersion testing be done in the field?",
+   "a": "Rarely. A tank is needed, so TWI notes it is not suited to in-service inspection [3]."
+  },
+  {
+   "q": "Why use a focused immersion probe?",
+   "a": "Focusing concentrates energy into a small zone, improving sensitivity to small reflectors and response on tubing and sharp radii [5][6]."
+  }
+ ],
+ "references": [
+  {
+   "title": "Evident — Glossary of flaw detection terms",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/glossary"
+  },
+  {
+   "title": "FAA — Ultrasonic Nondestructive Testing for Aircraft (AC 43-7, 1975)",
+   "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC43-7.pdf"
+  },
+  {
+   "title": "TWI — What is ultrasonic immersion testing?",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/ultrasonic-immersion-testing"
+  },
+  {
+   "title": "ASTM E1001-21 — Immersed Pulse-Echo Ultrasonic Method Using Longitudinal Waves",
+   "url": "https://store.astm.org/e1001-21.html"
+  },
+  {
+   "title": "Evident — Immersion transducers",
+   "url": "https://ims.evidentscientific.com/en/probes/single-and-dual-element/immersion-transducers"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 2.4: Beam characteristics",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/beam-characteristics"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 4.5: Delay line and immersion setup",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/angle-beam-setup"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 2.5: Wave front dynamics",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/wave-front"
+  },
+  {
+   "title": "Evident — Material sound velocities (thickness gauge tutorial appendix)",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/thickness-gauge/appendices-velocities"
+  },
+  {
+   "title": "ASTM E127-20 — Fabrication and Control of Flat Bottomed Hole Ultrasonic Standard Reference Blocks",
+   "url": "https://store.astm.org/e0127-20.html"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 8.1: DAC and TVG",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/dac-tvg"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 4.1: General concepts of transducer selection",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/general-concepts"
+  },
+  {
+   "title": "Evident — An introduction to ultrasonic transducers for nondestructive testing (white paper)",
+   "url": "https://ims.evidentscientific.com/en/learn/white-papers/intro-ultrasonic-transducers-ndt-testing"
+  }
+ ],
+ "related": [
+  {
+   "label": "Longitudinal wave",
+   "href": "/glossary/longitudinal-wave"
+  },
+  {
+   "label": "Transducer",
+   "href": "/glossary/transducer"
+  },
+  {
+   "label": "Probe",
+   "href": "/glossary/probe"
+  },
+  {
+   "label": "Couplant",
+   "href": "/glossary/couplant"
+  },
+  {
+   "label": "Ultrasonic transducers guide",
+   "href": "/blog/ultrasonic-transducers-guide"
+  }
+ ]
+}

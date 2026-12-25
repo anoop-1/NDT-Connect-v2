@@ -1,0 +1,240 @@
+{
+ "slug": "undercut",
+ "term": "Undercut",
+ "updated": "2026-12-21",
+ "category": "Weld discontinuities",
+ "title": "Weld Undercut: Definition, Causes, Acceptance Limits and How to Detect It",
+ "metaTitle": "Weld Undercut: Definition, Causes and Acceptance",
+ "description": "Weld undercut is a groove melted into the base metal at the weld toe. Causes, how AWS D1.1, ASME, API 1104 and ISO 5817 treat it, and how VT and UT find it.",
+ "shortDefinition": "**Undercut** is a groove melted into the base metal at the toe or root of a weld and left unfilled by weld metal [3]. TWI calls it an irregular groove at the toe of a run and probably the most common shape imperfection in arc and gas welding [1]. It is usually caused by excessive current, voltage or travel speed or a poor torch angle [1][2]. Codes allow small, smooth undercut and reject deeper or longer grooves [1][3].",
+ "keyFacts": [
+  {
+   "label": "Definition (API 1104)",
+   "value": "Groove melted into parent metal at the toe or root, left unfilled [3]"
+  },
+  {
+   "label": "Main causes",
+   "value": "High travel speed, high voltage or current, wrong torch angle or weave [1][2]"
+  },
+  {
+   "label": "API 1104 (1999) depth",
+   "value": "Over 0.8 mm or 12.5% of wall, whichever is smaller: not acceptable [3]"
+  },
+  {
+   "label": "ISO 5817 example",
+   "value": "0.5 mm (level B) to 1 mm (level D) for t over 3 mm, per TWI [1]"
+  },
+  {
+   "label": "Detection",
+   "value": "Visual inspection and mechanical gauges; RT and UT for root-side undercut [3]"
+  },
+  {
+   "label": "Repair",
+   "value": "Blend grinding or an extra weld bead in critical work [1]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What weld undercut is",
+   "paragraphs": [
+    "Undercut is a surface discontinuity at the edge of a weld. API 1104 defines undercutting as a groove melted into the parent material adjacent to the toe or root of the weld and left unfilled by weld metal [3]. TWI describes it as an irregular groove at the toe of a run in the parent metal, and notes that in multi-run welds it can also form at the toe of each pass, where it may later trap slag [1].",
+    "The key point is that undercut removes base metal. The welder has melted away part of the plate or pipe wall beside the weld and not replaced it, so the section is locally thinner than designed and the toe has a notch. TWI considers undercut probably the most common shape imperfection in arc and gas welding [1].",
+    "Undercut is described by where it is. **Cap or face undercut** sits at the toe of the final pass on the side the welder worked from. **Root undercut**, sometimes called internal undercut, sits at the toe of the root bead on the far side, typically the bore of a single-sided pipe weld [1]. API 1104 distinguishes undercutting adjacent to the cover pass from undercutting adjacent to the root pass for radiographic evaluation [3]."
+   ]
+  },
+  {
+   "id": "why",
+   "h2": "Why undercut matters",
+   "paragraphs": [
+    "Undercut matters for two reasons. First, it reduces the thickness of the base metal at the weld toe. On thin sections a groove that looks trivial can be a meaningful share of the wall, which is why several codes express limits as a percentage of thickness as well as an absolute depth [3]. Second, it sharpens the transition between weld and base metal. Most standards allow some undercut but require a smooth transition at the toe [1], because a sharp notch concentrates stress.",
+    "The concern is greatest on joints under cyclic loading, such as bridges, cranes, rotating equipment supports and offshore structures, and on pressure-retaining welds where the toe is also where service cracking tends to start. That is why codes for fatigue-loaded or demanding service usually set tighter undercut limits than codes for statically loaded work, and why owners' specifications sometimes tighten a code's default limit further."
+   ]
+  },
+  {
+   "id": "causes",
+   "h2": "Causes of undercut",
+   "paragraphs": [
+    "Undercut is a welding technique and parameter problem. TWI explains that the usual cause is a wide-spreading arc, from high arc voltage, combined with insufficient fill from low current or high travel speed; high current can also cause it, usually when high travel speed is needed to avoid overfilling [1]. Torch angle and weaving technique can create undercut or be used to overcome it by pushing weld metal into the melted groove [1]. SSAB's welding guidance lists the same family of causes [2]."
+   ],
+   "table": {
+    "caption": "Causes of undercut and corrective actions",
+    "head": [
+     "Cause",
+     "What happens",
+     "Correction"
+    ],
+    "rows": [
+     [
+      "Travel speed too high",
+      "Groove melts but is not filled before the pool moves on [1][2]",
+      "Decrease travel speed [1][2]"
+     ],
+     [
+      "Voltage too high / long arc",
+      "Wide arc melts base metal beyond the fill [1][2]",
+      "Decrease voltage, keep correct arc length [1][2]"
+     ],
+     [
+      "Current or heat input too high",
+      "Excess melting at the toe [1][2]",
+      "Reduce current or heat input [1][2]"
+     ],
+     [
+      "Incorrect torch or electrode angle",
+      "Arc force pushes metal away from one toe [1][2]",
+      "Neutral or small forehand angle [2]"
+     ],
+     [
+      "Weave technique",
+      "Toes not filled at the sides of the weave [2]",
+      "Short pauses at the ends of the weave [2]"
+     ],
+     [
+      "Position",
+      "Horizontal-vertical fillets: upper toe undercuts by gravity [1]",
+      "Adjust angle, current and bead placement [1]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "where",
+   "h2": "Where undercut is most likely",
+   "paragraphs": [
+    "TWI points to two typical locations: the bore of single-sided pipe welds, and the vertical face of horizontal-vertical fillet welds, where molten metal sags away from the upper toe [1]. Root undercut in pipe is hard to see from outside, which is one reason pipeline standards include it in radiographic acceptance criteria [3].",
+    "Undercut also appears where welders work fast to keep production up, at tie-ins and repairs in awkward positions, and on thin material welded with parameters intended for thicker plate. Inspectors who know the welding process can usually predict where to look: the upper toe of every fillet welded in the 2F position, and the final pass of any weld made with a high travel speed."
+   ]
+  },
+  {
+   "id": "codes",
+   "h2": "How codes treat undercut",
+   "paragraphs": [
+    "Every major welding code allows small undercut and rejects deeper or longer undercut, but the limits differ. Always use the acceptance table in the edition and clause named in the contract; the summaries below describe how the codes approach it."
+   ],
+   "bullets": [
+    "**API 1104 (pipelines):** in the 19th edition, when undercut depth is found by visual and mechanical means, depth over 0.8 mm (1/32 in) or 12.5% of pipe wall, whichever is smaller, is not acceptable; depth over 0.4 mm (1/64 in) or 6 to 12.5% of wall is limited to 50 mm (2 in) in any continuous 300 mm (12 in) of weld or one-sixth of the weld length, whichever is smaller; and depth of 0.4 mm or 6% of wall or less is acceptable regardless of length [3]. Where both mechanical and radiographic measurements exist, mechanical measurement governs [3].",
+    "**API 1104 radiography:** the same edition treats undercutting adjacent to the cover or root pass as a defect when the aggregate length exceeds 50 mm in any continuous 300 mm of weld, or one-sixth of the weld length [3].",
+    "**AWS D1.1 (structural steel):** limits undercut in its visual inspection acceptance criteria; TWI summarises the D1.1 limit as 1 mm [1]. The current code differentiates by loading and member, so check the table in the edition specified.",
+    "**ISO 5817 (fusion welds in steel, nickel and titanium):** sets quality levels B, C and D, with B the most demanding [4]. TWI gives the undercut limit as 0.5 mm at the stringent level to 1 mm at the moderate level for thickness over 3 mm, with tighter limits for thinner material [1]. ISO 5817:2014 has been replaced by the 2023 edition [4].",
+    "**ASME construction codes (Section VIII, B31.3 and others):** set their own undercut limits in the applicable section or table; the governing code edition and the owner's specification decide."
+   ]
+  },
+  {
+   "id": "vt",
+   "h2": "Detecting undercut by visual inspection",
+   "paragraphs": [
+    "Visual inspection is the primary method for cap undercut. The inspector looks along each toe with good lighting, ideally at a low angle so the groove casts a shadow, and measures any undercut found. Because acceptance is usually based on depth and length, a visual inspector needs a means of measurement, not just a judgement of appearance; API 1104 specifically recognises visual and mechanical means of determining depth [3].",
+    "Measurement is harder than it sounds. TWI notes that mill scale, surface irregularities and spatter make undercut difficult to measure [1]. A depth gauge or weld gauge must bridge the base metal surface, which may itself be uneven, and readings at the deepest point of a short groove can vary between inspectors. Good practice is to clean the toe area, measure at several points along each indication, record the maximum depth and the length, and mark rejected lengths clearly for repair.",
+    "Visual weld inspection is a skill that improves with structured training and calibrated judgement. Inspectors working to AWS codes often prepare through [AWS CWI exam preparation](https://atlantisndt.com/aws-cwi-training), while NDT technicians build visual skills through method [NDT training courses](https://atlantisndt.com/training)."
+   ]
+  },
+  {
+   "id": "other-ndt",
+   "h2": "Detecting undercut with RT, UT, MT and PT",
+   "paragraphs": [
+    "**Radiography** shows undercut as a darker band along the edge of the weld image, because less metal is in the beam path. It is the usual way to find root undercut in pipe that cannot be viewed from inside, and API 1104 includes undercutting in its radiographic acceptance standards [3]. Depth is difficult to measure on a radiograph, which is why API 1104 lets mechanical measurement govern when both are available [3].",
+    "**Ultrasonic testing** can detect root undercut as a reflector at the root toe, but it must be distinguished from the root geometry signals that every single-sided weld produces. Interpretation relies on probe position relative to the weld centreline, comparison with the opposite side and knowledge of the joint geometry. On the cap side, UT is rarely needed because the groove can be seen and measured directly.",
+    "**Magnetic particle and penetrant testing** are surface methods aimed at cracks. A groove at the toe can hold penetrant or particles and produce a broad indication, and a crack at the root of an undercut is a serious finding. Where undercut is found on fatigue-loaded joints, MT or PT of the toe after repair confirms that no crack started from the notch."
+   ]
+  },
+  {
+   "id": "repair",
+   "h2": "Repairing undercut",
+   "paragraphs": [
+    "Undercut that exceeds the acceptance limit is repaired by restoring a smooth profile and the required section. TWI notes that in critical applications undercut can be corrected by blend grinding or by depositing an additional weld bead [1]. Blend grinding removes the notch and leaves a smooth transition, but it removes more metal, so the remaining thickness must still meet the minimum. Adding a bead fills the groove; it must be made with a qualified procedure, and the repaired area is re-inspected.",
+    "API 1104 requires repaired areas to be inspected by the same means previously used [3]. On structural and pressure work the repair method should be agreed in advance: some owners prefer grinding for shallow undercut and welding only where grinding would take the section below minimum."
+   ]
+  },
+  {
+   "id": "qualification",
+   "h2": "Undercut in welder qualification tests",
+   "paragraphs": [
+    "Undercut is also checked before a welder is allowed onto production work. In the 19th edition of API 1104, a welder qualification test weld must pass visual examination first: it must be free of cracks, inadequate penetration and burn-through and present a neat, workmanlike appearance, and undercutting adjacent to the final bead on the outside of the pipe must not be deeper than 0.8 mm (1/32 in) or 12.5% of the wall thickness, whichever is smaller, with no more than 50 mm (2 in) of undercutting in any continuous 300 mm (12 in) of weld [3]. Failing the visual examination is adequate cause to stop further testing [3].",
+    "For inspection managers this means a welder who repeatedly produces undercut in production is a training issue as much as a repair issue. Tracking undercut repairs by welder identifies who needs parameter or technique coaching before rejection rates climb."
+   ]
+  },
+  {
+   "id": "report",
+   "h2": "Recording undercut in an inspection report",
+   "paragraphs": [
+    "A good report allows a third party to see why an undercut was accepted or rejected. Record the weld identification, location around the joint, face or root side, maximum depth and how it was measured, the length of each indication, the acceptance clause applied and the result. For pipelines, note whether depth was found by visual and mechanical means or from radiography, since API 1104 treats them differently [3]. Photographs with a scale help when an owner's engineer reviews borderline cases.",
+    "The [weld profile](/glossary/weld-profile) entry covers related shape imperfections such as overlap and excess reinforcement, and the [lack of fusion](/glossary/lack-of-fusion) entry covers the internal discontinuity often found alongside poor toe fusion."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is undercut in welding?",
+   "a": "A groove melted into the base metal at the toe or root of a weld and left unfilled by weld metal [3]."
+  },
+  {
+   "q": "What causes weld undercut?",
+   "a": "Usually too high travel speed, voltage or current, an incorrect torch angle or weave technique [1][2]."
+  },
+  {
+   "q": "How much undercut is acceptable?",
+   "a": "It depends on the code. API 1104 (19th ed.) rejects depth over 0.8 mm or 12.5% of wall, whichever is smaller [3]; ISO 5817 levels range from about 0.5 to 1 mm for t over 3 mm [1]."
+  },
+  {
+   "q": "How do you measure undercut?",
+   "a": "With a depth or weld gauge at the deepest point, after cleaning the toe; mill scale and spatter make it difficult [1]."
+  },
+  {
+   "q": "Can radiography detect undercut?",
+   "a": "Yes, as a darker band at the weld edge, and it is used for root undercut in pipe; API 1104 lets mechanical measurement govern when both exist [3]."
+  },
+  {
+   "q": "How is undercut repaired?",
+   "a": "By blend grinding to a smooth profile or by depositing an additional weld bead, then re-inspecting [1][3]."
+  },
+  {
+   "q": "How do you prevent undercut?",
+   "a": "Reduce travel speed and current, keep the correct arc length, use a neutral or small forehand angle and pause at the edges of the weave [1][2]."
+  },
+  {
+   "q": "Is undercut a defect or an imperfection?",
+   "a": "An imperfection that becomes a defect when it exceeds the governing code's limit [1][3]."
+  }
+ ],
+ "references": [
+  {
+   "title": "TWI — A general review of geometric shape imperfections, types and causes, Part 1 (Job Knowledge 67)",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/a-general-review-of-geometric-shape-imperfections-types-and-causes-part-1-067"
+  },
+  {
+   "title": "SSAB — Welding defects and discontinuities: undercut",
+   "url": "https://www.ssab.com/en/support/how-to-process/how-to-weld/welding-defects-and-discontinuities/undercut"
+  },
+  {
+   "title": "API 1104, Welding of Pipelines and Related Facilities, 19th ed. September 1999 (public copy, law.resource.org)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.1104.1999.pdf"
+  },
+  {
+   "title": "ISO — ISO 5817:2014 Welding: fusion-welded joints, quality levels for imperfections (withdrawn, replaced by ISO 5817:2023)",
+   "url": "https://www.iso.org/standard/54952.html"
+  }
+ ],
+ "related": [
+  {
+   "label": "Weld profile",
+   "href": "/glossary/weld-profile"
+  },
+  {
+   "label": "Lack of fusion",
+   "href": "/glossary/lack-of-fusion"
+  },
+  {
+   "label": "Slag inclusion",
+   "href": "/glossary/slag-inclusion"
+  },
+  {
+   "label": "MT vs PT",
+   "href": "/compare/magnetic-particle-testing-vs-penetrant-testing"
+  },
+  {
+   "label": "Penetrant vs visual testing",
+   "href": "/compare/penetrant-testing-vs-visual-testing"
+  }
+ ]
+}

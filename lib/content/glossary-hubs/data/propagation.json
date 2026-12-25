@@ -1,0 +1,276 @@
+{
+ "slug": "propagation",
+ "term": "Propagation (sound propagation)",
+ "updated": "2026-12-21",
+ "category": "Ultrasonic testing",
+ "title": "Sound Propagation in Ultrasonic Testing: Wave Modes, Velocity, Refraction and Attenuation",
+ "metaTitle": "Sound Propagation in Ultrasonic Testing Explained",
+ "description": "How ultrasound propagates: longitudinal, shear and surface waves, velocity, wavelength, Snell's law, critical angles and attenuation, with worked examples.",
+ "shortDefinition": "**Propagation** is how an ultrasonic wave travels through a material. In UT the main modes are longitudinal waves, with particle motion parallel to the wave direction, shear waves, with motion at right angles and only in solids, and surface (Rayleigh) waves [1]. In steel, longitudinal waves travel at about 5,900 m/s and shear waves at about 3,250 m/s [1]. Velocity, wavelength, refraction at boundaries and attenuation together decide what an inspection can detect [2].",
+ "keyFacts": [
+  {
+   "label": "Main modes",
+   "value": "Longitudinal, shear, surface (Rayleigh); plate (Lamb) and guided waves less common [1]"
+  },
+  {
+   "label": "Steel velocities",
+   "value": "≈5,900 m/s longitudinal, ≈3,250 m/s shear [1]"
+  },
+  {
+   "label": "Shear in liquids",
+   "value": "Shear waves exist only in solids, not in liquids or gases [1]"
+  },
+  {
+   "label": "Wavelength",
+   "value": "λ = c / f; a shear wavelength is about 60% of a comparable longitudinal one [3]"
+  },
+  {
+   "label": "Refraction",
+   "value": "Snell's law: sin θ1 / sin θ2 = V1 / V2 [3]"
+  },
+  {
+   "label": "Detectability",
+   "value": "Rule of thumb: a flaw larger than half a wavelength is readily detectable [8]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "how",
+   "h2": "How ultrasound propagates through a material",
+   "paragraphs": [
+    "Ultrasound is a mechanical wave. Particles of the material oscillate about their rest positions and pass the disturbance to their neighbours, so energy travels through the part while the material itself stays where it is. TWI describes the two everyday modes this way: longitudinal (compression) waves alternately compress and decompress the material in the direction of travel, while shear waves vibrate it at right angles to the direction of travel [7].",
+    "Because propagation depends on the material's elastic stiffness and density, sound speed is a property of the material, not of the instrument. ASTM E494 makes the link explicit: if the longitudinal and shear velocities and the density are known, quantities such as Young's modulus, Poisson's ratio and acoustic impedance can be calculated from them [5]. The same relationship explains why a velocity change can reveal a change in microstructure, porosity or temperature.",
+    "A conventional single-element probe launches its wave from a vibrating piezoelectric element. Evident models the resulting wave front with Huygens' principle, as the sum of waves from many point sources on the face of the element [2]. That interference produces the near field close to the probe and the spreading far-field beam beyond it, which the beam characteristics section below covers."
+   ]
+  },
+  {
+   "id": "modes",
+   "h2": "Wave modes used in NDT",
+   "paragraphs": [
+    "Evident's flaw detection tutorial lists three modes in routine use and notes that plate (Lamb) waves and other guided waves are less common and specialised [1]. Each mode has its own particle motion, speed and typical job."
+   ],
+   "table": {
+    "caption": "Ultrasonic propagation modes",
+    "head": [
+     "Mode",
+     "Particle motion",
+     "Where it travels",
+     "Typical use"
+    ],
+    "rows": [
+     [
+      "Longitudinal (compression)",
+      "Parallel to the direction of travel [1]",
+      "Solids and liquids, including water [4]",
+      "Thickness gauging, laminations, straight-beam flaw detection [7]"
+     ],
+     [
+      "Shear (transverse)",
+      "Perpendicular to the direction of travel [1]",
+      "Solids only [1]",
+      "Most angle-beam weld examination [1]"
+     ],
+     [
+      "Surface (Rayleigh)",
+      "Oscillating motion along the surface [1]",
+      "To a depth of about one wavelength [1]",
+      "Surface-breaking cracks [1][3]"
+     ],
+     [
+      "Plate (Lamb) and guided waves",
+      "Whole-thickness modes in plates, pipes and rods",
+      "Along thin sections",
+      "Specialised applications outside routine flaw detection [1]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "velocity",
+   "h2": "Velocity: what sets it and why it matters",
+   "paragraphs": [
+    "Every distance on an A-scan comes from time multiplied by velocity. Knowing the speed of sound in the material lets the instrument convert time of flight into depth or sound path [7]. In pulse-echo the sound goes out and back, so thickness = velocity × time ÷ 2. For a 25 mm steel wall at 5,890 m/s (5.89 mm/µs), the round trip of 50 mm takes about 8.5 µs.",
+    "Velocity varies more than many inspectors expect. Evident's table lists longitudinal velocities of 5,890 m/s for 1020 steel, 5,740 m/s for 302 austenitic stainless steel, 6,320 m/s for aluminium, 4,660 m/s for copper, 2,730 m/s for acrylic and 1,480 m/s for water at 20 °C, and gives cast iron anywhere from 3,500 to 5,600 m/s depending on type [4]. Evident cautions that the table is only a guide, because composition, microstructure, grain or fibre orientation, porosity and temperature all change velocity, and recommends calibrating on a sample of the actual material of known thickness [4].",
+    "The cost of a wrong velocity is easy to work out. Suppose a gauge is set for 1020 steel at 5,890 m/s and used on 302 stainless steel at 5,740 m/s. The time measured is correct, but the instrument multiplies it by a velocity about 2.6% too high, so a true 20.00 mm wall reads about 20.52 mm. On a corrosion survey that error is larger than many minimum-thickness margins.",
+    "Direction matters in some materials. Evident lists grain and fibre orientation among the factors that change velocity, and singles out cast metals, fibreglass, plastics and composites as the materials where the table values are least reliable [4]. In such materials the beam may not travel in a straight line at the nominal angle, and echoes may arrive earlier or later than a calculation using a handbook velocity predicts. TWI's advice to drop to lower frequencies on coarse-grained material [7] reflects the same problem from the attenuation side. The practical answer is to set velocity and angle on a reference block made from the same material and, for welds, the same welding process, rather than on a carbon steel block, and to confirm the beam angle and exit point on that block before scanning.",
+    "When velocity must be measured rather than looked up, ASTM E494 describes how to do it with a pulse-echo flaw detector and an A-scan display by comparison with a reference material of known velocity [5]. It applies to solids at least 5 mm thick with parallel surfaces, and notes that absolute readings may vary by up to ±5% with technique, equipment and operator, while relative results with one fixed set-up should agree within about 1% [5]."
+   ]
+  },
+  {
+   "id": "wavelength",
+   "h2": "Wavelength and what it means for detection",
+   "paragraphs": [
+    "Wavelength links velocity and frequency: λ = c / f. At 5 MHz in steel, a longitudinal wave at 5,890 m/s has a wavelength of about 1.18 mm, while a shear wave at 3,250 m/s has about 0.65 mm. That matches Evident's statement that a shear wavelength is roughly 60% of a comparable longitudinal wavelength [3], and its note that shear waves are slower and shorter at the same frequency [1].",
+    "Wavelength matters because it sets the smallest feature a beam can reliably respond to. TWI gives the rule of thumb that a flaw needs to be larger than half the wavelength to be readily detectable [8]. On the numbers above, a 5 MHz shear wave in steel would struggle with reflectors much below about 0.3 mm, and a 2.25 MHz shear wave (wavelength about 1.44 mm) with reflectors much below about 0.7 mm.",
+    "The trade-off is penetration. Evident notes that lower frequency gives more penetration, while higher frequency gives better resolution and focal sharpness [10]. TWI places most general UT between 1 and 15 MHz and most weld probes between 2 and 5 MHz, with lower frequencies for coarse-grained or rough material and higher ones for fine defects such as cracks or lack of fusion [7]."
+   ]
+  },
+  {
+   "id": "boundaries",
+   "h2": "Reflection, refraction and mode conversion at boundaries",
+   "paragraphs": [
+    "When sound meets a boundary at right angles, the share that reflects depends on the acoustic impedances of the two materials, each being density times sound speed. Similar impedances reflect little; a steel-to-air boundary reflects almost all of the energy [2]. Evident's notes list acoustic impedance of 1.48 × 10⁶ kg/m²s for water and 45.63 × 10⁶ for 1020 steel, and point out that the echo waveform is inverted when the second material has the lower impedance [6]. This is why a crack, which is an air gap, is such a strong reflector, and why couplant is needed between probe and part.",
+    "At an angled boundary the beam bends. Snell's law gives the relationship: sin θ1 / sin θ2 = V1 / V2, where the angles are measured from the normal and V1 and V2 are the velocities in the two materials [3]. When the second material is faster, a longitudinal wave can convert to a shear wave at certain angles, which is the basis of angle-beam inspection; at still steeper angles a surface wave forms [2]."
+   ],
+   "table": {
+    "caption": "Critical angles calculated with Snell's law (velocities from Evident tables [4][6])",
+    "head": [
+     "Interface",
+     "First critical angle (longitudinal refracts at 90°)",
+     "Second critical angle (shear refracts at 90°)"
+    ],
+    "rows": [
+     [
+      "Acrylic wedge (2,730 m/s) into 1020 steel (L 5,890, S 3,240 m/s)",
+      "about 27.6°",
+      "about 57.4°"
+     ],
+     [
+      "Water (1,480 m/s) into 1020 steel",
+      "about 14.6°",
+      "about 27.2°"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "angle-beam",
+   "h2": "Worked example: wedge angles for shear-wave probes",
+   "paragraphs": [
+    "Between the first and second critical angles only a shear wave enters the steel, which gives a clean single-mode beam for weld inspection. Rearranging Snell's law, the wedge angle needed is θ1 = arcsin[(V1 / V2) × sin θ2]. With an acrylic wedge at 2,730 m/s and a steel shear velocity of 3,240 m/s, a 45° shear wave needs an incident angle of about 36.6°, a 60° beam about 46.9°, and a 70° beam about 52.4°. All three sit between 27.6° and 57.4°, as they must.",
+    "Standard angle-beam wedges are marked for a nominal refracted angle in steel, most commonly 30°, 45°, 60° or 70°, and assume a shear velocity of about 3,250 m/s [3]. On a material with a different shear velocity the real angle changes, and Snell's law with the actual velocity gives the corrected value [3]. Evident adds that in slow plastics the refracted wave is longitudinal, and that in high-velocity ceramics most of the energy may convert to a surface wave [3]. Temperature changes the result too: as a high-temperature wedge heats, the refracted angle in the metal increases [3]."
+   ]
+  },
+  {
+   "id": "loss",
+   "h2": "Attenuation: why propagation weakens with distance",
+   "paragraphs": [
+    "A propagating beam loses energy for two reasons beyond geometric spreading. Absorption converts sound into heat and increases linearly with frequency, and scattering from grain boundaries and other small features also increases with frequency [2][9]. Evident's high-frequency note shows the effect clearly: a pulse with a 136 MHz centre frequency came out at about 76 MHz after 0.25 mm of acrylic, because the higher frequencies were absorbed first [9].",
+    "TWI gives a working figure of about 0.02 to 0.03 dB per millimetre for a 4 MHz signal in steel [8]. Attenuation is commonly expressed in nepers per centimetre in reference data [2]. Low frequencies are normally used on highly attenuating materials such as plastics and rubber [2], and on coarse-grained metals such as austenitic welds and castings.",
+    "Liquids change with temperature as well. Evident reports that attenuation in water falls by about 25% between 15 °C and 25 °C [9], which matters for long water paths in immersion systems."
+   ]
+  },
+  {
+   "id": "beam",
+   "h2": "Propagation from the probe: near field and beam spread",
+   "paragraphs": [
+    "Close to the probe, interference between waves from different parts of the element creates the near field. Evident gives its length as N = D²f / 4c, where D is the element diameter, f the frequency and c the velocity [10]. A 12.7 mm (0.5 in) element at 5 MHz in steel (c = 5.9 mm/µs) gives N ≈ 12.7² × 5 / (4 × 5.9) ≈ 34 mm; at 2.25 MHz the same element gives about 15 mm. Amplitude-based evaluation is difficult inside the near field, though thickness gauging there is fine [10].",
+    "Beyond the near field the beam spreads. Spread increases with lower frequency and smaller element diameter, so a larger or higher-frequency probe holds a tighter beam over long sound paths [2]. Spreading is one reason equal reflectors give smaller echoes with depth, which distance amplitude correction compensates for."
+   ]
+  },
+  {
+   "id": "practice",
+   "h2": "Putting propagation into procedures and training",
+   "paragraphs": [
+    "Propagation choices end up in written procedures: the wave mode, refracted angle, frequency, velocity calibration and the reference block used to set them. Inspectors studying for Level II should be able to work Snell's law and wavelength problems by hand; structured [NDT training courses](https://atlantisndt.com/training) cover this physics before practical scanning. Companies that need a procedure to state velocities, angles and calibration steps for their own materials can use [outsourced ASNT Level III support](https://atlantisndt.com/consulting/ndt-consulting-level-iii) to write and review it.",
+    "For thickness work, NDT-Connect's free [UT tools](/tools) and the [digital twin reporting](/digital-twin-reporting) page help turn propagation-based measurements into reports that a reviewer can follow."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What does propagation mean in ultrasonic testing?",
+   "a": "The way an ultrasonic wave travels through a material, including its mode, velocity, direction changes at boundaries and loss of energy with distance [1][2]."
+  },
+  {
+   "q": "What is the velocity of sound in steel?",
+   "a": "About 5,900 m/s for longitudinal waves and about 3,250 m/s for shear waves [1]; Evident lists 5,890 m/s longitudinal for 1020 steel [4]."
+  },
+  {
+   "q": "Why can't shear waves travel in water?",
+   "a": "Shear waves need a material that resists shear, so they exist only in solids, not in liquids or gases [1]."
+  },
+  {
+   "q": "How do you calculate wavelength in UT?",
+   "a": "Divide velocity by frequency, λ = c / f. A 5 MHz longitudinal wave in steel has a wavelength of about 1.2 mm."
+  },
+  {
+   "q": "What is Snell's law in ultrasonic testing?",
+   "a": "sin θ1 / sin θ2 = V1 / V2, relating incident and refracted angles to the velocities of the two materials [3]."
+  },
+  {
+   "q": "What is mode conversion?",
+   "a": "The change of one wave mode into another at a boundary, for example a longitudinal wave in a wedge becoming a shear wave in steel [2]."
+  },
+  {
+   "q": "Does temperature affect sound propagation?",
+   "a": "Yes. Velocity changes with temperature [4], wedge refracted angles increase as the wedge heats [3], and water attenuation changes with temperature [9]."
+  },
+  {
+   "q": "Why does the beam angle change on stainless steel?",
+   "a": "Standard wedges assume a steel shear velocity of about 3,250 m/s; on a material with a different velocity Snell's law gives a different refracted angle [3]."
+  },
+  {
+   "q": "How is ultrasonic velocity measured?",
+   "a": "ASTM E494 covers measuring longitudinal and shear velocity with pulse-echo equipment by comparison with a reference material of known velocity [5]."
+  }
+ ],
+ "references": [
+  {
+   "title": "Evident — Flaw detection tutorial 2.3: Wave propagation",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/wave-propagation"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 2.5: Wave front dynamics",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/wave-front"
+  },
+  {
+   "title": "Evident — An introduction to angle beam assemblies (white paper)",
+   "url": "https://ims.evidentscientific.com/en/learn/white-papers/an-introduction-to-angle-beam-assemblies"
+  },
+  {
+   "title": "Evident — Thickness gauge tutorial appendix: sound velocities in common materials",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/thickness-gauge/appendices-velocities"
+  },
+  {
+   "title": "ASTM E494-20 — Measuring ultrasonic velocity in materials",
+   "url": "https://www.astm.org/e0494-20.html"
+  },
+  {
+   "title": "Evident (Olympus) — Ultrasonic transducers technical notes (PDF copy)",
+   "url": "https://electronics.physics.helsinki.fi/wp-content/uploads/2019/10/UT-technotes.pdf"
+  },
+  {
+   "title": "TWI Job Knowledge — Ultrasonic examination, part 1",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-1-127"
+  },
+  {
+   "title": "TWI Job Knowledge — Ultrasonic examination, part 2",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-2-128"
+  },
+  {
+   "title": "Evident — Application considerations in specifying high-frequency ultrasonic transducers",
+   "url": "https://ims.evidentscientific.com/en/applications/high-frequency"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 2.4: Beam characteristics",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/beam-characteristics"
+  }
+ ],
+ "related": [
+  {
+   "label": "Longitudinal wave",
+   "href": "/glossary/longitudinal-wave"
+  },
+  {
+   "label": "Attenuation",
+   "href": "/glossary/attenuation"
+  },
+  {
+   "label": "Couplant",
+   "href": "/glossary/couplant"
+  },
+  {
+   "label": "Decibel (dB)",
+   "href": "/glossary/decibel"
+  },
+  {
+   "label": "UT vs phased array UT",
+   "href": "/compare/ultrasonic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "UT thickness gauge calibration log",
+   "href": "/blog/ut-thickness-gauge-calibration-log"
+  }
+ ]
+}

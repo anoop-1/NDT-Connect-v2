@@ -1,0 +1,335 @@
+{
+ "slug": "probe",
+ "term": "Probe",
+ "updated": "2026-12-21",
+ "category": "Ultrasonic testing",
+ "title": "Probe in Ultrasonic Testing: Straight Beam, Angle Beam, Dual Element and Phased Array Probes",
+ "metaTitle": "UT Probe Types: Straight, Angle, Dual, Phased Array",
+ "description": "In UT, a probe is the transducer that sends and receives sound. Straight beam, angle beam, dual element, delay line, immersion and phased array probes compared.",
+ "shortDefinition": "In ultrasonic testing a **probe** is another name for the transducer, the device that sends sound into the part and receives the echoes [1]. The main types are straight beam (contact) probes, angle beam probes on wedges, dual element probes, delay line probes, immersion probes and phased array probes [2][3]. The inspection code, the part and the flaw being sought decide which one to use [4].",
+ "keyFacts": [
+  {
+   "label": "Other names",
+   "value": "Transducer, search unit; \"probe\" is the common UT term [1][5]"
+  },
+  {
+   "label": "Straight beam",
+   "value": "Sends sound perpendicular to the surface [1]"
+  },
+  {
+   "label": "Angle beam",
+   "value": "Wedge produces refracted shear waves, most often 45, 60 or 70° [3]"
+  },
+  {
+   "label": "Dual element",
+   "value": "Separate transmit and receive elements on an angled delay line [3][6]"
+  },
+  {
+   "label": "Frequency",
+   "value": "Most testing uses 1 to 10 MHz [3]"
+  },
+  {
+   "label": "Phased array",
+   "value": "16 to 256 small elements pulsed in groups of 4 to 32 [7]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "definition",
+   "h2": "What \"probe\" means in UT",
+   "paragraphs": [
+    "Evident's glossary gives \"probe\" as an alternate name for transducer [1]. ASTM E1065, the practice for evaluating ultrasonic search units, uses \"search unit\" and notes these are also called probes [5]. In the field the three words mean the same thing: the hand-held or machine-mounted assembly containing a piezoelectric element, a backing, a face or wedge, a case and a connector. A complete probe setup may also include a separate wedge, delay line or water path, which changes the beam as much as the element does.",
+    "Probes are usually classified by how they put sound into the part. Evident's introduction to flaw detection groups them as contact, angle beam, delay line, immersion and dual element transducers [2], and phased array probes form a sixth group [3]. Each type below is described by what it does in the part, not by brand names."
+   ]
+  },
+  {
+   "id": "types",
+   "h2": "Probe types at a glance",
+   "paragraphs": [
+    "The table compares the common probe types and the jobs they suit. The sections that follow add detail and the trade-offs."
+   ],
+   "table": {
+    "caption": "Common ultrasonic probe types",
+    "head": [
+     "Probe",
+     "Beam into part",
+     "Typical use"
+    ],
+    "rows": [
+     [
+      "Straight beam (contact)",
+      "Longitudinal, perpendicular to surface [2]",
+      "Laminations, voids, thickness [2]"
+     ],
+     [
+      "Angle beam",
+      "Refracted shear (or longitudinal) at a set angle [2]",
+      "Weld inspection [3]"
+     ],
+     [
+      "Dual element",
+      "Longitudinal, V-shaped path [6]",
+      "Corrosion, rough or hot surfaces [3]"
+     ],
+     [
+      "Delay line",
+      "Longitudinal through a plastic or silica delay [3]",
+      "Thin material, spot welds, hot parts [3]"
+     ],
+     [
+      "Immersion",
+      "Longitudinal through water, often focused [8]",
+      "Automated scanning, tubing, bar [8]"
+     ],
+     [
+      "Phased array",
+      "Steered and focused by element timing [7][3]",
+      "Imaging, weld and corrosion scanning [3]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "straight",
+   "h2": "Straight beam (contact) probes",
+   "paragraphs": [
+    "A straight beam probe sends sound into the part perpendicular to the entry surface [1]. Evident describes contact transducers as used in direct contact with the test piece to find voids, porosity, cracks or delaminations parallel to the outside surface and to measure thickness [2]. The face is a hard wear plate cut to a quarter wavelength, which protects the element and helps couple the sound [3].",
+    "In use, the technician couples the probe, finds the back wall echo and looks for any echo arriving earlier, which points to a laminar crack or void [9]. The weakness of a single-element contact probe is near-surface resolution: the element is still ringing when echoes from just below the surface arrive, creating a [dead zone](/glossary/dead-zone). Heavily damped, broadband probes shorten it; delay line and dual probes avoid most of it [3]."
+   ]
+  },
+  {
+   "id": "angle",
+   "h2": "Angle beam probes and wedges",
+   "paragraphs": [
+    "Angle beam probes are mounted on plastic or epoxy wedges that send sound into the part at a designated angle, using mode conversion and Snell's law to produce shear waves [2]. Typical refracted angles in steel are 30, 45, 60 and 70 degrees [2], and Evident's white paper calls 45, 60 and 70 degree probes standard for weld inspection and referenced in common weld codes [3]. Angled beams detect cracks perpendicular to the surface, which straight beam techniques often miss [2].",
+    "Each angle beam probe must be checked on a block before use: exit point, refracted angle and range. Evident's setup procedure uses a block with two sound paths of known length, commonly an IIW-type or ASTM E164 block, made of the same material as the part [10]. Wedges wear, and a worn wedge changes both the exit point and the angle, so the check is repeated through the shift. The [calibration block](/glossary/calibration-block) entry describes the blocks."
+   ]
+  },
+  {
+   "id": "dual",
+   "h2": "Dual element probes",
+   "paragraphs": [
+    "A dual element probe holds two crystals in one case, separated by an acoustic barrier; one transmits longitudinal waves and the other receives [6]. The two elements are angled so the sound follows a V-shaped path, creating a pseudo-focus that improves resolution in the focal zone [6]. Because the receiver never sees the transmitter's ringing, near-surface resolution is good, and dual probes have no backing [3].",
+    "Evident lists duals for rough or corroded surfaces, corrosion surveys, high-temperature testing and rough castings, while noting that thickness measurement is less accurate than with other types [3]. Some models need manual V-path correction because of their roof angles [6]. Evident's standard duals are rated to 425 °C (800 °F) at 5 MHz and below and 175 °C (350 °F) at 7.5 and 10 MHz [6]. Duals are the default probe for corrosion thickness surveys on piping and tanks."
+   ]
+  },
+  {
+   "id": "delay",
+   "h2": "Delay line probes",
+   "paragraphs": [
+    "A delay line probe puts a short plastic, epoxy or fused silica cylinder between the element and the part [3]. Evident notes this improves near-surface resolution and protects the element in high-temperature testing [2]. The echo from the end of the delay line becomes the zero reference, the same role the interface echo plays in immersion testing [11].",
+    "Typical jobs are thin sheet, spot welds, contoured areas and hot surfaces where the delay acts as a thermal insulator [3]. The trade-off is that delay line repeat echoes can fall inside the measurement window on thicker parts, so the delay length must suit the thickness range."
+   ]
+  },
+  {
+   "id": "immersion",
+   "h2": "Immersion probes",
+   "paragraphs": [
+    "Immersion probes are single-element longitudinal transducers with a quarter-wavelength layer matched to water, built in sealed stainless cases [8]. Most are focused, spherically for a spot or cylindrically for a line, which raises sensitivity to small reflectors [8]. They are used in tanks, squirters and bubblers for automated scanning, on-line thickness gauging and high-speed testing of pipe, bar, tube and plate [8]. The [immersion testing](/glossary/immersion-testing) entry covers water path and C-scan practice."
+   ]
+  },
+  {
+   "id": "pa",
+   "h2": "Phased array probes",
+   "paragraphs": [
+    "A phased array probe contains many small elements, from 16 up to 256, arranged in linear, annular or circular patterns [7]. The instrument pulses them in groups, often 4 to 32 elements at a time, which increases the effective aperture, reduces unwanted beam spreading and enables sharper focusing [7]. By shifting the timing between elements the beam can be steered and focused without moving the probe. Phased array probes can be used on wedges for angle beam work or in water for immersion [7].",
+    "Phased array is a large subject of its own; see the [phased array](/glossary/phased-array) entry and the [UT vs phased array comparison](/compare/ultrasonic-testing-vs-phased-array-ut) for when it replaces a conventional probe."
+   ]
+  },
+  {
+   "id": "arrangements",
+   "h2": "Single, dual and pitch-catch arrangements",
+   "paragraphs": [
+    "Probes can also be grouped by how transmitting and receiving are split. The FAA aircraft ultrasonics manual describes three arrangements: a common transmitter-receiver, where one crystal does both; a combined transmitter-receiver, with two acoustically insulated transducers in one head; and a separate transmitter-receiver, or pitch-catch, arrangement using two probes [12]. Most field probes are the first type. Dual element probes are the second [6]. Pitch-catch with two separate probes is used for through-transmission, tandem weld techniques and some time-of-flight methods.",
+    "The arrangement changes what the screen shows. A single-element probe shows the transmission pulse and its ringing at the left of the trace, so reflectors very close to the surface are masked. A dual probe or pitch-catch pair has no such pulse at the receiver, which is why both are preferred when near-surface reflectors or thin remaining walls matter."
+   ]
+  },
+  {
+   "id": "system",
+   "h2": "The probe is part of a system",
+   "paragraphs": [
+    "A probe never works alone. The calibrated sensitivity of a setup belongs to the probe, cable, wedge or delay, couplant and instrument settings together. Evident notes that wedge delay is the major zero factor in common flaw detection, with cable, couplant and electronic switching delays adding to it [13]. Change any part of the chain and the range and sensitivity must be checked again.",
+    "Beam shape also depends on the probe. Close to the face, in the near field, sound pressure swings through maximums and minimums and amplitude-based evaluation is difficult; the near field length rises with the square of element diameter and with frequency [14]. A large, high-frequency probe can have a near field that covers most of a thin part, which is one reason small or delay line probes are chosen for thin sections. Penetration increases with lower frequency, while resolution and focal sharpness increase with higher frequency [14]."
+   ]
+  },
+  {
+   "id": "select",
+   "h2": "How to choose a probe",
+   "paragraphs": [
+    "The first answer usually comes from the code or procedure. Evident notes that codes such as AWS D1.1 and ASTM E164 detail recommended transducers and wedges, and that past practice on the same test may govern [4]. ASTM E164 covers contact A-scan examination of welds from 0.250 to 8 in. thick with angle beams, straight beams or both [15]. Where no code applies, the inspector picks from the test requirements, sometimes by trying several probes on reference standards that represent the part [4]."
+   ],
+   "bullets": [
+    "Frequency: higher frequencies resolve smaller flaws; lower frequencies penetrate further because attenuation decreases with frequency [4]. Most testing uses 1 to 10 MHz [3].",
+    "Element size: larger diameters scan faster; smaller ones respond better to small reflectors and couple better to curved surfaces [4].",
+    "Bandwidth: narrowband probes penetrate further but resolve near-surface reflectors less well; broadband probes do the reverse [4].",
+    "Surface: duals for rough or corroded surfaces, contact probes for smooth ones [3].",
+    "Temperature: delay lines or rated duals for hot surfaces [3][6].",
+    "Flaw orientation: angle beams for planar flaws perpendicular to the surface, straight beams for laminar flaws [2]."
+   ]
+  },
+  {
+   "id": "checks",
+   "h2": "Checking a probe before and during use",
+   "paragraphs": [
+    "A probe is a measuring device and drifts as it wears. ASTM E1065 gives procedures for evaluating single-element piezoelectric search units, including frequency and time response, and applies to manufacturing acceptance, incoming inspection and periodic evaluation [5]. On site, the daily check is simpler: inspect the face or wedge for wear, confirm exit point and angle on the block, check range and sensitivity, and record the probe serial number in the report. Changing the probe after calibration means repeating the calibration [13].",
+    "In AWS D1.1 work the sensitivity check feeds directly into the indication rating, D = A - B - C, so a weak probe or worn wedge shifts every rating on the job [16]."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common mistakes with probes",
+   "paragraphs": [
+    "These are the probe problems auditors and Level IIIs find most often."
+   ],
+   "bullets": [
+    "Using a dual probe for precise thickness work where a single-element or delay probe is needed [3].",
+    "Not re-checking exit point and angle on a worn wedge [10].",
+    "Using a large flat probe on small-diameter pipe, where coupling is poor [4][3].",
+    "Running a high-temperature survey with a probe rated below the surface temperature [6].",
+    "Leaving immersion probes submerged beyond the maker's limit [8].",
+    "Not recording probe serial, frequency, size and angle in the report."
+   ]
+  },
+  {
+   "id": "training",
+   "h2": "Procedures and training",
+   "paragraphs": [
+    "Probe type, frequency, size and angle belong in the written procedure, not in the technician's memory. Companies that need procedures written or reviewed can use [UT procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development), and technicians can learn probe selection in [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online). For hardware detail see the [ultrasonic transducers guide](/blog/ultrasonic-transducers-guide)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why does my angle beam probe read the wrong angle?",
+   "a": "Wedge wear changes both the exit point and the refracted angle, and a block of a different material from the part gives a different refracted angle; check on a block of the same material as the part [10]."
+  },
+  {
+   "q": "Can one probe be used for both thickness gauging and flaw detection?",
+   "a": "A straight beam contact probe can do both on smooth surfaces [2], but dual probes are preferred for corroded surfaces and delay line probes for thin material [3]."
+  },
+  {
+   "q": "Is a search unit the same as a probe?",
+   "a": "Yes. ASTM E1065 uses search unit and notes these are also called probes [5]."
+  },
+  {
+   "q": "What is a probe in ultrasonic testing?",
+   "a": "The transducer that sends sound into the part and receives the echoes; probe and transducer are used interchangeably [1]."
+  },
+  {
+   "q": "What are the main types of UT probes?",
+   "a": "Straight beam contact, angle beam, dual element, delay line, immersion and phased array probes [2][3]."
+  },
+  {
+   "q": "What is the difference between a straight beam and an angle beam probe?",
+   "a": "A straight beam probe sends sound perpendicular to the surface [1]; an angle beam probe uses a wedge to send refracted shear waves at a set angle [2]."
+  },
+  {
+   "q": "What angles do angle beam probes use?",
+   "a": "Most commonly 30, 45, 60 or 70 degrees in steel [2]."
+  },
+  {
+   "q": "When should a dual element probe be used?",
+   "a": "For rough or corroded surfaces, corrosion surveys, high temperatures and rough castings [3]."
+  },
+  {
+   "q": "What frequency probe should I use?",
+   "a": "Most testing uses 1 to 10 MHz; higher frequencies resolve smaller flaws and lower frequencies penetrate further [3][4]."
+  },
+  {
+   "q": "How is a probe checked?",
+   "a": "Daily on a calibration block for exit point, angle, range and sensitivity, and periodically to ASTM E1065 for its acoustic response [10][5]."
+  }
+ ],
+ "references": [
+  {
+   "title": "Evident — Glossary of flaw detection terms",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/glossary"
+  },
+  {
+   "title": "Evident — Introduction to ultrasonic flaw detection (application note)",
+   "url": "https://ims.evidentscientific.com/en/applications/introductory-ultrasonics/introduction-flaw-detection"
+  },
+  {
+   "title": "Evident — An introduction to ultrasonic transducers for nondestructive testing (white paper)",
+   "url": "https://ims.evidentscientific.com/en/learn/white-papers/intro-ultrasonic-transducers-ndt-testing"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 4.1: General concepts of transducer selection",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/general-concepts"
+  },
+  {
+   "title": "ASTM E1065/E1065M-20(2025) — Evaluating Characteristics of Ultrasonic Search Units",
+   "url": "https://store.astm.org/e1065_e1065m-20r25.html"
+  },
+  {
+   "title": "Evident — Dual element transducers",
+   "url": "https://ims.evidentscientific.com/en/probes/single-and-dual-element/dual-element-transducers"
+  },
+  {
+   "title": "Evident — Introduction to ultrasonic testing",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/intro/ut"
+  },
+  {
+   "title": "Evident — Immersion transducers",
+   "url": "https://ims.evidentscientific.com/en/probes/single-and-dual-element/immersion-transducers"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 5.1: Straight beam tests",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/straight-beam-tests"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 4.3: Angle beam setup procedure",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/straight-beam-delay"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 4.5: Delay line and immersion setup",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/angle-beam-setup"
+  },
+  {
+   "title": "FAA — Ultrasonic Nondestructive Testing for Aircraft (AC 43-7, 1975)",
+   "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC43-7.pdf"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 3.6: Calibration concepts",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/calibration-concepts"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 2.4: Beam characteristics",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/beam-characteristics"
+  },
+  {
+   "title": "ASTM E164-24 — Standard Practice for Contact Ultrasonic Testing of Weldments",
+   "url": "https://store.astm.org/e0164-24.html"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 8.3: AWS D1.1 indication rating",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/aws"
+  }
+ ],
+ "related": [
+  {
+   "label": "Transducer",
+   "href": "/glossary/transducer"
+  },
+  {
+   "label": "Phased array",
+   "href": "/glossary/phased-array"
+  },
+  {
+   "label": "Dead zone",
+   "href": "/glossary/dead-zone"
+  },
+  {
+   "label": "Calibration block",
+   "href": "/glossary/calibration-block"
+  },
+  {
+   "label": "Ultrasonic transducers guide",
+   "href": "/blog/ultrasonic-transducers-guide"
+  },
+  {
+   "label": "UT vs phased array UT",
+   "href": "/compare/ultrasonic-testing-vs-phased-array-ut"
+  }
+ ]
+}

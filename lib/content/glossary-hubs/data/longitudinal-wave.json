@@ -1,0 +1,369 @@
+{
+ "slug": "longitudinal-wave",
+ "term": "Longitudinal wave",
+ "updated": "2026-12-21",
+ "category": "Ultrasonic testing",
+ "title": "Longitudinal Wave in Ultrasonic Testing: Compression Waves, Velocity and Uses",
+ "metaTitle": "Longitudinal Wave (Compression Wave) in UT",
+ "description": "A longitudinal wave moves particles parallel to its travel. How compression waves behave in UT, their velocities in steel and water, and where they are used.",
+ "shortDefinition": "A **longitudinal wave**, also called a compression wave, is a sound wave in which particles move back and forth parallel to the direction the wave travels [1][2]. It is the fastest common ultrasonic mode, about 5,900 m/s in steel [2], and it is the mode used for straight beam flaw detection, thickness gauging and immersion testing [3][4].",
+ "keyFacts": [
+  {
+   "label": "Particle motion",
+   "value": "Parallel to the direction of wave travel [1][2]"
+  },
+  {
+   "label": "Velocity in steel",
+   "value": "About 5,900 m/s (0.23 in/µs) [2]"
+  },
+  {
+   "label": "Velocity in water",
+   "value": "About 1,480 m/s at 20 °C (68 °F) [5]"
+  },
+  {
+   "label": "Compared with shear",
+   "value": "Shear waves in steel run about 3,250 m/s, so their wavelength is shorter at the same frequency [2]"
+  },
+  {
+   "label": "Main uses",
+   "value": "Straight beam contact tests, thickness gauging and immersion testing [3][4]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "definition",
+   "h2": "What a longitudinal wave is",
+   "paragraphs": [
+    "Sound is a mechanical wave: energy passes from particle to particle in a material. In a longitudinal wave the particles oscillate along the line the wave is travelling, so the material is squeezed and stretched in turn. Evident's glossary defines it as the mode of propagation characterised by particle movement parallel to the direction of wave travel [1], and its wave propagation tutorial puts it the same way [2]. The FAA aircraft ultrasonics manual uses both names, longitudinal and compressional, for the same mode [6].",
+    "The other common modes are the shear (transverse) wave, in which particles move perpendicular to the wave direction, and the surface or Rayleigh wave, which travels along a surface to a depth of about one wavelength [2]. Shear waves can exist only in solids, not in liquids or gases [2]. Longitudinal waves are the mode that liquids carry, which is why an immersion tank or a water column couples longitudinal energy into a part [4][7]."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "Longitudinal, shear and surface waves compared",
+   "paragraphs": [
+    "The three modes a field technician uses every day differ in particle motion, speed and job. The table sets them side by side, using steel values from Evident's tutorial; plate and guided waves are left out because they are used only in specialised tests [2][3]."
+   ],
+   "table": {
+    "caption": "Common ultrasonic wave modes in steel",
+    "head": [
+     "Mode",
+     "Particle motion",
+     "Speed in steel",
+     "Typical use"
+    ],
+    "rows": [
+     [
+      "Longitudinal (compression)",
+      "Parallel to travel [2]",
+      "About 5,900 m/s [2]",
+      "Straight beam, thickness gauging, immersion [3]"
+     ],
+     [
+      "Shear (transverse)",
+      "Perpendicular to travel [2]",
+      "About 3,250 m/s [2]",
+      "Most angle beam weld testing [2]"
+     ],
+     [
+      "Surface (Rayleigh)",
+      "Elliptical, to about one wavelength deep [2]",
+      "Similar to shear [2]",
+      "Surface-breaking cracks [2]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "velocity",
+   "h2": "Longitudinal velocity in common materials",
+   "paragraphs": [
+    "Velocity depends on the material's elastic properties and density, and Evident lists density, elasticity, composition, grain structure and temperature as factors that change it [8]. The values below come from Evident's published velocity table, which the company describes as only a general guide; actual velocity can vary significantly [5]. For accurate gauging, velocity is measured on a sample of the actual material."
+   ],
+   "table": {
+    "caption": "Typical longitudinal velocities (general guide only)",
+    "head": [
+     "Material",
+     "in/µs",
+     "m/s"
+    ],
+    "rows": [
+     [
+      "Steel, 1020",
+      "0.2320",
+      "5,890 [5]"
+     ],
+     [
+      "Steel, 4340",
+      "0.2300",
+      "5,850 [5]"
+     ],
+     [
+      "Stainless steel, 302",
+      "0.2260",
+      "5,740 [5]"
+     ],
+     [
+      "Aluminum",
+      "0.2490",
+      "6,320 [5]"
+     ],
+     [
+      "Titanium",
+      "0.2400",
+      "6,100 [5]"
+     ],
+     [
+      "Copper",
+      "0.1830",
+      "4,660 [5]"
+     ],
+     [
+      "Cast iron (soft)",
+      "0.1380",
+      "3,500 [5]"
+     ],
+     [
+      "Acrylic (Perspex)",
+      "0.1070",
+      "2,730 [5]"
+     ],
+     [
+      "Water at 20 °C",
+      "0.0580",
+      "1,480 [5]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "wavelength",
+   "h2": "Wavelength, frequency and what can be found",
+   "paragraphs": [
+    "Wavelength equals velocity divided by frequency. Because the longitudinal velocity in steel is high, a longitudinal wave has a longer wavelength than a shear wave of the same frequency; Evident puts the shear wavelength at about 60% of a comparable longitudinal wave [9]. That matters for sensitivity. Evident gives one-half wavelength as the generally accepted lower limit for detecting a small flaw [9], and notes that higher frequency transducers resolve smaller flaws because of their shorter wavelength, while lower frequencies penetrate further because attenuation falls with frequency [10].",
+    "Most flaw detection uses frequencies from 500 kHz to 10 MHz [9]. A worked example shows the scale: at 5 MHz in steel at about 5,900 m/s, the longitudinal wavelength is roughly 1.2 mm, so the half-wavelength rule suggests reflectors around 0.6 mm as the practical floor. In water at the same frequency the wavelength is about a quarter of that, because water's velocity is about a quarter of steel's [5]. The arithmetic is approximate; real detectability also depends on reflector shape, orientation and noise."
+   ]
+  },
+  {
+   "id": "uses",
+   "h2": "Where longitudinal waves are used",
+   "paragraphs": [
+    "Straight beam testing launches longitudinal waves on a straight path into the part, whether the probe is a contact, delay line, dual element or immersion type [11]. It finds cracks, voids and laminations parallel to the surface: an echo arriving before the back wall echo points to a laminar crack or void [11]. Evident's transducer white paper says contact and straight beam tests normally use longitudinal waves, while angle beam and some immersion tests use shear waves created by mode conversion [3]."
+   ],
+   "bullets": [
+    "Thickness gauging and corrosion surveys with contact or dual element probes [3].",
+    "Lamination checks on plate and pipe before welding [11].",
+    "Forgings, bar and castings scanned with straight beam probes [11].",
+    "Immersion testing, where ASTM E1001 covers pulse-echo examination with longitudinal waves through a liquid couplant [4].",
+    "Velocity measurement for material characterisation, which ASTM E494 covers for both longitudinal and shear modes [12]."
+   ]
+  },
+  {
+   "id": "modeconversion",
+   "h2": "Refraction and mode conversion at an angle",
+   "paragraphs": [
+    "When a longitudinal wave strikes a boundary at an angle, it bends according to Snell's law, which relates the sines of the incident and refracted angles to the velocities in each material [13]. If the second material is faster, part of the energy converts to a slower shear wave, and as the incident angle increases the refracted longitudinal wave approaches 90° [13]. Beyond that point the refracted wave is entirely shear; at a still higher angle the shear wave also reaches 90° and a surface wave forms [13]. These two points are the first and second critical angles.",
+    "Angle beam wedges use exactly this behaviour. A plastic or epoxy wedge sends a longitudinal wave in at a designated angle, and mode conversion produces a shear wave in the steel, most commonly at 30, 45, 60 or 70 degrees [9]. Some wedges are designed to send refracted longitudinal waves instead, and Evident notes that angle beam transducers can send either shear or longitudinal waves into the part [9]. Refracted longitudinal probes are used where shear waves struggle, for example in coarse-grained welds, but they come with a weaker accompanying shear wave that the technician must recognise."
+   ]
+  },
+  {
+   "id": "reflection",
+   "h2": "Reflection at interfaces and why couplant is needed",
+   "paragraphs": [
+    "At a boundary perpendicular to the beam, the fraction of energy reflected depends on the difference in acoustic impedance, which Evident defines as density multiplied by sound velocity [13]. The reflection coefficient is zero when the impedances match and approaches 100% at a steel-to-air boundary [13]. That is why a thin layer of [couplant](/glossary/couplant) is needed between a contact probe and the part, and why an air-filled crack or lamination reflects a longitudinal wave so strongly.",
+    "The same physics explains the interface echo in immersion and delay line testing: the water-to-steel boundary reflects a large share of the energy, and that echo becomes the zero reference for depth measurement [14]."
+   ]
+  },
+  {
+   "id": "beam",
+   "h2": "The longitudinal beam: near field and far field",
+   "paragraphs": [
+    "A disc transducer does not produce a clean column of sound. Close to the probe, in the near field, sound pressure passes through a series of maximums and minimums, and amplitude-based flaw evaluation is difficult there, although thickness gauging is not affected [15]. The near field ends at a distance N = D²f/4c, where D is element diameter, f frequency and c velocity [15]. Because c sits in the denominator, the same probe has a longer near field in water than in steel.",
+    "Penetration increases with lower frequency, while resolution and focal sharpness increase with higher frequency [15]. Choosing a longitudinal probe is therefore a trade between reaching the back wall in thick or attenuative material and resolving small reflectors near the surface."
+   ]
+  },
+  {
+   "id": "generating",
+   "h2": "How a probe generates a longitudinal wave",
+   "paragraphs": [
+    "A conventional straight beam probe holds a thin disc, square or rectangle of piezoelectric ceramic or composite. An electrical pulse makes the element expand and contract through its thickness, and that motion pushes a longitudinal wave into whatever is in front of it [3]. Early probes used quartz; modern ones use ceramics such as lead metaniobate and lead zirconate titanate, or composites that embed ceramic rods in epoxy for more bandwidth and sensitivity [3]. The FAA manual records the older practice of cutting quartz crystals in X-cut for longitudinal waves and Y-cut for shear waves [6].",
+    "A damping backing stops the element ringing after the pulse, and a quarter-wavelength wear plate protects the face of a contact probe [3]. Broadband, heavily damped probes give good near-surface resolution; narrowband probes penetrate further and give stronger echoes but resolve less along the beam axis [3]. Most testing uses 1 to 10 MHz, although commercial transducers run from below 50 kHz to above 200 MHz [3]."
+   ]
+  },
+  {
+   "id": "gauging",
+   "h2": "Longitudinal waves in thickness gauging",
+   "paragraphs": [
+    "Ultrasonic thickness gauging is a straight longitudinal wave measurement: the instrument times the round trip to the back wall and multiplies by half the velocity. Contact probes suit smooth, clean surfaces. Delay line probes place a plastic, epoxy or fused silica cylinder between element and part, which helps on thin material and hot surfaces [3]. Dual element probes split the transmitter and receiver, which suits rough or corroded surfaces and corrosion surveys, although their thickness accuracy is lower than other types [3].",
+    "Dual probes send their longitudinal waves along a V-shaped path, and Evident notes that manual V-path correction may be needed on some models [16]. Evident also rates its standard dual probes to 425 °C (800 °F) at 5 MHz and below, and 175 °C (350 °F) at 7.5 and 10 MHz [16]. Readings near those limits need high-temperature couplant and short contact times, and velocity must be corrected for temperature."
+   ]
+  },
+  {
+   "id": "attenuation",
+   "h2": "Attenuation of longitudinal waves",
+   "paragraphs": [
+    "Every wave loses energy as it travels, through scattering at grain boundaries and absorption. Evident explains that echoes from equal reflectors weaken with depth because of attenuation and beam spreading, and that DAC curves are built to compensate for exactly that [17]. Lower frequencies suffer less attenuation and scattering but spread more, so frequency is chosen to balance the two for each application [9].",
+    "Coarse-grained materials such as austenitic stainless welds and some castings scatter shear waves heavily, which is one reason longitudinal or refracted longitudinal waves are chosen there. Dual element probes also reduce back-scattering noise in coarse-grained or scattering materials [16]."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common mistakes",
+   "paragraphs": [
+    "Most errors with longitudinal waves are velocity errors or misread echoes."
+   ],
+   "bullets": [
+    "Gauging stainless or cast iron with a carbon steel velocity; the tabled values differ by several percent or more [5].",
+    "Treating the velocity table as exact; Evident calls it a general guide only [5].",
+    "Reading a near-field amplitude as a flaw size [15].",
+    "Mistaking the mode-converted shear echo from a refracted longitudinal probe for a separate reflector.",
+    "Ignoring temperature, which changes velocity [8]."
+   ]
+  },
+  {
+   "id": "learn",
+   "h2": "Learning the physics properly",
+   "paragraphs": [
+    "Wave modes, Snell's law and near-field calculations are core topics in Level I and II ultrasonic theory and appear again in Level III basic examinations. Technicians can work through them in [online NDT Level I and II courses](https://atlantisndt.com/ndt-training-online), and candidates preparing for the Level III basic and method examinations can use [ASNT Level III exam preparation](https://atlantisndt.com/asnt-level-iii-training). The [ultrasonic transducers guide](/blog/ultrasonic-transducers-guide) covers the probes that generate these waves."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does a longitudinal wave see cracks perpendicular to the surface?",
+   "a": "Poorly. A straight longitudinal beam runs parallel to such cracks, so they return little energy; angle beams are used because they meet vertical cracks that straight beam techniques often miss [9]."
+  },
+  {
+   "q": "How is longitudinal velocity measured on a new material?",
+   "a": "By comparing pulse-echo transit times with a reference material of known velocity, as described in ASTM E494, or by two-point calibration on samples of known thickness [12][8]."
+  },
+  {
+   "q": "Why is the longitudinal wave the fastest mode?",
+   "a": "Compression of the material along the direction of travel is resisted more stiffly than shearing, so the longitudinal mode runs faster; in steel it is roughly 1.8 times the shear speed [2]."
+  },
+  {
+   "q": "What frequency is used for longitudinal wave testing?",
+   "a": "Most flaw detection uses 500 kHz to 10 MHz; higher frequencies resolve smaller flaws, lower ones penetrate further [9][10]."
+  },
+  {
+   "q": "What is a longitudinal wave in ultrasonic testing?",
+   "a": "A wave in which particles move parallel to the direction the wave travels; it is also called a compression wave [1][6]."
+  },
+  {
+   "q": "Is a longitudinal wave the same as a compression wave?",
+   "a": "Yes. The FAA aircraft ultrasonics manual uses longitudinal and compressional for the same mode [6]."
+  },
+  {
+   "q": "How fast is a longitudinal wave in steel?",
+   "a": "About 5,900 m/s (0.23 in/µs), compared with about 3,250 m/s for shear waves [2]."
+  },
+  {
+   "q": "Can longitudinal waves travel in water?",
+   "a": "Yes. Immersion testing sends longitudinal waves through a liquid couplant [4]; shear waves cannot exist in liquids [2]."
+  },
+  {
+   "q": "Why use shear waves instead for welds?",
+   "a": "Angle beam weld inspection mostly uses mode-converted shear waves, whose shorter wavelength improves resolution [2][9]."
+  },
+  {
+   "q": "What is the difference between longitudinal and transverse waves?",
+   "a": "Longitudinal particle motion is parallel to travel; transverse (shear) motion is perpendicular [2]."
+  },
+  {
+   "q": "Which standards deal with longitudinal waves?",
+   "a": "ASTM E1001 covers immersed pulse-echo testing with longitudinal waves [4], and ASTM E494 covers velocity measurement [12]."
+  }
+ ],
+ "references": [
+  {
+   "title": "Evident — Glossary of flaw detection terms",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/glossary"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 2.3: Wave propagation",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/wave-propagation"
+  },
+  {
+   "title": "Evident — An introduction to ultrasonic transducers for nondestructive testing (white paper)",
+   "url": "https://ims.evidentscientific.com/en/learn/white-papers/intro-ultrasonic-transducers-ndt-testing"
+  },
+  {
+   "title": "ASTM E1001-21 — Immersed Pulse-Echo Ultrasonic Method Using Longitudinal Waves",
+   "url": "https://store.astm.org/e1001-21.html"
+  },
+  {
+   "title": "Evident — Material sound velocities (thickness gauge tutorial appendix)",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/thickness-gauge/appendices-velocities"
+  },
+  {
+   "title": "FAA — Ultrasonic Nondestructive Testing for Aircraft (AC 43-7, 1975)",
+   "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC43-7.pdf"
+  },
+  {
+   "title": "Evident — Immersion transducers",
+   "url": "https://ims.evidentscientific.com/en/probes/single-and-dual-element/immersion-transducers"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 3.6: Calibration concepts",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/calibration-concepts"
+  },
+  {
+   "title": "Evident — Introduction to ultrasonic flaw detection (application note)",
+   "url": "https://ims.evidentscientific.com/en/applications/introductory-ultrasonics/introduction-flaw-detection"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 4.1: General concepts of transducer selection",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/general-concepts"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 5.1: Straight beam tests",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/straight-beam-tests"
+  },
+  {
+   "title": "ASTM E494-20 — Measuring Ultrasonic Velocity in Materials by Comparative Pulse-Echo Method",
+   "url": "https://store.astm.org/e0494-20.html"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 2.5: Wave front dynamics",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/wave-front"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 4.5: Delay line and immersion setup",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/angle-beam-setup"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 2.4: Beam characteristics",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/beam-characteristics"
+  },
+  {
+   "title": "Evident — Dual element transducers",
+   "url": "https://ims.evidentscientific.com/en/probes/single-and-dual-element/dual-element-transducers"
+  },
+  {
+   "title": "Evident — Flaw detection tutorial 8.1: DAC and TVG",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/dac-tvg"
+  }
+ ],
+ "related": [
+  {
+   "label": "Immersion testing",
+   "href": "/glossary/immersion-testing"
+  },
+  {
+   "label": "Propagation",
+   "href": "/glossary/propagation"
+  },
+  {
+   "label": "Couplant",
+   "href": "/glossary/couplant"
+  },
+  {
+   "label": "Probe",
+   "href": "/glossary/probe"
+  },
+  {
+   "label": "Ultrasonic transducers guide",
+   "href": "/blog/ultrasonic-transducers-guide"
+  }
+ ]
+}
