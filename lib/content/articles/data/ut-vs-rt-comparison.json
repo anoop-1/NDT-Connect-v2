@@ -1,0 +1,301 @@
+{
+ "slug": "ut-vs-rt-comparison",
+ "title": "UT vs RT on a Weld Project: Cost, Schedule and Records Compared With Worked Numbers",
+ "metaTitle": "UT vs RT for Welds: Cost, Schedule & Records",
+ "description": "UT vs RT for weld inspection as a project decision: crew cost per joint, lost hours, repair feedback, records and code acceptance, with worked examples.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Weld Inspection",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "For most field welds in steel of about 10 mm and thicker, **encoded ultrasonic testing is the better project choice**: nobody has to leave the area, results come the same shift, and cracks and lack of fusion are found more reliably. **Radiography stays ahead** for thin walls, small diameters, castings and porosity limits, and when a code or client asks for an image. A study for the US regulator sums up the physics: radiography is generally better for volumetric flaws and ultrasound for planar flaws [1].",
+ "keyTakeaways": [
+  "Compare cost per accepted joint, including lost hours of other trades, not cost per film or per day.",
+  "Published 2026 prices put field radiography at about $1,200 to $3,500 per two-person shift and phased array or TOFD at $1,200 to $3,000 per day [2].",
+  "Radiography with sealed sources needs at least two qualified people in the field [3].",
+  "Encoded ultrasonic data are rated far better for records than non-encoded UT [1].",
+  "Get code and client acceptance in writing before you change the method."
+ ],
+ "sections": [
+  {
+   "id": "question",
+   "h2": "The question behind \"UT or RT?\"",
+   "paragraphs": [
+    "This page treats the choice as a **project decision**. If you want to know how each method works and which flaws it sees, read our technical comparison of [ultrasonic and radiographic testing](/compare/ultrasonic-testing-vs-radiographic-testing). Here we look at money, time, risk and paper.",
+    "A project manager usually meets the question in one of three forms. The specification says radiography, and the contractor proposes ultrasonic testing to win time. Or the specification allows both, and the cheaper offer is tempting. Or radiography was used, repairs are piling up, and somebody asks if the other method would \"pass more welds\". The third question is dangerous. A change of method in the middle of a project to improve the statistics is a reason for distrust, and it should always go to the engineer first."
+   ]
+  },
+  {
+   "id": "flaws",
+   "h2": "What each method will miss on your job",
+   "paragraphs": [
+    "Neither method finds everything. The regulator's study reports that phased array missed most of the intended volumetric flaws in its test, and also many small unplanned ones, most of them under about 4 millimeters. It also states that radiography detects cracks poorly unless they are roughly in line with the beam [1].",
+    "For a project, translate this into welding processes:",
+    "If your welders use a process that likes to produce lack of fusion, an all-radiography program checks for the wrong enemy. It will still find slag and pores, and everybody will feel good."
+   ],
+   "table": {
+    "caption": "Which flaw is likely, and which method sees it",
+    "head": [
+     "Welding process or part",
+     "Typical flaw",
+     "Stronger method"
+    ],
+    "rows": [
+     [
+      "Automatic GMAW on pipe",
+      "Lack of fusion at the side wall",
+      "UT"
+     ],
+     [
+      "Stick welding in position",
+      "Slag, incomplete root",
+      "Both, RT easier to explain"
+     ],
+     [
+      "TIG root in thin stainless",
+      "Porosity, oxidized root",
+      "RT and visual"
+     ],
+     [
+      "Thick wall vessel seam",
+      "Cracks, lack of fusion",
+      "UT with TOFD"
+     ],
+     [
+      "Casting repair",
+      "Shrinkage, gas",
+      "RT"
+     ],
+     [
+      "Fillet and branch welds",
+      "Cracks at the toe",
+      "MT or PT, neither UT nor RT alone"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cost",
+   "h2": "Cost per joint: a worked example",
+   "paragraphs": [
+    "Published rates are a starting point. One 2026 price list gives about $1,200 to $3,500 per shift for a two-person radiography crew, and $1,200 to $3,000 per day for phased array or TOFD [2]. Another guide lists $15 to $75 per weld for conventional ultrasonics, $40 to $150 for phased array and $10 to $40 per film exposure before processing [4].",
+    "Let us build a simple case. It uses our own assumptions, so replace the numbers with yours.",
+    "**The job:** 120 butt welds, 8 inch pipe, 12.7 millimeters wall, in a unit under construction. Four welding crews work in the area.",
+    "**Radiography:** a night shift for $2,400 completes 12 joints. That is ten shifts, or $24,000. The area must be cleared for each exposure period. Two of the four welding crews would have worked at night and lose three hours each. At $400 an hour for a crew, this is $2,400 per night and $24,000 in total.",
+    "**Encoded phased array:** a day crew for $2,600 completes 15 joints, so eight days, or $20,800. A demonstration of the procedure costs $4,000 once. No area is cleared.",
+    "On paper, the two inspection offers looked almost equal. The difference comes from the hours of people who do not inspect anything. If no other trade works at night, the lost hours disappear, and radiography becomes the cheaper option by a small margin. **So the first question to the planner is: who else needs this area?**"
+   ],
+   "table": {
+    "caption": "Example calculation with our own assumptions",
+    "head": [
+     "Item",
+     "Radiography",
+     "Encoded phased array"
+    ],
+    "rows": [
+     [
+      "Inspection crews",
+      "$24,000",
+      "$20,800"
+     ],
+     [
+      "Demonstration",
+      "$0",
+      "$4,000"
+     ],
+     [
+      "Lost hours of others",
+      "$24,000",
+      "$0"
+     ],
+     [
+      "Total",
+      "$48,000",
+      "$24,800"
+     ],
+     [
+      "Per joint",
+      "$400",
+      "$207"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "schedule",
+   "h2": "Feedback time and repairs",
+   "paragraphs": [
+    "Speed is not only about finishing. It is about how many bad welds are made before the first one is found.",
+    "Assume a welder makes eight joints a day and has a wrong setting that causes lack of fusion. With ultrasonic testing on the same day, perhaps four joints are affected. With film that is exposed at night, developed in the morning and read at noon, twelve joints may be finished before the call comes. Each repair needs grinding, welding, heat treatment in some cases, and a new test.",
+    "Digital radiography reduces this gap, because the reviewer sees the result at once and can archive it electronically [5]. If you must use radiography, ask for a digital detector or at least for a film reader on site. Do not accept \"results within 48 hours\" on a job with fast welders.",
+    "Set two numbers in the contract: the maximum time from weld to result, and the maximum number of untested joints per welder. The second number protects you better than any percentage."
+   ]
+  },
+  {
+   "id": "records",
+   "h2": "Images, data and arguments two years later",
+   "paragraphs": [
+    "Film has one large advantage. Everybody can look at it, and it does not depend on software. This is why owners like it, and why disputes about old welds are often settled in front of a light box.",
+    "Manual ultrasonic testing leaves mainly a written report. Encoded ultrasonic testing stores data, and the study for the regulator rates it far better for record keeping than the non-encoded type [1]. So the fair comparison is not \"RT or UT\" but \"RT or **encoded** UT\".",
+    "For the file to be worth something in ten years, ask for four things: the raw data, a free viewer or an open format, the calibration files of the same day, and the scan plan. A PDF with colored pictures is an illustration, not a record.",
+    "Sizing is another point. TWI puts the accuracy of manual pulse-echo sizing at about plus or minus 2 millimeters for a competent operator [6]. TOFD can do better on height in suitable walls. Radiography shows length and width but normally no depth. If you plan a fitness for service calculation, you need height and depth, so ultrasonic data are necessary anyway."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "People, licenses and availability",
+   "paragraphs": [
+    "Radiography with sealed sources falls under 10 CFR Part 34 or the equivalent state rules. Radiographers need training, on-the-job experience and certification, and at least two qualified persons must be present in the field [3]. The training includes 40 hours of radiation safety [7]. This makes crews expensive and, in some regions, scarce.",
+    "Ultrasonic testing has a different bottleneck. The training recommendation for Level I and Level II is 40 hours each [8], but good weld scanning takes much longer to learn. TWI describes the operator's skill and integrity as the most important factors for reliable results [6]. For phased array, add special training and a practical test on your own joint shape.",
+    "So the question is not which method is easier to buy. It is which of the two you can buy **in good quality** in your region in that month. Ask two providers for the names and certificates of the people they would send. If the ultrasonic operator is a beginner and the radiographer has twenty years, the theory above changes."
+   ]
+  },
+  {
+   "id": "code",
+   "h2": "Codes and contract: change the method properly",
+   "paragraphs": [
+    "Most construction codes accept ultrasonic testing in place of radiography under conditions. These often concern minimum thickness, encoded data, a demonstrated procedure and fracture-based acceptance limits. The details differ between pressure vessels, process piping, power piping, pipelines and structures. Check the edition named in your contract and not the newest one.",
+    "A clean change has five steps:",
+    "The fourth step causes the most trouble. An allowed length of slag on a film has no direct equivalent on a screen. If the two sets are mixed, good welds are cut out and bad ones stay."
+   ],
+   "bullets": [
+    "The contractor writes a request with the joints, thickness, material and reason.",
+    "The engineer checks the code and the client's specification.",
+    "A demonstration block with the same weld shape and planted flaws is scanned.",
+    "The acceptance criteria are fixed. **Do not use radiography limits for ultrasonic signals.**",
+    "The client and, where needed, the authorized inspector sign before the first production weld."
+   ]
+  },
+  {
+   "id": "mixed",
+   "h2": "When a combination is the best answer",
+   "paragraphs": [
+    "Many good projects use both. Some proven patterns:",
+    "**Shop RT, field UT.** In the shop, a shielded room makes radiography cheap and quick. In the field, ultrasonic testing avoids clearing the area.",
+    "**UT for all, RT for a sample.** The first ten joints and later 5 percent are tested with both methods. The comparison shows if the ultrasonic setup misses porosity that matters to the client.",
+    "**RT for thin, UT for thick.** A limit around 6 to 10 millimeters is common in practice, but special procedures go lower. Let the provider prove the limit on your material.",
+    "**TOFD plus phased array.** For thick vessel seams this pair covers each other's weak zones. Our page on [phased array and TOFD](/compare/phased-array-ut-vs-tofd-testing) explains why.",
+    "Whatever combination you select, write it into one table: joint type, method, percentage, procedure number, acceptance limit and who reads the result. A single page on the wall of the site office prevents most arguments. It also shows quickly when a joint type has been forgotten, for example the small branch welds that neither team thought was theirs.",
+    "Review the table after the first two weeks. If one method finds nothing for hundreds of joints, check with a planted flaw that it still works before you celebrate the welders."
+   ]
+  },
+  {
+   "id": "decide",
+   "h2": "A decision in ten minutes",
+   "paragraphs": [
+    "Answer these questions in order. The first clear \"yes\" normally decides.",
+    "Then send the same scope to at least three companies. The [RFQ builder](/tools/ndt-rfq-builder) creates a scope that both types of provider can price, and the [cost guide](/blog/ndt-inspection-cost-guide) explains the usual add-ons. If the method change is disputed, a neutral [Level III consultant](https://atlantisndt.com/consulting) can review the procedure and the demonstration for both sides."
+   ],
+   "bullets": [
+    "Does the code or client allow only one method? Then use it, or ask for a change in writing.",
+    "Is the wall below about 6 millimeters, or the pipe very small? Radiography, supported by a visual check of the root.",
+    "Is the material cast or coarse grained? Radiography first, special ultrasonic techniques only after a trial.",
+    "Do other trades work in the area during the exposure time? Ultrasonic testing.",
+    "Is lack of fusion or cracking the main concern? Ultrasonic testing.",
+    "Is there no experienced ultrasonic team available? Radiography, with fast digital results."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is UT cheaper than RT?",
+   "a": "Crew rates are similar in published 2026 lists [2]. UT is often cheaper for the whole project because no area has to be cleared. Without other trades nearby, the difference can disappear."
+  },
+  {
+   "q": "Can UT replace RT under the code?",
+   "a": "Often, under conditions such as minimum thickness, encoded data and a demonstrated procedure. Check the edition in your contract and get written approval."
+  },
+  {
+   "q": "Which method finds more defects?",
+   "a": "Radiography is better for volumetric flaws such as pores and slag, ultrasound for planar flaws such as cracks and lack of fusion [1]."
+  },
+  {
+   "q": "How long does each method take per weld?",
+   "a": "It depends on size and access. The more important number is the time until the welder hears the result. UT normally gives it on the same shift."
+  },
+  {
+   "q": "Is encoded UT necessary?",
+   "a": "For method substitution and for good records, yes in most cases. Non-encoded UT leaves only a report [1]."
+  },
+  {
+   "q": "Do I need to evacuate people for UT?",
+   "a": "No. Ultrasonic testing uses no ionizing radiation. Normal site safety rules apply."
+  }
+ ],
+ "related": [
+  {
+   "label": "Ultrasonic vs radiographic testing, technical comparison",
+   "href": "/compare/ultrasonic-testing-vs-radiographic-testing"
+  },
+  {
+   "label": "Radiography vs phased array",
+   "href": "/compare/radiographic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "Phased array vs TOFD",
+   "href": "/compare/phased-array-ut-vs-tofd-testing"
+  },
+  {
+   "label": "Phased array scan plans",
+   "href": "/blog/phased-array-ultrasonic-testing-guide"
+  },
+  {
+   "label": "NDT cost guide",
+   "href": "/blog/ndt-inspection-cost-guide"
+  },
+  {
+   "label": "NDT RFQ builder",
+   "href": "/tools/ndt-rfq-builder"
+  }
+ ],
+ "references": [
+  {
+   "title": "US NRC, NUREG/CR-7204 — Applying Ultrasonic Testing in Lieu of Radiography for Volumetric Examination of Carbon Steel Piping",
+   "url": "https://www.nrc.gov/docs/ml1525/ml15253a674.pdf"
+  },
+  {
+   "title": "Industrial Imaging — NDT inspection cost and price list by method (October 2026)",
+   "url": "https://industrialimaging.com/blog/ndt-inspection-cost"
+  },
+  {
+   "title": "eCFR — 10 CFR Part 34, Licenses for Industrial Radiography and Radiation Safety Requirements",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34"
+  },
+  {
+   "title": "NDTIntel — NDT Inspection Rate Guide 2026 (PDF)",
+   "url": "https://www.ndtintel.com/guides/pdf/ndt-inspection-rate-guide-2026.pdf"
+  },
+  {
+   "title": "TEAM, Inc. — Data center inspection services (vendor page)",
+   "url": "https://www.teaminc.com/industry-solutions/data-centers/"
+  },
+  {
+   "title": "TWI Job Knowledge 128 — Ultrasonic examination, part 2",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-2-128"
+  },
+  {
+   "title": "eCFR — 10 CFR 34.43, Training (industrial radiography)",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34/subpart-D/section-34.43"
+  },
+  {
+   "title": "Open Exam Prep — SNT-TC-1A recommended training hours by method and level",
+   "url": "https://open-exam-prep.com/study-guides/asnt-ndt-iii/ndt-training/training-program-design"
+  }
+ ]
+}

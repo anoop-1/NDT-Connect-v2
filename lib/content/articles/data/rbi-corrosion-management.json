@@ -1,0 +1,338 @@
+{
+ "slug": "rbi-corrosion-management",
+ "title": "Risk-Based Inspection and Corrosion Management: How to Build a Program That Works",
+ "metaTitle": "Risk-Based Inspection for Corrosion Management",
+ "description": "Risk-based inspection for corrosion explained with a worked example: damage mechanisms, probability, consequence, inspection effectiveness and OSHA rules.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Corrosion Management",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "**Risk-based inspection (RBI)** puts inspection money where failure is both likely and serious. For corrosion, it needs four things: a correct list of damage mechanisms, measured corrosion rates, an honest estimate of the consequence, and an inspection method that can really find the damage. RBI does not mean fewer inspections. It means **different** inspections. When the process data are wrong, the ranking is wrong, as two refinery accidents investigated by the Chemical Safety Board show [1].",
+ "keyTakeaways": [
+  "Risk is probability multiplied by consequence. A thin pipe with water may rank below a healthy pipe with hydrogen.",
+  "An RBI assessment can justify intervals other than the standard ones in API 510 [2].",
+  "The standard rule in API 510 is half the remaining life or 10 years, whichever is less [2].",
+  "Inspection based on design conditions instead of actual conditions made one refinery's strategy unreliable [1].",
+  "OSHA expects more frequent inspection when operating experience calls for it [3]."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What risk-based inspection is, and what it is not",
+   "paragraphs": [
+    "A plant has thousands of inspection points and a limited number of inspectors. The traditional answer is a calendar: each vessel every ten years, each pipe every five. This is easy to manage, and it spreads effort evenly over equipment that does not deserve equal attention.",
+    "RBI ranks equipment by risk. **Probability** describes how likely a leak is until the next inspection. **Consequence** describes what happens if it occurs: injury, fire, pollution, lost production. The two are combined, often in a matrix with five rows and five columns.",
+    "Three misunderstandings are common:"
+   ],
+   "bullets": [
+    "**\"RBI saves inspections.\"** Sometimes the total falls. In good programs, some equipment is inspected much more often than before.",
+    "**\"The software does it.\"** The software multiplies what you type in. A wrong temperature gives a wrong rank with three decimals.",
+    "**\"Once done, it is done.\"** A new crude, a new catalyst or a higher flow can change the ranking in a week."
+   ]
+  },
+  {
+   "id": "mechanisms",
+   "h2": "Step one: name the damage",
+   "paragraphs": [
+    "Nothing else in the program is as important. If you look for general thinning and the steel suffers from cracking, perfect thickness readings give false comfort.",
+    "The table shows why \"UT everywhere\" is not a plan. Hold a meeting with a process engineer, a materials engineer, an operator and an inspector. The operator often knows things that no drawing shows, for example that a bypass has been open since spring."
+   ],
+   "table": {
+    "caption": "Common corrosion mechanisms and what they mean for inspection",
+    "head": [
+     "Mechanism",
+     "Pattern",
+     "Suitable first method"
+    ],
+    "rows": [
+     [
+      "General internal corrosion",
+      "Even loss",
+      "UT thickness at fixed points"
+     ],
+     [
+      "Localized pitting",
+      "Small deep spots",
+      "Corrosion mapping, not spot readings"
+     ],
+     [
+      "Corrosion under insulation",
+      "Hidden, outside",
+      "Screening, then removal of insulation"
+     ],
+     [
+      "Erosion at bends",
+      "Outer radius, after a pump or valve",
+      "UT grid, profile radiography"
+     ],
+     [
+      "Sulfidation in hot service",
+      "Even, but depends on silicon content",
+      "UT on every pipe piece plus material check"
+     ],
+     [
+      "Hydrogen attack",
+      "Fissures inside the steel",
+      "Special ultrasonic techniques"
+     ],
+     [
+      "Stress corrosion cracking",
+      "Branched cracks",
+      "PT, eddy current or UT for cracks"
+     ],
+     [
+      "Microbial corrosion",
+      "Pits in stagnant water",
+      "Mapping at low points and dead legs"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "accidents",
+   "h2": "Two accidents that explain why data matter",
+   "paragraphs": [
+    "The Chemical Safety Board describes two refinery cases that every RBI team should know [1].",
+    "**Anacortes, Washington, 2010.** A heat exchanger ruptured because of high-temperature hydrogen attack that nobody had detected. The inspection strategy was based on design conditions and not on the actual operating conditions. At the actual temperature and hydrogen pressure, the attack was possible.",
+    "**Richmond, California, 2012.** A carbon steel pipe failed from sulfidation corrosion. Inspection had covered only a few places, and all of them had a high silicon content. The piece that failed had low silicon and thinned much faster. Recommendations to replace the pipe with a steel with more chromium had been rejected on the basis of the incomplete data.",
+    "The lesson from the first case: enter **measured** process values and not the numbers from the data sheet. The lesson from the second: ask whether your measuring points represent the worst piece, or only the most accessible one. In both cases, a neat ranking would have shown a comfortable color.",
+    "For hydrogen service, the board's advice after Anacortes includes verifying actual conditions and replacing carbon steel equipment that operates above 400 °F and over 50 psia hydrogen partial pressure [1]. Our [guide to hydrogen attack](/blog/high-temperature-hydrogen-attack-htha-inspection-guide) treats this in detail."
+   ]
+  },
+  {
+   "id": "rate",
+   "h2": "Step two: turn readings into a probability",
+   "paragraphs": [
+    "For thinning, probability starts with a simple calculation. Remaining life is the measured thickness minus the required thickness, divided by the corrosion rate [2].",
+    "**Example.** A pipe measures 9.1 millimeters. The minimum required thickness is 6.0 millimeters. Four years ago it measured 9.9 millimeters. The short-term rate is 0.8 divided by 4, or 0.2 millimeters a year. The remaining life is 3.1 divided by 0.2, or 15.5 years.",
+    "Now add doubt. The gauge has an uncertainty of perhaps 0.2 millimeters on each reading. The loss between the two dates is therefore between 0.4 and 1.2 millimeters, and the rate between 0.1 and 0.3. The remaining life lies between about 10 and 31 years. This range, not the single number 15.5, is the honest input for probability.",
+    "Two habits improve the result. Compare long-term and short-term rates and discuss the difference. And look at the number of points: ten readings on a system with local damage say very little. Our guides on [selecting measuring locations](/blog/cml-selection-and-thickness-monitoring-locations) and [piping corrosion rates](/blog/api-570-piping-corrosion-rate-and-remaining-life) explain both. The [remaining life calculator](/tools/corrosion-rate-remaining-life) does the arithmetic."
+   ]
+  },
+  {
+   "id": "consequence",
+   "h2": "Step three: estimate the consequence honestly",
+   "paragraphs": [
+    "Consequence does not depend on corrosion at all. It depends on what is inside, how much can escape, and who stands next to it. Useful questions are:",
+    "Keep safety and money in separate columns. If they are mixed, an expensive but harmless failure can push a dangerous one down the list.",
+    "A warning from practice: teams tend to discuss probability for hours, because it is technical, and to accept consequence in two minutes. The opposite is healthier."
+   ],
+   "bullets": [
+    "Is the fluid flammable, toxic or hot enough to ignite by itself?",
+    "How much is released before somebody closes a valve, and is this valve remote controlled?",
+    "Which people work nearby on a normal day and during a shutdown?",
+    "Does the leak stop one pump or the entire site?",
+    "Would it reach water or neighbors?"
+   ]
+  },
+  {
+   "id": "example",
+   "h2": "A small worked ranking",
+   "paragraphs": [
+    "Assume five items in one unit. Probability and consequence are scored from 1 to 5. The numbers are ours and only illustrate the method.",
+    "Look at the hydrogen exchanger and the water header. Both have a score of 10, but they need opposite actions. The header will leak soon and wet the floor. The exchanger will probably not fail, but the result could be fatal if it does. **A single number hides this difference.** Always show the position in the matrix and not only the product."
+   ],
+   "table": {
+    "caption": "Illustrative risk ranking",
+    "head": [
+     "Item",
+     "Probability",
+     "Consequence",
+     "Risk",
+     "Decision"
+    ],
+    "rows": [
+     [
+      "Hot hydrocarbon bend, erosion",
+      "4",
+      "5",
+      "20",
+      "Grid scan now, repeat in 12 months"
+     ],
+     [
+      "Hydrogen exchanger shell",
+      "2",
+      "5",
+      "10",
+      "Verify real temperature, special UT"
+     ],
+     [
+      "Insulated steam line, wet area",
+      "4",
+      "3",
+      "12",
+      "Screening this quarter"
+     ],
+     [
+      "Cooling water header",
+      "5",
+      "2",
+      "10",
+      "Mapping, plan replacement"
+     ],
+     [
+      "Nitrogen line",
+      "1",
+      "1",
+      "1",
+      "Visual only"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "effectiveness",
+   "h2": "Step four: choose an inspection that lowers the risk",
+   "paragraphs": [
+    "Inspection does not make steel thicker. It lowers uncertainty. How much depends on whether the method can find the expected damage in the expected place.",
+    "Grade each planned task before you pay for it:",
+    "A low-effectiveness inspection with a good result should hardly change the ranking. Many programs forget this. They count inspections, not information. The [corrosion mapping guide](/blog/corrosion-mapping-guide) and the page on [pulsed eddy current for insulated pipe](/blog/pulsed-eddy-current-testing-cui-guide) help with the selection."
+   ],
+   "bullets": [
+    "**High:** the method suits the mechanism, and coverage includes the worst places. Example: mapping of the complete lower half of a pipe with pitting.",
+    "**Medium:** suitable method, partial coverage.",
+    "**Low:** a method that only sees the damage by luck. Example: four spot readings on a pipe with isolated pits.",
+    "**None:** wrong method. Example: thickness readings for stress corrosion cracking."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Codes, OSHA and the paper trail",
+   "paragraphs": [
+    "API 510 gives a standard interval for pressure vessels: not more than half the remaining life or 10 years, whichever is less. If remaining life is below four years, the interval may equal the remaining life up to two years. The code also allows an RBI assessment to justify other intervals. These statements come from the public 2006 edition [2], so check the edition that applies to you. Our article on [API 510 intervals](/blog/api-510-inspection-interval-explained) goes through the details.",
+    "In the United States, equipment that falls under process safety management needs inspections in line with recognized and generally accepted good engineering practice. OSHA's memo of 2016 explains several points that matter for RBI [3]:",
+    "For RBI this means: write down which standard you follow, why an interval was extended, and who approved it. If an inspection finds a wall below the limit, a low risk score does not make the deficiency disappear."
+   ],
+   "bullets": [
+    "The employer selects the practice to follow. A deviation from a \"shall\" in this practice creates a presumed violation.",
+    "The frequency must fit the manufacturer's recommendations and good practice, and it must be higher when experience calls for it.",
+    "Equipment outside the acceptable limits is deficient. It must be corrected before further use, or operated safely with interim measures until a timely permanent repair.",
+    "Operating deficient equipment in the meantime requires a management of change procedure."
+   ]
+  },
+  {
+   "id": "start",
+   "h2": "A 90-day start for a small site",
+   "paragraphs": [
+    "You do not need a large project to begin.",
+    "**Days 1 to 20: collect.** One unit only. Drawings, real temperatures and pressures from the control system, materials, last two inspections, known leaks and temporary clamps.",
+    "**Days 21 to 40: name the damage.** Two workshops with operations. Mark every place where the design data and the real data differ.",
+    "**Days 41 to 55: rank.** Use a simple matrix on paper or in a spreadsheet. Discuss the ten highest and also the ten lowest items. The lowest ones show whether somebody has forgotten a mechanism.",
+    "**Days 56 to 80: inspect.** Carry out the top tasks with a method of high effectiveness. Record coverage and not only results.",
+    "**Days 81 to 90: compare.** Was the damage where you expected it? If the answer is no for several items, repair the list of mechanisms before you go on to the next unit.",
+    "After this pilot you know what a full program costs and what it needs. That is the right moment to look at software."
+   ]
+  },
+  {
+   "id": "changes",
+   "h2": "What must trigger a new review",
+   "paragraphs": [
+    "Fix the triggers in writing, so that nobody depends on memory:",
+    "The last point deserves attention. In a tight shutdown, tasks are dropped. Each dropped task should appear as a higher risk the next day and not vanish from the list."
+   ],
+   "bullets": [
+    "New feedstock, higher sulfur, more chlorides or a different water source.",
+    "Operation outside the agreed limits for more than a defined time.",
+    "A leak or an unexpected thickness reading, here or at a sister plant.",
+    "New equipment, materials or insulation.",
+    "Stops and starts more frequent than planned.",
+    "An inspection that was planned but not done."
+   ]
+  },
+  {
+   "id": "help",
+   "h2": "Who does the work",
+   "paragraphs": [
+    "A small program needs one owner on the site. External specialists can support with corrosion engineering, advanced ultrasonics or an independent review. When you ask for offers, separate **analysis** from **field inspection**. A company that sells both has no bad intentions, but you should still be able to compare the prices.",
+    "For the review of mechanisms, methods and acceptance criteria, an independent [NDT Level III consultant](https://atlantisndt.com/consulting) is useful, mainly at the start. For field work, use the [directory](/ndt-locations) and ask each provider how they will prove that their method finds the damage on your list."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is risk-based inspection in simple words?",
+   "a": "A way to rank equipment by the chance and the effect of a failure, and to spend inspection effort in this order."
+  },
+  {
+   "q": "Does RBI allow longer inspection intervals?",
+   "a": "It can. API 510 permits intervals justified by an RBI assessment [2]. It can also shorten them, and local law may set limits."
+  },
+  {
+   "q": "Which damage does RBI cover?",
+   "a": "All mechanisms that the team names, such as thinning, cracking, hydrogen attack and corrosion under insulation. What is not on the list is not covered."
+  },
+  {
+   "q": "How often should an RBI study be updated?",
+   "a": "After each important inspection and each relevant process change, and at a fixed interval that you define in writing."
+  },
+  {
+   "q": "Do I need software for RBI?",
+   "a": "Not for a small unit. A matrix and good data are enough to start. Software helps with many items and with repeatable calculations."
+  },
+  {
+   "q": "Is RBI accepted by OSHA?",
+   "a": "OSHA asks for inspection in line with good engineering practice that the employer selects, and for higher frequency when experience demands it [3]. The documentation has to show this."
+  }
+ ],
+ "related": [
+  {
+   "label": "API 510 inspection intervals",
+   "href": "/blog/api-510-inspection-interval-explained"
+  },
+  {
+   "label": "Selecting thickness monitoring locations",
+   "href": "/blog/cml-selection-and-thickness-monitoring-locations"
+  },
+  {
+   "label": "Piping corrosion rate and remaining life",
+   "href": "/blog/api-570-piping-corrosion-rate-and-remaining-life"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Hydrogen attack inspection",
+   "href": "/blog/high-temperature-hydrogen-attack-htha-inspection-guide"
+  },
+  {
+   "label": "Remaining life calculator",
+   "href": "/tools/corrosion-rate-remaining-life"
+  },
+  {
+   "label": "Real-time inspection tracking",
+   "href": "/blog/real-time-inspection-tracking"
+  }
+ ],
+ "references": [
+  {
+   "title": "US Chemical Safety Board — Preventive Maintenance fact sheet (2018)",
+   "url": "https://www.csb.gov/assets/1/6/CSB_2018_FactSheet_Prev_Maint_04.pdf"
+  },
+  {
+   "title": "API 510, Pressure Vessel Inspection Code, 9th ed. June 2006 (public copy, law.resource.org)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.510.2006.pdf"
+  },
+  {
+   "title": "OSHA — RAGAGEP in Process Safety Management Enforcement (11 May 2016)",
+   "url": "https://www.osha.gov/laws-regs/standardinterpretations/2016-05-11"
+  }
+ ]
+}

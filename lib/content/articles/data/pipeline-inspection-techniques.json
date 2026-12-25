@@ -1,0 +1,289 @@
+{
+ "slug": "pipeline-inspection-techniques",
+ "title": "Pipeline Inspection Techniques: Which Tool Finds Which Threat, and What the Rules Ask For",
+ "metaTitle": "Pipeline Inspection Techniques by Threat Type",
+ "description": "Pipeline inspection techniques compared by threat: MFL, ultrasonic and EMAT pigs, pressure tests, direct assessment, guided waves and dig verification.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Pipeline NDT",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "No single technique inspects a pipeline for everything. **Magnetic flux leakage** tools find metal loss, **ultrasonic and EMAT** tools find cracks, **geometry** tools find dents, and a **pressure test** proves strength on the day of the test. Gas operators may also use direct assessment, but only for external corrosion, internal corrosion and stress corrosion cracking [1]. Start with the threats on your line, pick the tool for each, and always verify a sample of the results by digging.",
+ "keyTakeaways": [
+  "Operators usually combine a metal loss tool with a geometry tool that measures dents [2].",
+  "The normal MFL arrangement gives no easily recognized signature for cracks [3].",
+  "Direct assessment covers three time-dependent threats and nothing else [1].",
+  "Hazardous liquid lines that could affect high consequence areas are reassessed every five years, not exceeding 68 months [4].",
+  "Guided wave testing is a screening method. It does not measure wall thickness directly [5]."
+ ],
+ "sections": [
+  {
+   "id": "threat",
+   "h2": "Begin with the threat, not with the tool",
+   "paragraphs": [
+    "Many inspection programs begin with a sentence like \"we need a pig run\". This is the wrong end. A tool is only as good as the question it was built for. A perfect corrosion run through a line with cracked long seams produces a beautiful report and a false feeling of safety.",
+    "Write down the threats first. For most steel pipelines the list has seven entries: external corrosion, internal corrosion, stress corrosion cracking, defects from manufacturing, weak construction welds, damage by diggers, and movement of the ground. Then mark which of them are possible on your line. Age, coating, seam type, soil, product and pressure history give the answer.",
+    "If the data for a threat are missing, treat the threat as present. An unknown seam type is not good news."
+   ],
+   "table": {
+    "caption": "Threats and the technique that normally addresses them",
+    "head": [
+     "Threat",
+     "First choice",
+     "Blind spot to remember"
+    ],
+    "rows": [
+     [
+      "External corrosion",
+      "MFL in-line tool",
+      "Narrow axial grooves can be undersized"
+     ],
+     [
+      "Internal corrosion",
+      "MFL or ultrasonic wall tool",
+      "Deposits hide the wall"
+     ],
+     [
+      "Stress corrosion cracks",
+      "Ultrasonic crack tool or EMAT",
+      "Shallow colonies below the detection limit"
+     ],
+     [
+      "Dents and buckles",
+      "Geometry tool",
+      "Says little about cracks inside the dent"
+     ],
+     [
+      "Weak long seam",
+      "Crack tool or pressure test",
+      "Tests prove strength, not cause"
+     ],
+     [
+      "Girth weld flaws",
+      "Construction records, dig and test",
+      "Many tools are not built for this"
+     ],
+     [
+      "Ground movement",
+      "Mapping and strain tools",
+      "Needs repeated runs"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "mfl",
+   "h2": "Magnetic flux leakage: the workhorse",
+   "paragraphs": [
+    "An MFL tool magnetizes the pipe wall. Where metal is missing, part of the field leaks out, and sensors record it. Software compares the signal with reference defects and estimates length, width and depth [3]. The tool runs in gas or liquid [2], needs no couplant and tolerates some dirt. That is why it is the usual choice for corrosion.",
+    "Three limits matter in practice.",
+    "**Depth is an estimate.** It must be checked by follow-up [3]. A stated accuracy such as plus or minus 10 percent of the wall holds only for a defined shape and for a certain share of the defects.",
+    "**Direction matters.** A tool that magnetizes along the pipe reacts strongly to defects across it and weakly to long narrow ones along it. Tools with a field around the pipe exist for that case. If your line has corrosion along the seam, ask which direction the vendor offers.",
+    "**Cracks are not the strength of the method.** The usual arrangement gives no easily recognized crack signature [3].",
+    "Speed also counts. If gas pushes the tool too quickly, data quality falls. Agree on the speed window with the control room, and write down what happens if it is missed."
+   ]
+  },
+  {
+   "id": "ut",
+   "h2": "Ultrasonic tools and EMAT: looking for cracks",
+   "paragraphs": [
+    "Ultrasonic tools measure the wall directly or send sound at an angle to find cracks. Conventional versions need liquid between the sensor and the wall [2]. In a crude oil line this is given. In a gas line the operator has to run the tool in a slug of liquid, which is costly, or choose another way.",
+    "EMAT is this other way. It creates the sound inside the steel without any couplant [6]. This suits gas lines. One vendor describes a proposed target for hydrogen service: cracks 1 millimeter deep and 20 millimeters long in the pipe body, and 2 millimeters deep in the long seam, found with 90 percent probability. The same source assumes a clean line without significant debris, dents or corrosion [6].",
+    "Read this sentence twice, because it holds for all crack tools. The performance on paper belongs to a clean pipe. So the cleaning program is part of the inspection, not a separate item in another budget.",
+    "For operators who plan to change a line to hydrogen, cracks deserve even more attention. Fatigue cracks can grow up to ten times faster than without hydrogen [7]. Our [hydrogen pipeline guide](/blog/hydrogen-pipeline-ndt-inspection-guide) goes deeper into this subject."
+   ]
+  },
+  {
+   "id": "unpiggable",
+   "h2": "Lines that a tool cannot pass",
+   "paragraphs": [
+    "A large part of older lines cannot take a standard tool. Typical reasons are changes in diameter, tight bends, valves with reduced bore, low flow, or simply no launcher. Diameter alone is a limit: six inches is the usual minimum for many tools [2].",
+    "You have four options, and they can be combined:"
+   ],
+   "bullets": [
+    "**Make it piggable.** Replace the worst bends and valves and add launchers. This is expensive once and cheap for decades.",
+    "**Use a special tool.** Small robots and tethered tools can enter through one opening. Ranges are short, but for a river crossing or a station line they are ideal.",
+    "**Do a pressure test.** It needs an outage, water and a plan for its disposal.",
+    "**Use direct assessment,** if the threat is one of the three that it covers."
+   ]
+  },
+  {
+   "id": "da",
+   "h2": "Direct assessment in four steps",
+   "paragraphs": [
+    "Direct assessment is accepted for gas transmission lines as one of three methods, next to in-line inspection and pressure testing. It covers only external corrosion, internal corrosion and stress corrosion cracking [1].",
+    "The external corrosion version has four steps [1]:",
+    "For internal corrosion, the idea is different. Liquid collects where the slope of the pipe is too steep for the gas to carry it. A model shows these places, and the crew digs there [1]. For stress corrosion cracking at high pH, the guide names a set of conditions that must all be present: stress above 60 percent of the specified yield strength, temperature above 100 °F, a position within 20 miles downstream of a compressor station, an age above 10 years, and a coating other than fusion-bonded epoxy [1].",
+    "The strength of direct assessment is that it forces people to think and to dig. Its weakness is that it can be done badly without anyone noticing. If all digs find nothing, ask whether the line is healthy or whether the places were wrong."
+   ],
+   "bullets": [
+    "**Pre-assessment.** Collect data, check if the process is feasible, divide the line into regions and select two indirect tools.",
+    "**Indirect examination.** Walk the line with these tools and classify each indication by urgency.",
+    "**Direct examination.** Dig, look at the pipe, correct the damage and its root cause.",
+    "**Post-assessment.** Estimate remaining life, set the next date and judge if the process worked."
+   ]
+  },
+  {
+   "id": "hydro",
+   "h2": "Pressure testing: simple, strong, silent",
+   "paragraphs": [
+    "A pressure test fills the line with water and raises the pressure above the operating level. Everything that is too weak breaks now and not later. No other method proves strength so directly.",
+    "But the test is silent about what survives. A crack that is one millimeter shorter than the critical length remains in the pipe, and nobody knows it is there. It may even have grown a little during the test. Therefore the useful life of the result depends on how fast the threat grows.",
+    "A simple example shows the logic. A test at 1.25 times the operating pressure may prove that no axial flaw deeper than half the wall exists in a certain length range. If corrosion grows by 0.2 millimeters a year and the margin to the critical depth is 2 millimeters, the result is used up after ten years at the latest. With a safety factor of two, plan the next assessment after five. The real calculation uses your steel, your pressure and an accepted formula, but the thought is the same."
+   ]
+  },
+  {
+   "id": "gwt",
+   "h2": "Guided waves and other tools from outside",
+   "paragraphs": [
+    "Guided wave testing sends sound along the pipe from a ring of sensors. From one place it can screen many meters in both directions, for example under a road crossing or through a wall. The result is qualitative. It shows the position and rough severity of a change in cross-section, and needs follow-up with ultrasonic testing or another method [5].",
+    "Tight soil, thick bitumen coating and many welds shorten the range. Ask the provider for a test shot and an honest range statement before you plan the job. Our comparison of [ultrasonic and guided wave testing](/compare/ultrasonic-testing-vs-guided-wave-testing) lists the differences.",
+    "For above-ground piping in stations, normal field methods apply: thickness readings, profile radiography at small branches, and magnetic particle testing at supports and vibrating connections."
+   ]
+  },
+  {
+   "id": "dig",
+   "h2": "The dig decides if the data are right",
+   "paragraphs": [
+    "Every technique above produces a list. The list becomes knowledge when somebody opens the ditch. A good verification dig follows a fixed order:",
+    "Plot tool depth against measured depth for all digs. If the points scatter around the diagonal, trust the rest of the list. If the tool reads too shallow every time, correct the list and look again at the features just below your repair limit."
+   ],
+   "bullets": [
+    "Confirm the position with two independent references, such as a weld and a valve.",
+    "Photograph the coating before it is touched, and take samples of water and deposits.",
+    "Clean the surface without grinding away the evidence.",
+    "Measure the full shape of the metal loss with a grid, a laser or a [corrosion map](/blog/corrosion-mapping-guide), not only the deepest point.",
+    "Test for cracks with magnetic particles, also when the tool reported only corrosion.",
+    "Compare the measured depth with the tool's value on the same day and send it to the vendor."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "What the federal rules set as a minimum",
+   "paragraphs": [
+    "In the United States, 49 CFR Part 195 covers hazardous liquids and Part 192 covers gas. For liquid lines that could affect a high consequence area, reassessment is due every five years, not exceeding 68 months. The rule accepts in-line inspection, a pressure test, external corrosion direct assessment, or another technology that is notified to the regulator [4]. Some findings need immediate action. Examples are metal loss above 80 percent of the nominal wall and a predicted burst pressure below the maximum operating pressure at that point [4].",
+    "For gas lines, a confirmatory direct assessment can be used in the seventh year when the full reassessment is scheduled later than that [1]. State rules and your own integrity plan may ask for more.",
+    "Carbon dioxide lines fall under Part 195 when the fluid is more than 90 percent pure and supercritical [8]. They need special care with water content, because wet carbon dioxide is corrosive."
+   ]
+  },
+  {
+   "id": "plan",
+   "h2": "A one-page plan for your next assessment",
+   "paragraphs": [
+    "Before you ask vendors for prices, fill one page:",
+    "The digs at \"empty\" places cost money and look strange. They are the only way to find out what the tool misses.",
+    "For the field part, ask local providers for magnetic particle, ultrasonic and phased array testing with certified people. Pages such as [Midland](/ndt-services/midland-tx), [Cushing](/ndt-services/cushing-ok) and [Houston](/ndt-services/houston-tx) describe the regional markets. If your team lacks experience in reading tool reports, an independent [NDT consultant](https://atlantisndt.com/consulting) can review the vendor specification before you sign it."
+   ],
+   "bullets": [
+    "Segment, length, diameter, wall, grade, seam type and year.",
+    "Threats that are present, possible or excluded, with the reason.",
+    "Technique for each threat and its known blind spot.",
+    "Cleaning plan and the limit for debris before the tool runs.",
+    "Number of verification digs, including two at places where the tool found nothing.",
+    "Who decides within 24 hours when an immediate condition is reported."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the most common pipeline inspection technique?",
+   "a": "For corrosion, in-line inspection with a magnetic flux leakage tool, normally combined with a geometry tool for dents [2]."
+  },
+  {
+   "q": "Which pipeline inspection tool finds cracks?",
+   "a": "Ultrasonic crack tools in liquid lines and EMAT tools, which need no couplant and suit gas lines [6]. Standard MFL is weak for cracks [3]."
+  },
+  {
+   "q": "How often must a pipeline be inspected in the US?",
+   "a": "Hazardous liquid lines that could affect high consequence areas are reassessed every five years, not exceeding 68 months [4]. Gas lines follow Part 192 and the operator's plan."
+  },
+  {
+   "q": "What if a pipeline cannot be pigged?",
+   "a": "Use a pressure test, a special robotic tool, or direct assessment if the threat is external corrosion, internal corrosion or stress corrosion cracking [1]."
+  },
+  {
+   "q": "Is a hydrostatic test better than a smart pig?",
+   "a": "It answers a different question. A pressure test proves strength today. An in-line tool shows where the smaller defects are, so that you can follow their growth."
+  },
+  {
+   "q": "Does guided wave testing measure wall thickness?",
+   "a": "Not directly. It screens for changes in cross-section, and indications need follow-up by another method [5]."
+  }
+ ],
+ "related": [
+  {
+   "label": "Ultrasonic vs magnetic flux leakage",
+   "href": "/compare/ultrasonic-testing-vs-magnetic-flux-leakage"
+  },
+  {
+   "label": "Ultrasonic vs guided wave testing",
+   "href": "/compare/ultrasonic-testing-vs-guided-wave-testing"
+  },
+  {
+   "label": "Hydrogen pipeline inspection",
+   "href": "/blog/hydrogen-pipeline-ndt-inspection-guide"
+  },
+  {
+   "label": "CO2 pipeline inspection",
+   "href": "/blog/co2-pipeline-inspection-carbon-capture-ndt"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "NDT cost guide",
+   "href": "/blog/ndt-inspection-cost-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "PHMSA Fact Sheet — Direct Assessment, Gas Pipelines",
+   "url": "https://primis.phmsa.dot.gov/stakeholder-comms/factsheets/fsdirectassessmentgas"
+  },
+  {
+   "title": "PHMSA Fact Sheet — Integrity Assessment",
+   "url": "https://primis.phmsa.dot.gov/stakeholder-comms/factsheets/fsintegrityassessment"
+  },
+  {
+   "title": "Wikipedia — Magnetic flux leakage",
+   "url": "https://en.wikipedia.org/wiki/Magnetic_flux_leakage"
+  },
+  {
+   "title": "LII / eCFR — 49 CFR 195.452, Pipeline integrity management in high consequence areas",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.452"
+  },
+  {
+   "title": "ASTM E2775-16(2023) — Guided wave testing of above ground steel pipework (scope)",
+   "url": "https://store.astm.org/e2775-16r23.html"
+  },
+  {
+   "title": "ROSEN / Pipeline Technology Journal — EMAT-C Ultra for baseline crack inspection in hydrogen pipelines",
+   "url": "https://contenthub.rosen-group.com/api/public/content/pipeline-technology-journal-emat-c-ultra-technology-for-baseline-crack-inspection-in-hydrogen-pipelines.pdf"
+  },
+  {
+   "title": "PHMSA project 693JK32210013POTA — Review of Integrity Threat Characterization Resulting from Hydrogen Gas Pipeline Service (final report, November 2024)",
+   "url": "https://primis.phmsa.dot.gov/rd/FileGet/20581/Final_Report_Project_693JK32210013POTA_Threat_Changes-R1.pdf"
+  },
+  {
+   "title": "eCFR — 49 CFR Part 195, Transportation of Hazardous Liquids by Pipeline",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195"
+  }
+ ]
+}

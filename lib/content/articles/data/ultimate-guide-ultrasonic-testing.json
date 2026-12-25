@@ -1,0 +1,301 @@
+{
+ "slug": "ultimate-guide-ultrasonic-testing",
+ "title": "Ultrasonic Testing (UT): Guide to Principles, Probes, Calibration and Weld Scanning",
+ "metaTitle": "Ultrasonic Testing (UT) Guide: Probes to Reports",
+ "description": "Ultrasonic testing explained with worked numbers: wavelength, near field, probe choice, angle beams, calibration checks, flaw sizing, limits and training.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "NDT Methods",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "**Ultrasonic testing (UT)** sends short pulses of high-frequency sound into a part and reads the echoes. The time of an echo gives the depth or thickness, and its height gives a hint about the size of the reflector. UT needs access from one side only, uses no radiation and is strong on flat flaws such as cracks and lack of fusion. Its limits are rough surfaces, coarse-grained metal, a blind zone near the surface and a strong dependence on the operator.",
+ "keyTakeaways": [
+  "Discontinuities smaller than about half a wavelength cannot be found reliably [1].",
+  "Straight beams suit thickness and laminations, angle beams suit welds [1].",
+  "A plastic wedge on steel sends only a shear wave into the part between about 27 and 56 degrees of incidence [2].",
+  "Manual sizing by a competent operator is accurate to about plus or minus 2 millimeters [3].",
+  "Equipment must be calibrated before each use [1]."
+ ],
+ "sections": [
+  {
+   "id": "principle",
+   "h2": "The principle in plain words",
+   "paragraphs": [
+    "Clap your hands in front of a wall, and count the time until the echo returns. If you know the speed of sound, you know the distance. Ultrasonic testing does the same inside metal, a few million times faster.",
+    "A crystal in the probe turns an electrical pulse into a mechanical wave and turns the returning echo back into a signal [1]. A liquid between the probe and the part, the couplant, removes the air, because ultrasound practically does not pass through an air gap. This fact also explains why the method finds cracks so well: a crack is a thin gap of air, and the sound bounces off it.",
+    "The screen shows time from left to right and echo height from bottom to top. The first peak is the surface, the last one is the back wall. Everything in between deserves a question.",
+    "Commercial testing uses frequencies from about 100 kHz to 25 MHz [2]. For steel welds and thickness, 2 to 5 MHz is the usual range."
+   ]
+  },
+  {
+   "id": "wavelength",
+   "h2": "Wavelength: why frequency decides what you can see",
+   "paragraphs": [
+    "Wavelength is speed divided by frequency. In steel, longitudinal waves travel at about 5,900 meters per second and shear waves at about 3,200. Shear waves are a little faster than half that speed.",
+    "Flaws smaller than half a wavelength are not a suitable target [1]. So why not always use 10 MHz? Because high frequencies are scattered by the grains of the metal. In fine-grained steel this is no problem over short distances. In a casting or an austenitic weld, the screen fills with noise, and the back wall disappears. Then a lower frequency sees more, although its theoretical limit is worse.",
+    "**Rule for buyers:** ask which frequency will be used and why. \"Because this probe was in the box\" is not an answer."
+   ],
+   "table": {
+    "caption": "Wavelength in steel, calculated from the speeds above",
+    "head": [
+     "Frequency",
+     "Longitudinal",
+     "Shear",
+     "Half of the shear wavelength"
+    ],
+    "rows": [
+     [
+      "1 MHz",
+      "5.9 mm",
+      "3.2 mm",
+      "1.6 mm"
+     ],
+     [
+      "2.25 MHz",
+      "2.6 mm",
+      "1.4 mm",
+      "0.7 mm"
+     ],
+     [
+      "5 MHz",
+      "1.2 mm",
+      "0.64 mm",
+      "0.32 mm"
+     ],
+     [
+      "10 MHz",
+      "0.59 mm",
+      "0.32 mm",
+      "0.16 mm"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "nearfield",
+   "h2": "Near field: where echo height cannot be trusted",
+   "paragraphs": [
+    "Close to the probe, the sound pressure goes up and down irregularly. The length of this zone is the square of the crystal diameter times the frequency, divided by four times the speed [2].",
+    "**Example.** A round probe of 10 millimeters at 5 MHz on steel: 10² × 5 / (4 × 5.9) = about 21 millimeters.",
+    "Within these 21 millimeters, a small flaw can give a larger echo than a big one. Sensitivity is best just behind the end of the near field [2]. For thin parts, use a small probe, a delay line or a dual probe with separate crystals for sending and receiving.",
+    "There is a second trap at the surface, the dead zone. While the crystal is still ringing from its own pulse, it cannot hear an echo. Flaws directly below the surface may stay hidden [2]. This is why a surface method such as [magnetic particle testing](/blog/magnetic-particle-testing-complete-guide) belongs to the plan for critical welds."
+   ]
+  },
+  {
+   "id": "probes",
+   "h2": "Straight beam, angle beam and phased array",
+   "paragraphs": [
+    "**Straight beam** goes vertically into the part. It measures thickness and finds laminations [1]. Before every angle beam test of a weld, the plate beside it should be scanned with a straight beam. A lamination there deflects the angle beam, and you would test nothing without noticing.",
+    "**Angle beam** enters at an angle and hits the weld from the side. The angle is produced by a plastic wedge. Physics sets the window: up to about 27 degrees of incidence, longitudinal and shear waves travel together in steel. Between about 27 and 56 degrees only the shear wave remains. Above that nothing useful enters [2]. Common refracted angles are 45, 60 and 70 degrees.",
+    "The last line is the most important. A test angle should be selected from the shape of the joint and not from habit.",
+    "**Phased array** uses many small crystals and steers the beam through several angles from one position [1]. It covers a weld faster and stores an image. Details are in our [phased array guide](/blog/phased-array-ultrasonic-testing-guide) and in the comparison of [conventional and phased array UT](/compare/ultrasonic-testing-vs-phased-array-ut)."
+   ],
+   "table": {
+    "caption": "Choosing the angle, practical starting points",
+    "head": [
+     "Situation",
+     "Start with",
+     "Reason"
+    ],
+    "rows": [
+     [
+      "Thin wall, below about 15 mm",
+      "70°",
+      "Reaches the root before the wedge hits the cap"
+     ],
+     [
+      "Medium wall",
+      "60°",
+      "Good compromise"
+     ],
+     [
+      "Thick wall, above about 40 mm",
+      "45°",
+      "Shorter path"
+     ],
+     [
+      "Side wall fusion",
+      "Angle that hits the bevel at 90°",
+      "Flat flaws reflect like a mirror"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "calibration",
+   "h2": "Calibration: three questions before each job",
+   "paragraphs": [
+    "Calibration of the whole system starts on a reference block [2]. It answers three questions.",
+    "**Is the distance scale correct?** Two known echoes, for example at 25 and 50 millimeters, set speed and zero point.",
+    "**Is the angle what the label says?** Wedges wear. The measured angle should be within 2 degrees of the nominal value according to the NRC's manual [2]. On a 20 millimeter plate, a 70 degree beam meets the lower side about 55 millimeters away. At 72 degrees it is about 62 millimeters. Seven millimeters decide if an echo is called \"root\" or \"lack of fusion\".",
+    "**Is the sensitivity correct?** A reference reflector such as a side-drilled hole sets the level. A curve then corrects for distance.",
+    "Block and part should have a similar temperature. The NRC manual gives 25 °F as the limit for contact testing [2]. Also check the linearity of the instrument at fixed intervals. The manual asks for screen height within 5 percent of full height, checked every three months for analog and every twelve months for digital instruments [2]. Our guides to [reference blocks](/blog/ut-calibration-reference-blocks-guide) and [flaw detector checks](/blog/ut-flaw-detector-performance-checks-astm-e317) show how to record this.",
+    "Repeat a short check at the end of the shift. If it fails, everything since the last good check has to be tested again. Whoever checks every four hours loses at most four hours.",
+    "A short example shows why the first question matters. The instrument is set to 5,900 meters per second, but the part is an austenitic steel with 5,750. A wall of 10.0 millimeters is then displayed as 10.26. A real loss of 0.26 millimeters would stay invisible. The remedy is simple: calibrate on a step block of the same alloy, or measure one accessible place with a caliper and correct the speed."
+   ]
+  },
+  {
+   "id": "weld",
+   "h2": "Testing a weld step by step",
+   "paragraphs": [
+    "Not every echo is a flaw. The root bead, the cap and a mismatch reflect as well. The usual trick is a finger wet with couplant: tap on the cap, and if the echo dances, it comes from there."
+   ],
+   "bullets": [
+    "Read weld number, joint shape, material, thickness and acceptance limit.",
+    "Look at the weld. Undercut and cap shape create echoes.",
+    "Remove spatter, loose paint and rust from the scanning area.",
+    "Mark the center line and the distances for half skip and full skip.",
+    "Scan the plate with a straight beam.",
+    "Calibrate, and add the transfer correction for a rough surface.",
+    "Scan from both sides if possible, with overlap and a slight swivel of the probe.",
+    "Test for flaws across the weld by scanning along it.",
+    "For each echo above the limit, measure position, depth, length and height.",
+    "Confirm from another position. Echoes are normally retested this way [1].",
+    "Report also the areas that could not be scanned."
+   ]
+  },
+  {
+   "id": "sizing",
+   "h2": "Sizing: how large is it really?",
+   "paragraphs": [
+    "People expect a photograph and get an estimate. For long flaws, the probe is moved until the echo falls by half. This point marks the end. For small flaws, the echo is compared with a known hole. This says how strongly the flaw reflects, not how large it is. A smooth crack at a bad angle may give a weak echo.",
+    "TWI gives an accuracy of about plus or minus 2 millimeters for manual sizing by a competent operator [3]. In a wall of 12 millimeters, this is a lot. If height is critical, for example for a fitness for service calculation, use time of flight diffraction or a [total focusing method](/blog/tfm-fmc-phased-array-weld-inspection-guide).",
+    "For thickness, accuracy is much better, because only time counts. The ASTM practice for manual contact measurement covers this use [4]. The largest errors come from paint, wrong speed for the alloy, and from a doubled reading on thin metal. Compare a surprising value with a second probe before you call the plant manager. Our [thickness gauge log](/blog/ut-thickness-gauge-calibration-log) helps with the records."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "Where UT is the wrong tool",
+   "paragraphs": [
+    "Special steels made by thermomechanical rolling can have a different speed in different directions, which moves the calculated position of a flaw [1]. If an echo appears where no metal should be, think of this before you blame the operator.",
+    "For the choice between UT and radiography on a project, see [UT vs RT](/blog/ut-vs-rt-comparison)."
+   ],
+   "bullets": [
+    "**Cast iron and coarse-grained austenitic welds:** too much scatter for standard techniques.",
+    "**Very rough or pitted surfaces:** no stable coupling.",
+    "**Complicated shapes:** echoes from everywhere.",
+    "**Flaws parallel to the beam:** nothing comes back. Flaws across the beam are found best [1].",
+    "**Tiny volumetric flaws:** in a study for the US regulator, phased array missed most of the small ones under about 4 millimeters [5].",
+    "**Hot surfaces:** possible with special probes and short contact, but the speed changes with temperature."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Training and qualification",
+   "paragraphs": [
+    "TWI considers the skill and integrity of the operator the most important factors for a reliable manual test [3]. The common recommendation is 40 hours of classroom training for Level I and another 40 for Level II [6]. Nuclear work in the United States asks for more: 40 hours in the classroom and 40 in the laboratory for each level, with 250 hours of experience for Level I and 800 for Level II, plus at least 10 hours of training each year [2].",
+    "Hours alone do not make an operator. Practice on samples with real flaws, compare the result with a cut section or a radiograph, and learn from every wrong call. If you want to begin, see the [NDT career guide](/blog/ndt-career-guide-2026) and the [ultrasonic courses at Atlantis NDT](https://atlantisndt.com/training)."
+   ]
+  },
+  {
+   "id": "order",
+   "h2": "Ordering UT: what to write",
+   "paragraphs": [
+    "State the object, material, thickness range, number of welds or points, surface and temperature. Name the code with edition and the acceptance limit. Say whether you want manual or encoded data. Ask for the procedure, the certificates and a sample report. For corrosion, define a grid instead of \"some readings\", or order a [corrosion map](/blog/corrosion-mapping-guide).",
+    "A price frame from 2026: $15 to $75 per weld for conventional testing [7] and $75 to $180 an hour for a Level II technician [8]. Compare several companies in the [directory](/ndt-locations)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is ultrasonic testing used for?",
+   "a": "For measuring wall thickness and for finding internal flaws in welds, forgings, plates and castings [1]."
+  },
+  {
+   "q": "How deep can ultrasonic testing see?",
+   "a": "In fine-grained steel, several meters are possible with low frequencies. In coarse-grained metal, the useful depth can be a few centimeters."
+  },
+  {
+   "q": "What is the smallest flaw UT can find?",
+   "a": "As a rule, about half a wavelength [1]. At 5 MHz with shear waves in steel, this is about 0.3 millimeters in theory. In practice, surface, grain and angle set a higher limit."
+  },
+  {
+   "q": "Why is couplant needed?",
+   "a": "Because air blocks the sound. Gel, water or paste fills the gap between probe and part."
+  },
+  {
+   "q": "Is ultrasonic testing dangerous?",
+   "a": "No. It uses no ionizing radiation, and other people can work nearby."
+  },
+  {
+   "q": "Is phased array better than conventional UT?",
+   "a": "It is faster and stores images. For a simple thickness reading or a small number of welds, conventional UT is cheaper and sufficient."
+  }
+ ],
+ "related": [
+  {
+   "label": "Phased array testing guide",
+   "href": "/blog/phased-array-ultrasonic-testing-guide"
+  },
+  {
+   "label": "Ultrasonic transducers guide",
+   "href": "/blog/ultrasonic-transducers-guide"
+  },
+  {
+   "label": "Reference blocks guide",
+   "href": "/blog/ut-calibration-reference-blocks-guide"
+  },
+  {
+   "label": "Ultrasonic vs phased array testing",
+   "href": "/compare/ultrasonic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "Weld inspection guide",
+   "href": "/blog/weld-inspection-complete-guide"
+  },
+  {
+   "label": "UT vs RT for welds",
+   "href": "/blog/ut-vs-rt-comparison"
+  }
+ ],
+ "references": [
+  {
+   "title": "Wisconsin DOT Structure Inspection Manual, Part 5 Chapter 5 — Ultrasonic Testing",
+   "url": "https://www.wisconsindot.gov/dtsdManuals/strct/inspection/Part%205%20-%20Chapter%205.pdf"
+  },
+  {
+   "title": "US NRC Technical Training Center — NDE Student Manual, Chapter 8: Ultrasonic examination (ML12146A184)",
+   "url": "https://www.nrc.gov/docs/ML1214/ML12146A184.pdf"
+  },
+  {
+   "title": "TWI Job Knowledge 128 — Ultrasonic examination, part 2",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-2-128"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method (scope)",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "US NRC, NUREG/CR-7204 — Applying Ultrasonic Testing in Lieu of Radiography for Volumetric Examination of Carbon Steel Piping",
+   "url": "https://www.nrc.gov/docs/ml1525/ml15253a674.pdf"
+  },
+  {
+   "title": "Open Exam Prep — SNT-TC-1A recommended training hours by method and level",
+   "url": "https://open-exam-prep.com/study-guides/asnt-ndt-iii/ndt-training/training-program-design"
+  },
+  {
+   "title": "NDTIntel — NDT Inspection Rate Guide 2026 (PDF)",
+   "url": "https://www.ndtintel.com/guides/pdf/ndt-inspection-rate-guide-2026.pdf"
+  },
+  {
+   "title": "Industrial Imaging — NDT inspection cost and price list by method (October 2026)",
+   "url": "https://industrialimaging.com/blog/ndt-inspection-cost"
+  }
+ ]
+}

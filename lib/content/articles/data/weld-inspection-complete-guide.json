@@ -1,0 +1,352 @@
+{
+ "slug": "weld-inspection-complete-guide",
+ "title": "Weld Inspection: Complete Guide From Fit-Up to Final Report",
+ "metaTitle": "Weld Inspection Guide: Methods, Timing, Limits",
+ "description": "Weld inspection guide: what to check before, during and after welding, how long to wait for hydrogen cracks, which NDT method to use and how to report it.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Weld Inspection",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Good weld inspection starts **before the first arc**. Check material, joint fit-up and procedure, watch the welding, then examine the finished weld by eye and only then with magnetic particles, penetrant, ultrasound or radiography. For steels that can crack from hydrogen, **wait before the final test**: AWS D1.1 asks for at least 48 hours for certain high-strength steels, and other standards name 8 to 48 hours depending on size and heat input [1].",
+ "keyTakeaways": [
+  "Inspection before and during welding prevents defects. Inspection afterwards only finds them.",
+  "Hydrogen cracks can appear hours after welding, so a test that is done too early may miss them [1].",
+  "In one TWI study, new cracks in a 690 MPa steel formed up to 64 hours after welding [1].",
+  "Radiography is generally better for pores and slag, ultrasound for cracks and lack of fusion [2].",
+  "Visual inspection comes first. A weld that fails by eye does not need an expensive test."
+ ],
+ "sections": [
+  {
+   "id": "before",
+   "h2": "Before welding: twenty minutes that save days",
+   "paragraphs": [
+    "Most defects are already decided when the parts are tacked together. Walk around with a gauge and a lamp and check:",
+    "Refuse the joint if the gap is wrong. Every welder can fill a bad gap. Nobody can see later what is underneath."
+   ],
+   "bullets": [
+    "**Material.** Heat number on the part agrees with the certificate. No unmarked plates.",
+    "**Procedure.** The welding procedure covers this thickness, material, position and process.",
+    "**Welder.** The qualification is current and covers the job.",
+    "**Joint.** Angle, root gap, root face and misalignment are within the limits.",
+    "**Cleanliness.** Oil, grease, rust, paint and moisture are removed. They are sources of hydrogen [3].",
+    "**Consumables.** Correct type, dry, stored in an oven if necessary.",
+    "**Preheat.** Measured on the steel and not on the burner.",
+    "**Weather.** Wind destroys shielding gas, and rain adds hydrogen."
+   ]
+  },
+  {
+   "id": "during",
+   "h2": "During welding: watch the parameters, not the sparks",
+   "paragraphs": [
+    "The inspector does not have to stand beside the welder all day. Spot checks at the right moments are enough: root pass, first filler pass, after a break, and before the cap.",
+    "Measure current, voltage and travel speed for a few passes and compare the result with the procedure. Heat input matters for the properties and for the waiting time later. The formula is simple: voltage × current × 60, divided by travel speed in millimeters per minute and by 1,000, gives kilojoules per millimeter. A factor for the process may be added.",
+    "**Example.** 24 volts, 180 amperes and 160 millimeters per minute give 24 × 180 × 60 / 160 / 1,000 = 1.62 kJ/mm.",
+    "Also check the temperature between passes, the cleaning of slag and the treatment of stops. A root that is accessible from the back should be looked at before it is closed. If the client wants a penetrant or magnetic test of the root, it must be scheduled now and not after the cap."
+   ]
+  },
+  {
+   "id": "visual",
+   "h2": "After welding: visual inspection comes first",
+   "paragraphs": [
+    "The eye remains the most productive tool. Clean the weld completely, use good light, and look along the seam at a flat angle as well as from above.",
+    "Record the visual result before other tests begin. Undercut that is found after radiography leads to grinding, and the radiograph is then no longer valid for this place.",
+    "Inside of pipes, a video borescope shows the root. Our [comparison of ultrasonic and visual testing](/compare/ultrasonic-testing-vs-visual-testing) explains where the eye ends and the probe begins."
+   ],
+   "table": {
+    "caption": "What to look for by eye",
+    "head": [
+     "Feature",
+     "Why it matters",
+     "Tool"
+    ],
+    "rows": [
+     [
+      "Undercut",
+      "Notch where cracks begin",
+      "Depth gauge"
+     ],
+     [
+      "Cap height and shape",
+      "Stress at the toe",
+      "Weld gauge"
+     ],
+     [
+      "Fillet size",
+      "Strength",
+      "Fillet gauge"
+     ],
+     [
+      "Cracks and craters",
+      "Never acceptable in normal work",
+      "Magnifier, then PT or MT"
+     ],
+     [
+      "Surface pores",
+      "Sign of gas or dirt",
+      "Eye, scale"
+     ],
+     [
+      "Misalignment",
+      "Extra bending",
+      "Straight edge"
+     ],
+     [
+      "Arc strikes and spatter",
+      "Hard spots, coating problems",
+      "Eye"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "wait",
+   "h2": "How long to wait before the final test",
+   "paragraphs": [
+    "Hydrogen cracking is also called cold cracking or delayed cracking. It needs three things together: hydrogen from the welding, a hard structure and tensile stress [3]. In carbon-manganese steels, the cracks usually start in the heat-affected zone, most often at the toe or the root [3]. Because hydrogen needs time to move, the crack can appear after the welder has gone home.",
+    "Standards deal with this in different ways. TWI has collected them [1]:",
+    "These editions are not the newest. Use the table to understand the logic, and take the number from the edition in your contract.",
+    "The research behind it is interesting. In high-strength steel of 690 MPa, new cracks formed up to 64 hours after welding, and cracks grew for up to 140 hours. In ordinary carbon-manganese steel, cracks started much earlier, and the proposed waiting times were 12 to 36 hours, depending on the process and heat input [1]. If the weld receives heat treatment afterwards, EN 1011-2 asks for no extra interval after it [1].",
+    "**What to do in practice:** write the end time of welding on the part. It costs one second, and later nobody has to guess."
+   ],
+   "table": {
+    "caption": "Waiting time before NDT in several documents, as listed by TWI",
+    "head": [
+     "Document",
+     "Rule"
+    ],
+    "rows": [
+     [
+      "AWS D1.1:2010",
+      "At least 48 hours for A514, A517 and A709 grade 100 steels, others after cooling to ambient"
+     ],
+     [
+      "EN 1011-2:2001",
+      "Generally at least 16 hours, less for thin mild steel, more above 50 mm or 500 N/mm²"
+     ],
+     [
+      "UK structural steelwork specification 2007",
+      "8 to 40 hours above 6 mm, by size and heat input"
+     ],
+     [
+      "DNV-OS-C401:2010",
+      "48 hours, with possible reduction by agreement"
+     ],
+     [
+      "EEMUA 158",
+      "At least 48 hours"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "methods",
+   "h2": "Choosing the NDT method",
+   "paragraphs": [
+    "Radiography is generally better for volumetric flaws such as pores and slag, and ultrasound for planar flaws such as cracks and lack of fusion [2]. For a direct comparison of cost and schedule, see [UT vs RT](/blog/ut-vs-rt-comparison). For cracks at the surface, the [guide to magnetic particle testing](/blog/magnetic-particle-testing-complete-guide) describes technique and limits.",
+    "A volume test does not replace a surface test. Ultrasonic testing has a weak zone near the surface, and radiography can miss tight toe cracks. Critical welds need both."
+   ],
+   "table": {
+    "caption": "Which test for which weld",
+    "head": [
+     "Weld",
+     "Surface test",
+     "Volume test"
+    ],
+    "rows": [
+     [
+      "Butt weld, carbon steel, above 10 mm",
+      "MT",
+      "UT, phased array or TOFD"
+     ],
+     [
+      "Butt weld, thin or small pipe",
+      "MT or PT",
+      "RT"
+     ],
+     [
+      "Fillet weld, carbon steel",
+      "MT",
+      "Usually none, macro test on samples"
+     ],
+     [
+      "Austenitic stainless butt weld",
+      "PT",
+      "RT, or special UT after a trial"
+     ],
+     [
+      "Branch and nozzle",
+      "MT or PT",
+      "UT where the shape allows"
+     ],
+     [
+      "Aluminum",
+      "PT",
+      "RT or UT"
+     ],
+     [
+      "Weld with paint, in service",
+      "Eddy current, or remove paint and MT",
+      "UT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "defects",
+   "h2": "Typical defects, their causes and the right reaction",
+   "paragraphs": [
+    "Do not stop at \"repair\". One pore is an accident. Ten pores in one morning are a cause. Keep a small statistic by welder, process and position. If one line rises, stop and talk before the next weld."
+   ],
+   "bullets": [
+    "**Porosity.** Gas in the weld from moisture, wind or dirt. Check gas flow and storage of electrodes.",
+    "**Slag lines.** Poor cleaning between passes or a too narrow angle.",
+    "**Lack of fusion.** Too little heat, wrong torch angle or too fast travel. Dangerous, because it is flat and sharp.",
+    "**Incomplete root.** Gap too small or misalignment.",
+    "**Hot cracks.** Form while the metal solidifies, often in the center or in the end crater.",
+    "**Hydrogen cracks.** Form cold and late. Look at preheat, hydrogen level and restraint.",
+    "**Undercut.** Too much current or a wrong angle at the edge.",
+    "**Lamellar tearing.** A step-like crack in the plate below a heavy T-joint."
+   ]
+  },
+  {
+   "id": "accept",
+   "h2": "Acceptance limits: whose rules count?",
+   "paragraphs": [
+    "A flaw is an **indication** first. It becomes a **defect** when it exceeds the limit of the applicable code. The limits differ, because the consequences differ. A pipeline, a bridge and a pressure vessel do not share one table.",
+    "Three rules avoid most disputes:",
+    "If a weld fails by a small amount in a place that is hard to repair, an assessment by fracture mechanics can be an option. This is a decision for the engineer and the owner, not for the technician on the scaffold."
+   ],
+   "bullets": [
+    "Name the code, the edition and the class or category in the order.",
+    "Use the limits that belong to the method. A length limit made for radiographs cannot simply be used for ultrasonic signals.",
+    "Decide who has the last word if two readers disagree. Normally it is a Level III who is independent of the production."
+   ]
+  },
+  {
+   "id": "repair",
+   "h2": "Repairs without making it worse",
+   "paragraphs": [
+    "Every repair adds heat, stress and hydrogen. A clean sequence is:",
+    "Many clients limit the number of repairs at one place. After the second attempt, cutting out the joint is often cheaper and always more honest."
+   ],
+   "bullets": [
+    "Mark the exact position and depth from the report.",
+    "Remove the flaw by grinding or gouging, and prove with MT or PT that it is gone.",
+    "Weld with a qualified repair procedure, normally with preheat.",
+    "Wait the same time as for a new weld.",
+    "Test the repaired length **and** a piece on both sides, with the original method.",
+    "Record it as repair number one."
+   ]
+  },
+  {
+   "id": "report",
+   "h2": "A report that is still useful in ten years",
+   "paragraphs": [
+    "A complete weld report contains the weld number and a sketch, material and thickness, welding procedure and welder, end time of welding and time of the test, method, procedure and equipment with calibration, covered length and untested areas, each relevant indication with position and size, the limit used, the decision, and the name and certificate level of the person.",
+    "Time stamps are easy to forget. Without them nobody can prove that the waiting time was respected.",
+    "Free [report templates by method](/blog/ndt-report-templates-by-method) show the fields. For a digital solution, look at the [guide to free report software](/blog/free-ndt-report-software-guide)."
+   ]
+  },
+  {
+   "id": "plan",
+   "h2": "An inspection plan on one page",
+   "paragraphs": [
+    "Write the plan before the job starts, and give the same page to the welding shop, the NDT company and the client. For each joint type it lists the visual check, the surface test, the volume test, the percentage, the waiting time and the acceptance limit.",
+    "Mark **hold points**. At a hold point, work stops until the inspector has signed. Typical ones are fit-up of the first joint, the root of thick welds, and closing of a vessel. Use few of them. If everything is a hold point, people learn to ignore them.",
+    "Decide also how the sample is chosen when only a part of the welds is tested. If a welder knows in advance which joints will be examined, a 10 percent sample measures the best work and nothing else. Select the joints after welding, spread them over all welders and positions, and define what happens when one fails. The usual pattern is two more joints of the same welder, and all of them if one of these fails as well."
+   ]
+  },
+  {
+   "id": "who",
+   "h2": "Who may inspect welds?",
+   "paragraphs": [
+    "Two professions meet here. A **welding inspector**, for example a CWI, follows the whole process: papers, fit-up, parameters and visual check. An **NDT technician** at Level II applies one method and judges the result. Some people have both qualifications, and on small jobs this is ideal.",
+    "Do not let the welding contractor choose and pay the only inspector on a critical job. If the budget is small, order at least the final test from a company that reports directly to you. Our checklist for [choosing an NDT provider](/blog/choosing-ndt-service-provider) helps, and an independent [Level III consultant](https://atlantisndt.com/consulting) can review the inspection plan before work starts.",
+    "Training for your own staff pays back quickly. A foreman who can recognize undercut and a bad gap saves more money than any scanner. Look at [NDT training options](https://atlantisndt.com/training) for visual, magnetic particle and ultrasonic courses."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What are the main methods of weld inspection?",
+   "a": "Visual, penetrant, magnetic particle, ultrasonic and radiographic testing. Visual inspection is always the first step."
+  },
+  {
+   "q": "How long after welding can you inspect a weld?",
+   "a": "Mild steel can often be tested after cooling. AWS D1.1:2010 asks for at least 48 hours for certain high-strength steels, and other standards set their own times [1]."
+  },
+  {
+   "q": "What is the most serious weld defect?",
+   "a": "Cracks, followed by lack of fusion. Both are sharp and can grow under load."
+  },
+  {
+   "q": "Is visual inspection enough?",
+   "a": "For simple, lightly loaded welds it may be. For pressure, lifting and safety-relevant structures, add at least one NDT method."
+  },
+  {
+   "q": "Can a weld pass radiography and still be bad?",
+   "a": "Yes. Tight cracks and lack of fusion can be missed when they are not aligned with the beam [2], and low toughness is invisible to every NDT method."
+  },
+  {
+   "q": "Who is allowed to inspect welds?",
+   "a": "The code or contract decides. Usual are certified welding inspectors for the visual part and Level II technicians for the NDT methods."
+  }
+ ],
+ "related": [
+  {
+   "label": "UT vs RT for welds",
+   "href": "/blog/ut-vs-rt-comparison"
+  },
+  {
+   "label": "Magnetic particle testing guide",
+   "href": "/blog/magnetic-particle-testing-complete-guide"
+  },
+  {
+   "label": "Phased array testing guide",
+   "href": "/blog/phased-array-ultrasonic-testing-guide"
+  },
+  {
+   "label": "NDT vs destructive testing",
+   "href": "/blog/ndt-vs-destructive-testing"
+  },
+  {
+   "label": "CWI recertification tracking",
+   "href": "/blog/aws-cwi-recertification-tracking"
+  },
+  {
+   "label": "NDT report templates",
+   "href": "/blog/ndt-report-templates-by-method"
+  }
+ ],
+ "references": [
+  {
+   "title": "TWI — Which standards stipulate a delay time before inspecting welds?",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-which-standards-stipulate-delay-time-before-inspecting-welds"
+  },
+  {
+   "title": "US NRC, NUREG/CR-7204 — Applying Ultrasonic Testing in Lieu of Radiography for Volumetric Examination of Carbon Steel Piping",
+   "url": "https://www.nrc.gov/docs/ml1525/ml15253a674.pdf"
+  },
+  {
+   "title": "TWI Job Knowledge 45 — Hydrogen cracks in steels: identification",
+   "url": "https://twi-global.com/technical-knowledge/job-knowledge/defects-hydrogen-cracks-in-steels-identification-045"
+  }
+ ]
+}

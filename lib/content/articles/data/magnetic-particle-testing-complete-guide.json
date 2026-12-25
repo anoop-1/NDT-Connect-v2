@@ -1,0 +1,311 @@
+{
+ "slug": "magnetic-particle-testing-complete-guide",
+ "title": "Magnetic Particle Testing (MT): Complete Guide to Technique, Yoke Checks and Indications",
+ "metaTitle": "Magnetic Particle Testing (MT): Complete Guide",
+ "description": "Magnetic particle testing explained for buyers and technicians: field direction, AC or DC, dry or wet particles, yoke lift checks, paint, records and limits.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "NDT Methods",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "**Magnetic particle testing (MT)** finds cracks at or just below the surface of ferromagnetic steel. The part is magnetized, a flaw makes the field leak out, and fine iron particles gather there [1]. It is fast and gives an immediate result. It does not work on austenitic stainless steel, aluminum or titanium. Most failed examinations come from three causes: the field ran in the wrong direction, the surface was not clean, or the light was poor.",
+ "keyTakeaways": [
+  "MT works on ferromagnetic materials only, and flaws show best when the field crosses them at 45 to 90 degrees [1].",
+  "AC keeps the field at the surface. For flaws below the surface, DC or half-wave DC is needed [1].",
+  "An AC yoke must lift at least 10 lb, and a DC or permanent magnet yoke at least 40 lb [2].",
+  "Fine porosity is not disclosed, and deeper flaws must be larger to be seen [3].",
+  "Every area is tested in two directions, or half of the possible cracks are ignored."
+ ],
+ "sections": [
+  {
+   "id": "how",
+   "h2": "How the method works",
+   "paragraphs": [
+    "Take a bar magnet and break it in two. Iron filings collect at the break, because the field leaves the steel there and enters the air. A crack does the same on a small scale. This is called flux leakage. Particles applied to the surface are pulled to the leak and form a visible line [1].",
+    "Three conditions follow from this picture.",
+    "**The material must carry the field well.** Carbon steel and low-alloy steel do. Austenitic stainless steel, aluminum, copper and titanium do not. For these, use [penetrant testing](/compare/magnetic-particle-testing-vs-penetrant-testing) or eddy current testing. Watch out for mixed joints: a carbon steel pipe welded with nickel filler gives a sharp line at the edge of the weld, although nothing is broken.",
+    "**The field must cross the flaw.** Indications form best when the field meets the flaw at 45 to 90 degrees [1]. A crack that lies parallel to the field can be long and deep and still stay invisible.",
+    "**The flaw must be close to the surface.** Sensitivity falls quickly with depth. Flaws under the surface can be found, but small ones are difficult [1]."
+   ]
+  },
+  {
+   "id": "equipment",
+   "h2": "Ways to magnetize a part",
+   "paragraphs": [
+    "The equipment decides in which direction the field runs and how strong it is.",
+    "The yoke is by far the most common tool in field work. It is light and runs on normal power, and arc strikes are normally not an issue [3]. Prods pass current directly through the steel, and care is needed to avoid burns [1]. A guide for bridge inspectors advises against DC prods on tension members where failure of a single part could bring down the structure [3]."
+   ],
+   "table": {
+    "caption": "Magnetizing equipment and typical use",
+    "head": [
+     "Equipment",
+     "Field runs",
+     "Good for",
+     "Watch out for"
+    ],
+    "rows": [
+     [
+      "AC yoke",
+      "Between the two legs",
+      "Welds in service, painted steel",
+      "Surface flaws only"
+     ],
+     [
+      "DC or half-wave DC yoke",
+      "Between the two legs, deeper",
+      "Fresh welds, flaws just under the surface",
+      "Needs higher lift test"
+     ],
+     [
+      "Permanent magnet yoke",
+      "Between the poles",
+      "Places without power or with fire risk",
+      "Strength cannot be adjusted"
+     ],
+     [
+      "Prods",
+      "Around the contact points",
+      "Large castings and thick welds",
+      "Arc burns on the surface"
+     ],
+     [
+      "Coil or cable wrap",
+      "Along the part",
+      "Shafts, pipe ends, bolts",
+      "Weak at the ends of the part"
+     ],
+     [
+      "Bench unit",
+      "Around and along",
+      "Series parts, aerospace",
+      "Part must fit"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "current",
+   "h2": "AC or DC: which one do you need?",
+   "paragraphs": [
+    "This choice is often made by habit, but it changes what you find.",
+    "**Alternating current** stays near the surface. It is the best choice for fatigue cracks and stress corrosion cracks, because these are open to the surface. The alternating field also makes dry particles dance, which helps them reach the crack. NASA's guideline states that AC should not be used for flaws below the surface [1].",
+    "**Direct current** and half-wave DC go deeper into the section [1]. They suit new welds where slag or lack of fusion just under the surface matters.",
+    "A useful rule for buyers: ask for AC when the equipment has been in service, and discuss DC when the weld is new. If the procedure says only \"yoke\", ask which current was used for its qualification."
+   ]
+  },
+  {
+   "id": "particles",
+   "h2": "Dry, wet, visible or fluorescent",
+   "paragraphs": [
+    "Particles come as dry powder or suspended in water or oil. They are colored or fluorescent [3].",
+    "The bath of a wet system must be checked. Particles settle, get lost and become dirty. A settling test at the start of the shift and a test piece with known flaws cost five minutes.",
+    "Lamps age too. Our page on [UV-A lamp and light records](/blog/uv-a-lamp-intensity-and-ambient-light-log) shows how to document the check."
+   ],
+   "bullets": [
+    "**Dry powder** is tolerant. It works on rough and warm surfaces, and it is good for flaws slightly below the surface.",
+    "**Wet visible particles** are finer. Together with a thin white contrast paint, they are the standard for many weld tests in the field.",
+    "**Wet fluorescent particles** are the most sensitive option for fine cracks. They need darkness and an ultraviolet lamp. NASA's guideline tells people to wait at least one minute in the dark before they start to look [1]. Many procedures ask for more."
+   ]
+  },
+  {
+   "id": "steps",
+   "h2": "A weld test with a yoke, step by step",
+   "paragraphs": [
+    "The following sequence describes good practice. Your written procedure has priority.",
+    "**1. Read the scope.** Which welds, how much of the length, how much base metal beside the weld, which acceptance limit.",
+    "**2. Clean the surface.** Remove loose scale, grease, spatter and thick paint. Experience from bridges says that MT works on painted surfaces, but recommends removal of the paint for the highest sensitivity [3].",
+    "**3. Check the equipment.** Lift test, light, particles, thermometer if the steel is hot.",
+    "**4. Place the yoke across the expected crack direction.** For cracks along the weld, the legs stand on both sides of it.",
+    "**5. Apply particles while the current flows.** In the continuous procedure you magnetize first, add the particles, and gently blow off the excess [3]. If the powder is applied after the current is off, you rely on the magnetism left in the steel, and this is weak in soft steel.",
+    "**6. Look while the field is on.** Then turn the yoke by about 90 degrees and repeat.",
+    "**7. Move on with overlap.** The next position covers part of the last one.",
+    "**8. Evaluate, mark and photograph** each relevant indication with a scale.",
+    "**9. Clean and demagnetize if required.** Residual magnetism may need to be removed [3]. It disturbs welding, bearings and instruments.",
+    "Look at step 6 again. If a report shows 60 meters of weld tested by one person in two hours, ask how the second direction was done."
+   ]
+  },
+  {
+   "id": "lift",
+   "h2": "The lift test and other daily checks",
+   "paragraphs": [
+    "A yoke becomes weaker through damaged cables, worn legs or low voltage at the end of a long cable. The check is simple: it must lift a known weight. The figures in the NRC's training manual, which is written around ASME Section V, are 10 lb for AC and 40 lb for DC and permanent magnets. The AC test is done at the largest leg spacing that will be used [2].",
+    "Older texts ask for this check once a year or after damage [2]. Practice has moved towards a check on each day of use, because a yoke can fail between two jobs. Our guide to the [yoke lift test log](/blog/mt-yoke-lift-test-log) contains a form and explains the background.",
+    "A field indicator, a small plate with artificial cracks, adds information that the weight cannot give. It shows the direction of the field and whether particles react at this place on this part. NASA's text describes how the current is raised until the particles form a clear cross [1]."
+   ],
+   "table": {
+    "caption": "Checks and what they really prove",
+    "head": [
+     "Check",
+     "Proves",
+     "Does not prove"
+    ],
+    "rows": [
+     [
+      "Lift test",
+      "Yoke has enough strength",
+      "Field direction on your part"
+     ],
+     [
+      "Field indicator",
+      "Direction and rough strength here",
+      "Sensitivity for a certain crack size"
+     ],
+     [
+      "Test piece with cracks",
+      "Whole system works",
+      "Coverage of the weld"
+     ],
+     [
+      "Light meter",
+      "Enough light at the surface",
+      "That somebody looked carefully"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "indications",
+   "h2": "Reading indications without fooling yourself",
+   "paragraphs": [
+    "Not every line of powder is a crack. Three groups should be separated.",
+    "**Relevant indications** come from a real break in the metal, such as a crack, lap, seam or inclusion near the surface.",
+    "**Non-relevant indications** come from the shape or the material. Examples are the edge of a weld cap, a thread, a keyway, a change in hardness, or the border between two steels.",
+    "**False indications** have nothing to do with a leakage field. Powder sticks in a rough spot, in grease or in a scratch.",
+    "A simple routine helps. Clean the spot and repeat the test. If the line returns at the same place with the same shape, it is not false. Then dress the surface lightly and repeat again. If a sharp line remains, treat it as relevant. Cracks usually look sharp and jagged. Flaws below the surface look broad and blurred.",
+    "The method gives length, not depth. A line of 20 millimeters may be a scratch-deep lap or a crack through half the wall. To decide between grinding and cutting, add ultrasonic testing or explore the depth by careful grinding with repeated tests."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "What MT cannot do",
+   "paragraphs": [
+    "This is no reason to avoid it. For surface cracks in steel, few methods offer so much certainty for so little money. But an MT report is never proof that the inside of a weld is sound. For this you need [ultrasonic or radiographic testing](/blog/ut-vs-rt-comparison).",
+    "If paint cannot be removed, eddy current methods are worth a look. They work through coatings and give a signal that can be stored. Our article on [eddy current methods for insulated pipe](/blog/pulsed-eddy-current-testing-cui-guide) shows a related use."
+   ],
+   "bullets": [
+    "It cannot test non-magnetic metals.",
+    "It does not show fine porosity [3].",
+    "It misses cracks that are parallel to the field.",
+    "It does not give depth.",
+    "It loses sensitivity through thick coatings.",
+    "It depends strongly on the person. Interpretation requires experience and judgment [1]."
+   ]
+  },
+  {
+   "id": "buy",
+   "h2": "Ordering MT: what belongs in the scope",
+   "paragraphs": [
+    "A good request fits in ten lines:",
+    "Surface preparation is the usual reason for extra invoices. If your own team grinds and cleans before the technician arrives, a day may cover twice as many welds. If the technician has to do it, you pay a specialist to hold a grinder.",
+    "Compare offers from at least three companies in the [provider directory](/ndt-locations). Ask each one which test piece they bring. A provider who has to think about this question gives you an answer too."
+   ],
+   "bullets": [
+    "Object, material and thickness range.",
+    "Number of welds, length and percentage.",
+    "Service condition: new, in service, painted, hot.",
+    "Code and acceptance standard with edition.",
+    "Current type, particle type and light condition.",
+    "Who prepares and who cleans the surface.",
+    "Access: scaffold, rope, confined space.",
+    "Required certification of the person and scheme.",
+    "Report format with photos and equipment numbers.",
+    "Time from test to result."
+   ]
+  },
+  {
+   "id": "career",
+   "h2": "Training and qualification",
+   "paragraphs": [
+    "MT is a classic entry into the profession, usually together with penetrant testing. The common path is classroom training, supervised hours, a vision check and three examinations: general, specific and practical. In the United States, the employer certifies the person under a [written practice](https://atlantisndt.com/ndt-written-practice-development) [4]. Other schemes use central certification.",
+    "Because the method looks so simple, companies are tempted to shorten the practical part. This is a mistake. The difficult skill is to see that a test was **not** valid: wrong direction, weak field, old powder. A beginner learns it only with somebody who has seen many poor tests.",
+    "If you plan to enter the field, start with the [NDT career guide](/blog/ndt-career-guide-2026)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What defects does magnetic particle testing find?",
+   "a": "Cracks, laps, seams and inclusions at or close to the surface of ferromagnetic steel [1]."
+  },
+  {
+   "q": "Can MT be done through paint?",
+   "a": "Thin paint is possible, but removal is recommended for the highest sensitivity [3]. Your procedure should state a limit and prove it on a test piece."
+  },
+  {
+   "q": "What is the lift requirement for a yoke?",
+   "a": "At least 10 lb for an AC yoke at the maximum leg spacing used, and at least 40 lb for DC or permanent magnet yokes [2]."
+  },
+  {
+   "q": "Is MT better than PT?",
+   "a": "On carbon steel usually yes, because it is quicker and also shows flaws slightly below the surface. On non-magnetic materials only PT works."
+  },
+  {
+   "q": "Does MT work on stainless steel?",
+   "a": "On austenitic grades such as 304 and 316, no. On ferritic and martensitic grades, yes."
+  },
+  {
+   "q": "Why must a weld be tested in two directions?",
+   "a": "Because a flaw that is parallel to the field gives little or no indication. Two directions at about 90 degrees cover all orientations."
+  }
+ ],
+ "related": [
+  {
+   "label": "Magnetic particle vs penetrant testing",
+   "href": "/compare/magnetic-particle-testing-vs-penetrant-testing"
+  },
+  {
+   "label": "Ultrasonic vs magnetic particle testing",
+   "href": "/compare/ultrasonic-testing-vs-magnetic-particle-testing"
+  },
+  {
+   "label": "Yoke lift test log",
+   "href": "/blog/mt-yoke-lift-test-log"
+  },
+  {
+   "label": "UV-A lamp and light log",
+   "href": "/blog/uv-a-lamp-intensity-and-ambient-light-log"
+  },
+  {
+   "label": "UT vs RT for welds",
+   "href": "/blog/ut-vs-rt-comparison"
+  },
+  {
+   "label": "NDT cost guide",
+   "href": "/blog/ndt-inspection-cost-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "NASA Preferred Reliability Practice PT-TE-1425 — Magnetic Particle Testing",
+   "url": "https://extapps.ksc.nasa.gov/Reliability/Documents/Preferred_Practices/1425.pdf"
+  },
+  {
+   "title": "US NRC Technical Training Center — NDE Student Manual, Chapter 7: Magnetic particle examination (ML12146A182)",
+   "url": "https://www.nrc.gov/docs/ml1214/ml12146a182.pdf"
+  },
+  {
+   "title": "Wisconsin DOT Structure Inspection Manual, Part 5 Chapter 7 — Magnetic Particle Testing",
+   "url": "https://www.wisconsindot.gov/dtsdManuals/strct/inspection/Part%205%20-%20Chapter%207.pdf"
+  },
+  {
+   "title": "ASNT — Explaining employer-based certification programs (SNT-TC-1A)",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  }
+ ]
+}
