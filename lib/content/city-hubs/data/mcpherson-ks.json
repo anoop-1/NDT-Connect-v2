@@ -1,0 +1,409 @@
+{
+ "slug": "mcpherson-ks",
+ "city": "McPherson",
+ "region": "Kansas",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in McPherson, Kansas: CHS Refinery, Coker, RBI and Turnaround Work",
+ "metaTitle": "NDT Services in McPherson, KS | CHS Refinery, RBI",
+ "description": "NDT in McPherson, Kansas: the CHS refinery and coker, PCMS and risk-based inspection, turnaround planning, salaries in postings and radiography rules.",
+ "quickAnswer": "NDT in McPherson depends on one large customer: the **CHS refinery**, open since the 1930s [1] and planned in its last big expansion for **100,000 barrels a day**, with a **$555 million** coker [2]. The refinery runs a **mechanical integrity program with PCMS software and risk-based inspection** [3], so contractors must deliver clean data and not only readings. Turnarounds are led by an own manager; the job was posted with **$100,200 to $167,400** a year [4]. Radiographers need Kansas training of **40 hours plus 320 hours** with radioactive sources [5].",
+ "keyFacts": [
+  {
+   "label": "Main customer",
+   "value": "CHS refinery, McPherson [1]"
+  },
+  {
+   "label": "Capacity",
+   "value": "100,000 b/d after the expansion planned for 2016 [2]"
+  },
+  {
+   "label": "Integrity system",
+   "value": "PCMS and RBI [3]"
+  },
+  {
+   "label": "Engineer pay",
+   "value": "$83,500 to $139,500, posted January 2026 [3]"
+  },
+  {
+   "label": "Radiography training",
+   "value": "40 hours class; 320 hours for sources, 160 for X-ray [5]"
+  },
+  {
+   "label": "Field audit",
+   "value": "Each radiographer at least every six months [5]"
+  }
+ ],
+ "industries": [
+  "Oil refining",
+  "Pipelines and tank storage",
+  "Fabrication and machinery",
+  "Grain and agriculture",
+  "Pharmaceuticals and plastics"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "A town of 14,000 with a full refinery",
+   "paragraphs": [
+    "McPherson has about 14,000 people [1] and lies on Interstate 135, an hour north of Wichita. It is rare that such a small town has a complete refinery. The effect on NDT is simple. In normal months, a small group of embedded technicians does the work. In a turnaround, more visitors come than the hotels can take, and people sleep in Hutchinson, Salina and Wichita.",
+    "Aerospace work belongs to Wichita, with other certificates and customers. Our [Wichita page](/ndt-services/wichita-ks) covers it. This page is about plant and pipe."
+   ],
+   "table": {
+    "caption": "Customers in and around McPherson",
+    "head": [
+     "Customer",
+     "Equipment",
+     "Typical NDT"
+    ],
+    "rows": [
+     [
+      "CHS refinery",
+      "Coker, crude units, hydrotreaters, tanks",
+      "UT, PAUT, MT, PT, RT"
+     ],
+     [
+      "Pipelines and terminals",
+      "Pumps, tanks, line pipe",
+      "UT, MFL, MT"
+     ],
+     [
+      "Machine and trailer makers",
+      "Frames, axles, hydraulic parts",
+      "MT, UT, visual"
+     ],
+     [
+      "Grain and ethanol",
+      "Elevators, dryers, boilers",
+      "UT, MT"
+     ],
+     [
+      "Plastic pipe, glass and medicine plants",
+      "Boilers, stainless vessels",
+      "UT, PT, visual"
+     ],
+     [
+      "Aviation suppliers toward Wichita",
+      "Machined parts",
+      "FPI, UT, eddy current"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "refinery",
+   "h2": "From 10,000 to 100,000 barrels",
+   "paragraphs": [
+    "Globe Oil & Refining built the plant in the Great Depression. The construction gave work to 350 people, took less than six months, and the first capacity was **10,000 barrels** a day [1]. In December 2013, CHS announced an investment of $327 million to increase from 85,000 to **100,000 barrels** by early 2016, while a new coker for **$555 million** was being built [2]. We found no newer official figure in our sources and use this one.",
+    "For an inspector the history is visible in the pipe. Next to modern units stand lines from several decades, with changes of steel, weld practice and documents. Three questions come up again and again:",
+    "A walk with the drawing before the measuring day finds these errors at the lowest price."
+   ],
+   "bullets": [
+    "**Is the material what the drawing says?** Old lines in hot service need positive material identification. See the [PMI guide](/blog/positive-material-identification-pmi-xrf-oes-libs-guide).",
+    "**Are there dead legs?** Each expansion leaves closed ends. They corrode without being noticed.",
+    "**Do point numbers match the steel?** After changes, a list may show an elbow that no longer exists."
+   ]
+  },
+  {
+   "id": "coker",
+   "h2": "The coker: the unit with the most NDT per ton",
+   "paragraphs": [
+    "A delayed coker heats the heaviest part of the oil until it turns into gas, liquids and solid coke. The drums are filled hot, cooled with water, opened and cut empty, day after day. This gives fatigue.",
+    "Our [coke drum guide](/blog/coke-drum-inspection-cracking-bulging-ndt-guide) explains the drum in detail. The most practical advice: laser scan the drum early in its life. A bulge is judged by its growth, and growth needs two scans."
+   ],
+   "table": {
+    "caption": "Coker equipment and inspection",
+    "head": [
+     "Part",
+     "Damage",
+     "Test"
+    ],
+    "rows": [
+     [
+      "Drum shell",
+      "Bulges at the welds, cracks from inside",
+      "Laser scan, visual by camera, UT, AE"
+     ],
+     [
+      "Skirt weld",
+      "Fatigue cracks at the top of the slots",
+      "MT, PAUT"
+     ],
+     [
+      "Bottom nozzle and valve",
+      "Thermal cracks, bolts",
+      "MT, PT, UT"
+     ],
+     [
+      "Heater tubes",
+      "Creep, carburization, coke inside",
+      "UT, diameter measure, hardness"
+     ],
+     [
+      "Transfer line",
+      "Sulfide corrosion, erosion",
+      "UT in close grid, PMI"
+     ],
+     [
+      "Blowdown system",
+      "Wet sulfide cracks",
+      "WFMT, UT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "integrity",
+   "h2": "How CHS manages its equipment",
+   "paragraphs": [
+    "A posting for a **refinery mechanical engineer** of January 28, 2026 shows the system. The engineer develops strategies for fixed equipment, runs mechanical integrity programs with **PCMS** and **risk-based inspection**, plans inspections and fitness-for-service studies, recommends repairs, updates documents after changes and supports audits and turnarounds [3].",
+    "What a contractor should conclude:",
+    "1. **PCMS is the language.** Circuits, points and dates must fit the database. Ask for the point list as a file before the job and give it back in the same form.",
+    "2. **RBI asks \"which damage?\"** A thickness reading of 0.322 inch is only useful with the knowledge that this place has sulfide corrosion or erosion.",
+    "3. **Fitness for service needs shape, not only depth.** For a thin area, deliver a grid with length and width.",
+    "4. **Changes are documented.** If you test a new line that is on no drawing, tell somebody.",
+    "**An example with our own numbers.** A 6-inch elbow has 0.280 inch nominal. Readings: 0.262 in 2016, 0.241 in 2021, 0.214 in 2026. The rate of the first five years is 0.0042 inch a year, of the second 0.0054. Limit: 0.130. With the higher rate there are 15 years left. The half-life rule gives 7.5 years, and the maximum interval of the piping class may be shorter. The rise of the rate deserves a question: did the crude change?"
+   ]
+  },
+  {
+   "id": "turnaround",
+   "h2": "Turnarounds: scope, price and post-audit",
+   "paragraphs": [
+    "CHS employs a turnaround manager. The posting of August 28, 2025 lists what this person does: plans for safe execution, cost and duration in days, bids, direction of contractors, critical path, and afterwards an **audit of planned and used hours and costs** [4]. The last point is the one that NDT companies forget.",
+    "If your offer said 600 hours and you needed 780, someone will ask why. So write a daily list:",
+    "With this list, 180 extra hours become an explanation. Without it, they become a discount."
+   ],
+   "bullets": [
+    "Hours planned and used",
+    "Hours waiting for permit, scaffold, cleaning, crane",
+    "Extra work with name of the person who ordered it",
+    "Number of welds, points or tubes finished"
+   ],
+   "table": {
+    "caption": "Example of an NDT team for a 30-day stop, our own numbers",
+    "head": [
+     "Phase",
+     "People",
+     "Main work"
+    ],
+    "rows": [
+     [
+      "Before the stop",
+      "4",
+      "Thickness, windows in insulation, preparation"
+     ],
+     [
+      "Days 1 to 7",
+      "10",
+      "First openings, WFMT on vessels"
+     ],
+     [
+      "Days 8 to 20",
+      "18",
+      "Repairs, new welds, tubes, day and night"
+     ],
+     [
+      "Days 21 to 27",
+      "12",
+      "Final welds, pressure tests"
+     ],
+     [
+      "Days 28 to 30",
+      "4",
+      "Papers, closing lists"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "kansas",
+   "h2": "Kansas rules for radiographers",
+   "paragraphs": [
+    "Kansas is an Agreement State. Its rule K.A.R. 28-35-289 is clear [5]:",
+    "Companies from Oklahoma or Nebraska with a license there need permission for work in Kansas before they start. Details on time limits are in our [reciprocity guide](/blog/radiography-license-reciprocity-by-state)."
+   ],
+   "bullets": [
+    "**Radiographer:** at least 40 hours of class in the named subjects, on-the-job training of two months or **320 hours** with radioactive material, one month or **160 hours** with X-ray machines, and certification by a recognised body. Who does both needs both parts.",
+    "**Before the first shot:** rules, license, operating and emergency procedures, a written or oral exam and a practical exam.",
+    "**Assistant:** the same papers and exams under personal supervision, but no fixed number of hours.",
+    "**Every 12 months:** refresher course.",
+    "**Every six months:** a field observation by the safety officer. After more than six months without radiographic work, a new practical exam."
+   ]
+  },
+  {
+   "id": "pay",
+   "h2": "What jobs pay",
+   "paragraphs": [
+    "These are staff jobs, not NDT contractor jobs. They are still useful. An experienced API inspector who wants to leave the road can compare. Housing in a town of this size costs less than in Houston, and the company lists a pension plan and a 401(k) [3].",
+    "For contract technicians, the package counts: hourly rate, overtime, per diem, travel, guaranteed hours. A rate with $2 less and 60 guaranteed hours usually beats the higher rate with 40."
+   ],
+   "table": {
+    "caption": "Salary ranges from CHS postings in McPherson",
+    "head": [
+     "Job",
+     "Range per year",
+     "Date"
+    ],
+    "rows": [
+     [
+      "Turnaround manager",
+      "$100,200 to $167,400",
+      "August 2025 [4]"
+     ],
+     [
+      "Mechanical engineer, fixed equipment",
+      "$83,500 to $139,500",
+      "January 2026 [3]"
+     ],
+     [
+      "Process safety specialist",
+      "$86,000 to $143,700",
+      "June 2026 [6]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "career",
+   "h2": "Starting from central Kansas",
+   "paragraphs": [
+    "WSU Tech in Wichita has NDT programs, mainly for aviation, one hour away. For plant work the same basics count: MT, PT, UT, RT and safety cards. A sensible order for a person from McPherson:",
+    "1. Work a turnaround as fire watch, hole watch or helper. You learn permits and see if you like it.",
+    "2. MT and PT Level II.",
+    "3. UT thickness, then UT shear wave or RT.",
+    "4. API 570 or 510 after the needed years of experience. See our [API 510 exam guide](/blog/api-510-exam-preparation-guide).",
+    "Atlantis NDT has online courses for NDT theory and for API exams, useful for people who work shifts. Practical hours must come from an employer."
+   ]
+  },
+  {
+   "id": "pipelines",
+   "h2": "Pipelines, tanks and salt caverns",
+   "paragraphs": [
+    "Central Kansas is full of pipelines. Refined products leave McPherson by line, crude comes in, and natural gas liquids are stored in the salt layers toward Hutchinson and Conway. NDT customers are pump stations, tank farms and brine systems.",
+    "Storm season matters too. Hail and wind damage tank roofs and insulation. After a storm, walk the site within a week, since open jackets fill with water at once."
+   ],
+   "bullets": [
+    "**Tanks:** API 653 floors with MFL, shells with UT, settlement surveys.",
+    "**Pump stations:** small-bore welds break by vibration. Test them with MT, and fix the support.",
+    "**Brine pipe:** strong pitting. Spot readings miss it; scan the bottom line.",
+    "**Stopples and hot taps:** UT for laminations before welding on a live line."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank farm and farm-belt equipment",
+   "paragraphs": [
+    "Outside the process units, two other groups of equipment deserve attention in McPherson County.",
+    "**Storage tanks.** A refinery of this size has dozens of tanks. In central Kansas the soil is partly clay, which moves between wet spring and dry summer. So look at settlement as well as at corrosion. Edge settlement bends the floor beside the shell and opens the corner weld. A survey with a level at eight or more points around the shell takes two hours and says more than another fifty thickness readings on the wall. Our [settlement guide](/blog/tank-shell-settlement-api-653-annex-b) shows how to judge the values.",
+    "**Anhydrous ammonia.** Farm supply dealers around the town hold ammonia in vessels and nurse tanks. Carbon steel in ammonia can crack by stress corrosion, mostly at welds and dented places. Nurse tanks are old, travel on bad roads and stand in the sun. Visual checks of hoses and valves are normal, but a wet fluorescent magnetic test of the inside or an ultrasonic angle beam test from outside finds what eyes do not.",
+    "**Grain dryers and elevators.** Leg boots, head pulleys and dryer burners break at welds after long harvest shifts. The right time for MT is the month before harvest, not the week after a failure.",
+    "For a small local NDT company, these customers are the base load between refinery stops. They pay less per hour, but they call every year, and they are a good place to train new people without the pressure of a critical path."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "How to choose a provider here",
+   "paragraphs": [
+    "For a small shop job, a one-person company from Hutchinson or Wichita is often better and cheaper than a national firm. For the refinery, size and data systems decide. Send your list of welds and dates with a [service request](/request-service) and ask for the names of the technicians, not only the company."
+   ],
+   "bullets": [
+    "Can they give data in the format of your integrity software?",
+    "How many of the named people have worked in a coker?",
+    "Do they hold a Kansas license or reciprocity on your dates?",
+    "Is the Level III reachable at night?",
+    "What is the plan if 20 percent more people are needed in the second week?",
+    "Do they show the hours list from their last turnaround?"
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How large is the CHS refinery in McPherson?",
+   "a": "The expansion announced in 2013 was planned to bring it to 100,000 barrels a day [2]."
+  },
+  {
+   "q": "Which inspection system is used?",
+   "a": "A 2026 posting names PCMS software and risk-based inspection [3]."
+  },
+  {
+   "q": "What training does a radiographer need in Kansas?",
+   "a": "40 hours of class, 320 hours or two months with radioactive sources, or 160 hours or one month with X-ray, and certification [5]."
+  },
+  {
+   "q": "When is the next turnaround?",
+   "a": "We found no public date. Ask the refinery's contractors or watch for job posts some months before."
+  },
+  {
+   "q": "Can I learn NDT near McPherson?",
+   "a": "Yes, WSU Tech in Wichita offers NDT programs. Ask how much of the course fits plant work."
+  },
+  {
+   "q": "Is there NDT work outside the refinery?",
+   "a": "Yes, on pipelines, tank farms, brine systems, grain plants and in machine shops."
+  }
+ ],
+ "related": [
+  {
+   "label": "Coke drum inspection",
+   "href": "/blog/coke-drum-inspection-cracking-bulging-ndt-guide"
+  },
+  {
+   "label": "RBI and corrosion management",
+   "href": "/blog/rbi-corrosion-management"
+  },
+  {
+   "label": "Winning turnaround work",
+   "href": "/blog/winning-turnaround-ndt-work"
+  },
+  {
+   "label": "API 510 exam preparation",
+   "href": "/blog/api-510-exam-preparation-guide"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Wichita",
+   "href": "/ndt-services/wichita-ks"
+  },
+  {
+   "name": "El Dorado",
+   "href": "/ndt-services/el-dorado-ks"
+  },
+  {
+   "name": "Tulsa",
+   "href": "/ndt-services/tulsa-ok"
+  },
+  {
+   "name": "Kansas City",
+   "href": "/ndt-services/kansas-city-mo"
+  }
+ ],
+ "references": [
+  {
+   "title": "CHS — McPherson refinery history (June 2024)",
+   "url": "https://www.chsinc.com/news-and-stories/2024/06/18/mcpherson-refinery-history"
+  },
+  {
+   "title": "Digital Refining — CHS announces plans to boost McPherson refinery production (December 2013)",
+   "url": "https://digitalrefining.com/news/1001856/chs-announces-plans-to-boost-mcpherson-refinery-production"
+  },
+  {
+   "title": "CHS — Refinery Mechanical Engineer, McPherson (January 28, 2026)",
+   "url": "https://jobs.chsinc.com/job/mcpherson/refinery-mechanical-engineer/34006/90796731168"
+  },
+  {
+   "title": "CHS — Turnaround Manager, McPherson (August 28, 2025)",
+   "url": "https://jobs.chsinc.com/job/mcpherson/turnaround-manager/34006/85523627536"
+  },
+  {
+   "title": "K.A.R. 28-35-289 — Training requirements for industrial radiography",
+   "url": "https://www.law.cornell.edu/regulations/kansas/K-A-R-28-35-289"
+  },
+  {
+   "title": "CHS — Refinery Process Safety Specialist, McPherson (June 3, 2026)",
+   "url": "https://jobs.chsinc.com/job/mcpherson/refinery-process-safety-specialist/34006/95951262240"
+  }
+ ]
+}
