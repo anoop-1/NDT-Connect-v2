@@ -1,0 +1,382 @@
+{
+ "slug": "dickinson-nd",
+ "city": "Dickinson",
+ "region": "North Dakota",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Dickinson, ND: Renewable Diesel Plant, Fabrication and Field Work",
+ "metaTitle": "NDT Services in Dickinson, ND | Renewable Diesel and Oilfield",
+ "description": "NDT services in Dickinson, ND: renewable diesel plant inspection, hydrogen damage checks, weld QA, Level II jobs, boiler and radiography rules in the state.",
+ "quickAnswer": "Dickinson has something few cities of its size have: a **renewable diesel plant** of about **184 million gallons a year**, fully in operation since 2021 [1]. Vegetable oils and hydrogen create damage that a normal crude oil refinery knows only in part. Around the plant, fabricators and oilfield operators need weld checks. Two notices show the demand: Sletten looked for a **Level II in MT, PT, UT and phased array** [2], and Ironworks Welding for a quality inspector with a **CWI or the readiness to earn it within 12 months** [3].",
+ "keyFacts": [
+  {
+   "label": "Renewable diesel capacity",
+   "value": "About 184 million gallons a year [1]"
+  },
+  {
+   "label": "In full operation since",
+   "value": "2021 [1]"
+  },
+  {
+   "label": "Level II notice, Sletten",
+   "value": "MT, PT, UT, PAUT and at least 3 years [2]"
+  },
+  {
+   "label": "Quality inspector, Ironworks Welding",
+   "value": "3 years of QA/QC, AWS D1.1, CWI within 12 months [3]"
+  },
+  {
+   "label": "Power boiler certificate",
+   "value": "12 months, or 36 months above 100,000 lb of steam an hour [4]"
+  },
+  {
+   "label": "Bakken East, western phase",
+   "value": "Planned in service in late 2029 [5]"
+  }
+ ],
+ "industries": [
+  "Renewable diesel",
+  "Oil and gas",
+  "Steel fabrication",
+  "Pipelines",
+  "Agriculture"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "Three kinds of work within one hour of driving",
+   "paragraphs": [
+    "Dickinson lies at the southern edge of the Bakken. The wells and gas plants of the north are closer to [Williston](/ndt-services/williston-nd), and the offices of many inspection companies are there too. The Dickinson area has its own mixture.",
+    "The three parts pay for different things. The plant pays for planning and correct data. The workshop pays for speed. The field pays for someone who arrives, even at night and in snow. A small NDT company can serve two of them well. All three at the same time are difficult with fewer than six people."
+   ],
+   "table": {
+    "caption": "The three parts of the Dickinson market",
+    "head": [
+     "Part",
+     "Typical object",
+     "What the client wants"
+    ],
+    "rows": [
+     [
+      "Renewable diesel plant",
+      "Reactors, exchangers, piping, tanks",
+      "Data for a turnaround plan"
+     ],
+     [
+      "Fabrication and construction",
+      "Skids, frames, pipe spools",
+      "Release of welds, quickly"
+     ],
+     [
+      "Oilfield and pipelines",
+      "Flow lines, vessels, pump stations",
+      "Thickness, cracks, repair checks"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "diesel",
+   "h2": "Renewable diesel: what is different from crude oil",
+   "paragraphs": [
+    "Marathon's Dickinson facility makes renewable diesel and naphtha. The company says that it was the second largest plant of its kind in the country when it reached full operation in 2021 [1]. In a process of this type, fats or vegetable oils react with hydrogen at high pressure and temperature. Oxygen leaves the molecule as water, carbon dioxide and carbon monoxide. A liquid fuel remains.",
+    "Four damage types follow from this chemistry. They are general to the process. We have no knowledge of the condition of this particular plant.",
+    "Material verification deserves an extra line. If a carbon steel bend sits where a stainless one was planned, it can become thin within months. **Positive material identification** takes less than a minute for each part. In a unit with acids and hydrogen, test each spare part at the gate and each installed alloy part before the start.",
+    "Our guide to [high temperature hydrogen attack](/blog/high-temperature-hydrogen-attack-htha-inspection-guide) describes the ultrasonic methods, and the guide to [heat exchanger tubes](/blog/heat-exchanger-tube-wall-loss-and-plugging-decisions) explains the decision about plugging."
+   ],
+   "bullets": [
+    "**Free fatty acids** in the feed attack carbon steel when it is warm. The feed preheat section is the first place to look.",
+    "**Carbonic acid** forms when carbon dioxide meets water behind the reactor. The result is local thinning, often in bends and behind mixing points.",
+    "**Hydrogen** at high temperature can damage steel from inside. Protection needs the right alloy, and detection needs special ultrasonics.",
+    "**Chlorides** in the feed can form salts in the cold part, with pitting under the deposit."
+   ],
+   "table": {
+    "caption": "Where to look and with which method",
+    "head": [
+     "Section",
+     "Damage",
+     "Method"
+    ],
+    "rows": [
+     [
+      "Feed tanks and lines",
+      "Acid corrosion, water at the bottom",
+      "UT thickness, floor scan"
+     ],
+     [
+      "Feed preheat",
+      "Acid corrosion in warm steel",
+      "UT grid, PMI for the alloy"
+     ],
+     [
+      "Reactor and hot outlet",
+      "Hydrogen attack, overlay cracks",
+      "TOFD, PAUT, PT on the inner layer"
+     ],
+     [
+      "Effluent exchangers",
+      "Salts, pitting in tubes",
+      "Eddy current or IRIS"
+     ],
+     [
+      "Water wash and separator",
+      "Carbonic acid, wet hydrogen sulfide",
+      "UT mapping, wet fluorescent MT"
+     ],
+     [
+      "Product tanks",
+      "Bottom corrosion",
+      "MFL, UT, leak test"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "points",
+   "h2": "Thickness points: fewer but better",
+   "paragraphs": [
+    "A converted or new unit has no long history. The nominal wall in the drawing is not the real one, because pipes can be delivered up to 12.5 percent thinner for many common grades. Without a baseline, the first reading after two years looks like corrosion, although the pipe was thin from the beginning.",
+    "Take an example with our own numbers. The drawing says 9.5 millimeters. The first measurement after two years shows 8.7. The planner calculates a loss of 0.4 millimeters a year and orders a new pipe. In reality the pipe was delivered with 8.8 millimeters. The true loss is 0.05 a year. One hour of baseline measurement would have saved the order.",
+    "A good point plan follows the flow and not the scaffold:",
+    "1. Mark all places where streams mix or water condenses.",
+    "2. Put more points on the outside of bends and behind valves.",
+    "3. Include small branches. They have less wall and more vibration.",
+    "4. Write the exact position down, with a photo and a distance to a weld.",
+    "5. Remove points that show nothing for years, and add new ones where the process changed.",
+    "The [thickness location guide](/blog/cml-selection-and-thickness-monitoring-locations) gives the full method, and the [corrosion rate calculator](/tools/corrosion-rate-remaining-life) does the arithmetic.",
+    "A refinery mechanic notice for the Dickinson plant names compressors, pumps and exchangers as daily work [6]. Rotating machines give an inspector work as well: penetrant testing of impellers, ultrasonics of shafts and bolts, and magnetic particle testing of couplings when the machine is open. Agree on this with the mechanics before the turnaround, because the machine stays open only for a short time."
+   ]
+  },
+  {
+   "id": "turnaround",
+   "h2": "A turnaround in a small city",
+   "paragraphs": [
+    "When a plant stops, several hundred people may need a bed, a truck and a meal. In a large refinery region you can call a second crew in the afternoon. In western North Dakota the next one may be a day away. So planning replaces reserve.",
+    "Set limits before the stop. If the engineer decides in advance that a tube with more than 50 percent wall loss is plugged, for example, nobody has to be called at two in the morning. The number itself must come from the design calculation. How to compete for such work from the provider's side is the subject of our article on [winning turnaround work](/blog/winning-turnaround-ndt-work)."
+   ],
+   "table": {
+    "caption": "A simple timeline for the inspection part",
+    "head": [
+     "Time before the stop",
+     "Task"
+    ],
+    "rows": [
+     [
+      "6 months",
+      "Scope list by equipment, methods, codes and access"
+     ],
+     [
+      "4 months",
+      "Contract with the provider, names of the crew, rooms"
+     ],
+     [
+      "2 months",
+      "Procedures approved, calibration blocks of the right alloy on site"
+     ],
+     [
+      "3 weeks",
+      "Site training, radiation permission, isometric drawings"
+     ],
+     [
+      "1 week",
+      "Equipment check, spare probes, batteries and couplant"
+     ],
+     [
+      "During the stop",
+      "Results each shift, one list of open decisions"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "fabrication",
+   "h2": "Weld quality in the workshop",
+   "paragraphs": [
+    "Ironworks Welding in Dickinson looks for a quality inspector. The person checks welds and dimensions, performs visual, penetrant, magnetic particle or ultrasonic testing as qualified, inspects incoming material, reviews drawings and welding procedures, and writes nonconformance reports. Three years of practical QA/QC in welding or fabrication, knowledge of AWS D1.1 and a CWI are asked, and the CWI may follow within 12 months of hiring [3]. The page does not state the pay.",
+    "This notice shows a good path for small workshops: hire a practical person, start with visual testing, and add one method each year. Until then, outside help fills the gap. Three points decide if this works:",
+    "A [Level III consultant](https://atlantisndt.com/consulting) can write the practice and the procedures and examine the staff once a year. For a workshop with two inspectors this is much cheaper than a full-time specialist."
+   ],
+   "bullets": [
+    "**The written practice.** If the workshop certifies its own people, it needs a document that describes training, hours, exams and eye tests.",
+    "**The division of work.** The person who welded a joint should not release it.",
+    "**The limits.** Visual testing cannot see inside. If the drawing asks for ultrasonics, no amount of experience replaces it."
+   ]
+  },
+  {
+   "id": "field",
+   "h2": "Oilfield and pipelines in the south of the Bakken",
+   "paragraphs": [
+    "Pipelines will bring work in the coming years. WBI Energy plans the 350-mile Bakken East gas line from western to eastern North Dakota. Phase 1, from the Bakken to the center of the state, is expected in service in late 2029, with construction in the seasons 2028 to 2030. The federal regulator still had to approve it in December 2026 [5].",
+    "Existing lines need care now. Acuren searches in the region for pipeline integrity technicians who assess coating, soil and cathodic protection, look for cracks and corrosion and compare the result with the data of the in-line tool. Magnetic particle and ultrasonic thickness at Level II are required, plus one special skill such as laser scanning or phased array [7]. The base is Williston, and about 90 percent of the work is in the field.",
+    "Produced water deserves a special warning. It contains much salt, and it runs through carbon steel lines or through plastic with steel fittings. The fittings fail first. A thickness check at fittings, pump outlets and tank nozzles twice a year finds most problems before they reach the soil.",
+    "In January the temperature can stay below zero Fahrenheit for days. Prepare for it: a heated truck for the instrument, couplant for low temperature, batteries inside the jacket, and a calibration block with the same temperature as the pipe. Penetrant testing outside is not reasonable then unless the part is heated in a controlled way and the procedure covers it."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Boilers and radiography: the state's two programs",
+   "paragraphs": [
+    "Both programs belong to the Department of Environmental Quality.",
+    "**Boilers.** A certificate for a power boiler is valid for 12 months, or 36 months if the boiler makes more than 100,000 pounds of steam an hour. Low-pressure steam boilers have 24 months. Companies with their own inspection organization can use it if their inspectors hold a valid commission. Alterations need a firm with the National Board \"R\" certificate. Major repairs need such a firm or one authorized by the state, and repairs must be reported within 30 days [4]. The chapter deals with boilers. For pressure vessels and piping in a plant, the owner usually works by API 510 and API 570.",
+    "**Radiography.** North Dakota is an Agreement State [8], and its radiography chapter takes over sections of 10 CFR 34 [9]. A radiographer needs 40 hours of radiation safety instruction, tests and certification, and refresher training each year [10]. A crew from Montana or South Dakota must check the rules for permission before crossing the border.",
+    "For call-out radiography, Acuren asks for a Level II with one to two years of computed radiography [11]. Film is still possible, but a digital image can be sent to the client while the crew is still at the weld."
+   ]
+  },
+  {
+   "id": "jobs",
+   "h2": "How to enter the trade from Dickinson",
+   "paragraphs": [
+    "The Sletten notice asks for four methods and three years of experience, and for work in confined spaces. The dates on the job page contradict each other, so check with the company whether the position is still open [2]. The same firm advertised a similar position in [Gillette, Wyoming](/ndt-services/gillette-wy).",
+    "The times are our estimate. Whoever wants phased array needs shear wave first. Our parent company lists [NDT courses](https://atlantisndt.com/training) by method, and the [career guide](/blog/ndt-career-guide-2026) compares the paths. Write down every hour from the first day, with method, object and supervisor."
+   ],
+   "table": {
+    "caption": "Three realistic starts",
+    "head": [
+     "You are now",
+     "First step",
+     "After two years"
+    ],
+    "rows": [
+     [
+      "Welder in a workshop",
+      "Visual testing, then CWI",
+      "Quality inspector"
+     ],
+     [
+      "Oilfield worker",
+      "Assistant in an NDT crew, thickness testing",
+      "Level II UT thickness and MT"
+     ],
+     [
+      "Graduate without experience",
+      "Course, assistant position in Williston",
+      "Two methods at Level II"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "choose",
+   "h2": "Choosing a provider in Dickinson",
+   "paragraphs": [
+    "1. **Ask for the travel base.** A crew from Williston or Bismarck reaches you in a few hours. From Denver or Minneapolis it takes a day.",
+    "2. **Ask for experience with hydrogen service** if the job is in the diesel plant. A thickness certificate alone is not enough.",
+    "3. **Ask how data are delivered.** Readings should arrive as a table that your software can import.",
+    "4. **Ask for a winter plan** with a clear rule for waiting time.",
+    "5. **Ask who decides at night.** One name on each side.",
+    "6. **Ask for two references** from the last twelve months with the same kind of equipment.",
+    "We found no public day rates for Dickinson. Use the [cost guide](/blog/ndt-inspection-cost-guide) for national figures, and add travel and rooms. A [request for service](/request-service) with drawings and dates brings more precise offers than a phone call."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What does the Dickinson plant produce?",
+   "a": "Renewable diesel and naphtha, with a capacity of about 184 million gallons a year [1]."
+  },
+  {
+   "q": "Which NDT methods are most useful in a renewable diesel plant?",
+   "a": "Ultrasonic thickness mapping for acid corrosion, material identification for alloys, TOFD and phased array for hydrogen damage and weld cracks, and eddy current for tubes."
+  },
+  {
+   "q": "Can I become a weld inspector in Dickinson without a CWI?",
+   "a": "One local employer accepts candidates who earn the CWI within 12 months, if they have three years of practical quality work [3]."
+  },
+  {
+   "q": "How often must a power boiler be certified in North Dakota?",
+   "a": "Every 12 months, or every 36 months if it makes more than 100,000 pounds of steam an hour [4]."
+  },
+  {
+   "q": "Is there work for radiographers?",
+   "a": "Yes, mostly as call-out crews from Williston. Computed radiography is asked for [11]."
+  },
+  {
+   "q": "Can ultrasonic testing be done in deep winter?",
+   "a": "Yes, with a suitable couplant, a warm instrument and a calibration at the temperature of the steel. The procedure must cover the range."
+  }
+ ],
+ "related": [
+  {
+   "label": "Hydrogen attack inspection guide",
+   "href": "/blog/high-temperature-hydrogen-attack-htha-inspection-guide"
+  },
+  {
+   "label": "Heat exchanger tube decisions",
+   "href": "/blog/heat-exchanger-tube-wall-loss-and-plugging-decisions"
+  },
+  {
+   "label": "Thickness monitoring locations",
+   "href": "/blog/cml-selection-and-thickness-monitoring-locations"
+  },
+  {
+   "label": "Phased array vs TOFD",
+   "href": "/compare/phased-array-ut-vs-tofd-testing"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Williston",
+   "href": "/ndt-services/williston-nd"
+  },
+  {
+   "name": "Fargo",
+   "href": "/ndt-services/fargo-nd"
+  },
+  {
+   "name": "Billings",
+   "href": "/ndt-services/billings-mt"
+  }
+ ],
+ "references": [
+  {
+   "title": "Marathon Petroleum — Renewable Fuels, Dickinson facility",
+   "url": "https://www.marathonpetroleum.com/Operations/Renewable-Fuels/"
+  },
+  {
+   "title": "JobTarget — Sletten Companies, NDT Technician Level II, Dickinson",
+   "url": "https://www.jobtarget.com/jobs/jt-sa3p3hl9gb/ndt-technician-level-ii-dickinson-north-dakota"
+  },
+  {
+   "title": "Monster — Ironworks Welding, QA/QC Inspector, Dickinson",
+   "url": "https://www.monster.com/job-openings/qaqc-inspector-dickinson-nd--41c7401c-bb9a-4ba5-8dc2-569ca3e29501"
+  },
+  {
+   "title": "North Dakota Administrative Code 33.1-14-02 — Boiler inspection rules",
+   "url": "https://ndlegis.gov/api/acdata/pdf/33.1-14-02.pdf"
+  },
+  {
+   "title": "Pipeline and Gas Journal — WBI Energy seeks federal approval for Bakken East (December 2026)",
+   "url": "https://www.pgjonline.com/news/2026/december/350-mile-bakken-east-wbi-energy-seeks-federal-approval-for-14-bft3d"
+  },
+  {
+   "title": "Teal — Marathon Petroleum, Refinery Mechanic, Dickinson (2026)",
+   "url": "https://www.tealhq.com/job/refinery-mechanic_7ea1aa730954ee262651129268da885b38cb5"
+  },
+  {
+   "title": "TIC Solutions (Acuren) — PLI Tech, Williston (2026)",
+   "url": "https://uscareers-acuren.icims.com/jobs/20179/pli-tech/job"
+  },
+  {
+   "title": "US NRC — North Dakota, Agreement State information",
+   "url": "https://www.nrc.gov/agreement-states/north-dakota"
+  },
+  {
+   "title": "North Dakota Administrative Code 33.1-10-05.1 — Industrial radiography",
+   "url": "https://ndlegis.gov/api/acdata/pdf/33.1-10-05.1.pdf"
+  },
+  {
+   "title": "eCFR — 10 CFR 34.43, Training (industrial radiography)",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34/subpart-D/section-34.43"
+  },
+  {
+   "title": "TIC Solutions (Acuren) — Callout RT Level II Tech with CR, Williston (2026)",
+   "url": "https://uscareers-acuren.icims.com/jobs/21486/callout-rt-level-ii-tech-w-cr/job"
+  }
+ ]
+}

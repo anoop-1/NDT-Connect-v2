@@ -1,0 +1,366 @@
+{
+ "slug": "farmington-nm",
+ "city": "Farmington",
+ "region": "New Mexico",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Farmington, NM: San Juan Gas, Power Plant and Pipeline Inspection",
+ "metaTitle": "NDT Services in Farmington, NM | San Juan Basin Gas",
+ "description": "NDT services in Farmington, NM: San Juan Basin gas plants and gathering lines, Four Corners Power Plant, CWI and Level II jobs, state radiography rules.",
+ "quickAnswer": "Farmington's NDT work comes from **old gas infrastructure that must run longer** and from a coal plant with new plans. The Four Corners gathering system has more than **3,700 miles of pipeline and two gas processing plants** [1]. The operator of the Four Corners Power Plant now sees operation possible **until 2038 instead of 2031** [2]. In 2026, Acuren alone advertised four kinds of positions here: Level II, visual inspector, **CWI** and assistant [3], [4], [5], [6]. For radiography, a New Mexico rule applies, not the federal one directly [7].",
+ "keyFacts": [
+  {
+   "label": "Four Corners gathering system",
+   "value": "3,700+ miles of pipe, two gas plants, one CO2 treating plant [1]"
+  },
+  {
+   "label": "Peak gas output of the basin",
+   "value": "About 4.5 billion cubic feet a day in 2000 [8]"
+  },
+  {
+   "label": "Four Corners Power Plant",
+   "value": "251 employees and about 100 contractors [9]"
+  },
+  {
+   "label": "New industrial gas line",
+   "value": "13 miles, $3.9 million, completed in 2026 [10]"
+  },
+  {
+   "label": "Per diem in a Level II notice",
+   "value": "$165, for seven days [4]"
+  },
+  {
+   "label": "Boiler inspection for high pressure",
+   "value": "Internal inspection each year [11]"
+  }
+ ],
+ "industries": [
+  "Natural gas gathering and processing",
+  "Coal power generation",
+  "Equipment manufacturing",
+  "Pipelines",
+  "Public utilities"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "One basin, a hundred years of steel",
+   "paragraphs": [
+    "The first commercial gas well of the San Juan Basin was drilled more than a century ago. By 2000 the basin produced about 4.5 billion cubic feet a day, around 8 percent of the onshore gas in the country [8]. Then the output fell. The pipes remained.",
+    "In August 2026 an analysis described a possible second life through the Mancos Shale. It also warned that strong growth may still be a year or two away, or longer. Tallgrass Energy plans a new pipeline with a large diameter from the play in the direction of Arizona [8]. So the inspection market has two speeds at the moment: steady care of old systems today and perhaps new construction tomorrow."
+   ],
+   "table": {
+    "caption": "What Farmington clients need",
+    "head": [
+     "Client",
+     "Object",
+     "First method",
+     "Second method"
+    ],
+    "rows": [
+     [
+      "Gathering companies",
+      "Buried lines, drips, pig launchers",
+      "UT thickness",
+      "MT, long range UT"
+     ],
+     [
+      "Gas plants",
+      "Vessels, amine units, exchangers",
+      "UT mapping",
+      "Wet fluorescent MT, eddy current"
+     ],
+     [
+      "Power plant",
+      "Tubes, headers, steam pipes",
+      "UT thickness",
+      "PAUT, MT, replicas"
+     ],
+     [
+      "Equipment makers",
+      "New vessels and skids",
+      "VT, RT",
+      "PT, UT"
+     ],
+     [
+      "Public works",
+      "Water tanks, boilers",
+      "VT, UT",
+      "Leak test"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "lines",
+   "h2": "Gathering lines: water, carbon dioxide and low flow",
+   "paragraphs": [
+    "A gathering system in decline has a special problem. The pipe was chosen for a high flow. When the wells produce less, the gas becomes slower, and water is no longer carried along. It stays in the low points. With carbon dioxide from the gas, it forms carbonic acid. The corrosion then sits at the bottom of the pipe in a few places and leaves the rest untouched.",
+    "This explains why random thickness readings can be misleading. Ten good readings at the top of the pipe say nothing. A better plan has four steps:",
+    "1. Take the height profile of the line and mark low points and upward slopes.",
+    "2. Add places with branches, valves and old repairs.",
+    "3. Dig at the two or three worst places and measure the lower half in a tight grid.",
+    "4. Compare with the calculation. If the result is worse than expected, extend the search.",
+    "Take an example with our own numbers. A pipe has a wall of 6.4 millimeters, and the grid at a low point shows 4.1. The line is 30 years old, so the average loss is 0.077 millimeters a year. But if water has only collected since the flow dropped ten years ago, the real rate is 0.23 a year, three times higher. With a required wall of 3.2 millimeters, the first calculation gives almost 12 years, and the second gives only four. The history of the flow is as important as the reading.",
+    "The sale of the Four Corners system from Williams to Harvest Midstream, an affiliate of Hilcorp, for $1.125 billion was announced in 2018. The system reaches from San Juan and Rio Arriba counties in New Mexico to La Plata County in Colorado [1]. When systems change hands, old records may stay behind or arrive as boxes of paper. A new baseline of the most important points is then worth more than a long search in the archive.",
+    "The guides to [pipeline inspection techniques](/blog/pipeline-inspection-techniques) and to [piping corrosion rates](/blog/api-570-piping-corrosion-rate-and-remaining-life) describe the methods and formulas."
+   ]
+  },
+  {
+   "id": "plants",
+   "h2": "Gas plants: the amine unit deserves its own plan",
+   "paragraphs": [
+    "Gas plants remove water, carbon dioxide and heavier liquids. Each step has its typical damage.",
+    "Two of these are often underestimated. Cracks in amine units can start in welds that were not heat treated, even when the wall has its full thickness. A thickness survey will not find them. And small branches at compressors break because of vibration, not because of corrosion. A look at the support and a penetrant test of the branch weld takes ten minutes.",
+    "Insulated cold pipes are a third trap. The [pulsed eddy current guide](/blog/pulsed-eddy-current-testing-cui-guide) explains how to search through insulation and what the method cannot see."
+   ],
+   "table": {
+    "caption": "Damage in a gas plant by unit",
+    "head": [
+     "Unit",
+     "Typical damage",
+     "Suitable test"
+    ],
+    "rows": [
+     [
+      "Inlet separator",
+      "Corrosion at the bottom, erosion by sand",
+      "UT grid, visual inside"
+     ],
+     [
+      "Amine contactor and regenerator",
+      "Stress cracks at welds, corrosion by acid gas",
+      "Wet fluorescent MT, UT mapping"
+     ],
+     [
+      "Reboiler and exchangers",
+      "Thin tubes, pits",
+      "Eddy current, IRIS"
+     ],
+     [
+      "Dehydration",
+      "Corrosion by glycol acids",
+      "UT thickness"
+     ],
+     [
+      "Cold section",
+      "Mechanical damage, moisture under insulation",
+      "VT, PEC at suspicious places"
+     ],
+     [
+      "Compressors",
+      "Fatigue at small branches",
+      "VT, PT or MT, vibration check"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "power",
+   "h2": "Four Corners Power Plant: inspecting for 2038 instead of 2031",
+   "paragraphs": [
+    "The Four Corners plant near Farmington is described as the last operating coal plant in New Mexico. It has 251 employees and about 100 contractors. Arizona Public Service holds 63 percent. Units 4 and 5 belong to five owners, among them PNM and the Navajo Transitional Energy Company [9]. The end was planned for 2031. In the autumn of 2026, APS signed an agreement with the Navajo company that could allow operation until 2038 [2].",
+    "For inspection, seven additional years change a lot. A plant that closes soon repairs only what fails. A plant that continues must ask again which parts will last.",
+    "The sensible first step is a **gap list**: which inspections were dropped because closure was expected? This list usually costs two days and prevents the most expensive surprises.",
+    "We do not know the internal inspection plan of the plant. The points above are typical for coal units of that age. The guide to [phased array testing](/blog/phased-array-ultrasonic-testing-guide) shows what can be expected at thick welds."
+   ],
+   "bullets": [
+    "**High temperature headers and steam pipes** age by creep. Hours at temperature count, not calendar years. Replicas and phased array at the welds give the picture.",
+    "**Waterwall tubes** can be replaced in panels, but only if the thickness map shows where.",
+    "**Turbine and generator parts** need long delivery times. A crack found in 2027 may mean a new rotor in 2029.",
+    "**Structures and chimneys** were often removed from the list when the end was near. They return to it now."
+   ]
+  },
+  {
+   "id": "new",
+   "h2": "New construction: vessels, skids and a pipeline",
+   "paragraphs": [
+    "Some work is new. In May 2026 the state announced that a **13-mile gas line** extension in San Juan County was finished, with a public investment of $3.9 million. PESCO, an industrial company connected to the line, plans about 80 additional jobs within a year [10].",
+    "Manufacturers of vessels and gas equipment need inspection every day, not once in five years. For them, the choice between an own inspector and an outside company is a matter of arithmetic. Our own example: if a workshop needs radiography for 6 welds a day, the outside crew may wait longer than it works. If the drawing allows ultrasonics instead, the workshop can test in the hall without a closed area. The code decides if this is possible, and the procedure must be qualified. The comparison of [ultrasonic and radiographic testing](/compare/ultrasonic-testing-vs-radiographic-testing) lists the differences.",
+    "For new pipelines the usual question is film, digital or automated ultrasonics. For a few short tie-ins, film or a digital panel is fine. For many miles of the same diameter, automated ultrasonics becomes faster. Tallgrass has not published in our source when its line would be built [8], so nobody should buy equipment for it today."
+   ]
+  },
+  {
+   "id": "jobs",
+   "h2": "Four notices from one employer",
+   "paragraphs": [
+    "Two things are remarkable. The CWI position is more than weld inspection: the person examines pressure equipment under API and ASME rules and recommends repair, new rating or replacement. An API 510, 570 or 653 certificate is preferred [5]. And the assistant position prefers a 40-hour radiation safety course, which a beginner can take before applying [6].",
+    "Per diem is not wage. It pays for a room and meals, and rules about tax depend on your home. If you compare offers, separate three numbers: hourly wage, paid hours a week and per diem.",
+    "San Juan College in Farmington offers a one-year general and a two-year advanced welding certificate, including pipe welding and metallurgy. The page does not mention inspection courses [12]. Together with visual testing, this is a solid start. For the methods, see the [NDT training](https://atlantisndt.com/training) offered by our parent company, and use our [API 510 exam guide](/blog/api-510-exam-preparation-guide) if you want to move toward pressure equipment."
+   ],
+   "table": {
+    "caption": "Acuren positions in Farmington, read in 2026",
+    "head": [
+     "Position",
+     "What is asked",
+     "What is offered in the text"
+    ],
+    "rows": [
+     [
+      "NDE Level II [3]",
+      "TWIC card",
+      "No amount stated"
+     ],
+     [
+      "Level II visual, long project [4]",
+      "Visual testing at Level II, six 12-hour day shifts or six 10-hour night shifts",
+      "$165 per diem, 7 days"
+     ],
+     [
+      "CWI, long project [5]",
+      "Valid CWI, 6 years of experience, or 4 or more on site, knowledge of API 510 and 570",
+      "Per diem for seven days, no amount"
+     ],
+     [
+      "NDT assistant [6]",
+      "High school diploma, clean driving record, living near Farmington",
+      "No amount stated"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rules",
+   "h2": "New Mexico's rules for boilers and radiography",
+   "paragraphs": [
+    "**Boilers.** High-pressure boilers need an internal inspection each year. If the inside cannot be reached, an outside inspection can stand in, but the internal one must follow within six months. Low-pressure steam and hot water heating boilers have an interval of 24 months. Repair firms need a qualified ASME welder certificate or the National Board \"R\" stamp [11].",
+    "There is an important exception. The rules do not apply to certain public utilities, mining, refinery processing and **gas processing** [11]. Exactly the largest plants near Farmington may therefore lie outside the state boiler rules. This does not mean that no inspection is needed. It means that the owner's program, the insurer and federal safety rules carry the responsibility. Ask your insurer in writing which standard is expected.",
+    "**Radiography.** New Mexico is responsible for sources and machines. A radiographer needs the training of an assistant, at least two months of practical work, tests about the license, instruments and devices, and certification. Refresher training is due at least every 12 months. A radiation safety officer or an instructor needs 2,000 hours of practical experience as a radiographer [7]. Companies from Colorado or Texas must apply for reciprocity before they bring a source [13].",
+    "Farmington lies next to the Navajo Nation, and the borders of four states meet nearby. One day of work can touch several authorities. Clarify for each site who gives permission for access and for radiation work, and write it into the order."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "How to choose a provider in the Four Corners",
+   "paragraphs": [
+    "We found no public day rates for Farmington. Our [cost guide](/blog/ndt-inspection-cost-guide) lists national values. You can send one [request for service](/request-service) with drawings, access and dates and compare the answers with the [provider scorecard](/blog/choosing-ndt-service-provider)."
+   ],
+   "bullets": [
+    "**Local presence.** Albuquerque is about three hours away. A local crew saves a day for each call.",
+    "**Experience with sour or wet gas.** Ask for a report from an amine unit.",
+    "**Data that survive a sale.** Readings with coordinates, photos and point numbers keep their value under the next owner.",
+    "**Independence.** The company that finds the damage should not automatically receive the repair order.",
+    "**Travel and per diem.** Ask for one price per day with everything included.",
+    "**Level III support.** For creep, phased array and amine cracks, somebody must approve the technique. An outside [Level III consultant](https://atlantisndt.com/consulting) can do it for a small provider."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which industries use NDT in Farmington?",
+   "a": "Mostly natural gas gathering and processing, the Four Corners Power Plant, equipment makers and public utilities."
+  },
+  {
+   "q": "Will the Four Corners Power Plant close in 2031?",
+   "a": "That was the plan. An agreement from 2026 could allow operation until 2038 [2]. PNM, one of the owners, plans to leave by 2031 [9]."
+  },
+  {
+   "q": "How do I start as an NDT assistant in Farmington?",
+   "a": "A local notice asks for a high school diploma, a background check, a clean driving record and a home nearby. A 40-hour radiation safety course is an advantage [6]."
+  },
+  {
+   "q": "Do state boiler rules apply to gas plants in New Mexico?",
+   "a": "The rule lists gas processing among its exemptions [11]. The owner's program and the insurer then set the inspection requirements."
+  },
+  {
+   "q": "Why are low points in gas lines so important?",
+   "a": "Water collects there when the flow becomes slow. With carbon dioxide it corrodes the bottom of the pipe, while the rest stays sound."
+  },
+  {
+   "q": "Can a Colorado company do radiography in Farmington?",
+   "a": "Yes, after approval through New Mexico's reciprocity process [13]."
+  }
+ ],
+ "related": [
+  {
+   "label": "Pipeline inspection techniques",
+   "href": "/blog/pipeline-inspection-techniques"
+  },
+  {
+   "label": "Piping corrosion rate and remaining life",
+   "href": "/blog/api-570-piping-corrosion-rate-and-remaining-life"
+  },
+  {
+   "label": "Pulsed eddy current guide",
+   "href": "/blog/pulsed-eddy-current-testing-cui-guide"
+  },
+  {
+   "label": "Ultrasonic vs guided wave testing",
+   "href": "/compare/ultrasonic-testing-vs-guided-wave-testing"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Albuquerque",
+   "href": "/ndt-services/albuquerque-nm"
+  },
+  {
+   "name": "Denver",
+   "href": "/ndt-services/denver-co"
+  },
+  {
+   "name": "Hobbs",
+   "href": "/ndt-services/hobbs-nm"
+  }
+ ],
+ "references": [
+  {
+   "title": "KSJE — Hilcorp affiliate to buy Williams assets in basin (July 2018)",
+   "url": "https://www.ksje.com/news/local-news/hilcorp-affiliate-to-buy-williams-assets-in-basin/"
+  },
+  {
+   "title": "KJZZ — APS agreement could extend Four Corners plant use until 2038 (October 2026)",
+   "url": "https://www.kjzz.org/business/2026-10-05/aps-signs-agreement-that-could-extend-four-corners-coal-power-plant-use-until-2038"
+  },
+  {
+   "title": "TIC Solutions (Acuren) — NDE Level II Tech, Farmington (2026)",
+   "url": "https://uscareers-acuren.icims.com/jobs/21207/nde-level-ii-tech/job"
+  },
+  {
+   "title": "TIC Solutions (Acuren) — Level II VT, long-term project, Farmington (2026)",
+   "url": "https://uscareers-acuren.icims.com/jobs/19832/ndt-level-ii-vt-technician-%E2%80%93-long-term-ongoing-project/job"
+  },
+  {
+   "title": "TIC Solutions (Acuren) — CWI, long-term ongoing project, Farmington (2026)",
+   "url": "https://uscareers-acuren.icims.com/jobs/19987/cwi-long-term-ongoing-project/job"
+  },
+  {
+   "title": "CareerBuilder — Acuren, NDT Assistant, Farmington",
+   "url": "https://www.careerbuilder.com/job-details/ndt-assistant-farmington-nm--3a124a40-d460-43d9-b520-3888fdf26efb"
+  },
+  {
+   "title": "New Mexico Administrative Code 20.3.5.11 — Training for industrial radiography",
+   "url": "https://www.law.cornell.edu/regulations/new-mexico/N-M-Admin-Code-SS-20.3.5.11"
+  },
+  {
+   "title": "RBN Energy — San Juan Basin's Mancos Shale (August 2026)",
+   "url": "https://rbnenergy.com/daily-posts/blog/gas-production-san-juan-basins-mancos-shale-about-rebound"
+  },
+  {
+   "title": "Albuquerque Journal — Four Corners Power Plant could continue beyond 2031 (August 2025)",
+   "url": "https://www.abqjournal.com/business/new-mexicos-four-corners-power-plant-could-see-operations-continue-beyond-2031/390298"
+  },
+  {
+   "title": "Economic Development New Mexico — Pipeline extension to bring 80 jobs to San Juan County (May 2026)",
+   "url": "https://edd.newmexico.gov/press-releases/pipeline-extension-to-bring-80-jobs-new-development-to-san-juan-county/"
+  },
+  {
+   "title": "New Mexico Administrative Code 14.9.4 — Boilers",
+   "url": "https://www.srca.nm.gov/parts/title14/14.009.0004.html"
+  },
+  {
+   "title": "San Juan College — Welding certificates",
+   "url": "https://sanjuancollege.edu/education-training/programs/welding-certificates"
+  },
+  {
+   "title": "New Mexico Environment Department — Reciprocity application instructions (January 2025)",
+   "url": "https://www.env.nm.gov/wp-content/uploads/2024/12/Reciprocity-Application-Instructions-Rev-Jan-2025.pdf"
+  }
+ ]
+}

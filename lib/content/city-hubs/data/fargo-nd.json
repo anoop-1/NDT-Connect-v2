@@ -1,0 +1,393 @@
+{
+ "slug": "fargo-nd",
+ "city": "Fargo",
+ "region": "North Dakota",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Fargo, ND: Tanks, Tractors, Steel Frames and a New Gas Line",
+ "metaTitle": "NDT Services in Fargo, ND | Weld Inspection and Tanks",
+ "description": "NDT services in Fargo and West Fargo, ND: tank and machinery weld inspection, CWI work, Bakken East pipeline plans, boiler intervals, jobs and pay facts.",
+ "quickAnswer": "Fargo is a **fabrication market**. The typical inspector here checks welds on tanks, tractors and structural steel in a workshop. A 2026 notice from West Fargo offers **$28 to $31 or more an hour** for a welding quality inspector on the night shift [1], and Braun Intertec asks for a **CWI with Level II shear wave ultrasonics** for steel frames [2]. A larger project is approaching: the **350-mile Bakken East gas pipeline** is planned to end near Mapleton, west of the city, in late 2030 [3].",
+ "keyFacts": [
+  {
+   "label": "Weld inspector pay, West Fargo",
+   "value": "$28 to $31+ an hour plus $2 for the night shift [1]"
+  },
+  {
+   "label": "Sign-on bonus in a day shift notice",
+   "value": "$1,000 [4]"
+  },
+  {
+   "label": "Quality specialist at CNH, Fargo",
+   "value": "$31.20 an hour in the notice [5]"
+  },
+  {
+   "label": "Bakken East pipeline",
+   "value": "About 350 miles, $2.8 to $3.1 billion, ending near Mapleton [3]"
+  },
+  {
+   "label": "Flood gates south of the city",
+   "value": "Two gates, each 50 by 50 feet [6]"
+  },
+  {
+   "label": "Power boiler certificate",
+   "value": "12 months, or 36 months above 100,000 lb of steam an hour [7]"
+  }
+ ],
+ "industries": [
+  "Steel tank fabrication",
+  "Agricultural machinery",
+  "Structural steel",
+  "Natural gas pipelines",
+  "Flood protection"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "A workshop city, not an oil city",
+   "paragraphs": [
+    "Between Fargo and the oil wells of the Bakken lie about 350 miles. People who search for \"NDT North Dakota\" often find offers for the west, with radiography trucks and pipeline digs. In the Red River Valley the work looks different. It takes place in halls, on parts that repeat, and close to the welders.",
+    "This has consequences for the methods. Visual testing is the most important method by far. Magnetic particle and penetrant testing follow for critical fillets. Ultrasonics is used for full penetration welds in frames and for thick plate. Radiography is rare, because it stops the hall.",
+    "If you look for a provider, name your group first. A company that is strong in structural steel may never have tested a stainless vessel."
+   ],
+   "table": {
+    "caption": "Five customer groups in Fargo, West Fargo and Moorhead",
+    "head": [
+     "Customer",
+     "Object",
+     "Usual tests"
+    ],
+    "rows": [
+     [
+      "Tank makers",
+      "Shells, heads, nozzles",
+      "VT, leak test, PT, sometimes RT"
+     ],
+     [
+      "Machinery factories",
+      "Frames, axles, booms",
+      "VT, MT, macro sections, UT"
+     ],
+     [
+      "Steel erectors",
+      "Beams, columns, bolts",
+      "VT, UT shear wave, MT, bolt checks"
+     ],
+     [
+      "Food, sugar and ethanol plants",
+      "Vessels, pipes, boilers",
+      "UT thickness, PT, borescope"
+     ],
+     [
+      "Pipeline and utility owners",
+      "Girth welds, stations",
+      "RT, AUT, MT, UT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank fabrication: six rule books in one job notice",
+   "paragraphs": [
+    "A West Fargo manufacturer, not named on the job page, looks for welding quality inspectors. The night shift notice is unusually informative. The inspector checks welds, filler metal, base metal, cut and formed parts, layout and coating. The rules named are **UL, STI, API, AWS, AISC and the City of Los Angeles** [1]. A day shift version offers a $1,000 sign-on bonus [4].",
+    "This list tells a story. UL and STI stand for steel tanks for fuel and other liquids. API brings larger storage tanks. AWS and AISC cover structural welding. The city approval shows that products travel as far as California. One inspector must know which rule applies to which order.",
+    "What does this mean in practice? Take one weld with a pore of 2 millimeters. Under one standard it is acceptable, under another it needs repair, and a third asks for a leak test and does not mind the pore at all. The most common mistake in a mixed shop is not a missed defect but the **wrong acceptance table**. A simple cure is a colored traveler for each standard, with the table printed on the back.",
+    "Leak tests deserve more respect than they usually receive. For a small tank, air pressure and soap solution find leaks that no other method would find at the same price. Three points decide the quality: the pressure must be limited so that the tank is not damaged, the inspector must wait long enough at each seam, and the solution must not freeze or dry. In a cold hall in January, the last point is real.",
+    "For larger tanks on site, thickness and floor inspection follow API 653. Our articles on [shell minimum thickness](/blog/api-653-shell-minimum-thickness-explained) and [tank bottom remaining life](/blog/api-653-tank-bottom-remaining-life) explain the calculations."
+   ]
+  },
+  {
+   "id": "machines",
+   "h2": "Tractors and frames: testing a process, not a part",
+   "paragraphs": [
+    "Fargo builds large tractors and other machines. CNH advertised a manufacturing quality specialist in the city at $31.20 an hour [5]. Applied Engineering looked for a manufacturing engineer to improve **chassis welding**: find the root cause of weld defects, correct tools and write work instructions. The published range runs from $72,000 for a first level engineer to $112,000 for a senior engineer [8].",
+    "Notice the word \"process\". In series production nobody can test each weld by ultrasonics. The factory instead proves that the process makes good welds and then watches the process. Four tools are common:",
+    "Take an example with our own numbers. A frame has 60 welds, and a robot makes 40 frames a day, so 2,400 welds. If 1 weld in 1,000 is bad, about 2 or 3 bad welds leave the cell each day. Testing five welds a day at random will almost never find one. Watching current, wire speed and gas flow for each weld, and testing those that leave the limits, finds many more. NDT is strong when it is aimed.",
+    "The article on [destructive and non-destructive testing](/blog/ndt-vs-destructive-testing) goes deeper into this choice."
+   ],
+   "bullets": [
+    "**Macro sections.** A weld is cut, polished and etched. The penetration into both plates becomes visible.",
+    "**Visual checks with gauges** for leg length, undercut and missing welds.",
+    "**Magnetic particle testing** of sample frames, mostly at the ends of welds.",
+    "**Ultrasonic testing** for selected joints, if a section would destroy an expensive part."
+   ],
+   "table": {
+    "caption": "Cutting a sample or testing without cutting",
+    "head": [
+     "Question",
+     "Macro section",
+     "Ultrasonic or MT"
+    ],
+    "rows": [
+     [
+      "Penetration at one point",
+      "Very exact",
+      "Limited in thin fillets"
+     ],
+     [
+      "Whole length of the weld",
+      "No",
+      "Yes"
+     ],
+     [
+      "Part can be sold later",
+      "No",
+      "Yes"
+     ],
+     [
+      "Time per joint",
+      "Hours",
+      "Minutes"
+     ],
+     [
+      "Good for",
+      "Approval of settings",
+      "Watching production"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "steel",
+   "h2": "Structural steel: one person with two cards",
+   "paragraphs": [
+    "Braun Intertec describes the ideal inspector for building steel in Fargo: a current AWS CWI, Level II in shear wave ultrasonics, with magnetic particle and penetrant preferred and radiography as a plus. Travel reaches up to 20 percent. The person writes reports, climbs ladders and works from lifts [2]. The pay is not stated.",
+    "The combination makes sense. The CWI checks fit-up, preheat, sequence and the finished surface. The Level II then tests the full penetration welds inside. When both cards are in one pocket, the erector waits for one person and not for two.",
+    "What should the owner of a building clarify before steel arrives?",
+    "1. **Who pays for the inspection?** Special inspection is normally ordered by the owner, not by the contractor who made the weld.",
+    "2. **Which welds need ultrasonics?** The drawing should show them. \"All as required\" is not an answer.",
+    "3. **When can the inspector work?** After the weld has cooled and before the fireproofing is sprayed on.",
+    "4. **What about cold days?** Welding codes set minimum temperatures and preheat. Ultrasonic gel and electronics also have limits.",
+    "5. **Who approves repairs?** Name a person and a time limit.",
+    "In winter the steel is often below the temperature of the calibration block. Sound travels at a slightly different speed in cold steel and in the plastic wedge, so the beam angle changes. The block must be stored next to the steel, not in the heated truck. This small detail explains many arguments about \"different\" results."
+   ]
+  },
+  {
+   "id": "pipeline",
+   "h2": "Bakken East: a pipeline that ends near Fargo",
+   "paragraphs": [
+    "On September 30, 2026, WBI Energy decided to build Bakken East, and in December the company filed its application with the federal regulator FERC. The line will run about 350 miles from the Bakken to an existing compressor station near **Mapleton**, a short drive west of Fargo. The first capacity is 1.4 billion cubic feet a day, of which about 1.2 billion is under long contracts. The cost estimate is $2.8 to $3.1 billion. Construction is expected in the seasons 2028 to 2030, and the eastern part should be in service in late 2030 [3].",
+    "For local companies this means three phases:",
+    "The main contract for girth welds usually goes to companies that run several automated ultrasonic crews. But tie-in welds, station piping and new customer connections are smaller packages. A Fargo firm can win these if it has the right qualification before the tender, not after it. The pipeline is still under federal review, and dates can move.",
+    "The guide to [pipeline inspection techniques](/blog/pipeline-inspection-techniques) shows which method belongs to which stage."
+   ],
+   "table": {
+    "caption": "What the pipeline may bring and when",
+    "head": [
+     "Phase",
+     "Time",
+     "Inspection work"
+    ],
+    "rows": [
+     [
+      "Preparation",
+      "2027 to 2028",
+      "Qualification of weld procedures, audits, training"
+     ],
+     [
+      "Construction",
+      "2028 to 2030",
+      "Girth welds, coating checks, station piping, tie-ins"
+     ],
+     [
+      "After start",
+      "From 2030",
+      "Baseline data, thickness at stations, customer connections"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "water",
+   "h2": "The flood diversion: gates that must work on one day",
+   "paragraphs": [
+    "South of the city stands the Red River Structure, part of the flood protection for Fargo and Moorhead. Its two gates are each assembled to 50 by 50 feet. The steel was made in Alabama, and skin plates weigh 27,000 pounds each [6]. The gates were put together at the site from nine pieces.",
+    "Flood gates are strange machines. For years they do almost nothing, and then they must move under full load. The parts that decide are the trunnion with its pin and bushing, the arms, the lifting points and the seals. Corrosion begins at the waterline and in corners where wet dirt stays.",
+    "A sensible plan for such structures contains a complete baseline at the start, a close visual check of the arms and trunnion each year, magnetic particle testing at selected welds in longer intervals, and a thickness survey of the skin plate. Ice adds impact loads that a gate in a warm state never sees. After a winter with thick ice, an additional check is wise.",
+    "Grain elevators, bridges and water towers in the region follow the same logic: rare extreme loads and long quiet times."
+   ]
+  },
+  {
+   "id": "boilers",
+   "h2": "Boilers and vessels: what the state asks",
+   "paragraphs": [
+    "North Dakota has a boiler program with clear intervals. An inspection certificate for power boilers is valid for **12 months**. For power boilers that make more than 100,000 pounds of steam an hour it is **36 months**. For low-pressure steam boilers the period is 24 months, and for hot water heating boilers 36 months. There is a grace period of two months [7].",
+    "Repairs have their own rules. A company needs the National Board \"R\" certificate for alterations. For major repairs, it needs either that certificate or an authorization by the state, and welders must be qualified under ASME Section IX [7]. The state inspector looks at the boiler, but the rule text does not describe thickness surveys or crack tests in detail. The owner decides on these, together with the insurer.",
+    "For food, sugar and ethanol plants, three findings are typical: thin tubes near soot blowers, cracks in the welds of deaerators, and pitting under deposits. Wet fluorescent magnetic particle testing for the second and a borescope for the third cost little compared with a stop during the harvest campaign. Plan the test for the weeks after the campaign, when the plant is open anyway."
+   ]
+  },
+  {
+   "id": "radiation",
+   "h2": "Radiography in North Dakota",
+   "paragraphs": [
+    "North Dakota is an Agreement State. The Radiation and Indoor Air Quality Control Program of the Department of Environmental Quality in Bismarck is responsible [9]. The state's radiography chapter adopts sections of the federal rule 10 CFR 34 by reference [10]. The training section of that rule asks for 40 hours of instruction, written and practical tests, certification of radiographers and yearly refresher training [11].",
+    "Fargo lies directly at a state border. Minnesota has its own program. A source that crosses the river from Fargo to Moorhead changes the regulator in five minutes. A provider who works on both sides must show **permission for both states**. Ask for it in writing before the first exposure."
+   ]
+  },
+  {
+   "id": "jobs",
+   "h2": "Pay and first steps",
+   "paragraphs": [
+    "For a welder, the first row is an open door. Three years with the torch count, and the employer names visual inspection and standards as the core. The step to the CWI and to a first surface method can follow while working. At a rate of $30, a year of 2,080 hours gives $62,400 before overtime and bonus. That is our arithmetic, not an offer.",
+    "Look for courses in [NDT methods](https://atlantisndt.com/training) that fit the local market: penetrant and magnetic particle first, then ultrasonics with angle beam. The article on [CWI recertification](/blog/aws-cwi-recertification-tracking) helps to keep the card valid."
+   ],
+   "table": {
+    "caption": "What public notices said in 2026",
+    "head": [
+     "Job",
+     "Pay in the notice",
+     "Main requirement"
+    ],
+    "rows": [
+     [
+      "Welding quality inspector, night, West Fargo [1]",
+      "$28 to $31+ an hour, plus $2",
+      "3 years of welding or equal training"
+     ],
+     [
+      "Quality specialist, CNH, Fargo [5]",
+      "$31.20 an hour",
+      "Factory quality experience"
+     ],
+     [
+      "Welding process engineer, Fargo [8]",
+      "$72,000 to $112,000 a year by level",
+      "Engineering, root cause analysis"
+     ],
+     [
+      "Structural steel inspector, Fargo [2]",
+      "Not stated",
+      "CWI and Level II UT shear wave"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "choose",
+   "h2": "How to choose a provider in the Red River Valley",
+   "paragraphs": [
+    "Ask these questions in this order:",
+    "For small workshops, a full-time inspector may be too expensive. A fixed day each week with an outside company, together with a [Level III consultant](https://atlantisndt.com/consulting) who writes the procedures once, is often enough. We found no public day rates for Fargo. The [cost guide](/blog/ndt-inspection-cost-guide) shows national figures, and a [request for service](/request-service) reaches several providers with one description."
+   ],
+   "bullets": [
+    "Which standard applies to my product, and has your inspector used it in the last six months?",
+    "Can you come during the night shift, or only by day?",
+    "Who checks the procedure as Level III?",
+    "Do you work in both North Dakota and Minnesota?",
+    "How do you test at minus 20 degrees?",
+    "Will I receive the report the same day, with photos and a weld map?"
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How much do weld inspectors earn in Fargo?",
+   "a": "A 2026 notice from West Fargo offered $28 to $31 or more an hour, with $2 extra for the night shift [1]. CNH named $31.20 an hour for a quality specialist [5]."
+  },
+  {
+   "q": "Do I need a CWI to inspect structural steel here?",
+   "a": "Braun Intertec requires a current CWI and Level II in shear wave ultrasonics [2]. Other employers may accept experience with a later examination."
+  },
+  {
+   "q": "When will the Bakken East pipeline reach Fargo?",
+   "a": "The second phase to the Mapleton area is planned for late 2030. Federal approval was still pending in December 2026 [3]."
+  },
+  {
+   "q": "How often must a boiler be inspected in North Dakota?",
+   "a": "Certificates for most power boilers are valid for 12 months. Very large ones have 36 months, low-pressure steam boilers 24 [7]."
+  },
+  {
+   "q": "Can a Minnesota company do radiography in Fargo?",
+   "a": "Only with permission for North Dakota, because each state runs its own program."
+  },
+  {
+   "q": "Is radiography needed for tanks?",
+   "a": "It depends on the standard. Small tanks are often accepted with visual and leak tests, while larger tanks may need radiography or ultrasonics of selected joints."
+  }
+ ],
+ "related": [
+  {
+   "label": "Weld inspection guide",
+   "href": "/blog/weld-inspection-complete-guide"
+  },
+  {
+   "label": "Destructive and non-destructive testing",
+   "href": "/blog/ndt-vs-destructive-testing"
+  },
+  {
+   "label": "Tank shell minimum thickness",
+   "href": "/blog/api-653-shell-minimum-thickness-explained"
+  },
+  {
+   "label": "Penetrant vs visual testing",
+   "href": "/compare/penetrant-testing-vs-visual-testing"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Williston",
+   "href": "/ndt-services/williston-nd"
+  },
+  {
+   "name": "Minneapolis",
+   "href": "/ndt-services/minneapolis-mn"
+  },
+  {
+   "name": "Duluth",
+   "href": "/ndt-services/duluth-mn"
+  }
+ ],
+ "references": [
+  {
+   "title": "Teal — Welding Quality Control Inspector, night shift, West Fargo (2026)",
+   "url": "https://www.tealhq.com/job/welding-quality-control-inspector_7ea1abe04c64784f1b3e1c44972e5cf2b9b90"
+  },
+  {
+   "title": "JOFDAV — Braun Intertec, Structural Steel Inspector (CWI), Fargo",
+   "url": "https://www.jofdav.com/jobs/49456179-structural-steel-inspector-cwi"
+  },
+  {
+   "title": "Pipeline and Gas Journal — WBI Energy seeks federal approval for Bakken East (December 2026)",
+   "url": "https://www.pgjonline.com/news/2026/december/350-mile-bakken-east-wbi-energy-seeks-federal-approval-for-14-bft3d"
+  },
+  {
+   "title": "Teal — Welding QC Inspector with sign-on bonus, West Fargo (2026)",
+   "url": "https://www.tealhq.com/job/welding-qc-inspector_7ea1aa001de51d33db2989c4c005fa7a2a7f3"
+  },
+  {
+   "title": "CNH — Manufacturing Quality Specialist, Fargo",
+   "url": "https://careers.cnh.com/job/20980977/manufacturing-quality-specialist-fargo-nd"
+  },
+  {
+   "title": "U.S. Army — USACE assembles Tainter gate at Red River Structure (2024)",
+   "url": "https://www.army.mil/article/276217/usace_assembles_tainter_gate_puzzle_at_red_river_structure"
+  },
+  {
+   "title": "North Dakota Administrative Code 33.1-14-02 — Boiler inspection rules",
+   "url": "https://ndlegis.gov/api/acdata/pdf/33.1-14-02.pdf"
+  },
+  {
+   "title": "Monster — Applied Engineering, Manufacturing Engineer (Welding), Fargo",
+   "url": "https://www.monster.com/job-openings/manufacturing-engineer-welding-fargo-nd--54e9dcbe-bce7-4c32-b526-13c284c92ba1"
+  },
+  {
+   "title": "US NRC — North Dakota, Agreement State information",
+   "url": "https://www.nrc.gov/agreement-states/north-dakota"
+  },
+  {
+   "title": "North Dakota Administrative Code 33.1-10-05.1 — Industrial radiography",
+   "url": "https://ndlegis.gov/api/acdata/pdf/33.1-10-05.1.pdf"
+  },
+  {
+   "title": "eCFR — 10 CFR 34.43, Training (industrial radiography)",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34/subpart-D/section-34.43"
+  }
+ ]
+}
