@@ -1,0 +1,346 @@
+{
+ "slug": "ras-tanura-sa",
+ "city": "Ras Tanura",
+ "region": "Eastern Province",
+ "country": "Saudi Arabia",
+ "countrySlug": "saudi-arabia",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Ras Tanura: Refinery, Oil Terminal and Pipelines",
+ "metaTitle": "NDT Services in Ras Tanura | Refinery and Terminal",
+ "description": "NDT services in Ras Tanura, Saudi Arabia: the 550,000 b/d refinery, the export terminal, a new 24-inch gas line, SAEP-1142 approval and inspection jobs.",
+ "quickAnswer": "Ras Tanura is home to one of the largest refineries of Saudi Aramco, with a capacity of **550,000 barrels a day** [1], and to a crude export terminal of world importance. The year 2026 changed the work here. The refinery was shut on 2 March after a drone attack and came back in the middle of that month [1]. The terminal loaded crude again on **26 June** after almost four months [2]. For inspection this means damage checks, restart checks and new pipeline work at the same time. A provider needs personnel qualified for Aramco work, a radiation license and experience with old steel close to the sea.",
+ "keyFacts": [
+  {
+   "label": "Refinery capacity",
+   "value": "550,000 barrels a day [1]"
+  },
+  {
+   "label": "Refinery stop",
+   "value": "2 March 2026, restart in mid-March [1]"
+  },
+  {
+   "label": "Crude loading",
+   "value": "Resumed 26 June 2026, last cargo before that on 8 March [2]"
+  },
+  {
+   "label": "New gas pipeline",
+   "value": "18 km, 24 inches, Juaymah to Ras Tanura terminal [3]"
+  },
+  {
+   "label": "Personnel procedure",
+   "value": "SAEP-1142 [4]"
+  },
+  {
+   "label": "Radiation regulator",
+   "value": "NRRC [5]"
+  }
+ ],
+ "industries": [
+  "Oil refining",
+  "Crude oil storage and export",
+  "Marine terminals",
+  "Gas pipelines"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "What there is to inspect",
+   "paragraphs": [
+    "Ras Tanura stands on a narrow peninsula north of Dammam and Al Khobar. Refinery, tank farm, piers and pipelines lie close together, with sea on both sides. The owner of almost everything is the same company. So there is no broad market with many small clients, but one very demanding client and a circle of contractors.",
+    "Inspection companies usually work from bases in Dammam, Al Khobar or Jubail. Our pages for [Dammam](/ndt-services/dammam-sa), [Al Khobar](/ndt-services/al-khobar-sa) and [Jubail](/ndt-services/jubail-sa) describe these markets."
+   ],
+   "table": {
+    "caption": "Equipment and usual questions",
+    "head": [
+     "Equipment",
+     "Question",
+     "Test"
+    ],
+    "rows": [
+     [
+      "Crude units and furnaces",
+      "How much wall is left after sour, hot oil?",
+      "UT, profile radiography, replicas"
+     ],
+     [
+      "Hydrogen units",
+      "Is there hydrogen damage in the steel?",
+      "TOFD, phased array, backscatter UT"
+     ],
+     [
+      "Storage tanks",
+      "Can the floor work until the next opening?",
+      "MFL, UT, vacuum box"
+     ],
+     [
+      "Loading lines and piers",
+      "What does salt water do at the splash zone?",
+      "UT, pulsed eddy current, visual"
+     ],
+     [
+      "Buried pipelines",
+      "Where is the coating damaged?",
+      "Pigging, DCVG, direct examination"
+     ],
+     [
+      "Seawater cooling",
+      "Do lining and alloy still protect?",
+      "Visual, eddy current, UT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "restart",
+   "h2": "After the attack: how equipment is released again",
+   "paragraphs": [
+    "World Oil reported in March 2026 that the refinery was shut as a precaution after a drone strike, with a limited fire caused by debris, and that it returned to work in the middle of the month [1]. No public report lists the damaged equipment or the inspections. The following steps are therefore general good practice, and not a description of what Aramco did.",
+    "1. **Draw a map of heat.** Paint, cables, aluminum labels and insulation show how hot each area was.",
+    "2. **Sort equipment into zones.** From \"no effect\" to \"direct flame\". The method is described in the standard for fitness for service, API 579-1.",
+    "3. **Measure hardness.** Carbon steel that was hot and cooled fast by fire water may be hard and brittle. Steel that was hot for a long time may be too soft.",
+    "4. **Make replicas** where hardness is unusual.",
+    "5. **Check shape.** Laser scans show bent columns, sagging pipes and flanges out of line.",
+    "6. **Look for impact marks.** Fragments leave dents and gouges. Use magnetic particle testing on each mark, because small cracks hide in cold-worked metal.",
+    "7. **Leak test before start.** Gaskets and valve packing suffer earlier than steel.",
+    "A fast stop without fire also has consequences. Hot vessels cool unevenly, water stays in dead legs, and sulfide scale can form acids when air enters. Stainless steel needs protection by a soda wash, and penetrant testing later shows whether it helped."
+   ]
+  },
+  {
+   "id": "terminal",
+   "h2": "The terminal: four months without a cargo",
+   "paragraphs": [
+    "Loading of crude resumed on 26 June with two very large tankers of about two million barrels each. The last cargo before that had left on 8 March [2].",
+    "A line that stands still is not a line at rest. Water separates from the crude and collects at low points. Bacteria grow there. In a loading line that normally moves fast, months of standing can start pits that never existed before.",
+    "A practical approach is to compare: measure the same points as before the stop. A loss of 0.3 mm in four months would be a rate of 0.9 mm a year, which is a clear signal. This is our own example and not a value from the terminal. Note that a thickness gauge has an error of 0.1 mm or more, so small differences prove nothing."
+   ],
+   "table": {
+    "caption": "What a long stop does, and how to find it",
+    "head": [
+     "Place",
+     "What happens",
+     "Suitable check"
+    ],
+    "rows": [
+     [
+      "Low points of loading lines",
+      "Water layer, bacteria, pits at 6 o'clock",
+      "UT scan at the bottom"
+     ],
+     [
+      "Dead legs and closed valves",
+      "Local corrosion",
+      "Profile radiography, UT"
+     ],
+     [
+      "Loading arms",
+      "Dry seals, stiff swivel joints",
+      "Function test, visual, MT"
+     ],
+     [
+      "Tank floors",
+      "Water under the crude",
+      "Water draws, earlier floor scan"
+     ],
+     [
+      "Buried or subsea lines",
+      "Protection currents may be off",
+      "Potential readings, pigging"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pipeline",
+   "h2": "The new gas line from Juaymah",
+   "paragraphs": [
+    "MEED reported on 1 July 2026 that Aramco gave bidders more time, until 10 July, for a gas pipeline of **18 km and 24 inches** from Juaymah to the Ras Tanura terminal. It replaces one existing line and one abandoned line. The scope includes scraper traps, control valves, motor valves and gas detection [3]. We found no public report of the contract award.",
+    "How much NDT is in such a line? Here is a calculation with our own assumptions:",
+    "For sour gas, hardness testing and tests for cracks caused by hydrogen join the list. A new line also needs a first pig run with a caliper tool to find dents from construction. A good record at the start gives the owner a zero point for the next 30 years. Our [guide to pipeline inspection techniques](/blog/pipeline-inspection-techniques) explains the tools.",
+    "Another point is specific to a replacement: old lines run next to the new trench. Locate and mark them before anybody digs. An abandoned line may still contain gas or liquid."
+   ],
+   "bullets": [
+    "With pipes of 12 meters, 18 km needs about **1,500 girth welds**, plus tie-ins, bends and stations.",
+    "If a crew finishes 40 welds a day, welding takes about 38 working days.",
+    "A crawler with X-ray or an automatic ultrasonic system must keep the same speed. If it falls 40 welds behind, the trench stays open for one more day.",
+    "With 3 percent repairs, 45 welds must be tested a second time."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tanks and piers in salt air",
+   "paragraphs": [
+    "A tank farm at the sea corrodes from three sides. Salt spray attacks the roof and shell, water below the crude attacks the floor from above, and damp sand attacks it from below.",
+    "On the piers, the worst zone is just above high water. Steel piles there are wet and dry twice a day. A diver is not needed for this zone, but a boat and a quiet sea are. Pulsed eddy current measures through marine growth and coating as an average over an area, so small deep pits need a second test with ultrasonics after cleaning. Plan both on the same tide. Write the water level into the report, because the next team must find the same height again."
+   ],
+   "bullets": [
+    "**Floating roofs.** Pontoons fill with water when small holes appear at the welds. Test each compartment from inside, and check gas before entry.",
+    "**Shell.** Measure along the wind girder and at the lowest course, where water stays. The limits are explained in our article on [minimum shell thickness](/blog/api-653-shell-minimum-thickness-explained).",
+    "**Floor.** Magnetic flux leakage finds the areas, and ultrasonics measures the depth. The strip next to the shell needs an extra test by hand.",
+    "**Settlement.** Sand moves. Survey the edge of the tank before the crews open it."
+   ]
+  },
+  {
+   "id": "approval",
+   "h2": "Who may test: SAEP-1142 and the license",
+   "paragraphs": [
+    "Aramco's engineering procedure **SAEP-1142** covers the qualification of NDT personnel who are not its employees [4]. Read the edition named in your contract, as copies on the web are often old. In practice three documents decide if a technician may start:",
+    "1. **Certificate** for the method and level, from a program that the procedure accepts.",
+    "2. **Written practice** of the employer with training hours, experience, exams and a responsible Level III.",
+    "3. **Approval by the site** after a check of papers and often a practical test.",
+    "Radiography has its own procedure, SAEP-1143 [6], and the national regulator, the NRRC, must license the company [5]. Plan weeks, not days, for each step.",
+    "The most frequent reason for delay is a small one: names written in different ways, an expired eye test, or experience letters without hours by method. A [Level III consultant](https://atlantisndt.com/consulting) can check the whole folder before it goes to the client."
+   ]
+  },
+  {
+   "id": "jobs",
+   "h2": "Inspection jobs near Ras Tanura",
+   "paragraphs": [
+    "Aramco itself hires specialists. The postings do not state pay, and the exact site is given only in the offer.",
+    "The second posting was online on 6 December 2026. The first was dated from July to December 2025, so check if it is still open. Both show the level: these are positions for people late in their career.",
+    "Younger people start with inspection companies. The steps are magnetic particle and penetrant testing, then ultrasonics Level II, and later phased array or tube inspection. In the Eastern Province the combination of an API 510 or API 570 certificate and one volumetric method is worth more than five basic certificates. For preparation see the [API 510 exam guide](/blog/api-510-exam-preparation-guide) and the [NDT courses](https://atlantisndt.com/training) of our parent company."
+   ],
+   "table": {
+    "caption": "Two Aramco postings",
+    "head": [
+     "Position",
+     "What is asked"
+    ],
+    "rows": [
+     [
+      "NDT Engineer, Inspection Technology Unit [7]",
+      "20 years of experience, Level III in at least two methods, knowledge of in-line inspection"
+     ],
+     [
+      "Senior Inspection Specialist, seawater inspection [8]",
+      "At least 13 years, 8 of them in mechanical work in processing plants, certificate from API, AWS, CSWIP or NACE"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "technology",
+   "h2": "Robots, sensors and local content",
+   "paragraphs": [
+    "A presentation of Aramco's local content program estimates the Saudi market for inspection technology at **$309 million in 2024** with 13 percent growth a year until 2029. It names robots that inspect tanks in service, sensors that monitor structures, and software that reads images of concrete [9]. According to the same slides, no local company offers tank robots in service yet. These are the numbers of the authors and not official statistics.",
+    "For Ras Tanura the tank robot is the most interesting idea. A crude tank that stays in service while a robot scans its floor saves cleaning, waste and weeks of lost capacity. But there are limits. Sludge stops the vehicle, coverage is less than 100 percent, and the welds at the edge of the floor are hard to reach. Ask for the covered area as a percentage and for a comparison with a tank that was opened later.",
+    "Aramco says it wants 70 percent of its spending to stay in the Kingdom [9]. For a foreign inspection company, a local partner with trained Saudi technicians is thus not only a formality but a part of the bid."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "Checklist before you award",
+   "paragraphs": [
+    "We found no public price list for NDT in Ras Tanura, and we do not invent one. Send a [request for service](/request-service) with drawings, number of points and dates, and compare the answers with our [scorecard for providers](/blog/choosing-ndt-service-provider)."
+   ],
+   "bullets": [
+    "A **list of approved technicians** by method, with dates.",
+    "A **radiation license** that covers the site, and a place for sources.",
+    "**Reports within the shift**, and thickness data in the format of the owner's system.",
+    "**Experience with fire or shock damage**, if this is the scope. Ask who will do the assessment according to API 579-1.",
+    "**Work at sea**: safety training, boats and rope access for piers.",
+    "**Summer plan**: outdoor work in the sun is restricted around midday in the hot months."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How big is the refinery in Ras Tanura?",
+   "a": "Its capacity is 550,000 barrels a day [1]."
+  },
+  {
+   "q": "Is the terminal working again?",
+   "a": "The National reported the first crude loading on 26 June 2026 after a stop of almost four months [2]."
+  },
+  {
+   "q": "Which approval do NDT technicians need?",
+   "a": "For Aramco work, SAEP-1142 describes the qualification of outside personnel [4]. The contract says which edition applies."
+  },
+  {
+   "q": "Which method finds damage after a fire?",
+   "a": "Hardness testing and replicas show changes in the metal, laser scans show changes in shape, and magnetic particle testing finds surface cracks. One method alone is not enough."
+  },
+  {
+   "q": "Where are the inspection companies based?",
+   "a": "Mostly in Dammam, Al Khobar and Jubail, within reach by road."
+  },
+  {
+   "q": "How many welds does the new gas line have?",
+   "a": "The number is not published. With 12-meter pipes, 18 km needs about 1,500 girth welds by our calculation."
+  }
+ ],
+ "related": [
+  {
+   "label": "Pipeline inspection techniques",
+   "href": "/blog/pipeline-inspection-techniques"
+  },
+  {
+   "label": "Tank bottom remaining life",
+   "href": "/blog/api-653-tank-bottom-remaining-life"
+  },
+  {
+   "label": "HTHA inspection guide",
+   "href": "/blog/high-temperature-hydrogen-attack-htha-inspection-guide"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Jubail",
+   "href": "/ndt-services/jubail-sa"
+  },
+  {
+   "name": "Dammam",
+   "href": "/ndt-services/dammam-sa"
+  },
+  {
+   "name": "Al Khobar",
+   "href": "/ndt-services/al-khobar-sa"
+  },
+  {
+   "name": "Rabigh",
+   "href": "/ndt-services/rabigh-sa"
+  }
+ ],
+ "references": [
+  {
+   "title": "World Oil — Aramco brings Ras Tanura refinery back online (18 March 2026)",
+   "url": "https://worldoil.com/news/2026/3/18/aramco-brings-ras-tanura-refinery-back-online-following-gulf-attacks/"
+  },
+  {
+   "title": "The National — Saudi Aramco restarts oil loading at Ras Tanura (26 June 2026)",
+   "url": "https://thenationalnews.com/business/energy/2026/06/26/saudi-aramco-restarts-oil-loading-at-ras-tanura-terminal-after-four-month-halt"
+  },
+  {
+   "title": "MEED — More time for Ras Tanura refinery gas pipeline (1 July 2026)",
+   "url": "https://guest.meed.com/aramco-allows-more-time-for-ras-tanura-refinery-gas-pipeline/"
+  },
+  {
+   "title": "Saudi Aramco SAEP-1142 — Qualification of non-Saudi Aramco NDT personnel (copy)",
+   "url": "https://www.scribd.com/document/552222316/SAEP-1142"
+  },
+  {
+   "title": "KAUST — Radiation safety, regulatory compliance (role of the NRRC)",
+   "url": "https://hse.kaust.edu.sa/safety/laboratory-safety/radiation-safety/regulatory-compliance-and-university-policies"
+  },
+  {
+   "title": "Saudi Aramco SAEP-1143 — Radiographic examination (copy)",
+   "url": "https://www.scribd.com/document/591685288/SAEP-1143-RT"
+  },
+  {
+   "title": "GulfTalent — Aramco, Non-Destructive Testing Engineer",
+   "url": "https://www.gulftalent.com/saudi-arabia/jobs/non-destructive-testing-engineer-495007"
+  },
+  {
+   "title": "GulfTalent — Aramco, Senior Inspection Specialist",
+   "url": "https://www.gulftalent.com/saudi-arabia/jobs/senior-inspection-specialist-664013"
+  },
+  {
+   "title": "Aramco iktva — Inspection technology investment opportunity (presentation)",
+   "url": "https://www.aramco.com/-/media/downloads/iktva/inspection-technology.pdf"
+  }
+ ]
+}
