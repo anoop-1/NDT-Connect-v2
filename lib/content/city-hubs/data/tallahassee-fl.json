@@ -1,0 +1,392 @@
+{
+ "slug": "tallahassee-fl",
+ "city": "Tallahassee",
+ "region": "Florida",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Tallahassee, Florida: Compressors, Magnet Research, Bridges and Power",
+ "metaTitle": "NDT Services in Tallahassee, FL | Industry, Bridges",
+ "description": "NDT in Tallahassee, Florida: Turbocor compressor parts, magnet wire testing, state bridges, power plants, new factories nearby, radiography rules and jobs.",
+ "quickAnswer": "Tallahassee is a government and university city with a small but modern industry. **Danfoss Turbocor** makes oil-free compressors in a **$62 million, 145,000 square foot** plant opened in May 2024 [1], and the **National High Magnetic Field Laboratory** tests its magnet wire with eddy current [2]. More work comes from bridges, city power plants and new factories in Wakulla and Taylor counties [3]. There is no large local pool of testers, so crews often come from Pensacola, Panama City or Jacksonville. Florida runs its own radiography program [4].",
+ "keyFacts": [
+  {
+   "label": "Compressor plant",
+   "value": "145,000 square feet, $62 million, opened May 29, 2024 [1]"
+  },
+  {
+   "label": "Possible new plant",
+   "value": "Talks with a battery maker about 2,000 jobs, as of January 2026 [3]"
+  },
+  {
+   "label": "Taylor County",
+   "value": "NAMMO Perry expansion, about 200 jobs [3]"
+  },
+  {
+   "label": "Wakulla County",
+   "value": "$13.5 million body armor plant, about 300 jobs [3]"
+  },
+  {
+   "label": "Radiography",
+   "value": "Florida Administrative Code 64E-5.434 [4]"
+  }
+ ],
+ "industries": [
+  "Compressor manufacturing",
+  "Magnet and materials research",
+  "State bridges and public works",
+  "Power generation",
+  "Defense and munitions nearby"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "A capital city with special parts",
+   "paragraphs": [
+    "Tallahassee lies in the Florida Panhandle, between Pensacola and Jacksonville. The largest employers are the state, two universities and hospitals. Heavy industry is small. What exists is technically interesting, and it is growing."
+   ],
+   "table": {
+    "caption": "NDT demand in the capital region",
+    "head": [
+     "Field",
+     "Objects",
+     "Methods"
+    ],
+    "rows": [
+     [
+      "Compressor factory",
+      "Castings, impellers, shafts, brazed and welded joints",
+      "PT, eddy current, leak test, CT"
+     ],
+     [
+      "Magnet laboratory",
+      "High-strength wire, coils, cryogenic vessels, welds",
+      "UT, eddy current, leak test, RT"
+     ],
+     [
+      "Roads and bridges",
+      "Steel girders, sign structures, concrete",
+      "VT, MT, UT, radar"
+     ],
+     [
+      "Power and gas",
+      "Turbines, boilers, piping, tanks",
+      "UT, MT, borescope"
+     ],
+     [
+      "Defense and munition nearby",
+      "Metal parts, pressed bodies",
+      "X-ray, eddy current, MT"
+     ],
+     [
+      "Wood and paper in the region",
+      "Boilers, digesters, tanks",
+      "UT, PT, corrosion maps"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "compressors",
+   "h2": "Oil-free compressors and what can crack in them",
+   "paragraphs": [
+    "Turbocor compressors have a shaft that floats in magnetic bearings and turns very fast, without oil. The plant in Innovation Park makes the TTS, TG and TH lines, and it doubled the capacity [1]. For the parts of such machines, typical NDT questions are:",
+    "**Speed changes the limits.** Stress in a wheel rises with the square of the speed: at 40,000 turns per minute it is four times as high as at 20,000. A small pore that is harmless in a fan can be a starting point here. The limit must therefore come from the designer and not from a general casting table.",
+    "We describe general engineering, not the internal tests of the company. A supplier should ask for the drawing notes and special process approvals."
+   ],
+   "bullets": [
+    "**Impeller.** Aluminium or titanium wheels carry high centrifugal stress. Penetrant for surface cracks, CT or X-ray for castings, eddy current at the bore.",
+    "**Shaft with magnets.** A sleeve or a tight fit holds the magnets. Ultrasound can show gaps, if the geometry permits it.",
+    "**Housing castings.** Porosity leads to a loss of refrigerant. A pressure or helium test finds leaks. X-ray explains where they come from.",
+    "**Joints.** Copper and steel lines are brazed or welded. The voids in a brazed joint are visible in X-ray and ultrasound."
+   ]
+  },
+  {
+   "id": "suppliers",
+   "h2": "How local shops can become suppliers",
+   "paragraphs": [
+    "Two companies connected with the compressor maker negotiated about locations in Leon County, one with a plan of $40 million and 150 workers [3]. When suppliers settle, machine shops and testers follow.",
+    "A shop that wants to sell to them needs:",
+    "1. **A control plan** that names each test, how often and what happens after a reject.",
+    "2. **Approved special processes.** Penetrant and X-ray are special processes: the result cannot be checked by measuring afterwards.",
+    "3. **First article report** with NDT results per part number.",
+    "4. **Traceability** from casting heat to serial number.",
+    "5. **A limit sample set:** three photos for good, border and reject. It saves long talks.",
+    "If your volume is low, send parts to an outside laboratory. A penetrant line of your own makes sense only when it runs most days."
+   ]
+  },
+  {
+   "id": "magnets",
+   "h2": "NDT at the edge of physics",
+   "paragraphs": [
+    "The National High Magnetic Field Laboratory published in 2021 how it tests the **wire for pulsed magnets** [2]. The wire must carry current and at the same time an enormous force: the magnets run at about **90 percent of the wire's breaking stress**. Small flaws then shorten the life clearly.",
+    "The team compared three methods: X-ray, ultrasound and eddy current. **Eddy current worked best** and is now used to inspect the long lengths of wire [2]. The flaws have a clear origin: drawing the wire with a wrong die schedule, too fast or with poor lubrication can create **chevron cracks inside**. Dents and foreign particles come on top. The laboratory also developed ways to repair surface flaws [2].",
+    "This is a model case of good NDT: first understand how the flaw is born, then compare methods on real samples, then choose one for the full length.",
+    "What a normal tester can learn from this field:"
+   ],
+   "bullets": [
+    "**Test the wire, not only the finished coil.** After winding, nobody reaches the inner layers any more.",
+    "**Electrical values are NDT.** Resistance and inductance change when wires stretch or turns move.",
+    "**Cold makes materials strong and sometimes brittle.** Welds for liquid helium or nitrogen need tough filler and careful PT.",
+    "**Leaks smaller than any bubble** matter in vacuum jackets. Helium mass spectrometer testing is the standard tool.",
+    "**No steel tools near the magnet.** A strong field pulls an MT yoke out of your hands."
+   ]
+  },
+  {
+   "id": "bridges",
+   "h2": "Bridges, sign structures and public contracts",
+   "paragraphs": [
+    "The state's transport department has its central offices in the city, but the work lies along Interstate 10 and the coast. Hurricanes, salt and heavy trucks are the reasons for damage.",
+    "Public orders go through consultants with state approval. A small NDT company comes in as a subcontractor. Contact the engineering firms before the tender ends, because they must name their team."
+   ],
+   "bullets": [
+    "**Steel girders:** MT at the ends of welded cover plates, UT for pins and butt welds. See the [bridge guide](/blog/steel-bridge-ndt-inspection-nstm-t1-steel-guide).",
+    "**High mast light poles and sign arms:** cracks at the base weld by wind. MT or eddy current through paint, UT for anchor bolts.",
+    "**Concrete piles in salt water:** delamination by hammer, radar and half-cell potential.",
+    "**After a storm:** a visual round within days, with drones for places that are flooded."
+   ]
+  },
+  {
+   "id": "power",
+   "h2": "Power plants, gas and water",
+   "paragraphs": [
+    "The city runs its own electric, gas and water services. Gas turbines and heat recovery boilers have a regular need for tests:",
+    "The season decides: outages take place in spring and autumn, since the air conditioners of Florida need every megawatt from June to September. Book crews three to six months ahead. Our article on [flow-accelerated corrosion](/blog/flow-accelerated-corrosion-inspection-ut-grid-guide) helps to choose measuring points."
+   ],
+   "table": {
+    "caption": "Tests in a gas-fired plant",
+    "head": [
+     "Part",
+     "Damage",
+     "Method"
+    ],
+    "rows": [
+     [
+      "Compressor and turbine blades",
+      "Foreign objects, cracks, burned coating",
+      "Borescope"
+     ],
+     [
+      "Heat recovery boiler tubes",
+      "Flow-accelerated corrosion, fatigue at headers",
+      "UT, borescope, PT"
+     ],
+     [
+      "High-energy steam pipe",
+      "Creep and fatigue at welds",
+      "MT, UT, replica"
+     ],
+     [
+      "Generator rings",
+      "Cracks by moisture",
+      "Eddy current, UT, PT"
+     ],
+     [
+      "Fuel gas pipe",
+      "New welds",
+      "RT or phased array"
+     ],
+     [
+      "Water tanks",
+      "Corrosion of roof and floor",
+      "UT, visual by diver or robot"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "wire",
+   "h2": "Eddy current for wire, tube and bar: a short guide",
+   "paragraphs": [
+    "The magnet example fits many products: catheters, heat exchanger tubes, welding wire, springs.",
+    "Set the frequency by the depth you need: a high frequency looks at the surface, a low one deeper. For flaws at the center of a thick wire, eddy current is weak, and ultrasound or X-ray must help. Make a reference piece of the same alloy and drawing state with a drilled hole and a notch. Run it at the start, after each reel and at the end. If the last check fails, the reel since the last good check is tested again.",
+    "Ends are blind: cut or test by hand the first and last few centimetres. Write the position of each signal, so that the user can cut there and use the rest of the wire."
+   ],
+   "table": {
+    "caption": "Coil choice for long products",
+    "head": [
+     "Coil",
+     "Finds",
+     "Weak at"
+    ],
+    "rows": [
+     [
+      "Encircling coil",
+      "Short cracks, pits, splices",
+      "Long even seams, center of thick bars"
+     ],
+     [
+      "Rotating probe",
+      "Long seams and fine surface cracks",
+      "Speed is limited"
+     ],
+     [
+      "Internal bobbin",
+      "Wall loss in tubes",
+      "Outside damage near supports"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "region",
+   "h2": "New factories within an hour",
+   "paragraphs": [
+    "Florida Trend's outlook of January 2026 lists several projects [3]:",
+    "Plans are not orders. But a construction phase alone brings weld checks for steel frames, gas and process pipe."
+   ],
+   "bullets": [
+    "**Taylor County, Perry:** NAMMO expands with about 200 jobs, supported by a $500 million Army ammunition contract. Munition bodies are usually tested for cracks and wall defects by eddy current, MT or ultrasonic systems.",
+    "**Wakulla County:** Point Blank Enterprises builds a 118,000 square foot plant for body armor, about 300 jobs. Ceramic plates can be examined by X-ray for cracks.",
+    "**Leon County airport:** talks with an unnamed British battery company about 2,000 jobs. A decision was expected in early January 2026. We have no confirmed result.",
+    "**Jefferson County:** a solar center to be ready by early summer 2026.",
+    "**Franklin County:** money for aviation and power plant training at the Apalachicola airport, a possible door for mechanics."
+   ]
+  },
+  {
+   "id": "jobs",
+   "h2": "Work for technicians",
+   "paragraphs": [
+    "Few NDT jobs carry \"Tallahassee\" in the title. Look for words such as quality technician, special process inspector, CWI, turbine inspector or engineering technician.",
+    "A practical way to start:",
+    "1. Two-year technical program. Danfoss says that it supports local two- and four-year colleges with scholarships and offers internships [1].",
+    "2. Quality job in a factory. Learn drawings and measuring machines.",
+    "3. PT and visual Level II, paid by the employer.",
+    "4. Eddy current or CT as a specialty for precision parts.",
+    "Those who like travel work out of [Pensacola](/ndt-services/pensacola-fl) or [Jacksonville](/ndt-services/jacksonville-fl), with shipyards, Navy aircraft and paper mills. The theory of all methods is possible online with Atlantis NDT before you apply."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Florida rules for radiation and boilers",
+   "paragraphs": [
+    "**Radiography.** Florida is an Agreement State. Rule 64E-5.434 asks for training, a test, certification and regular audits of radiographers [4]. At a temporary job site, a second qualified person must be there, as in the federal rule [5]. Companies from Georgia or Alabama need reciprocity before they bring a source over the state line, which is only 20 miles from Tallahassee.",
+    "**X-ray machines** must be registered, including cabinet systems in factories.",
+    "**Boilers.** Florida has a boiler safety law with certificates and inspections for boilers in public places [6]. For schools, hospitals and state buildings in the capital this creates steady work for authorized inspectors, and NDT when they find corrosion."
+   ]
+  },
+  {
+   "id": "climate",
+   "h2": "Heat, humidity and storms",
+   "paragraphs": [],
+   "bullets": [
+    "Penetrant developer clumps in humid air. Store cans in an air-conditioned room.",
+    "Afternoon thunderstorms come almost daily in summer. Finish outside work before two o'clock.",
+    "Condensation on cold pipe disturbs couplant and MT powder. Wipe and measure at once.",
+    "During hurricane season, roughly June to November, contracts need a clause about storm days and about priority afterwards.",
+    "Pine pollen in March covers everything with yellow dust. Clean before penetrant."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "Planning example for a small customer",
+   "paragraphs": [
+    "**With our own numbers.** A local shop has 80 aluminium parts for penetrant each month. A visit from Pensacola costs six hours of driving plus eight hours of work. Sending parts by courier costs one day in each direction and packing. With 14 hours at an assumed $95, the visit costs $1,330 or $16.60 per part. A laboratory at an assumed $9 per part plus $150 freight costs $870 or $10.90. The shipment is cheaper until about 160 parts, provided that three days more do not hurt.",
+    "Repeat the calculation with the real offers. For immovable objects such as bridges and boilers, bundle several objects in one trip."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "How to choose a provider here",
+   "paragraphs": [
+    "Put scope, photos and wished week into a [service request](/request-service). Give a second week as an alternative; it often lowers travel costs because the provider can combine jobs."
+   ],
+   "bullets": [
+    "For precision parts: ask for work with aluminium and titanium castings and for eye test records.",
+    "For state projects: registration, insurance and approved personnel lists.",
+    "For power plants: turbine model experience and a borescope with measuring function.",
+    "For radiography: Florida license or reciprocity.",
+    "For all: a date for the final report, not only for the test."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is there much NDT work in Tallahassee?",
+   "a": "It is a small market with special parts, bridges and power plants. New factories in the region may increase it [3]."
+  },
+  {
+   "q": "What does Danfoss Turbocor make in Tallahassee?",
+   "a": "Oil-free centrifugal compressors for cooling, in a plant of 145,000 square feet opened in 2024 [1]."
+  },
+  {
+   "q": "Where do test crews come from?",
+   "a": "Often from Pensacola, Panama City, Jacksonville or southern Georgia. Plan travel time."
+  },
+  {
+   "q": "Which method is used for impellers?",
+   "a": "Usually penetrant for the surface and X-ray or CT for the inside of castings. The drawing decides."
+  },
+  {
+   "q": "Who regulates radiography in Florida?",
+   "a": "The state. The training rule is 64E-5.434 [4]."
+  },
+  {
+   "q": "Can a Georgia company work here?",
+   "a": "Yes, but with radioactive sources only after Florida has accepted its reciprocity papers."
+  }
+ ],
+ "related": [
+  {
+   "label": "Jet engine and rotor inspection",
+   "href": "/blog/jet-engine-rotor-inspection-ndt-guide"
+  },
+  {
+   "label": "AI defect recognition in X-ray",
+   "href": "/blog/ai-automated-defect-recognition-radiography-ndt"
+  },
+  {
+   "label": "Borescope inspection guide",
+   "href": "/blog/remote-visual-inspection-borescope-guide"
+  },
+  {
+   "label": "Data center piping welds",
+   "href": "/blog/data-center-piping-weld-inspection-ndt"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Pensacola",
+   "href": "/ndt-services/pensacola-fl"
+  },
+  {
+   "name": "Jacksonville",
+   "href": "/ndt-services/jacksonville-fl"
+  },
+  {
+   "name": "Savannah",
+   "href": "/ndt-services/savannah-ga"
+  },
+  {
+   "name": "Tampa",
+   "href": "/ndt-services/tampa-fl"
+  }
+ ],
+ "references": [
+  {
+   "title": "Danfoss — Grand opening of the new Turbocor facility in Tallahassee (May 2024)",
+   "url": "https://www.danfoss.com/en/about-danfoss/news/cf/danfoss-turbocor-holds-grand-opening-ceremony-for-new-turbocor-facility-in-tallahassee/"
+  },
+  {
+   "title": "National High Magnetic Field Laboratory — Nondestructive testing for pulsed magnets (February 2021)",
+   "url": "https://nationalmaglab.org/magnet-development/magnet-science-technology/research/science-highlights/nondestructive-testing-pulsed-magnets/"
+  },
+  {
+   "title": "Florida Trend — 2026 Economic Outlook: Northwest (January 29, 2026)",
+   "url": "https://www.floridatrend.com/feature/2026/01/29/2026-economic-outlook-northwest/"
+  },
+  {
+   "title": "Florida Administrative Code 64E-5.434 — Training, testing, certification and audits",
+   "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-64E-5-434"
+  },
+  {
+   "title": "eCFR — 10 CFR Part 34, Licenses for Industrial Radiography and Radiation Safety Requirements",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34"
+  },
+  {
+   "title": "Florida Statutes Chapter 554 — Boiler Safety (2025)",
+   "url": "https://www.flsenate.gov/Laws/Statutes/2025/Chapter554/All"
+  }
+ ]
+}

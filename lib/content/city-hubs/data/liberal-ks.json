@@ -1,0 +1,388 @@
+{
+ "slug": "liberal-ks",
+ "city": "Liberal",
+ "region": "Kansas",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Liberal, Kansas: Helium Plants, Hugoton Gas Lines and Ammonia Systems",
+ "metaTitle": "NDT Services in Liberal, KS | Helium, Gas, Ammonia",
+ "description": "NDT in Liberal, Kansas: helium plants, Hugoton pipelines and compressors, ammonia refrigeration in meat packing, cold-service welds, Kansas source rules.",
+ "quickAnswer": "Liberal sits on the **Hugoton gas field**, which has produced more than 42 trillion cubic feet of gas and is thought to hold the largest helium reserve in the United States [1]. North of the city, **two helium plants** stand where several gas pipelines meet [2]. NDT here means wall thickness and weld tests on **old gas lines, compressors, cryogenic equipment** and the **ammonia systems** of the meat industry. The nearest large pools of testers are in Wichita, Amarillo and Oklahoma City, so visits must be bundled. Radiographers need 40 hours of training plus practice under the Kansas rule [3].",
+ "keyFacts": [
+  {
+   "label": "Hugoton field",
+   "value": "Over 42 trillion cubic feet produced to date [1]"
+  },
+  {
+   "label": "Helium",
+   "value": "About 0.7 percent of the gas stream [1]"
+  },
+  {
+   "label": "Helium purity",
+   "value": "Grade A, 99.99 percent, shipped by truck as liquid [2]"
+  },
+  {
+   "label": "Region's wells",
+   "value": "17,426 in eight counties in 2024 [1]"
+  },
+  {
+   "label": "Radiography",
+   "value": "K.A.R. 28-35-289 [3]"
+  }
+ ],
+ "industries": [
+  "Natural gas and helium processing",
+  "Gas pipelines and compressors",
+  "Meat packing and ammonia refrigeration",
+  "Grain storage",
+  "Agricultural equipment"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "A small city on a giant gas field",
+   "paragraphs": [
+    "Liberal has about 20,000 people and lies in the southwest corner of Kansas, three miles from Oklahoma. Gas was found in Seward County in 1922 [1]. Since the peak in the 1990s, output of the field has dropped from just over 0.6 to about 0.1 trillion cubic feet a year [1].",
+    "What does a shrinking field mean for NDT? **More inspection per cubic foot, not less.** The pipes are old, the pressure is low, water stays in the lines, and every operator asks whether a line shall be repaired, slowed or closed."
+   ],
+   "table": {
+    "caption": "Objects around Liberal",
+    "head": [
+     "Customer",
+     "Objects",
+     "Main tests"
+    ],
+    "rows": [
+     [
+      "Gas and helium plants",
+      "Cold boxes, absorbers, exchangers, compressors",
+      "UT, PT, MT, leak test"
+     ],
+     [
+      "Pipeline companies",
+      "Gathering and transmission lines",
+      "UT, MT, RT, phased array"
+     ],
+     [
+      "Meat industry",
+      "Ammonia vessels and piping, boilers",
+      "UT, MT, visual"
+     ],
+     [
+      "Grain cooperatives",
+      "Silos, elevators, fertilizer tanks",
+      "UT, MT, visual"
+     ],
+     [
+      "Ethanol and feed",
+      "Dryers, tanks, piping",
+      "PT, UT"
+     ],
+     [
+      "Trucks and farm machines",
+      "Hooks, frames, pins",
+      "MT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "helium",
+   "h2": "Helium plants: cold, clean and tight",
+   "paragraphs": [
+    "A geographic database describes the site: the **National Helium Plant** makes crude helium, and next to it **Air Products** has a helium plant. Products of Grade A leave the place as a liquid in special trucks. A 23-mile branch connects to the federal helium pipeline [2]. Owners of such plants change now and then, so ask for the present operator.",
+    "Helium boils at minus 452 °F. That shapes the inspection:",
+    "**Suffocation is the hidden danger.** Helium and nitrogen push out air without smell or color. Oxygen monitors belong on every tester who enters a cold box or pit."
+   ],
+   "bullets": [
+    "**Aluminium exchangers** (brazed plate-fin) cannot be opened. Leaks are found with a helium leak detector, and strain at nozzles by PT and visual.",
+    "**Stainless and 9 percent nickel steel** stay tough in the cold. Carbon steel does not. One wrong elbow in a cold line can break like glass. **PMI of each replacement part is cheap insurance.** See the [PMI guide](/blog/positive-material-identification-pmi-xrf-oes-libs-guide).",
+    "**Vacuum jackets** of tanks and lines: frost on the outside means a lost vacuum.",
+    "**Helium goes through leaks** that water or air tests do not show. Test plans must say which leak rate is allowed and not only \"tight\".",
+    "**Warm-up time:** a cold box needs days before a person can enter. NDT hours must fit exactly into the plan."
+   ]
+  },
+  {
+   "id": "amine",
+   "h2": "Gas treatment before the cold part",
+   "paragraphs": [
+    "Before the gas gets cold, water, carbon dioxide and hydrogen sulfide must go out. Here the classic refinery damage appears on a small scale.",
+    "Dryer vessels get little attention, although they swing between about 100 and 500 °F several times a day. After 20 years, that is more than 10,000 cycles. Look at the weld between shell and skirt first."
+   ],
+   "table": {
+    "caption": "Damage in gas treatment",
+    "head": [
+     "Unit",
+     "Damage",
+     "Test"
+    ],
+    "rows": [
+     [
+      "Amine absorber and regenerator",
+      "Cracks beside welds, thinning",
+      "Wet fluorescent MT, UT"
+     ],
+     [
+      "Amine pipes with high speed",
+      "Erosion corrosion at elbows",
+      "UT grid"
+     ],
+     [
+      "Dryer vessels (molecular sieve)",
+      "Fatigue by heating and cooling each day",
+      "UT and MT at nozzles and skirt"
+     ],
+     [
+      "Hot oil heater",
+      "Overheated tubes",
+      "UT, visual, diameter"
+     ],
+     [
+      "Flare header",
+      "Wet corrosion at low points",
+      "UT at the bottom"
+     ],
+     [
+      "Reciprocating compressors",
+      "Fatigue of small branches",
+      "PT, MT, vibration check"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "lines",
+   "h2": "Old gathering lines",
+   "paragraphs": [
+    "17,426 wells in the eight counties [1] need pipe to collect the gas. Much of it is bare or poorly coated steel from the middle of the last century.",
+    "A useful order for an operator with little money:",
+    "1. **Sort lines** by houses nearby, pressure and leak history.",
+    "2. **Find low points** where water stands. A drip or valley is where the pipe rots from inside.",
+    "3. **Dig three points per line** at first: a low point, a road crossing, a place with low protection voltage.",
+    "4. **UT in a grid** with 1-inch steps on the lower half.",
+    "5. **Calculate** remaining strength with the real lowest wall and the real pressure.",
+    "6. **Decide:** run, lower the pressure, repair, or close.",
+    "**An example with our own numbers.** Pipe of 8.625 inches, wall 0.188 when new, now 0.095 at the worst point over a long section, steel with 35,000 psi yield, pressure 100 psi. Hoop stress is 100 × 8.625 ÷ (2 × 0.095) = 4,540 psi, 13 percent of yield. The pipe holds. But the hole grows: with 0.004 inch per year of loss, 0.095 inch is gone in 24 years, and with a pit rate of 0.012 inch in eight. The danger is not a burst but **a leak**, and near a house a leak is enough.",
+    "Road crossings without digging can be screened by [guided waves](/blog/guided-wave-testing-pipe-road-crossings-guide)."
+   ]
+  },
+  {
+   "id": "compressors",
+   "h2": "Compressor stations",
+   "paragraphs": [
+    "Low field pressure means more compression. Piston compressors shake their pipes day and night."
+   ],
+   "bullets": [
+    "PT or MT at all small-bore branches once a year. Two-plane bracing prevents more cracks than testing finds.",
+    "UT of crankshafts, rods and bolts at overhaul. Studs crack in the first thread.",
+    "Pulsation bottles are pressure vessels. Look at the inner baffles and nozzle welds.",
+    "Check foundation bolts by UT from the end face.",
+    "After every crack: measure the vibration, or it comes back."
+   ]
+  },
+  {
+   "id": "ammonia",
+   "h2": "Meat packing and ammonia",
+   "paragraphs": [
+    "National Beef's plant in Liberal has a **large ammonia refrigeration system**, boilers and a steam network. For the head of this department, the company asked for five to ten years with ammonia and knowledge of the federal safety programs PSM and RMP [4]. Where the amount of ammonia is large, the safety rules of OSHA for highly hazardous chemicals ask for a **mechanical integrity program**: written procedures, inspections by accepted good practice, and records [5].",
+    "Where ammonia systems fail:",
+    "Radiography with a small source can look through insulation and show pipe wall in profile without opening it. For this the area must be empty, so plan Sunday. Our [ammonia tank guide](/blog/ammonia-storage-tank-inspection-stress-corrosion-cracking-guide) covers the metallurgy, also for fertilizer tanks at farm cooperatives."
+   ],
+   "bullets": [
+    "**Corrosion under insulation**, at temperatures around the freezing point, where ice melts and forms again. Damaged vapor barriers show the place.",
+    "**Roof pipes** with old supports. Water stands between the pipe and the saddle.",
+    "**Vessels:** oil drain connections and lower heads. Thickness from outside through a window in the insulation, and then close the window well.",
+    "**Stress corrosion** in high-pressure receivers made of strong steel, mostly when air is in the system. Wet fluorescent MT from inside when the vessel is open.",
+    "**Relief valves:** exchange on time. A missing date is the most common finding in audits."
+   ]
+  },
+  {
+   "id": "closing",
+   "h2": "When a line or plant is taken out of use",
+   "paragraphs": [
+    "In a field that has shrunk so much, closing equipment is daily business. NDT has a role here too.",
+    "**An example with our own numbers.** A used separator costs $6,000 instead of $22,000 new. An inspection with UT, MT and a check of the papers costs $1,300. In one of five cases the vessel is rejected. On average the buyer still saves much money, and does not put an unknown vessel beside a running compressor."
+   ],
+   "bullets": [
+    "**Before cutting:** measure the wall and check the content. A closed line can hold gas, condensate or scale with natural radioactivity.",
+    "**Naturally radioactive scale** can collect in gas equipment. A simple survey meter check before grinding protects the worker. The scrap yard has a gate monitor and will send the load back.",
+    "**Reuse:** used pipe is sold for fences, but also for new lines. For pressure service it needs length by length UT or magnetic flux testing, a hardness check and new paper. Without those it is fence pipe.",
+    "**Used vessels:** nameplate, data report, UT grid and MT at nozzles before anybody pays.",
+    "**Tanks:** a floor scan tells whether the tank can move to another site or goes to scrap."
+   ]
+  },
+  {
+   "id": "grain",
+   "h2": "Silos and fertilizer",
+   "paragraphs": [
+    "Fall protection first: most accidents at grain elevators are falls and burials, not steel failures. For the steel itself: UT of the lower rings of hopper bins, MT at leg welds, a look at bolts in corrugated bins, UT for liquid fertilizer tanks at the liquid line and floor. Do it in May, before the wheat harvest, when the bins are empty."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Kansas rules and three state borders",
+   "paragraphs": [
+    "**Kansas is an Agreement State.** Its rule K.A.R. 28-35-289 asks for 40 hours of classroom, practical work of 320 hours with radioactive sources or 160 with X-ray, and certification [3].",
+    "Oklahoma is three miles away, Texas 45, Colorado about 80. All of them are Agreement States with their own reciprocity forms. A crew that drives around Liberal for a week can work in three legal areas. Send the notices before the trip, not from the truck.",
+    "**Pressure vessels** in Kansas are under a state boiler program. **Gas pipelines** within the state come under the state commission, and lines between states under federal PHMSA."
+   ]
+  },
+  {
+   "id": "crews",
+   "h2": "How to get a crew to Liberal",
+   "paragraphs": [
+    "Wichita is more than 200 miles away, Amarillo about 160. A crew loses the first half of the day. So:",
+    "**Our own calculation:** if travel costs $1,400 per trip, four customers carry $350 each instead of $1,400. Somebody has to organize it. Do it through the local chamber, or ask a provider for its next tour in the region.",
+    "Wind is a daily companion. Over 25 miles per hour, outside penetrant and laser scans stop. In summer, start at sunrise. In winter, gauge batteries last half as long."
+   ],
+   "table": {
+    "caption": "Bundling a three-day visit",
+    "head": [
+     "Day",
+     "Work",
+     "Customer"
+    ],
+    "rows": [
+     [
+      "1, afternoon",
+      "UT at ammonia vessels, outside",
+      "Food plant"
+     ],
+     [
+      "1, night",
+      "Profile radiography at roof pipes",
+      "Food plant"
+     ],
+     [
+      "2",
+      "Dig sites, UT and MT",
+      "Pipeline operator"
+     ],
+     [
+      "3, morning",
+      "Bins and fertilizer tanks",
+      "Cooperative"
+     ],
+     [
+      "3, afternoon",
+      "Hooks and pins, MT",
+      "Repair shop"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "jobs",
+   "h2": "Jobs for technicians and mechanics",
+   "paragraphs": [
+    "There are few pure NDT positions. A local person has the best chances with a **double skill**:",
+    "Employers pay for short courses when the person stays. Start with UT thickness and MT. The [entry job guide](/blog/ndt-apprenticeships-and-entry-level-jobs-usa) shows further steps, and the theory is available online with Atlantis NDT, which helps when the next classroom is 200 miles away."
+   ],
+   "bullets": [
+    "Refrigeration or maintenance technician with UT thickness training",
+    "Pipeline operator with MT and coating inspection",
+    "Welder with a visual inspection certificate",
+    "Plant operator who moves into the integrity team"
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "Choosing a provider for remote plants",
+   "paragraphs": [
+    "1. Will you bring spare equipment? The next shop is hours away.",
+    "2. Do your people have H2S and ammonia training, and their own gas monitors?",
+    "3. For cold service: experience with PT on aluminium and stainless steel, and helium leak testing.",
+    "4. For radiography: license or reciprocity for Kansas and, if needed, Oklahoma and Texas.",
+    "5. Can results be delivered without a fast internet connection on site?",
+    "6. What happens if the plant start is delayed by a day?",
+    "Write your object list with size, temperature and access in a [service request](/request-service), and mark which weeks are free. Flexible dates are the best argument for a good price in a remote place."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why is there helium in Liberal?",
+   "a": "The gas of the Hugoton field contains about 0.7 percent helium [1], which is separated in local plants [2]."
+  },
+  {
+   "q": "Is the gas field still active?",
+   "a": "Yes, but at about 0.1 trillion cubic feet a year, much less than in the 1990s [1]."
+  },
+  {
+   "q": "How is ammonia piping inspected?",
+   "a": "Visual check of insulation, UT at opened windows, profile radiography at chosen places and MT in vessels."
+  },
+  {
+   "q": "Which test finds leaks in helium equipment?",
+   "a": "Helium mass spectrometer leak testing. Pressure tests with water are not fine enough."
+  },
+  {
+   "q": "Are there NDT companies in the city?",
+   "a": "Large ones are in Wichita, Amarillo and Oklahoma City. Plan shared visits."
+  },
+  {
+   "q": "What does Kansas require from radiographers?",
+   "a": "40 hours of class, 320 hours of practice with sources or 160 with X-ray, and certification [3]."
+  }
+ ],
+ "related": [
+  {
+   "label": "Ammonia tank cracking guide",
+   "href": "/blog/ammonia-storage-tank-inspection-stress-corrosion-cracking-guide"
+  },
+  {
+   "label": "Pulsed eddy current for insulated pipe",
+   "href": "/blog/pulsed-eddy-current-testing-cui-guide"
+  },
+  {
+   "label": "Pipeline inspection techniques",
+   "href": "/blog/pipeline-inspection-techniques"
+  },
+  {
+   "label": "Choosing thickness locations",
+   "href": "/blog/cml-selection-and-thickness-monitoring-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Wichita",
+   "href": "/ndt-services/wichita-ks"
+  },
+  {
+   "name": "Oklahoma City",
+   "href": "/ndt-services/oklahoma-city-ok"
+  },
+  {
+   "name": "McPherson",
+   "href": "/ndt-services/mcpherson-ks"
+  },
+  {
+   "name": "Pueblo",
+   "href": "/ndt-services/pueblo-co"
+  }
+ ],
+ "references": [
+  {
+   "title": "Kansas Geological Survey — The Hugoton Field, Open-File Report 2026-33",
+   "url": "https://www.kgs.ku.edu/Publications/OFR/2026/KGSOFR2026-33/KGSOFR2026-33.pdf"
+  },
+  {
+   "title": "Center for Land Use Interpretation — Liberal Helium Plants, Kansas",
+   "url": "https://clui.org/ludb/site/liberal-helium-plants"
+  },
+  {
+   "title": "K.A.R. 28-35-289 — Training requirements for industrial radiography",
+   "url": "https://www.law.cornell.edu/regulations/kansas/K-A-R-28-35-289"
+  },
+  {
+   "title": "National Beef — Refrigeration Manager, Liberal, Kansas (November 2024)",
+   "url": "https://corporate-nationalbeef.icims.com/jobs/4109/refrigeration-manager/job"
+  },
+  {
+   "title": "OSHA 29 CFR 1910.119 — Process safety management",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  }
+ ]
+}

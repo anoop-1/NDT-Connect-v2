@@ -1,0 +1,368 @@
+{
+ "slug": "boiler-tube-inspection-ndt-methods-guide",
+ "title": "Boiler Tube Inspection: Damage Types, NDT Methods and When to Replace a Tube",
+ "metaTitle": "Boiler Tube Inspection Guide: NDT Methods and Damage",
+ "description": "Boiler tube inspection explained: damage by location, UT grids, EMAT, remote field testing, oxide scale and tube life, and a worked wall-loss example.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Power Generation",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Boiler tubes fail mostly by **wall thinning, overheating, corrosion under deposits, fatigue and creep**. The standard inspection is a visual check plus **ultrasonic thickness** at the worst places. **EMAT** measures without couplant and without much cleaning [1], **remote field testing** screens long lengths quickly [2], and **ultrasonic measurement of the oxide scale inside** shows how hot a tube has been [1]. As a common reference, a wall loss of **30 percent for water-cooled and 15 percent for steam-cooled tubes** is quoted as the limit [1], but the calculated minimum thickness of your boiler decides.",
+ "keyTakeaways": [
+  "- Look first at the place and shape of damage. It tells the cause.",
+  "- Water-wall and superheater tubes need different limits and methods.",
+  "- A thickness number without the tube and elevation number is worthless.",
+  "- Oxide scale measuring estimates tube temperature and remaining creep life.",
+  "- One leaking tube often cuts its neighbors. Always test around a failure."
+ ],
+ "sections": [
+  {
+   "id": "where",
+   "h2": "Where boiler tubes fail",
+   "paragraphs": [
+    "A boiler has kilometers of tube, and no outage is long enough to test all of it. The first step is to know which place suffers from which damage.",
+    "Failure history is the best map. Draw each leak of the last ten years into an unrolled plan of the walls. Clusters are visible at once."
+   ],
+   "table": {
+    "caption": "Damage by location",
+    "head": [
+     "Location",
+     "Typical damage",
+     "How it looks"
+    ],
+    "rows": [
+     [
+      "Water wall near burners",
+      "Fire-side corrosion, erosion, overheating",
+      "Flat worn side towards the fire"
+     ],
+     [
+      "Water wall, high heat zone, inside",
+      "Corrosion under deposits, hydrogen damage",
+      "Thick deposit, window-type break"
+     ],
+     [
+      "Beside soot blowers",
+      "Erosion by steam",
+      "Polished flat spots"
+     ],
+     [
+      "Economizer",
+      "Oxygen pits, fly ash erosion",
+      "Deep single pits, thin outer bends"
+     ],
+     [
+      "Superheater and reheater",
+      "Creep, oxidation, ash corrosion",
+      "Long split with thick edges"
+     ],
+     [
+      "Bends and supports",
+      "Fatigue, rubbing",
+      "Cracks at attachments, notches"
+     ],
+     [
+      "Tube to header welds",
+      "Fatigue, creep",
+      "Crack around the stub"
+     ],
+     [
+      "Dissimilar metal welds",
+      "Creep at the fusion line",
+      "Straight crack around the tube"
+     ],
+     [
+      "Lower slopes",
+      "Impact by falling slag",
+      "Dents, thinning"
+     ],
+     [
+      "Recovery boiler floor and lower wall",
+      "Cracks and thinning in contact with smelt",
+      "Fine cracks, special rules"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "shapes",
+   "h2": "What the break tells you",
+   "paragraphs": [
+    "Never throw away a failed tube. Cut it well away from the break, mark flow direction, fire side and elevation, and keep it dry.",
+    "A study of coal-fired plants with carbon steel water walls describes the same difference: **thick-lip** ruptures from long overheating and **thin-lip** ruptures from short overheating, which are hard to predict [1].",
+    "The leak is a symptom. If you replace only the tube, the cause makes the next hole beside it."
+   ],
+   "bullets": [
+    "**Thin, knife-like edges, wide open:** short overheating. The tube had too little water or was blocked. Search for a plug, a low level or a wrong start.",
+    "**Thick edges, small opening, scale with cracks along the tube:** long overheating, which is creep.",
+    "**Window broken out, thick edges, deposit inside:** hydrogen damage. The steel has become brittle beneath the deposit.",
+    "**Pinhole with a clean, shiny environment:** erosion or a neighbor's leak.",
+    "**Crack around the tube at an attachment:** fatigue by movement that is blocked.",
+    "**Deep round pit from inside:** oxygen, often from standing without protection."
+   ]
+  },
+  {
+   "id": "visual",
+   "h2": "Visual inspection still finds the most",
+   "paragraphs": [
+    "Enter the furnace after ash removal, with strong light from the side. Low light along the wall makes flat spots and bulges visible.",
+    "1. Stand back and look at the line of the wall. Tubes out of line have a broken attachment or were hot.",
+    "2. Pass the hand over the tubes near the soot blowers. A flat side can be felt.",
+    "3. Look for bulges, blisters, color changes, polished places and slag that sticks differently.",
+    "4. Measure the diameter of superheater tubes with a go/no-go gauge. A growth of a few percent means creep.",
+    "5. Mark with chalk or paint: tube number from the left, elevation from a fixed line.",
+    "6. Photograph with the mark in the picture.",
+    "**Safety:** falling slag kills. Inspection begins only after the upper walls have been cleaned and a safe platform stands. Confined space permit, lockout of fuel, steam, water and soot blowers, gas test, and a watcher outside belong to it."
+   ]
+  },
+  {
+   "id": "ut",
+   "h2": "Ultrasonic thickness: how to do it right",
+   "paragraphs": [
+    "The most used method is a contact probe with two crystals of 5 MHz and a small foot.",
+    "A pair with good scaffolding manages 400 to 700 points per shift on a blasted wall. These are planning estimates, no guarantee."
+   ],
+   "bullets": [
+    "**Surface:** blast or grind to clean metal. Grinding costs wall, so use a flap disk and not a hard stone.",
+    "**Curvature:** turn the separation line of a dual probe across the tube axis. Move slightly and read the **lowest stable value**.",
+    "**Calibration** on a step block of the same steel, in the thickness range of the tube, at nearly the same temperature.",
+    "**Points per place:** crown towards the fire and 45 degrees left and right. Worn tubes are rarely thinnest exactly in the middle.",
+    "**Inside scale and pits** scatter the sound. If the display jumps between two values, look at the A-scan. Doubling happens with thin walls: 0.090 inch can appear as 0.180.",
+    "**Data:** tube, elevation, position, value, date, inspector."
+   ],
+   "table": {
+    "caption": "Example of a grid for a 500 MW class furnace wall (our own planning values)",
+    "head": [
+     "Zone",
+     "Elevations",
+     "Tubes",
+     "Points"
+    ],
+    "rows": [
+     [
+      "Burner belt",
+      "Every 3 feet",
+      "Each third tube",
+      "3 per place"
+     ],
+     [
+      "Around soot blowers",
+      "2 feet around the opening",
+      "All",
+      "3 per place"
+     ],
+     [
+      "Rest of wall",
+      "Every 10 feet",
+      "Each tenth tube",
+      "1 per place"
+     ],
+     [
+      "Earlier findings",
+      "Exact place",
+      "The tube and two neighbors",
+      "3 per place"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "emat",
+   "h2": "EMAT: thickness without gel and blasting",
+   "paragraphs": [
+    "An electromagnetic acoustic transducer creates the sound wave **in the steel itself**. No couplant is needed. According to a study published in 2017, the magnetic iron oxide on boiler tubes even helps to create the wave, so the tube need not be cleaned to bright metal. The authors estimated a saving of about **$1.5 million per outage for a 500 MW boiler**, under their own assumptions [1]. Some of the authors were connected with a maker of such probes, so read this figure with care.",
+    "**Strong points:** speed, no blasting, a continuous scan along the tube.",
+    "**Limits:** the scale must be magnetic and firmly attached. Loose scale kills the signal. Very thin walls and small pits are difficult. Austenitic superheater tubes behave differently from carbon steel.",
+    "A practical mix is to scan by EMAT over long lengths and then check the lowest places with contact UT on ground metal."
+   ]
+  },
+  {
+   "id": "rft",
+   "h2": "Remote field testing for fast screening",
+   "paragraphs": [
+    "Remote field testing sends a low-frequency magnetic field through the tube wall. A receiver at some distance measures time shift and strength. A technical article by a manufacturer's engineer gives these arguments: no contact or couplant, little preparation, measurement through nonmagnetic coatings and scale, equal sensitivity for inside and outside, and detection of corrosion from about **1/8 inch diameter** [2]. The same author sees UT as slower and unable to reach full coverage, but useful to size what the screening has found [2].",
+    "We agree with the combination, not with the idea that one method replaces the other. Remote field gives percent of loss from a calibration curve. For a decision about cutting a tube, confirm by UT.",
+    "From inside, probes on a cable can also reach tubes in boilers with straight tubes and open drums. Our guide to [exchanger tube decisions](/blog/heat-exchanger-tube-wall-loss-and-plugging-decisions) compares internal methods such as IRIS and eddy current."
+   ]
+  },
+  {
+   "id": "hydrogen",
+   "h2": "Hydrogen damage under deposits",
+   "paragraphs": [
+    "In the high heat zone, corrosion under a deposit releases hydrogen. It moves into the steel, reacts with carbon and forms methane, which opens tiny cracks along the grains. **The wall can still be thick, but it has no strength.**",
+    "Normal thickness measuring misses this. Useful signs:",
+    "Do such tests with a sample from your own boiler: one healthy, one damaged piece. If hydrogen damage is confirmed, widen the search along the same tube and around the wall at the same height, take out samples and talk about water chemistry and chemical cleaning. Repairs by pad welding on such a tube are not a solution; the steel below remains brittle."
+   ],
+   "bullets": [
+    "UT backwall echo clearly weaker than in a healthy tube",
+    "Lower sound speed, compared by shear and longitudinal waves",
+    "Higher scatter noise before the backwall",
+    "Shear waves sent around the tube from one side to the other arrive weakened"
+   ]
+  },
+  {
+   "id": "oxide",
+   "h2": "Oxide scale: the thermometer inside the tube",
+   "paragraphs": [
+    "Steam at high temperature grows a hard oxide layer on the inside of superheater and reheater tubes. The hotter the metal and the longer the time, the thicker it gets. At the same time, the layer insulates the tube from the cooling steam, so the metal becomes hotter still.",
+    "High-frequency ultrasound can measure this layer from outside, as a small time gap between two echoes: one from the steel-oxide border, one from the oxide's inner face. With oxide thickness, operating hours, wall and pressure, an engineer calculates the mean metal temperature and compares stress with creep data. The 2017 study used this way: scale for temperature, wall loss for stress, then the Larson-Miller curve for remaining life [1]. Its authors warn that the formula holds only if magnetite is the main part of the scale, and that they had few samples [1].",
+    "**Why some degrees matter, with our own calculation.** With the usual Larson-Miller constant of 20, a tube that lasts 100,000 hours at 1,000 °F lasts only about 46,000 hours at 1,020 °F under the same stress. **Twenty degrees cost more than half of the life.** The same study says that creep in carbon steel can begin above roughly 420 to 440 °C [1].",
+    "Results from oxide measuring are estimates. Confirm by laboratory examination of one or two tubes from the hottest place before you order a new superheater."
+   ]
+  },
+  {
+   "id": "limit",
+   "h2": "When must a tube be replaced?",
+   "paragraphs": [
+    "Three values must be compared: measured thickness, calculated minimum, and loss until the next outage.",
+    "The often used formula for boiler tubes under ASME Section I is t = P × D ÷ (2 × S + P) + 0.005 × D, with pressure P, outside diameter D and allowable stress S. Confirm formula, edition and stress value with your authorized inspector.",
+    "**A worked example with our own numbers.** Tube with 2.5 inch outside diameter, 0.203 inch wall when new, pressure 1,500 psi, assumed stress 13,000 psi.",
+    "The next long outage is in three years. So the tube must be replaced or protected now, although it still has 81 percent of its wall. The simple 30 percent reference (0.142 inch) would have allowed it to run on. **This is why the calculation for your own boiler comes first.**"
+   ],
+   "bullets": [
+    "Minimum: 1,500 × 2.5 ÷ (26,000 + 1,500) + 0.0125 = 0.136 + 0.0125 = **0.149 inch**",
+    "Measured today: 0.165 inch",
+    "Loss in six years: 0.038 inch, or 0.0063 per year",
+    "Margin: 0.165 − 0.149 = 0.016 inch",
+    "Time left: 0.016 ÷ 0.0063 = **2.5 years**"
+   ],
+   "table": {
+    "caption": "Decisions",
+    "head": [
+     "Situation",
+     "Usual action"
+    ],
+    "rows": [
+     [
+      "Above minimum, enough until next outage",
+      "Record, repeat measurement"
+     ],
+     [
+      "Above minimum, not enough time",
+      "Replace, or protect by shield or overlay and reduce the cause"
+     ],
+     [
+      "Below minimum",
+      "Replace section, engineering review before any operation"
+     ],
+     [
+      "Local thin spot by erosion",
+      "Pad weld only as a short bridge, if code and inspector allow it"
+     ],
+     [
+      "Hydrogen damage or creep cracks",
+      "Replace, wider search"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "weld",
+   "h2": "Testing the new welds",
+   "paragraphs": [
+    "A replaced tube has at least two butt welds. A wall panel has hundreds. The usual tests are visual, radiography or phased array, and hardness for chrome-moly steels after heat treatment."
+   ],
+   "bullets": [
+    "**Radiography** of water walls is possible only from outside through two walls or at a low angle, since the membrane is in the way. Work at night with a barrier.",
+    "**Phased array** with small, flat scanners fits between tubes, about half an inch of space is needed. It finds lack of fusion better.",
+    "**Material check** by XRF of each superheater tube and filler before welding. A carbon steel tube in a chrome-moly place lasts months.",
+    "**Grade 91** needs special care, see our [grade 91 guide](/blog/grade-91-steel-weld-inspection-type-iv-cracking-guide).",
+    "**Pressure test** at the end shows leaks, but no lack of fusion that will grow."
+   ]
+  },
+  {
+   "id": "plan",
+   "h2": "An outage plan that works",
+   "paragraphs": [
+    "1. **Eight weeks before:** failure map, risk zones, scope of points, drawings with tube numbers.",
+    "2. **Four weeks:** scaffolding or sky climber, blasting, tube stock and welders with valid tests.",
+    "3. **Day 1 to 2:** cooling, washing, slag removal, first visual.",
+    "4. **Day 2 to 5:** thickness and scans, results every evening on the unrolled plan.",
+    "5. **Day 3:** first decision about cutting. Do not wait for the last point.",
+    "6. **Day 5 to 12:** replacement, weld tests, second visual.",
+    "7. **Before closing:** photos of all new work, foreign objects check in open tubes, pressure test.",
+    "8. **After start:** report within two weeks, list for the next outage, sample results from the laboratory.",
+    "**Rule of thumb for spare parts:** order tube for twice the length you expect. Tube left over can be used later, missing tube costs days."
+   ]
+  },
+  {
+   "id": "who",
+   "h2": "Who may do it",
+   "paragraphs": [
+    "Thickness work needs a Level I or II in UT who knows curved surfaces. Phased array, oxide scale and hydrogen damage need special training with samples. The decision about replacing belongs to the owner's engineer together with the authorized inspector, not to the technician alone. Inspection intervals differ by state, see [our overview](/blog/boiler-pressure-vessel-inspection-intervals-by-state).",
+    "If you compare offers through a [service request](/request-service), ask for points per shift, grinding included or not, format of data and the experience with your type of boiler: coal, gas, heat recovery, waste or recovery boiler. Each has its own weak places."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the most common test for boiler tubes?",
+   "a": "Ultrasonic thickness measuring after visual inspection, at places with heat, erosion and earlier leaks."
+  },
+  {
+   "q": "How much wall loss is allowed?",
+   "a": "Often quoted references are 30 percent for water-cooled and 15 percent for steam-cooled tubes [1]. The calculated minimum for your boiler has priority."
+  },
+  {
+   "q": "Can boiler tubes be measured without blasting?",
+   "a": "With EMAT or remote field testing, often yes, if scale and geometry fit [1] [2]. Confirm low values with contact UT."
+  },
+  {
+   "q": "How is overheating found?",
+   "a": "By bulges, diameter growth, oxide scale measured by ultrasound, and laboratory examination of samples."
+  },
+  {
+   "q": "What is hydrogen damage?",
+   "a": "Brittle steel with tiny cracks beneath a deposit. The wall may still be thick, so thickness measuring alone misses it."
+  },
+  {
+   "q": "How often should tubes be inspected?",
+   "a": "At each planned outage in risk zones. Use the measured loss rate and the calculated minimum for the interval."
+  }
+ ],
+ "related": [
+  {
+   "label": "Flow-accelerated corrosion guide",
+   "href": "/blog/flow-accelerated-corrosion-inspection-ut-grid-guide"
+  },
+  {
+   "label": "Thickness gauge calibration log",
+   "href": "/blog/ut-thickness-gauge-calibration-log"
+  },
+  {
+   "label": "Grade 91 weld inspection",
+   "href": "/blog/grade-91-steel-weld-inspection-type-iv-cracking-guide"
+  },
+  {
+   "label": "Borescope inspection guide",
+   "href": "/blog/remote-visual-inspection-borescope-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "Kapayeva et al., Journal of Vibroengineering 19(8), 2017 — Boiler tube life with wall thinning and overheating",
+   "url": "https://core.ac.uk/download/323315144.pdf"
+  },
+  {
+   "title": "Power Engineering — Steam boiler inspections using remote field testing (Russell NDE Systems)",
+   "url": "https://www.power-eng.com/operations-maintenance/steam-boiler-inspections-using-remote-field-testing/"
+  }
+ ]
+}

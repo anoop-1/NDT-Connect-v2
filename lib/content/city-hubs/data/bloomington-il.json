@@ -1,0 +1,354 @@
+{
+ "slug": "bloomington-il",
+ "city": "Bloomington",
+ "region": "Illinois",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Bloomington-Normal, Illinois: Rivian Welds, Clinton Nuclear Work and Wind",
+ "metaTitle": "NDT Services in Bloomington, IL | Automotive, Nuclear",
+ "description": "NDT in Bloomington-Normal, Illinois: weld checks for car bodies at Rivian, Level II work at Clinton, wind towers, ethanol plants, Illinois radiographer rules.",
+ "quickAnswer": "Bloomington-Normal has two strong reasons for NDT: the **Rivian** car plant in Normal and the **Clinton nuclear plant** about 25 miles south. Rivian invested $1.5 billion in the expansion for the R2, with a plan for up to 215,000 vehicles a year [1], and hires technicians who cut and inspect weld samples at $26 an hour [2]. Acuren looked for **Level II technicians in MT, PT, VT and shear wave UT in Clinton** [3]. Add wind farms, ethanol and grain plants. Radiographers need certification by the State of Illinois [4].",
+ "keyFacts": [
+  {
+   "label": "Rivian expansion",
+   "value": "About 2.6 million square feet of new space, $1.5 billion [1]"
+  },
+  {
+   "label": "Capacity target",
+   "value": "215,000 vehicles a year, 155,000 of them R2 [1]"
+  },
+  {
+   "label": "Weld quality job",
+   "value": "$26 an hour, visual and destructive weld tests [2]"
+  },
+  {
+   "label": "Nuclear service job",
+   "value": "MT, PT, VT and UT shear wave Level II, Clinton [3]"
+  },
+  {
+   "label": "Radiography",
+   "value": "32 Ill. Adm. Code 350.2010 [4]"
+  }
+ ],
+ "industries": [
+  "Electric vehicle manufacturing",
+  "Nuclear power at Clinton",
+  "Grain and ethanol",
+  "Wind energy",
+  "Construction steel"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "Twin cities with a car plant",
+   "paragraphs": [
+    "Bloomington and Normal form one city of about 130,000 people between Chicago and St. Louis. Insurance companies and a university employ many people. For NDT, four other groups matter.",
+    "Providers sit in Decatur, Peoria, Joliet and the St. Louis area. See [Decatur](/ndt-services/decatur-il) for grain processing and [Peoria](/ndt-services/peoria-il) for heavy machinery."
+   ],
+   "table": {
+    "caption": "NDT demand within an hour's drive",
+    "head": [
+     "Customer",
+     "Objects",
+     "Methods"
+    ],
+    "rows": [
+     [
+      "Rivian and suppliers",
+      "Spot welds, aluminium and steel joints, castings, batteries",
+      "UT, visual, cut-up tests, CT"
+     ],
+     [
+      "Clinton nuclear plant",
+      "Pipe welds, supports, vessels, turbine",
+      "UT, PT, MT, VT, eddy current"
+     ],
+     [
+      "Wind farms",
+      "Towers, bolts, blades, shafts",
+      "UT, MT, drones"
+     ],
+     [
+      "Ethanol and grain",
+      "Dryers, tanks, stainless pipe, silos",
+      "PT, UT, tank scanning"
+     ],
+     [
+      "Steel erectors",
+      "Building and bridge welds",
+      "VT, UT, MT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rivian",
+   "h2": "Rivian in Normal: the numbers",
+   "paragraphs": [
+    "Public radio WGLT reported on January 26, 2026 [1]: about 2.6 million square feet of new space, including the 1.1 million square foot building and a supplier park with logistics of 1.2 million. The first R2 test vehicles came off the line on January 15, 2026. The plant has three body shops and one paint shop, whose capacity rose from 28 to 48 bodies an hour. Rivian does not publish its employee count for Normal; the station estimates 5,000 to 7,000.",
+    "The company had announced in March 2025 that body shop, final assembly and end of line for the R2 would be in the new building [5].",
+    "**For testers, a body shop is a place with millions of joints.** If a car body has some thousand joints and 48 bodies leave the shop each hour, nobody can test each joint by hand. Quality comes from process control, with samples as proof."
+   ]
+  },
+  {
+   "id": "joints",
+   "h2": "How joints in a car body are checked",
+   "paragraphs": [
+    "A Rivian job post for a quality technician in Normal describes the daily work [2]: **cut out and tear apart weld and joint samples**, look at them, measure, polish sections, write data into Excel, support capability studies and isolate suspect material. Wanted are weld inspection or metalworking experience, three years in high-volume production or an equal mix, and knowledge of control charts and drawing tolerances.",
+    "Destructive and nondestructive checks complete each other:",
+    "**Spot weld UT in one minute:** the echoes run back and forth in the welded sheet pair. If the distance between echoes matches both sheets together, there is fusion. If it matches only the top sheet, there is none. The speed of decay tells about the nugget. **The stuck weld** is the hard case: it looks like a weld but tears easily.",
+    "**An example with our own numbers.** A line makes 400 bodies a day. A UT inspector does 120 spots an hour with position and data, so about 800 per shift. If 200 spots per body are critical, one person covers 4 bodies per shift, 1 percent of production. Together with one body per week torn apart, this is a typical picture: not proof for each car, but a fast alarm when an electrode drifts."
+   ],
+   "table": {
+    "caption": "Joints in modern car bodies",
+    "head": [
+     "Joint",
+     "Typical error",
+     "NDT",
+     "Destructive"
+    ],
+    "rows": [
+     [
+      "Resistance spot weld",
+      "Too small nugget, stuck without fusion",
+      "UT with small probe or matrix array",
+      "Chisel, peel, section"
+     ],
+     [
+      "Laser weld",
+      "Pores, missing penetration",
+      "Camera, eddy current, UT",
+      "Section"
+     ],
+     [
+      "MIG weld in aluminium",
+      "Pores, lack of fusion",
+      "Visual, X-ray, PT",
+      "Section, bend"
+     ],
+     [
+      "Self-piercing rivet",
+      "Bad interlock, cracks",
+      "Visual, force curve",
+      "Section"
+     ],
+     [
+      "Structural glue",
+      "Gaps",
+      "UT, thermography",
+      "Peel"
+     ],
+     [
+      "Friction stir weld in battery trays",
+      "Tunnel, kissing bond",
+      "Phased array, X-ray",
+      "Bend"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "battery",
+   "h2": "Batteries and high voltage",
+   "paragraphs": [
+    "Battery trays must be tight for many years. A leak test with helium or air on each tray is normal practice in the industry. Welded busbars are examined by resistance and samples. Computed tomography shows particles, bent electrodes and bad cell welds, but it is slow and used mainly for development and failure analysis.",
+    "**Safety:** never put a charged battery on a normal X-ray table without a fire plan. Ask for the state of charge, extinguishing method and a place outside where a hot cell can go. Test houses that cannot answer these three questions are not ready."
+   ]
+  },
+  {
+   "id": "castings",
+   "h2": "Large castings and trailers of parts",
+   "paragraphs": [
+    "New vehicle designs replace dozens of stampings with a few large aluminium castings. For NDT this moves the question from the joint to the material.",
+    "**Our own example for a limit:** if a sorting system with 2 percent false rejects checks 1,000 castings a day, 20 good parts land on the review table daily. One person handles this in an hour. With 10 percent, it is 100 parts and a full position. The setting of the software therefore decides about staff costs.",
+    "For suppliers in the new logistics park or nearby, a shared X-ray service can be smarter than an own cabinet, as long as fewer than some hundred parts a day need checking."
+   ],
+   "bullets": [
+    "**Pores** from gas and shrinkage are normal in die castings. What counts is where they lie. A drawing with zones is needed: strict at screw bosses and crash paths, relaxed in flat areas.",
+    "**X-ray in line** with software sorts parts in seconds. A person checks the doubtful ones. Our article on [automated defect recognition](/blog/ai-automated-defect-recognition-radiography-ndt) explains false calls and how to prove the performance.",
+    "**Cold shuts** at the surface look like fine cracks. PT separates them from scratches, but only on a sample, as it is slow.",
+    "**CT** of the first parts after each tool change shows whether cooling channels work."
+   ]
+  },
+  {
+   "id": "records",
+   "h2": "Data that the customer really uses",
+   "paragraphs": [
+    "Car makers think in part numbers, shifts and trends. A report \"all welds acceptable\" is of little use. Agree on these fields: time, line, station, body number, spot number, nugget size or grade, inspector, device. With these, an engineer can see that spot 214 weakens every Thursday, because an electrode is changed too late.",
+    "Nuclear customers want the opposite: few measurements, but each with procedure revision, calibration before and after, thermometer number, couplant batch and signature. A provider who serves both worlds in Bloomington-Normal needs two report systems and people who know which one they are in today."
+   ]
+  },
+  {
+   "id": "clinton",
+   "h2": "Nuclear work at Clinton",
+   "paragraphs": [
+    "The plant in Clinton is a boiling water reactor on the lake of the same name. Acuren advertised there for technicians with Level II in **MT, PT, VT and UT shear wave**: set up and calibrate devices, find and evaluate discontinuities, read radiographs, write reports [3].",
+    "How nuclear jobs differ is visible in another Illinois post of the same company from South Roxana [6]:",
+    "The best way in: a first outage as helper or with one certificate, and clean records from day one. A gap in the work history that nobody can explain stops an application more often than a missing method. Our [dose guide](/blog/industrial-radiographer-radiation-dose-limits-alara-guide) explains the limits."
+   ],
+   "bullets": [
+    "Assignments of **3 to 8 weeks**, 6 to 7 days a week, 10 to 12 hours a shift",
+    "At least **400 documented NDT hours** and three years in MT, PT or VT",
+    "**Quality experience in nuclear plants as a must**",
+    "Security check, history without gaps, five character references",
+    "Radiation dose history"
+   ]
+  },
+  {
+   "id": "wind",
+   "h2": "Wind farms on the prairie",
+   "paragraphs": [
+    "McLean County and its neighbors have several hundred wind turbines. After the guarantee ends, owners order inspections by independent people.",
+    "1. **Tower and flange bolts:** tension check of a sample, UT from the end for cracks.",
+    "2. **Tower door and base weld:** MT in the first ten years at random, later each unit.",
+    "3. **Main shaft:** UT with angle beam from the front.",
+    "4. **Blades:** drones in light wind, then rope teams at marked places.",
+    "5. **Foundation:** gaps between steel ring and concrete, watched by simple gauges.",
+    "A two-person team manages perhaps two turbines a day when wind is below 25 miles an hour. April and November have few such days. August is better."
+   ]
+  },
+  {
+   "id": "grain",
+   "h2": "Ethanol and grain",
+   "paragraphs": [
+    "Ethanol plants run with few stops a year. Typical damage: stress corrosion in tanks for ethanol, pits in stainless distillation columns, worn dryer drums, thin elbows in mash lines. Tests: wet fluorescent MT or eddy current array at tank welds, PT for stainless, UT grids at elbows and a scan of the tank floor.",
+    "**Dust and vapor can explode.** Electric MT yokes, grinders and drones need a hot work permit with gas test. In grain elevators, plan the work when the legs stand still, and look for warm bearings by thermography when they run.",
+    "Our article on [API 653 tank floors](/blog/api-653-tank-bottom-remaining-life) shows how the next inspection date is calculated."
+   ]
+  },
+  {
+   "id": "steel",
+   "h2": "Buildings, plants and bridges",
+   "paragraphs": [
+    "The expansion of the Rivian site alone needed about 2,000 people from the building trades over time [1]. Steel erection means weld and bolt inspection by an independent agency, named by the owner.",
+    "What makes the work go fast: a list of welds with numbers, a lift, a contact person at the erector, and a daily list of rejected welds before the shift ends. In winter, warm the test place and use couplant that does not freeze.",
+    "For bridges on Interstates 55, 74 and 39, which meet here, the state orders inspections through consulting engineers. A small NDT firm offers itself to these consultants for MT and UT of pins, gusset plates and weld ends."
+   ]
+  },
+  {
+   "id": "jobs",
+   "h2": "Which way into the trade",
+   "paragraphs": [
+    "Compare pay in our [survey of job posts](/blog/ndt-technician-pay-in-job-postings-2026). Theory courses for all methods are available online with Atlantis NDT, and practice hours come from the employer."
+   ],
+   "bullets": [
+    "**From production to quality.** $26 an hour for weld quality at Rivian [2] is a starting point without an NDT certificate. Afterwards: UT Level II for spot welds.",
+    "**From welding to NDT.** Visual inspector, then MT and PT, then UT shear wave, exactly the set asked for in Clinton [3].",
+    "**From farm to wind.** People who are not afraid of heights and can handle tools are welcome in wind service.",
+    "**From college to CT.** Physics or engineering technology graduates find work in failure analysis."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Illinois rules",
+   "paragraphs": [
+    "**Radiography:** Illinois is an Agreement State. Rule 350.2010 says that a radiographer must be **certified by the state agency**, receive the license, rules and procedures, be trained on the devices, pass a written and a field test of the employer, and repeat safety training **at least every 12 months** [4]. A technician with a card from another state should ask about acceptance before starting.",
+    "**Reciprocity:** companies from Indiana, Missouri, Iowa or Wisconsin must report before each job with their own sources.",
+    "**Boilers and vessels** in Illinois are under the State Fire Marshal, with certificates and authorized inspectors.",
+    "**X-ray in factories:** cabinet systems must be registered, also when dose outside is not measurable."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "How to choose a provider",
+   "paragraphs": [
+    "For cars: ask for experience with thin sheets, probes of 15 to 20 MHz and data export. For nuclear: an approved quality program and people with plant access. For wind: rescue training and tools. For ethanol: tank and explosion protection knowledge.",
+    "Three questions fit all:",
+    "1. Who is your Level III, and has this person seen a job like mine?",
+    "2. What do you do if the first measurement is unclear?",
+    "3. When do I get the data in a table and not only as a PDF?",
+    "Describe parts, quantity and rhythm in a [service request](/request-service). For series parts, send five samples in advance. A trial of one day prevents a wrong contract for one year."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does Rivian hire NDT technicians in Normal?",
+   "a": "It advertised quality technicians for visual and destructive weld checks at $26 an hour [2]. NDT experience is mentioned as useful."
+  },
+  {
+   "q": "How are spot welds tested without destroying them?",
+   "a": "With small high-frequency ultrasonic probes or matrix arrays, compared with torn-apart samples."
+  },
+  {
+   "q": "What do I need for work at Clinton?",
+   "a": "Level II in MT, PT, VT and shear wave UT were asked for [3], plus plant access requirements."
+  },
+  {
+   "q": "How long are nuclear assignments?",
+   "a": "One Illinois post speaks of 3 to 8 weeks with 10 to 12 hour shifts [6]."
+  },
+  {
+   "q": "Who certifies radiographers in Illinois?",
+   "a": "The state agency under its own rules [4]."
+  },
+  {
+   "q": "Is there work in winter?",
+   "a": "Yes, in factories and shops. Wind and construction slow down."
+  }
+ ],
+ "related": [
+  {
+   "label": "Phased array ultrasonic testing",
+   "href": "/blog/phased-array-ultrasonic-testing-guide"
+  },
+  {
+   "label": "NDT versus destructive testing",
+   "href": "/blog/ndt-vs-destructive-testing"
+  },
+  {
+   "label": "Ultrasonic transducers",
+   "href": "/blog/ultrasonic-transducers-guide"
+  },
+  {
+   "label": "Boiler inspection intervals by state",
+   "href": "/blog/boiler-pressure-vessel-inspection-intervals-by-state"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Peoria",
+   "href": "/ndt-services/peoria-il"
+  },
+  {
+   "name": "Decatur",
+   "href": "/ndt-services/decatur-il"
+  },
+  {
+   "name": "Joliet",
+   "href": "/ndt-services/joliet-il"
+  },
+  {
+   "name": "St. Louis",
+   "href": "/ndt-services/st-louis-mo"
+  }
+ ],
+ "references": [
+  {
+   "title": "WGLT — First test R2s come off the line after expansion in Normal (January 26, 2026)",
+   "url": "https://www.wglt.org/local-news/2026-01-26/rivians-first-test-r2s-come-off-the-line-after-fast-track-expansion-in-normal"
+  },
+  {
+   "title": "Teal — Rivian, Quality Technician, Normal, IL",
+   "url": "https://www.tealhq.com/job/technician-quality_7ea1a9475ca6f91364a84985c67557e9f0c07"
+  },
+  {
+   "title": "Teal — Acuren, Multi-Cert NDT Technician (MT, PT, VT, UTSW), Clinton, IL",
+   "url": "https://www.tealhq.com/job/multi-cert-ndt-mt-pt-vt-utsw-technician_25f9c8bc-fd9b-463c-98c2-01828340353f"
+  },
+  {
+   "title": "32 Ill. Adm. Code 350.2010 — Industrial radiography: training and testing",
+   "url": "https://ilga.gov/ftp/JCAR/AdminCode/032/032003500C20100R.html"
+  },
+  {
+   "title": "Rivian — R2 expansion in Normal, construction update (March 25, 2025)",
+   "url": "https://rivian.com/stories/r2-expansion-03-2025"
+  },
+  {
+   "title": "Acuren — NDT Level II MT, PT, VT, nuclear assignments, South Roxana, IL",
+   "url": "https://uscareers-acuren.icims.com/jobs/13338/ndt-level-ii-mt-pt-vt-tech/job"
+  }
+ ]
+}
