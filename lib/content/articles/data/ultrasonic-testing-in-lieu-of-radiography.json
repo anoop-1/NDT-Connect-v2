@@ -1,0 +1,419 @@
+{
+ "slug": "ultrasonic-testing-in-lieu-of-radiography",
+ "title": "Ultrasonic Testing in Lieu of Radiography: When Codes Allow It and How to Switch",
+ "metaTitle": "Ultrasonic Testing in Lieu of Radiography: A Guide",
+ "description": "When ultrasonic testing can replace radiography on welds: technical differences, NRC research, qualification blocks, acceptance criteria and a cost example.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Weld inspection",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Ultrasonic testing can replace radiography on many welds, but **only if the code, the client and a qualified procedure allow it**. The two methods do not find the same flaws equally well. Radiography is strong for volumetric flaws such as pores and slag. Ultrasonics is strong for flat flaws such as lack of fusion and cracks, and gives depth. The US Nuclear Regulatory Commission published a study on the question for carbon steel piping, **NUREG/CR-7204** [1]. In practice the change needs encoded data, a demonstration on a block with real flaws, trained people, and **acceptance criteria made for ultrasonics**. If you only swap the method and keep the radiographic limits, you create disputes.",
+ "keyTakeaways": [
+  "- Ask first for the rule: code paragraph, code case or written agreement of the client.",
+  "- Record the data. A manual scan without a file cannot replace a film.",
+  "- Thin walls, coarse-grained steel and difficult shapes set limits.",
+  "- Repair numbers can rise in the first weeks, as ultrasonics finds flat flaws that film missed.",
+  "- The largest saving is not the test itself but the time without a closed area."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why companies want to switch",
+   "paragraphs": [
+    "Radiography with a source closes an area. People leave, cranes stop, and work moves into the night. The federal rules for industrial radiography demand controlled areas, surveys and at least two qualified persons outside permanent installations [2]. None of this is needed for ultrasonics.",
+    "A general comparison is on our page [ultrasonic vs radiographic testing](/compare/ultrasonic-testing-vs-radiographic-testing). This article is about the change from one to the other on a real project."
+   ],
+   "table": {
+    "caption": "Radiography and encoded ultrasonics in daily work",
+    "head": [
+     "Point",
+     "Radiography",
+     "Encoded ultrasonics"
+    ],
+    "rows": [
+     [
+      "Access",
+      "Both sides of the wall",
+      "One side is often enough"
+     ],
+     [
+      "Closed area",
+      "Yes",
+      "No"
+     ],
+     [
+      "Result",
+      "Image, easy to explain",
+      "Data set, needs training to read"
+     ],
+     [
+      "Flat flaws",
+      "Depends on the angle",
+      "Strong if the beam meets the flaw"
+     ],
+     [
+      "Pores",
+      "Strong",
+      "Visible, but hard to classify"
+     ],
+     [
+      "Depth and height",
+      "Not directly",
+      "Yes"
+     ],
+     [
+      "Thin wall below 6 mm",
+      "Good",
+      "Difficult, special probes"
+     ],
+     [
+      "Coarse grain",
+      "Possible",
+      "Difficult"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rule",
+   "h2": "Step 1: Find the rule that allows it",
+   "paragraphs": [
+    "Never start with the instrument. Start with paper.",
+    "1. **Which code governs the weld?** Pressure vessel, power piping, process piping, pipeline, structural steel and nuclear codes each have their own text.",
+    "2. **Does the current edition allow ultrasonics?** Several codes have paragraphs or code cases that accept it from a certain thickness and with recorded data.",
+    "3. **Which edition is in the contract?** An older edition may not contain the option.",
+    "4. **Is the client's specification stricter?** It often is.",
+    "5. **Must a jurisdiction or authorized inspector agree?** Ask before the first weld.",
+    "Write the answer on one page with paragraph numbers. We give no list of paragraphs here, because they change with each edition. A wrong reference in a quality plan is worse than none. If nobody in your company knows the code well, ask a [Level III consultant](https://atlantisndt.com/consulting) for this one page.",
+    "For nuclear plants, the situation is special. The NRC's report studied the technical basis for the exchange in volumetric examination [1]. A plant cannot decide this alone."
+   ]
+  },
+  {
+   "id": "flaw",
+   "h2": "Step 2: Understand what each method misses",
+   "paragraphs": [
+    "**Radiography** measures differences in thickness along the beam. A pore is a hole, so more radiation passes. A crack that stands parallel to the beam appears as a thin line. The same crack turned by 10 or 15 degrees may disappear.",
+    "**Ultrasonics** receives a reflection. A flat flaw sends a strong echo if the beam hits it at a right angle. If it is turned, the echo goes somewhere else. Tip diffraction can still show it, but the signal is small.",
+    "So neither method is \"better\". They are blind in different directions.",
+    "**Cross cracks** need attention. A standard scan along the weld looks across it. Cracks at a right angle to the weld need a scan with the beam along the weld. If your steel can produce such cracks, put this scan into the procedure."
+   ],
+   "table": {
+    "caption": "Which method sees which weld flaw",
+    "head": [
+     "Flaw",
+     "Film or digital RT",
+     "Phased array or TOFD"
+    ],
+    "rows": [
+     [
+      "Porosity",
+      "Very good",
+      "Detected, sizing uncertain"
+     ],
+     [
+      "Slag lines",
+      "Good",
+      "Good"
+     ],
+     [
+      "Lack of side wall fusion",
+      "Often weak, as it is tilted",
+      "Very good with the right angle"
+     ],
+     [
+      "Lack of root penetration",
+      "Good",
+      "Good, but root shape disturbs"
+     ],
+     [
+      "Crack across the weld",
+      "Weak",
+      "Needs a special scan"
+     ],
+     [
+      "Undercut at the surface",
+      "Visible",
+      "Often in the dead zone, use visual"
+     ],
+     [
+      "Tungsten",
+      "Very good",
+      "Weak"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "procedure",
+   "h2": "Step 3: Build a scan plan",
+   "paragraphs": [
+    "A scan plan shows that the full weld volume and the heat affected zone are covered. It contains:",
+    "Phased array with sector scans is common. TOFD adds good height sizing but has blind strips at both surfaces. TFM gives sharp pictures but needs its own rules, such as ISO 23865 [3], and a clear strategy for code compliance [4]. The differences are explained in [phased array vs TOFD](/compare/phased-array-ut-vs-tofd-testing) and in our [TFM and FMC guide](/blog/tfm-fmc-phased-array-weld-inspection-guide).",
+    "Look at the bevel with special care. Lack of fusion lies on the bevel line. For a bevel of 30 degrees, a beam of 60 degrees hits it at a right angle. For a narrow bevel of 5 degrees, the beam would have to be 85 degrees, which is not possible in a normal way. You need a tandem arrangement or TOFD. Many failed demonstrations have this simple reason."
+   ],
+   "bullets": [
+    "wall thickness, bevel, material and shape of the cap,",
+    "probe frequency, number of elements, wedge,",
+    "angles, focus, number of scan lines, distance from the center line,",
+    "zones covered by each group, with overlap,",
+    "encoder step and maximum speed,",
+    "couplant and surface temperature range,",
+    "areas not covered, and the method for them."
+   ]
+  },
+  {
+   "id": "qualify",
+   "h2": "Step 4: Demonstrate it on real flaws",
+   "paragraphs": [
+    "Side-drilled holes prove that the instrument is set correctly. They do not prove that lack of fusion will be found. Use a welded block with real or implanted flaws in the same material, thickness and bevel.",
+    "Radiograph the same block. Then you have a direct comparison that convinces the client more than ten brochures. Cut one or two flaws open if the budget allows, and compare the true height with the measured height.",
+    "Define success before the test: all flaws above a certain size found, height error within a certain limit, two operators with equal results. If you define it afterward, everybody will be satisfied, and nothing is proven."
+   ],
+   "table": {
+    "caption": "A practical demonstration set",
+    "head": [
+     "Flaw",
+     "Position",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lack of fusion",
+      "Middle of the bevel",
+      "Main target"
+     ],
+     [
+      "Lack of fusion",
+      "Near the outer surface",
+      "Tests the dead zone"
+     ],
+     [
+      "Root flaw",
+      "Inner surface",
+      "Separates flaw from root shape"
+     ],
+     [
+      "Slag",
+      "Middle",
+      "Comparison with film"
+     ],
+     [
+      "Porosity group",
+      "Any",
+      "Shows limits of sizing"
+     ],
+     [
+      "Cross crack",
+      "Cap or root",
+      "If the material can crack"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "accept",
+   "h2": "Step 5: Choose suitable acceptance criteria",
+   "paragraphs": [
+    "Radiographic criteria speak about type and length: a crack is rejected, slag may have a certain length. Ultrasonic criteria can also use **height and depth**, based on fracture mechanics. A long but very low flaw may be acceptable, and a short, high flaw near the surface may not.",
+    "Three rules avoid conflict:",
+    "1. Use the ultrasonic criteria that belong to the code paragraph you apply.",
+    "2. Do not mix. If a flaw passes ultrasonics, nobody should reject it with a film rule, and the reverse.",
+    "3. Decide in advance how to treat indications which cannot be classified.",
+    "Example with our own numbers: an indication is 14 mm long and 1.2 mm high in a 25 mm wall, at mid-depth. The ratio of height to thickness is 4.8 percent. A table in the applied criteria may accept such a flaw below the surface. On film, the same flaw, seen as a line, might have been rejected as lack of fusion regardless of height. The opposite case exists too: a pore group that film accepts by chart gives a cloud of echoes that an inexperienced operator reports as a 30 mm flaw."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Step 6: People and data review",
+   "paragraphs": [
+    "A radiograph can be read by many. A phased array file needs a person with training in the technique **and** in the software. Plan:",
+    "Calibration of eyes matters. Let three analysts evaluate the same 20 files without speaking to each other. Compare the results. The differences in the first round are usually larger than anyone expected. Discuss them, write rules and repeat. Practical [phased array courses](https://atlantisndt.com/training) are a good start, but this common exercise on your own welds is what makes a team."
+   ],
+   "bullets": [
+    "Operators with phased array training on top of UT Level II.",
+    "A second person who reviews files. At the start review 100 percent, later a sample.",
+    "One Level III who decides in difficult cases.",
+    "Common file names, storage and backup. Files replace the film, so their loss is the loss of the evidence."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "A cost example",
+   "paragraphs": [
+    "The numbers are ours and serve only as a pattern. A shop has 40 butt welds a week, 20 mm thick, outside diameter 324 mm.",
+    "Suppose an hour of the bay is worth $400. The closed area then costs $6,400 a week, more than all the labor. If demonstration and procedure cost $25,000, they are paid back in about four weeks. In a shop with a shielded room, the closed area costs nothing and the calculation looks completely different. Then radiography may remain the better choice.",
+    "Calculate with your own numbers. Our [cost guide](/blog/ndt-inspection-cost-guide) explains the parts of an offer."
+   ],
+   "table": {
+    "caption": "One week with each method (example)",
+    "head": [
+     "Item",
+     "Radiography",
+     "Phased array"
+    ],
+    "rows": [
+     [
+      "Crew",
+      "2 persons, 4 nights",
+      "2 persons, 3 days"
+     ],
+     [
+      "Labor hours",
+      "80",
+      "60"
+     ],
+     [
+      "Lost production by closed area",
+      "16 hours of a bay",
+      "0"
+     ],
+     [
+      "Consumables",
+      "Film or plates, chemicals",
+      "Couplant, wedges"
+     ],
+     [
+      "Result available",
+      "Next morning",
+      "Same day"
+     ],
+     [
+      "One-time cost",
+      "Low",
+      "Procedure, block, demonstration"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "letter",
+   "h2": "What to write to the client",
+   "paragraphs": [
+    "Many good proposals fail because the client's engineer receives an email with the sentence \"we would like to use PAUT\". Send a short technical file:",
+    "1. **Reason.** For example: no closed area during assembly, depth of flaws for repair.",
+    "2. **Scope.** Weld types, materials, diameters and thicknesses. List also what stays with radiography.",
+    "3. **Code basis.** Paragraph and edition, with a copy of the page.",
+    "4. **Scan plan and procedure**, signed by the Level III.",
+    "5. **Demonstration.** Drawing of the block, flaw list, results, comparison with film.",
+    "6. **Acceptance criteria**, one page.",
+    "7. **People.** Names, levels, phased array training.",
+    "8. **Data handling.** Format, review, storage time, how the client can read the files.",
+    "9. **Fallback.** What happens with unclear indications or when the system fails.",
+    "Offer a visit during the demonstration. An engineer who has seen a flaw on the screen and then in the cut section becomes your best supporter."
+   ]
+  },
+  {
+   "id": "when",
+   "h2": "When radiography remains the better choice",
+   "paragraphs": [
+    "A fair guide must say this too. Keep radiography if:",
+    "A mix is normal. On one site, 80 percent of the welds may go to phased array and 20 percent to film. Decide weld by weld in a list before the work starts. Our comparison of [radiography and phased array](/compare/radiographic-testing-vs-phased-array-ut) gives more criteria."
+   ],
+   "bullets": [
+    "the wall is very thin or the pipe very small, and no special procedure exists,",
+    "the material has coarse grain, such as many castings and austenitic welds, and tests on a block were not convincing,",
+    "the main risk is porosity, for example in aluminum welds,",
+    "the geometry gives no place for the probe,",
+    "a shielded room is available and the parts are easy to move,",
+    "only ten welds are planned. The cost of a demonstration would be larger than the whole job."
+   ]
+  },
+  {
+   "id": "change",
+   "h2": "Managing the first month",
+   "paragraphs": [
+    "After a month you will know if the change is a success. If the repair rate stays high, look at the welding and not at the instrument."
+   ],
+   "bullets": [
+    "**Run both methods** on the first 20 to 50 welds. Discuss each difference.",
+    "**Expect more repairs at first.** Ultrasonics may find lack of fusion that film did not show. Welders should hear this before and not after.",
+    "**Mark flaws for repair in three dimensions.** The great benefit for welders is the depth: they open the weld from the right side and remove less metal.",
+    "**Keep radiography for special cases**, for example thin branches, castings and strange shapes.",
+    "**Report every week** repair rate, type of flaw and time to result."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can ultrasonic testing always replace radiography?",
+   "a": "No. The code and client must allow it, and the material, thickness and shape must suit the method."
+  },
+  {
+   "q": "Is ultrasonics more sensitive than radiography?",
+   "a": "For flat flaws such as lack of fusion, usually yes. For pores and small tungsten inclusions, radiography is better."
+  },
+  {
+   "q": "Does the data have to be recorded?",
+   "a": "For a replacement of radiography, codes and clients normally demand encoded data that can be reviewed later. Check your text."
+  },
+  {
+   "q": "What did the NRC study?",
+   "a": "NUREG/CR-7204 looks at using ultrasonic testing in lieu of radiography for volumetric examination of carbon steel piping [1]."
+  },
+  {
+   "q": "What is the minimum thickness?",
+   "a": "It depends on code and procedure. Many rules start around 6 mm or half an inch. Below this, special procedures are necessary."
+  },
+  {
+   "q": "Do I still need a radiation license?",
+   "a": "Not for ultrasonics. If you keep some radiography, the license, the training and the audits continue."
+  }
+ ],
+ "related": [
+  {
+   "label": "Ultrasonic vs radiographic testing",
+   "href": "/compare/ultrasonic-testing-vs-radiographic-testing"
+  },
+  {
+   "label": "Phased array vs TOFD",
+   "href": "/compare/phased-array-ut-vs-tofd-testing"
+  },
+  {
+   "label": "TFM and FMC guide",
+   "href": "/blog/tfm-fmc-phased-array-weld-inspection-guide"
+  },
+  {
+   "label": "Weld inspection guide",
+   "href": "/blog/weld-inspection-complete-guide"
+  },
+  {
+   "label": "NDT inspection cost guide",
+   "href": "/blog/ndt-inspection-cost-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "US NRC, NUREG/CR-7204 — Applying Ultrasonic Testing in Lieu of Radiography for Volumetric Examination of Carbon Steel Piping",
+   "url": "https://www.nrc.gov/docs/ml1525/ml15253a674.pdf"
+  },
+  {
+   "title": "eCFR — 10 CFR Part 34, Licenses for Industrial Radiography and Radiation Safety Requirements",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34"
+  },
+  {
+   "title": "ISO 23865:2021 — General use of FMC/TFM and related technologies (scope page)",
+   "url": "https://www.iso.org/standard/78034.html"
+  },
+  {
+   "title": "Evident — 4 essentials for a code-compliant TFM strategy for weld inspection",
+   "url": "https://ims.evidentscientific.com/en/insights/4-essentials-for-building-your-code-compliant-tfm-strategy-for-weld-inspection"
+  }
+ ]
+}

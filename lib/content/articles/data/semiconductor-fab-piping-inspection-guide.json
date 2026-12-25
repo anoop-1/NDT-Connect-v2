@@ -1,0 +1,376 @@
+{
+ "slug": "semiconductor-fab-piping-inspection-guide",
+ "title": "Semiconductor Fab Piping Inspection: Orbital Welds, Purity, Borescopes and NDT Scope",
+ "metaTitle": "Semiconductor Fab Piping Inspection: Weld and NDT Scope",
+ "description": "How piping in semiconductor fabs is inspected: ultra-pure gas and water lines, orbital welds, borescopes, heat tint, leak tests, utility piping and staffing.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Industrial construction",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "A chip factory contains two very different piping worlds. **Utility piping** for chilled water, heating and air is large, made of carbon or stainless steel, and follows building or process piping codes. **High-purity piping** for gases, chemicals and ultra-pure water is small, polished inside, welded by orbital machines, and judged mainly by **the look of the inner weld surface, by leak tightness and by cleanliness**. The scale is large: on one phase of the Micron project in Boise, a single contractor reports **97,000 feet of utility pipe from 6 to 48 inches** [1]. An inspection plan must separate the two worlds, or it will test too little in one and too much in the other.",
+ "keyTakeaways": [
+  "- High-purity welds are accepted through sample welds, machine settings and visual inspection, and less through X-ray.",
+  "- The inside surface counts. A strong weld with dark heat tint may be rejected.",
+  "- Utility piping needs a written extent of examination, because the building code alone asks for little.",
+  "- Traceability of each weld is part of the product.",
+  "- Helium leak tests are the final judge for gas lines."
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "Why this work is growing",
+   "paragraphs": [
+    "In Idaho, Micron is building two fabs with an announced value of $50 billion. The first is more than a third of a mile long and contains about 600,000 square feet of cleanroom [2]. First wafers are expected in the middle of 2027 and from the second fab in late 2028 [3]. A research building for a further $10 billion has been announced [4]. Large projects run in Arizona, Texas, Ohio and New York as well.",
+    "Each fab needs years of piping work before the first tool arrives. For NDT companies there are three groups of customers:",
+    "Our [Boise page](/ndt-services/boise-id) describes the local situation in detail."
+   ],
+   "bullets": [
+    "the mechanical contractor, who needs weld inspectors in the shop and on site,",
+    "the owner's quality team, who needs independent checks,",
+    "the tool installers, who connect hundreds of machines in a short time."
+   ]
+  },
+  {
+   "id": "systems",
+   "h2": "Systems and suitable tests",
+   "paragraphs": [
+    "The owner's specification stands above general habits. Ask for it before you calculate a price. It often contains photos of acceptable welds."
+   ],
+   "table": {
+    "caption": "Piping systems in a fab and typical inspection",
+    "head": [
+     "System",
+     "Material",
+     "Main risk",
+     "Usual checks"
+    ],
+    "rows": [
+     [
+      "Chilled and process cooling water",
+      "Carbon or stainless steel, 6 to 48 inches",
+      "Leak, water hammer",
+      "Visual, pressure test, spot RT or UT"
+     ],
+     [
+      "Ultra-pure water",
+      "PVDF or other plastics",
+      "Particles, bad fusion joint",
+      "Visual, joint log, sample cuts"
+     ],
+     [
+      "Bulk gases: nitrogen, oxygen, argon",
+      "Stainless steel, polished",
+      "Impurity, leak",
+      "Borescope, helium, moisture and particle test"
+     ],
+     [
+      "Special gases, often toxic",
+      "Stainless 316L, double wall for some",
+      "Leak kills or burns",
+      "Orbital weld log, helium test, inner visual"
+     ],
+     [
+      "Chemicals and slurry",
+      "Plastic, lined pipe, double containment",
+      "Leak, blocked line",
+      "Visual, pressure test of both walls"
+     ],
+     [
+      "Exhaust",
+      "Coated steel, plastic",
+      "Corrosion, fire",
+      "Visual, coating test"
+     ],
+     [
+      "Fire protection",
+      "Steel",
+      "Leak, blocked valve",
+      "Fire code tests"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "orbital",
+   "h2": "How orbital welds are controlled",
+   "paragraphs": [
+    "An orbital machine guides the arc around the tube. The settings are stored as a program. So quality control concentrates on the **process**:",
+    "1. **Material:** heat number, inner finish, cut and squared ends, caps on both sides.",
+    "2. **Test weld** (coupon) at the beginning of the shift, after a change of tungsten, tube size, heat number, gas bottle or welder, and at the end of the day.",
+    "3. **Coupon check:** cut open, look at the inside, measure width, penetration and color.",
+    "4. **Production weld** with its number, program, machine, person and time.",
+    "5. **Outside visual check** of every weld.",
+    "6. **Inside check** with a borescope, for all welds or for a percentage.",
+    "7. **Log and drawing** updated on the same day.",
+    "The **sulfur** point surprises many newcomers. Two tubes of 316L with different sulfur content pull the melt to one side, although the program is perfect. Compare the material certificates before joining two heats."
+   ],
+   "table": {
+    "caption": "What an inspector looks for inside",
+    "head": [
+     "Finding",
+     "Possible cause",
+     "Effect"
+    ],
+    "rows": [
+     [
+      "No full penetration",
+      "Current low, travel fast",
+      "Crevice collects particles"
+     ],
+     [
+      "Bead wanders to one side",
+      "Bad alignment, magnetism, different sulfur content",
+      "Incomplete joint"
+     ],
+     [
+      "Convex or concave bead",
+      "Pressure of purge gas wrong",
+      "Turbulence, particle trap"
+     ],
+     [
+      "Blue or dark color",
+      "Oxygen in purge gas",
+      "Corrosion, particles"
+     ],
+     [
+      "Dark spots at the end of the weld",
+      "Slag, manganese vapor",
+      "Impurity"
+     ],
+     [
+      "Step at the joint",
+      "Tubes out of round",
+      "Trap, weak place"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "visual",
+   "h2": "Borescope inspection without illusions",
+   "paragraphs": [
+    "The inside of a half-inch tube is a mirror. Light from the tip creates glare, and a simple heat tint can look dark or bright, depending on the angle.",
+    "More details stand in our [borescope guide](/blog/remote-visual-inspection-borescope-guide).",
+    "How many welds should be seen? Some owners ask for 100 percent of accessible welds on special gases and 10 to 20 percent on bulk gases. A fair rule for a sample: if one weld fails, look at the two before and the two after from the same welder and machine. If one of these fails, look at the whole shift."
+   ],
+   "bullets": [
+    "Use a **color sample** made from real welds with known oxygen content. View it with the same scope.",
+    "Keep the **distance** constant with a centering guide.",
+    "Use only scopes that are **cleaned** for the purpose, with caps and clean gloves. A dirty scope brings more particles than the weld.",
+    "Take one picture at the same position of each weld and name it with the weld number.",
+    "Do not pull the scope through after the final purge, unless the procedure allows it."
+   ]
+  },
+  {
+   "id": "volume",
+   "h2": "When radiography or ultrasonics makes sense",
+   "paragraphs": [
+    "Thin tubes of 1 mm wall are rarely tested with radiography, since the coupon and the inner view give better information. Volumetric tests belong to:",
+    "Many water systems fall under ASME B31.9, which covers liquids up to 350 psig and temperatures up to 250 °F [5]. The engineer can demand more examination than the code, but must state method, extent and acceptance criteria before the work begins [5]. This is the same question as in data centers, which we treat in our [data center piping guide](/blog/data-center-piping-weld-inspection-ndt).",
+    "An example with our own numbers: 97,000 feet of pipe with an average of one weld for each 20 feet gives 4,850 welds, plus fittings, so perhaps 8,000. At 5 percent radiography that means 400 welds. If two crews make 12 exposures a night, the work needs about 17 nights. If the owner asks for 100 percent, the same crews need almost a year. Such a calculation at the beginning shows quickly if phased array without closed areas is worth its preparation. The article on [ultrasonics in lieu of radiography](/blog/ultrasonic-testing-in-lieu-of-radiography) describes the steps."
+   ],
+   "bullets": [
+    "**Utility headers** where a leak would flood a cleanroom or stop cooling.",
+    "**Field welds** made by hand in difficult positions.",
+    "**Steam, fuel and high-pressure lines** under process or power piping codes.",
+    "**Structural steel** of the building, with ultrasonics for full penetration welds."
+   ]
+  },
+  {
+   "id": "leak",
+   "h2": "Leak, pressure, moisture and particle tests",
+   "paragraphs": [
+    "For gas systems, a sequence of tests follows after welding:",
+    "Temperature deceives in the pressure hold test. In a closed gas line at 100 psi gauge, a fall of 10 °F lowers the absolute pressure by about 2 percent, thus around 2 psi. This looks like a leak and is none. So write down temperature at the beginning and at the end, and correct the value.",
+    "Helium needs patience. It rises, spreads in the room and stays in plastic seals. Ventilate, begin at the highest point with small amounts, and wait at each joint. A leak detector must be calibrated with a standard leak before and after the test."
+   ],
+   "table": {
+    "caption": "Final tests on high-purity gas lines",
+    "head": [
+     "Test",
+     "What it shows",
+     "Note"
+    ],
+    "rows": [
+     [
+      "Pressure hold",
+      "Large leaks",
+      "Temperature must be recorded with the pressure"
+     ],
+     [
+      "Helium, inside vacuum",
+      "Very small leaks",
+      "Spray outside, begin at the top"
+     ],
+     [
+      "Helium, sniffing",
+      "Place of a leak",
+      "Less sensitive"
+     ],
+     [
+      "Particle count",
+      "Cleanliness",
+      "With flow at the design value"
+     ],
+     [
+      "Moisture and oxygen",
+      "Quality of purge",
+      "Can take many hours"
+     ],
+     [
+      "Hydrocarbons",
+      "Oil or cleaner",
+      "Laboratory or instrument on site"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "records",
+   "h2": "Records and turnover",
+   "paragraphs": [
+    "A weld without a record is worth nothing in this industry. The package for each line contains:",
+    "Check it weekly and not at the end. If the inspector finds in week 30 that the gas bottle number is missing since week 4, nobody can repair it. A shared table with one line for each weld and a color for missing fields does more than a thick manual."
+   ],
+   "bullets": [
+    "drawing with weld numbers,",
+    "weld log with program, machine, welder, time, heat numbers and gas bottle,",
+    "coupons with results and storage place,",
+    "photos from inside,",
+    "material certificates,",
+    "calibration of machine, scope, leak detector and gauges,",
+    "results of leak, particle and moisture tests,",
+    "list of repairs with cut-out number."
+   ]
+  },
+  {
+   "id": "errors",
+   "h2": "Six errors that cost weeks",
+   "paragraphs": [
+    "1. **Criteria without pictures.** The contractor and the owner argue about the word \"light blue\" when 300 welds already exist.",
+    "2. **No sulfur check.** Two heats are mixed in the store, and the beads wander for a whole shift.",
+    "3. **Purge time too short.** The first weld after lunch is dark, because air entered the line during the break.",
+    "4. **Inspection too late.** The borescope team comes after the next spool is welded on, so that the inside of the joint can no longer be reached.",
+    "5. **Open ends.** A missing cap overnight brings dust into a finished line. Then cleaning starts again.",
+    "6. **Changes without a note.** A welder raises the current by two percent because the tube is a little thicker. The weld is good, but the log shows another program, and the owner rejects the record.",
+    "All six are errors of organization and not of skill. A daily meeting of ten minutes between foreman, inspector and planner prevents most of them. The inspector says which welds are open, the foreman says which spools will be closed tomorrow, and the planner puts both lists in the same order."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "People and training",
+   "paragraphs": [
+    "What must an inspector bring?",
+    "Many good people come from food, pharmaceutical or shipyard work. Pharmaceutical tube is the nearest relative, as it uses the same machines and nearly the same criteria. [Visual testing and UT courses](https://atlantisndt.com/training) from our parent company can close gaps, and a [Level III consultant](https://atlantisndt.com/consulting) can write a visual procedure with photo samples for a project.",
+    "Peaks are the main staffing problem. When tool installation begins, the number of welds for small tubes can multiply within weeks. Contractors who have trained a reserve of inspectors three months earlier keep the date. Others stop the welders because nobody can release the welds."
+   ],
+   "bullets": [
+    "Visual testing Level II, and for structure and utility pipe a CWI.",
+    "Practice with orbital weld criteria and with a borescope.",
+    "Knowledge of cleanroom rules: clothes, movement, tools.",
+    "Clean writing. Logs are read by the owner's quality team every day.",
+    "For large pipe, UT or RT Level II, and a radiographer card where sources are used."
+   ]
+  },
+  {
+   "id": "scope",
+   "h2": "A scope that you can copy",
+   "paragraphs": [
+    "Use this text as a start and adapt it with your engineer:",
+    "1. Systems and line numbers, divided into utility, bulk gas, special gas, water and chemicals.",
+    "2. Code and owner's specification for each group.",
+    "3. Extent of outside visual, inside visual and volumetric tests as a percentage, with the rule for more tests after a failure.",
+    "4. Acceptance criteria with photos.",
+    "5. Coupon plan.",
+    "6. Leak test method with the allowed rate.",
+    "7. Records and format, with a weekly check.",
+    "8. Persons with qualifications.",
+    "9. Time from weld to release, for example 24 hours.",
+    "Then send it with a [request for service](/request-service) to at least three providers. If two of them ask intelligent questions about criteria, you have found the right market. If one sends a price within ten minutes without a question, be careful."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Are orbital welds X-rayed?",
+   "a": "Usually not for thin tube. Coupons, machine records, outside and inside visual checks and helium tests are the normal control. The owner's specification decides."
+  },
+  {
+   "q": "What heat tint is acceptable?",
+   "a": "Many owners accept only very light color or none. Use photo samples in the contract, because words such as \"light straw\" mean something different to each person."
+  },
+  {
+   "q": "Which code applies to fab piping?",
+   "a": "Building services piping can fall under ASME B31.9 within its limits [5]. Gases and chemicals are usually designed to process piping rules plus industry standards for purity."
+  },
+  {
+   "q": "How is a leak test for toxic gas lines done?",
+   "a": "Commonly with helium and a mass spectrometer, after a pressure hold. The allowed leak rate is in the owner's specification."
+  },
+  {
+   "q": "Which certification helps to get this work?",
+   "a": "Visual testing Level II or CWI, with proven orbital weld experience."
+  },
+  {
+   "q": "Can one inspector cover utility and high-purity pipe?",
+   "a": "Some can, but the skills differ. Test the person on coupons before giving the release for gas lines."
+  }
+ ],
+ "related": [
+  {
+   "label": "Data center piping weld inspection",
+   "href": "/blog/data-center-piping-weld-inspection-ndt"
+  },
+  {
+   "label": "Remote visual inspection guide",
+   "href": "/blog/remote-visual-inspection-borescope-guide"
+  },
+  {
+   "label": "Ultrasonics in lieu of radiography",
+   "href": "/blog/ultrasonic-testing-in-lieu-of-radiography"
+  },
+  {
+   "label": "NDT services in Boise",
+   "href": "/ndt-services/boise-id"
+  }
+ ],
+ "references": [
+  {
+   "title": "JH Kelly — Micron Project Triton F08B",
+   "url": "https://www.jhkelly.com/projects/micron-project-triton-f08b"
+  },
+  {
+   "title": "Construction Owners — Micron's Boise megaproject accelerates (June 2026)",
+   "url": "https://www.constructionowners.com/news/microns-boise-megaproject-accelerates-as-first-chip-fab-nears-equipment-installation"
+  },
+  {
+   "title": "Idaho News — Micron posts record year as Boise fab nears production",
+   "url": "https://idahonews.com/news/local/micron-posts-record-year-as-boise-fab-nears-production"
+  },
+  {
+   "title": "Boise State Public Radio — Micron announces new $10 billion research facility in Boise (Aug 2026)",
+   "url": "https://www.boisestatepublicradio.org/economy/2026-08-21/idaho-micron-research-labs-boise"
+  },
+  {
+   "title": "NCPWB / MCAA — ASME B31.9 Building Services Piping brochure",
+   "url": "https://www.mcaa.org/ncpwb/wp-content/uploads/sites/4/2016/07/asmeb31-9_bro.pdf"
+  }
+ ]
+}
