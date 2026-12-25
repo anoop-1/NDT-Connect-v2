@@ -1,0 +1,299 @@
+{
+ "slug": "data-center-piping-weld-inspection-ndt",
+ "title": "Data Center Piping and Weld Inspection: Which NDT to Specify for Cooling, Fuel and Structural Steel",
+ "metaTitle": "Data Center Weld Inspection: Cooling Piping NDT Scope",
+ "description": "How to specify NDT for data center cooling loops, fuel oil piping and structural steel: ASME B31.9 vs B31.3, weld examination, leak testing and records.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Construction NDT",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Data center cooling piping in the US has mostly been designed to **ASME B31.9, Building Services Piping** [1], which covers chilled and hot water up to 350 psig and 250 °F [2]. Any extra weld examination beyond the code has to be stated by the engineer, with the method, extent and acceptance criteria agreed before work starts [2]. For most projects a sensible scope is full visual inspection, a stated percentage of radiography or ultrasonic testing on critical butt welds, penetrant testing on stainless steel, and a documented pressure test. Fuel, fire and structural welds follow their own codes.",
+ "keyTakeaways": [
+  "B31.9 leaves additional NDT to the project specification, so silence means little is examined [2].",
+  "Some suppliers argue for B31.3 or its approach where water hammer can exceed normal limits [1].",
+  "Fire protection and refrigeration piping are outside B31.9 [2].",
+  "Stainless loops for liquid cooling need control of cleanliness and root quality as well as strength.",
+  "Digital radiography allows immediate review and electronic records [3], which helps on fast schedules."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why weld quality matters so much in a data center",
+   "paragraphs": [
+    "A chilled water leak in an office building is a repair. In a data hall it can stop computing, damage equipment and trigger penalty clauses. Liquid cooling raises the stakes, because water or treated coolant now runs close to the electronics, in many small pipes with many joints.",
+    "The construction pace adds pressure. Large campuses are built by several mechanical contractors at once, with spools made in different shops. Schedules leave little room for repair, and commissioning teams discover problems when everyone is waiting for power.",
+    "Good inspection early in fabrication is the cheapest protection available. Finding a poor welding technique on the tenth spool costs a morning. Finding it at the final flush can cost weeks."
+   ]
+  },
+  {
+   "id": "codes",
+   "h2": "Which code applies to which system",
+   "paragraphs": [
+    "The first job is to sort the systems. A single project may include five or six sets of rules.",
+    "B31.9 also has size limits. For carbon steel it covers pipe up to NPS 42 with walls up to 0.500 inch, and for stainless steel up to NPS 24 [2]. Large central plant headers can approach these figures, so check early."
+   ],
+   "table": {
+    "caption": "Typical data center systems and the documents that usually govern them",
+    "head": [
+     "System",
+     "Usual basis",
+     "Notes for the inspector"
+    ],
+    "rows": [
+     [
+      "Chilled, hot and condenser water",
+      "ASME B31.9 [2]",
+      "Up to 350 psig and 250 °F for liquids [2]"
+     ],
+     [
+      "Technical loops for liquid cooling",
+      "B31.9 or B31.3, by project choice",
+      "Check the specification for cleanliness and root rules"
+     ],
+     [
+      "Refrigerant piping",
+      "A refrigeration piping code; excluded from B31.9 [2]",
+      "Leak tightness dominates"
+     ],
+     [
+      "Fire protection",
+      "Fire code; excluded from B31.9 [2]",
+      "Listed fittings and flow tests"
+     ],
+     [
+      "Generator fuel oil",
+      "Project specification and local code",
+      "Leak detection and environmental rules"
+     ],
+     [
+      "Pipe racks and building steel",
+      "Structural welding code named by the engineer",
+      "Visual on all welds, UT or MT as specified"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "b319",
+   "h2": "What B31.9 asks for, and what it leaves to you",
+   "paragraphs": [
+    "The code requires piping to be installed, examined, inspected and tested in line with B31.9, the specification and the drawings. Where the engineer wants more, the degree, method and acceptance criteria have to be specified and accepted by the contractor before work begins [2]. Welding procedures must be qualified to ASME Section IX, with test welds, and welder qualification records must be available on site [2].",
+    "Read that from the owner's side. If the specification says only \"weld to B31.9\", the contractor may correctly price very little NDT. If someone later asks for 10 percent radiography, it is a change order. The place to decide is the design stage.",
+    "Before mobilisation the inspector should ask for welding procedures with their qualification records, welder qualifications, material certificates and the inspection plan. Missing papers at this point predict trouble in the welds."
+   ]
+  },
+  {
+   "id": "b313",
+   "h2": "Should you specify B31.3 instead?",
+   "paragraphs": [
+    "One pipe support manufacturer argues that data centers should move from B31.9 towards ASME B31.3, the process piping code, or at least adopt its approach. Its main points are that surges from water hammer can briefly exceed 350 psi, that B31.3 calls for a specific analysis of such loads, and that B31.9 has no comparable requirement [1]. The company sells expansion joints and supports, so read the argument with that in mind. The engineering point about transients is still fair.",
+    "From an NDT viewpoint the difference is structure. B31.3 divides systems into service categories, each with a defined extent of examination and acceptance criteria. That gives the owner, contractor and NDT company a shared table to work from. The cost is more documentation and, in most cases, more examination.",
+    "A middle route is common: design and test to B31.9, and add a project table of examination by system. It avoids changing the design code and removes the ambiguity. Decide with the engineer of record, not in a purchase order."
+   ]
+  },
+  {
+   "id": "methods",
+   "h2": "Choosing the NDT method for each weld",
+   "paragraphs": [
+    "Visual inspection comes first on every weld: fit-up, root where visible, final profile, undercut, surface porosity and arc strikes. It is quick and catches most workmanship problems. On stainless steel it also shows heat tint, which matters for corrosion.",
+    "Radiography gives a permanent image and is strong on porosity, slag and incomplete penetration. Computed and digital systems let the reviewer see the result at once and archive it electronically [3]. The drawback on a crowded site is the controlled area. Shop radiography of spools avoids most of that.",
+    "Ultrasonic testing, including phased array, needs no exclusion zone and is better on planar flaws such as lack of fusion [4]. Thin walls limit it: many cooling lines are below the thickness where standard weld procedures work well, so ask for a demonstration on the actual pipe size. Penetrant testing finds surface-breaking flaws on stainless steel, and magnetic particle testing does the same on carbon steel attachments and structural welds. Our [ultrasonic vs radiographic comparison](/compare/ultrasonic-testing-vs-radiographic-testing) helps with the volumetric choice."
+   ]
+  },
+  {
+   "id": "scope",
+   "h2": "A starting scope by system",
+   "paragraphs": [
+    "The figures below are a suggestion to discuss with the design engineer. They are not a code requirement. Raise them for new contractors and reduce them when results are consistently good.",
+    "Sampling only works with a rule for failure. State what happens when a weld is rejected: usually two more welds by the same welder from the same period, then all of that welder's work if either fails. The free [weld NDE sampling planner](/tools/weld-nde-sampling-planner) helps set up such a plan and record why each percentage was chosen."
+   ],
+   "table": {
+    "caption": "Example NDT scope to adapt for a data center project",
+    "head": [
+     "Weld group",
+     "Visual",
+     "Volumetric",
+     "Surface"
+    ],
+    "rows": [
+     [
+      "Main headers and risers",
+      "100 percent",
+      "10 to 20 percent, more at tie-ins",
+      "On repairs"
+     ],
+     [
+      "Closure welds that cannot be pressure tested",
+      "100 percent, in process",
+      "100 percent",
+      "100 percent"
+     ],
+     [
+      "Stainless coolant loops, butt welds",
+      "100 percent, with root borescope sample",
+      "5 to 10 percent",
+      "PT on a sample"
+     ],
+     [
+      "Socket and fillet welds",
+      "100 percent",
+      "Not normally useful",
+      "10 percent PT or MT"
+     ],
+     [
+      "Generator fuel piping",
+      "100 percent",
+      "10 percent or by local code",
+      "On repairs"
+     ],
+     [
+      "Structural steel",
+      "100 percent",
+      "As shown on drawings",
+      "As shown on drawings"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "stainless",
+   "h2": "Stainless coolant loops: root quality and cleanliness",
+   "paragraphs": [
+    "Direct liquid cooling often uses stainless pipe with narrow passages further along in cold plates and quick connectors. Loose particles can block them. A weld can be strong enough and still be a problem if the root is oxidised or has crevices and slag.",
+    "Remote visual tools make this practical. Borescopes and videoscopes reach the root through an open end and record images [5]. The AWS guide for welding inspectors calls lighting the most critical factor and recommends several labelled images of each relevant indication [6]."
+   ],
+   "bullets": [
+    "Check purge gas and dams before welding, and look at the first root of each shift with a borescope.",
+    "Agree a colour chart for acceptable heat tint and take reference photographs.",
+    "Verify the grade with positive material identification, since the wrong filler looks identical.",
+    "Use low-chloride penetrant products and remove all residue.",
+    "Cap spools after inspection and keep them capped until installation.",
+    "Inspect strainers after flushing. What collects there tells you about the welding upstream."
+   ]
+  },
+  {
+   "id": "testing",
+   "h2": "Pressure testing is not a substitute for NDT",
+   "paragraphs": [
+    "A pressure test shows that the system held at that pressure on that day. It does not show that welds have full penetration, and a weld with a large unfused root can pass. Vibration, thermal movement and water hammer then work on it for years.",
+    "Water hammer is a real load. The support manufacturer mentioned earlier cites surges of 5 to 10 times normal operating pressure, from fast valves, pump trips and restarts after power loss [1]. Data centers test their power failure sequence repeatedly. A weld in the line will experience more transients during commissioning than a comparable office system might see in years.",
+    "Do the NDT before the pressure test, record both, and walk the line during the test. Look at grooved couplings, flanges and flexible hoses as well as welds. After the test, confirm drainage and drying, or start water treatment at once, because stagnant test water starts corrosion."
+   ]
+  },
+  {
+   "id": "service",
+   "h2": "Inspection once the hall is running",
+   "paragraphs": [
+    "Closed loops with good water treatment corrode slowly. Open condenser water systems do not. Set up baseline thickness readings at handover on condenser lines, low points, dead legs and areas downstream of pumps and valves. Repeat them after a year, then set an interval from the measured rate. TEAM lists wall thickness measurement, corrosion mapping and leak detection support among typical services in operating facilities [3].",
+    "Watch the supports as well as the pipe. Vibration near pumps and movement at anchors show up first as rubbed coating, loose clamps and cracked paint at attachment welds, and a visual walkdown twice a year will find most of it before it becomes a leak.",
+    "Record what was found and when, so that the next walkdown has something to compare with.",
+    "Redundancy helps the inspector. With two or more cooling paths, one can be isolated for work while the other carries the load. Write inspection points into the maintenance schedule for each path, and keep access panels in the insulation so that nobody has to cut a vapour barrier. A badly closed opening on a chilled line will sweat and corrode from the outside.",
+    "Storage tanks for fuel and thermal energy need their own programme. Large field-erected steel tanks may fall under tank inspection standards. Our [API 653 shell thickness guide](/blog/api-653-shell-minimum-thickness-explained) explains the basic calculation."
+   ]
+  },
+  {
+   "id": "hiring",
+   "h2": "Hiring the NDT company",
+   "paragraphs": [
+    "Ask for technician certifications under an SNT-TC-1A or CP-189 [written practice](https://atlantisndt.com/ndt-written-practice-development), radiation licences for the state, a sample report and evidence of experience on thin-wall stainless. For visual inspection, many owners ask for an AWS Certified Welding Inspector. Separate the NDT contract from the mechanical contractor where you can, so that rejects reach the owner without delay.",
+    "Set reporting times in the contract: same-day results for shop welds, two hours for closure welds. Require weld numbers that match the isometrics, and electronic files named the same way. A weld map with gaps at handover is difficult to repair afterwards.",
+    "Regional markets differ in price and availability. Compare local providers on our pages for [Dallas](/ndt-services/dallas-tx), [Phoenix](/ndt-services/phoenix-az), [Atlanta](/ndt-services/atlanta-ga) and [Columbus](/ndt-services/columbus-oh), and send all of them the same scope with the [NDT RFQ builder](/tools/ndt-rfq-builder). NDT companies that want this work can create a free provider profile and manage quotes, certificates and calibration in the free [NDT-Connect ERP](/free-erp)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What code applies to data center chilled water piping?",
+   "a": "Usually ASME B31.9, Building Services Piping [1]. It covers liquids up to 350 psig and 0 to 250 °F [2]. Some owners specify B31.3 for critical loops."
+  },
+  {
+   "q": "Does ASME B31.9 require radiography?",
+   "a": "The engineer can require examination beyond the code, and has to specify degree, method and acceptance criteria [2]. Do not assume radiography is included unless the specification says so."
+  },
+  {
+   "q": "What NDT is used on data center piping?",
+   "a": "Visual, ultrasonic, radiographic, magnetic particle and penetrant testing are all used [3]. Visual inspection covers every weld, and the others are applied by system and risk."
+  },
+  {
+   "q": "How do you inspect stainless steel coolant piping?",
+   "a": "Visual inspection inside and out, borescope checks of the root, penetrant testing for surface flaws, radiography on a sample of butt welds and material verification."
+  },
+  {
+   "q": "Can a pressure test replace weld NDT?",
+   "a": "No. A weld with incomplete penetration can hold a pressure test and fail later from vibration or water hammer."
+  },
+  {
+   "q": "Who should hire the NDT company?",
+   "a": "Preferably the owner or construction manager, so that inspection results are independent of the contractor who made the welds."
+  }
+ ],
+ "related": [
+  {
+   "label": "Ultrasonic vs radiographic testing",
+   "href": "/compare/ultrasonic-testing-vs-radiographic-testing"
+  },
+  {
+   "label": "Weld NDE sampling planner",
+   "href": "/tools/weld-nde-sampling-planner"
+  },
+  {
+   "label": "Penetrant vs visual testing",
+   "href": "/compare/penetrant-testing-vs-visual-testing"
+  },
+  {
+   "label": "Weld profile",
+   "href": "/glossary/weld-profile"
+  },
+  {
+   "label": "NDT inspection cost guide",
+   "href": "/blog/ndt-inspection-cost-guide"
+  },
+  {
+   "label": "Undercut",
+   "href": "/glossary/undercut"
+  }
+ ],
+ "references": [
+  {
+   "title": "Piping Technology & Products — Piping standards for data centers (vendor article)",
+   "url": "https://pipingtech.com/?p=27313"
+  },
+  {
+   "title": "NCPWB / MCAA — ASME B31.9 Building Services Piping brochure",
+   "url": "https://www.mcaa.org/ncpwb/wp-content/uploads/sites/4/2016/07/asmeb31-9_bro.pdf"
+  },
+  {
+   "title": "TEAM, Inc. — Data center inspection services (vendor page)",
+   "url": "https://www.teaminc.com/industry-solutions/data-centers/"
+  },
+  {
+   "title": "US NRC, NUREG/CR-7204 — Applying Ultrasonic Testing in Lieu of Radiography for Volumetric Examination of Carbon Steel Piping",
+   "url": "https://www.nrc.gov/docs/ml1525/ml15253a674.pdf"
+  },
+  {
+   "title": "Evident — Remote Visual Inspection (RVI)",
+   "url": "https://ims.evidentscientific.com/en/learn/remote-visual-inspection"
+  },
+  {
+   "title": "AWS Inspection Trends — A CWI's Guide to Video Borescope Inspection (May 2026)",
+   "url": "https://www.aws.org/magazines-and-media/inspection-trends/clearer-views-better-data-a-cwis-guide-to-video-borescope-inspection/"
+  }
+ ]
+}

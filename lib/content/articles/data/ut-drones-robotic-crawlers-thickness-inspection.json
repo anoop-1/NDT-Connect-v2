@@ -1,0 +1,275 @@
+{
+ "slug": "ut-drones-robotic-crawlers-thickness-inspection",
+ "title": "UT Drones and Robotic Crawlers: How Well Do They Measure Thickness, and When Are They Worth It?",
+ "metaTitle": "UT Drones & Robotic Crawlers: Thickness Accuracy & Limits",
+ "description": "Contact ultrasonic drones and crawlers for tanks, stacks and vessels: measured accuracy, API 653 position, hazardous areas, and when scaffolding still wins.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Robotics & remote inspection",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "A contact ultrasonic drone presses a probe against a wall in flight and records a thickness reading, avoiding scaffolding or rope access. In laboratory tests one research platform achieved a **mean absolute error of about 0.1 mm** [1], comparable to ordinary spot readings, but its position error reached 16.6 mm [1]. Drones are therefore good for general wall loss at height and poor for finding or re-measuring small pits. Magnetic crawlers carry heavier probes and give continuous scans. Neither replaces the authorised inspector: under API 653 someone still has to evaluate the findings [2].",
+ "keyTakeaways": [
+  "Drones suit spot readings on coated steel in fairly good condition [3].",
+  "Crawlers suit encoded scans and corrosion mapping on accessible steel.",
+  "API 653 does not specifically mention drones or robots for visual inspection, so agree acceptance in advance [2].",
+  "Trending needs the same spot each time. Position error can matter more than thickness error [1].",
+  "Hazardous area work needs gas monitoring, permits and a site-specific agreement [3]."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "The problem drones and crawlers solve",
+   "paragraphs": [
+    "Thickness readings are cheap. Getting a person to the place where the reading is needed is not. On a tall tank, stack or column, the scaffold, rope team or lift often costs many times more than the inspection, takes days to build and creates most of the risk on the job.",
+    "Remote tools attack that access cost. A drone can reach a point in minutes. A magnetic crawler can climb a shell and scan a strip from bottom to top without anyone leaving the ground. The Inspenet article on tank robotics makes the simple case: these tools reach locations that an API 653 inspector cannot easily get to under normal conditions [2].",
+    "The same article is sceptical about parts of the claim, and doubts whether the extra data always justifies its cost [2]. That is the right frame of mind. The question is what decision the reading supports."
+   ]
+  },
+  {
+   "id": "drone",
+   "h2": "How a contact UT drone works",
+   "paragraphs": [
+    "A camera drone only has to hover near a structure. A contact drone has to touch it, hold steady and push hard enough for sound to get through. In the published tests about 20 newtons of force was needed to push out the air layer under a dry-coupled rubber wheel, and the probe had to stay within 10 degrees of square to the surface [1].",
+    "Ordinary multirotors tilt in order to move or push, which makes that awkward. Research platforms use extra or tilting rotors to apply force while keeping position and angle [1]. Commercial units solve the problem in different ways, with arms, magnets or gel dispensers.",
+    "The pilot's screen shows flight data and a thickness value. A second operator watches the A-scan stream while the probe is in contact, and after landing the readings, A-scans, video and coordinates can be downloaded [3]. That second person matters. A thickness number without its A-scan cannot be checked for coating echoes, doubling or a missed back wall."
+   ]
+  },
+  {
+   "id": "accuracy",
+   "h2": "How accurate are the readings?",
+   "paragraphs": [
+    "The University of Strathclyde and partners measured a research drone carefully. On a vertical plate the mean absolute error was 0.099 mm over 3,868 samples; on a 45 degree overhang it was 0.092 mm over 1,482 samples [1]. Ninety percent of the errors on the vertical plate lay between about -0.22 mm and +0.10 mm [1].",
+    "For comparison, 0.1 mm is the typical resolution of the thickness readings [1]. In good conditions, then, the airborne probe is not much worse than a hand-held one.",
+    "Position is another matter. Mean position error was 5.1 mm, with 95 percent of readings within 11 mm and a maximum of 16.6 mm [1]. The authors warn that features smaller than about 10 mm need further measurement for detailed corrosion mapping [1]. And these were laboratory tests with motion tracking cameras. Wind, rust scale, curved plates and GPS shadow beside a steel wall were not part of them [1]."
+   ]
+  },
+  {
+   "id": "trending",
+   "h2": "What position error does to corrosion rates",
+   "paragraphs": [
+    "Corrosion rate is a small difference between two larger numbers. Take a wall that measured 9.0 mm five years ago and 8.7 mm today. The rate looks like 0.06 mm a year. If each reading carries an error of 0.1 mm, the true loss could be anywhere from 0.1 to 0.5 mm, and the rate from 0.02 to 0.10 mm a year.",
+    "Now add position. If the second reading was taken 10 mm away on a surface with uneven corrosion, the difference may be real metal in a different place. Long intervals, several readings around each location and a recorded grid reduce the problem. So does marking the location physically, where that is possible. Our guide to [CML selection](/blog/cml-selection-and-thickness-monitoring-locations) explains how to choose points that give useful trends."
+   ]
+  },
+  {
+   "id": "crawlers",
+   "h2": "What crawlers do better",
+   "paragraphs": [
+    "Magnetic crawlers grip the steel and drive along it. They are slower than flight between points, but once in place they can carry heavier equipment and move steadily. That makes them suitable for encoded scans, phased array corrosion mapping and continuous strips, where a drone gives separate dots.",
+    "Robots are not new in this field. Crawling and swimming robots have inspected storage tanks in service for almost thirty years, and API 653 has allowed on-stream methods for internal inspection for more than twenty-five [2]. In-tank robots examine floors while the product is still inside, within limits on which products are suitable [2]."
+   ],
+   "table": {
+    "caption": "Choosing between manual access, UT drones and crawlers",
+    "head": [
+     "Factor",
+     "Manual with scaffold or rope",
+     "Contact UT drone",
+     "Magnetic crawler"
+    ],
+    "rows": [
+     [
+      "Access set-up",
+      "Slow and costly",
+      "Fast",
+      "Moderate; needs a starting point"
+     ],
+     [
+      "Data",
+      "Any method, any probe",
+      "Mostly spot thickness",
+      "Strips, grids, corrosion maps"
+     ],
+     [
+      "Surface",
+      "Can be prepared by hand",
+      "Needs fairly good coating [3]",
+      "Clean, magnetic, few obstructions"
+     ],
+     [
+      "Obstacles",
+      "Worked around",
+      "Flown over; needs clearance",
+      "Nozzles, stiffeners and wind girders stop it"
+     ],
+     [
+      "Weather",
+      "Moderately sensitive",
+      "Very sensitive to wind [4]",
+      "Less sensitive"
+     ],
+     [
+      "Small pits",
+      "Found by eye and probed",
+      "Easily missed",
+      "Found if inside the scanned strip"
+     ],
+     [
+      "Follow-up",
+      "Immediate",
+      "Needs a person later [4]",
+      "Often needs a person later"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "code",
+   "h2": "Where API 653 stands",
+   "paragraphs": [
+    "API 653 calls for routine in-service inspection, an external visual inspection by an authorised inspector, ultrasonic thickness measurement and internal inspection. Inspenet summarises the normal external limits as five years for the visual and fifteen for ultrasonic thickness [2]. It points out that the standard does not mention drones or robots for visual inspection, and that observed items must still be evaluated by an authorised inspector [2].",
+    "That does not prohibit remote tools. It means that the inspector has to be able to stand behind the result. Before mobilising, agree in writing which readings the drone will supply, how the inspector will review images and A-scans, and what triggers hands-on follow-up. If a state regulator or insurer has a say, ask them too.",
+    "The API's position on personnel is unchanged by the vehicle. The person who evaluates the A-scan should be qualified in ultrasonic testing under the employer's [written practice](https://atlantisndt.com/ndt-written-practice-development), whoever flies. Drone pilots in the US also need the proper FAA authorisation for commercial work."
+   ]
+  },
+  {
+   "id": "hazard",
+   "h2": "Flying in hazardous areas",
+   "paragraphs": [
+    "Most tanks worth inspecting contain something flammable. The ASNT article describes drones with an integrated gas monitor working under hot work permits in Class 1 Division 2 areas [3]. The aircraft itself is generally not explosion-proof, so the permit relies on monitoring, wind, stand-off and the ability to land at once.",
+    "Crawlers face similar rules. Electrical area classification limits robot use at many tank sites [2]. A tethered crawler with a purged or certified housing may be accepted where a battery drone is not."
+   ],
+   "bullets": [
+    "Survey vents, seals and roof fittings first. These are the likely gas sources.",
+    "Set a gas level at which the flight stops, and a landing point upwind.",
+    "Consider loss of control: where will the aircraft fall, and what is underneath it?",
+    "Keep spare batteries away from the classified area.",
+    "Check radio interference and magnetic effects close to large steel walls."
+   ]
+  },
+  {
+   "id": "uses",
+   "h2": "Good and poor applications",
+   "paragraphs": [
+    "Good uses include upper shell courses of large tanks, stacks, flare structures, the undersides of elevated vessels, ship hull sides and hold frames, and coated structural steel at height. The common thread is general corrosion, reasonable coating and a high cost of access.",
+    "Poor uses include heavily scaled or insulated surfaces, hot surfaces above the couplant's range, small local pits, congested pipe racks and weld inspection for cracks. The AWS article describes drones as screening tools and says direct access to welds is still needed in many cases [4]. For insulated lines, a screening method such as [pulsed eddy current](/blog/pulsed-eddy-current-testing-cui-guide) may answer the question better.",
+    "Thermal cameras and LiDAR extend the value of a flight. LiDAR can record deformation and settlement [4], and thermal imaging can show wet insulation or product level. One mobilisation can collect several types of data if it is planned that way."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "How to judge the cost",
+   "paragraphs": [
+    "Compare complete jobs. A drone quote that looks high against a day rate for a UT technician may look low against scaffold, rope crew and lost production. On the other hand, if the scaffold is going up anyway for coating repair, the drone adds cost and removes nothing.",
+    "A simple test uses three numbers: the cost of access without the drone, the share of points the drone can reach, and the cost of follow-up on what it finds. Suppose scaffolding costs 40,000 dollars. The drone job costs 9,000 and is expected to leave 20 percent of the points needing a lift at 6,000. The remote route costs 15,000 and saves 25,000. If findings mean the full scaffold goes up regardless, the remote route has cost 9,000 extra but may have allowed better planning. These figures are only an illustration; use your own quotes.",
+    "Throughput claims need the same care. \"Several hundred measurements per hour\" is quoted for coated surfaces in relatively good condition [3], by a vendor. Ask for a figure from a job like yours."
+   ]
+  },
+  {
+   "id": "procedure",
+   "h2": "What the procedure and report should contain",
+   "paragraphs": [
+    "[Procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development) is worth doing properly the first time, because clients will ask for it. A Level III should approve it after a comparison trial: twenty or thirty locations measured by the remote tool and by hand, with the differences reported. ASTM E797 remains a useful basis for the ultrasonic part [5]."
+   ],
+   "bullets": [
+    "Equipment: aircraft or crawler, probe, frequency, couplant or dry coupling, gauge and software version.",
+    "Verification on a step block before the first flight, after any battery or probe change and at the end.",
+    "Coating correction: echo-to-echo mode or a measured coating thickness.",
+    "Location method, with stated position uncertainty.",
+    "Acceptance of a reading: minimum contact time and a clear back-wall echo. The published tests held stable contact for over 2.5 seconds [1].",
+    "Wind limit, rain limit and surface temperature limit.",
+    "Which readings were attempted and failed. Gaps are results as well.",
+    "Stored A-scans for every reported value, linked to a drawing.",
+    "Follow-up list with the reason for each location."
+   ]
+  },
+  {
+   "id": "future",
+   "h2": "What is likely to change",
+   "paragraphs": [
+    "Position accuracy will improve with sensors that measure against the surface itself, which the Strathclyde authors identify as future work [1]. Codes will also need to catch up; Inspenet's author expects API 653 and regulations to adapt [2]. For now the best results come from combining tools: a drone for quick overview and spot readings, a crawler for strips at the worst areas and a technician for the places where a decision depends on a few tenths of a millimetre.",
+    "Service companies adding remote inspection can keep aircraft, probes and gauges in the free [equipment tracker](/free-tools/equipment-tracker) and plot shell readings on a 3D model with [digital twin reporting](/digital-twin-reporting/storage-tank-digital-twin). Tank owners can compare providers with the [NDT RFQ builder](/tools/ndt-rfq-builder)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How accurate is a UT drone?",
+   "a": "In laboratory tests a research drone had a mean absolute thickness error of about 0.1 mm [1]. Field accuracy depends on wind, surface and coating, so ask for a comparison trial."
+  },
+  {
+   "q": "Does API 653 allow drones?",
+   "a": "It does not specifically address them for visual inspection [2]. They can assist, but an authorised inspector must evaluate the findings."
+  },
+  {
+   "q": "Can drones inspect welds?",
+   "a": "They can screen welds visually. Follow-up with direct access is still needed in many cases [4]."
+  },
+  {
+   "q": "Can UT drones be flown near flammable tanks?",
+   "a": "Some are used in Class 1 Division 2 areas with gas monitoring and a hot work permit [3]. Each site must approve its own arrangement."
+  },
+  {
+   "q": "What is better, a drone or a crawler?",
+   "a": "A drone for quick spot readings in many places at height. A crawler for continuous scans and corrosion maps on magnetic steel with few obstacles."
+  },
+  {
+   "q": "Do drone inspections need a qualified NDT technician?",
+   "a": "Yes. The pilot flies; a person qualified in ultrasonic testing should assess the A-scans and accept or reject readings."
+  }
+ ],
+ "related": [
+  {
+   "label": "CML selection guide",
+   "href": "/blog/cml-selection-and-thickness-monitoring-locations"
+  },
+  {
+   "label": "API 653 shell thickness",
+   "href": "/blog/api-653-shell-minimum-thickness-explained"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Storage tank digital twin",
+   "href": "/digital-twin-reporting/storage-tank-digital-twin"
+  },
+  {
+   "label": "UT thickness calculator",
+   "href": "/tools/ut-thickness"
+  },
+  {
+   "label": "AI defect recognition",
+   "href": "/blog/ai-automated-defect-recognition-radiography-ndt"
+  }
+ ],
+ "references": [
+  {
+   "title": "Watson et al., Deployment of Contact-Based Ultrasonic Thickness Measurements using Over-Actuated UAVs",
+   "url": "https://core.ac.uk/download/384213373.pdf"
+  },
+  {
+   "title": "Inspenet — Tank inspections using drones and robots: the good, the bad, and the not yet",
+   "url": "https://inspenet.com/en/?p=285527"
+  },
+  {
+   "title": "ASNT blog — UT drones in material evaluation: exterior UT inspections of aboveground storage tank shells",
+   "url": "https://www.asnt.org/standards-publications/blog/ut-drones-in-material-evaluation-automated-exterior-ut-inspections-of-aboveground-storage-tank-shells-in-class-1-division-2-atex-zone-2-hazardous-locations"
+  },
+  {
+   "title": "AWS Inspection Trends — Applications of Drones in Nondestructive Examination (August 2024)",
+   "url": "https://www.aws.org/magazines-and-media/inspection-trends/it-aug-24-feature-01-hay"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method (scope)",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ]
+}

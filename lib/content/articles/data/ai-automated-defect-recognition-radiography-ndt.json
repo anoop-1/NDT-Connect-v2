@@ -1,0 +1,263 @@
+{
+ "slug": "ai-automated-defect-recognition-radiography-ndt",
+ "title": "AI in NDT: What Automated Defect Recognition Can Do in Radiography, and How to Qualify It",
+ "metaTitle": "AI Defect Recognition in Radiography: NDT Results & Limits",
+ "description": "What AI defect recognition achieves on weld radiographs, with published detection and false call figures, and how to qualify it using ENIQ guidance.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Digital NDT",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Automated defect recognition (ADR) uses software, now usually machine learning, to detect, measure and evaluate indications such as pores, cracks and inclusions in NDT images [1]. Published trials on aerospace weld radiographs show pores of around **0.6 mm found reliably** [2], with a true positive rate of 83 percent overall and 96 percent for the larger half of indications [3]. It works today as an **inspector's aid**. Using it to accept or reject work needs a formal qualification with independent test data, a frozen model and probability of detection evidence [4].",
+ "keyTakeaways": [
+  "In a field deployment AI did not cut inspection time, because inspectors still reviewed every area [3].",
+  "Cracks are the weak point: one leading study had only four real cracks in its data [2].",
+  "Qualification data must never overlap with training data [4].",
+  "A model that keeps learning after approval is no longer the model you qualified [4].",
+  "Start collecting images with reliable decisions now; typical networks need thousands [1]."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What automated defect recognition means",
+   "paragraphs": [
+    "The idea is older than the current wave of AI. Automated defect recognition detects, measures and evaluates indications against inspection criteria [1]. Early systems used fixed rules on castings that always sat in the same position. The automotive industry has used them widely for years [1].",
+    "Machine learning changed the reach of the method. A network trained on labelled images can cope with the changing background of a weld, where a rule-based system would drown in false calls. The same approach is being applied to ultrasonic, phased array, eddy current and visual data. Radiography is the clearest example because the raw data is already a picture.",
+    "It helps to separate two uses. In assisted recognition, the software supports the person by cross-checking or pointing at areas [1]. In automated evaluation, the software's decision stands without anyone looking. Almost everything that works in the field today is the first kind. Many sales presentations describe the second."
+   ]
+  },
+  {
+   "id": "evidence",
+   "h2": "What published trials show",
+   "paragraphs": [
+    "Two linked papers on aerospace welds give a rare look at both development and real use. The first trained a network on 223 computed radiographs containing about 3,500 labelled indications, mostly pores [2]. With all the data and a combination of real and virtual flaws, the size found with 90 percent probability at 95 percent confidence was 0.6 mm in the worst case [2].",
+    "The second describes deployment. The system analysed 451 radiographs automatically and produced 10,037 indications. The overall true positive rate was 83 percent, with 0.13 false calls per image patch. For the larger half of indications the figures were 96 percent and 0.02 [3]. Large things were found reliably; small things near the detection limit were not."
+   ],
+   "table": {
+    "caption": "Published results for one AI system on aerospace weld radiographs",
+    "head": [
+     "Measure",
+     "Result",
+     "What it means in practice"
+    ],
+    "rows": [
+     [
+      "Detectable size (a90/95), all training data",
+      "0.6 mm worst case [2]",
+      "Good for pores in this product, not a general figure"
+     ],
+     [
+      "Detectable size with 1.5 percent of data",
+      "0.75 mm with combined augmentation, 1.44 mm with standard [2]",
+      "Virtual flaws reduce the data needed"
+     ],
+     [
+      "True positive rate, all indications",
+      "83 percent [3]",
+      "About one in six missed, mostly small"
+     ],
+     [
+      "True positive rate, larger half",
+      "96 percent [3]",
+      "Strong where size matters more"
+     ],
+     [
+      "Processing time per radiograph",
+      "4 to 8 seconds [3]",
+      "Fast enough to run beside the inspector"
+     ],
+     [
+      "Inspector time saved",
+      "None reported [3]",
+      "Process has to change before time is saved"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "time",
+   "h2": "Why it did not save time, and why that matters",
+   "paragraphs": [
+    "The deployment paper is honest about the outcome: the tool did not reduce inspection time, since inspectors still reviewed every area by hand [3]. The authors suggest that larger savings need further automation, such as having people review only the radiographs flagged as unacceptable [3]. That step requires a much stronger case that the software misses nothing important.",
+    "So if you are writing a business case, do not start with labour savings. Better early benefits are consistency between shifts, a second look on every film, faster training feedback for new interpreters and trend data. In the same study, indication statistics showed a large-scale fall in larger indications over time and identified one weld with about six times more indications than others [3]. That is information a welding engineer can act on."
+   ]
+  },
+  {
+   "id": "cracks",
+   "h2": "The crack problem",
+   "paragraphs": [
+    "Most training sets are full of pores because most welds are. Cracks are rare, and they are the flaws that matter most. In the first study only four real cracks were available, with five manufactured thermal fatigue cracks used to create virtual flaws [2]. No detection claim for cracks can rest on that.",
+    "The physics is a further limit. Radiography detects cracks poorly unless they are roughly in line with the beam [5]. If a crack leaves no contrast on the image, no software can find it. AI improves reading. It does not improve the exposure. Where planar flaws drive the risk, an ultrasonic method is still the better tool, as our [ultrasonic vs radiographic testing comparison](/compare/ultrasonic-testing-vs-radiographic-testing) explains.",
+    "Ask any supplier one question early: how many real cracks, from how many different parts, are in your test data? A vague answer is an answer."
+   ]
+  },
+  {
+   "id": "qualify",
+   "h2": "How to qualify a machine learning system",
+   "paragraphs": [
+    "The most useful public document is ENIQ Recommended Practice 13, written for in-service inspection of nuclear plant, with principles that can be applied elsewhere [4]. Its approach fits what NDT people already do for procedures and personnel.",
+    "The frozen version rule surprises people from the software world, who expect constant improvement. ENIQ describes a workable arrangement: the qualified model stays fixed in service while a second copy learns from new data and becomes the candidate for the next qualified revision [4]."
+   ],
+   "bullets": [
+    "Define the use. The qualification needed depends on whether the model screens, alerts or decides [4].",
+    "Separate the data. The test set must contain nothing from the training set, and the qualification set is controlled by the qualification body and used for nothing else [4].",
+    "Run blind trials, so that neither the model nor the operator has prior information [4].",
+    "Freeze the software. Learning stops before qualification, and the version is recorded and controlled [4].",
+    "Measure with probability of detection, ROC curves or another suitable metric, and report false calls with it [4].",
+    "Explain any simulated or augmented data and justify its use [4].",
+    "Qualify even an advisory tool, because its alerts influence the person using it [4]."
+   ]
+  },
+  {
+   "id": "human",
+   "h2": "The inspector's role: neither rubber stamp nor sceptic",
+   "paragraphs": [
+    "Studies cited in the deployment paper show two opposite failures when people check automated results: relying on them too much and distrusting them too much [3]. Both waste the tool. The first hides its misses; the second doubles the work.",
+    "Procedure design can reduce the problem. Let the inspector interpret the image first and show the software's marks afterwards, so that the first reading is independent. Record disagreements and have a [Level III review](https://atlantisndt.com/consulting/ndt-consulting-level-iii) a sample every month. Track false calls, because a rising rate can be an early sign that something has changed [4]: a new film type, a different exposure, a new weld geometry.",
+    "Repeated false calls on the same feature deserve attention. In the deployment, two welds showed a high share of false indications because one piece of geometry was misread every time [3]. People soon learn to ignore such marks, and then they ignore real ones beside them.",
+    "Responsibility does not move. The certified interpreter signs the report under the employer's [written practice](https://atlantisndt.com/ndt-written-practice-development), and the software is one of the tools used. Say so in the procedure."
+   ]
+  },
+  {
+   "id": "data",
+   "h2": "Getting your data ready",
+   "paragraphs": [
+    "Typical networks need thousands of images for training and verification, and Materials Evaluation advises companies to collect and archive X-ray images with the decisions and flaw classifications attached [1]. Most NDT companies have the images. Few have them in a usable form.",
+    "Good digital records pay off even if you never train a model. They support audits, trend analysis and disputes. The free [digital NDT reporting tool](/free-tools/digital-ndt-reporting) on NDT-Connect is a simple way to move from paper to structured records."
+   ],
+   "bullets": [
+    "Keep raw images in a standard format such as DICONDE, not screenshots or compressed exports.",
+    "Store the exposure data: energy, source, detector, geometry and image quality indicator result.",
+    "Record the decision, flaw type, location and the interpreter for each indication.",
+    "Get a second reading on a sample, because labels are subjective and practice differs between organisations [3].",
+    "Keep rejected and repaired welds as well as accepted ones, along with what the repair found.",
+    "Check contracts and confidentiality. Client images may not be yours to train on."
+   ]
+  },
+  {
+   "id": "where",
+   "h2": "Where AI helps first, and where to wait",
+   "paragraphs": [
+    "Good early candidates share three features: high volume, a stable product and common flaw types. Castings, small-bore tube welds, repetitive pipe spools and corrosion mapping data all fit. The value comes from consistency over thousands of similar images.",
+    "Poor candidates are one-off jobs, changing geometries, mixed materials and applications where the critical flaw is rare. Field radiography on a turnaround has many of these. A tool that performed well in a shop on one weld type should be treated as unproven on site.",
+    "Phased array and TOFD data are promising because encoded files are large and repetitive, and analysis takes a lot of time. The same qualification rules apply. A corrosion map is an easier starting point than a weld, because the software only has to pick the back wall correctly, and errors are easy to spot against neighbouring points."
+   ]
+  },
+  {
+   "id": "buying",
+   "h2": "Questions for a supplier",
+   "paragraphs": [
+    "The last question matters most. A small trial on fifty of your own images with known answers will teach you more than any brochure. Do not give the supplier the answers in advance."
+   ],
+   "bullets": [
+    "What product, material and thickness was the model trained on, and how close is that to mine?",
+    "How many independent parts are in the test set, and who controlled it?",
+    "What is the a90/95 value for each flaw type, and what is the false call rate at that setting?",
+    "Is the model frozen in service, and how will I be told about a new version?",
+    "Can the threshold be changed, by whom, and is each change logged?",
+    "Where are my images processed and stored, and are they used for training?",
+    "What does the system do when it receives an image outside its range?",
+    "Will you support a blind trial on my own parts?"
+   ]
+  },
+  {
+   "id": "start",
+   "h2": "A sensible first project",
+   "paragraphs": [
+    "Pick one product with steady volume. Collect three to six months of images with decisions. Run the software silently, so that nobody acts on it, and compare its output with the inspectors' reports. Look at every disagreement with a Level III. Some will be the software's misses, some false calls, and some will be flaws the people missed.",
+    "After that, let inspectors see the marks as a second reading. Measure detection, false calls and time again. Only then consider reducing human review on low-risk items, with the client's written agreement and a qualification to support it.",
+    "Companies without an in-house Level III can use outside Level III consulting for the procedure, the blind trial and the monthly review. That independent eye also helps when a client asks who checked the AI. Write down the outcome of each stage, including the disappointing results, because a client will trust a record that shows where the tool failed."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can AI replace NDT inspectors?",
+   "a": "Not on present evidence. In a published deployment it worked as an aid, and inspectors still reviewed every area [3]. Decisions remain with certified personnel."
+  },
+  {
+   "q": "How accurate is AI on weld radiographs?",
+   "a": "One system reported an 83 percent true positive rate overall and 96 percent for the larger half of indications [3]. Results apply to that product and image type only."
+  },
+  {
+   "q": "What is ADR in NDT?",
+   "a": "Automated defect recognition: software that detects, measures and evaluates indications against criteria [1]. Assisted defect recognition is the version in which a person makes the final decision."
+  },
+  {
+   "q": "Is there a standard for qualifying AI in NDT?",
+   "a": "ENIQ Recommended Practice 13 gives guidance for machine learning in inspection qualification [4]. Check whether your sector or client has added its own requirements."
+  },
+  {
+   "q": "How many images are needed to train a model?",
+   "a": "Typically thousands [1]. Virtual flaws can reduce the need: one study held detectable size to 0.75 mm with 1.5 percent of its data [2]."
+  },
+  {
+   "q": "Can AI find cracks in radiographs?",
+   "a": "Sometimes, if the crack shows on the image. Evidence is thin because real cracks are scarce in training data [2], and radiography itself misses cracks that are not aligned with the beam [5]."
+  }
+ ],
+ "related": [
+  {
+   "label": "Radiographic testing",
+   "href": "/methods/radiographic-testing"
+  },
+  {
+   "label": "Ultrasonic vs radiographic testing",
+   "href": "/compare/ultrasonic-testing-vs-radiographic-testing"
+  },
+  {
+   "label": "NDT report templates by method",
+   "href": "/blog/ndt-report-templates-by-method"
+  },
+  {
+   "label": "Penetrameter (IQI)",
+   "href": "/glossary/penetrameter"
+  },
+  {
+   "label": "UT drones and robots",
+   "href": "/blog/ut-drones-robotic-crawlers-thickness-inspection"
+  },
+  {
+   "label": "TFM and FMC guide",
+   "href": "/blog/tfm-fmc-phased-array-weld-inspection-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "Materials Evaluation, July 2020 — NDT 4.0: Opportunity or Threat?",
+   "url": "https://source.asnt.org/me-2020-07/97"
+  },
+  {
+   "title": "Tyystjärvi et al., Automated defect detection in digital radiography of aerospace welds using deep learning, Welding in the World (2022)",
+   "url": "https://acris.aalto.fi/ws/portalfiles/portal/81293150/Tyystj_rvi2022_Article_AutomatedDefectDetectionInDigi.pdf"
+  },
+  {
+   "title": "Tyystjärvi et al., Deploying Machine Learning for Radiography of Aerospace Welds, J Nondestruct Eval 43, 24 (2024)",
+   "url": "https://link.springer.com/article/10.1007/s10921-023-01041-w"
+  },
+  {
+   "title": "ENIQ Recommended Practice 13 — Qualification of NDT Systems that Make Use of Machine Learning (Issue 1, June 2021)",
+   "url": "https://snetp.eu/wp-content/uploads/2021/06/ENIQ_RP13_Issue1.pdf"
+  },
+  {
+   "title": "US NRC, NUREG/CR-7204 — Applying Ultrasonic Testing in Lieu of Radiography for Volumetric Examination of Carbon Steel Piping",
+   "url": "https://www.nrc.gov/docs/ml1525/ml15253a674.pdf"
+  }
+ ]
+}

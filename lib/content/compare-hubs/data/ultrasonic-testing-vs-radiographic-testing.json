@@ -1,0 +1,308 @@
+{
+ "slug": "ultrasonic-testing-vs-radiographic-testing",
+ "methodA": "Ultrasonic Testing",
+ "methodB": "Radiographic Testing",
+ "shortA": "UT",
+ "shortB": "RT",
+ "updated": "2026-12-25",
+ "title": "Ultrasonic Testing vs Radiographic Testing: Which Finds More Weld Defects, and Which Should You Specify?",
+ "metaTitle": "UT vs RT: Ultrasonic vs Radiographic Testing of Welds",
+ "description": "UT vs RT for welds: which finds cracks, lack of fusion, porosity and slag, plus thickness, safety, records, cost and when codes let UT replace radiography.",
+ "quickAnswer": "Choose **ultrasonic testing (UT)** when planar flaws such as cracks and lack of fusion are the main risk, when the wall is thick, when flaw height matters or when you cannot clear the area for radiation. Choose **radiographic testing (RT)** when you need a permanent image, when porosity and slag are the main concern, or when the wall is thin and the geometry awkward. A study for the US Nuclear Regulatory Commission puts it simply: radiography is generally better for volumetric flaws and ultrasound for planar flaws [1]. Neither finds everything, and critical welds sometimes get both.",
+ "keyFacts": [
+  {
+   "label": "Best at",
+   "value": "UT: planar flaws such as cracks and lack of fusion. RT: volumetric flaws such as slag and porosity [1]."
+  },
+  {
+   "label": "Access",
+   "value": "UT needs one side with room for the probe; RT needs the source on one side and film or detector on the other."
+  },
+  {
+   "label": "Radiation",
+   "value": "UT none. RT falls under 10 CFR Part 34 in the US for sealed sources, including a two-person rule in the field [2]."
+  },
+  {
+   "label": "Record",
+   "value": "RT gives an image. Encoded UT stores data; manual UT leaves mainly a written report [1]."
+  },
+  {
+   "label": "Manual UT sizing",
+   "value": "About ±2 mm for a competent operator [3]."
+  },
+  {
+   "label": "Code status",
+   "value": "UT in place of RT is allowed only where the governing code or client says so."
+  }
+ ],
+ "matrix": {
+  "caption": "Ultrasonic testing vs radiographic testing: practical comparison for weld inspection",
+  "rows": [
+   [
+    "Cracks",
+    "Strong when the beam meets the crack near square [1]",
+    "Weak unless the crack runs roughly parallel to the beam [1]"
+   ],
+   [
+    "Lack of fusion",
+    "Strong; probe angle is chosen to suit the bevel",
+    "Often missed when tight and angled"
+   ],
+   [
+    "Porosity and slag",
+    "Detected, but typing is less certain and small pores may be missed [1]",
+    "Strong; shape and distribution are visible [1]"
+   ],
+   [
+    "Flaw height and depth",
+    "Measured directly",
+    "Not available from a single exposure"
+   ],
+   [
+    "Wall thickness",
+    "Suits thick sections; thin walls need special procedures",
+    "Suits thin and medium walls; exposure time climbs with thickness"
+   ],
+   [
+    "Effect on other work",
+    "None beyond the work area",
+    "Area cleared; often night shift"
+   ],
+   [
+    "Surface preparation",
+    "Clean, smooth scanning surface and couplant",
+    "Little needed, but irregularities can mask flaws"
+   ],
+   [
+    "Coarse-grained welds",
+    "Difficult; needs special probes and demonstration",
+    "Less affected by grain"
+   ],
+   [
+    "Record",
+    "Digital data if encoded [1]",
+    "Film or digital image, easy to review later"
+   ],
+   [
+    "Result time",
+    "Immediate with manual UT; hours for encoded analysis",
+    "After processing; quicker with digital detectors"
+   ],
+   [
+    "Skill dependence",
+    "High during scanning [3]",
+    "High during interpretation and set-up"
+   ]
+  ]
+ },
+ "chooseA": [
+  "Cracks or lack of fusion are the flaws you most need to find [1].",
+  "You need flaw height and depth for a fitness-for-service assessment.",
+  "The wall is thick enough that exposure times would be long.",
+  "The site cannot be cleared for radiation, or work has to continue around the inspection.",
+  "Only one side of the component can be reached."
+ ],
+ "chooseB": [
+  "The specification calls for radiography and gives no ultrasonic alternative.",
+  "Porosity, slag or shrinkage in castings is the main concern [1].",
+  "The pipe is thin or small in diameter, and a UT procedure has not been demonstrated on it.",
+  "The client wants an image that a third party can re-read years later.",
+  "The weld metal is coarse-grained and no qualified ultrasonic procedure exists."
+ ],
+ "sections": [
+  {
+   "id": "physics",
+   "h2": "Why the two methods see different flaws",
+   "paragraphs": [
+    "Radiography measures how much radiation gets through. A pore or slag inclusion removes metal from the path, so more radiation arrives and the image darkens there. A tight crack removes almost nothing unless the beam runs along it. That is why the angle between beam and flaw decides whether a crack shows.",
+    "Ultrasonic testing measures reflection. A sound pulse travels through the steel and returns from any boundary that faces it. A smooth crack or an unfused bevel is an excellent reflector when hit close to square. A small round pore scatters sound in all directions and returns only a little. The NRC study summarises the pattern: radiography detects cracks poorly unless they are roughly parallel to the beam, and ultrasound detects planar flaws best when they are roughly perpendicular to it [1].",
+    "The two methods therefore fail in opposite ways. That is good news for critical work, since each covers the other's blind spot. It also means that agreement between them should not be expected. A weld that fails RT for porosity may pass UT, and a weld that passes RT may show lack of fusion with UT."
+   ]
+  },
+  {
+   "id": "evidence",
+   "h2": "What a controlled comparison found",
+   "paragraphs": [
+    "Pacific Northwest National Laboratory compared phased array UT with radiography on carbon steel welds with implanted flaws. The phased array found all but two of the planar flaws seen by digital radiography, and found 5 implanted and 32 unplanned planar flaws that radiography missed [1].",
+    "The result for rounded flaws was the reverse. Phased array missed all but one of the intended volumetric flaws, and 35 unplanned ones that radiography found, most of them under about 4 mm [1]. The authors suspected that the amplitude threshold was the reason [1]. That is worth remembering when a specification sets a recording level.",
+    "Access counted heavily. With scanning from both sides and the weld crown removed, detection was comparable to or better than radiography. With single-side access and the crown left on, it was worse [1]. The sample was small and limited to fine-grained carbon steel, and the authors warn against applying the results to other materials [1]."
+   ]
+  },
+  {
+   "id": "replace",
+   "h2": "Can UT replace RT?",
+   "paragraphs": [
+    "Sometimes, and only with permission from the governing code, the client or both. The reasons for wanting it are practical: no exclusion zone, faster turnaround and better information on planar flaws. The conditions are usually an encoded technique, a written procedure demonstrated on representative flaws, qualified personnel and acceptance criteria written for ultrasonics.",
+    "Acceptance criteria cause the most confusion. Radiographic criteria are based on the type and length of an image. Ultrasonic criteria based on fracture mechanics need height, length and position. The NRC study points out that the two approaches do not match, and that sorting flaws into planar and volumetric types from ultrasonic data is subjective [1]. Settle this before the first weld, because applying a radiographic table to ultrasonic data leads to arguments.",
+    "There are precedents. US regulators accepted ultrasonic examination as an alternative to radiography on LNG tank welds after waivers in 2007 [4], with calibration checks every eight hours and records kept for the life of the facility [5]. Our [LNG terminal guide](/blog/lng-export-terminal-ndt-inspection-guide) covers that case.",
+    "Once the switch is agreed, do not run both methods on the same welds and take the worse result, unless that is what the contract says. It raises the repair rate without a clear gain in quality."
+   ]
+  },
+  {
+   "id": "safety",
+   "h2": "Radiation changes the whole job",
+   "paragraphs": [
+    "Industrial radiography with sealed sources in the US is governed by 10 CFR Part 34 or matching state rules. Radiographers need training, on-the-job experience and certification, and at least two qualified people must be present in the field [2]. The area is cleared, survey meters are used and doses are recorded.",
+    "The cost of that goes beyond the crew. Every exposure stops nearby work. In a turnaround or a busy shop that lost time may exceed the price of the inspection. The [safe distance calculator](/tools/radiation-safe-distance) gives a feel for how large the area can be.",
+    "Ultrasonic testing has no comparable hazard. Its access problem is different: the scanning surface must be clean and smooth, with enough room beside the weld for the probe to move through the full skip distance."
+   ]
+  },
+  {
+   "id": "thickness",
+   "h2": "Thickness, material and geometry",
+   "paragraphs": [
+    "Thick steel favours ultrasound. Sound crosses 100 mm of fine-grained steel with little trouble, while gamma exposures become long and contrast falls. Thin steel favours radiography. Below about 6 to 8 mm, ordinary ultrasonic weld procedures struggle with short sound paths, near-surface dead zones and signals from the weld root. Phased array procedures for thin pipe exist but need demonstration.",
+    "Grain matters as well. Attenuation in ordinary 4 MHz work on steel is only about 0.02 to 0.03 dB per millimetre, but larger grains increase scattering [3]. Cast stainless and nickel weld metal can turn an ultrasonic screen into noise. Radiography is less affected.",
+    "Geometry can settle the question. Nozzles, tees and flange welds often prevent a full ultrasonic scan. They also make film placement difficult. Draw the joint, mark the probe positions and film positions, and see which one covers the volume."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "Comparing cost and schedule fairly",
+   "paragraphs": [
+    "Day rates mislead. Compare the complete cost per accepted weld, including lost time, repairs, film or data analysis and re-examination.",
+    "For a handful of small-bore welds, radiography is often cheaper. For hundreds of similar medium or thick welds on a live site, encoded ultrasonics usually wins. Between those two, ask for both prices using the same weld list. The [NDT inspection cost guide](/blog/ndt-inspection-cost-guide) lists typical items."
+   ],
+   "table": {
+    "caption": "Cost factors that are often left out of a UT vs RT quote",
+    "head": [
+     "Factor",
+     "Effect on UT",
+     "Effect on RT"
+    ],
+    "rows": [
+     [
+      "Set-up and demonstration",
+      "High for encoded methods, spread over the job",
+      "Low; established techniques"
+     ],
+     [
+      "Interruption of other work",
+      "Small",
+      "Large where the area must be cleared"
+     ],
+     [
+      "Number of welds",
+      "Encoded UT improves with volume",
+      "Steady per joint"
+     ],
+     [
+      "Surface preparation",
+      "Weld caps and spatter may need dressing",
+      "Usually less"
+     ],
+     [
+      "Repair feedback",
+      "Depth given, so the welder grinds from the right side",
+      "Position along the weld, but no depth"
+     ],
+     [
+      "Storage",
+      "Data files",
+      "Film store, or images"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "people",
+   "h2": "People, procedures and records",
+   "paragraphs": [
+    "Both methods depend on skill, at different points. TWI calls the operator's skill, competence and integrity the most important factors for accurate and repeatable manual ultrasonic results [3]. In radiography the exposure is easier to standardise, and the judgement happens at the viewer.",
+    "The record differs too. A film can be read again by someone who was not there. A manual ultrasonic report cannot, because the signal is gone. Encoded ultrasonic data closes much of that gap, and the NRC study rates it far better than non-encoded UT for record keeping [1]. If auditability is the reason you prefer radiography, ask for encoded UT before ruling ultrasound out.",
+    "Whichever method is used, the technicians are qualified under the employer's [written practice](https://atlantisndt.com/ndt-written-practice-development), and a Level III approves the procedure. Companies without one use [outsourced Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) support for procedure approval and for deciding whether a substitution is technically justified. For background on image quality, see our [penetrameter page](/glossary/penetrameter), and for reflector standards the guide to [UT calibration blocks](/blog/ut-calibration-reference-blocks-guide)."
+   ]
+  },
+  {
+   "id": "specify",
+   "h2": "How to write it into a specification",
+   "paragraphs": [
+    "Send the draft to the people who will do the work before it goes out to tender. A radiographer will see at once that a source cannot be placed behind a certain nozzle, and an ultrasonic technician will notice that a weld has no scanning surface on one side. Changing a sentence at that stage is free. Changing it after the pipe is in place means a deviation request, a delay and usually a compromise.",
+    "A one-line instruction such as \"10 percent RT or UT\" lets the contractor pick whichever is least likely to find the likely flaw. The [weld NDE sampling planner](/tools/weld-nde-sampling-planner) helps to turn a risk ranking into percentages."
+   ],
+   "bullets": [
+    "Name the weld groups and the flaws that matter for each.",
+    "State the method, technique and extent for each group, with the code edition.",
+    "For ultrasound, require encoding where a permanent record is needed.",
+    "State the acceptance criteria that belong to that method.",
+    "Say who may approve a change from RT to UT, and what demonstration is required.",
+    "Define what happens after a reject: extra welds, extra percentage, welder requalification.",
+    "Require visual inspection before either method."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which is better, UT or RT?",
+   "a": "UT is generally better for planar flaws such as cracks and lack of fusion; RT for volumetric flaws such as slag and porosity [1]. The right choice depends on which flaw threatens the component."
+  },
+  {
+   "q": "Can ultrasonic testing replace radiography?",
+   "a": "Where the governing code or client allows it, usually with an encoded, demonstrated procedure and acceptance criteria written for UT. It is never automatic."
+  },
+  {
+   "q": "Does radiography detect cracks?",
+   "a": "Only when the crack is roughly parallel to the beam [1]. Tight or angled cracks are often missed."
+  },
+  {
+   "q": "Is UT cheaper than RT?",
+   "a": "For many similar medium or thick welds, often yes, because work continues around it. For a few small, thin welds, RT is often cheaper."
+  },
+  {
+   "q": "Which method is safer?",
+   "a": "UT uses no ionising radiation. RT is safe when controlled, but needs licensing, trained people and a cleared area [2]."
+  },
+  {
+   "q": "Why did a weld pass RT but fail UT?",
+   "a": "Most often because of a planar flaw, such as lack of fusion, that was at an angle to the beam. UT reflects from that face; RT barely registers it."
+  }
+ ],
+ "related": [
+  {
+   "label": "Radiography vs phased array",
+   "href": "/compare/radiographic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "Ultrasonic testing",
+   "href": "/methods/ultrasonic-testing"
+  },
+  {
+   "label": "Radiographic testing",
+   "href": "/methods/radiographic-testing"
+  },
+  {
+   "label": "Lack of fusion",
+   "href": "/glossary/lack-of-fusion"
+  },
+  {
+   "label": "RT exposure calculator",
+   "href": "/tools/rt-exposure-time"
+  },
+  {
+   "label": "Radiographic vs visual testing",
+   "href": "/compare/radiographic-testing-vs-visual-testing"
+  }
+ ],
+ "references": [
+  {
+   "title": "US NRC, NUREG/CR-7204 — Applying Ultrasonic Testing in Lieu of Radiography for Volumetric Examination of Carbon Steel Piping",
+   "url": "https://www.nrc.gov/docs/ml1525/ml15253a674.pdf"
+  },
+  {
+   "title": "eCFR — 10 CFR Part 34, Licenses for Industrial Radiography and Radiation Safety Requirements",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34"
+  },
+  {
+   "title": "TWI Job Knowledge 128 — Ultrasonic examination, part 2",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-2-128"
+  },
+  {
+   "title": "Federal Register, April 6, 2007 — Pipeline Safety: Grant of Waiver; Sabine Pass LNG",
+   "url": "https://regulations.justia.com/regulations/fedreg/2007/04/06/07-1706.html"
+  },
+  {
+   "title": "LII — 49 CFR 193.2321, Nondestructive tests",
+   "url": "https://www.law.cornell.edu/cfr/text/49/193.2321"
+  }
+ ]
+}

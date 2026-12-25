@@ -1,0 +1,258 @@
+{
+ "slug": "high-temperature-hydrogen-attack-htha-inspection-guide",
+ "title": "High Temperature Hydrogen Attack (HTHA): How to Find It, Which UT Technique Works and Why Inspection Alone Is Not Enough",
+ "metaTitle": "HTHA Inspection Guide: TOFD vs PAUT vs TFM Detection",
+ "description": "How to inspect for high temperature hydrogen attack: susceptible equipment, Nelson curve limits, and what AUBT, velocity ratio, TOFD, PAUT and TFM can detect.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Refinery damage mechanisms",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "High temperature hydrogen attack (HTHA) happens when hot, high-pressure hydrogen enters steel, reacts with its carbon to form methane and leaves voids, fissures and finally cracks [1]. The best current detection approach is **high-frequency array ultrasonics with full matrix capture and total focusing (TFM)**, with phased array as a backup and TOFD for screening [2]. Early damage is microscopic and localised, so a clean scan does not prove the steel is sound. The US Chemical Safety Board advises against relying on inspection to control HTHA and recommends replacing vulnerable carbon steel with more resistant alloys [3].",
+ "keyTakeaways": [
+  "HTHA can occur below the published carbon steel Nelson curve; the 2016 edition of API RP 941 reported 13 such failures [3].",
+  "Seven workers died at the Tesoro Anacortes refinery in 2010 when an HTHA-damaged exchanger ruptured [4].",
+  "Velocity ratio checks can miss shallow damage in thick walls [1].",
+  "Ten megahertz arrays found far more early indications than 5 MHz arrays in published trials [2].",
+  "Verify real operating temperature and hydrogen partial pressure before planning any inspection [3]."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What HTHA is and how it damages steel",
+   "paragraphs": [
+    "At elevated temperature hydrogen molecules split at the steel surface and atomic hydrogen diffuses into the wall. Above about 200 °C it can react with carbon in the steel. The reaction removes carbon, which weakens the metal, and produces methane [1]. Methane molecules are too large to diffuse out. They collect at grain boundaries and inclusions, and pressure builds inside tiny cavities.",
+    "Those cavities link into microfissures, the fissures join into cracks, and the wall loses strength and ductility without necessarily losing any thickness. That last point is what makes HTHA dangerous. A thickness survey can report full wall on a vessel that is close to failure.",
+    "The severity depends on temperature, hydrogen partial pressure, the stability of the carbides in the steel, residual and applied stress, grain size, weld type and time in service [1]. Chromium and molybdenum form stable carbides that hold on to the carbon, which is why chrome-moly steels resist HTHA better than plain carbon steel.",
+    "HTHA should not be confused with low temperature hydrogen damage. Hydrogen-induced cracking and blistering in wet sour service occur near room temperature through a different route [1]. The ultrasonic images can look similar, so the process conditions are part of the diagnosis."
+   ]
+  },
+  {
+   "id": "anacortes",
+   "h2": "The accident that changed how the industry looks at HTHA",
+   "paragraphs": [
+    "In April 2010 a heat exchanger ruptured at the Tesoro refinery in Anacortes, Washington, during start-up of a naphtha hydrotreater. Seven workers died [4]. The Chemical Safety Board concluded that HTHA had severely cracked and weakened the carbon steel of an exchanger that was around forty years old [3].",
+    "The most uncomfortable finding concerned prediction. The CSB's reconstruction indicated that the failed section had probably operated below the applicable Nelson curve, in the region regarded as safe [4]. It also found that actual operating data was not readily available for the equipment [4]. The inspection programme had been designed around a risk that the design chart said was not there.",
+    "For inspection planners the lesson is direct. Whether to look for HTHA, and how hard to look, cannot rest on design conditions and a chart alone."
+   ]
+  },
+  {
+   "id": "nelson",
+   "h2": "Nelson curves: useful, but not a guarantee",
+   "paragraphs": [
+    "API RP 941 is the industry document for judging susceptibility. Its Nelson curves plot temperature against hydrogen partial pressure and are drawn beneath known HTHA cases, using process data that companies reported voluntarily [3]. The curves are therefore a record of experience, not a calculated limit.",
+    "The eighth edition, issued in 2016, added a separate curve for carbon steel welds without post-weld heat treatment, after 13 further failures were reported below the older curve [3]. The CSB still regarded the change as inadequate, noting that the new curve leaves out some of the conditions at Tesoro, and closed its recommendation to API as an unacceptable action [3]. An addendum to RP 941 published in 2020 recognised newer ultrasonic array techniques [2]. Use the current edition and check later addenda.",
+    "The CSB's own guidance is more conservative than a chart reading. It advises owners to identify all carbon steel equipment in hydrogen service whose failure could cause harm, verify the actual hydrogen partial pressure and temperature, and replace carbon steel operating above 400 °F and above 50 psia hydrogen partial pressure [3]."
+   ]
+  },
+  {
+   "id": "where",
+   "h2": "Which equipment to put on the list",
+   "paragraphs": [
+    "Typical candidates are in units that combine heat and hydrogen: hydrotreaters, hydrocrackers, catalytic reformers and hydrogen plants. Look at exchangers, their channels and nozzles, piping between exchangers, reactors and any section where the temperature is higher than the design documents suggest.",
+    "Actual conditions matter more than the data sheet. Fouled exchangers, changed feeds and bypassed equipment all move the metal temperature. If there is no thermocouple near the hot end, ask process engineering for a calculated profile and its uncertainty."
+   ],
+   "bullets": [
+    "Carbon steel and carbon-half-moly equipment in hydrogen service. Early failures in the half-moly grade are one reason the older curves came into doubt [1].",
+    "Welds that did not receive post-weld heat treatment, because residual stress and hard heat-affected zones make attack more likely.",
+    "The hot end of exchangers in series, where fouling can push the real temperature above the design value.",
+    "Equipment that has been re-rated, moved to new service or run at higher severity than when it was built.",
+    "Clad or lined vessels where the condition of the lining is uncertain."
+   ]
+  },
+  {
+   "id": "techniques",
+   "h2": "How each ultrasonic technique performs",
+   "paragraphs": [
+    "Older guidance leaned on manual methods. Velocity ratio compares shear and longitudinal wave travel times. Undamaged steel gives a ratio of about 0.55; higher values suggest attack. API RP 941 suggested it where at least 10 percent of the wall is damaged [1]. In a 2022 comparison on a 46 mm sample the method returned 0.548 and reported no damage, although array imaging showed reflectors at several of the same points [1]. Damage close to the back wall in thick steel simply has too little effect on the average.",
+    "Backscatter methods compare the tail of the signal at two frequencies at exactly the same position. They can confirm an indication at a spot but are not suited to scanning [1]. Time-of-flight diffraction is quick and good at developed cracks, but it has a dead zone near the surfaces, cannot see damage at roughly the first 10 to 12 percent of depth, and does not separate microcracking from inclusions [2]."
+   ],
+   "table": {
+    "caption": "Ultrasonic techniques for HTHA and what the published trials show",
+    "head": [
+     "Technique",
+     "Strength",
+     "Weakness",
+     "Best role"
+    ],
+    "rows": [
+     [
+      "Velocity ratio",
+      "Simple, thickness independent [1]",
+      "Missed near-surface damage in a 46 mm wall [1]",
+      "Supporting check only"
+     ],
+     [
+      "Backscatter (AUBT)",
+      "Can confirm damage at a spot [1]",
+      "Position-critical, not for scanning [1]",
+      "Confirmation"
+     ],
+     [
+      "TOFD",
+      "Fast, good on developed cracks",
+      "Dead zones, poor characterisation [2]",
+      "Secondary screening [2]"
+     ],
+     [
+      "TOFD with ultra-low-angle probes",
+      "Correlated well with TFM [1]",
+      "Lower spatial resolution [1]",
+      "Fast primary screening [1]"
+     ],
+     [
+      "Phased array",
+      "Coverage, flexible angles",
+      "Resolution about half a wavelength [2]",
+      "Backup to TFM [2]"
+     ],
+     [
+      "FMC/TFM",
+      "Cracks near 0.2 mm detected [1]",
+      "Slower, needs trained analyst",
+      "Primary technique [2]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "frequency",
+   "h2": "Why frequency decides what you can see",
+   "paragraphs": [
+    "In the Eddyfi trials on a synthetic HTHA block, a 10 MHz longitudinal TFM setup recorded more than 100 indications. At 7.5 MHz the count fell to about 30 percent of that, and at 5 MHz to about 10 percent [2]. The steel had not changed, only the wavelength.",
+    "The arithmetic explains it. Longitudinal sound travels through steel at about 5,900 m/s. At 5 MHz the wavelength is 1.18 mm; at 10 MHz it is 0.59 mm. A cluster of fissures a few tenths of a millimetre across is a poor reflector at the first and a noticeable one at the second.",
+    "Higher frequency has a price. Attenuation rises, so penetration falls in thick or coarse-grained steel, and surface preparation has to improve. A practical procedure often combines a 10 MHz scan for the inner part of the wall with a lower frequency for full depth and for larger flaws. Record which one produced each indication."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "What a clean inspection does and does not tell you",
+   "paragraphs": [
+    "Published work is candid about the lower limit. Blisters of about 20 micrometres did not show with the probes used in the 2022 study; damage between 20 and 200 micrometres gave weak responses; cracks above 2 mm were strongly visible [1]. Submicron voids, the first physical stage of attack, were not detected by any technique in the Eddyfi work [2].",
+    "So the honest wording of a good report is that no indications above a stated size were found in the stated area with the stated technique. It is not that the equipment is free of HTHA. The CSB reaches the same conclusion from the safety side: cracks may be microscopic and localised, detection depends on technique and skill, and few inspectors have that expertise [3].",
+    "False alarms are also possible. Inclusions, laminations and small weld flaws can resemble early damage. Metallography, by replication on the surface or a boat sample, settles the question where the location allows it. In the published studies it was metallography that confirmed or corrected the ultrasonic picture [1]."
+   ]
+  },
+  {
+   "id": "plan",
+   "h2": "Building an HTHA inspection plan",
+   "paragraphs": [
+    "Timing matters as well. Most of this work happens in turnarounds, when surface preparation, insulation removal and qualified analysts all compete for time. Agree the scope and the technicians months ahead. Early booking is worth more here than on routine thickness work because the pool of experienced analysts is small."
+   ],
+   "bullets": [
+    "List all hydrogen service equipment with material grade, heat treatment status, age and consequence of failure.",
+    "Obtain measured temperature and hydrogen partial pressure, including start-of-run and end-of-run conditions.",
+    "Rank by margin to the current curves, then add equipment with poor data rather than excluding it.",
+    "For high-consequence carbon steel in the CSB range, start with the replacement decision, not the inspection scope [3].",
+    "Prioritise welds and heat-affected zones, nozzles and the hottest passes, then base metal.",
+    "Specify FMC/TFM at high frequency, with a demonstrated procedure on samples containing real or synthetic HTHA.",
+    "Define coverage as an area and percentage, with a map tied to weld and nozzle datums.",
+    "Agree in advance what happens if indications are found: metallography, fitness-for-service assessment, or removal from service.",
+    "Store encoded data so that the next scan can be compared with this one."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Technician skill and qualification",
+   "paragraphs": [
+    "A Level II certificate in ultrasonic testing shows general competence. It does not show that someone can recognise early HTHA in a TFM image. Ask for evidence of HTHA-specific training, practice on damaged samples and a blind or witnessed demonstration. Eddyfi's authors note operator variability as a weakness of the older manual techniques [2], and array imaging reduces that problem but does not remove it.",
+    "The employer's [written practice](https://atlantisndt.com/ndt-written-practice-development) should define the extra authorisation. A Level III who understands both array ultrasonics and refinery damage mechanisms should approve the technique and review a share of the data independently. Where no in-house person fits, [Level III consulting](https://atlantisndt.com/consulting/ndt-consulting-level-iii) can cover procedure approval, technician demonstration and report review."
+   ]
+  },
+  {
+   "id": "ffs",
+   "h2": "After you find indications",
+   "paragraphs": [
+    "Do not trend an HTHA indication the way you would trend corrosion. Growth is not steady and strength loss can run ahead of visible cracking. The usual sequence is to confirm with a second technique, establish the extent with a finer scan, take metallography if possible and move to a [fitness-for-service](/glossary/fitness-for-service) assessment by an engineer experienced in the mechanism.",
+    "Eddyfi's paper describes frequent repeat inspection as a short-term measure until the equipment is replaced [2]. That is the right way to see it: monitoring buys time for a planned replacement. It does not restore the steel.",
+    "Keep the evidence together. The inspection report, raw data, process history, metallography and assessment should sit under one equipment record, with a named owner for the next action. Service companies can track that in the free [NDT-Connect ERP](/free-erp), and asset owners can write the scope with the [NDT RFQ builder](/tools/ndt-rfq-builder)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "At what temperature does HTHA start?",
+   "a": "The published studies describe it above about 200 °C (roughly 400 °F) [1]. The CSB guidance for carbon steel uses 400 °F together with 50 psia hydrogen partial pressure as the replacement threshold [3]."
+  },
+  {
+   "q": "What is the best NDT method for HTHA?",
+   "a": "Published comparisons favour high-frequency FMC/TFM array ultrasonics as the primary technique, phased array as backup and TOFD for screening [2]."
+  },
+  {
+   "q": "Can a normal thickness survey detect HTHA?",
+   "a": "No. HTHA weakens steel from within and may not reduce thickness. A thickness gauge can show full wall on badly damaged metal."
+  },
+  {
+   "q": "Is equipment below the Nelson curve safe?",
+   "a": "Not necessarily. Failures below the carbon steel curve have been reported, including the conclusion reached in the Tesoro case [3]."
+  },
+  {
+   "q": "Which steels resist HTHA?",
+   "a": "The CSB, citing API RP 571, lists 300 series stainless steel and 5, 9 and 12 percent chromium steels as not susceptible at normal refinery conditions [3]."
+  },
+  {
+   "q": "Can HTHA be repaired?",
+   "a": "Damaged steel cannot be restored, because carbon has been lost and voids have formed. The options are removal of the affected section, replacement with a resistant alloy, or a short, engineered run until replacement."
+  }
+ ],
+ "related": [
+  {
+   "label": "TFM and FMC guide",
+   "href": "/blog/tfm-fmc-phased-array-weld-inspection-guide"
+  },
+  {
+   "label": "API 510 inspection intervals",
+   "href": "/blog/api-510-inspection-interval-explained"
+  },
+  {
+   "label": "Heat-affected zone",
+   "href": "/glossary/heat-affected-zone"
+  },
+  {
+   "label": "Fitness for service",
+   "href": "/glossary/fitness-for-service"
+  },
+  {
+   "label": "Phased array vs TOFD",
+   "href": "/compare/phased-array-ut-vs-tofd-testing"
+  },
+  {
+   "label": "Gulf Coast refinery NDT buyer's guide",
+   "href": "/buyers-guide/gulf-coast-refinery-petrochemical-ndt"
+  }
+ ],
+ "references": [
+  {
+   "title": "Kažys et al., Comparative Analysis of Ultrasonic NDT Techniques for Hydrogen-Induced Cracking, Materials 2022, 15(13):4551",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9267232"
+  },
+  {
+   "title": "Eddyfi — Assessment of High Temperature Hydrogen Attack Using Advanced Ultrasonic Array Techniques (technical paper)",
+   "url": "https://www.eddyfi.com/doc/LiteratureDownloadables/Assessment-of-High-Temperature-Hydrogren-Attack-Using-Advanced-Ultrasonic-Array-Techniques.pdf"
+  },
+  {
+   "title": "US Chemical Safety Board — Safety Alert: Preventing High Temperature Hydrogen Attack",
+   "url": "https://www.csb.gov/assets/1/20/Safety_Alert_HTHA_Final.pdf"
+  },
+  {
+   "title": "US Chemical Safety Board — 2010 Tesoro refinery explosion resulted from HTHA damage to heat exchanger",
+   "url": "https://www.csb.gov/csb-investigation-finds-2010-tesoro-refinery-fatal-explosion-resulted-from-high-temperature-hydrogen-attack-damage-to-heat-exchanger/"
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "slug": "ultrasonic-testing-vs-magnetic-flux-leakage",
+ "methodA": "Ultrasonic Testing",
+ "methodB": "Magnetic Flux Leakage",
+ "shortA": "UT",
+ "shortB": "MFL",
+ "updated": "2026-12-25",
+ "title": "Ultrasonic Testing vs Magnetic Flux Leakage: Tank Floors, Pipelines and the Accuracy Question",
+ "metaTitle": "UT vs MFL: Tank Floor & Pipeline Inspection Compared",
+ "description": "Ultrasonic testing vs magnetic flux leakage for tank floors and pipelines: speed, sizing accuracy, cracks, coatings, ILI tools and why MFL needs UT follow-up.",
+ "quickAnswer": "**Magnetic flux leakage (MFL)** is a fast way to find metal loss across large areas of carbon steel, such as tank floors and pipelines. **Ultrasonic testing (UT)** is a slower way to measure exactly how much wall is left. On tank floors the usual practice is to map with MFL and confirm with targeted UT thickness readings [1]. In pipelines both exist as in-line tools: MFL runs in gas or liquid, while conventional UT tools need liquid contact with the wall [2]. If you need speed, start with MFL. If you need a number for a calculation, finish with UT.",
+ "keyFacts": [
+  {
+   "label": "What is sensed",
+   "value": "UT: travel time of sound. MFL: magnetic field leaking where steel is missing [3]."
+  },
+  {
+   "label": "Materials",
+   "value": "MFL works on ferromagnetic steel only. UT works on most metals."
+  },
+  {
+   "label": "Speed on tank floors",
+   "value": "A vendor quotes MFL scanning at up to 1 m/s [1]."
+  },
+  {
+   "label": "Sizing",
+   "value": "UT measures thickness directly [4]. MFL depth is an estimate that is verified by follow-up [3]."
+  },
+  {
+   "label": "Cracks",
+   "value": "MFL has no easily identified crack signature [3]; UT crack tools exist for pipelines [2]."
+  },
+  {
+   "label": "Weak zone",
+   "value": "Plate edges near the shell-to-floor weld need special sensors or another method [1]."
+  }
+ ],
+ "matrix": {
+  "caption": "Ultrasonic testing vs magnetic flux leakage: practical comparison",
+  "rows": [
+   [
+    "Principle",
+    "Sound reflected from the far wall or a flaw",
+    "Leakage field over missing metal in a magnetised plate [3]"
+   ],
+   [
+    "Result",
+    "Thickness value [4]",
+    "Signal amplitude converted to an estimated depth [3]"
+   ],
+   [
+    "Coverage",
+    "Points, lines or mapped areas",
+    "Full scanned width in one pass"
+   ],
+   [
+    "Couplant",
+    "Needed",
+    "Not needed"
+   ],
+   [
+    "Coating",
+    "Affects coupling and readings unless corrected",
+    "Tolerated up to a limit set by the equipment"
+   ],
+   [
+    "Top or bottom side",
+    "Bottom loss read as reduced thickness; top seen by eye",
+    "Not separated unless extra sensors are fitted [1]"
+   ],
+   [
+    "Small deep pits",
+    "Found if the probe is over them",
+    "May be underestimated or missed"
+   ],
+   [
+    "Wide, shallow, even loss",
+    "Measured well",
+    "Poorly detected, because the field changes little"
+   ],
+   [
+    "Cracks",
+    "Detected with angle beam techniques",
+    "Difficult [3]"
+   ],
+   [
+    "Surface preparation",
+    "Local cleaning and couplant",
+    "Floor clean, dry and free of debris"
+   ],
+   [
+    "Typical role",
+    "Measurement and proving",
+    "Screening and mapping"
+   ]
+  ]
+ },
+ "chooseA": [
+  "You need a remaining thickness value for API 653, API 570 or API 510 work.",
+  "The plate or pipe is stainless steel, aluminium or another non-magnetic metal.",
+  "Cracks or laminations are possible.",
+  "The area is small, congested or close to welds and edges.",
+  "An MFL indication needs to be proved."
+ ],
+ "chooseB": [
+  "You have to cover an entire tank floor during a short outage.",
+  "Localised underside pitting is expected and its position is unknown.",
+  "A gas pipeline needs a metal loss survey without introducing liquid.",
+  "You need a ranked list of areas to verify or repair."
+ ],
+ "sections": [
+  {
+   "id": "principle",
+   "h2": "How the two methods sense metal loss",
+   "paragraphs": [
+    "Ultrasonic testing times an echo. Sound goes in, reflects from the far wall and returns. Knowing the velocity gives the thickness, from one side of the plate [4]. The physics is simple and the number is direct, which is why codes trust it.",
+    "Magnetic flux leakage uses strong magnets to magnetise the steel close to saturation. Where metal is missing the remaining section cannot carry all the flux and some leaks out above the surface, where a sensor between the poles picks it up [3]. Software compares the signal with reference defects to estimate length, width and depth [3].",
+    "The important word is estimate. The leakage field depends on the volume and shape of the missing metal, not on depth alone. A wide shallow pit and a narrow deep one can give similar signals. That is not a fault in the equipment. It is the reason that proving with UT belongs in every procedure."
+   ]
+  },
+  {
+   "id": "floors",
+   "h2": "Tank floors: the classic application",
+   "paragraphs": [
+    "A 40 metre tank has a floor area of about 1,257 square metres. Cover that with single thickness readings on a 300 mm grid and you need roughly 14,000 of them, and a 15 mm pit could still sit between points. An MFL scanner covers strips a few hundred millimetres wide at walking pace. Eddyfi describes MFL as the most common method for bottom-plate corrosion because of its speed and detection [1].",
+    "The normal sequence is to clean the floor, scan each plate, mark indications, prove them with UT from the top and then decide on patches or replacement. The same article describes MFL mapping followed by targeted ultrasonic readings, with phased array used to show the shape and type of corrosion [1].",
+    "The weak zone is the outer edge. Scanner wheels and magnets cannot run up to the shell, and the area within a few centimetres of the shell-to-floor weld is the most highly stressed part of the bottom. Eddyfi defines the critical zone there and mentions sensors designed to reach it [1]. Where such equipment is not used, inspect the strip by UT and record the boundary. Our guide to [tank bottom remaining life](/blog/api-653-tank-bottom-remaining-life) shows how the results are used."
+   ]
+  },
+  {
+   "id": "pipelines",
+   "h2": "In-line inspection: MFL and UT pigs",
+   "paragraphs": [
+    "MFL is the longest-used in-line inspection technology for pipelines [3]. Tools carry magnets, sensors, batteries and odometer wheels, and record as they travel with the product. They work in gas and in liquid because no couplant is needed.",
+    "Ultrasonic tools are more precise but need liquid between the transducer and the wall. PHMSA notes that gas does not couple well, which is one reason gas operators cannot always use the same tools as liquid operators [2]. In a gas line a UT tool runs in a slug of liquid, or an EMAT tool is used instead, as described in our [hydrogen pipeline guide](/blog/hydrogen-pipeline-ndt-inspection-guide).",
+    "Cracks separate the two. The usual MFL sensor arrangement gives no easily recognised signature for cracks [3], so a line with a cracking threat needs a crack-detection tool. Operators commonly combine a magnetic or ultrasonic tool with a geometry tool that measures dents [2]. Diameter is another limit: six inches is the usual minimum for many tools [2]."
+   ]
+  },
+  {
+   "id": "accuracy",
+   "h2": "Accuracy: what the numbers mean for a repair decision",
+   "paragraphs": [
+    "Suppose an MFL scan reports 50 percent loss on a 6.35 mm floor plate, and the procedure states a depth tolerance of ±15 percent of wall. The real loss could be anywhere from 35 to 65 percent, so between about 4.1 and 2.2 mm may remain. If the minimum acceptable thickness is 2.5 mm, the MFL reading cannot decide the matter. A UT reading with a tolerance of a few tenths of a millimetre can.",
+    "That example shows how to set the proving rule. Prove every indication whose tolerance band crosses the limit, plus a sample of smaller ones to check the calibration. The tolerance of ±15 percent here is only for illustration. Use the figure demonstrated in your contractor's procedure.",
+    "UT is not free from error. Rough pits scatter sound, and a probe wider than the pit averages the wall. Product or scale on the underside can confuse the echo. Take several readings around the indication and record the minimum. Where the pit is top-side, a pit gauge is simpler and more reliable."
+   ]
+  },
+  {
+   "id": "wrong",
+   "h2": "Where each one goes wrong",
+   "paragraphs": [
+    "The two lists hardly overlap. That is why using MFL and UT together works so well, and why the cheapest quote that leaves one out is seldom the best value."
+   ],
+   "bullets": [
+    "**MFL on wide, even thinning.** The field changes slowly, so there may be no clear signal. A few UT readings per plate cover this.",
+    "**MFL on thick plate.** The magnets may not saturate the steel, and sensitivity falls. Check the equipment's thickness limit.",
+    "**MFL over weld seams, patches and debris.** The scanner lifts and gives false signals. Mark areas not covered.",
+    "**UT over bad coating.** Disbonded lining stops the sound. Remove it locally or record no reading.",
+    "**UT with a laminated plate.** A lamination at mid-wall looks like 50 percent loss. Check the neighbouring area and look for a sharp, constant depth.",
+    "**Either method without a reference plate.** Verify on a plate of the same thickness, with machined defects, and with a coating shim if the floor is lined."
+   ]
+  },
+  {
+   "id": "plan",
+   "h2": "Planning a combined MFL and UT job",
+   "paragraphs": [
+    "Cleaning decides the quality of the data. Rust scale and sand lift the scanner and create noise. Pay for good cleaning and an early check of one plate, so that the contractor can say whether the surface is acceptable while the cleaning crew is still there.",
+    "Schedule the UT technician together with the MFL crew. Proving on the same day means markings are still visible, and unusual signals can be scanned again at once."
+   ],
+   "table": {
+    "caption": "Who does what on a combined tank floor inspection",
+    "head": [
+     "Stage",
+     "Method",
+     "What to record"
+    ],
+    "rows": [
+     [
+      "Preparation",
+      "Visual",
+      "Cleanliness, lining condition, plate layout, obstructions"
+     ],
+     [
+      "Verification",
+      "MFL on reference plate",
+      "Settings, threshold, speed, coating shim"
+     ],
+     [
+      "Mapping",
+      "MFL",
+      "Indications by plate and coordinates, areas not covered"
+     ],
+     [
+      "Proving",
+      "UT",
+      "Minimum thickness at each selected indication"
+     ],
+     [
+      "Edges and critical zone",
+      "UT or special scanner",
+      "Boundary of coverage and readings"
+     ],
+     [
+      "Even thinning",
+      "UT",
+      "Several readings on each plate"
+     ],
+     [
+      "Welds",
+      "Visual, vacuum box, MT or PT",
+      "Leak and crack indications"
+     ],
+     [
+      "Decision",
+      "Engineering review",
+      "Repair list, next inspection date"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "example",
+   "h2": "A worked decision for a storage tank owner",
+   "paragraphs": [
+    "An owner has a 30 metre crude oil tank coming out of service for ten days. The floor is 6.35 mm carbon steel with a thin lining, and the last inspection was sixteen years ago with spot UT only. Three options are on the table.",
+    "**Spot UT again.** Cheap and quick, but it repeats the weakness of last time. A floor of about 707 square metres would be judged from perhaps a hundred readings.",
+    "**MFL with UT proving.** One or two days of scanning after cleaning, followed by proving. It gives a map of the whole floor except the strip next to the shell, which gets UT.",
+    "**Full ultrasonic mapping.** The best data, but slow, and the lining complicates coupling. It suits selected plates rather than the whole floor.",
+    "For this tank the second option fits best, provided that the scanner is verified through a shim of the lining thickness. The owner should also ask for UT on every plate to catch even thinning, and keep the raw files. At the next outage the two maps can be compared, and the corrosion rate will come from measurement and not from assumption."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Personnel, procedures and cost",
+   "paragraphs": [
+    "MFL and UT are separate methods with separate qualifications. An MFL operator is not automatically competent to prove by UT. The employer's [written practice](https://atlantisndt.com/ndt-written-practice-development) should list both, with specific training on the scanner. A Level III should approve the procedure, the reference plate and the reporting threshold.",
+    "On price, MFL has a mobilisation cost and a low cost per square metre. UT has almost no mobilisation cost and a high cost per square metre. For a small tank or a few suspect plates, UT mapping alone may be cheaper. For a large floor, MFL plus proving wins on both time and coverage. If a floor is due for replacement in any case, neither may be worthwhile beyond a safety check.",
+    "Owners preparing their first out-of-service inspection often take [API 653 training](https://atlantisndt.com/api-653-training) or bring in an independent inspector to write the scope. That pays for itself when quotes with very different coverage arrive."
+   ]
+  },
+  {
+   "id": "report",
+   "h2": "What to ask for in the report",
+   "paragraphs": [
+    "Side-by-side MFL and UT values are the best quality check available. If the scatter is large, the threshold may be hiding real defects. A digital model makes trends easier to see: the [storage tank digital twin](/digital-twin-reporting/storage-tank-digital-twin) can display thickness readings by colour on a 3D tank."
+   ],
+   "bullets": [
+    "A floor plan with every plate numbered, and a coverage map including areas missed.",
+    "Threshold, reference plate results and scanner serial numbers.",
+    "Indications with coordinates, estimated MFL depth and proved UT minimum side by side.",
+    "Separation of top-side and underside loss, with the method used to decide.",
+    "UT calibration records and technician certifications.",
+    "Raw data files, so that the next inspection can be compared."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is MFL or UT better for tank floors?",
+   "a": "Use both. MFL covers the floor quickly, and UT confirms the remaining thickness at the indications [1]."
+  },
+  {
+   "q": "Can MFL measure wall thickness?",
+   "a": "No. It estimates the depth of metal loss from the leakage signal [3]. UT measures thickness directly."
+  },
+  {
+   "q": "Can MFL detect cracks?",
+   "a": "Not reliably. There is no easily identified MFL signature for cracks [3]. Use ultrasonic, EMAT or surface methods."
+  },
+  {
+   "q": "Does MFL work on stainless steel tanks?",
+   "a": "No. It needs ferromagnetic steel. Use UT, eddy current or visual methods on austenitic stainless steel."
+  },
+  {
+   "q": "Can MFL scan through a tank lining?",
+   "a": "Often, up to a thickness limit set by the equipment. The reference plate should be tested with a shim of the same thickness."
+  },
+  {
+   "q": "Why do pipelines use MFL pigs?",
+   "a": "They need no liquid coupling, are well established and find metal loss in gas and liquid lines. UT tools give better sizing where liquid is present."
+  }
+ ],
+ "related": [
+  {
+   "label": "Penetrant vs MFL",
+   "href": "/compare/penetrant-testing-vs-magnetic-flux-leakage"
+  },
+  {
+   "label": "Tank bottom remaining life",
+   "href": "/blog/api-653-tank-bottom-remaining-life"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "UT vs guided wave",
+   "href": "/compare/ultrasonic-testing-vs-guided-wave-testing"
+  },
+  {
+   "label": "Storage tank digital twin",
+   "href": "/digital-twin-reporting/storage-tank-digital-twin"
+  },
+  {
+   "label": "UT thickness calculator",
+   "href": "/tools/ut-thickness"
+  }
+ ],
+ "references": [
+  {
+   "title": "Eddyfi Technologies — Inspecting aboveground storage tanks from top to bottom",
+   "url": "https://blog.eddyfi.com/en/inspecting-aboveground-storage-tanks-from-top-to-bottom"
+  },
+  {
+   "title": "PHMSA Fact Sheet — Integrity Assessment",
+   "url": "https://primis.phmsa.dot.gov/stakeholder-comms/factsheets/fsintegrityassessment"
+  },
+  {
+   "title": "Wikipedia — Magnetic flux leakage",
+   "url": "https://en.wikipedia.org/wiki/Magnetic_flux_leakage"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method (scope)",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "slug": "tfm-fmc-phased-array-weld-inspection-guide",
+ "title": "TFM and FMC in Phased Array Weld Inspection: How They Work, Code Rules and When They Beat PAUT",
+ "metaTitle": "TFM vs FMC Phased Array: Weld Inspection Guide & Code Rules",
+ "description": "What full matrix capture (FMC) and total focusing (TFM) add to phased array weld inspection, with wave sets, the 2 dB fidelity rule and a scan plan checklist.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Advanced ultrasonics",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "**Full matrix capture (FMC)** is a way of collecting ultrasonic data: each array element fires in turn while all elements listen [1]. The **total focusing method (TFM)** is the image computed from that data, focused at every point of a region of interest instead of at one depth [1]. Compared with standard phased array, TFM gives better resolution on small flaws, but it is not automatically faster or better on welds. The result depends on the probe, the wave sets chosen and the grid spacing. ASME Section V addresses FMC in Article 4, and limits amplitude fidelity error to 2 dB [2].",
+ "keyTakeaways": [
+  "FMC is acquisition; TFM is imaging. A procedure has to control both [1].",
+  "One direct path such as TT is not enough for full weld volume coverage; self-tandem wave sets are needed for vertical planar flaws [2].",
+  "Grid spacing is an essential setting: amplitude fidelity must not exceed 2 dB under the ASME rules [2].",
+  "Surface condition matters more than with standard phased array, because each transmission comes from a single small element [1].",
+  "ISO 23865 covers general use, ISO 23864 covers welds, and neither general guidance document replaces acceptance criteria [3]."
+ ],
+ "sections": [
+  {
+   "id": "basics",
+   "h2": "FMC and TFM in plain terms",
+   "paragraphs": [
+    "Standard phased array ultrasonic testing fires a group of elements with small time delays so that the wave fronts add up into a steered, focused beam. The delays come from a focal law calculator that knows the probe, the wedge and the material [4]. The operator picks angles and a focal depth before the scan, and the instrument records what that beam sees. Anything outside the focal zone is still inspected, just less sharply.",
+    "Full matrix capture works in a different order. It forms no beam at all during transmission. One element fires, every element records, then the next element fires, until the whole transmit and receive matrix is stored [1]. Because all the elementary signals are kept, the focusing can be done afterwards in software.",
+    "The total focusing technique then applies calculated delays to the stored signals so that energy is focused on a dense grid of points across a region of interest [1]. Every pixel is a focal point. That is why a TFM image of a side-drilled hole looks round and tight through the depth range, where a sectorial scan shows a smear that widens away from the focal depth.",
+    "Two terms are easily confused. ISO 23865 uses the word technique, not method, because it reserves method for a physical principle such as ultrasonics [1]. Many instruments, articles and procedures still say total focusing method. Either name refers to the same imaging step."
+   ]
+  },
+  {
+   "id": "pautvs",
+   "h2": "How TFM differs from standard phased array",
+   "paragraphs": [
+    "The practical difference is where the beam is formed. In phased array it is formed in the steel, in real time. In TFM it is formed in the processor. FMC normally uses the full array as its aperture, which keeps the test volume in the near field, where focusing is possible [1]. No system can focus beyond its near field, so a TFM image of a deep zone made with a small probe is not truly focused, however sharp the pixels look."
+   ],
+   "table": {
+    "caption": "Standard phased array and FMC/TFM compared for weld inspection",
+    "head": [
+     "Question",
+     "Standard phased array",
+     "FMC/TFM"
+    ],
+    "rows": [
+     [
+      "How is data collected?",
+      "Groups of elements fired together with delays [4]",
+      "Elements fired one at a time, all receive [1]"
+     ],
+     [
+      "Where is it focused?",
+      "At the chosen depth or path",
+      "At every grid point in the region of interest [1]"
+     ],
+     [
+      "What limits resolution?",
+      "About half a wavelength in practice [5]",
+      "Grid spacing, wavelength, aperture"
+     ],
+     [
+      "Data volume",
+      "Moderate",
+      "Large; needs fast processing and memory [1]"
+     ],
+     [
+      "Sensitivity to surface condition",
+      "Moderate",
+      "High, because each transmission is weak [1]"
+     ],
+     [
+      "Planar flaws square to the surface",
+      "Needs the right angle or a second technique",
+      "Self-tandem wave sets can image them [2]"
+     ],
+     [
+      "Procedure variables",
+      "Focal laws, angles, index offset",
+      "Wave sets, grid, amplitude fidelity, region of interest [2]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "wavesets",
+   "h2": "Choosing wave sets: the decision that makes or breaks a weld scan",
+   "paragraphs": [
+    "A wave set, also called an imaging path or mode, describes how sound is assumed to travel from the transmitting element to the pixel and back. Letters give the mode: L for longitudinal, T for transverse. The number of legs tells you whether the sound went straight to the point or bounced off the back wall first. Indirect paths depend on accurate velocity, thickness and surface geometry, or on correction in the processing [1].",
+    "Evident groups the common weld options like this: 2T and 4T are pulse-echo sets suited to small rounded reflectors, while 3T and 5T are self-tandem sets suited to planar flaws that stand vertically in the wall [2]. Self-tandem matters because a vertical, smooth lack of fusion reflects sound forward, away from the probe. A path that uses the back wall as a mirror can bring that energy home.",
+    "The ASME rules reflect the same physics. Direct paths such as 2T or 2L are not considered adequate for full volume coverage, and path verification calls for detecting the full extent of a through-wall slot [2]. Doubling the thickness setting to stretch a single 2T group over the weld is not recommended, because it cannot show the whole slot [2]. In practice a weld scan plan uses several groups, each justified by the flaw orientation it is there to find."
+   ],
+   "bullets": [
+    "Start from the weld bevel. The fusion face angle tells you which path will strike lack of fusion close to square.",
+    "Add a self-tandem set for vertical flaws such as cracks at the root or centreline.",
+    "Check that each set has useful sensitivity over its part of the weld, not just that the drawing shows coverage.",
+    "Calibrate on the same imaging paths you will use for the examination [2]."
+   ]
+  },
+  {
+   "id": "fidelity",
+   "h2": "Amplitude fidelity and grid spacing explained",
+   "paragraphs": [
+    "A TFM image is made of discrete points. If the true peak of an indication falls between two points, the image under-reports its amplitude. Amplitude fidelity is the maximum variation in an indication's amplitude caused by grid resolution, expressed in decibels, and the ASME limit is 2 dB [2]. It depends on probe frequency and bandwidth, material velocity, the grid and whether an envelope is applied [2].",
+    "When a setup fails the check there are three usual remedies: make the grid finer, make the zone smaller, or change the probe [2]. A finer grid costs processing time and slows the scan. A smaller zone may mean an extra scan line. Applying an envelope, which removes the oscillations in the image, improves fidelity at the same grid spacing and makes 6 dB drop sizing easier [2].",
+    "A worked example shows why this is not a formality. Transverse waves in carbon steel travel at about 3,240 m/s. At 5 MHz the wavelength is 3,240,000 mm/s divided by 5,000,000 cycles/s, or 0.65 mm. A 0.17 mm grid gives nearly four points per wavelength. Move to a 10 MHz probe and the wavelength halves to 0.32 mm, so the same grid gives fewer than two points per wavelength, and peaks will be missed. Changing the probe without revisiting the grid quietly changes the sensitivity of the whole examination."
+   ]
+  },
+  {
+   "id": "probe",
+   "h2": "Probe, wedge and instrument requirements",
+   "paragraphs": [
+    "Large apertures at high frequency focus better at depth; small apertures at lower frequency focus better close to the surface [2]. That trade-off is the same as for standard phased array, but TFM exposes it because the operator can draw a region of interest far beyond what the probe supports.",
+    "ISO 23865 gives useful numbers for equipment checks. Element pitch should be below half a wavelength, relative bandwidth above 60 percent, with no more than one dead element in 16 and no two dead elements side by side [1]. The digitising rate should be at least five times the centre frequency [1]. The surface temperature range is 0 to 50 °C unless equipment and couplant have been verified outside it [1].",
+    "Evident's published comparison for a 25 mm double-V weld illustrates why simulation comes before purchase. Among several 64-element probes, only two gave adequate coverage of the region of interest in TT mode, and one of them was preferred for its higher sensitivity index [2]. A probe that works well for corrosion mapping may be the wrong one for a weld."
+   ]
+  },
+  {
+   "id": "finds",
+   "h2": "What TFM finds well, and where it is still limited",
+   "paragraphs": [
+    "The strongest published evidence for TFM is on small, clustered damage. In a study of hydrogen damage in 46 mm steel, TFM with a 7.5 MHz, 64-element probe detected cracks down to around 200 micrometres and matched the metallography, while a velocity ratio check on the same sample gave a false negative [6]. An Eddyfi paper on high temperature hydrogen attack reports a height error of about 5 percent for an adaptive TFM setup at 10 MHz, compared with up to 75 percent for phased array at 7.5 MHz on the same indication [5]. Those two setups also differ in frequency, so the gap is not all due to TFM.",
+    "Weld flaws bring different limits. Single-element transmission puts little energy into the part, so rough surfaces, coatings and coarse-grained material reduce performance quickly [1]. The ISO document covers homogeneous, isotropic low-alloy steels, aluminium and titanium, with only some recommendations for austenitic steels [3]. Duplex, austenitic and nickel alloy welds need a specific demonstration.",
+    "Image quality can also mislead. Indirect paths create artefacts when the thickness or velocity in the software does not match the pipe. A reflector imaged on the wrong path appears in the wrong place. The analyst has to know which wave set produced the indication before deciding what it is."
+   ]
+  },
+  {
+   "id": "codes",
+   "h2": "What the codes and standards say",
+   "paragraphs": [
+    "ASME Section V, Article 4 is the starting point for work under the ASME codes. The 2019 edition added Mandatory Appendix XI for full matrix capture and Nonmandatory Appendix F on examining welds with it [2]. The scan plan must show weld geometry, volume coverage, wave sets, grid density and scan pattern, including offsets and datum [2]. Always work from the edition your contract names, because this area of the code is still developing.",
+    "In ISO work, ISO 23865:2021 gives general provisions for FMC/TFM and related technologies, and ISO 23864 handles welds [3]. ISO 23865 contains no acceptance levels [3]. Acceptance comes from the construction code, the product standard or an engineering assessment, never from the imaging technique.",
+    "Personnel requirements also move. Section V, Article 1 includes specific personnel requirements and a training outline for this technique [2]. An employer's [written practice](https://atlantisndt.com/ndt-written-practice-development) should say how a phased array Level II becomes authorised for FMC/TFM, with training hours, practical examination and equipment-specific instruction recorded. If you need that drafted or reviewed, [outsourced Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) support is a common route for smaller companies."
+   ]
+  },
+  {
+   "id": "procedure",
+   "h2": "Building a TFM weld procedure step by step",
+   "paragraphs": [
+    "[Procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development) for a new technique should end in a demonstration on a mock-up with known flaws. The demonstration protects the contractor as much as the client, because it fixes what the technique was shown to detect on that joint."
+   ],
+   "bullets": [
+    "Define the target flaws: type, orientation and smallest size that matters for the code or assessment.",
+    "Confirm the material is one the technique suits, and measure velocity on the actual product where indirect paths are planned.",
+    "Select the probe and wedge by modelling the region of interest, not by habit.",
+    "Choose wave sets for each fusion face, the root and the centreline, and document why each is there.",
+    "Set the grid and verify amplitude fidelity, by calculation or practical check; both are accepted [2].",
+    "Verify paths on a slot, using the same index offsets as the final scan [2].",
+    "Use a calibration block within about 5 percent of the part thickness for best results [2].",
+    "Set scan increment by thickness. ISO 23865 gives 1 mm for thickness above 6 up to 10 mm, and 2 mm above 10 up to 150 mm [1].",
+    "State how indications are sized: by diffracted tip signals or by amplitude drop from the peak [1].",
+    "Record the raw matrix where storage allows, so that a second analyst can reprocess it."
+   ]
+  },
+  {
+   "id": "when",
+   "h2": "When to use TFM, and when standard phased array is the better buy",
+   "paragraphs": [
+    "Choose TFM when the question is about characterisation: is this a cluster of pores or a crack, how tall is it, does it connect to the surface. Choose it for early hydrogen damage, for small tight flaws in thicker walls and for difficult geometries where several paths help. It is also a strong second look at an indication found by a faster scan.",
+    "Stay with standard phased array, often paired with time-of-flight diffraction, for production girth and seam welds where speed, established procedures and a deep pool of qualified technicians matter most. Sectorial scanning from one position covers many angles, needs less data and is accepted in a wide range of specifications. Our [UT vs phased array comparison](/compare/ultrasonic-testing-vs-phased-array-ut) and [phased array vs TOFD guide](/compare/phased-array-ut-vs-tofd-testing) cover that choice in detail.",
+    "A sensible middle ground is to scan with phased array and reprocess or rescan selected indications with TFM. That keeps production moving and uses the better image where it changes a decision."
+   ]
+  },
+  {
+   "id": "buying",
+   "h2": "Questions to ask a provider offering TFM",
+   "paragraphs": [
+    "A provider who answers these without reaching for a brochure is likely to give you a reliable inspection. You can put the same questions into a request for quotation with the free [NDT RFQ builder](/tools/ndt-rfq-builder), and providers can record procedure revisions and technician approvals in the free [NDT-Connect ERP](/free-erp)."
+   ],
+   "bullets": [
+    "Which wave sets will you use on this joint, and what flaw is each one for?",
+    "What amplitude fidelity did your setup achieve, and how was it verified?",
+    "Can I see the demonstration report on a mock-up of similar thickness and material?",
+    "Who analyses the data, and what TFM-specific training have they completed?",
+    "Will I receive the raw data, or only images?",
+    "Which code edition and appendix does the procedure follow?"
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between FMC and TFM?",
+   "a": "FMC is the data collection step, where each element fires in turn and all elements record. TFM is the imaging step that focuses the stored data at every point in a grid [1]."
+  },
+  {
+   "q": "Is TFM better than phased array?",
+   "a": "It resolves small flaws better and images them through a wider depth range. It also needs more data, a better surface and more careful setup. For routine weld production, standard phased array is often the more practical choice."
+  },
+  {
+   "q": "Does ASME accept TFM for weld inspection?",
+   "a": "ASME Section V, Article 4 has included rules for full matrix capture since the 2019 edition [2]. Whether you can use it on a given weld depends on the construction code, the contract and the edition in force."
+  },
+  {
+   "q": "What does amplitude fidelity mean?",
+   "a": "It is the largest change in an indication's amplitude caused by the spacing of the TFM grid. The ASME limit is 2 dB [2]."
+  },
+  {
+   "q": "Can TFM inspect stainless steel welds?",
+   "a": "It can be used, but ISO 23865 is written mainly for homogeneous, isotropic materials and gives only some recommendations for austenitic steels [3]. A demonstration on representative material is essential."
+  },
+  {
+   "q": "Do I need a new instrument for TFM?",
+   "a": "You need an instrument that can capture the full matrix and process it quickly. Some modern phased array units do; older units usually do not. Check the maximum grid size and the number of simultaneous wave sets."
+  }
+ ],
+ "related": [
+  {
+   "label": "Phased array testing",
+   "href": "/methods/phased-array-ut"
+  },
+  {
+   "label": "UT vs phased array",
+   "href": "/compare/ultrasonic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "Phased array vs TOFD",
+   "href": "/compare/phased-array-ut-vs-tofd-testing"
+  },
+  {
+   "label": "UT near field calculator",
+   "href": "/tools/ut-near-field"
+  },
+  {
+   "label": "Snell's law angle calculator",
+   "href": "/tools/snells-law-angle"
+  },
+  {
+   "label": "Detecting high temperature hydrogen attack",
+   "href": "/blog/high-temperature-hydrogen-attack-htha-inspection-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "ISO 23865:2021 — preview document (iTeh Standards)",
+   "url": "https://cdn.standards.iteh.ai/samples/78034/f3ba67c26dde4fceb153356097aa9135/ISO-23865-2021.pdf"
+  },
+  {
+   "title": "Evident — 4 essentials for a code-compliant TFM strategy for weld inspection",
+   "url": "https://ims.evidentscientific.com/en/insights/4-essentials-for-building-your-code-compliant-tfm-strategy-for-weld-inspection"
+  },
+  {
+   "title": "ISO 23865:2021 — General use of FMC/TFM and related technologies (scope page)",
+   "url": "https://www.iso.org/standard/78034.html"
+  },
+  {
+   "title": "Evident — Introduction to Phased Array Ultrasonic Testing",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/intro/ut"
+  },
+  {
+   "title": "Eddyfi — Assessment of High Temperature Hydrogen Attack Using Advanced Ultrasonic Array Techniques (technical paper)",
+   "url": "https://www.eddyfi.com/doc/LiteratureDownloadables/Assessment-of-High-Temperature-Hydrogren-Attack-Using-Advanced-Ultrasonic-Array-Techniques.pdf"
+  },
+  {
+   "title": "Kažys et al., Comparative Analysis of Ultrasonic NDT Techniques for Hydrogen-Induced Cracking, Materials 2022, 15(13):4551",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9267232"
+  }
+ ]
+}

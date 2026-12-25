@@ -1,0 +1,249 @@
+{
+ "slug": "hydrogen-pipeline-ndt-inspection-guide",
+ "title": "NDT for Hydrogen Pipelines: What Changes When a Natural Gas Line Carries Hydrogen",
+ "metaTitle": "Hydrogen Pipeline NDT: Cracks, Hard Spots, EMAT & ILI",
+ "description": "How hydrogen changes pipeline inspection: smaller tolerable cracks, faster fatigue growth, hard spots, EMAT and ultrasonic ILI, and checks before conversion.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Energy transition",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Hydrogen leaves a pipeline's strength almost unchanged but **reduces fracture toughness and speeds up fatigue crack growth**, by up to ten times [1]. The inspection consequence is that smaller cracks matter. Corrosion surveys alone are not enough: a hydrogen baseline needs crack-detection in-line inspection, using ultrasonic or EMAT tools, a search for hard spots, and careful field NDT at every dig. One published target for hydrogen service is to detect cracks 1 mm deep and 20 mm long in the pipe body, and 2 mm deep at the long seam [2].",
+ "keyTakeaways": [
+  "Crack-like flaws and hard spots are likely to be the largest threats in hydrogen service [1].",
+  "Even 1 bar of hydrogen cut the toughness of a vintage X52 steel by about 20 percent in tests [1].",
+  "X70 and X52 steels showed similar fatigue behaviour in hydrogen [3].",
+  "EMAT tools need no liquid coupling, which suits gas lines [2].",
+  "There is no accepted hydrogen level below which an integrity plan needs no review [1]."
+ ],
+ "sections": [
+  {
+   "id": "context",
+   "h2": "Why hydrogen pipelines are an inspection question",
+   "paragraphs": [
+    "Dedicated hydrogen pipelines are not new in the United States. As of 2019 there were 47 of them, about 1,500 miles in total, run by 34 companies [1]. Most are small: around 81 percent are 14 inches in diameter or less [1]. Their record has been free of incidents, but the mileage is short and the pressures are lower than those of natural gas transmission [1].",
+    "What is new is the idea of moving hydrogen through lines built for natural gas, pure or as a blend. Repurposing is a central part of large-scale distribution plans [2]. Those lines were made across many decades, with older seam welds, unknown hard spots and decades of external exposure. The good record of purpose-built hydrogen lines does not transfer to them automatically.",
+    "For NDT companies this creates a specific type of work: baseline inspection before conversion, verification digs, girth weld and seam examination, hardness testing and more frequent reassessment afterwards."
+   ]
+  },
+  {
+   "id": "effect",
+   "h2": "What hydrogen does to pipeline steel",
+   "paragraphs": [
+    "A review for the US pipeline regulator, PHMSA, sums up the changes. Hydrogen raises fatigue crack growth, lowers fatigue life and reduces fracture toughness and ductility, while yield and tensile strength change little [1]. A tensile test certificate therefore says nothing about how the steel will behave.",
+    "The size of the effect is worth remembering. In tests cited by the review, vintage steels lost about 30 percent of their toughness at 34 bar and about 50 percent at 210 bar, and a modern X70 lost about 60 percent at 34.5 bar [1]. Fatigue cracks can grow up to an order of magnitude faster than without hydrogen [1].",
+    "Research at NIST measured fatigue crack growth in two X52 and two X70 steels at 5.5 and 34 MPa. The higher-strength X70 performed on a par with X52 [3]. That work supported a change to the ASME B31.12 hydrogen piping code, on the basis that fatigue is the primary failure mechanism [3]. For an inspector it means that grade alone is a poor guide to risk; flaw size and pressure cycling matter more.",
+    "General corrosion is a lesser concern. Dry gaseous hydrogen is not expected to change corrosion rates [1]. Existing corrosion still has to be assessed, and the review notes that hydrogen's effect on the burst pressure of corroded pipe is not yet known [1]."
+   ]
+  },
+  {
+   "id": "smaller",
+   "h2": "Why the size of the flaw you must find gets smaller",
+   "paragraphs": [
+    "Fracture mechanics links toughness, stress and flaw size. For a given stress, the tolerable crack depth scales roughly with the square of toughness. Suppose toughness falls by 30 percent, to 0.7 of its original value. The tolerable flaw falls to about 0.7 squared, or 0.49, roughly half the original size. With a 50 percent loss it falls to a quarter. This is a simplification, but it shows why an inspection that was adequate for natural gas may not be for hydrogen.",
+    "Faster growth has a second effect. If a crack grows ten times faster per pressure cycle, the time between detectable and critical shrinks, and the reassessment interval must shrink with it unless pressure cycles are limited.",
+    "ROSEN, an in-line inspection company, contrasts the two targets. A commonly cited European criterion for gas lines is a crack 3 mm deep and 50 mm long. Its proposed hydrogen specification is 1 mm deep and 20 mm long in the pipe body and 2 mm deep in the long seam, detected with 90 percent probability [2]. That is a very demanding target for a tool moving through a pipeline."
+   ]
+  },
+  {
+   "id": "threats",
+   "h2": "The threats to rank before conversion",
+   "paragraphs": [
+    "Hard spots deserve their own paragraph. They are patches of hard, brittle microstructure formed by accidental quenching at the plate mill. A 2019 failure at Danville, Kentucky, involved a hard spot of roughly 6 by 3 inches in 1957 pipe, with a hardness of 362 to 381 Brinell; hydrogen from cathodic protection had contributed [1]. About 66 percent of current hard-spot incidents involve flash-welded pipe from one historic manufacturer [1]. If such pipe is in the line, find out before hydrogen goes in."
+   ],
+   "table": {
+    "caption": "How hydrogen changes the inspection priority of common pipeline threats",
+    "head": [
+     "Threat",
+     "Change with hydrogen",
+     "Inspection response"
+    ],
+    "rows": [
+     [
+      "Seam weld flaws",
+      "High concern; lower toughness, faster growth [1]",
+      "Crack-detection ILI, seam UT at digs"
+     ],
+     [
+      "Stress corrosion cracking",
+      "Existing colonies tolerate less",
+      "EMAT or UT crack tool, MT at digs"
+     ],
+     [
+      "Hard spots",
+      "Very sensitive to hydrogen embrittlement [1]",
+      "Hard-spot ILI, field hardness testing"
+     ],
+     [
+      "Girth weld flaws",
+      "Lower tolerance under axial load",
+      "Review radiographs, PAUT or TOFD on samples"
+     ],
+     [
+      "Dents and gouges",
+      "Not fully assessed; strain limits lack data [1]",
+      "Deformation ILI, MT and UT at the dent"
+     ],
+     [
+      "General corrosion",
+      "Lesser concern [1]",
+      "MFL or UT ILI, thickness at digs"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ili",
+   "h2": "Choosing in-line inspection tools",
+   "paragraphs": [
+    "A single run does not cover everything. PHMSA notes that operators often pair a magnetic flux or ultrasonic tool with a geometry tool [4]. A hydrogen baseline typically adds a dedicated crack tool.",
+    "Conventional ultrasonic crack tools perform best on small cracks: the PHMSA review quotes a mean detection probability of 90 percent for a synthetic hook crack just 1 mm high [1]. They need liquid between the sensor and the pipe wall, so in a gas line they have to run in a slug of liquid or during a water-filled test. That adds cost and drying.",
+    "Electromagnetic acoustic transducers, EMAT, create the sound inside the steel itself through the Lorentz force and magnetostriction, with no couplant [2]. That makes them practical in dry gas. The trade is detection size. One vendor's seam-weld limit quoted in the review is 2 mm depth, and its authors regard managing subcritical growth with EMAT alone as harder than with liquid-coupled ultrasonics [1]. ROSEN describes a newer tool with 200 percent coverage, looking at each point from both directions, and reports detection improved to 95 percent for linear indications [2]."
+   ],
+   "bullets": [
+    "Check diameter first. ROSEN lists EMAT tools for 10 to 48 inches, with 6 and 8 inch sizes in development [2]. Many hydrogen lines are smaller.",
+    "Plan cleaning. The hydrogen specification assumes a clean line without significant debris, dents or corrosion [2].",
+    "Ask for performance on your seam type, not only on pipe body.",
+    "Confirm that elastomers, magnets and electronics are rated if the tool will run in hydrogen."
+   ]
+  },
+  {
+   "id": "dig",
+   "h2": "Field NDT at verification digs",
+   "paragraphs": [
+    "In-line tools give calls. Digs turn them into facts. For hydrogen conversion the dig programme does three jobs: it verifies the tool, sizes the worst flaws and samples material properties.",
+    "Remove the coating and clean the surface without peening it. Use wet magnetic particle testing for surface cracks along the seam, at the toe of welds and around any metal loss. Size cracks with phased array or time-of-flight diffraction, and record the uncertainty along with the depth. TWI puts manual pulse-echo sizing accuracy at about ±2 mm for a competent operator [5]. When the crack that matters is 1 to 2 mm deep, manual sizing is not good enough, and an encoded, demonstrated array procedure is needed. The [phased array vs TOFD comparison](/compare/phased-array-ut-vs-tofd-testing) helps with the choice.",
+    "Add hardness testing on the pipe body, the seam and the heat-affected zone. Portable instruments need a calibrated block, a prepared surface and several readings per location. Take material samples where the opportunity arises, because toughness in hydrogen cannot be inferred from chemistry."
+   ]
+  },
+  {
+   "id": "welds",
+   "h2": "New construction, tie-ins and repairs",
+   "paragraphs": [
+    "New hydrogen lines let the engineer control the problem at the source: weld procedures with limited hardness, low-hydrogen processes, and full volumetric examination of girth welds with an acceptance standard based on hydrogen toughness. Automated ultrasonic testing with phased array suits this work because it measures flaw height, which radiography does not do well.",
+    "Tie-ins and repairs on converted lines are harder. The old pipe may have a high carbon content, and a weld on it may form a hard heat-affected zone. Delayed cracking is a known risk, so procedures should define a waiting time before final examination. Sleeve and hot-tap welds need the same care, and each repair type should be reviewed for hydrogen before it is used."
+   ]
+  },
+  {
+   "id": "assess",
+   "h2": "Reassessment and data management",
+   "paragraphs": [
+    "There is no broadly accepted hydrogen concentration below which an operator can leave the integrity plan as it was. The PHMSA review advises setting limits line by line, using ASME B31.12 and related guidance [1]. It also calls for a consensus test standard and full-scale burst tests, so rules will keep changing [1].",
+    "Good records become more valuable in that setting. Keep raw in-line data, dig reports, hardness results, pressure cycle history and weld records in a form that can be reassessed when the assessment method changes. Two inspections compared signal by signal give a growth rate. Two PDF tables usually do not.",
+    "Owners planning a pilot conversion often ask outside specialists to review the inspection scope and procedures. [Level III consulting](https://atlantisndt.com/consulting/ndt-consulting-level-iii) covers that review, including technician demonstrations on small cracks."
+   ]
+  },
+  {
+   "id": "sequence",
+   "h2": "A practical order of work before conversion",
+   "paragraphs": [
+    "The order matters because early findings can end the project cheaply. Begin with records: pipe maker, seam type, grade, pressure history, leaks, repairs and past in-line data. Lines with unknown seam type or a history of hard-spot failures may be ruled out here.",
+    "Next run the geometry and metal loss tools, then the crack and hard-spot tools, once the line is clean enough to give good data. Dig the worst calls and a sample of the smaller ones, so that the tool's sizing error is known at the depth that matters for hydrogen. Take material samples during those digs. Then carry out the fracture and fatigue assessment with measured flaw sizes, measured properties and a realistic pressure cycle. Repairs, a pressure test and the first reassessment date follow from that assessment. A project that starts with the pressure test and works backwards usually pays for some of these steps twice."
+   ]
+  },
+  {
+   "id": "providers",
+   "h2": "How NDT companies can prepare for hydrogen work",
+   "paragraphs": [
+    "Pipeline clients across the Gulf Coast and the Permian Basin already buy much of this work for natural gas. Our [Permian midstream buyer's guide](/buyers-guide/permian-basin-midstream-pipeline-ndt) explains how they scope it."
+   ],
+   "bullets": [
+    "Build a phased array or TOFD crack-sizing procedure and demonstrate it on flaws from 1 to 3 mm deep.",
+    "Add portable hardness testing with a written procedure and calibration records.",
+    "Train magnetic particle technicians on fine cracks in seam welds, using real samples.",
+    "Learn the pipeline rules that apply to your clients, including operator qualification.",
+    "Keep calibration and certification evidence ready. The free [NDT-Connect equipment tracker](/free-tools/equipment-tracker) and [certificate manager](/free-tools/certificate-manager) handle reminders."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can existing natural gas pipelines carry hydrogen?",
+   "a": "Some may, after an engineering assessment and inspection suited to hydrogen. Toughness falls and fatigue cracks grow faster, so each line has to be judged on its steel, seam type, flaws and pressure cycling [1]."
+  },
+  {
+   "q": "What NDT method finds cracks in hydrogen pipelines?",
+   "a": "In-line, ultrasonic crack tools or EMAT tools [1]. In the ditch, magnetic particle testing for detection and phased array or TOFD for sizing."
+  },
+  {
+   "q": "Does hydrogen increase pipeline corrosion?",
+   "a": "Corrosion rates are not expected to change in gaseous hydrogen [1]. The effect on the strength of already corroded pipe is still uncertain."
+  },
+  {
+   "q": "What is a hard spot?",
+   "a": "A local area of hard, brittle steel formed during plate manufacture. Hard spots are highly sensitive to hydrogen embrittlement [1]."
+  },
+  {
+   "q": "What does EMAT stand for?",
+   "a": "Electromagnetic acoustic transducer. It generates ultrasound in the steel without couplant, which suits gas pipelines [2]."
+  },
+  {
+   "q": "Which code covers hydrogen piping?",
+   "a": "ASME B31.12 covers hydrogen piping and pipelines. The PHMSA review also points to ASME Section VIII Division 3 and expected updates to B31.8 [1]. Check the current status with the authority for your project."
+  }
+ ],
+ "related": [
+  {
+   "label": "Phased array vs TOFD",
+   "href": "/compare/phased-array-ut-vs-tofd-testing"
+  },
+  {
+   "label": "Magnetic particle testing",
+   "href": "/methods/magnetic-particle-testing"
+  },
+  {
+   "label": "CO2 pipeline inspection",
+   "href": "/blog/co2-pipeline-inspection-carbon-capture-ndt"
+  },
+  {
+   "label": "Permian pipeline buyer's guide",
+   "href": "/buyers-guide/permian-basin-midstream-pipeline-ndt"
+  },
+  {
+   "label": "Lack of fusion",
+   "href": "/glossary/lack-of-fusion"
+  },
+  {
+   "label": "TFM and FMC guide",
+   "href": "/blog/tfm-fmc-phased-array-weld-inspection-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "PHMSA project 693JK32210013POTA — Review of Integrity Threat Characterization Resulting from Hydrogen Gas Pipeline Service (final report, November 2024)",
+   "url": "https://primis.phmsa.dot.gov/rd/FileGet/20581/Final_Report_Project_693JK32210013POTA_Threat_Changes-R1.pdf"
+  },
+  {
+   "title": "ROSEN / Pipeline Technology Journal — EMAT-C Ultra for baseline crack inspection in hydrogen pipelines",
+   "url": "https://contenthub.rosen-group.com/api/public/content/pipeline-technology-journal-emat-c-ultra-technology-for-baseline-crack-inspection-in-hydrogen-pipelines.pdf"
+  },
+  {
+   "title": "NIST — Fatigue measurement of pipeline steels for application of gaseous hydrogen transport",
+   "url": "https://www.nist.gov/node/1307171"
+  },
+  {
+   "title": "PHMSA Fact Sheet — Integrity Assessment",
+   "url": "https://primis.phmsa.dot.gov/stakeholder-comms/factsheets/fsintegrityassessment"
+  },
+  {
+   "title": "TWI Job Knowledge 128 — Ultrasonic examination, part 2",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-2-128"
+  }
+ ]
+}

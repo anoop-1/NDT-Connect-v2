@@ -1,0 +1,308 @@
+{
+ "slug": "ultrasonic-testing-vs-guided-wave-testing",
+ "methodA": "Ultrasonic Testing",
+ "methodB": "Guided Wave Testing",
+ "shortA": "UT",
+ "shortB": "GWT",
+ "updated": "2026-12-25",
+ "title": "Ultrasonic Testing vs Guided Wave Testing: Measuring a Point or Screening a Whole Pipe Run",
+ "metaTitle": "UT vs Guided Wave Testing: Pipe Corrosion Screening",
+ "description": "Ultrasonic thickness testing vs guided wave testing for pipe corrosion: range, accuracy, access, coatings, buried pipe limits and how to combine the two.",
+ "quickAnswer": "Use **conventional ultrasonic testing (UT)** when you need a wall thickness value you can calculate with, at a place you can reach. Use **guided wave testing (GWT)** when you need to screen a length of pipe you cannot easily reach, such as a pipe rack, road crossing or insulated line, from one position. GWT is a screening tool: it does not directly measure wall thickness, and its indications normally need follow-up with UT or another method [1]. Most good programmes use GWT to find the suspect area and UT to measure it.",
+ "keyFacts": [
+  {
+   "label": "What you get",
+   "value": "UT: remaining thickness at a point. GWT: location and rough severity of cross-section change [1]."
+  },
+  {
+   "label": "GWT pipe range",
+   "value": "ASTM E2775 covers NPS 2 to 48 and walls of about 3.8 to 25.4 mm [1]."
+  },
+  {
+   "label": "UT temperature",
+   "value": "ASTM E797 covers contact measurement up to 93 °C [2]."
+  },
+  {
+   "label": "Access",
+   "value": "UT: every measured point. GWT: one collar position, with waves sent along the pipe [1]."
+  },
+  {
+   "label": "Severity",
+   "value": "GWT results are qualitative and need trained interpretation [1]."
+  },
+  {
+   "label": "Use in calculations",
+   "value": "UT readings feed corrosion rate and remaining life. GWT results do not."
+  }
+ ],
+ "matrix": {
+  "caption": "Ultrasonic testing vs guided wave testing: practical comparison for pipe inspection",
+  "rows": [
+   [
+    "Main question answered",
+    "How thick is the wall here?",
+    "Where along this run has the cross-section changed?"
+   ],
+   [
+    "Coverage",
+    "A small spot per reading",
+    "The full circumference over a length of pipe"
+   ],
+   [
+    "Output",
+    "Thickness in millimetres or inches [2]",
+    "Qualitative severity class [1]"
+   ],
+   [
+    "Small isolated pits",
+    "Found only if the probe is on them",
+    "Easily missed, because little cross-section is lost"
+   ],
+   [
+    "General corrosion",
+    "Measured accurately, point by point",
+    "Detected as a change; severity estimated [1]"
+   ],
+   [
+    "Insulation",
+    "Must be opened at each point",
+    "Opened at the collar position; insulation elsewhere may stay [1]"
+   ],
+   [
+    "Fittings, bends, branches",
+    "Measured directly",
+    "Limit range and complicate interpretation"
+   ],
+   [
+    "Pipe features",
+    "No effect",
+    "Welds, supports and clamps give signals to be separated [1]"
+   ],
+   [
+    "Personnel",
+    "Common qualification",
+    "Method-specific training and certification [1]"
+   ],
+   [
+    "Follow-up",
+    "None needed for a valid reading",
+    "UT or other NDT normally needed [1]"
+   ]
+  ]
+ },
+ "chooseA": [
+  "You need a number for remaining life, a repair decision or a code report.",
+  "The location is accessible and the damage area is already known.",
+  "The damage is likely to be small pits, or lies at an elbow, tee or nozzle.",
+  "You are trending the same monitoring locations year after year."
+ ],
+ "chooseB": [
+  "Long, straight runs are elevated, insulated or otherwise expensive to reach.",
+  "You need to see under a pipe support or into a road crossing from an accessible position.",
+  "You have no idea where on the line the damage may be.",
+  "You want to rank many lines quickly and spend the detailed budget on the worst."
+ ],
+ "sections": [
+  {
+   "id": "difference",
+   "h2": "Same physics family, very different jobs",
+   "paragraphs": [
+    "Both methods use mechanical waves in steel, which leads people to treat them as versions of one thing. In use they have little in common. Conventional thickness testing sends a short, high-frequency pulse straight through the wall, times the echo and turns it into a distance. It works from one side, so the inside surface need not be reached [2]. The answer is precise, and applies to a spot about the size of the probe.",
+    "Guided wave testing uses much lower frequencies and a collar of transducers around the pipe. The pipe wall itself becomes the wave guide, and the waves travel along the axis in both directions [1]. When the cross-section changes, at a weld, a support or a patch of corrosion, part of the wave comes back. The arrival time gives the distance, and the strength and symmetry of the signal give an idea of severity.",
+    "One tells you a great deal about very little pipe. The other tells you a little about a great deal of pipe."
+   ]
+  },
+  {
+   "id": "numbers",
+   "h2": "How much of the pipe have you actually inspected?",
+   "paragraphs": [
+    "Take a 60 metre run of NPS 8 pipe, 219 mm outside diameter. The outside area is about 41 square metres. A typical UT plan might have five monitoring positions with four readings each, twenty readings in all. With a 10 mm probe, each covers about 0.8 square centimetres, so the total is 16 square centimetres. That is around 0.004 percent of the surface.",
+    "This does not make spot readings useless. For even, general corrosion a few well-placed points represent the line quite well. For localised corrosion they do not, and no accuracy at the spot makes up for that. Our guide to [CML selection](/blog/cml-selection-and-thickness-monitoring-locations) explains how to choose points by damage mechanism.",
+    "GWT turns the picture round. One collar position may cover tens of metres in good conditions, all the way round the pipe. But its answer is that something at 14 metres has changed the cross-section, not that the wall there is 4.2 mm."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "What limits guided wave testing in the field",
+   "paragraphs": [
+    "Range depends on conditions more than on the instrument. ASTM E2775 is limited to basic pipe configurations: straight, one size and schedule, fully accessible, girth-welded, with simple contact supports and no coatings other than insulation or paint [1]. Outside that envelope results may still be useful, but need more care.",
+    "Length information is limited too. E2775 states that axial length is available only when the defect is longer than about a quarter of a wavelength [1]. A narrow, deep groove and a shallow, wide patch may give similar signals. That alone is reason enough to verify."
+   ],
+   "bullets": [
+    "Bitumen, concrete and wet soil absorb the wave and can cut the range to a few metres.",
+    "Flanges stop the test. Bends distort it, and several in a row usually end useful interpretation.",
+    "Heavy general corrosion scatters the wave and reduces range just where you want to see further.",
+    "Close to the collar there is a zone with no useful data. Test from overlapping positions or cover it with UT.",
+    "Welded supports, clamps and branches produce signals that can hide damage nearby."
+   ]
+  },
+  {
+   "id": "utlimits",
+   "h2": "What limits conventional UT",
+   "paragraphs": [
+    "UT needs a clean surface, couplant and a reasonably parallel back wall. ASTM E797 is written mainly for parts with parallel surfaces and gives usable results where a clear back-wall echo can be obtained [2]. Rough corrosion on the inside scatters the echo, so the reading may represent the average or miss the deepest point.",
+    "Coating can add false thickness unless the gauge measures between echoes. Heat changes the sound velocity; the [temperature correction calculator](/tools/ut-temperature-correction) shows how much. And the technician has to get there, which on a pipe rack means scaffold, lift or rope access.",
+    "Scanned and encoded versions reduce the coverage problem. Phased array corrosion mapping covers areas rather than points. If the suspect area is known and accessible, that is usually better than either spot UT or GWT. See our [corrosion mapping guide](/blog/corrosion-mapping-guide)."
+   ]
+  },
+  {
+   "id": "combine",
+   "h2": "Using them together: a workflow that holds up",
+   "paragraphs": [
+    "The last step is the one most often dropped. If nobody checks clean areas, the miss rate stays unknown. Two or three checks per test campaign cost little when the technician is already on site.",
+    "Agree the severity class that triggers follow-up before testing starts. Otherwise the decision gets made when the budget is nearly spent, and the threshold tends to move to fit what is left."
+   ],
+   "table": {
+    "caption": "A combined screening and measurement workflow for process piping",
+    "head": [
+     "Step",
+     "Method",
+     "Result"
+    ],
+    "rows": [
+     [
+      "Rank the lines",
+      "Process and inspection history",
+      "List of lines worth screening"
+     ],
+     [
+      "Screen",
+      "GWT from accessible positions",
+      "Indications by distance and severity class"
+     ],
+     [
+      "Remove the obvious",
+      "Drawings and visual check",
+      "Welds, supports and clamps identified"
+     ],
+     [
+      "Expose",
+      "Local insulation removal or excavation",
+      "Access to the suspect zone"
+     ],
+     [
+      "Measure",
+      "UT grid or phased array map",
+      "Minimum remaining wall"
+     ],
+     [
+      "Evaluate",
+      "Corrosion rate and required thickness",
+      "Repair, monitor or accept"
+     ],
+     [
+      "Check the screen",
+      "UT at a few \"clean\" zones",
+      "Confidence in negative results"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cases",
+   "h2": "Which one for common situations",
+   "paragraphs": [
+    "**Pipe supports.** Corrosion at the contact point is hidden from view and awkward for a normal probe. GWT can flag it from a distance. Specialised UT or lifting the pipe then confirms it.",
+    "**Road and dyke crossings.** GWT from one or both ends can look into a cased or buried section for a limited distance. For regulated lines, check that the rules and the operator's procedure accept it as an assessment method.",
+    "**Insulated lines.** GWT needs the insulation off only at the collar [1]. [Pulsed eddy current](/blog/pulsed-eddy-current-testing-cui-guide) is the alternative for short, complicated spools.",
+    "**Elbows and tees with erosion.** Use UT grids. The damage is local, the geometry is wrong for guided waves and the location is predictable.",
+    "**Vessels and tanks.** Conventional UT and mapping. GWT standards for pipe do not apply to vessel shells."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "Cost, time and people",
+   "paragraphs": [
+    "A GWT crew costs more per day than a thickness technician and brings specialised equipment. The comparison changes once access is included. Screening 200 metres of elevated pipe from a few scaffold positions may cost a fraction of scaffolding the whole length. On a ground-level line with free access, a UT technician with a good plan is usually the better value.",
+    "Interpretation is the bottleneck. E2775 says personnel must be qualified and certified as the contract requires, with training on the equipment, interpretation and guided wave testing [1]. A general ultrasonic Level II does not cover that. Ask for the technician's method-specific certificate, and for examples of reports followed by verification results.",
+    "Ask, too, how many of their past indications were later opened up and measured. An analyst who has seen the outcome of dozens of calls judges severity better than one who only delivers traces.",
+    "Your employer's [written practice](https://atlantisndt.com/ndt-written-practice-development) needs a separate section on GWT if you offer the service. [NDT training](https://atlantisndt.com/training) for the method normally comes from the equipment maker or a specialised school, with experience supervised on real pipe."
+   ]
+  },
+  {
+   "id": "reading",
+   "h2": "Reading a guided wave result without being misled",
+   "paragraphs": [
+    "A guided wave trace looks like a graph of echoes against distance. Girth welds come first, because they are symmetrical, evenly spaced and known from the drawings. The analyst uses them to set the reference curve. Everything that rises above the curve and is not a weld, support or branch becomes an indication.",
+    "Symmetry carries much of the meaning. A weld reflects evenly round the pipe. Corrosion is usually on one side, so part of the wave is converted into an unsymmetrical form, which the software displays separately. A strong unsymmetrical signal at a support position is a classic warning of contact corrosion.",
+    "Three questions keep a review honest:",
+    "If the answer to the last one is \"none\", treat the severity classes as a rough ranking only. After a few verified indications on the same line, they become far more useful, since the analyst can calibrate the estimate against real wall loss on that pipe."
+   ],
+   "bullets": [
+    "Do the welds appear where the drawings put them? If not, the distance scale is off.",
+    "How far did the signal stay above noise, in each direction? Beyond that point nothing was tested.",
+    "Which indications were compared with an independent measurement, and how close were they?"
+   ]
+  },
+  {
+   "id": "report",
+   "h2": "What a useful report contains",
+   "paragraphs": [
+    "For GWT, ask for collar positions, pipe data, frequencies, range reached in each direction, a table of all features with their identification, and the severity class of each indication. The report should show where coverage ended. A plot that fades at 12 metres has said nothing about metre 13.",
+    "For UT, ask for the exact location, instrument, probe, calibration check, coating condition and minimum reading, not just the average. Both reports should use the same datum and line numbers, so that the two can be laid over each other. The free [digital reporting tool](/free-tools/digital-ndt-reporting) and [thickness calculator](/tools/ut-thickness) on NDT-Connect help keep the format consistent."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does guided wave testing measure wall thickness?",
+   "a": "Not directly. It locates changes in cross-section and gives an estimate of severity [1]. Follow-up UT gives the thickness."
+  },
+  {
+   "q": "How far can guided wave testing inspect?",
+   "a": "Tens of metres in each direction on clean, straight, above-ground pipe. Coatings, soil, bends and heavy corrosion can reduce it to a few metres."
+  },
+  {
+   "q": "Can guided waves find pitting?",
+   "a": "Small isolated pits are often missed because they remove little cross-section. Clusters and larger areas of loss are more likely to be detected."
+  },
+  {
+   "q": "Is GWT the same as long range UT?",
+   "a": "Yes. Guided wave testing is also called long range ultrasonic testing, LRUT [1]."
+  },
+  {
+   "q": "Which method is better for corrosion under insulation?",
+   "a": "GWT can screen insulated straight runs from one opened position. UT needs an opening at every point. PEC is a further option that reads through the insulation."
+  },
+  {
+   "q": "Can GWT replace thickness monitoring locations?",
+   "a": "No. It helps you choose better locations. Corrosion rates still have to come from thickness measurements."
+  }
+ ],
+ "related": [
+  {
+   "label": "Phased array vs guided wave",
+   "href": "/compare/phased-array-ut-vs-guided-wave-testing"
+  },
+  {
+   "label": "Visual vs guided wave",
+   "href": "/compare/visual-testing-vs-guided-wave-testing"
+  },
+  {
+   "label": "Pulsed eddy current for CUI",
+   "href": "/blog/pulsed-eddy-current-testing-cui-guide"
+  },
+  {
+   "label": "Wall thickness measurement",
+   "href": "/glossary/wall-thickness-measurement"
+  },
+  {
+   "label": "CML selection",
+   "href": "/blog/cml-selection-and-thickness-monitoring-locations"
+  },
+  {
+   "label": "ASTM E2775",
+   "href": "/standards/astm-e2775"
+  }
+ ],
+ "references": [
+  {
+   "title": "ASTM E2775-16(2023) — Guided wave testing of above ground steel pipework (scope)",
+   "url": "https://store.astm.org/e2775-16r23.html"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method (scope)",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ]
+}

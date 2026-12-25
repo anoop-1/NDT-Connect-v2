@@ -1,0 +1,341 @@
+{
+ "slug": "ultrasonic-testing-vs-visual-testing",
+ "methodA": "Ultrasonic Testing",
+ "methodB": "Visual Testing",
+ "shortA": "UT",
+ "shortB": "VT",
+ "updated": "2026-12-25",
+ "title": "Ultrasonic Testing vs Visual Testing: What Each One Sees and the Right Order to Use Them",
+ "metaTitle": "UT vs VT: Ultrasonic vs Visual Testing Compared",
+ "description": "Ultrasonic vs visual testing for welds and corrosion: surface vs internal flaws, cost, skills and records, with examples of when VT alone is enough.",
+ "quickAnswer": "**Visual testing (VT)** examines the surface: weld profile, undercut, surface porosity, corrosion, leaks and deformation. **Ultrasonic testing (UT)** examines what the eye cannot see: internal flaws and remaining wall thickness, from one side [1]. They are not alternatives. VT comes first because it is quick, cheap and catches problems that would spoil the ultrasonic scan. UT follows where a hidden flaw or thinning would matter. Use VT alone only when every credible flaw reaches a surface you can see, or when the code asks for nothing more.",
+ "keyFacts": [
+  {
+   "label": "VT sees",
+   "value": "The accessible surface, directly or with borescopes and videoscopes [2]."
+  },
+  {
+   "label": "UT sees",
+   "value": "Internal reflectors and thickness, from one side of the part [1]."
+  },
+  {
+   "label": "VT weak spot",
+   "value": "It is prone to human error; one cited study found a 23 percent false negative rate among inspectors [3]."
+  },
+  {
+   "label": "UT weak spot",
+   "value": "Depends on operator skill, surface condition and flaw orientation [4]."
+  },
+  {
+   "label": "Smallest flaw for UT",
+   "value": "A flaw generally has to exceed half a wavelength to be readily detected [4]."
+  },
+  {
+   "label": "Order",
+   "value": "VT first, repair visible faults, then UT."
+  }
+ ],
+ "matrix": {
+  "caption": "Ultrasonic testing vs visual testing: practical comparison",
+  "rows": [
+   [
+    "What is examined",
+    "Volume and thickness beneath the probe",
+    "The surface that can be seen"
+   ],
+   [
+    "Typical findings in welds",
+    "Lack of fusion, cracks, slag, incomplete penetration",
+    "Undercut, overlap, surface porosity, poor profile, misalignment"
+   ],
+   [
+    "Typical findings in service",
+    "Wall loss, laminations, internal pitting",
+    "External corrosion, leaks, coating damage, distortion"
+   ],
+   [
+    "Equipment",
+    "Instrument, probes, calibration blocks, couplant",
+    "Light, gauges, mirror, magnifier, borescope [2]"
+   ],
+   [
+    "Surface preparation",
+    "Clean and smooth over the scan area",
+    "Clean enough to see"
+   ],
+   [
+    "Speed",
+    "Slower; every weld needs a scan pattern",
+    "Fast"
+   ],
+   [
+    "Record",
+    "Report; stored data if encoded [5]",
+    "Report and labelled photographs [6]"
+   ],
+   [
+    "Result",
+    "Depth, length and often height of a reflector",
+    "Description and measured dimensions"
+   ],
+   [
+    "Main error source",
+    "Beam angle, calibration, interpretation [4]",
+    "Poor lighting, haste, lack of attention"
+   ],
+   [
+    "Cost per item",
+    "Moderate to high",
+    "Low"
+   ]
+  ]
+ },
+ "chooseA": [
+  "The flaw you fear is internal, such as lack of fusion or a crack at the root.",
+  "You need to know the remaining wall from outside a vessel, tank or pipe.",
+  "The other side of the component cannot be reached.",
+  "A visual finding needs a depth, for example corrosion pits on the far side."
+ ],
+ "chooseB": [
+  "The code or drawing requires only visual examination.",
+  "The work is in progress, and fit-up, cleaning and each weld pass can be checked as it happens.",
+  "You are looking for leaks, distortion, loose supports or coating damage.",
+  "You need a quick first look at a large structure to decide where detailed NDT should go."
+ ],
+ "sections": [
+  {
+   "id": "first",
+   "h2": "Why visual testing always comes first",
+   "paragraphs": [
+    "A weld with heavy undercut, spatter or a rough cap is a bad candidate for ultrasonic testing. The probe rocks, couplant fails and surface shapes send back echoes that look like flaws. A few minutes of visual inspection prevent that. If the profile has to be ground or rewelded, any ultrasonic scan done before the repair is wasted.",
+    "Visual testing also gives the ultrasonic technician information needed for the scan: actual weld width, misalignment, bevel type and thickness changes. An echo from a misaligned root looks a lot like a root crack until you know that the pipes are 2 mm out of line.",
+    "The sequence works in service as well. A visual survey of a tank shows where the coating has failed, where water collects and which courses deserve thickness readings. Without it, UT points get placed where they are convenient."
+   ]
+  },
+  {
+   "id": "see",
+   "h2": "What the eye misses",
+   "paragraphs": [
+    "Visual testing has two limits. The first is obvious: nothing below the surface can be seen. A weld can have a perfect cap and no fusion on one side wall. The second is human. Inspection by eye is prone to error, and one frequently cited study found a false negative rate of 23 percent among trained inspectors looking at circuits [3]. That was a different industry, but the lesson about attention and fatigue carries over.",
+    "Good practice cuts the error. Control the lighting, clean the surface, use a checklist, limit the time on repetitive items and measure rather than judge. The AWS guide to borescope work calls lighting the most critical factor and recommends several images of every relevant indication, each labelled with weld number and orientation [6].",
+    "Remote visual tools extend reach into vessels, turbines and pipe roots [2]. They do not change the basic limit. A borescope still shows a surface."
+   ]
+  },
+  {
+   "id": "hear",
+   "h2": "What ultrasound adds, and what it can miss",
+   "paragraphs": [
+    "Ultrasound reflects from boundaries inside the metal. It gives the depth of a reflector and often its height. In thickness work it measures the wall from one side, without access to the far surface [1]. For a pressurised line or a full tank nothing visual can replace that.",
+    "It has blind spots too. TWI notes that a flaw generally has to be larger than half the wavelength to be readily detected [4]. For a 4 MHz shear wave in steel, with a wavelength of about 0.8 mm, that means around 0.4 mm. Orientation matters more: a flaw lying along the beam reflects very little. Just under the surface there is a [dead zone](/glossary/dead-zone) where the outgoing pulse hides echoes, so shallow flaws are often better found by eye, penetrant or magnetic particles.",
+    "Manual sizing carries an uncertainty of around ±2 mm for a competent operator [4]. A 3 mm flaw may really be 1 mm or 5 mm high. Where the difference decides on a repair, use an encoded technique."
+   ]
+  },
+  {
+   "id": "examples",
+   "h2": "Which method for which job",
+   "paragraphs": [
+    "Two lines in that table point to a third option. For fine surface cracks neither method is the first choice. Magnetic particle testing on ferromagnetic steel and penetrant testing on other metals are far more sensitive. See [magnetic particle vs penetrant testing](/compare/magnetic-particle-testing-vs-penetrant-testing)."
+   ],
+   "table": {
+    "caption": "Common inspection questions and the method that answers them",
+    "head": [
+     "Question",
+     "VT",
+     "UT",
+     "Comment"
+    ],
+    "rows": [
+     [
+      "Is this fillet weld the right size?",
+      "Yes",
+      "No",
+      "Fillet gauge; UT adds little"
+     ],
+     [
+      "Is this full penetration butt weld sound inside?",
+      "No",
+      "Yes",
+      "RT is the alternative"
+     ],
+     [
+      "How thick is the vessel wall?",
+      "No",
+      "Yes",
+      "VT chooses the points"
+     ],
+     [
+      "Is the tank shell corroding from outside?",
+      "Yes",
+      "Yes",
+      "VT finds it, UT gives the remaining wall"
+     ],
+     [
+      "Is there a fine surface crack at the toe?",
+      "Sometimes",
+      "Sometimes",
+      "MT or PT is better"
+     ],
+     [
+      "Is the pipe root fully fused?",
+      "With a borescope, partly",
+      "Yes",
+      "Combine where access allows"
+     ],
+     [
+      "Is there a lamination in this plate?",
+      "No",
+      "Yes",
+      "Straight beam scan"
+     ],
+     [
+      "Is the lifting lug bent?",
+      "Yes",
+      "No",
+      "Measure and report"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "alone",
+   "h2": "When is visual testing enough on its own?",
+   "paragraphs": [
+    "Many structural and mechanical welds are accepted on visual examination alone. That is reasonable where stresses are low, the weld is a fillet, the process and welder are qualified and somebody watched the work. In-process inspection is the stronger form: checking fit-up, preheat, cleaning between passes and the root is more useful than looking at the finished cap.",
+    "VT is not enough on its own when a hidden flaw could cause a serious failure, when the weld is a full penetration joint under cyclic or tensile load, when the process is prone to lack of fusion, or when nobody saw the root go in. In those cases the drawing or code normally asks for volumetric examination. If it does not, raise the question.",
+    "In service, VT alone cannot support a remaining life calculation. The [corrosion rate and remaining life calculator](/tools/corrosion-rate-remaining-life) needs two thickness readings at a known interval, and those come from UT."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Skills, qualification and cost",
+   "paragraphs": [
+    "Visual testing is often given to whoever is available, which is a mistake. A good visual inspector knows welding, drawings, gauges and codes. Many owners ask for a certified welding inspector, and [AWS CWI training](https://atlantisndt.com/aws-cwi-training) is the common route in the US. NDT visual certification under SNT-TC-1A is separate. Vision tests apply to both; our guide to [NDT vision exam records](/blog/ndt-vision-exam-records) covers what to keep on file.",
+    "Ultrasonic testing takes much longer to learn. Level I and Level II courses are followed by months of supervised experience before someone can be trusted with weld scanning. Thickness measurement is a common first step. TWI describes the operator's skill and integrity as the most important factors for reliable results [4].",
+    "That difference shows in the price. VT usually costs a small fraction of a UT scan per weld. Since it prevents wasted scans and catches many rejects, it is usually the best value on a job, provided it is done with care and time."
+   ]
+  },
+  {
+   "id": "records",
+   "h2": "Reports that can be checked later",
+   "paragraphs": [
+    "A visual report that says \"acceptable\" proves little. Ask for weld number, stage, lighting, gauges used, measured values and photographs with a scale. A UT report should give the procedure, instrument, probes, calibration, scanning surface, coverage restrictions and the position and size of each reported indication.",
+    "Coverage restrictions deserve attention. If a nozzle blocked one side of the weld, the report should say so. An empty results box can mean \"no flaws\" or \"not scanned\", and these are very different things.",
+    "Keep both reports under one weld or component number. When a problem turns up five years later, the first questions are what the surface looked like and what was measured. The free [digital NDT reporting tool](/free-tools/digital-ndt-reporting) keeps photos and readings together, and our [report templates by method](/blog/ndt-report-templates-by-method) list the fields to include."
+   ]
+  },
+  {
+   "id": "service",
+   "h2": "In-service inspection: a worked example",
+   "paragraphs": [
+    "Think of a carbon steel separator that has run for twelve years. The visual survey from outside finds sound paint on the shell, rust staining below one nozzle and a wet patch in the insulation near the bottom head. Inside, with the vessel open, it finds shallow pits along the water line and a scrape mark near the manway.",
+    "None of those observations gives a remaining thickness. They do tell the ultrasonic technician where to go: a grid at the water line, a band around the stained nozzle, and the bottom head where the insulation was wet. Without the survey, the plan would probably have repeated last time's twelve points, all in dry positions.",
+    "Now reverse the case. Suppose the vessel cannot be opened. Outside UT can still map the water line, because it measures through the wall. But it cannot tell you that the pits are filled with deposit, that an internal bracket has come loose, or that the lining has blistered. A borescope through a small nozzle may answer that.",
+    "The lesson is that each method sharpens the other. Visual findings improve where you measure, and measurements show how much a visual finding matters. A pit that looks alarming may be 0.5 mm deep. A smooth surface may hide an even loss of 3 mm."
+   ]
+  },
+  {
+   "id": "errors",
+   "h2": "Common mistakes when using both",
+   "paragraphs": [],
+   "bullets": [
+    "Accepting a painted weld on visual examination. Paint hides fine surface flaws and most undercut.",
+    "Scanning before the weld has been visually accepted, then scanning it again after dressing.",
+    "Recording \"VT and UT satisfactory\" in one line, with no measured values for either.",
+    "Taking thickness readings on a rusty or pitted surface without preparation, then treating low readings as noise."
+   ]
+  },
+  {
+   "id": "plan",
+   "h2": "Putting it into an inspection plan",
+   "paragraphs": [
+    "Buyers can turn this into a request with the [NDT RFQ builder](/tools/ndt-rfq-builder). If you are unsure whether visual examination alone is defensible, ask a Level III. An hour of [NDT consulting](https://atlantisndt.com/consulting) costs less than one unnecessary mobilisation, and much less than a missed flaw."
+   ],
+   "bullets": [
+    "Require VT on every weld, before any other method, by a named and qualified person.",
+    "Hold UT until visible faults have been corrected and accepted.",
+    "State which welds get UT, how much and against which acceptance standard.",
+    "In service, use a visual survey to choose or revise thickness locations.",
+    "Add a surface method where fine cracks are credible.",
+    "Link the results of all methods to one component number."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between UT and VT?",
+   "a": "VT looks at the surface with the eye or a camera. UT sends sound into the material to find internal flaws and measure thickness."
+  },
+  {
+   "q": "Is visual testing done before ultrasonic testing?",
+   "a": "Yes. It finds surface faults that would fail the weld or interfere with the scan, so repairs can be made first."
+  },
+  {
+   "q": "Can ultrasonic testing replace visual inspection?",
+   "a": "No. UT does not judge weld profile, undercut, fit-up or surface condition reliably. The two answer different questions."
+  },
+  {
+   "q": "Can visual testing find internal defects?",
+   "a": "No. It shows only surfaces, including internal surfaces reached with a borescope [2]."
+  },
+  {
+   "q": "Which method is cheaper?",
+   "a": "VT costs far less per item. UT needs more equipment, preparation and skill, and gives information VT cannot."
+  },
+  {
+   "q": "Which is better for corrosion?",
+   "a": "VT finds and describes visible corrosion. UT measures the wall that remains. You normally need both."
+  }
+ ],
+ "related": [
+  {
+   "label": "Ultrasonic testing",
+   "href": "/methods/ultrasonic-testing"
+  },
+  {
+   "label": "Visual testing",
+   "href": "/methods/visual-testing"
+  },
+  {
+   "label": "Ultrasonic vs radiographic",
+   "href": "/compare/ultrasonic-testing-vs-radiographic-testing"
+  },
+  {
+   "label": "Radiographic vs visual",
+   "href": "/compare/radiographic-testing-vs-visual-testing"
+  },
+  {
+   "label": "Undercut",
+   "href": "/glossary/undercut"
+  },
+  {
+   "label": "Weld profile",
+   "href": "/glossary/weld-profile"
+  }
+ ],
+ "references": [
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method (scope)",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "Evident — Remote Visual Inspection (RVI)",
+   "url": "https://ims.evidentscientific.com/en/learn/remote-visual-inspection"
+  },
+  {
+   "title": "Wikipedia — Visual inspection",
+   "url": "https://en.wikipedia.org/wiki/Visual_inspection"
+  },
+  {
+   "title": "TWI Job Knowledge 128 — Ultrasonic examination, part 2",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-2-128"
+  },
+  {
+   "title": "US NRC, NUREG/CR-7204 — Applying Ultrasonic Testing in Lieu of Radiography for Volumetric Examination of Carbon Steel Piping",
+   "url": "https://www.nrc.gov/docs/ml1525/ml15253a674.pdf"
+  },
+  {
+   "title": "AWS Inspection Trends — A CWI's Guide to Video Borescope Inspection (May 2026)",
+   "url": "https://www.aws.org/magazines-and-media/inspection-trends/clearer-views-better-data-a-cwis-guide-to-video-borescope-inspection/"
+  }
+ ]
+}

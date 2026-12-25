@@ -1,0 +1,264 @@
+{
+ "slug": "pulsed-eddy-current-testing-cui-guide",
+ "title": "Pulsed Eddy Current Testing for Corrosion Under Insulation: Accuracy, Footprint and Follow-Up",
+ "metaTitle": "Pulsed Eddy Current (PEC) for CUI: Accuracy & Limits",
+ "description": "How pulsed eddy current finds corrosion under insulation without stripping: footprint formula, accuracy, jacket and mesh effects, and when to follow up with UT.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Corrosion & integrity",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Pulsed eddy current (PEC) testing screens carbon steel for wall loss **through insulation, weather jacket, fireproofing or coating**, without stripping it and without surface preparation [1][2]. It reports an average wall thickness over the probe's footprint, relative to nominal, with typical accuracy of about ±10 percent [2]. It cannot find small isolated pits and cannot tell internal from external loss [1]. Use PEC to decide where to strip insulation, then measure the minimum wall there with ultrasonic testing.",
+ "keyTakeaways": [
+  "PEC measures an average, not a minimum. Small deep defects read shallower than they are [3].",
+  "Footprint grows with lift-off: footprint = 0.65 × lift-off + the probe's zero-lift-off footprint [1].",
+  "Mild steel wire mesh under the jacket widens the footprint and cuts sensitivity [4].",
+  "PEC works on ferromagnetic steel; it is not a method for stainless steel piping [1].",
+  "Always verify flagged areas with a direct method such as UT before calculating remaining life [3]."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why corrosion under insulation needs a screening method",
+   "paragraphs": [
+    "Corrosion under insulation, or CUI, is external corrosion of metal beneath thermal insulation. Water gets in through damaged jacketing or failed sealant, stays against the hot steel and corrodes it out of sight. In carbon steel piping it is mostly general corrosion, and neither visual nor ultrasonic inspection can find it unless the insulation comes off [4].",
+    "Stripping everything is the certain answer and usually the unaffordable one. It means scaffolding, removal, inspection, repair of the coating and reinstatement of insulation, often on lines that turn out to be sound. Quality Magazine quotes an example on the fireproofed legs of storage spheres, where removing all the fireproofing accounted for about 80 percent of the traditional inspection cost, and PEC screening with local removal cost roughly a quarter as much [2].",
+    "That is the case for screening. A method that is only moderately accurate can still save a great deal of money if it reliably tells you which ten metres out of a hundred deserve a closer look."
+   ]
+  },
+  {
+   "id": "how",
+   "h2": "How pulsed eddy current works",
+   "paragraphs": [
+    "A PEC probe carries a coil. A current pulse builds up a magnetic field that passes through the jacket and insulation and magnetises the steel below. The pulse lasts from a few milliseconds to hundreds of milliseconds, depending on thickness and material [2]. Then the current is cut off abruptly. The collapsing field induces eddy currents in the steel, and the probe records how they die away [1].",
+    "The eddy currents diffuse from the near surface towards the far surface. When they reach the far side the signal starts to decay faster. Thick steel holds the signal longer, thin steel lets it go sooner. Software converts the decay rate into an average thickness across the footprint [1].",
+    "Because the calculation relies on the rate of decay and not on the strength of the signal, moderate variation in lift-off, such as sagging insulation, can be tolerated [2]. That is the main advantage over conventional eddy current testing, where a small change in lift-off can swamp the signal."
+   ]
+  },
+  {
+   "id": "footprint",
+   "h2": "Footprint: the number that decides whether PEC will work",
+   "paragraphs": [
+    "The footprint is the area of steel that contributes to one reading. Eddyfi gives a simple relationship for its probes: footprint equals 0.65 times the lift-off plus the probe's footprint at zero lift-off [1]. An academic rule of thumb puts the diameter at 1.5 times the sum of lift-off and wall thickness, with a 25 mm minimum [4]. They are different models for different equipment, so use the probe maker's figure for planning.",
+    "Work through an example. Suppose a probe has a zero-lift-off footprint of 60 mm. On a line with 50 mm of insulation the footprint becomes 0.65 × 50 + 60, or 92.5 mm. With 100 mm of insulation it becomes 125 mm. The affected area under the probe has nearly doubled, from about 6,700 to 12,300 square millimetres. A corroded patch that filled the first footprint fills only about half of the second.",
+    "Eddyfi puts the minimum detectable indication at about 15 percent of the footprint by volume [1]. Thick insulation therefore does not just make the image less sharp. It raises the size of defect that will be missed altogether. Ask for the expected detection size at your actual insulation thickness before you accept a proposal."
+   ]
+  },
+  {
+   "id": "averaging",
+   "h2": "Why PEC undersizes local corrosion",
+   "paragraphs": [
+    "When a defect is smaller than the footprint, the reading blends the thin spot with the full wall around it. The result looks healthier than the truth [3]. Take a footprint where one quarter of the area has lost half its wall and the rest is at nominal. A simple area average gives 87.5 percent remaining, although the worst point is at 50 percent. The real response is not a plain average, but the direction of the error is always the same: towards optimism.",
+    "Compensation software can help. In a published case on a 273 mm pipe with 6.4 mm wall, a laboratory ultrasonic check found a minimum of about 30 percent wall remaining. The compensated PEC estimate was 31.3 percent directly over the blistered area, and 42 percent when measured through an extra 50 mm of insulation and an aluminium jacket [3]. The compensated figure was far better than the raw one, yet with insulation in place it still erred on the optimistic side.",
+    "The lesson for integrity work is firm. Do not feed a PEC average into a remaining life calculation as though it were a minimum thickness. Use it to rank areas, then measure."
+   ]
+  },
+  {
+   "id": "jacket",
+   "h2": "Jackets, mesh, supports and other things that disturb the signal",
+   "paragraphs": [
+    "PEC passes through non-conductive insulation and through jackets of aluminium, stainless steel or galvanised steel [1]. Aluminium is generally the easiest. Galvanised steel is magnetic and needs an instrument and probe rated for it, so tell the contractor what cladding you have.",
+    "Wire mesh is often forgotten. A 2023 study modelled three mesh materials under the jacket. Stainless steel and aluminium mesh changed the footprint by less than 3.3 percent. Mild steel mesh widened the footprint radius from 179.5 mm to 200.3 mm and roughly halved the eddy current density in the plate [4]. Experiments confirmed weaker signals at all four defect depths [4]. If construction records show steel mesh, build a reference area with the same mesh."
+   ],
+   "bullets": [
+    "Flanges, nozzles, supports and edges distort the field, so readings close to them need caution [1][2].",
+    "Changes in schedule or grade shift the baseline because results are relative to nominal [2].",
+    "Insulation support rings inside the jacket create repeating false indications.",
+    "Nearby parallel lines or structural steel can influence large probes.",
+    "Surfaces above the probe's limit, 120 °C contact temperature for one common system, need extra protection [1]."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "PEC against other ways to look for CUI",
+   "paragraphs": [
+    "Many programmes combine two screens. Guided waves cover long, straight, accessible runs from one position; PEC then refines the suspect areas or covers short, complicated spools where guided waves struggle. Our [visual vs guided wave comparison](/compare/visual-testing-vs-guided-wave-testing) covers the first of those in more depth, and the [corrosion mapping guide](/blog/corrosion-mapping-guide) covers what to do once the metal is exposed."
+   ],
+   "table": {
+    "caption": "Screening options for corrosion under insulation",
+    "head": [
+     "Method",
+     "What you learn",
+     "Insulation removed?",
+     "Main limitation"
+    ],
+    "rows": [
+     [
+      "Pulsed eddy current",
+      "Average wall over the footprint [1]",
+      "No",
+      "Misses small pits, undersizes local loss [1]"
+     ],
+     [
+      "Guided wave testing",
+      "Location of cross-section change along a run [5]",
+      "Only at the collar",
+      "Qualitative; needs follow-up [5]"
+     ],
+     [
+      "Real-time or profile radiography",
+      "Outline of the pipe wall or scale",
+      "Usually no",
+      "Radiation controls, access to both sides"
+     ],
+     [
+      "Infrared thermography",
+      "Wet or missing insulation",
+      "No",
+      "Shows moisture, not wall loss"
+     ],
+     [
+      "Visual with stripping",
+      "Actual surface condition",
+      "Yes",
+      "Cost, access, coating reinstatement"
+     ],
+     [
+      "Ultrasonic thickness",
+      "Local thickness at the point [6]",
+      "Yes, at the point",
+      "No coverage between points"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "accuracy",
+   "h2": "How accurate is PEC, realistically?",
+   "paragraphs": [
+    "Quality Magazine puts accuracy at about ±10 percent of nominal wall [2]. On a 9.5 mm wall that is nearly ±1 mm, so a reading of 8.6 mm may be a sound pipe. The figure also applies to general wall loss bigger than the footprint, not to local pits.",
+    "Accuracy is improved by a good reference. The instrument needs a location where thickness is known, ideally measured with UT through an inspection port on the same line. Magnetic properties vary between heats of steel, so a reference on one spool may be slightly wrong on the next. Good technicians take several and note which reference was used for which data.",
+    "Thickness limits are generous by comparison. The same source gives a range up to about 100 mm of carbon or cast-iron steel, and lift-off up to about 300 mm with large coils [2]. Those are limits of what can be measured at all, not conditions under which small defects can be found."
+   ]
+  },
+  {
+   "id": "plan",
+   "h2": "Planning a PEC survey that gives usable results",
+   "paragraphs": [
+    "Production rates can be high. One published figure is 500 to 650 feet a day on 8-inch pipe with 2 inches of insulation [2]. Scaffolding, access and permits usually set the real pace."
+   ],
+   "bullets": [
+    "Rank lines by CUI risk first: temperature range, coating age, jacket condition, cyclic service, leaks and drips nearby.",
+    "Walk the line and mark jacket damage, low points, supports, dead legs and terminations of insulation.",
+    "Give the contractor insulation thickness, jacket material, mesh type, pipe size, schedule and temperature.",
+    "Ask for the footprint and expected minimum detectable defect for each combination.",
+    "Choose grid or dynamic scanning. Overlap readings by at least half a footprint in high-risk zones.",
+    "Set the action level before the survey, for example any average below 85 percent of nominal gets stripped and measured.",
+    "Strip and check a few areas that PEC says are sound. It is the only way to learn your miss rate.",
+    "Reseal every inspection opening. A badly closed port is a new source of water."
+   ]
+  },
+  {
+   "id": "codes",
+   "h2": "Standards, procedures and people",
+   "paragraphs": [
+    "PEC was added to the ASME Boiler and Pressure Vessel Code in the 2021 edition, and an ISO standard for ferromagnetic components dates from 2017 [2]. That gives owners a basis for asking for a written procedure with stated essential variables rather than accepting a data sheet from the instrument maker.",
+    "Technicians normally hold an electromagnetic testing qualification with equipment-specific training in PEC. The employer's [written practice](https://atlantisndt.com/ndt-written-practice-development) should show the additional hours and the practical test. For a first survey, ask a Level III to review the procedure, the reference locations and the first day's data, before the crew moves on and the scaffold comes down.",
+    "Reports should show the C-scan or grid, the reference used, insulation and jacket details, footprint, the areas not covered and the reason. An average thickness without a footprint is not a meaningful result."
+   ]
+  },
+  {
+   "id": "followup",
+   "h2": "From screening result to repair decision",
+   "paragraphs": [
+    "Strip each flagged area well beyond the edge of the indication, because corrosion often continues past the footprint. Clean the surface, look at it, and measure the pit depth and the remaining wall. Ultrasonic readings follow a recognised practice such as ASTM E797, which covers pulse-echo contact measurement from one side at temperatures up to 93 °C [6]. On rough scale-pitted surfaces a pit gauge or laser scan may tell you more than a UT probe that will not sit flat.",
+    "Then calculate. Use the measured minimum, the corrosion rate and the required thickness to set the next action. The [corrosion rate and remaining life calculator](/tools/corrosion-rate-remaining-life) does the arithmetic, and our guide to [API 570 corrosion rate and remaining life](/blog/api-570-piping-corrosion-rate-and-remaining-life) explains the inputs. Bear in mind that CUI rates are uneven: the damage may have happened in the two years since the jacket was torn, not over the full life of the line.",
+    "Finally, fix the cause. Repair the coating, replace wet insulation and correct the jacket detail that let water in. Service companies that want to offer this work can log surveys, references and follow-up readings in the free [NDT-Connect ERP](/free-erp)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can PEC measure thickness through insulation?",
+   "a": "Yes. It estimates average wall thickness over the footprint through insulation and jacket, relative to a nominal or reference value [1][2]."
+  },
+  {
+   "q": "Can PEC detect pitting?",
+   "a": "Not small, isolated pits [1][2]. Clusters of pits that remove a meaningful share of the footprint volume can show as an average loss."
+  },
+  {
+   "q": "Does PEC work on stainless steel?",
+   "a": "Standard PEC for CUI is designed for ferromagnetic materials such as carbon steel and cast iron [1]. Stainless steel lines under insulation have a different main concern, external stress corrosion cracking, and need other methods."
+  },
+  {
+   "q": "How accurate is pulsed eddy current?",
+   "a": "About ±10 percent of nominal wall thickness for general loss [2]. Local loss smaller than the footprint is underestimated [3]."
+  },
+  {
+   "q": "Can PEC tell inside corrosion from outside corrosion?",
+   "a": "No. It senses total wall loss and cannot separate near-side from far-side [1]."
+  },
+  {
+   "q": "Do I still need UT after a PEC survey?",
+   "a": "Yes, wherever PEC flags loss or where a minimum thickness is needed for an engineering calculation [3]."
+  }
+ ],
+ "related": [
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Eddy current testing",
+   "href": "/methods/eddy-current-testing"
+  },
+  {
+   "label": "CML selection and monitoring",
+   "href": "/blog/cml-selection-and-thickness-monitoring-locations"
+  },
+  {
+   "label": "Corrosion rate calculator",
+   "href": "/tools/corrosion-rate-remaining-life"
+  },
+  {
+   "label": "Eddy current vs phased array",
+   "href": "/compare/eddy-current-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "Wall thickness measurement",
+   "href": "/glossary/wall-thickness-measurement"
+  }
+ ],
+ "references": [
+  {
+   "title": "Eddyfi Technologies — Pulsed eddy current (PEC) technology page",
+   "url": "https://eddyfi.com/en/technology/pulsed-eddy-current-pec"
+  },
+  {
+   "title": "Quality Magazine — How pulsed eddy current technology helps uncover corrosion",
+   "url": "https://www.qualitymag.com/articles/97354-how-pulsed-eddy-current-technology-helps-uncover-corrosion"
+  },
+  {
+   "title": "Eddyfi Technologies — Mitigating defect undersizing in pulsed eddy current inspection",
+   "url": "https://blog.eddyfi.com/en/mitigating-defect-undersizing-in-pulsed-eddy-current-inspection"
+  },
+  {
+   "title": "Study on the Effect of Metal Mesh on Pulsed Eddy-Current Testing of Corrosion under Insulation (PMC9962984)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9962984/"
+  },
+  {
+   "title": "ASTM E2775-16(2023) — Guided wave testing of above ground steel pipework (scope)",
+   "url": "https://store.astm.org/e2775-16r23.html"
+  },
+  {
+   "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method (scope)",
+   "url": "https://store.astm.org/e0797_e0797m-21.html"
+  }
+ ]
+}

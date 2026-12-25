@@ -1,0 +1,302 @@
+{
+ "slug": "co2-pipeline-inspection-carbon-capture-ndt",
+ "title": "CO2 Pipeline Inspection for Carbon Capture: Rules, Damage Mechanisms and NDT Scope",
+ "metaTitle": "CO2 Pipeline Inspection: Carbon Capture NDT & Rules",
+ "description": "Inspection of CO2 pipelines for carbon capture: what 49 CFR 195 requires, why water and fractures matter, lessons from Satartia and a practical NDT scope.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Energy transition",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Carbon dioxide pipelines in the United States are regulated under 49 CFR Part 195, which currently covers CO2 that is **more than 90 percent pure and in a supercritical state** [1]. Inspection has to deal with three things that ordinary liquid lines do not share to the same degree: corrosion if free water is present, long-running fractures, and severe cooling when pressure is lost. The NDT scope centres on sound girth welds, verified toughness, in-line inspection for corrosion and deformation, and close attention to ground movement, which caused the 2020 failure at Satartia, Mississippi [2].",
+ "keyTakeaways": [
+  "A wider federal CO2 rule was proposed in January 2025 and withdrawn that month; it has not been finalised [3][4].",
+  "Existing rules already require CO2 lines to be designed to limit fracture propagation [5].",
+  "The Satartia rupture was a girth weld that parted after a landslide [2].",
+  "The withdrawn proposal would have limited water vapour to 50 ppm by volume [2].",
+  "In-line reassessment is due at intervals of five years, not exceeding 68 months, where the line could affect a high consequence area [6]."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why CO2 pipelines are attracting inspection work",
+   "paragraphs": [
+    "Carbon capture projects need a way to move CO2 from the plant to the injection well. For large volumes over land that means a pipeline. The Pipeline Safety Trust says experts expect a large increase in CO2 pipeline mileage because of investment in capture and storage [3].",
+    "CO2 has been piped for decades for enhanced oil recovery, so the technology is not experimental. The new projects differ in where the gas comes from and where the lines go. Captured CO2 can carry water, oxygen, sulphur compounds and other traces from the source. Routes may pass closer to homes than the older oilfield lines did.",
+    "Both points raise the value of good inspection. The first makes internal corrosion a live issue. The second raises the consequence of any failure, because CO2 is heavier than air and can form a dangerous plume near the ground over long distances [3]."
+   ]
+  },
+  {
+   "id": "satartia",
+   "h2": "What happened at Satartia, and what it teaches inspectors",
+   "paragraphs": [
+    "On February 22, 2020, a CO2 pipeline ruptured near Satartia, Mississippi. According to PHMSA, heavy rain led to a landslide that put extreme axial strain on the pipe, and a girth weld fractured around its full circumference [2]. The line released 31,405 barrels of CO2, 45 people were taken to hospital and about 200 residents were evacuated [2]. PHMSA proposed civil penalties of $3,866,734 and alleged, among other things, that routine right-of-way inspections had not been carried out [7].",
+    "Three inspection lessons follow. Girth welds carry axial load when the ground moves, so weld quality matters even where hoop stress is low. Right-of-way patrols are part of integrity, not an administrative task. And in-line tools that measure bending strain and position can show movement before a weld fails.",
+    "A conventional corrosion survey, however thorough, would not have addressed this failure."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "What US rules require today",
+   "paragraphs": [
+    "Part 195 defines carbon dioxide as a fluid of more than 90 percent CO2 molecules compressed to a supercritical state [1]. The product must be chemically compatible with the pipeline and its components [1]. Two design clauses are specific to CO2. Components that can become cold during rapid pressure reduction or initial fill must be made of suitable materials, and the system must be designed to mitigate the effects of fracture propagation [5].",
+    "Integrity management under 195.452 applies to lines that could affect high consequence areas. Reassessment is due every five years, not exceeding 68 months, by in-line inspection, pressure test, external corrosion direct assessment or another technology notified to the regulator [6]. Metal loss above 80 percent of nominal wall is an immediate repair condition, as is a predicted burst pressure below the maximum operating pressure at the anomaly [6].",
+    "The proposal was withdrawn under a regulatory freeze on January 23, 2025 [3]. A speaker at a Texas regulator's conference expected any final rule to resemble it, but thought it would take years [4]. Many owners use it as a benchmark for new projects anyway. States can add their own requirements, so check the rules along the route."
+   ],
+   "table": {
+    "caption": "Current rule and withdrawn proposal compared",
+    "head": [
+     "Topic",
+     "In force today",
+     "Proposed in January 2025, withdrawn"
+    ],
+    "rows": [
+     [
+      "CO2 covered",
+      "Over 90 percent, supercritical [1]",
+      "Over 50 percent, any phase [2]"
+     ],
+     [
+      "Fracture control",
+      "Design must mitigate propagation [5]",
+      "Toughness and arrest criteria tied to API 5L [4]"
+     ],
+     [
+      "Water limit",
+      "No number in the design clauses reviewed here",
+      "Under 50 ppm by volume, no free water [2]"
+     ],
+     [
+      "Conversion of service",
+      "General conversion rules",
+      "Spike test before service, ILI within 12 months [2]"
+     ],
+     [
+      "Dispersion analysis",
+      "Part of consequence analysis",
+      "Model, or treat everything within 2 miles as high consequence [4]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "corrosion",
+   "h2": "Internal corrosion: keep it dry",
+   "paragraphs": [
+    "Dry CO2 is not corrosive to carbon steel in any practical sense. Add free water and it forms carbonic acid, which attacks steel quickly at high CO2 pressure. Oxygen, sulphur oxides, nitrogen oxides and hydrogen sulphide can make it worse or lower the amount of water needed to form a separate acid phase.",
+    "Control starts with product quality. The withdrawn rule would have required quality monitoring at receipt points, evaluation every quarter and limits of 50 ppm water vapour and 20 ppm hydrogen sulphide by volume [2]. For an inspection planner, the quality log is the best map of where to look. An upset at the dehydration unit tells you when to look, and low points, dead legs and the first few miles downstream tell you where."
+   ],
+   "bullets": [
+    "Install ultrasonic monitoring points at low points and immediately downstream of receipt stations.",
+    "Scan small areas, not single points, because water-driven attack is local.",
+    "Inspect dead legs, drains and pig traps, which fall outside in-line inspection.",
+    "After a hydrostatic test, confirm drying. CO2 lines must be dried carefully after water testing [4].",
+    "Compare inspection results with upset dates to work out real corrosion rates."
+   ]
+  },
+  {
+   "id": "fracture",
+   "h2": "Running fractures and cold steel",
+   "paragraphs": [
+    "When a CO2 line opens, the fluid boils as it escapes. The pressure at the tip of the crack stays high for longer than in a natural gas line, so the crack can keep running. That is why toughness and crack arrest get so much attention. The withdrawn proposal would have required arrest within five pipe lengths at 90 percent probability and eight pipe lengths at 99 percent [4], with mechanical arrestors where the pipe itself was not tough enough [4].",
+    "The expansion also chills the steel. Around a leak, a vent or a valve that is throttling, metal temperature can fall far below the range the pipe was tested at. Look at blowdown valves, vents and their supports, and check that the Charpy test temperature on the material certificate matches the lowest credible metal temperature.",
+    "NDT cannot measure toughness directly. It contributes by confirming that starting flaws are small, by checking hardness and wall thickness, by verifying material with positive material identification and by examining arrestors and the welds near them."
+   ]
+  },
+  {
+   "id": "welds",
+   "h2": "Girth weld inspection for new CO2 lines",
+   "paragraphs": [
+    "New construction is the best opportunity to prevent a Satartia-type failure. For routes through unstable ground, ask for girth welds that overmatch the pipe strength, and for examination that measures flaw height as well as length.",
+    "Radiography remains common and is strong on porosity and slag. Ultrasonic methods are better at planar flaws such as lack of fusion and cracks [8], and those are the flaws that matter most under axial strain. Our [radiography vs phased array comparison](/compare/radiographic-testing-vs-phased-array-ut) sets out the differences. Whichever is used, visual inspection comes first and catches misalignment, undercut and poor profile.",
+    "Tie-in welds, transitions between wall thicknesses and welds made on slopes deserve full examination, since residual and bending stresses are highest there. Keep weld maps tied to surveyed coordinates. If a slope moves in fifteen years, someone will need to know which welds are in it."
+   ]
+  },
+  {
+   "id": "ili",
+   "h2": "In-line inspection in dense-phase CO2",
+   "paragraphs": [
+    "In-line inspection works in CO2 lines but the tools need preparation. The Texas presentation notes that pigs need special design for CO2 service [4]. Dense-phase CO2 penetrates rubber and polymers, which can swell or rupture when pressure is released, and it is a poor lubricant.",
+    "Magnetic flux leakage tools find metal loss, and a geometry tool finds dents and ovality. PHMSA notes that operators commonly run these together [9]. Add an inertial mapping unit wherever ground movement is credible, and compare successive runs for strain. Where seam or girth weld cracking is a concern, discuss ultrasonic or EMAT options with the vendor early, since availability in CO2 is limited.",
+    "Run the first inspection early in the life of the line. A baseline taken in the first year or two separates mill and construction features from later damage, and gives the strain comparison a starting point.",
+    "Older lines and short laterals may not be piggable. For those, combine pressure testing, direct assessment and local NDT. [Guided wave testing](/compare/phased-array-ut-vs-guided-wave-testing) helps at road crossings and other places where only a short length of pipe can be reached."
+   ]
+  },
+  {
+   "id": "stations",
+   "h2": "Capture plant, compressors, valves and wells",
+   "paragraphs": [
+    "The pipeline is only part of the system. The capture plant handles wet CO2, often in stainless steel or lined carbon steel. Compression raises pressure in stages with coolers and knock-out drums where water condenses, so the interstage piping is a natural place for corrosion. Pumps, meters and valves have small-bore connections that vibrate and crack."
+   ],
+   "table": {
+    "caption": "Practical NDT scope by location in a CO2 transport system",
+    "head": [
+     "Location",
+     "Main concern",
+     "Typical NDT"
+    ],
+    "rows": [
+     [
+      "Capture and drying",
+      "Wet CO2 corrosion",
+      "UT thickness, corrosion mapping, PT on stainless welds"
+     ],
+     [
+      "Compressor interstage",
+      "Condensed water, fatigue",
+      "UT grids, MT or PT on small-bore welds"
+     ],
+     [
+      "Receipt and pig traps",
+      "Dead legs, drains",
+      "UT scans, visual, MT on closure welds"
+     ],
+     [
+      "Main line",
+      "Weld flaws, ground movement, dents",
+      "RT or PAUT at construction, ILI, MT and UT at digs"
+     ],
+     [
+      "Valves and vents",
+      "Low temperature, throttling",
+      "Visual, hardness, PT or MT"
+     ],
+     [
+      "Wellhead area",
+      "Water contact, change of ownership",
+      "UT thickness, visual"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "conversion",
+   "h2": "Converting an existing line to CO2",
+   "paragraphs": [
+    "Reusing an oil or gas line saves money on paper. The questions are whether the steel has enough toughness, whether existing flaws are acceptable at the new pressure and whether the route is suitable. The withdrawn proposal would have required a spike hydrostatic test at 150 percent of maximum operating pressure or 100 percent of specified minimum yield strength, whichever is less, plus in-line inspection within 12 months and coating surveys within 15 months [2]. That is a sensible starting point for a voluntary programme.",
+    "Start with records. Missing toughness data, unknown seam types or unverified repairs may decide the matter before any fieldwork. Then inspect, repair, test and dry. Independent [NDT consulting](https://atlantisndt.com/consulting) is useful at this stage because the project team and the pipeline owner may read the same data differently."
+   ]
+  },
+  {
+   "id": "buyers",
+   "h2": "A short checklist for buyers and providers",
+   "paragraphs": [
+    "Providers can record thickness surveys and weld inspections in the free [NDT-Connect ERP](/free-erp). Buyers can turn the list into a request with the [NDT RFQ builder](/tools/ndt-rfq-builder)."
+   ],
+   "bullets": [
+    "Name the rule set: Part 195, state rules and any voluntary limits taken from the withdrawn proposal.",
+    "State CO2 composition limits and who monitors them.",
+    "Require flaw height sizing on girth welds in moving ground.",
+    "Include vents, drains, dead legs and small-bore connections in the inspection scope.",
+    "Ask how technicians will be protected. CO2 is an asphyxiant, and low-lying excavations can fill with it.",
+    "Keep weld, coating and position data together for the life of the line."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Are CO2 pipelines regulated in the United States?",
+   "a": "Yes. 49 CFR Part 195 covers pipelines carrying supercritical CO2 of more than 90 percent purity [1]. A proposal to cover other phases was withdrawn in January 2025 [3]."
+  },
+  {
+   "q": "Does CO2 corrode steel pipelines?",
+   "a": "Dry CO2 does very little. With free water it forms carbonic acid, which can corrode carbon steel quickly. Drying and quality monitoring are the main controls."
+  },
+  {
+   "q": "What caused the Satartia CO2 pipeline rupture?",
+   "a": "PHMSA attributed it to a landslide after heavy rain, which overloaded a girth weld until it fractured completely [2]."
+  },
+  {
+   "q": "How often must a CO2 pipeline be inspected?",
+   "a": "Where 195.452 applies, integrity reassessment is due every five years, not exceeding 68 months [6]. Patrols, corrosion control checks and valve inspections have their own intervals."
+  },
+  {
+   "q": "Can smart pigs run in CO2 pipelines?",
+   "a": "Yes, with tools designed for the service [4]. Seals and electronics must tolerate dense-phase CO2 and rapid pressure changes."
+  },
+  {
+   "q": "Which NDT method is best for CO2 pipeline girth welds?",
+   "a": "Ultrasonic phased array or automated UT gives the best information on planar flaws and their height. Radiography is still widely used, especially for porosity and slag."
+  }
+ ],
+ "related": [
+  {
+   "label": "Hydrogen pipeline NDT",
+   "href": "/blog/hydrogen-pipeline-ndt-inspection-guide"
+  },
+  {
+   "label": "Radiography vs phased array",
+   "href": "/compare/radiographic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Undercut",
+   "href": "/glossary/undercut"
+  },
+  {
+   "label": "Permian pipeline buyer's guide",
+   "href": "/buyers-guide/permian-basin-midstream-pipeline-ndt"
+  },
+  {
+   "label": "Weld NDE sampling planner",
+   "href": "/tools/weld-nde-sampling-planner"
+  }
+ ],
+ "references": [
+  {
+   "title": "eCFR — 49 CFR Part 195, Transportation of Hazardous Liquids by Pipeline",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195"
+  },
+  {
+   "title": "PHMSA — Notice of Proposed Rulemaking for CO2 pipelines, RIN 2137-AF60 (January 2025, later withdrawn)",
+   "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2025-01/PHMSA%20Notice%20of%20Proposed%20Rulemaking%20for%20CO2%20Pipelines%20-%202137-AF60.pdf"
+  },
+  {
+   "title": "Pipeline Safety Trust — Federal fact sheet: CO2 pipelines (updated December 2025)",
+   "url": "https://pstrust.org/wp-content/uploads/2026/02/PST-Federal-Fact-Sheet-CO2-Pipelines.pdf"
+  },
+  {
+   "title": "Railroad Commission of Texas conference — CO2 NPRM presentation, J. Jacobi (August 2025)",
+   "url": "https://rrc.texas.gov/media/k3ijtsko/co2-nprm-rrc-8-25-john-jacobi.pdf"
+  },
+  {
+   "title": "eCFR — 49 CFR Part 195 Subpart C, Design requirements",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195/subpart-C"
+  },
+  {
+   "title": "LII / eCFR — 49 CFR 195.452, Pipeline integrity management in high consequence areas",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.452"
+  },
+  {
+   "title": "PHMSA — New safety measures to protect Americans from carbon dioxide pipeline failures (May 26, 2022)",
+   "url": "https://www.phmsa.dot.gov/news/phmsa-announces-new-safety-measures-protect-americans-carbon-dioxide-pipeline-failures"
+  },
+  {
+   "title": "US NRC, NUREG/CR-7204 — Applying Ultrasonic Testing in Lieu of Radiography for Volumetric Examination of Carbon Steel Piping",
+   "url": "https://www.nrc.gov/docs/ml1525/ml15253a674.pdf"
+  },
+  {
+   "title": "PHMSA Fact Sheet — Integrity Assessment",
+   "url": "https://primis.phmsa.dot.gov/stakeholder-comms/factsheets/fsintegrityassessment"
+  }
+ ]
+}

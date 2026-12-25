@@ -1,0 +1,307 @@
+{
+ "slug": "lng-export-terminal-ndt-inspection-guide",
+ "title": "NDT at LNG Export Terminals: Tanks, Cryogenic Piping, Federal Rules and Who Is Building",
+ "metaTitle": "LNG Terminal NDT: Tank Weld UT, 49 CFR 193 & Projects",
+ "description": "NDT scope for US LNG export terminals: 49 CFR 193 weld examination, 8-hour UT calibration, cryogenic piping, in-service checks and the projects now being built.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "LNG & cryogenic",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "LNG export terminals need NDT on storage tank welds, cryogenic piping, liquefaction pressure vessels, marine structures and insulated lines. In the US the federal rule is **49 CFR Part 193**. It requires storage tank welds to be examined under ASME or API 620 rules, ultrasonic equipment to be checked against a calibration standard at least **every eight hours**, and ultrasonic records to be kept for the life of the facility [1]. FERC's November 2026 map shows nine operating US export sites and eight projects under construction [2], most of them on the Gulf Coast.",
+ "keyTakeaways": [
+  "Ultrasonic testing became an accepted alternative to radiography on LNG tank welds through waivers granted in 2007 and later rule changes [3][1].",
+  "In service, LNG tanks must be checked for movement, inner tank leakage, insulation effectiveness and frost heave [4].",
+  "Atmospheric corrosion inspections are due at least every three years [5].",
+  "A federal study found no common standard for LNG tank inspection and repair, and recommended that one be written [6].",
+  "Louisiana and Texas hold most of the construction work [2]."
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "Where the LNG inspection work is",
+   "paragraphs": [
+    "FERC publishes a map of export terminals. The version dated November 17, 2026 lists nine existing US sites, eight approved and under construction and nine approved but not yet started [2]. Expansion phases at an operating site are counted separately, so one location can appear on more than one list.",
+    "Added up, that is 22.87 billion cubic feet a day of capacity in construction. Projects of this size use large numbers of radiographers, ultrasonic technicians, visual welding inspectors and penetrant technicians for several years, then hand over to a smaller in-service programme. Our pages for [Lake Charles](/ndt-services/lake-charles-la), [Port Arthur](/ndt-services/port-arthur-tx) and [Corpus Christi](/ndt-services/corpus-christi-tx) describe the local markets."
+   ],
+   "table": {
+    "caption": "US LNG export projects under construction (FERC, November 17, 2026)",
+    "head": [
+     "Location",
+     "Project",
+     "Capacity (Bcf/d)"
+    ],
+    "rows": [
+     [
+      "Sabine Pass, TX",
+      "Golden Pass (ExxonMobil)",
+      "2.57"
+     ],
+     [
+      "Plaquemines Parish, LA",
+      "Plaquemines Phase 2 (Venture Global)",
+      "1.88"
+     ],
+     [
+      "Calcasieu Parish, LA",
+      "Louisiana LNG (Woodside)",
+      "3.81"
+     ],
+     [
+      "Corpus Christi, TX",
+      "Stage III and Trains 8-9 (Cheniere)",
+      "2.75"
+     ],
+     [
+      "Port Arthur, TX",
+      "Port Arthur LNG Trains 1-4 (Sempra)",
+      "3.72"
+     ],
+     [
+      "Brownsville, TX",
+      "Rio Grande LNG (NextDecade)",
+      "4.16"
+     ],
+     [
+      "Elba Island, GA",
+      "Elba optimisation (Kinder Morgan)",
+      "0.02"
+     ],
+     [
+      "Cameron Parish, LA",
+      "CP2 (Venture Global)",
+      "3.96"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rules",
+   "h2": "The federal rules that shape the NDT scope",
+   "paragraphs": [
+    "Part 193 is short but specific. No component may go into service until it passes the applicable inspections and tests under the regulation and the 2001 edition of NFPA 59A [5]. The dated edition matters. PHMSA told one developer in 2020 that a secondary tank wall made of 9 percent nickel steel did not meet the current rule, even though it could be acceptable under the 2019 edition of NFPA 59A, because Part 193 refers to the older edition and takes precedence where the two conflict [7].",
+    "Section 193.2321 covers nondestructive tests. For tanks with an internal design pressure above 15 psig, butt welds in the shell are examined under ASME Section VIII Division 1, with 100 percent examination of longitudinal and circumferential welds in load-bearing curved shells at cryogenic temperature [1]. For tanks at or below 15 psig, which includes the large flat-bottomed storage tanks, ultrasonic examination follows NFPA 59A (2006) and API 620 Appendices C and Q [1].",
+    "Two clauses affect daily work. Ultrasonic equipment must be calibrated against a standard at intervals not exceeding eight hours, and if it is out of calibration, suspect earlier welds must be examined again [1]. Records must be kept for the life of the facility, and electronic records must be protected from alteration [1]."
+   ]
+  },
+  {
+   "id": "utrt",
+   "h2": "How ultrasonics replaced much of the radiography",
+   "paragraphs": [
+    "API 620 originally called for full radiography of the vertical and horizontal butt welds in these tanks [3]. In a tank with tens of kilometres of weld that meant long exposures, night shifts and cleared areas.",
+    "In 2007 PHMSA granted Sabine Pass LNG a waiver to use ultrasonic examination instead, and a similar one to Freeport LNG the same day [3]. The technique combined shear wave probes with creep wave and focused angled longitudinal wave probes [3]. The conditions, life-of-facility records and calibration checks every eight hours, later appeared in the regulation [1]. The agency found the approach gave an equivalent level of safety [3].",
+    "The probe selection says a lot about the metallurgy. Tank walls in 9 percent nickel steel are normally welded with nickel-based filler. The weld metal has large, oriented grains that bend and scatter shear waves. Longitudinal waves pass through with less distortion, and creep waves cover the near surface. A technician whose experience is all on carbon steel needs specific training and a demonstration on a nickel weld mock-up. The same reasoning applies to phased array and TOFD, and to [TFM](/blog/tfm-fmc-phased-array-weld-inspection-guide)."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "NDT during tank construction",
+   "paragraphs": [
+    "Calibration logs need particular discipline. An eight-hour limit means at least two checks per shift in practice, at the start and the end, plus one after any change of probe, cable or operator. If the end-of-shift check fails, everything since the last good check is in question. Frequent short checks limit the amount of rework. Our guide to [UT calibration blocks](/blog/ut-calibration-reference-blocks-guide) explains the reflectors commonly used."
+   ],
+   "bullets": [
+    "Receiving inspection of plate: visual, dimensions, thickness, residual magnetism. Nickel steel holds magnetism, which can cause arc blow in welding.",
+    "Fit-up and root checks by visual inspection, with penetrant testing where the procedure asks for it.",
+    "Volumetric examination of shell butt welds by ultrasonic testing or radiography to the project specification.",
+    "Penetrant testing of attachment welds, nozzle welds and temporary bracket removal areas. Magnetic particle testing is not effective on austenitic nickel weld metal.",
+    "Vacuum box testing of bottom and annular plate lap welds.",
+    "Hydrostatic testing with settlement survey, followed by drying and purge.",
+    "Independent review of a sample of the ultrasonic data, by someone outside the production crew."
+   ]
+  },
+  {
+   "id": "piping",
+   "h2": "Cryogenic piping and process equipment",
+   "paragraphs": [
+    "Most cryogenic piping is austenitic stainless steel, with thin walls relative to diameter. Radiography is still widely used and works well because walls are thin and grain structure has less effect on X-rays than on ultrasound. Ultrasonic alternatives need procedures qualified for austenitic welds.",
+    "Penetrant testing covers root and final passes and socket welds. Control the products carefully: low-chloride penetrant materials are usually specified for stainless steel, and residue must be removed. Ferrite measurement and positive material identification are common additions, because a wrong filler or low-alloy fitting can become brittle at LNG temperature.",
+    "Liquefaction trains also contain large aluminium brazed heat exchangers, compressors, amine units and dehydration vessels. The amine system and hot sections behave more like a refinery, with wet acid gas corrosion and fatigue at small-bore connections. Do not let the cryogenic label hide the warm half of the plant.",
+    "Modular construction changes where the work is done. Large sections of several Gulf Coast projects arrive by sea already welded and examined in a yard overseas. The site team then has to accept records from another country, check for transport damage and examine the hook-up welds. Agree the certification scheme, the record format and the percentage of site re-examination before the first module is loaded."
+   ]
+  },
+  {
+   "id": "service",
+   "h2": "In-service inspection: what the operator must check",
+   "paragraphs": [
+    "Section 193.2623 requires LNG storage tanks to be inspected or tested for four conditions: movement of the foundation and tank, including after major weather or ground events; leakage of the inner tank; effectiveness of the insulation; and frost heave [4]. None of these is a conventional weld inspection. They call for settlement surveys, temperature and gas monitoring, thermography and visual inspection.",
+    "Corrosion monitoring has fixed limits. Components protected from atmospheric corrosion are inspected at intervals not exceeding three years, and buried components under cathodic protection are tested at least once each calendar year, not exceeding 15 months [5]. Uncontrolled corrosion calls for prompt action [5]."
+   ],
+   "table": {
+    "caption": "Selected in-service intervals in 49 CFR Part 193",
+    "head": [
+     "Item",
+     "Interval"
+    ],
+    "rows": [
+     [
+      "Atmospheric corrosion protection",
+      "Not exceeding 3 years"
+     ],
+     [
+      "Buried components under cathodic protection",
+      "Each calendar year, not exceeding 15 months"
+     ],
+     [
+      "Relief valves and shutdown devices on standby",
+      "Each calendar year, not exceeding 15 months"
+     ],
+     [
+      "Fire protection control systems",
+      "Not exceeding 6 months"
+     ],
+     [
+      "Maintenance records",
+      "Kept at least 5 years"
+     ],
+     [
+      "Corrosion test, survey and inspection records",
+      "Kept as long as the facility is in service"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "gap",
+   "h2": "The open question of internal tank inspection",
+   "paragraphs": [
+    "Refinery tanks follow API 653. LNG tanks have no direct equivalent. A 2024 study for PHMSA surveyed operators of 36 tanks. Five of six had no set frequency for out-of-service inspection, and five of six had never hydrotested a tank after commissioning [6]. The authors recommended that a standards body such as API develop an LNG tank inspection and repair standard [6].",
+    "There are good reasons for caution. Taking an LNG tank out of service means warming, purging, entry and a slow cooldown, and each thermal cycle has its own risk. But as terminals age and are converted or extended, more owners will ask for a defensible basis. Settlement data, insulation surveys, construction records and robotic or remote methods all contribute.",
+    "The same study reviewed 32 LNG incidents reported from late 2012 to early 2022; seven involved tanks [6]. Piping, gaskets and insulation deserve at least as much attention as the tanks."
+   ]
+  },
+  {
+   "id": "insulation",
+   "h2": "Insulated lines and corrosion under insulation",
+   "paragraphs": [
+    "Five of the six surveyed operators had, or were setting up, a corrosion under insulation programme for piping [6]. Damaged vapour barriers are the usual starting point [6]. Moist air gets in, ice forms, insulation breaks down and water collects at supports.",
+    "Lines that run cold all the time corrode slowly. The trouble is in lines that cycle, dead legs near ambient temperature, supports and terminations. Thermal cycling also cracks welds and expansion joints and loosens flanges [6]. Screening options for carbon steel lines include pulsed eddy current, covered in our [PEC guide](/blog/pulsed-eddy-current-testing-cui-guide). Stainless lines in a marine, chloride-rich atmosphere need penetrant or eddy current checks for cracking where insulation is opened."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Crew, qualifications and mobilisation",
+   "paragraphs": [
+    "Operators must use qualified personnel for corrosion control and maintenance under Part 193 [5]. NDT technicians are normally certified under an employer's [written practice](https://atlantisndt.com/ndt-written-practice-development) based on SNT-TC-1A or CP-189, with project-specific demonstrations for nickel and austenitic welds. Radiographers also need the radiation safety training and certification required by 10 CFR Part 34 or the equivalent state rules [8]. Texas and Louisiana both run their own radiation programmes, so check reciprocity before moving sources across the state line.",
+    "Large projects ask for certification files in advance: method certificates, vision tests, training hours, equipment calibration and procedure qualifications. Companies that keep these current win work faster. The free [certificate manager](/free-tools/certificate-manager) and [calibration reminder](/free-tools/calibration-reminder) on NDT-Connect are built for that. Where a project needs written procedures or a named Level III, [outsourced Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) support can fill the gap without a permanent hire."
+   ]
+  },
+  {
+   "id": "scope",
+   "h2": "How to write the NDT scope for an LNG project",
+   "paragraphs": [
+    "A clear scope reduces price differences that come from guesswork. The [NDT RFQ builder](/tools/ndt-rfq-builder) and [weld sampling planner](/tools/weld-nde-sampling-planner) help you prepare one."
+   ],
+   "bullets": [
+    "State the regulation, the code editions and which takes precedence.",
+    "List materials by system, including filler metal, and require demonstrations for nickel and austenitic welds.",
+    "Define the volumetric method for each weld class and who can approve a change.",
+    "Write the eight-hour calibration rule and the re-examination rule into the ultrasonic procedure.",
+    "Specify the record format, storage and protection from alteration for the life of the facility.",
+    "Require independent data review with a stated sample size.",
+    "Add settlement, thermography and insulation baselines at handover so that in-service checks have something to compare with."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which regulation covers LNG terminals in the United States?",
+   "a": "49 CFR Part 193 sets federal safety standards for LNG facilities and incorporates NFPA 59A [5]. FERC authorises the siting and construction of export terminals."
+  },
+  {
+   "q": "Can ultrasonic testing replace radiography on LNG tank welds?",
+   "a": "Yes, for low-pressure tanks the regulation provides for ultrasonic examination under NFPA 59A (2006) and API 620 Appendices C and Q [1]."
+  },
+  {
+   "q": "How often must UT equipment be calibrated on LNG tanks?",
+   "a": "At intervals not exceeding eight hours, against a calibration standard [1]."
+  },
+  {
+   "q": "What steel are LNG tanks made of?",
+   "a": "Inner tanks are commonly 9 percent nickel steel, which stays tough at LNG temperature. One proposed terminal used it for both primary and secondary walls [7]."
+  },
+  {
+   "q": "How are LNG tanks inspected in service?",
+   "a": "Operators check for foundation and tank movement, inner tank leakage, insulation performance and frost heave [4], mostly by survey, monitoring, thermography and visual methods."
+  },
+  {
+   "q": "Where are new US LNG terminals being built?",
+   "a": "Mainly in Louisiana and Texas, including Plaquemines, Calcasieu and Cameron parishes, Corpus Christi, Port Arthur, Sabine Pass and Brownsville [2]."
+  }
+ ],
+ "related": [
+  {
+   "label": "Lake Charles NDT services",
+   "href": "/ndt-services/lake-charles-la"
+  },
+  {
+   "label": "Port Arthur NDT services",
+   "href": "/ndt-services/port-arthur-tx"
+  },
+  {
+   "label": "Corpus Christi NDT services",
+   "href": "/ndt-services/corpus-christi-tx"
+  },
+  {
+   "label": "UT calibration blocks",
+   "href": "/blog/ut-calibration-reference-blocks-guide"
+  },
+  {
+   "label": "Radiography vs phased array",
+   "href": "/compare/radiographic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "Pulsed eddy current for CUI",
+   "href": "/blog/pulsed-eddy-current-testing-cui-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "LII — 49 CFR 193.2321, Nondestructive tests",
+   "url": "https://www.law.cornell.edu/cfr/text/49/193.2321"
+  },
+  {
+   "title": "FERC — North American LNG export terminals (November 17, 2026)",
+   "url": "https://www.ferc.gov/sites/default/files/2026-11/LNG%20Maps%20for%20the%20Web%20%282026-11-17%29%20-%20Exports.pdf"
+  },
+  {
+   "title": "Federal Register, April 6, 2007 — Pipeline Safety: Grant of Waiver; Sabine Pass LNG",
+   "url": "https://regulations.justia.com/regulations/fedreg/2007/04/06/07-1706.html"
+  },
+  {
+   "title": "LII — 49 CFR 193.2623, Inspecting LNG storage tanks",
+   "url": "https://www.law.cornell.edu/cfr/text/49/193.2623"
+  },
+  {
+   "title": "eCFR — 49 CFR Part 193, Liquefied natural gas facilities: federal safety standards",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-193"
+  },
+  {
+   "title": "PHMSA project 693JK32110006POTA — Inspection requirements for low temperature and cryogenic storage tanks (February 2024)",
+   "url": "https://primis.phmsa.dot.gov/rd/FileGet/19267/LNG_Inspection_Public_Final_Report_240207.pdf"
+  },
+  {
+   "title": "PHMSA interpretation PI-20-0005 — Commonwealth LNG, 9% nickel secondary containment",
+   "url": "https://www.phmsa.dot.gov/regulations/title49/interp/PI-20-0005"
+  },
+  {
+   "title": "eCFR — 10 CFR Part 34, Licenses for Industrial Radiography and Radiation Safety Requirements",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34"
+  }
+ ]
+}
