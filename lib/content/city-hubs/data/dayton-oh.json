@@ -1,0 +1,300 @@
+{
+ "slug": "dayton-oh",
+ "city": "Dayton",
+ "region": "Ohio",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Dayton, OH: Aircraft, Composites and Air Force Research",
+ "metaTitle": "NDT Services in Dayton, OH | Aircraft & Composites",
+ "description": "NDT services in Dayton, Ohio: Air Force research, UDRI's probability of detection software, 747 hangars, Joby propeller blades, Ohio radiography rules.",
+ "quickAnswer": "Dayton is one of the strongest places in the United States for **aircraft and composite inspection**. The University of Dayton Research Institute (UDRI) develops inspection methods and the probability-of-detection software used with the Air Force Research Laboratory [1]. Sierra Nevada Corporation finished a **$100 million** hangar expansion in 2026 for work on 747 aircraft [2], and Joby Aviation makes propeller blades at the airport [3]. For aircraft parts, ask for NAS 410 certification and customer approval. For buildings, boilers and tanks, other companies and other rules apply.",
+ "keyFacts": [
+  {
+   "label": "Sierra Nevada hangars",
+   "value": "Four, after a $100 million second phase opened in spring 2026 [2]"
+  },
+  {
+   "label": "Joby blade capacity",
+   "value": "Up to 15,000 propeller blades a year in Dayton [3]"
+  },
+  {
+   "label": "Joby's local plan",
+   "value": "Two sites and more than 2,000 committed jobs [3]"
+  },
+  {
+   "label": "UDRI methods",
+   "value": "Eddy current, CT, thermography, phased array, resonance and more [1]"
+  },
+  {
+   "label": "Ohio reciprocity",
+   "value": "180 days a year, expires 31 December [4]"
+  }
+ ],
+ "industries": [
+  "Aerospace research",
+  "Military aircraft maintenance",
+  "Aircraft manufacturing",
+  "Machining and castings",
+  "Structures and pressure equipment"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "What makes Dayton special",
+   "paragraphs": [
+    "Dayton's NDT market grew around aircraft. Wright-Patterson Air Force Base, its research laboratory, the university and hundreds of suppliers are close together. This creates a kind of demand that most industrial cities do not have: people who need to know not only whether a part is good, but how certain that answer is.",
+    "Three layers of work exist side by side:",
+    "Below these layers is the normal market of every city in Ohio: structural steel, boilers, storage tanks, cranes and pipelines. It is served by different companies. The first question for a buyer is therefore which world the job belongs to."
+   ],
+   "bullets": [
+    "**Research.** New methods for metals, ceramics and composites are developed and tested.",
+    "**Aircraft work.** Hangars and repair stations inspect real aircraft and engines.",
+    "**Production.** Machine shops, foundries and new aircraft makers need daily testing of parts."
+   ]
+  },
+  {
+   "id": "pod",
+   "h2": "Probability of detection: Dayton's gift to NDT",
+   "paragraphs": [
+    "Every inspection can miss something. The honest question is how large a crack must be before the inspection finds it almost every time. The answer is called probability of detection, or POD.",
+    "UDRI has developed software for this analysis since the 1990s. Version 4.5 was made together with the Air Force Research Laboratory. It can handle two types of data: simple results such as \"found\" or \"missed\", and signal height compared with crack size [1].",
+    "In aviation, one number is famous: a90/95. It is the crack size that is found 90 percent of the time, with 95 percent confidence in the statement. Engineers use it to decide how often an aircraft must be inspected.",
+    "You can use the idea without any software. Suppose a supplier says that a method \"finds cracks of 1 mm.\" Ask three questions:",
+    "A person who can answer these questions understands the method. A person who only repeats the 1 mm figure is reading from a brochure."
+   ],
+   "bullets": [
+    "On how many real or realistic cracks was this shown? With 29 cracks of the same size and no miss, you can claim 90 percent detection with 95 percent confidence. With five cracks you cannot.",
+    "Who did the test, a laboratory expert or the normal shift?",
+    "Was the surface the same as on your part, including paint, curvature and access?"
+   ]
+  },
+  {
+   "id": "aircraft",
+   "h2": "Large aircraft and hangar work",
+   "paragraphs": [
+    "On 1 April 2026, local news reported the opening of two new Sierra Nevada hangars at Dayton International Airport. They complete a $100 million second phase, bring the total to four, and support a major contract with 747 aircraft. A third phase still needs $79 million in funding [2].",
+    "A large aircraft in a modification program needs many kinds of inspection. Workers cut openings, add antennas and change load paths. Each new hole is a possible starting point for a crack.",
+    "The approved manual decides which method may be used. An inspector cannot choose a better method without engineering approval, even if it is obviously better. When a manual gives no limit, stop and ask. Do not create one in the hangar."
+   ],
+   "table": {
+    "caption": "Common aircraft inspection tasks",
+    "head": [
+     "Task",
+     "Main concern",
+     "Usual methods"
+    ],
+    "rows": [
+     [
+      "Fastener holes in aluminum",
+      "Small cracks at the edge",
+      "Bolt hole eddy current"
+     ],
+     [
+      "Skin joints",
+      "Hidden corrosion between layers",
+      "Low-frequency eddy current, ultrasonic"
+     ],
+     [
+      "Composite panels",
+      "Delamination, impact damage",
+      "Ultrasonic, thermography, shearography"
+     ],
+     [
+      "Honeycomb parts",
+      "Water, loss of bond",
+      "X-ray, thermography, tap test"
+     ],
+     [
+      "Steel landing gear parts",
+      "Fatigue and grinding cracks",
+      "Magnetic particle"
+     ],
+     [
+      "Engine parts",
+      "Fine surface cracks",
+      "Fluorescent penetrant, eddy current"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "blades",
+   "h2": "Composite blades for electric aircraft",
+   "paragraphs": [
+    "Joby Aviation started production of propeller blades in Dayton in October 2025. Each of its electric aircraft has 30 blades on six propellers, and the plant can make up to 15,000 blades a year. In January 2026 the company bought a second building of more than 700,000 square feet in the area. It plans to double aircraft production to four a month in 2027 [3].",
+    "We do not know Joby's internal inspection process, and we do not describe it here. In general, a composite blade raises typical questions: Are the layers bonded? Are there pores or wrinkles? Is a metal edge attached correctly? Ultrasonic testing, computed tomography and thermography are the usual tools.",
+    "For suppliers in the region, volume is the new challenge. A manual scan of 40 minutes is acceptable for ten parts. For thousands of parts it is not. Automation needs reference panels with artificial flaws, a stable fixture and software that marks suspicious areas. Start the qualification early, because the customer must accept the method before the first delivery."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "The skills employers want",
+   "paragraphs": [
+    "UDRI's job descriptions show how local employers think. One senior position asks for eddy current, ultrasonic, radiography, tomography and penetrant knowledge, a Level 2 in eddy current under ASNT or NAS 410 rules, and a degree or at least eight years of experience. U.S. citizenship is required because of federal contracts [5].",
+    "Another position is for a research technician. It needs an associate degree or technical training, two years of experience, and skills in CAD, machining and 3D printing. The work can take place at the base or on campus [6]. This is an interesting way in for people who like to build things and do not have a certificate yet.",
+    "For production and repair, NAS 410 is the usual base. The employer certifies the person, and the certificate is not automatically valid at the next company. Plan time for new exams after every change of job. Our page on [certification schemes](/blog/ndt-certification-schemes-compared) explains the differences. Outside aviation, SNT-TC-1A is the common system.",
+    "Structured [NDT training](https://atlantisndt.com/training) covers the theory. Employers without their own expert can use [Level III consulting](https://atlantisndt.com/consulting/ndt-consulting-level-iii) for the [written practice](https://atlantisndt.com/ndt-written-practice-development) and the exams."
+   ]
+  },
+  {
+   "id": "metals",
+   "h2": "Machine shops, castings and printed parts",
+   "paragraphs": [
+    "The Dayton region has many small precision shops. Their most common NDT need is simple: fluorescent penetrant or magnetic particle testing of machined parts with a certificate for the customer. Delays usually come from paperwork, not from the test.",
+    "Send these details with every order:",
+    "Printed metal parts need more thought. Their rough surface traps penetrant and gives a bright background. Inside, small pores and unmelted powder may exist. Computed tomography shows the inside well, but large dense parts reduce image quality. Agree with the customer which pore size matters before you buy scanning time."
+   ],
+   "bullets": [
+    "Part number, revision, material and heat treatment.",
+    "The exact specification with its revision, and the acceptance class.",
+    "Quantity, and whether every part or only a sample is tested.",
+    "Surface condition, and whether etching is required before penetrant testing.",
+    "The customer's approval requirement for the laboratory."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "Research result or production test?",
+   "paragraphs": [
+    "Because research and production live side by side in Dayton, buyers sometimes mix them up. A research group can show an impressive image of a flaw. This does not mean that the method is ready for your shop floor.",
+    "Before a new method replaces an old one, it should pass four gates:",
+    "Many good ideas stop at the third gate. Making samples with realistic cracks is slow and expensive, and saw cuts are easier to find than real fatigue cracks. If a supplier shows only results on saw cuts, ask for data on real cracks or accept a safety margin.",
+    "Plan six months to a year for a new aerospace inspection, including customer approval. For an industrial plant with fewer rules, a few weeks and a blind test may be enough."
+   ],
+   "bullets": [
+    "**Repeatability.** The same person gets the same result three times on the same part.",
+    "**Reproducibility.** A second person with a second instrument gets the same result.",
+    "**Detection data.** Results exist for flaws near the limit, not only for large ones. False calls are counted as well, because each one costs time or a good part.",
+    "**A written procedure.** A normal Level II can follow it without calling the inventor."
+   ]
+  },
+  {
+   "id": "general",
+   "h2": "Buildings, boilers and tanks",
+   "paragraphs": [
+    "Not everything here flies. Hospitals, food plants, universities and factories need the same inspections as in any other city: thickness readings on boilers and air receivers, weld tests on structural steel, magnetic particle tests on cranes and floor scans on storage tanks.",
+    "For this work, an aerospace laboratory is the wrong partner. Look for experience with API, AWS and National Board work, a truck with field equipment and quick reaction. A [cost guide](/blog/ndt-inspection-cost-guide) with sourced national figures helps to compare bids, since we found no reliable public price list for Dayton.",
+    "Winter is a practical factor. Outdoor steel is often below the temperature range of penetrant and couplant. Ask how the crew handles cold surfaces, and require calibration on a block with the same temperature as the part."
+   ]
+  },
+  {
+   "id": "radiation",
+   "h2": "Radiography rules in Ohio",
+   "paragraphs": [
+    "Ohio is responsible for radioactive material within its borders. A company with a licence from another state can work under reciprocity. The rule asks for an application at least three days before the first job of the calendar year, together with a copy of the licence. The state must also know the dates and places of each entry at least three days in advance, unless they are already listed in the agreement. The permission ends on 31 December and covers no more than 180 days in the year [4].",
+    "Indiana is less than an hour away, and Kentucky is not much farther, so visiting crews are normal. Ask for the current Ohio paper, not for the home licence alone. Also ask for radiographer cards, the calibration of the survey meter, daily equipment checks and the emergency plan.",
+    "In a hangar, radiography has another cost. The building must be empty. Several trades stop for hours. Computed or digital radiography shortens the exposure and gives the image at once. In many cases ultrasonic testing can avoid the problem completely, if the manual allows it. See the [comparison of ultrasonic and radiographic testing](/compare/ultrasonic-testing-vs-radiographic-testing)."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "How to choose a provider",
+   "paragraphs": [
+    "Use this short decision path:",
+    "**A flying part or aircraft.** Check NAS 410 certificates, customer approvals and repair station authority. Ask for the procedure number.",
+    "**A new material or an unusual shape.** Ask for a small feasibility study first. The result should include a sample with known flaws, images and a clear statement of what the method cannot find.",
+    "**A plant, building or tank.** Ask for the correct code certificates and local references.",
+    "In all three cases, request a sample report. It should show equipment numbers, calibration, the covered area and the areas without access. A report that says only \"accepted\" is not worth its price.",
+    "You can [send a request](/request-service) once and compare answers from several companies."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why is Dayton important for NDT?",
+   "a": "Air Force research, university laboratories, aircraft hangars and many suppliers are in one region. UDRI has developed probability-of-detection software here since the 1990s [1]."
+  },
+  {
+   "q": "What does a90/95 mean?",
+   "a": "It is the crack size that an inspection finds 90 percent of the time, stated with 95 percent confidence."
+  },
+  {
+   "q": "Which certification is needed for aircraft NDT?",
+   "a": "NAS 410 is the usual standard in the United States. The employer issues the certificate, and customers may add their own approval."
+  },
+  {
+   "q": "Do NDT jobs in Dayton require U.S. citizenship?",
+   "a": "Some do. UDRI lists citizenship as a condition because of federal research contracts [5]. Normal industrial work often has no such rule."
+  },
+  {
+   "q": "Can an Indiana radiography company work in Ohio?",
+   "a": "Yes, with an Ohio reciprocity agreement. It is limited to 180 days in a calendar year and ends on 31 December [4]."
+  },
+  {
+   "q": "Which method is best for composite parts?",
+   "a": "Ultrasonic testing is the usual start for delamination. Thermography is fast for large thin areas, and computed tomography gives the most detail for small parts."
+  }
+ ],
+ "related": [
+  {
+   "label": "Certification schemes compared",
+   "href": "/blog/ndt-certification-schemes-compared"
+  },
+  {
+   "label": "Eddy current or phased array testing",
+   "href": "/compare/eddy-current-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "Ultrasonic or radiographic testing",
+   "href": "/compare/ultrasonic-testing-vs-radiographic-testing"
+  },
+  {
+   "label": "NDT career guide",
+   "href": "/blog/ndt-career-guide-2026"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Cleveland",
+   "href": "/ndt-services/cleveland-oh"
+  },
+  {
+   "name": "Indianapolis",
+   "href": "/ndt-services/indianapolis-in"
+  },
+  {
+   "name": "Louisville",
+   "href": "/ndt-services/louisville-ky"
+  },
+  {
+   "name": "Toledo",
+   "href": "/ndt-services/toledo-oh"
+  },
+  {
+   "name": "Detroit",
+   "href": "/ndt-services/detroit-mi"
+  }
+ ],
+ "references": [
+  {
+   "title": "University of Dayton Research Institute — Nondestructive evaluation and POD software",
+   "url": "https://udri.udayton.edu/expertise/materials/structural-design-and-evaluation/nondestructive-evaluation.php"
+  },
+  {
+   "title": "WHIO — Sierra Nevada opens two new hangars at Dayton airport (April 2026)",
+   "url": "https://www.whio.com/news/local/airport-celebrates-opening-2-new-hangars-completion-100m-project/7GRSCKKIBRHURMWWUNSW4EJMHE"
+  },
+  {
+   "title": "JobsOhio — Joby Aviation scales manufacturing in Ohio (April 2026)",
+   "url": "https://www.jobsohio.com/newsroom/ohio-success/joby-aviation-doubles-down-on-ohio-scaling-manufacturing-from-announcement-to-production"
+  },
+  {
+   "title": "Ohio Administrative Code 3701:1-40-28 — Reciprocity",
+   "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-3701-1-40-28"
+  },
+  {
+   "title": "University of Dayton — Senior NDI Engineer, Ultrasonic Specialist",
+   "url": "https://employment.udayton.edu/en-us/job/502452/senior-ndi-engineer-ultrasonic-specialist"
+  },
+  {
+   "title": "University of Dayton — NDE Research Technician",
+   "url": "https://employment.udayton.edu/en-us/job/502211/nde-research-technician"
+  }
+ ]
+}
