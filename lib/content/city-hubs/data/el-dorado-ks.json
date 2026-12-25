@@ -1,0 +1,415 @@
+{
+ "slug": "el-dorado-ks",
+ "city": "El Dorado",
+ "region": "Kansas",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in El Dorado, Kansas: Refinery Turnaround, Furnace and Tank Work",
+ "metaTitle": "NDT Services in El Dorado, KS | Refinery and Tank Work",
+ "description": "NDT services in El Dorado, Kansas: the 135,000 b/d HF Sinclair refinery, its 2026 turnaround, heavy crude furnace project, inspector requirements and hiring.",
+ "quickAnswer": "The **HF Sinclair refinery** with **135,000 barrels a day** [1] is the center of NDT work in El Dorado, Kansas. A planned turnaround ran through the third quarter of 2026 and was close to its end in late October [2]. At the same time, a new vacuum furnace project was being completed, which should allow up to **10,000 barrels a day more heavy crude** [2]. For inspection this means a new baseline, new corrosion risks and thousands of data points to evaluate. Staff inspectors at the refinery need at least two of the certificates **API 510, API 570 and API 653** [3]. Wichita, about 30 miles away, supplies most technicians.",
+ "keyFacts": [
+  {
+   "label": "Refinery",
+   "value": "HF Sinclair, 135,000 barrels a day [1]"
+  },
+  {
+   "label": "Turnaround",
+   "value": "Third quarter 2026, \"wrapping up\" on 28 October [2]"
+  },
+  {
+   "label": "Project",
+   "value": "Vacuum furnace, up to 10,000 barrels a day more heavy crude [2]"
+  },
+  {
+   "label": "Inspector posting",
+   "value": "Five years of experience, two API certificates [3]"
+  },
+  {
+   "label": "Nearest large market",
+   "value": "Wichita, about 30 miles southwest"
+  }
+ ],
+ "industries": [
+  "Oil refining",
+  "Crude storage",
+  "Pipelines",
+  "Asphalt",
+  "Fabrication"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "One refinery and what surrounds it",
+   "paragraphs": [
+    "El Dorado has around 13,000 inhabitants and one of the larger refineries of the central states. Its products go mainly to Colorado, the eastern side of the Rocky Mountains and the Mid-Continent [1]. Pipelines, tank farms, asphalt loading and local shops depend on it.",
+    "The refinery has its own inspectors. They plan, judge and approve. The contractors supply hands, instruments and special methods. So the best question for a new provider is not \"Do you need NDT?\" but \"Which method was missing in the last stop?\""
+   ],
+   "table": {
+    "caption": "Work in and around El Dorado",
+    "head": [
+     "Customer",
+     "Work",
+     "Methods"
+    ],
+    "rows": [
+     [
+      "Refinery",
+      "Vessels, piping, furnaces, tanks",
+      "UT, PAUT, MT, eddy current, RT"
+     ],
+     [
+      "Pipeline companies",
+      "Digs, stations, tanks",
+      "UT, MT, coating tests"
+     ],
+     [
+      "Turnaround contractors",
+      "Weld tests of new and repaired pipe",
+      "RT, PAUT, PT, hardness"
+     ],
+     [
+      "Fabrication shops",
+      "Vessels and spools",
+      "RT, UT, MT, visual"
+     ],
+     [
+      "Oil producers",
+      "Small tanks, separators",
+      "UT, visual"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "turnaround",
+   "h2": "After the turnaround of 2026",
+   "paragraphs": [
+    "Management said on 28 October 2026 that the planned stop at El Dorado was in its last phase. The volume of the whole company in the third quarter was lower than a year before, and the forecast for the fourth quarter took the stop into account as well [2]. The company did not publish inspection results. The following advice is general.",
+    "The weeks **after** a stop are the most valuable time for data, and they are often wasted.",
+    "1. **Compare each result with the last one.** A thickness that has grown is an error in one of the two readings.",
+    "2. **Calculate new corrosion rates** within four weeks, while people remember the details.",
+    "3. **Sort open findings** in three groups: must be watched, can wait, can be closed.",
+    "4. **Repair the database**: new points, removed lines, changed names.",
+    "5. **Write down what went wrong**: missing scaffold, wrong gaskets, late results.",
+    "6. **Fix the first on-stream inspections** for places with doubt.",
+    "A table with four lines shows more than an average. The average loss here would be 0.025 inch in five years and would hide point A4 completely. How to choose and judge points is explained in our article on [measuring locations](/blog/cml-selection-and-thickness-monitoring-locations)."
+   ],
+   "table": {
+    "caption": "Example for a comparison of thickness values (our own numbers)",
+    "head": [
+     "Point",
+     "2021",
+     "2026",
+     "Rate per year",
+     "Comment"
+    ],
+    "rows": [
+     [
+      "A1",
+      "0.322 in",
+      "0.318 in",
+      "0.0008 in",
+      "Within the error of the method"
+     ],
+     [
+      "A2",
+      "0.320 in",
+      "0.285 in",
+      "0.0070 in",
+      "Real loss, more points nearby"
+     ],
+     [
+      "A3",
+      "0.315 in",
+      "0.331 in",
+      "negative",
+      "Error, measure again"
+     ],
+     [
+      "A4",
+      "0.318 in",
+      "0.240 in",
+      "0.0156 in",
+      "Urgent, map the area"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "heavy",
+   "h2": "More heavy crude: what changes in corrosion",
+   "paragraphs": [
+    "The furnace project should improve reliability and yields and allow up to 10,000 barrels a day more heavy crude [2]. Heavy crude often contains more sulfur and more acids. If the feed changes, old corrosion rates are no longer a safe basis.",
+    "**Low-silicon steel** is a hidden danger. In old carbon steel lines, single pipe sections can corrode much faster than the neighbor, because they contain less silicon. A reading on one section says nothing about the next one. So test each section between two welds, and measure the chemical composition with a portable analyzer that can detect silicon.",
+    "Set a **trial period** after the change of feed: thickness at chosen places after 3, 6 and 12 months. Permanent sensors at the worst places give a value each day and need no scaffold. The inspection plan should follow the crude, not the calendar. Our article on [risk-based inspection](/blog/rbi-corrosion-management) shows how to organize it."
+   ],
+   "table": {
+    "caption": "Damage that can grow with a heavier feed",
+    "head": [
+     "Damage",
+     "Where",
+     "What to do"
+    ],
+    "rows": [
+     [
+      "High-temperature sulfur corrosion",
+      "Lines and furnace tubes above about 500 °F",
+      "More points, check silicon in old carbon steel"
+     ],
+     [
+      "Naphthenic acid corrosion",
+      "Vacuum unit, transfer line, bends",
+      "UT scan at fast flow, visual in the column"
+     ],
+     [
+      "Coking",
+      "Furnace tubes",
+      "Infrared pictures, tube diameter"
+     ],
+     [
+      "Erosion by solids",
+      "Pumps, bends, valves",
+      "Profile radiography, UT grid"
+     ],
+     [
+      "Salt corrosion",
+      "Overhead system",
+      "UT grid at mixing points"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "furnace",
+   "h2": "Inspecting a vacuum furnace",
+   "paragraphs": [
+    "A furnace combines fire outside with oil inside. New tubes deserve a complete first record.",
+    "After the start, infrared cameras show hot spots. A picture without knowledge of flame, distance and emissivity can deceive by 50 degrees or more. Use the same window, the same settings and the same load, and compare pictures of different months.",
+    "If a tube has a bulge, stop the discussion about thickness and look at the metal: diameter, hardness and replicas. Coke inside the tube is the normal reason. The tube looks thick and is weak at the same time."
+   ],
+   "bullets": [
+    "**Material check** of each tube and each weld, because chromium content decides the life.",
+    "**Welds** by radiography or phased array, with hardness after heat treatment.",
+    "**Diameter and wall** at marked places, so that later growth can be measured.",
+    "**Supports and hangers** with photos and distances.",
+    "**Thermocouples** on the tube wall: test the function and note the position.",
+    "**Refractory** thickness and cracks."
+   ]
+  },
+  {
+   "id": "onstream",
+   "h2": "Inspection while the plant is running",
+   "paragraphs": [
+    "After a big stop the next one is years away. On-stream work fills the gap and should start now.",
+    "A practical route for a refinery of this size could have three teams: one with thickness gauges, one with a radiography source at night, one with an infrared camera. All three send their results into the same database. A weekly meeting of half an hour decides which finding needs a second method.",
+    "**Corrosion under insulation** needs special care after a stop. Insulation was opened, walked on and closed again. Bad seals let rain in, and steel between about 25 and 350 °F does the rest. So put all places where insulation was opened in 2026 on a list for a visual check after one year. The [pulsed eddy current guide](/blog/pulsed-eddy-current-testing-cui-guide) shows what this method can do, and what it can not.",
+    "An example with our own numbers: 4,000 feet of insulated pipe are to be checked. Opening all insulation costs weeks. Pulsed eddy current on a grid at the 90 worst places needs about six days. Twelve places look suspicious, and only these are opened. Five have real corrosion. The saving comes from the order: risk first, screening second, exact measurement last."
+   ],
+   "table": {
+    "caption": "On-stream methods and their limits",
+    "head": [
+     "Method",
+     "Good for",
+     "Limit"
+    ],
+    "rows": [
+     [
+      "Hot ultrasonic thickness",
+      "Pipes up to about 1,000 °F with special probes",
+      "Short contact, correction for temperature"
+     ],
+     [
+      "Profile radiography",
+      "Insulated small pipes",
+      "Diameter, closed area"
+     ],
+     [
+      "Pulsed eddy current",
+      "Corrosion under insulation",
+      "Shows an average, not a single pit"
+     ],
+     [
+      "Guided waves",
+      "Long straight pipes, supports",
+      "Sorting only, dead zone at the ring"
+     ],
+     [
+      "Infrared camera",
+      "Furnaces, insulation, steam traps",
+      "Only the surface"
+     ],
+     [
+      "Acoustic listening",
+      "Leaking valves",
+      "Needs a pressure difference"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "people",
+   "h2": "What the refinery asks of an inspector",
+   "paragraphs": [
+    "A posting for an inspector in El Dorado, listed in November 2026, names these points [3]:",
+    "The duties include tanks, vessels, piping, boilers, heaters and relief valves, trends of corrosion, approval of contractor work, and own NDT work [3]. Pay is not given.",
+    "Check the experience rules of API for your education before you book an exam. Preparation: our [API 510 guide](/blog/api-510-exam-preparation-guide) and the [courses of Atlantis NDT](https://atlantisndt.com/training)."
+   ],
+   "bullets": [
+    "at least five years of inspection in a related industry,",
+    "a bachelor's degree or equal experience,",
+    "**two of the three** API certificates 510, 570 and 653,",
+    "AWS CWI or other certificates, depending on the place,",
+    "experience with data software and the ability to lead others."
+   ],
+   "table": {
+    "caption": "A path from technician to refinery inspector",
+    "head": [
+     "Step",
+     "Time",
+     "Result"
+    ],
+    "rows": [
+     [
+      "UT and MT Level II with a contractor",
+      "2 to 3 years",
+      "Knows the methods and the site"
+     ],
+     [
+      "Work in turnarounds as crew leader",
+      "1 to 2 years",
+      "Knows planning and people"
+     ],
+     [
+      "API 570",
+      "After the required experience",
+      "First code certificate"
+     ],
+     [
+      "API 510 or API 653",
+      "One year later",
+      "Second certificate"
+     ],
+     [
+      "Application as staff inspector",
+      "",
+      "Regular hours, less travel"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tanks",
+   "h2": "Tanks, pipelines and weather in Butler County",
+   "paragraphs": [
+    "Kansas brings its own conditions:",
+    "Crude tanks need floor inspection at intervals from the calculation. A [floor scan](/blog/tank-floor-mfl-scanning-guide) shows places, ultrasonics confirms depth. For pipelines that could affect sensitive areas, the federal rule 49 CFR 195.452 fixes dates for tests and repairs. We explain it in the [pipeline integrity guide](/blog/liquid-pipeline-integrity-assessment-49-cfr-195-452).",
+    "An example with our own numbers: a tank farm has 40 tanks. With an average internal interval of 12 years, three to four tanks must be opened each year. If nobody spreads them, eight may fall into one year and none into the next two. A list of ten years on one page prevents this."
+   ],
+   "bullets": [
+    "**Tornado and hail.** After a storm check roofs, seals, wind girders, insulation and small pipes. A drone gives the first overview in an hour.",
+    "**Lightning.** Seal and grounding of floating roofs are safety items.",
+    "**Clay soil** swells and shrinks. Tanks and pipe supports move. Measure settlement regularly, as described in our [settlement article](/blog/tank-shell-settlement-api-653-annex-b).",
+    "**Winter** with frost: water in dead ends freezes and breaks valves. Inspect drains in autumn.",
+    "**Summer** with 100 °F: steel in the sun is too hot for normal penetrant."
+   ]
+  },
+  {
+   "id": "road",
+   "h2": "Working from Wichita and beyond",
+   "paragraphs": [
+    "Wichita is a city of aircraft. Many technicians there know eddy current, penetrant and composites, and not vessels. Some change to refinery work for the overtime. They bring exact habits with paper and standards, but need time to learn codes, permits and heavy surfaces. A week beside an experienced refinery inspector, before the first own job, is a small price for this change. A mixed team is a good solution: one person with refinery experience, one with sharp instrument skills.",
+    "Crews from Tulsa and Oklahoma City need two to three hours by road. This is fine for a planned week and too long for a leak. So agree on two rates: one for planned work and one for emergency calls with a promised arrival time. Check once a year with an unannounced test call if the promise is real, and write the measured time next to the promised one."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "Selecting a provider",
+   "paragraphs": [
+    "1. **Local or traveling?** Ask how many people live within one hour.",
+    "2. **Which special methods?** Tube inspection, phased array, guided waves, silicon analysis.",
+    "3. **Which software?** The data must fit the owner's system.",
+    "4. **Who reviews?** Name of the Level III and time to answer.",
+    "5. **Safety record** and site training that is still valid.",
+    "6. **Report time** in a stop: written list at the end of each shift.",
+    "7. **Radiography:** license for Kansas, personnel cards, plan for the night.",
+    "For a provider without its own expert, a [Level III consultant](https://atlantisndt.com/consulting) can check procedures before the client does. For a plant, the same person can check offers.",
+    "We found no public price list for El Dorado. Use our [request form](/request-service) with number of points and tubes, and look at the wider market on the [Wichita page](/ndt-services/wichita-ks)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which company runs the refinery in El Dorado, Kansas?",
+   "a": "HF Sinclair. The capacity is 135,000 barrels a day [1]."
+  },
+  {
+   "q": "When was the last turnaround?",
+   "a": "In the third quarter of 2026. Management called it nearly finished on 28 October 2026 [2]."
+  },
+  {
+   "q": "Which certificates do refinery inspectors need?",
+   "a": "A posting of November 2026 asked for two of API 510, API 570 and API 653, plus five years of experience [3]."
+  },
+  {
+   "q": "Why does heavy crude need more inspection?",
+   "a": "It can contain more sulfur, acids and solids. Old corrosion rates may be too low after a change of feed."
+  },
+  {
+   "q": "Is this the same El Dorado as in Arkansas?",
+   "a": "No. The one in Arkansas has a Delek refinery and chemical plants. See our [El Dorado, Arkansas page](/ndt-services/el-dorado-ar)."
+  },
+  {
+   "q": "Where do NDT technicians in El Dorado come from?",
+   "a": "Many live in the Wichita area. For large stops, crews come from Oklahoma and Texas too."
+  }
+ ],
+ "related": [
+  {
+   "label": "Winning turnaround NDT work",
+   "href": "/blog/winning-turnaround-ndt-work"
+  },
+  {
+   "label": "Risk-based inspection",
+   "href": "/blog/rbi-corrosion-management"
+  },
+  {
+   "label": "Tank floor scanning guide",
+   "href": "/blog/tank-floor-mfl-scanning-guide"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Wichita",
+   "href": "/ndt-services/wichita-ks"
+  },
+  {
+   "name": "Tulsa",
+   "href": "/ndt-services/tulsa-ok"
+  },
+  {
+   "name": "El Dorado, Arkansas",
+   "href": "/ndt-services/el-dorado-ar"
+  }
+ ],
+ "references": [
+  {
+   "title": "HF Sinclair — El Dorado, Kansas refinery",
+   "url": "https://www.hfsinclair.com/operations/facilities/us/el-dorado-ks/default.aspx"
+  },
+  {
+   "title": "The Motley Fool — HF Sinclair Q3 2026 earnings call transcript (28 October 2026)",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/hf-sinclair-dino-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "title": "beBee — HF Sinclair, Inspector, El Dorado KS (November 2026)",
+   "url": "https://bebee.com/us/jobs/inspector-hf-sinclair-el-dorado-ks-united-states--appcast-7428_3a68b8b160f63ff6bcfa7c2b0825c196491644da1e42e0d98f742a72c00943f8"
+  }
+ ]
+}
