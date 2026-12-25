@@ -1,0 +1,345 @@
+{
+ "slug": "coke-drum-inspection-cracking-bulging-ndt-guide",
+ "title": "Coke Drum Inspection: Bulging, Skirt Cracks, Laser Scans and Phased Array",
+ "metaTitle": "Coke Drum Inspection Guide: Bulges, Cracks and NDT",
+ "description": "How delayed coker drums are inspected: damage from daily heating cycles, laser scans, automated UT, skirt weld tests, intervals of 3 to 5 years and planning.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Refining",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Coke drums fail by **fatigue from heating and cooling**, not by simple corrosion. Each cycle takes **16 to 24 hours**, feed enters above **480 °C**, and water cools the drum to about 90 °C within **4 to 6 hours** [1]. The shell bulges, and cracks start at circumferential welds and at the **skirt junction**. The usual inspection set is a **3D laser scan** for the shape, **automated ultrasonic testing or phased array** for the welds, and MT or PT at open surfaces. A general reference is ultrasonic testing at each major turnaround, about every **3 to 5 years** [1]. Risk studies can change this.",
+ "keyTakeaways": [
+  "- Count cycles, not years. Shorter cycles mean faster damage.",
+  "- The bulge itself is not the failure. Cracks grow at its edges.",
+  "- Scan the shape each time with the same reference points and compare.",
+  "- The skirt weld is hidden and hot. Plan access early.",
+  "- Acoustic emission supports other tests but does not replace them."
+ ],
+ "sections": [
+  {
+   "id": "drum",
+   "h2": "What a coke drum goes through each day",
+   "paragraphs": [
+    "A delayed coker turns heavy residue into lighter products and solid coke. At least two drums work in turns. While one is filled, the other is cooled, opened, cut with high pressure water and heated again.",
+    "The pressure is low. A normal vessel with such a pressure would be nearly boring. The danger comes from the speed of the temperature change. During the quench, water does not flow evenly. It finds channels in the coke. One side of the shell is cold, another is still hot. The cold place wants to shrink, and the hot steel around it does not let it.",
+    "**An example with our own numbers:** a drum with a 20-hour cycle makes about 430 cycles in a year. With a 14-hour cycle it makes 620. Over ten years this is a difference of 1,900 cycles. A refinery which shortens the cycle to make more money should also shorten the inspection interval."
+   ],
+   "table": {
+    "caption": "A typical drum in numbers",
+    "head": [
+     "Property",
+     "Value [1]"
+    ],
+    "rows": [
+     [
+      "Diameter",
+      "6 to 9 m"
+     ],
+     [
+      "Height",
+      "24 to 30 m"
+     ],
+     [
+      "Design pressure",
+      "2 to 4 barg"
+     ],
+     [
+      "Steel",
+      "1.25Cr-0.5Mo or 2.25Cr-1Mo, clad inside"
+     ],
+     [
+      "Feed temperature",
+      "Above 480 °C"
+     ],
+     [
+      "Filling",
+      "8 to 12 hours"
+     ],
+     [
+      "Water quench",
+      "4 to 6 hours, down to about 90 °C"
+     ],
+     [
+      "Life",
+      "Thousands of cycles in 20 to 30 years"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "damage",
+   "h2": "Five kinds of damage and their places",
+   "paragraphs": [
+    "**Why do rings form?** The weld metal is often stronger than the plate. After many cycles, the plate between the welds grows outward, while the weld stays. The drum gets the shape of a stack of barrels. At the weld a sharp bend remains, and here cracks grow.",
+    "A study article notes that bulging is mainly seen in the upper shell courses [1]. In your drum it can be different. The feed side, the height of the water front and the plate strengths decide. So measure, do not assume.",
+    "Hydrogen attack is also checked, with the known curves for the steel [1]. For Cr-Mo steel at usual coker pressure it is rarely the leading problem."
+   ],
+   "table": {
+    "caption": "Damage in coke drums",
+    "head": [
+     "Damage",
+     "Where",
+     "How it is found"
+    ],
+    "rows": [
+     [
+      "Bulging",
+      "Shell courses, often between ring welds",
+      "Laser scan"
+     ],
+     [
+      "Cracks at ring welds",
+      "Weld edge, inside at the cladding and outside",
+      "AUT, PAUT, TOFD, MT"
+     ],
+     [
+      "Skirt cracks",
+      "Junction of drum and skirt, slots",
+      "PAUT, MT, PT"
+     ],
+     [
+      "Cladding cracks and loss",
+      "Inside, at weld overlay",
+      "PT, UT, visual by camera"
+     ],
+     [
+      "Thinning",
+      "Around nozzles [1]",
+      "UT mapping"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "laser",
+   "h2": "Laser scan: the shape tells the story",
+   "paragraphs": [
+    "A laser scanner is lowered into the empty drum after cutting, often on the drill stem. It measures the radius at hundred thousands of points. This takes one to a few hours between two cycles, without a person inside.",
+    "What to order and what to do with it:",
+    "A camera on the same tool shows open cracks in the cladding. Coke remains hide things. Ask for one more cut if the wall is dirty."
+   ],
+   "bullets": [
+    "Always the **same zero point** and the same direction. A scan turned by 10 degrees is useless for comparison.",
+    "A map with radius deviation and a **vertical profile** at least every 10 degrees.",
+    "**Growth map** against the last scan. Growth is more important than size.",
+    "**Severity by curvature.** A wide bulge of 60 mm can be harmless, a sharp fold of 20 mm at a weld is not.",
+    "A list of the ten sharpest places. These are the targets for ultrasonic testing."
+   ]
+  },
+  {
+   "id": "ut",
+   "h2": "Ultrasonic testing of ring welds",
+   "paragraphs": [
+    "Automated ultrasonic testing is named as the primary method for the welds [1]. Phased array is used for complex weld shapes. In practice the teams scan from **outside**, through windows in the insulation, because nobody has to enter.",
+    "Good practice:",
+    "1. Take ring welds next to strong bulges first, all around.",
+    "2. Use TOFD for height and phased array for position and type.",
+    "3. Mind the **cladding**. The boundary between shell and cladding gives an echo along the whole weld. Beginners call it a crack, or they overlook a crack because of it. A sample with cladding is a must.",
+    "4. Test the **outer surface** by MT or eddy current. Many cracks start outside at the weld edge.",
+    "5. On hot steel, use heat resistant wedges and short contact. Above about 150 °C, resolution and wedge life drop. Find a time in the cycle when the wall is cool.",
+    "6. Store raw data with a fixed zero mark, welded or punched on the shell.",
+    "Depth decides. A crack of 3 mm depth in a 30 mm wall is common in old drums and may be ground out. A crack of 15 mm is a matter for this week."
+   ]
+  },
+  {
+   "id": "skirt",
+   "h2": "The skirt: the weld that nobody likes",
+   "paragraphs": [
+    "The skirt carries the drum with coke and water, more than a thousand tonnes. Its upper end becomes hot with the drum, its lower end stays cold. In each cycle the junction bends. Cracks form at the inner corner, where nobody can look, and at the ends of slots.",
+    "Test ideas:",
+    "Cracks at slots are often accepted for some time, if they grow slowly and stay in the skirt. A crack that turns into the pressure shell is not acceptable. The direction must be in the report.",
+    "Lifting a drum for a new skirt takes weeks. An early finding gives time to order a part."
+   ],
+   "bullets": [
+    "**From the shell side** with phased array, beam into the weld between drum and skirt.",
+    "**From the skirt side** at slots and keyholes: PT or MT, and a camera from inside the skirt.",
+    "**Hot box** insulation: check that it is in place. A missing piece changes the temperature step and starts cracks within a few years.",
+    "**Record of each slot.** Number them, and measure the crack length at each outage."
+   ]
+  },
+  {
+   "id": "cladding",
+   "h2": "Cladding and overlay: a second problem inside",
+   "paragraphs": [
+    "The inner side has a thin layer of stainless or nickel alloy against sulfur corrosion. In a drum with many cycles this layer has its own life. Steel and cladding expand differently, so the layer is stressed in each cycle.",
+    "What to look for:",
+    "For penetrant testing inside, the surface must be free of coke oil. This is hard. Clean a trial area twice and compare the results before the whole ring is tested."
+   ],
+   "bullets": [
+    "**Cracks in the overlay at ring welds.** They can stop at the boundary, or continue into the shell. Only UT can tell which.",
+    "**Loose cladding.** A straight beam from outside shows a strong echo at the boundary where the bond is lost.",
+    "**Missing patches.** Base steel is then open to hot sulfur. Measure the thickness there first.",
+    "**Old repairs with another filler metal.** Mark them on the drawing. They often crack again."
+   ]
+  },
+  {
+   "id": "online",
+   "h2": "Between shutdowns: heat pictures, strain and sound",
+   "paragraphs": [
+    "The cheapest online measure is discipline: a slow first quench phase. If operators and inspectors look at the same curve once a month, the drum lives longer."
+   ],
+   "bullets": [
+    "**Infrared camera** from outside shows places without insulation and hot zones. It works without a stop [1].",
+    "**Thermocouples** at the shell, at several heights and sides, show the speed of cooling. A fast quench is visible the same day.",
+    "**Strain gauges** on ring welds measure what each cycle does. They are expensive and bring clear numbers for a life calculation.",
+    "**Acoustic emission** listens to growing cracks. The article that we cite calls it a complementary tool, and its author puts it among the last techniques to consider [1]. Coke cracking and water hammer make much noise. It can be useful when combined with strain and temperature data."
+   ]
+  },
+  {
+   "id": "interval",
+   "h2": "When to inspect",
+   "paragraphs": [
+    "A general reference is AUT at each major turnaround, typically every 3 to 5 years, with a laser scan at least at each major stop. The final interval should come from a risk based study [1].",
+    "Repairs deserve early control. Many repaired places crack again, because the shape that caused the crack is still there."
+   ],
+   "table": {
+    "caption": "Our proposal for a plan, to be adapted by a risk study",
+    "head": [
+     "Age and condition",
+     "Laser scan",
+     "Weld UT",
+     "Skirt"
+    ],
+    "rows": [
+     [
+      "New, up to 1,500 cycles",
+      "Baseline, then every 3 years",
+      "Baseline, then each turnaround",
+      "Each turnaround"
+     ],
+     [
+      "Middle age, light bulges",
+      "Every 1 to 2 years",
+      "Each turnaround and sharp places between",
+      "Every 2 years"
+     ],
+     [
+      "Old, sharp bulges",
+      "Every year",
+      "Every year at the worst rings",
+      "Every year"
+     ],
+     [
+      "After repair",
+      "After 100 to 200 cycles",
+      "After 100 to 200 cycles at the repair",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "id": "fix",
+   "h2": "Repair or run: how the decision is made",
+   "paragraphs": [
+    "Engineers use fitness-for-service rules in three levels, from simple screening to computer models with fracture mechanics [1]. For this they need from NDT:",
+    "Repair choices are grinding, local weld repair with temper bead method, structural weld overlay, a new ring (\"can section\") and a new drum. After each weld repair: MT, UT, hardness, and a new laser scan.",
+    "**Do not repair everything.** Each repair weld brings new hard zones. Shallow cracks which do not grow are sometimes better left alone, with a written reason and a date."
+   ],
+   "bullets": [
+    "length, height and depth position of each crack,",
+    "distance to the next crack and to the weld,",
+    "shape of the shell at this place,",
+    "real wall thickness, and thickness of cladding,",
+    "error of measurement. A height of \"8 mm ± 2\" is honest and useful."
+   ]
+  },
+  {
+   "id": "safety",
+   "h2": "Safety for the inspection team",
+   "paragraphs": [
+    "A coke drum is a dangerous place. The internal surface is usually required to be below **49 °C** before a person enters [1]. Other points:",
+    "1. Isolation by a double block and proof at the drum. The neighbour drum is in operation, hot and full.",
+    "2. Coke at the wall can fall. Look up before you go in.",
+    "3. Gas test for hydrocarbons, H2S and oxygen, all the time.",
+    "4. Hot water can stand in pockets of coke.",
+    "5. A meeting with operators before each shift: which step does the other drum make now?",
+    "6. Stop when wind blows steam or fines to the platform.",
+    "Where a laser tool, a camera or a crawler can do the work, do not send a person."
+   ]
+  },
+  {
+   "id": "buy",
+   "h2": "Checklist for the order",
+   "paragraphs": [
+    "Teams with real coker experience are few. Book them half a year before. Phased array training and Level III help for procedures are available from Atlantis NDT, and you can compare inspection crews through a free [request](/request-service)."
+   ],
+   "bullets": [
+    "Cycle count and cycle time since the last inspection.",
+    "Last laser file in open format, last UT data.",
+    "Drawing with weld numbers, cladding type and thickness.",
+    "Cladding sample or block for the trial.",
+    "Time window between two cycles, in hours, and who gives the start signal.",
+    "Report within 24 hours for cracks above an agreed size.",
+    "One Level III who compares old and new data."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why do coke drums bulge?",
+   "a": "Uneven cooling during the water quench stretches the shell a little in each cycle. Over thousands of cycles this adds up to visible bulges."
+  },
+  {
+   "q": "How often should a coke drum be inspected?",
+   "a": "A general reference is every 3 to 5 years at major turnarounds [1]. Old drums with sharp bulges need yearly checks at the worst places."
+  },
+  {
+   "q": "Is a laser scan enough?",
+   "a": "No. It shows shape, not cracks inside the wall. Use it to choose places for ultrasonic testing."
+  },
+  {
+   "q": "Can the welds be tested while the drum is working?",
+   "a": "Partly. From outside, in the cool part of the cycle, with heat resistant wedges. Results on very hot steel are limited."
+  },
+  {
+   "q": "Is acoustic emission recommended?",
+   "a": "As a supporting tool. It does not give crack size and is disturbed by process noise."
+  },
+  {
+   "q": "Where do cracks start most often?",
+   "a": "At ring welds beside bulges and at the junction with the skirt."
+  }
+ ],
+ "related": [
+  {
+   "label": "Phased array testing guide",
+   "href": "/blog/phased-array-ultrasonic-testing-guide"
+  },
+  {
+   "label": "TFM and FMC weld inspection",
+   "href": "/blog/tfm-fmc-phased-array-weld-inspection-guide"
+  },
+  {
+   "label": "Hydrogen attack inspection guide",
+   "href": "/blog/high-temperature-hydrogen-attack-htha-inspection-guide"
+  },
+  {
+   "label": "Winning turnaround NDT work",
+   "href": "/blog/winning-turnaround-ndt-work"
+  }
+ ],
+ "references": [
+  {
+   "title": "Inspenet — Coke drum inspection and management",
+   "url": "https://inspenet.com/en/articles/coke-drum-inspection-and-management/"
+  }
+ ]
+}

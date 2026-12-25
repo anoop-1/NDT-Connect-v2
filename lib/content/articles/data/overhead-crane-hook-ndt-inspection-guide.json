@@ -1,0 +1,390 @@
+{
+ "slug": "overhead-crane-hook-ndt-inspection-guide",
+ "title": "Overhead Crane and Hook NDT: OSHA Rules, Crack Tests, Ropes and Rejection Limits",
+ "metaTitle": "Crane Hook NDT Guide: OSHA Rules, Cracks and Ropes",
+ "description": "What OSHA 1910.179 requires for crane hooks and ropes, where magnetic particle and ultrasonic testing help, which limits reject a hook and how to record it.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Lifting",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "US rules ask for a **daily visual check** of crane hooks for cracks and deformation, and a **monthly inspection with a signed record** [1]. A hook must be taken out of use if it has a crack, if the throat opening is more than **15 percent** over normal, or if it is twisted by more than **10 degrees** [1]. The rule does not name magnetic particle testing as a fixed duty for each month. But small cracks cannot be seen under grease and paint, so many owners add **MT once a year**, and UT for shafts, pins and nuts. Welding a cracked hook is not generally recommended [1].",
+ "keyTakeaways": [
+  "- Daily look, monthly record, periodic complete inspection every 1 to 12 months.",
+  "- 15 percent throat opening and 10 degrees of twist are limits for removal.",
+  "- Cracks sit in the saddle, at the neck and in the thread below the nut.",
+  "- NDT needs an unloaded, clean hook, opened from the block at intervals.",
+  "- A record needs date, signature and hook number."
+ ],
+ "sections": [
+  {
+   "id": "rule",
+   "h2": "What the rule says and what it does not say",
+   "paragraphs": [
+    "The OSHA standard for overhead and gantry cranes is 29 CFR 1910.179. The points about inspection are short.",
+    "The text does not tell you which NDT method to use. So NDT has its place in three situations: the maker's manual demands it, the owner's risk review demands it, or an inspector has a doubt. Other rules may apply in addition, for example in shipyards, construction, mines or nuclear plants. State rules can be stricter. Read your own case."
+   ],
+   "table": {
+    "caption": "Inspection duties under 29 CFR 1910.179",
+    "head": [
+     "Item",
+     "Interval [1]",
+     "Record"
+    ],
+    "rows": [
+     [
+      "Frequent inspection",
+      "Daily to monthly",
+      "Depends on the item"
+     ],
+     [
+      "Periodic inspection",
+      "1 to 12 months, by activity, service and environment",
+      "Recommended in the file"
+     ],
+     [
+      "Hook",
+      "Visual daily, inspection monthly",
+      "Date, signature, hook number"
+     ],
+     [
+      "Hoist chain",
+      "Visual daily, inspection monthly",
+      "Date, signature, chain number"
+     ],
+     [
+      "Running rope",
+      "Thorough inspection at least monthly",
+      "Date, signature, rope number"
+     ],
+     [
+      "Crane idle 1 to 6 months",
+      "Check before use, like frequent inspection",
+      ""
+     ],
+     [
+      "Crane idle more than 6 months",
+      "Complete inspection before use",
+      ""
+     ],
+     [
+      "Standby crane",
+      "At least twice a year",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hook",
+   "h2": "Where hooks crack",
+   "paragraphs": [
+    "A hook is a bent beam. The inside of the bend and the back of the saddle carry the highest stress. In the neck, bending and tension come together. In the thread under the nut, the first turns carry most of the load.",
+    "A crack **across** the load direction is the dangerous one. A line along the forging direction can be a lap from production. It is still an indication, and only the maker's limit or a Level III can accept it."
+   ],
+   "table": {
+    "caption": "Hook zones and test methods",
+    "head": [
+     "Zone",
+     "Typical damage",
+     "Best method"
+    ],
+    "rows": [
+     [
+      "Saddle, inside",
+      "Wear, forging laps, cracks across the load",
+      "MT"
+     ],
+     [
+      "Back of the hook",
+      "Cracks after overload",
+      "MT"
+     ],
+     [
+      "Tip",
+      "Deformation by tip loading",
+      "Measurement"
+     ],
+     [
+      "Neck and shoulder",
+      "Fatigue crack at the radius",
+      "MT, PT"
+     ],
+     [
+      "Thread",
+      "Crack in the first turns, rust",
+      "MT after removal, UT from the end"
+     ],
+     [
+      "Nut and lock pin",
+      "Loose, sheared",
+      "Visual"
+     ],
+     [
+      "Swivel bearing",
+      "Pitting, no rotation",
+      "Visual, by hand"
+     ],
+     [
+      "Laminated hook plates",
+      "Loose rivets, cracks in one plate",
+      "Visual, UT, MT at the edges"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "measure",
+   "h2": "Measuring: throat, twist and wear",
+   "paragraphs": [
+    "Measurement finds overload before a crack appears. It needs a value from the new hook. Without it, the 15 percent rule cannot be used.",
+    "1. When the hook is new, punch two small marks, one at the tip and one at the shank.",
+    "2. Write the distance into the crane file.",
+    "3. Measure each month at the same marks.",
+    "4. Compare: new 8.00 inches, now 8.64 inches. Difference 0.64 inch, that is **8 percent**. The hook is still below 15 percent.",
+    "5. Ask why it opened. A good hook in normal use does not open at all.",
+    "In our opinion, 8 percent in one year is a reason to stop, even if the number is allowed. Something was lifted that was too heavy, or the load sat on the tip.",
+    "For **twist**, look along the hook from the front. A plate with a drawn 10 degree line helps. For **wear** in the saddle, use the limit in the maker's manual; many name 10 percent of the original height, but this value is not in the OSHA hook sentence quoted above."
+   ]
+  },
+  {
+   "id": "mt",
+   "h2": "Magnetic particle testing of hooks: a practical sequence",
+   "paragraphs": [
+    "MT is the usual method, because hooks are made of ferritic steel and cracks start at the surface.",
+    "1. **Take the load off** and lock the crane. The person near the hook holds the key.",
+    "2. **Clean** the hook. Grease and thick paint must go. Thin, tight paint can stay if the procedure was proven with it.",
+    "3. **Look first** with a lamp. Many findings need no powder.",
+    "4. **Magnetize with a yoke** in two directions. Legs along the hook find cracks across the load.",
+    "5. **Use wet fluorescent** ink in a dark tent for the saddle and neck. It shows finer cracks than dry powder.",
+    "6. **Follow the curve.** A yoke with moving legs touches both sides well. Bad contact means a weak field.",
+    "7. **Check the field** with a test strip at the inside of the bend.",
+    "8. **Judge, photo, demagnetize, grease again.**",
+    "A yoke test takes 30 to 45 minutes for a hook of medium size. The cleaning takes longer.",
+    "Where a crane works with hot metal, look also for heat colour and scale. The steel may have changed. A hardness test can show it.",
+    "Penetrant testing works for stainless or bronze hooks. For steel hooks it is the second choice, since old grease in a crack stops the penetrant."
+   ]
+  },
+  {
+   "id": "ut",
+   "h2": "Ultrasonic testing for hidden parts",
+   "paragraphs": [
+    "The thread and the upper shank are inside the block. To see them, the block must be opened. Between openings, a straight beam from the end of the shank can show a crack in the thread zone, if the end is flat and free.",
+    "Useful UT tasks on a crane:",
+    "An echo from a thread or a shoulder is normal. The technician must know the drawing. Compare with an equal, new part when you can. For hooks and shafts of old cranes without a drawing, make a baseline picture of the screen this year and compare it next year."
+   ],
+   "bullets": [
+    "hook shank from the end face,",
+    "axles and pins of the drum, the wheels and the sheaves,",
+    "bolts of the rail and of the end trucks,",
+    "welds of the main girder, with an angle beam,",
+    "gear shafts at keyways and shoulders."
+   ]
+  },
+  {
+   "id": "rope",
+   "h2": "Ropes: look, measure, and test the inside",
+   "paragraphs": [
+    "Running ropes need a thorough inspection at least once a month, with a record. Signs of lost strength are a smaller diameter, broken or worn outer wires, rust or broken wires at the end connections, and kinks or crushing [1].",
+    "Two hints from practice:"
+   ],
+   "bullets": [
+    "**Close your glove? No.** Do not slide a hand along a rope; broken wires cut. Use a cloth on a stopped rope and see where threads hang.",
+    "**Inside rust** cannot be seen. A **magnetic rope test** measures loss of steel and finds broken wires inside. It makes sense for long, expensive ropes, hot areas and elevators for people in mines."
+   ],
+   "table": {
+    "caption": "Rope findings and reactions",
+    "head": [
+     "Finding",
+     "Reaction"
+    ],
+    "rows": [
+     [
+      "Diameter smaller in one short place",
+      "Stop; the core may be broken"
+     ],
+     [
+      "Red dust between strands",
+      "Inside corrosion; open or test magnetically"
+     ],
+     [
+      "Broken wires near the socket",
+      "Cut and make a new end, or replace"
+     ],
+     [
+      "Bird cage",
+      "Replace"
+     ],
+     [
+      "One flat, shiny side",
+      "Check sheaves and drum grooves"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "girder",
+   "h2": "Girders, rails and end trucks",
+   "paragraphs": [
+    "Most accidents that people talk about come from hooks and ropes. But the most expensive repairs come from cracks in the girder. Look at these places in each periodic inspection:",
+    "1. Weld between web and top flange below the rail. The wheel presses on it at each pass.",
+    "2. Ends of the girder at the end truck, where the section gets lower.",
+    "3. Cut holes for cables and doors.",
+    "4. Welds of brackets which somebody added later.",
+    "5. Bottom flange in the middle, at cross joints.",
+    "MT or eddy current on these places takes a day per crane. Eddy current works through paint and is good for the first search.",
+    "**An example with our own numbers:** a crane makes 25 lifts per hour, 16 hours a day, 300 days a year. This is 120,000 load cycles per year. A weld detail that was designed for 2 million cycles reaches this number after about 17 years. The same crane in a repair shop with 10 lifts per day needs centuries. So the **number of lifts** decides about the NDT interval, not the age."
+   ]
+  },
+  {
+   "id": "interval",
+   "h2": "A sensible NDT interval",
+   "paragraphs": [
+    "There is no single legal number for MT on hooks. This is our proposal, to be adapted by a qualified person:",
+    "Add a test after each overload, shock, collision or fire, and before a used crane goes into service.",
+    "Load tests are another subject: they are done for new and changed cranes, with a load of not more than **125 percent** of the rated load unless the maker says otherwise [1]. A load test is not a crack test. A hook with a small crack often survives the load test. Do MT **after** the load test, because then the crack is a little more open."
+   ],
+   "table": {
+    "caption": "Proposed NDT plan by crane duty",
+    "head": [
+     "Duty",
+     "MT of the hook, assembled",
+     "Hook taken out, thread tested",
+     "Girder welds"
+    ],
+    "rows": [
+     [
+      "Light, repair shop",
+      "Every 3 years",
+      "Every 10 years",
+      "Visual only"
+     ],
+     [
+      "Normal, factory",
+      "Every year",
+      "Every 5 years",
+      "MT at key points every 5 years"
+     ],
+     [
+      "Heavy, steel or scrap",
+      "Every 6 months",
+      "Every 2 years",
+      "MT every year"
+     ],
+     [
+      "Hot metal, or people below",
+      "Every 3 to 6 months",
+      "Every year",
+      "MT every year"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "reject",
+   "h2": "Crack found: discard, grind or weld?",
+   "paragraphs": [
+    "OSHA says that hooks with these defects shall be discarded. Repair by welding or reshaping is not generally recommended. If it is tried at all, it must be done under competent supervision, and the hook must be load tested before use [1].",
+    "What about light grinding? Many makers allow removal of small surface marks along the hook shape, within a depth limit, with a smooth change. This is a question for the maker, not for the technician on the ladder. After grinding, MT must show that nothing is left.",
+    "**Never heat a hook** to bend it back. The heat treatment is lost, and nobody can see it.",
+    "Make a discarded hook unusable. Cut it through. Hooks which were only \"put aside\" come back into service, sometimes years later."
+   ]
+  },
+  {
+   "id": "record",
+   "h2": "The record that helps in an audit",
+   "paragraphs": [
+    "A minimum record has date, signature and the number of the hook [1]. We suggest one page per crane with:",
+    "If the hook has no number, stamp a low stress number at the place that the maker allows, or fix a tag. Without a number, the record cannot be connected to the part.",
+    "To keep dates for hooks, slings, yokes and people in one place, use the free [equipment tracker](/free-tools/equipment-tracker) and [calibration reminder](/free-tools/calibration-reminder)."
+   ],
+   "bullets": [
+    "crane number, hook number, rated load,",
+    "original throat size and today's size, percent,",
+    "twist: yes or no; wear in the saddle,",
+    "MT: method, ink, light, field check, result and sketch,",
+    "rope number, diameter at three places,",
+    "open points with a date and a name."
+   ]
+  },
+  {
+   "id": "who",
+   "h2": "Who can do it",
+   "paragraphs": [
+    "Daily and monthly checks can be done by trained own staff. The periodic inspection is usually done by a crane company or a qualified engineer. NDT needs a technician with Level II in the method, under a [written practice](https://atlantisndt.com/ndt-written-practice-development) of the employer [2].",
+    "Do not let the same company sell new hooks and decide alone about rejection, if you have doubts. Ask for the photo with the crack and a scale. A serious company shows it without discussion.",
+    "Companies which want their own MT team need a yoke, ink, a UV lamp, a light meter, a written procedure and a Level III who approves it. Atlantis NDT offers MT training and [Level III consulting](https://atlantisndt.com/consulting/ndt-consulting-level-iii) for this."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does OSHA require magnetic particle testing of crane hooks?",
+   "a": "1910.179 requires daily visual checks and monthly inspections with a record [1]. It does not name MT as a fixed monthly duty. Makers, owners or other rules can require it."
+  },
+  {
+   "q": "When must a hook be removed?",
+   "a": "If it is cracked, if the throat opening is more than 15 percent over normal, or if it is twisted by more than 10 degrees [1]."
+  },
+  {
+   "q": "How often must wire ropes be inspected?",
+   "a": "Running ropes at least once a month, with a signed record [1]."
+  },
+  {
+   "q": "Can a cracked hook be welded?",
+   "a": "It is not generally recommended. OSHA says such hooks shall be discarded; a repair needs competent supervision and a load test [1]."
+  },
+  {
+   "q": "Is a load test enough to prove there is no crack?",
+   "a": "No. A hook with a small crack can pass a load test. Use MT for cracks."
+  },
+  {
+   "q": "Can I test a painted hook?",
+   "a": "With thin, tight paint yes, if the procedure was proven. Thick or loose paint must be removed."
+  }
+ ],
+ "related": [
+  {
+   "label": "Magnetic particle testing guide",
+   "href": "/blog/magnetic-particle-testing-complete-guide"
+  },
+  {
+   "label": "UV lamp checks for MT and PT",
+   "href": "/blog/uv-a-lamp-intensity-and-ambient-light-log"
+  },
+  {
+   "label": "NDT vision exam records",
+   "href": "/blog/ndt-vision-exam-records"
+  },
+  {
+   "label": "Equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  }
+ ],
+ "references": [
+  {
+   "title": "OSHA — 29 CFR 1910.179, Overhead and gantry cranes",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179"
+  },
+  {
+   "title": "ASNT — Explaining employer-based certification programs (SNT-TC-1A)",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  }
+ ]
+}

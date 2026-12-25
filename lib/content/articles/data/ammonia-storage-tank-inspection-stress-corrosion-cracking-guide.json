@@ -1,0 +1,390 @@
+{
+ "slug": "ammonia-storage-tank-inspection-stress-corrosion-cracking-guide",
+ "title": "Ammonia Storage Tank Inspection: Stress Corrosion Cracking, Intervals and NDT Methods",
+ "metaTitle": "Ammonia Tank Inspection: SCC, Intervals, NDT Methods",
+ "description": "How refrigerated ammonia tanks are inspected: oxygen and water limits, cool-down rules, wet fluorescent MT, UT from outside and risk intervals of 5 to 25 years.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Tanks",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "The main special risk in an ammonia tank is **stress corrosion cracking (SCC)** of carbon steel. It needs **oxygen** and high tensile stress; **water slows it down** [1]. European guidance for tanks at **minus 33 °C** says that cracking is hard to start at this temperature, that most defects found were less than **2 mm deep**, and that filling after an opening is the critical time [1]. So opening a tank often can do harm. The guidance sorts tanks by risk and gives intervals from less than **5 to 25 years**. Inside, wet fluorescent magnetic testing is used; from outside, ultrasonic testing [1].",
+ "keyTakeaways": [
+  "- Each opening lets in oxygen. Do not open without a reason.",
+  "- More than 0.2 percent water gives the best score in the risk system.",
+  "- Purge with nitrogen, then ammonia, and measure oxygen before liquid comes in.",
+  "- Cool down slower than 1 °C per hour.",
+  "- Weld hardness and old repairs decide where to look first."
+ ],
+ "sections": [
+  {
+   "id": "types",
+   "h2": "Three kinds of ammonia storage",
+   "paragraphs": [
+    "The word \"ammonia tank\" covers very different objects. The danger of SCC is not the same.",
+    "Warm ammonia under pressure is worse, because the reaction is faster and the steel of spheres is often stronger. The numbers in this article are from the guidance for **refrigerated tanks**. Do not copy the intervals to a sphere.",
+    "Ammonia is becoming a larger subject now. It is planned as a carrier for hydrogen and as fuel for ships. New terminals mean new tanks, and new owners with no experience of ammonia."
+   ],
+   "table": {
+    "caption": "Storage types compared",
+    "head": [
+     "Type",
+     "Temperature and pressure",
+     "SCC risk",
+     "Usual inspection"
+    ],
+    "rows": [
+     [
+      "Large refrigerated tank",
+      "About −33 °C, near normal pressure",
+      "Low, mostly at start-up",
+      "Risk based, long intervals"
+     ],
+     [
+      "Semi-refrigerated sphere",
+      "Around 0 °C, some bar",
+      "Medium to high",
+      "Internal MT at intervals"
+     ],
+     [
+      "Pressure vessel, truck, railcar",
+      "Outdoor temperature, high pressure",
+      "High",
+      "Internal MT or UT, by rule"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "scc",
+   "h2": "How the crack starts",
+   "paragraphs": [
+    "Four conditions must come together:",
+    "1. **Steel under tension.** The guidance speaks of stress above the yield point, from load or from what remained after welding [1]. Welds without heat treatment have such stress.",
+    "2. **Oxygen** in the liquid ammonia, even in parts per million.",
+    "3. **Too little water** to protect the surface.",
+    "4. **Time and temperature.**",
+    "Remove one, and the crack does not start. In daily life you control oxygen and water.",
+    "**Hard welds** are worse than soft ones, and strong steel is worse than mild steel. The guidance recommends steel at the lower end of the usual yield strength range of **290 to 360 MPa** for new tanks [1]. Here, stronger is not better.",
+    "The cracks are fine and branched, often across the weld or along its edge. They look like the cracks of dry mud, only much smaller. Without a clean surface and fluorescent ink, nobody sees them.",
+    "How often does it happen? The guidance reports **five** European tanks with ammonia SCC, among more than 50 refrigerated tanks in operation in Europe [1]. So it is rare and real."
+   ]
+  },
+  {
+   "id": "control",
+   "h2": "Water and oxygen: the two numbers to know",
+   "paragraphs": [
+    "The guidance shows a \"safe area\" for the pair of values. Tanks with more than **0.2 percent water** get the best score, zero points. Tanks outside the safe area get ten points. Tanks **without an analysis also get ten points** [1]. Not knowing is treated like being wrong.",
+    "Sampling is delicate:",
+    "Some buyers want very dry ammonia for technical reasons. Then the owner loses the protection of water, and must control oxygen more strictly. This trade must be a written decision and not an accident."
+   ],
+   "bullets": [
+    "Oxygen in the vapour is about **10,000 times** higher than in the liquid at −33 °C [1]. So measure vapour and calculate, when both are in balance.",
+    "A sample bottle with a little air gives a wrong high value. Flush it several times.",
+    "Water stays in the liquid. A sample from vapour shows nearly none."
+   ]
+  },
+  {
+   "id": "startup",
+   "h2": "Purge and cool-down: the critical days",
+   "paragraphs": [
+    "Most danger comes at the first filling and at each filling after an opening. These are the limits in the guidance [1]:",
+    "**An example with our own numbers.** A tank is cooled from +20 to −33 °C. That is 53 degrees, so at least **53 hours**, better three days. If a manager asks to do it in one shift, the difference of temperature between floor and wall can bend the bottom and stress the corner weld. The time saved is small against a tank that stays 20 years.",
+    "Pockets of air remain in dead corners, in nozzles and under the roof insulation. Purge through several openings, and measure at the far end, not beside the inlet.",
+    "Keep the printout of oxygen and temperature. In fifteen years it is the evidence for a long interval."
+   ],
+   "table": {
+    "caption": "Start-up sequence for a refrigerated ammonia tank",
+    "head": [
+     "Step",
+     "Limit"
+    ],
+    "rows": [
+     [
+      "Nitrogen purge",
+      "Until oxygen in the outlet is below 4 percent"
+     ],
+     [
+      "Ammonia gas purge",
+      "Until oxygen in the outlet is below 0.5 percent"
+     ],
+     [
+      "Cool-down",
+      "Slower than 1 °C per hour, best with a spray system"
+     ],
+     [
+      "Liquid sample",
+      "Water and oxygen within one week"
+     ],
+     [
+      "Warm-up before opening",
+      "Not faster than 1 °C per hour"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "interval",
+   "h2": "Risk based intervals: 5 to 25 years",
+   "paragraphs": [
+    "The guidance names 10 to 20 years as a typical industry average [1]. A national rule can demand more. Check it first.",
+    "What lowers the risk score in practice:",
+    "What raises it: unknown welds, repairs without heat control, settlement, missing analysis, and more openings than needed.",
+    "Fatigue is usually not the problem. The guidance estimates about **2,000 cycles in 40 years** and calls this not relevant in normal operation [1]."
+   ],
+   "table": {
+    "caption": "Intervals from the European risk matrix",
+    "head": [
+     "Risk result",
+     "Time to next inspection [1]"
+    ],
+    "rows": [
+     [
+      "Very low",
+      "20 to 25 years"
+     ],
+     [
+      "Low",
+      "15 to 20 years"
+     ],
+     [
+      "Medium",
+      "10 to 15 years"
+     ],
+     [
+      "Higher",
+      "5 to 10 years"
+     ],
+     [
+      "High",
+      "Less than 5 years, with an improvement program"
+     ]
+    ]
+   },
+   "bullets": [
+    "soft steel and low weld hardness with records,",
+    "thickness reserve and impact tested material,",
+    "full test of the welds during building,",
+    "measured water and oxygen in each year,",
+    "good first internal inspection after one or a few years,",
+    "double wall design, so that a leak is held."
+   ]
+  },
+  {
+   "id": "score",
+   "h2": "How to judge your own tank in one afternoon",
+   "paragraphs": [
+    "The full method in the guidance uses a matrix. For a first impression, a small team can answer these questions with the file on the table.",
+    "Three or more answers on the bad side mean: do not simply choose a long interval from a table. First collect the missing data. Two of the seven points, analysis and settlement, can be fixed within a month and without opening the tank.",
+    "Do this check again after each change of supplier, since the ammonia may arrive with another water content. Write the result on one page, with names and date. When the authority asks for the reason of your interval, this page is the start of the answer."
+   ],
+   "table": {
+    "caption": "A quick self-check for a refrigerated ammonia tank",
+    "head": [
+     "Question",
+     "Good",
+     "Bad"
+    ],
+    "rows": [
+     [
+      "When was water and oxygen last analysed?",
+      "This year, with paper",
+      "Nobody knows"
+     ],
+     [
+      "Is the steel grade known?",
+      "Mild steel with certificate",
+      "Strong steel or no paper"
+     ],
+     [
+      "How many weld repairs?",
+      "None, or with hardness record",
+      "Several, without record"
+     ],
+     [
+      "How often was it opened?",
+      "Once or twice",
+      "Each few years \"to be safe\""
+     ],
+     [
+      "How was the last start-up done?",
+      "Printout of purge and cool-down",
+      "Only a sentence in the shift book"
+     ],
+     [
+      "Does the foundation settle?",
+      "Survey shows even, small movement",
+      "Uneven or not measured"
+     ],
+     [
+      "Is there a second wall?",
+      "Yes, able to hold the liquid",
+      "Single wall near homes"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "inside",
+   "h2": "Internal inspection: how to do it well",
+   "paragraphs": [
+    "When the tank is open, use the chance completely.",
+    "1. **Clean.** Ammonia leaves little dirt, but oil and rust film must go. Light blasting can close fine cracks. Use a gentle wheel or water, then test a trial area.",
+    "2. **Wet fluorescent MT** at all shell to bottom welds, bottom welds, vertical welds in the lower courses, nozzles, old repairs, and marks of removed lugs.",
+    "3. **Hardness** at welds, some points in each course.",
+    "4. **Vacuum box** on the bottom welds.",
+    "5. **Thickness** at spot checks of wall and bottom. Values rarely change, because ammonia does not corrode steel much.",
+    "6. **Settlement** survey, inside and outside.",
+    "7. **Photos** of each finding with number and scale.",
+    "Darkness, UV lamps, an inner tank with a large floor and people with breathing equipment: plan more than a normal tank test. One team tests roughly 40 to 60 m of weld in a shift, as our estimate.",
+    "**When you find cracks:** measure the depth by careful grinding or by eddy current or TOFD. The guidance reports that most were less than 2 mm deep [1]. Shallow ones can often be ground out smoothly without welding, if thickness allows. Each new weld brings new stress. A weld repair should be the last choice, with low heat input control, soft filler and hardness test."
+   ]
+  },
+  {
+   "id": "outside",
+   "h2": "Inspection from outside, without opening",
+   "paragraphs": [
+    "The better way for a healthy tank. The guidance recommends **ultrasonic testing from outside** to find cracks on the inner surface. Acoustic emission and other methods are called less proven [1].",
+    "Practical problems and answers:",
+    "Test the same windows each time. Ten good windows with data from 2027, 2032 and 2037 are stronger evidence than a one-time full inspection.",
+    "Full steel tanks with a single wall allow this best. For tanks with two steel walls and filling between, plan access during design. This is the moment for new projects: a few extra nozzles cost little on the drawing and cannot be bought later."
+   ],
+   "table": {
+    "caption": "Testing a cold tank from outside",
+    "head": [
+     "Problem",
+     "What helps"
+    ],
+    "rows": [
+     [
+      "Ice forms on the cold steel",
+      "Closed box with dry air around the test place [1]"
+     ],
+     [
+      "Insulation must be opened",
+      "Fixed windows at chosen welds, with good closing"
+     ],
+     [
+      "Couplant freezes",
+      "Glycol based, tested at −33 °C"
+     ],
+     [
+      "Sound speed changes",
+      "Reference block cooled to the same temperature"
+     ],
+     [
+      "Double wall tank",
+      "Outer wall blocks access; use the space between only if built for it"
+     ],
+     [
+      "Weld cap in the way",
+      "Phased array with several angles from both sides"
+     ],
+     [
+      "Small cracks",
+      "Procedure trial on a block with 2 mm notches"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "around",
+   "h2": "Do not forget what surrounds the tank",
+   "paragraphs": [
+    "More ammonia leaks come from pipes, pumps, hoses and valves than from the tank itself. Add to your plan:",
+    "Safety for the team: ammonia is toxic and burns skin and eyes, and its smell warns early. Everybody needs an escape mask at the belt, a wind sock in view and a known meeting point upwind. Agree a signal to stop work."
+   ],
+   "bullets": [
+    "**Insulated cold pipes:** rust starts where the vapour barrier is torn, and where the pipe is often warm and cold.",
+    "**Loading arms and hoses:** swivel joints, date of exchange, pressure test.",
+    "**Relief valves** with ice at the outlet.",
+    "**Foundation heating:** if it fails, the ground freezes and lifts the tank. Read temperature each day.",
+    "**Bolts and anchors** at the outer wall.",
+    "**Copper alloys:** no brass parts near ammonia, also not in NDT equipment left on site."
+   ]
+  },
+  {
+   "id": "buy",
+   "h2": "What to write in the order",
+   "paragraphs": [
+    "Technicians need Level II in MT or UT and real experience with wet fluorescent MT in tanks. For a written procedure or a second opinion on findings, a [Level III consultant](https://atlantisndt.com/consulting/ndt-consulting-level-iii) from Atlantis NDT can help. For crews, send a [service request](/request-service)."
+   ],
+   "bullets": [
+    "Purpose: search for SCC, not \"thickness test\".",
+    "Map with weld numbers and priority.",
+    "Method, sensitivity and smallest crack to be found, for example 2 mm deep and 10 mm long.",
+    "Proof on a sample before the tank is opened.",
+    "Hardness test and its limit.",
+    "Who decides about grinding at 3 a.m.?",
+    "Raw data and photos belong to the owner.",
+    "Result per weld, also when nothing is found."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why does an ammonia tank crack?",
+   "a": "Oxygen in liquid ammonia can cause stress corrosion cracking in carbon steel with high tensile stress. Water reduces it [1]."
+  },
+  {
+   "q": "How much water should be in ammonia?",
+   "a": "In the European risk system, more than 0.2 percent water gives the best score [1]. Product specifications can limit water, so agree it with the buyer."
+  },
+  {
+   "q": "How often must a refrigerated ammonia tank be opened?",
+   "a": "The European guidance gives risk based times from less than 5 years up to 25 years, with 10 to 20 years as a typical average [1]. National rules can differ."
+  },
+  {
+   "q": "Which NDT method is best inside the tank?",
+   "a": "Wet fluorescent magnetic particle testing for cracks, together with vacuum box and thickness checks [1]."
+  },
+  {
+   "q": "Can the tank be tested from outside?",
+   "a": "Yes, by ultrasonic testing at prepared places, with protection against ice [1]."
+  },
+  {
+   "q": "Are intervals the same for ammonia spheres?",
+   "a": "No. Warmer storage under pressure has a higher cracking risk and has its own rules."
+  }
+ ],
+ "related": [
+  {
+   "label": "Wet H2S cracking and UT",
+   "href": "/blog/wet-h2s-cracking-hic-sohic-ultrasonic-inspection"
+  },
+  {
+   "label": "Magnetic particle testing guide",
+   "href": "/blog/magnetic-particle-testing-complete-guide"
+  },
+  {
+   "label": "Tank settlement survey",
+   "href": "/blog/tank-shell-settlement-api-653-annex-b"
+  },
+  {
+   "label": "NDT services in Kakinada",
+   "href": "/ndt-services/kakinada-in"
+  }
+ ],
+ "references": [
+  {
+   "title": "Fertilizers Europe — Guidance for inspection of atmospheric, refrigerated ammonia storage tanks",
+   "url": "https://www.fertilizerseurope.com/wp-content/uploads/2019/08/Guidance_for_inspection_of_atmospheric__refrigerated_ammonia_storage_tanksVJ_website.pdf"
+  }
+ ]
+}

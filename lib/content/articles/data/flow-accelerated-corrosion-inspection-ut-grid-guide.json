@@ -1,0 +1,360 @@
+{
+ "slug": "flow-accelerated-corrosion-inspection-ut-grid-guide",
+ "title": "Flow-Accelerated Corrosion Inspection: Where Pipes Get Thin, UT Grids and Remaining Life",
+ "metaTitle": "Flow-Accelerated Corrosion: UT Grids and Remaining Life",
+ "description": "How to find flow-accelerated corrosion in feedwater and steam piping: risk factors, choice of locations, UT grids, wear rate methods and remaining life.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Power",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Flow-accelerated corrosion (FAC) makes **carbon steel** pipes thin from inside, because fast water or wet steam removes the protective oxide layer. It gives no leak before the pipe bursts. The highest danger is between about **175 °F and 500 °F**, at low oxygen, a pH below 10 and flow above 10 feet per second [1]. The inspection method is **ultrasonic thickness testing on a marked grid**, repeated at the same points. Remaining life is the measured thickness minus the minimum thickness, divided by the wear rate [1]. A small amount of chromium in the steel nearly stops the attack.",
+ "keyTakeaways": [
+  "- FAC is wide, smooth thinning, not a pit. A few single points can miss it.",
+  "- Elbows, tees, reducers, orifices and the pipe behind control valves come first.",
+  "- Mark the grid so that the next team measures the same points.",
+  "- Use the lowest value and the highest wear rate, not averages.",
+  "- When you replace a part, use steel with chromium."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What happens inside the pipe",
+   "paragraphs": [
+    "Hot water without oxygen forms a thin black layer of magnetite on carbon steel. This layer protects the steel. It also dissolves slowly in the water. In still water the layer and the solution come into balance. In fast, turbulent water the dissolved iron is carried away, more oxide dissolves, and new steel turns into oxide. The wall gets thinner day by day.",
+    "This is not erosion by sand. The surface shows why: with FAC it is smooth or has a pattern like orange skin or horseshoes. There are no scratches in flow direction.",
+    "Why is it so dangerous? A pit makes a small leak which somebody hears. FAC makes a large area thin at the same time. The pipe opens suddenly, and hot water turns into steam in the room. People have died in such accidents in the United States and in Japan."
+   ],
+   "table": {
+    "caption": "FAC and other kinds of wall loss",
+    "head": [
+     "Damage",
+     "Look of the surface",
+     "Typical place"
+    ],
+    "rows": [
+     [
+      "FAC, water only",
+      "Orange skin, wide area",
+      "Feedwater elbows, behind orifices"
+     ],
+     [
+      "FAC, wet steam",
+      "Stripes like a tiger",
+      "Extraction and drain lines"
+     ],
+     [
+      "Droplet impact",
+      "Rough, small deep field",
+      "Behind valves into vacuum"
+     ],
+     [
+      "Cavitation",
+      "Spongy holes",
+      "Pump inlet, valve seat"
+     ],
+     [
+      "Sand or catalyst erosion",
+      "Grooves in flow direction",
+      "Outside of bends"
+     ],
+     [
+      "Oxygen pitting",
+      "Round pits with rust caps",
+      "Idle boilers, dead legs"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "factors",
+   "h2": "Seven factors which decide about the risk",
+   "paragraphs": [
+    "A procedure of the US Nuclear Regulatory Commission lists factors to check in monitoring programs [1]. We add what each means in practice.",
+    "Oxygen surprises many people. For boilers, engineers learned to remove all oxygen. But a trace of oxygen helps to form a better oxide layer. Plants which changed to very low oxygen sometimes saw more wall loss in feedwater lines.",
+    "**The steel factor is powerful.** Even about 0.1 percent chromium lowers the rate strongly, and a steel with 1 percent or more practically solves the problem. Old carbon steel has a random amount from scrap. So a neighbour pipe can be fine while the next spool is half gone."
+   ],
+   "table": {
+    "caption": "Risk factors for flow-accelerated corrosion",
+    "head": [
+     "Factor",
+     "Critical range [1]",
+     "Practical meaning"
+    ],
+    "rows": [
+     [
+      "Temperature",
+      "175 to 500 °F",
+      "Maximum lies roughly around 300 °F"
+     ],
+     [
+      "pH",
+      "Below 10",
+      "Ask the chemist for real values, not the target"
+     ],
+     [
+      "Oxygen",
+      "Below 50 ppb",
+      "Very pure water can be worse"
+     ],
+     [
+      "Speed",
+      "Above 10 ft/s",
+      "Local speed behind a valve counts"
+     ],
+     [
+      "Geometry",
+      "Fittings within 10 diameters of each other",
+      "Two elbows in a row are worse than one"
+     ],
+     [
+      "Steel",
+      "Low chromium, molybdenum, copper",
+      "Two equal looking pipes can behave differently"
+     ],
+     [
+      "Steam quality",
+      "Wet steam",
+      "Dry superheated steam does not cause FAC"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "systems",
+   "h2": "Which systems to look at first",
+   "paragraphs": [
+    "The NRC names high energy carbon steel piping: feedwater, condensate, heater drains, extraction steam, main and reheat steam, and crossover pipes [1]. In combined cycle plants, add the **low pressure and intermediate pressure evaporators** in the heat recovery boiler. Their tubes and headers are often near 300 °F, the worst range.",
+    "Refineries and chemical plants have it too: boiler feedwater, steam condensate, amine lines without enough film, and drain lines behind steam traps.",
+    "Parts with the highest chance [1]:",
+    "Small pipes are often forgotten. A two-inch drain line behind a steam trap can burst as well, and a person may stand beside it."
+   ],
+   "bullets": [
+    "pipe behind control valves,",
+    "tees and branches,",
+    "reducers and expanders,",
+    "orifices,",
+    "outlet nozzles of pumps and vessels,",
+    "elbows,",
+    "steam traps."
+   ]
+  },
+  {
+   "id": "select",
+   "h2": "How to choose the locations",
+   "paragraphs": [
+    "Nuclear plants use computer models and then add engineering judgement. The NRC procedure expects, for a plant with a common prediction program, the **10 most susceptible** places plus **5 more** based on special conditions [1]. A small plant can work with a simple points list.",
+    "1. Mark all carbon steel lines between 175 and 500 °F with water or wet steam.",
+    "2. Remove lines with proven chromium steel or with less than 2 percent operating time.",
+    "3. Give points: 3 for behind a valve or orifice, 2 for two fittings close together, 2 for wet steam, 2 for speed above 10 ft/s, 1 for elbow alone, 3 for an earlier repair nearby.",
+    "4. Test the ten highest and five others which operators or welders suggest.",
+    "5. If one place is bad, test the same part in the parallel train, and the next two fittings downstream.",
+    "These points are our own simple scheme and no code rule. The value lies in point five: FAC seldom comes alone.",
+    "Use a handheld alloy device while the insulation is open. A chromium value takes ten seconds and tells you if this spool will ever be a problem."
+   ]
+  },
+  {
+   "id": "grid",
+   "h2": "The UT grid: size, marks and reading order",
+   "paragraphs": [
+    "FAC is wide, but its deepest place is small. A grid makes sure that you meet it.",
+    "Rules for good data:",
+    "Technicians need a Level II in UT, and the device must be calibrated on a block of similar material and thickness [1]. On hot pipes, correct for temperature: as a rule of thumb, sound gets slower by about 1 percent per 100 °F, so a hot pipe looks thicker than it is.",
+    "**Phased array corrosion mapping** gives thousands of values instead of 60. It is worth the price at large fittings. **Radiography** in profile is useful for small pipes, and it works through insulation. **Pulsed eddy current** can screen without removing insulation, but it averages over an area and cannot confirm a small deep place."
+   ],
+   "table": {
+    "caption": "Grid size which we use as a starting point",
+    "head": [
+     "Pipe size",
+     "Distance between points"
+    ],
+    "rows": [
+     [
+      "Up to 4 inches",
+      "1 inch"
+     ],
+     [
+      "6 to 10 inches",
+      "2 inches"
+     ],
+     [
+      "12 to 20 inches",
+      "3 inches"
+     ],
+     [
+      "Above 20 inches",
+      "4 inches, 1 inch around the lowest value"
+     ]
+    ]
+   },
+   "bullets": [
+    "Start at a fixed place, such as the weld on the upstream side, and at the top or outside of the bend.",
+    "Letters around the pipe, numbers in flow direction. Draw it once, photograph it, and use the same drawing for 20 years.",
+    "Mark points with a low stress stamp or suitable paint. The NRC also wants patterns which allow repeat measurements at the same location [1].",
+    "Include **two pipe diameters downstream** of the fitting. The worst place is often behind the elbow and not in it.",
+    "Test the counterbore near welds separately. A machined step looks like wall loss.",
+    "When a value is low, scan the area between the points and record the minimum."
+   ]
+  },
+  {
+   "id": "wear",
+   "h2": "Three ways to calculate wear",
+   "paragraphs": [
+    "You need wear, not only thickness. The first measurement is the difficult one, because nobody knows the original wall. Pipe of nominal 0.500 inch may be delivered with 0.4375 inch, and elbows are often thicker.",
+    "**Point to point.** The same point measured twice: thickness then minus thickness now. This is the best method after the second inspection [1].",
+    "**Band method.** Take a ring of points around the pipe. The largest value minus the smallest is assumed to be wear [1]. It is safe but often too pessimistic, because new pipe is not perfectly even.",
+    "**Nominal method.** Nominal wall minus the smallest value. Simple, and wrong if the pipe was thicker or thinner from the beginning.",
+    "**An example with our own numbers.** A 10 inch elbow has in one ring values between 0.402 and 0.561 inch. The nominal wall is 0.500.",
+    "After 12 years the wear rate is 13 or 8 mils a year. Before you have a second measurement, use the higher one."
+   ],
+   "bullets": [
+    "Band method: 0.561 − 0.402 = 0.159 inch.",
+    "Nominal method: 0.500 − 0.402 = 0.098 inch."
+   ]
+  },
+  {
+   "id": "life",
+   "h2": "Remaining life in five lines",
+   "paragraphs": [
+    "The NRC procedure gives two formulas [1]:",
+    "One option for the minimum is the larger of the code minimum and **87.5 percent of nominal wall** [1]. That is a strict screening value; an engineer can calculate a lower one.",
+    "We continue the example. Measured minimum 0.402 inch, wear rate 0.013 inch per year, code minimum 0.300 inch.",
+    "1. Remaining life: (0.402 − 0.300) ÷ 0.013 = 7.8 years.",
+    "2. With a safety factor of 1.1 on the wear: 7.1 years.",
+    "3. Predicted wall at the next outage in 2 years: 0.402 − 0.026 = 0.376 inch.",
+    "4. The line passes the next outage. The new test should be then or at half of the remaining life, whichever is first.",
+    "5. Order a replacement elbow now if delivery takes a year.",
+    "Do not forget that wear rate changes. A new pump, a higher load or another chemistry makes old rates useless."
+   ],
+   "bullets": [
+    "predicted thickness = measured thickness − wear rate × time to the next inspection,",
+    "remaining life = (measured thickness − minimum thickness) ÷ wear rate."
+   ]
+  },
+  {
+   "id": "fix",
+   "h2": "Repair and replacement",
+   "paragraphs": [
+    "A part which would fall below the minimum before the next outage must be repaired or replaced before start [1]. Options:",
+    "A warning: if you replace one elbow by chromium steel, the damage can move to the pipe behind it. Test this piece at the next outage.",
+    "Keep the removed part. Cut it open lengthwise, photograph the inside and compare the real minimum with the last UT value. This check costs almost nothing and shows if your grid was fine enough. Tell the welder which steel is in the old pipe. Welds between carbon and chromium steel need a suitable procedure and a test after cooling."
+   ],
+   "table": {
+    "caption": "What to do with a thin fitting",
+    "head": [
+     "Option",
+     "Good",
+     "Weak"
+    ],
+    "rows": [
+     [
+      "Same carbon steel",
+      "Fast",
+      "The problem returns in the same time"
+     ],
+     [
+      "Chromium steel, for example 2.25 Cr",
+      "Practically solves FAC",
+      "Preheat, and heat treatment after welding"
+     ],
+     [
+      "Stainless steel",
+      "Solves it, easy to clean",
+      "Dissimilar welds, chlorides outside"
+     ],
+     [
+      "Weld overlay outside",
+      "No shutdown of long duration",
+      "Temporary; thinning goes on inside"
+     ],
+     [
+      "Clamp or sleeve",
+      "Fast",
+      "Only for a limited time, with calculation"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "program",
+   "h2": "A program for a small plant",
+   "paragraphs": [
+    "Large nuclear plants have special teams. An industrial boiler house with three boilers can do this:",
+    "1. One page list of lines with temperature, pressure, material and age.",
+    "2. Ten to fifteen grids per year, chosen by points.",
+    "3. One person who owns the list. No committee.",
+    "4. A rule: below 60 percent of nominal wall, the plant manager is called on the same day.",
+    "5. Water chemistry report beside thickness report, twice a year.",
+    "6. After each change of pump, valve or chemistry, look again at the risk.",
+    "7. Every opened pipe gets a look inside with a lamp. Orange skin is free information.",
+    "The cost is modest. If one grid needs an hour with a clean surface, two days of UT cover the yearly plan. Scaffolding and insulation cost more, so combine it with other work. For procedures or a review of the program by a Level III, Atlantis NDT offers consulting. To find local crews, use the [inspection request](/request-service)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between FAC and erosion?",
+   "a": "In FAC, water dissolves the protective oxide faster than it forms. It is a chemical process helped by flow. Erosion is mechanical wear by particles or drops."
+  },
+  {
+   "q": "At which temperature is FAC worst?",
+   "a": "The NRC lists 175 to 500 °F as susceptible [1]. The maximum is usually somewhere around 300 °F, a bit different for water and wet steam."
+  },
+  {
+   "q": "Which steel resists it?",
+   "a": "Steel with chromium. Already small amounts help, and 1.25 or 2.25 percent chromium steel is a common choice for replacement."
+  },
+  {
+   "q": "Can normal thickness points find it?",
+   "a": "Only with luck. Four points at an elbow can all miss the deepest place. Use a grid or a scan."
+  },
+  {
+   "q": "How is remaining life calculated?",
+   "a": "Measured thickness minus minimum thickness, divided by the wear rate [1]."
+  },
+  {
+   "q": "Does FAC happen in refineries?",
+   "a": "Yes, in boiler feedwater, condensate, wet steam and drain lines, and similar thinning is known in some amine systems."
+  }
+ ],
+ "related": [
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Choosing thickness locations",
+   "href": "/blog/cml-selection-and-thickness-monitoring-locations"
+  },
+  {
+   "label": "Remaining life of piping",
+   "href": "/blog/api-570-piping-corrosion-rate-and-remaining-life"
+  },
+  {
+   "label": "Pulsed eddy current guide",
+   "href": "/blog/pulsed-eddy-current-testing-cui-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "US NRC — Inspection Procedure 49001, Erosion-corrosion / flow-accelerated corrosion monitoring programs",
+   "url": "https://www.nrc.gov/docs/ML2400/ML24003A928.pdf"
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "slug": "grade-91-steel-weld-inspection-type-iv-cracking-guide",
+ "title": "Grade 91 Steel Weld Inspection: Type IV Cracks, Hardness Checks and Test Plan",
+ "metaTitle": "Grade 91 Weld Inspection: Type IV Cracks and Hardness",
+ "description": "How to inspect grade 91 steel in power plants: why Type IV cracks form at the edge of the heat affected zone, hardness tests, PAUT, replicas and priorities.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Power",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Grade 91 steel (9Cr-1Mo-V) is strong at high temperature, but its welds are weaker than the pipe. **Type IV cracks** grow by creep at the outer edge of the heat affected zone. In service, such failures typically came after **6 to 10 years**, in some cases after only **35,000 hours** [1]. For design, ASME Section I has used a weld factor of only **0.5** for grade 91 between 510 and 649 °C after post-weld heat treatment [1]. Good inspection combines four things: **alloy check, hardness test, phased array or TOFD at the weld edge, and replicas**. A normal thickness test finds nothing here.",
+ "keyTakeaways": [
+  "- The crack sits beside the weld, not in the weld metal.",
+  "- Damage starts below the surface in thick pipe. Surface tests alone are late.",
+  "- Too soft and too hard are both bad. Hardness shows wrong heat treatment.",
+  "- Seam welds, header end caps, branches and steel changes have priority.",
+  "- The lost carbon layer at the surface can give false low hardness."
+ ],
+ "sections": [
+  {
+   "id": "steel",
+   "h2": "Why this steel is different",
+   "paragraphs": [
+    "Power plants used simple chromium steels for a long time. Grade 91 made it possible to build thinner pipes for the same pressure and temperature. Thinner pipes heat up faster and crack less from starting and stopping. So nearly all combined cycle plants since the late 1990s have it in hot reheat and main steam pipes and headers.",
+    "Its strength comes from a **very exact heat treatment**. Normalizing and tempering create fine particles that stop the slow movement of the metal. If a welder or a bending shop heats a place wrongly, the particles grow and the strength is gone. The pipe looks the same, has the same chemistry and the same thickness."
+   ],
+   "table": {
+    "caption": "Old and new thinking in inspection",
+    "head": [
+     "Question",
+     "Simple steel, grade 22",
+     "Grade 91"
+    ],
+    "rows": [
+     [
+      "Is the material correct?",
+      "Chemistry is nearly enough",
+      "Chemistry **and** hardness **and** heat record"
+     ],
+     [
+      "Where is the weak place?",
+      "Seen after long life",
+      "Edge of the heat affected zone, earlier"
+     ],
+     [
+      "Early warning",
+      "Swelling, visible creep holes",
+      "Little swelling, short warning"
+     ],
+     [
+      "Repair by local heat",
+      "Possible with care",
+      "Can destroy good material nearby"
+     ],
+     [
+      "Error in fabrication",
+      "Often forgiven",
+      "Rarely forgiven"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "type4",
+   "h2": "What a Type IV crack is",
+   "paragraphs": [
+    "Welding heats the pipe beside the weld. Very close to the weld the metal becomes hot enough to transform completely. A bit farther away it reaches only the middle range. There a narrow, fine-grained and soft band stays. Under steam pressure at high temperature, this soft band creeps faster than both neighbours. Holes form, join and become a crack.",
+    "A review by the welding institute TWI describes this as a pure creep mechanism which needs long time, and which fails with **little total strain** [1]. In plain words: the pipe does not swell visibly before it breaks.",
+    "Important facts for the inspector [1]:",
+    "A crack often begins **inside the wall**, a few millimetres below the outer surface or in the middle, and then spreads around the weld. When MT finds it at the surface, much of the wall can already be damaged."
+   ],
+   "bullets": [
+    "It is favoured by **higher temperature and lower stress**. So a pipe that \"has much reserve\" is not automatically safe.",
+    "The weld strength factor of grade 91 falls from about **0.9 to 0.6** when stress gets lower and time longer.",
+    "Estimates give a strength loss of about 30 percent at 600 °C and 45 percent at 650 °C."
+   ]
+  },
+  {
+   "id": "priority",
+   "h2": "Which welds first",
+   "paragraphs": [
+    "Large plants have hundreds of grade 91 welds. Nobody tests all in one outage. Sort them.",
+    "**Bad hangers** are an underrated cause. A hanger that carries no load puts weight on the next weld. Walk along the pipe hot and cold, read the scale of each hanger, and compare with the design. This costs nothing and changes the priority list.",
+    "Operating data also counts. Each 10 °C above design can cut creep life roughly in half, as a rule of thumb. Ask for the real steam temperature, not the design value."
+   ],
+   "table": {
+    "caption": "Priority list for grade 91 welds",
+    "head": [
+     "Priority",
+     "Weld",
+     "Reason"
+    ],
+    "rows": [
+     [
+      "1",
+      "Seam welds in hot reheat pipe and elbows",
+      "Full hoop stress across the weld"
+     ],
+     [
+      "1",
+      "Joints to another steel, different thickness",
+      "Stress and strength jump"
+     ],
+     [
+      "2",
+      "Branches, tees, set-on nozzles",
+      "High local stress"
+     ],
+     [
+      "2",
+      "End caps of headers",
+      "Geometry and heat"
+     ],
+     [
+      "2",
+      "Welds with repair or with missing heat record",
+      "Unknown condition"
+     ],
+     [
+      "3",
+      "Girth welds near a wrong or broken hanger",
+      "Bending stress"
+     ],
+     [
+      "3",
+      "Small attachments, thermowells, drains",
+      "Often welded without care"
+     ],
+     [
+      "4",
+      "Normal girth welds, good record",
+      "Lower axial stress"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hardness",
+   "h2": "Hardness testing: useful and easy to do wrong",
+   "paragraphs": [
+    "Hardness cannot measure remaining life. It finds places where the heat treatment went wrong. The TWI review expects about **200 to 270** on the Vickers scale for well treated parent steel and about **200 to 295 HV** for a well treated weldment. The softest place in the heat zone is usually only about 10 HV below the pipe [1]. So a value clearly below 200 is a reason for an engineer to look closer, and a value far above 300 near a weld suggests that tempering was missing. Your specification decides. The review also reports that a drop of roughly **14 to 17 percent** was linked with the end of life in some studies [1]. This needs a start value, which most plants do not have. Measure it now.",
+    "How to get true values:",
+    "1. **Remove the surface layer.** Hot rolling and heat treatment take carbon from the skin. Grind 0.5 to 1.0 mm, more if values still rise with depth.",
+    "2. **Polish** to fine grit. Rough surface gives scatter.",
+    "3. **Do not overheat** while grinding. Blue colour means start again.",
+    "4. **Check the wall** by UT after grinding.",
+    "5. Use the **right device**. Rebound devices need mass and stiffness. Ultrasonic contact impedance (UCI) devices work on thin parts but need a fine surface.",
+    "6. Take **five readings** per place, drop none without a reason, report the average and the range.",
+    "7. Test a **line across the weld**: base, heat zone, weld, heat zone, base.",
+    "**An example with our own numbers.** A clamshell elbow shows 168 HV at the surface. After grinding 0.3 mm it is 181, after 0.6 mm 203, after 0.9 mm 205. The skin was soft, the elbow is fine. A report which stops at 168 would create an expensive false alarm.",
+    "The other way also happens. An elbow with 172 HV after 1 mm of grinding, all around, is really soft. It was probably heated too high after bending."
+   ]
+  },
+  {
+   "id": "volume",
+   "h2": "Phased array and TOFD: look at the weld edge",
+   "paragraphs": [
+    "The target is a narrow band on both sides, normally about 2 to 4 mm from the fusion line, at an angle close to that of the weld side.",
+    "Points for the procedure:",
+    "Radiography is a poor choice for Type IV cracks. They are thin and lie at an angle to the beam.",
+    "Scan length matters. The crack does not have to be at the top. Scan the full circle, and store raw data. In four years, the comparison of two files is worth more than any opinion."
+   ],
+   "bullets": [
+    "**Focus** at the outer heat zone, not at the weld centre. A standard weld scan can cover it and still be insensitive.",
+    "**Both sides** of the weld, with angles which hit the band as square as possible.",
+    "**TOFD** for depth and height of cracks. It is weak in the first millimetres below the surface, so add MT.",
+    "**Full matrix methods** give a clearer image of small groups of holes. See our [TFM guide](/blog/tfm-fmc-phased-array-weld-inspection-guide).",
+    "**Reference block** of grade 91 with notches at the heat zone. Steel type changes sound speed a little.",
+    "**Early damage** is clouds of tiny holes. They give weak, diffuse signals. A Level III should judge these, not a beginner."
+   ]
+  },
+  {
+   "id": "replica",
+   "h2": "Replicas: a small window",
+   "paragraphs": [
+    "A replica is a plastic print of the polished and etched surface. The laboratory looks for creep holes with a microscope. It is a good method, with two limits:",
+    "Take it across the edge of the heat zone, where hardness or phased array was strange. In grade 91 the holes are small and appear late. \"No creep damage found\" in a replica does not mean another ten years.",
+    "**Small samples** (scoops) give more information. They leave a hollow that must be accepted by calculation, and they allow chemistry with nitrogen and aluminium, which matter for the strength."
+   ],
+   "bullets": [
+    "It sees only the **surface**, while damage may start inside.",
+    "It sees a place of the size of a stamp. The wrong place shows nothing."
+   ]
+  },
+  {
+   "id": "new",
+   "h2": "New welds: prevent it on the first day",
+   "paragraphs": [
+    "Most trouble is built in. For new welds, inspection should follow the whole process:",
+    "The transformation step is often missed. If the weld is not cool enough before the heat treatment, a part stays untransformed and becomes hard and brittle later.",
+    "Thermocouples at the top only are another classic mistake. The bottom can be 30 °C colder, and the top can be too hot. One soft area on a weld is enough."
+   ],
+   "table": {
+    "caption": "Hold points for a new grade 91 weld",
+    "head": [
+     "Step",
+     "What to check"
+    ],
+    "rows": [
+     [
+      "Before welding",
+      "Alloy check of both pipes and filler, preheat measured"
+     ],
+     [
+      "During welding",
+      "Interpass temperature; no cooling to room temperature without a hydrogen bake"
+     ],
+     [
+      "Before heat treatment",
+      "Cooled to the specified temperature, so that the structure has transformed"
+     ],
+     [
+      "Heat treatment",
+      "Enough thermocouples, also at the bottom; full chart"
+     ],
+     [
+      "After",
+      "Hardness across the weld, UT or RT, MT"
+     ],
+     [
+      "File",
+      "All papers under the weld number"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "finding",
+   "h2": "What to do with a finding",
+   "paragraphs": [
+    "1. **Do not start up** with a crack at the weld edge until an engineer has decided.",
+    "2. Confirm with a second method.",
+    "3. Measure length and height at several points.",
+    "4. Test the sister weld in the other train and the next two welds.",
+    "5. Check hangers and temperature history.",
+    "6. Plan repair or replacement. The TWI review says that a detected Type IV crack generally needs immediate repair or replacement [1].",
+    "Repair of half the wall leaves old, damaged material beside the new weld and creates a new heat zone. For grade 91 the replacement of a full spool is often the better investment.",
+    "**An example with our own numbers** shows why waiting is a bad idea. A weld in a 45 mm wall has a flaw of 6 mm height. Somebody proposes to look again in 4,000 hours. Then it has 8 mm, and a straight line promises many more years. But creep cracks accelerate, because each millimetre raises the stress in the rest of the wall. The straight line is always too friendly. Only a full engineering assessment, with real temperature and stress, may justify any further operation, and then for a short, named time."
+   ]
+  },
+  {
+   "id": "plan",
+   "h2": "A plan for a combined cycle plant",
+   "paragraphs": [
+    "Give the inspection company the drawings four weeks before. Ask that the same Level III compares old and new files. If your plant has no such person, a consultant can help; Atlantis NDT offers [Level III consulting](https://atlantisndt.com/consulting/ndt-consulting-level-iii) and phased array training.",
+    "Insulation removal, scaffolding and grinding take about two thirds of the time. Reserve them first. To find local crews with phased array experience, use our [service request](/request-service)."
+   ],
+   "bullets": [
+    "**Before the outage:** list of grade 91 parts with weld map, heat records, temperature history, hanger walk.",
+    "**Outage 1:** alloy and hardness for all seam-welded elbows and for unknown spools; phased array for priority 1 welds.",
+    "**Outage 2:** priority 2 welds, and repeat all places with doubts.",
+    "**Every outage:** hangers, drains, attachments by MT.",
+    "**After about 50,000 hours:** repeat priority 1 with the same settings."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is a Type IV crack?",
+   "a": "A creep crack in the outer, soft edge of the heat affected zone of a weld. It forms after long time at high temperature [1]."
+  },
+  {
+   "q": "After how many years does it appear?",
+   "a": "Service failures typically came after 6 to 10 years, some after 35,000 hours [1]. Temperature and stress decide."
+  },
+  {
+   "q": "Can hardness tests find Type IV cracks?",
+   "a": "No. They find wrong heat treatment. Cracks need phased array, TOFD or, at the surface, MT."
+  },
+  {
+   "q": "Why must I grind before a hardness test?",
+   "a": "The surface has often lost carbon and is softer than the metal below. Without grinding you may reject good pipe."
+  },
+  {
+   "q": "What does the weld factor 0.5 mean?",
+   "a": "In design, only half of the normal strength is counted for the weld in the named temperature range [1]. It applies to the welds which carry the pressure stress across them, mainly long seams. Check the current code edition."
+  },
+  {
+   "q": "Is radiography good for old grade 91 welds?",
+   "a": "Not for this damage. Thin cracks at an angle are easily missed. Use phased array and TOFD."
+  }
+ ],
+ "related": [
+  {
+   "label": "TFM and FMC weld inspection",
+   "href": "/blog/tfm-fmc-phased-array-weld-inspection-guide"
+  },
+  {
+   "label": "Phased array testing guide",
+   "href": "/blog/phased-array-ultrasonic-testing-guide"
+  },
+  {
+   "label": "Boiler inspection intervals by state",
+   "href": "/blog/boiler-pressure-vessel-inspection-intervals-by-state"
+  },
+  {
+   "label": "Flow-accelerated corrosion guide",
+   "href": "/blog/flow-accelerated-corrosion-inspection-ut-grid-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "TWI — Review of Type IV cracking of weldments in 9-12%Cr creep strength enhanced ferritic steels",
+   "url": "https://www.twi-global.com/technical-knowledge/published-papers/review-of-type-iv-cracking-of-weldments-in-9-12cr-creep-strength-enhanced-ferritic-steels"
+  }
+ ]
+}

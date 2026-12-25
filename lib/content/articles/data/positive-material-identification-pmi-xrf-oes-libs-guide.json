@@ -1,0 +1,385 @@
+{
+ "slug": "positive-material-identification-pmi-xrf-oes-libs-guide",
+ "title": "Positive Material Identification (PMI): XRF, OES or LIBS, What to Test and How Much",
+ "metaTitle": "PMI Guide: XRF vs OES vs LIBS and What to Test",
+ "description": "A practical PMI guide: what XRF, OES and LIBS can measure, why carbon matters, lessons from the Chevron Richmond fire, sampling plans and report contents.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Methods",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Positive material identification (PMI) proves that a part is made of the ordered alloy. **XRF** guns are the most common tool, but they cannot measure elements lighter than magnesium, including **carbon**, so they cannot separate 316L from 316H [1]. **OES** measures carbon but weighs about 45 to 60 pounds plus an argon tank and leaves a small burn [1]. **LIBS** is a handheld laser device that can measure carbon in the field [1]. API RP 578 is the usual guide in refineries; its third edition covers more kinds of parts and accepts LIBS [2]. Test alloy parts one by one, and look for wrong carbon steel too.",
+ "keyTakeaways": [
+  "- PMI answers \"What is it?\", not \"Is it strong enough?\" and not \"Has it a crack?\".",
+  "- Choose the tool by the element which decides, often carbon, silicon or chromium.",
+  "- Welds need their own test. The pipe can be right and the filler wrong.",
+  "- One wrong part in a hundred is enough for a fire.",
+  "- Record a number for each part, not only \"OK\"."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why papers are not enough",
+   "paragraphs": [
+    "Each pipe comes with a certificate. So why test again? Because the certificate belongs to a heat of steel, and the part in your hand belongs to a box in a store. Between them are cutters, stores, drivers and night shifts.",
+    "How wrong parts get in:",
+    "In hot hydrogen or hot sulfur, a carbon steel elbow in a chromium line can lose its wall in months while the neighbours last for 30 years. PMI is cheap compared with this."
+   ],
+   "bullets": [
+    "a stub is cut and the marking stays on the other piece,",
+    "a welder takes the filler from the next box,",
+    "a carbon steel elbow is painted like the alloy ones,",
+    "a flange comes back from an old job and goes to the shelf,",
+    "a supplier replaces a missing item \"with something equal\"."
+   ]
+  },
+  {
+   "id": "tools",
+   "h2": "XRF, OES and LIBS side by side",
+   "paragraphs": [
+    "The comparison of weights and carbon comes from a manufacturer who sells XRF and LIBS devices, so read it with this in mind [1]. The basic physics is not in dispute.",
+    "**Light elements** are the point where many buyers go wrong. An XRF pistol shows a nice list of numbers and a grade name. It does not say: \"I did not measure carbon.\" Silicon and aluminium are measured by newer devices, but slowly and only on a very clean surface."
+   ],
+   "table": {
+    "caption": "Three portable technologies",
+    "head": [
+     "Point",
+     "XRF",
+     "OES",
+     "LIBS"
+    ],
+    "rows": [
+     [
+      "How it works",
+      "X-rays excite the atoms",
+      "Electric spark, light is analysed",
+      "Laser pulse, light is analysed"
+     ],
+     [
+      "Carbon",
+      "No [1]",
+      "Yes [1]",
+      "Yes, in the field [1]"
+     ],
+     [
+      "Weight",
+      "Light pistol",
+      "45 to 60 lb plus argon about 20 lb [1]",
+      "Under 6.5 lb with battery [1]"
+     ],
+     [
+      "Surface",
+      "Clean metal",
+      "Must be ground [1]",
+      "Must be ground"
+     ],
+     [
+      "Mark on the part",
+      "None",
+      "Small burn [1]",
+      "Very small burn"
+     ],
+     [
+      "Time per test",
+      "Seconds",
+      "Seconds, plus preparation",
+      "Seconds, plus preparation"
+     ],
+     [
+      "Special rule",
+      "X-ray safety and registration",
+      "Hot work permit in most plants",
+      "Laser safety"
+     ],
+     [
+      "Strong for",
+      "Cr, Ni, Mo, Cu, V, Nb",
+      "All, best values",
+      "Carbon and stainless L-grades"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "carbon",
+   "h2": "When carbon decides",
+   "paragraphs": [
+    "**An example with our own numbers.** 316L allows at most 0.03 percent carbon (some standards 0.035). A LIBS device has an error of ±0.005 percent at this level. A reading of 0.027 can really be 0.022 to 0.032. So it is \"probably L\". For critical parts, take five readings and send one chip sample to a laboratory.",
+    "Dual certified pipe (316/316L) satisfies both sets of rules. The test must then check low carbon **and** the paper must show the higher strength."
+   ],
+   "table": {
+    "caption": "Pairs of steel that XRF cannot separate safely",
+    "head": [
+     "Pair",
+     "Difference",
+     "Why it matters"
+    ],
+    "rows": [
+     [
+      "304 and 304L, 316 and 316L",
+      "Carbon",
+      "Corrosion beside welds"
+     ],
+     [
+      "316L and 316H",
+      "Carbon [1]",
+      "Strength in hot service"
+     ],
+     [
+      "A106 B and mild pipe",
+      "Carbon, manganese",
+      "Strength and welding"
+     ],
+     [
+      "Grade 91 with wrong nitrogen",
+      "Nitrogen, aluminium",
+      "Creep strength"
+     ],
+     [
+      "4130 and 4140",
+      "Carbon",
+      "Hardness after welding"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "silicon",
+   "h2": "The lesson from Richmond: carbon steel is not always the same",
+   "paragraphs": [
+    "On **6 August 2012** a pipe failed in the crude unit of the Chevron refinery in Richmond, California, and a large fire followed. The US Chemical Safety Board published its final report in January 2015 [3].",
+    "A central point for PMI: carbon steel lines can contain single components with **less than 0.10 percent silicon**. Hot sulfur attacks such parts much faster than their neighbours. The board writes that corrosion rates can be significantly faster in some individual components than in others, and recommends to **inspect every component** in lines at risk, or to replace the line by a more resistant alloy [3].",
+    "What this means:",
+    "1. Normal thickness points on a few elbows can miss the one bad spool.",
+    "2. Old lines made before pipe steel was regularly made with silicon are the suspects.",
+    "3. Silicon near 0.10 percent is hard for simple XRF devices. Use OES, LIBS or a good XRF with long time and clean surface, and prove it on a sample with 0.05 and 0.20 percent.",
+    "4. Test **each** piece between two welds. The wall thickness of each piece is measured on the same day.",
+    "The same thinking applies to copper, nickel and chromium in carbon steel for some acid services, and to chromium below 0.1 percent where [flow-accelerated corrosion](/blog/flow-accelerated-corrosion-inspection-ut-grid-guide) is a risk."
+   ]
+  },
+  {
+   "id": "rp578",
+   "h2": "What API RP 578 changed",
+   "paragraphs": [
+    "API RP 578 is the recommended practice for material verification programs. A maker's article names these changes in the third edition [2]:",
+    "The practice asks for a written program by the owner. The core is simple: which systems, which parts, how many, by which method, and what happens with wrong parts."
+   ],
+   "bullets": [
+    "The title now speaks of **assets**, not only of piping. So bolts, nuts, gaskets and furnace parts are included.",
+    "**Refractory anchors** are covered. They see very high temperatures and were not tested before.",
+    "**LIBS** was added as an accepted technology.",
+    "The word **\"shall\"** replaced many softer words, after a request from the Chemical Safety Board."
+   ]
+  },
+  {
+   "id": "howmany",
+   "h2": "How many parts to test",
+   "paragraphs": [
+    "**An example with our own numbers** shows why small samples are weak. A lot of 200 fittings contains 4 wrong ones. You test 10 percent, 20 pieces. The chance to meet none of the four is about 65 percent. So in two of three cases the sample looks perfect. With 100 percent testing at one minute per part, the lot takes less than four hours.",
+    "Rule after a finding: one wrong part in a sample means test **all** of this lot and all parts from the same delivery."
+   ],
+   "table": {
+    "caption": "A sampling plan which we propose",
+    "head": [
+     "Situation",
+     "Share to test"
+    ],
+    "rows": [
+     [
+      "New alloy piping in hydrogen or hot sulfur",
+      "100 percent of parts and welds"
+     ],
+     [
+      "New alloy piping, other service",
+      "100 percent of small lots, 20 percent of large lots with proven supplier"
+     ],
+     [
+      "Alloy parts during a shutdown",
+      "100 percent before installation"
+     ],
+     [
+      "Existing plant, no records",
+      "By risk, first the hot lines; each component"
+     ],
+     [
+      "Bolts B7, B16, B8",
+      "5 to 10 percent of each box, all if one is wrong"
+     ],
+     [
+      "Carbon steel in hot sulfur",
+      "Each component for silicon"
+     ],
+     [
+      "Welding filler",
+      "One per box and per day"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "retro",
+   "h2": "Retro-PMI: checking a plant that already runs",
+   "paragraphs": [
+    "Many plants have lines without reliable papers. A retro-PMI project puts order into this. Start with a list of all alloy lines, sorted by what would happen if one part were carbon steel. Hot hydrogen, hot sulfur and hot naphthenic acid come first. Walk each line with the drawing and count the real parts: spools, elbows, flanges, bolts, small branches, thermowells, vents. The number is usually twice the number in the drawing.",
+    "Test the small branches with special care. They were often made on site from whatever was in the truck. If a wrong part is found in a running line, measure its thickness at once, calculate the remaining life, and decide on the same day whether the line can wait for the next stop."
+   ]
+  },
+  {
+   "id": "how",
+   "h2": "How to test: details that decide",
+   "paragraphs": [
+    "1. **Clean to metal.** Paint contains titanium and zinc, galvanizing is zinc, and grinding dust from the last job contains nickel.",
+    "2. **Own grinding disc** for each alloy family. A disc used on nickel alloy leaves traces.",
+    "3. **Check sample first**, at the start, each hour and at the end. Use a piece with certificate, close to the alloy that you expect.",
+    "4. **Cover the window** completely. A small round pipe needs a small spot device.",
+    "5. **Enough time.** 5 seconds for chromium steel, 30 seconds and more for low vanadium or niobium.",
+    "6. **Weld metal** in the middle of the weld, after grinding. Values lie between filler and pipe because they mix. This is not an error.",
+    "7. **Coated or plated parts**: remove the layer at a hidden place, or the device reports the coating.",
+    "8. **Hot surface**: special window or a heat shield, and shorter contact.",
+    "Do not trust the grade name on the screen without the numbers. The software chooses the closest name from its list, even if no name really fits."
+   ]
+  },
+  {
+   "id": "read",
+   "h2": "Reading the result: three traps",
+   "paragraphs": [
+    "**Close grades.** P11 has about 1.0 to 1.5 percent chromium, P22 about 1.9 to 2.6. A reading of 1.7 belongs to none. Test again, and ask the laboratory.",
+    "**Tolerance.** Standards allow a small difference for a product check. Your procedure must say how much, and who may accept it.",
+    "**Missing element.** A 347 stainless steel needs niobium. If the device is set for a short test, niobium is \"not found\" and the part is called 304. Longer time solves it."
+   ],
+   "table": {
+    "caption": "Actions after a doubtful result",
+    "head": [
+     "Result",
+     "Action"
+    ],
+    "rows": [
+     [
+      "Inside limits",
+      "Mark, record, release"
+     ],
+     [
+      "Slightly outside, inside tolerance",
+      "Repeat three times, average, Level III decides"
+     ],
+     [
+      "Clearly another alloy",
+      "Stop, red tag, separate, tell the client on the same day"
+     ],
+     [
+      "Impossible values",
+      "Clean again, check sample, new test"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "safety",
+   "h2": "Safety and permits",
+   "paragraphs": [
+    "An XRF pistol is an X-ray device. The beam is small and strong. Never hold a sample in the hand in front of the window, and never point it at a person. In many US states the device must be registered, and the user needs training. Travel to another state can need a notice. Ask before you fly.",
+    "OES makes a spark; LIBS makes a plasma. In a live plant, both need a hot work permit in most cases. Grinding needs it too. For a line in operation, check the wall thickness **before** you grind.",
+    "Batteries, argon bottles and X-ray devices have transport rules. Plan them with the courier, not on the day before."
+   ]
+  },
+  {
+   "id": "report",
+   "h2": "What the report must contain",
+   "paragraphs": [
+    "Mark the part, too. A colour code with a list at the gate helps the fitter at night. Use paint without zinc, chloride or low melting metals on stainless steel.",
+    "Keep results in a table, not only as PDF. In ten years somebody will search all parts with silicon below 0.10 percent. With a table this takes a minute."
+   ],
+   "bullets": [
+    "line, drawing, part and weld number, with a photo or sketch,",
+    "expected alloy and measured values of all important elements,",
+    "device, serial number, mode and time,",
+    "check sample with values, at start and end,",
+    "result: accepted, rejected or doubtful,",
+    "name, training and date."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Who can do PMI, and what it costs",
+   "paragraphs": [
+    "The operation is easy, and this is the danger. A person can learn the buttons in an hour, but needs some days to learn alloys, traps and paperwork. Many employers include PMI as a method in their [written practice](https://atlantisndt.com/ndt-written-practice-development), with a small number of training hours and an exam.",
+    "Costs are mainly access and cleaning. On open spools in a shop, a team makes 150 to 300 tests in a day. On scaffolds with insulation, it can be 40. These are our own estimates. Ask for a day rate with device, and prepare the surface with your own people.",
+    "A Level III can write the program, choose the share of tests and train your storekeepers. Atlantis NDT offers this kind of consulting. For field teams with XRF or LIBS, post an [inspection request](/request-service)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can XRF measure carbon?",
+   "a": "No. Handheld XRF cannot measure elements lighter than magnesium [1]. For carbon use LIBS, OES or a laboratory."
+  },
+  {
+   "q": "Which device should I choose for stainless L-grades?",
+   "a": "LIBS or OES, because carbon is the difference."
+  },
+  {
+   "q": "Does PMI damage the part?",
+   "a": "XRF leaves no mark. OES and LIBS leave a small burn that can be polished off."
+  },
+  {
+   "q": "Is PMI required by law?",
+   "a": "Usually it comes from the owner's program, the code or the contract. In refineries API RP 578 is the common guide."
+  },
+  {
+   "q": "Can PMI show wrong heat treatment?",
+   "a": "No. Chemistry stays the same. Use hardness tests, for example on [grade 91 steel](/blog/grade-91-steel-weld-inspection-type-iv-cracking-guide)."
+  },
+  {
+   "q": "Why test carbon steel pipe?",
+   "a": "Parts with less than 0.10 percent silicon can corrode much faster in hot sulfur service [3]."
+  }
+ ],
+ "related": [
+  {
+   "label": "Flow-accelerated corrosion guide",
+   "href": "/blog/flow-accelerated-corrosion-inspection-ut-grid-guide"
+  },
+  {
+   "label": "Grade 91 weld inspection",
+   "href": "/blog/grade-91-steel-weld-inspection-type-iv-cracking-guide"
+  },
+  {
+   "label": "Choosing thickness locations",
+   "href": "/blog/cml-selection-and-thickness-monitoring-locations"
+  },
+  {
+   "label": "Weld inspection guide",
+   "href": "/blog/weld-inspection-complete-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "Thermo Fisher Scientific — PMI technologies: the difference between XRF, LIBS and OES (2024)",
+   "url": "https://www.thermofisher.com/blog/metals/pmi-technologies-whats-the-difference-between-xrf-libs-and-oes/"
+  },
+  {
+   "title": "Thermo Fisher Scientific — API Recommended Practice 578, third edition (2019)",
+   "url": "https://www.thermofisher.com/blog/metals/what-is-the-api-recommended-practice-578-3rd-edition-of-pmi-guidelines"
+  },
+  {
+   "title": "US Chemical Safety Board — Chevron Richmond refinery fire",
+   "url": "https://csb.gov/chevron-richmond-refinery-fire/"
+  }
+ ]
+}
