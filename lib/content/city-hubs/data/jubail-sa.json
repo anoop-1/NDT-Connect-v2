@@ -1,0 +1,338 @@
+{
+ "slug": "jubail-sa",
+ "city": "Jubail",
+ "region": "Eastern Province",
+ "country": "Saudi Arabia",
+ "countrySlug": "saudi-arabia",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Jubail, Saudi Arabia: Petrochemicals, SATORP, Amiral and Plant Restart Inspection",
+ "metaTitle": "NDT Services in Jubail | Petrochemical & Refinery NDT",
+ "description": "NDT services in Jubail: SATORP and SABIC plants, the $11 billion Amiral project, inspection after the 2026 attacks, restart checks and how to choose a provider.",
+ "quickAnswer": "Jubail produces about **60 million tonnes of petrochemicals a year, an estimated 6 to 8% of world supply** [1], so it is one of the largest plant inspection markets anywhere. Three jobs define 2026 and 2027: routine integrity work in operating plants, repair and restart checks after the April 2026 attacks, and construction testing for the **$11 billion Amiral complex**, due online in 2027 [2]. The SATORP refinery returned to its full **460,000 barrels a day** by the end of the third quarter [3].",
+ "keyFacts": [
+  {
+   "label": "Petrochemical output",
+   "value": "About 60 million tonnes a year [1]"
+  },
+  {
+   "label": "SATORP refinery",
+   "value": "460,000 barrels a day; back at capacity by the end of Q3 2026 [3]"
+  },
+  {
+   "label": "Amiral complex",
+   "value": "$11 billion, 1.7 million tonnes of ethylene a year, planned for 2027 [2]"
+  },
+  {
+   "label": "Sadara complex",
+   "value": "More than 3 million tonnes a year; paused production on 31 March 2026 [4]"
+  },
+  {
+   "label": "Expected follow-on investment",
+   "value": "About $4 billion in downstream plants [2]"
+  }
+ ],
+ "industries": [
+  "Petrochemicals",
+  "Refining",
+  "Fertilizers and industrial gases",
+  "Steel",
+  "Power and desalination",
+  "Construction and commissioning"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "What drives NDT demand in Jubail",
+   "paragraphs": [
+    "Jubail Industrial City was planned for industry from the start. Refineries, crackers, polymer plants, fertilizer units, steel works, power stations and desalination facilities stand close together and share pipelines, cooling water and a port. SABIC has much of its production here. Aramco, Dow and TotalEnergies are also partners in local plants [1].",
+    "For an inspection company, density is the attraction. A crew can work for several owners without moving house. Density is also the challenge. Every owner has its own approval list, permit system and report format, and shutdowns are planned in the same cool months.",
+    "Three types of demand overlap at present: operating plants, plants that were damaged or stopped in 2026, and new construction. They need different skills, so we treat them separately."
+   ]
+  },
+  {
+   "id": "events",
+   "h2": "What changed in 2026",
+   "paragraphs": [
+    "On 7 April 2026 missiles aimed at the Eastern Province were intercepted, and debris fell near energy sites, mainly in Jubail [1]. A fire broke out at facilities operated by SABIC, and the extent of the damage was not clear at the time [5]. During the night of 7 to 8 April, one of the two processing trains at the SATORP refinery was damaged. The operator shut both trains as a precaution, and nobody was reported hurt [6].",
+    "SATORP then came back in steps. It was running at 70% in June and reached its nominal capacity by the end of the third quarter, according to TotalEnergies [3]. Neither partner published the full extent of the damage.",
+    "Sadara, the joint venture of Aramco and Dow, stopped production for a different reason. It announced a temporary shutdown at the end of March because of supply chain disruption and could not say when it would restart [4]. We did not find a public confirmation of a restart, so check the current position before you plan work there.",
+    "We mention these events because they change inspection scopes. A plant that has seen fire, blast or an emergency stop is not in the same condition as before, even if it looks normal."
+   ]
+  },
+  {
+   "id": "restart",
+   "h2": "Inspection after fire, blast or an emergency stop",
+   "paragraphs": [
+    "After an incident, owners want to know what is safe to use. The first task is to divide the plant into zones, not to test everything.",
+    "**Map the heat.** Paint, insulation, melted aluminum and cable damage show approximate temperatures. API 579-1 has a method for assessing fire damage and is the usual starting point for engineers.",
+    "**Check hardness and microstructure.** Heated steel can become softer or harder. Portable hardness testing and field replicas show whether the material changed.",
+    "**Look for distortion.** Measure columns, pipe supports, nozzles and flange faces. A bent support can overload a weld many meters away.",
+    "**Test connections.** Use magnetic particle or penetrant testing at nozzles, small-bore branches and attachment welds in the affected zone.",
+    "**Check the fast stop.** An emergency shutdown creates temperature shocks. Heater tubes, thick vessels, dissimilar welds and refractory-lined equipment deserve inspection outside the fire zone too.",
+    "**Test for leaks before feed.** Include flanges that nobody opened.",
+    "Keep a clear record of three groups: accepted as is, accepted with conditions, and rejected. During a restart, a missing condition is more dangerous than a missing photograph."
+   ]
+  },
+  {
+   "id": "operating",
+   "h2": "Routine integrity work in operating plants",
+   "paragraphs": [
+    "Most NDT in Jubail is still ordinary integrity work, and good quality there prevents the dramatic kind.",
+    "Climate adds to the list. The Gulf coast is hot, humid and salty. Chlorides collect under insulation, and stainless steel can crack from the outside. A warm, wet and salty surface is a bad combination for austenitic lines, so choose inspection points on the weather side and below damaged cladding.",
+    "For the background, see our guide to [high-temperature hydrogen attack](/blog/high-temperature-hydrogen-attack-htha-inspection-guide)."
+   ],
+   "table": {
+    "caption": "Typical damage in Jubail plants",
+    "head": [
+     "Equipment",
+     "Common damage",
+     "Suitable methods"
+    ],
+    "rows": [
+     [
+      "Ethylene furnace tubes",
+      "Carburization, creep, bulging",
+      "Diameter checks, eddy current, UT, replicas"
+     ],
+     [
+      "Hydrogen service reactors",
+      "Hydrogen attack, disbonding",
+      "Phased array, TOFD, TFM"
+     ],
+     [
+      "Amine and sour water units",
+      "Wet H2S cracking",
+      "Wet fluorescent magnetic particle, phased array"
+     ],
+     [
+      "Seawater coolers",
+      "Pitting, erosion at tube ends",
+      "Eddy current, IRIS"
+     ],
+     [
+      "Insulated piping",
+      "Corrosion under insulation",
+      "Profile radiography, pulsed eddy current, visual"
+     ],
+     [
+      "Ammonia storage",
+      "Stress corrosion cracking",
+      "Wet fluorescent magnetic particle, acoustic emission"
+     ],
+     [
+      "Tank floors",
+      "Underside corrosion",
+      "Magnetic flux leakage, UT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "amiral",
+   "h2": "Construction testing at Amiral",
+   "paragraphs": [
+    "Amiral is an $11 billion petrochemical expansion beside the SATORP refinery. The plan includes a mixed-feed cracker with 1.7 million tonnes of ethylene a year, two polyethylene units of 500,000 tonnes each and a butadiene unit. It is expected to start in 2027 [2]. MEED called it the largest chemical project in the execution phase in the region [7].",
+    "As construction moves toward completion, the NDT work changes. Early on, radiography and phased array on shop and field welds dominate. Later come repairs, tie-ins, alloy verification, leak tests and missing documents.",
+    "Late-stage jobs fail for simple reasons:",
+    "Give one person authority over the weld database. Compare drawings, reports and the real pipe every week.",
+    "Another point: record **baseline data** before startup. Thickness at future monitoring points, vessel wall scans and photographs of internals are cheap now and impossible to obtain later in the same condition.",
+    "The wider market is cooling, though. MEED reported in September 2026 that Aramco and SABIC were expected to reduce spending on new chemical projects [7]. Suppliers should not base a five-year plan on construction alone."
+   ],
+   "bullets": [
+    "Welds were changed on site but not on the isometric drawing.",
+    "A mixed-up elbow or bolt was not caught because alloy testing was limited to pipe.",
+    "Repair welds were tested, but the second repair was never approved.",
+    "Radiographs exist, but no one can find them by line number."
+   ]
+  },
+  {
+   "id": "turnaround",
+   "h2": "Planning a turnaround in a crowded city",
+   "paragraphs": [
+    "Jubail owners often stop units during the cooler part of the year. Several plants then need the same scaffolders, cranes, blasters and NDT crews. A good inspection plan reduces this conflict.",
+    "**Twelve months before.** Review damage mechanisms, last reports and open recommendations. Decide which vessels really need internal entry. On-stream corrosion mapping can remove some of them from the list.",
+    "**Six months before.** Freeze the main scope, approve procedures and reserve advanced ultrasonic teams. Order calibration blocks that match unusual materials or overlay thickness.",
+    "**Two months before.** Walk every line with the scaffold planner. Mark insulation windows. Submit technician names for approval.",
+    "**During the stop.** Inspect the items with long repair times first, such as columns, reactors and exchangers. Hold a short meeting every evening with inspection, operations and welding staff.",
+    "**After the restart.** Record what was found compared with what was expected. If ten planned inspections found nothing and one unplanned crack cost four days, the next plan should change.",
+    "Keep about a tenth of the inspection hours free for discovery work. That is our rule of thumb and not a standard, but a plan without any spare time fails on the first surprise."
+   ]
+  },
+  {
+   "id": "steel",
+   "h2": "Seawater, power and steel works",
+   "paragraphs": [
+    "Not every job is in a refinery. Industrial cooling in Jubail depends heavily on seawater, which attacks pump casings, valves, rubber-lined pipe and exchanger tubes. Lined pipe needs a different approach, because the lining can hide corrosion under it. Spark testing checks a new lining. Ultrasonic testing from outside shows whether the steel is thinning behind it.",
+    "Power and desalination plants add boiler tubes, headers and large ducts. Steel works bring cranes, ladles, rolls and gas pipes, where fatigue and heat are the main problems. Ladle trunnions and crane hooks fail without a slow warning, so magnetic particle and ultrasonic checks need a fixed interval and a person who is responsible for it."
+   ]
+  },
+  {
+   "id": "approval",
+   "h2": "Personnel and company approval",
+   "paragraphs": [
+    "Owners decide who may test. For Aramco-related work, the procedure SAEP-1142 covers the qualification of NDT personnel who are not Aramco employees [8]. Joint ventures and SABIC companies have their own approval systems, and the contract names the version that applies.",
+    "Allow time for these steps:",
+    "A common mistake is to send a strong Level II to the site before approval has been confirmed. The person then waits in accommodation while the shutdown runs. Ask for written approval by name and method."
+   ],
+   "bullets": [
+    "Company registration with the owner or main contractor.",
+    "Approval of procedures for each method, material and thickness range.",
+    "Review of technician certificates and experience records.",
+    "Owner-specific exams where required.",
+    "Medical checks, safety training and gate passes."
+   ]
+  },
+  {
+   "id": "radiation",
+   "h2": "Radiography and radiation safety",
+   "paragraphs": [
+    "Saudi Arabia's Nuclear and Radiological Regulatory Commission, NRRC, licenses activities with radioactive sources and radiation devices. Its rules require approval before use [9]. Licenses state the practice, the sources, the place and the conditions, so a license from another branch or for another activity may not cover your job.",
+    "Before accepting a radiography crew, check:",
+    "Many owners now prefer ultrasonic methods in crowded units because work can continue nearby. Compare the options in our [radiography and phased array guide](/compare/radiographic-testing-vs-phased-array-ut)."
+   ],
+   "bullets": [
+    "The NRRC license, its expiry date and the activity it covers.",
+    "The source certificate and transport documents.",
+    "The name of the radiation safety officer who will be reachable that night.",
+    "Dose records and calibration dates of survey meters.",
+    "The agreed exposure plan with neighboring units."
+   ]
+  },
+  {
+   "id": "heat",
+   "h2": "Working conditions and quality",
+   "paragraphs": [
+    "Summer heat affects results as well as people. Penetrant dries too fast on hot steel. Couplant runs off. Screens become unreadable in direct sun. Thickness readings change with temperature, so record the surface temperature and correct for it when the reading is close to a limit.",
+    "Move sensitive work to the early morning, use shade and keep reference blocks in the same conditions as the part. Plan frequent rest, and check the current national rules on outdoor work at midday during the summer. A tired technician at 45 degrees misses indications."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "Cost and planning",
+   "paragraphs": [
+    "We found no public rates for Jubail that we trust, so we do not print any. Ask for separate prices for technician days, equipment, consumables, mobilization, standby and reporting. Advanced equipment such as phased array scanners is often priced per day with an operator.",
+    "Three planning rules save money. Book specialist crews months before a shutdown. Order access and insulation removal by priority, not by area. Finally, agree on a daily cut-off time for preliminary results, so the engineering team can decide on repairs the same evening."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "How to choose a provider",
+   "paragraphs": [
+    "For a new requirement, [send one request](/request-service) with drawings, materials and dates to several providers."
+   ],
+   "bullets": [
+    "Ask for **current owner approvals**, not a list of past clients.",
+    "Ask for the **Level III's name, methods and location**. A signature from another continent does not help at two in the morning.",
+    "Ask for a **sample report** from similar equipment, with client names removed.",
+    "Ask how many **approved technicians** are available on your dates, and who replaces them.",
+    "Ask about **data format**. Thickness data should load into your inspection database without retyping.",
+    "Ask what the company **does not** do. Honest limits are a good sign."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which industries need NDT in Jubail?",
+   "a": "Petrochemicals, refining, fertilizers, industrial gases, steel, power, desalination and construction."
+  },
+  {
+   "q": "Is the SATORP refinery operating again?",
+   "a": "Yes. TotalEnergies said it returned to nominal capacity by the end of the third quarter of 2026 [3]."
+  },
+  {
+   "q": "When will Amiral start?",
+   "a": "Published reports expect it to come online in 2027 [2]. Large projects can move, so check for updates."
+  },
+  {
+   "q": "What inspection is needed after a plant fire?",
+   "a": "Zone mapping, visual and dimensional checks, hardness, replicas, surface crack testing and a fitness-for-service review, commonly based on API 579-1."
+  },
+  {
+   "q": "Who licenses radiography in Saudi Arabia?",
+   "a": "The Nuclear and Radiological Regulatory Commission, NRRC [9]."
+  },
+  {
+   "q": "Is an ISO 9712 or ASNT certificate enough to work in Jubail?",
+   "a": "Usually it is only the first step. Owners review people and procedures, and may require their own approval or exam [8]."
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT training in Dammam",
+   "href": "/training/dammam-sa"
+  },
+  {
+   "label": "Hydrogen attack inspection guide",
+   "href": "/blog/high-temperature-hydrogen-attack-htha-inspection-guide"
+  },
+  {
+   "label": "Radiography vs phased array",
+   "href": "/compare/radiographic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "Choosing an NDT provider",
+   "href": "/blog/choosing-ndt-service-provider"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Al Khobar",
+   "href": "/ndt-services/al-khobar-sa"
+  },
+  {
+   "name": "Ras Al-Khair",
+   "href": "/ndt-services/ras-al-khair-sa"
+  },
+  {
+   "name": "Abqaiq",
+   "href": "/ndt-services/abqaiq-sa"
+  },
+  {
+   "name": "Dammam",
+   "href": "/ndt-services/dammam-sa"
+  }
+ ],
+ "references": [
+  {
+   "title": "MEED — Saudi Arabia restores capacity of affected oil and gas assets (April 2026)",
+   "url": "https://guest.meed.com/saudi-arabia-restores-capacity-of-affected-oil-and-gas-assets/"
+  },
+  {
+   "title": "Enterprise — SATORP to expand Amiral's downstream industries (April 2026)",
+   "url": "https://enterpriseam.com/ksa/2026/04/26/investment-ministry-satorp-to-expand-amiral-petrochemical-complexs-downstream-industries/"
+  },
+  {
+   "title": "Argus Media — Saudi Satorp refinery at capacity (October 2026)",
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2897313-saudi-satorp-refinery-at-capacity-totalenergies"
+  },
+  {
+   "title": "MEED — Sadara halts chemical production (April 2026)",
+   "url": "https://guest.meed.com/saudi-arabias-sadara-halts-chemical-production/"
+  },
+  {
+   "title": "OPIS — SABIC petrochemical complex hit (April 2026)",
+   "url": "https://www.opis.com/resources/energy-market-news-from-opis/sabic-petchem-complex-hit-as-gulf-strikes-escalate-adding-to-supply-side-risks/"
+  },
+  {
+   "title": "Oil & Gas Journal — SATORP halts processing at Jubail refinery (April 2026)",
+   "url": "https://www.ogj.com/refining-processing/refining/operations/news/55370221/satorp-halts-processing-activities-at-jubail-refinery"
+  },
+  {
+   "title": "MEED — Saudi downstream projects market enters lean period (September 2026)",
+   "url": "https://guest.meed.com/saudi-downstream-market-enters-lean-period/"
+  },
+  {
+   "title": "Saudi Aramco SAEP-1142 — Qualification of non-Saudi Aramco NDT personnel (copy)",
+   "url": "https://www.scribd.com/document/552222316/SAEP-1142"
+  },
+  {
+   "title": "KAUST — Radiation safety: NRRC regulatory compliance",
+   "url": "https://hse.kaust.edu.sa/safety/laboratory-safety/radiation-safety/regulatory-compliance-and-university-policies"
+  }
+ ]
+}
