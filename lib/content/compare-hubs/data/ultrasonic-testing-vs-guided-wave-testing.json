@@ -137,6 +137,20 @@
    ]
   },
   {
+   "id": "sensitivity",
+   "h2": "How small a defect can guided waves find, and how far away?",
+   "paragraphs": [
+    "The honest answer depends on the frequency. Eddyfi, a manufacturer of guided wave equipment, divides the method into three ranges. Long-range testing works below 100 kHz, usually between 20 and 80 kHz, and is described as sensitive to about 5 percent loss of the pipe's cross-section over tens of metres. Medium-range testing at 100 to 200 kHz is given as 1 percent, but only over about 10 to 12 metres. Short-range testing above 200 kHz covers one or two metres [3]. These are a supplier's figures for typical above-ground pipe, so treat them as a best case.",
+    "Put 5 percent into numbers for the NPS 8 pipe above, with a wall of 8.18 mm. The steel cross-section is about 54 square centimetres, so 5 percent is 2.7 square centimetres. A corrosion patch 66 mm wide and 4 mm deep, half the wall, reaches that figure. A pit 10 mm wide with the same depth has only about 0.4 square centimetres and stays far below it. The pit may still be the place that leaks first.",
+    "Slow, even wall loss is another weak point. The method reacts to changes in the cross-section, and a wall that thins gradually over a long distance gives no clear reflection [4]. For this kind of damage a few ultrasonic thickness readings are more reliable than a long guided wave shot."
+   ],
+   "bullets": [
+    "Ask the supplier which frequency range is planned and which loss of cross-section it should detect at the far end of the shot.",
+    "Translate that percentage into a patch size for your own pipe, as above, and compare it with the damage you expect.",
+    "Keep ultrasonic readings in the plan wherever small pits or slow general thinning are likely."
+   ]
+  },
+  {
    "id": "utlimits",
    "h2": "What limits conventional UT",
    "paragraphs": [
@@ -303,6 +317,14 @@
   {
    "title": "ASTM E797/E797M-21 — Measuring thickness by manual ultrasonic pulse-echo contact method (scope)",
    "url": "https://store.astm.org/e0797_e0797m-21.html"
+  },
+  {
+   "title": "Eddyfi Technologies — Standardizing guided wave testing methods (frequency ranges, sensitivity)",
+   "url": "https://www.eddyfi.com/en/appnote/standardizing-guided-wave-testing-methods-and-the-role-of-sonyks"
+  },
+  {
+   "title": "Wikipedia — Guided wave testing (limits and standards)",
+   "url": "https://en.wikipedia.org/wiki/Guided_wave_testing"
   }
  ]
 }
