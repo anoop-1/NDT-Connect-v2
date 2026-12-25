@@ -1,0 +1,387 @@
+{
+ "slug": "phased-array-ultrasonic-testing-guide",
+ "title": "Phased Array Ultrasonic Testing (PAUT) for Welds: Scan Plan, Setup, Calibration and Reading the Image",
+ "metaTitle": "Phased Array Ultrasonic Testing (PAUT) Guide for Welds",
+ "description": "How phased array ultrasonic testing works on welds: choosing the probe, building a scan plan, calibration levels, reading an S-scan, common errors and cost.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Advanced ultrasonics",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Phased array ultrasonic testing (PAUT) uses one probe with many small elements, usually **16 to 128**, and fires them with tiny time delays to steer and focus the beam [1]. On welds it normally sweeps shear waves from about **40° to 70°** [1] and draws a live cross-section called an S-scan. It is faster to cover and easier to record than single-angle ultrasonics. It only works well when the **scan plan shows the sound reflecting from the expected flaw back to the probe**, not simply passing through the weld.",
+ "keyTakeaways": [
+  "Coverage is not detection. A beam can fill the weld and still bounce away from a sidewall flaw [1].",
+  "The number of active elements matters more than the number printed on the probe [1].",
+  "Focusing only works inside the near field, so a small aperture cannot focus on a deep weld root.",
+  "Calibrate every angle in the sweep. FHWA's bridge procedure balances each one within 5% [2].",
+  "In FHWA tests PAUT and conventional UT agreed closely on depth (R = 0.95), but PAUT and radiography sometimes disagreed on accept or reject [2]."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What phased array does differently",
+   "paragraphs": [
+    "A conventional angle-beam probe has one crystal and one wedge. It sends sound at one angle, for example 60°. To check a weld properly you change to 45° and 70° probes and scan again.",
+    "A phased array probe is cut into a row of narrow elements. The instrument fires them a few billionths of a second apart. The small waves add up into one beam, and by changing the delays the instrument changes the direction and focus of that beam. Each set of delays is called a focal law. A sweep from 40° to 70° in one-degree steps uses 31 focal laws, and the instrument repeats them many times a second.",
+    "The physics of reflection has not changed. Sound still needs a surface facing the right way, good [couplant](/glossary/couplant) and enough energy. That is why skilled conventional operators learn phased array quickly, and why people who skip the basics struggle with it.",
+    "Three displays are used most often:"
+   ],
+   "bullets": [
+    "**A-scan:** the signal at one angle, exactly as on a normal flaw detector. This is what you use to judge amplitude.",
+    "**S-scan:** all angles drawn as a fan, which looks like a slice through the weld.",
+    "**C-scan or side view:** the weld seen from above or along its length, built from encoder positions."
+   ]
+  },
+  {
+   "id": "when",
+   "h2": "When PAUT is the right choice",
+   "paragraphs": [
+    "Phased array earns its cost on thick or repeated welds, on work where radiation would stop everyone else, and where the client wants a permanent record. It is also strong on planar flaws such as cracks and lack of fusion, which radiography can miss when the flaw is not lined up with the beam.",
+    "It is a poor choice for very thin material, small numbers of scattered welds, rough surfaces that cannot be prepared, and joints you can reach from one side only without a proven procedure. Coarse-grained stainless and nickel welds need special care, covered below.",
+    "For deeper side-by-side reading, see [ultrasonic testing versus phased array](/compare/ultrasonic-testing-vs-phased-array-ut) and [radiography versus phased array](/compare/radiographic-testing-vs-phased-array-ut)."
+   ],
+   "table": {
+    "caption": "Quick comparison for weld inspection",
+    "head": [
+     "Question",
+     "Conventional UT",
+     "PAUT",
+     "Radiography"
+    ],
+    "rows": [
+     [
+      "Angles per pass",
+      "One",
+      "Many",
+      "Not applicable"
+     ],
+     [
+      "Planar flaws such as lack of fusion",
+      "Good at the right angle",
+      "Good when the scan plan suits the bevel",
+      "Depends on alignment"
+     ],
+     [
+      "Volumetric flaws such as porosity",
+      "Fair",
+      "Fair to good",
+      "Very good"
+     ],
+     [
+      "Permanent record",
+      "Usually none",
+      "Yes, when encoded",
+      "Yes"
+     ],
+     [
+      "Area must be cleared for radiation",
+      "No",
+      "No",
+      "Yes"
+     ],
+     [
+      "Depth of the flaw",
+      "Yes",
+      "Yes",
+      "Not from a single exposure"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "probe",
+   "h2": "Choosing the probe and wedge",
+   "paragraphs": [
+    "Four numbers describe a phased array probe: frequency, number of elements, pitch and element width across the array.",
+    "**Frequency.** About 5 MHz suits most carbon steel. Lower frequencies help in coarse-grained or highly attenuating material [1]. Higher frequencies sharpen the image but lose strength with depth.",
+    "**Active aperture.** This is the length of the elements that fire together. A 64-element probe on an instrument that can drive 32 channels at once has an active aperture of 32 elements, not 64 [1]. When someone offers \"a 128-element system\", ask how many channels fire together.",
+    "**Pitch.** This is the distance between element centres. Spreading elements further apart gives a bigger aperture for the same money, but it creates grating lobes, which are false beams in unwanted directions [3]. Compare pitch with wavelength. For 5 MHz shear waves in steel, with a velocity of about 3,230 metres per second, the wavelength is about 0.65 mm.",
+    "**Wedge.** The wedge gives the beam a natural starting angle, and electronic steering moves it either side. This extends the useful range [4]. A 55° shear wedge with steering from 45° to 70° is a typical weld setup, and it is what the FHWA bridge study used with a 5 MHz, 64-element probe at about 0.48 mm pitch [2]."
+   ]
+  },
+  {
+   "id": "focus",
+   "h2": "Why aperture controls focus",
+   "paragraphs": [
+    "Many operators type a focal depth into the instrument and assume the beam will focus there. It will not, unless the depth lies inside the near field. A simple estimate for the near-field length is the aperture squared, times frequency, divided by four times the velocity.",
+    "Now add geometry. On 25 mm plate at 60°, the sound path to the far surface is 50 mm, and a full skip back to the top is 100 mm. An 8 mm aperture is already past its near field before it reaches the root. A 16 mm aperture can still focus close to the end of the full skip.",
+    "This matches published advice. ASNT's 2026 article compared several set-ups and got the best response from a 5 MHz probe with a 16 mm aperture, compared with 2, 4 and 5 MHz probes at 8 mm [1]. A small aperture gives a wide beam, and a wide beam makes small flaws look long and blurred."
+   ],
+   "table": {
+    "caption": "Estimated near-field length at 5 MHz in steel, shear wave (our calculation)",
+    "head": [
+     "Active aperture",
+     "Near-field length",
+     "What it means"
+    ],
+    "rows": [
+     [
+      "8 mm",
+      "About 25 mm",
+      "Focus is possible only on short sound paths"
+     ],
+     [
+      "10 mm",
+      "About 39 mm",
+      "Fine for thin plate in the first leg"
+     ],
+     [
+      "16 mm",
+      "About 99 mm",
+      "Useful focus through most common plate welds"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "scanplan",
+   "h2": "Building the scan plan",
+   "paragraphs": [
+    "The scan plan is the most important document in the job. It is normally one or two pages [1], and it answers one question: how will sound reach each likely flaw and come back?",
+    "A useful plan includes:",
+    "Work through an example. Take a 25 mm single-V weld with a 30° bevel on each side, open at the top, and scan from the left. A sidewall lack-of-fusion flaw lies along the left bevel face. Sound travelling directly down at 60° meets that face at a poor angle and most of it is deflected away. After bouncing off the far surface, the same 60° beam travels upwards and meets the face squarely. So the plan must show the beams near 60°, after the bounce, covering the whole face from root to cap. If they reach only the middle, move the probe or add a second offset.",
+    "The opposite face behaves the other way round. A 60° beam can meet it squarely in the first leg, but only after crossing the weld metal, and often the cap stops the probe from getting close enough. The practical answer is to scan from both sides, so that each bevel face gets its own second-leg inspection.",
+    "Thick welds usually need more than one offset. FHWA's plans used several scans along each side of the weld for this reason [2]. Scan from both sides whenever access allows. A sidewall flaw can be nearly invisible from the wrong side [1]."
+   ],
+   "bullets": [
+    "Material, thickness and the real bevel shape, including root gap and cap width.",
+    "Probe, wedge, active aperture and sweep range.",
+    "Probe position, given as an index offset from the weld centreline.",
+    "Drawings of the beams in the first leg and after the bounce, over the weld and heat-affected zone.",
+    "Focal depth for each leg.",
+    "Calibration block and reflectors [1].",
+    "Scan direction, sides to be scanned and the overlap between passes."
+   ]
+  },
+  {
+   "id": "calibration",
+   "h2": "Calibration step by step",
+   "paragraphs": [
+    "Calibration makes sure that the same flaw gives the same signal at every angle and depth. Follow the code and procedure for your job. The usual order is:",
+    "ASNT's guidance is a consistent response of about 80% of screen height from every calibration reflector across the sweep [1]. FHWA's bridge procedure works at a different level and gives a clear worked example.",
+    "These numbers belong to that procedure. Do not copy them into a pressure vessel job. They show the level of detail that a good procedure contains. If the decibel steps are unfamiliar, read [decibel](/glossary/decibel) and [side-drilled hole](/glossary/side-drilled-hole) first.",
+    "Check the calibration again during and after the work, after any change of cable, probe, wedge or temperature, and before you leave the site. A failed final check means that every weld since the last good check has to be scanned again."
+   ],
+   "bullets": [
+    "**Velocity and wedge delay,** so that reflectors appear at the right depth at all angles.",
+    "**Sensitivity across angles,** often called angle-corrected gain, so that a 45° beam and a 70° beam give equal height from the same hole.",
+    "**Sensitivity over distance,** called time-corrected gain, so that deep holes read the same as shallow ones.",
+    "**Encoder,** so that one metre on the weld is one metre on the screen."
+   ],
+   "table": {
+    "caption": "Settings in FHWA's 2024 PAUT procedure for bridge welds [2]",
+    "head": [
+     "Item",
+     "Setting"
+    ],
+    "rows": [
+     [
+      "Reference reflector",
+      "1.5 mm (0.06 in) side-drilled hole"
+     ],
+     [
+      "Reference level",
+      "50% of screen height, within 5%"
+     ],
+     [
+      "Automatic reject level",
+      "Reference plus 5 dB, about 89% of screen height"
+     ],
+     [
+      "Disregard level",
+      "Reference minus 6 dB, about 25% of screen height"
+     ],
+     [
+      "Gain correction points",
+      "At least three per angle"
+     ],
+     [
+      "Data spacing along the weld",
+      "1 mm"
+     ],
+     [
+      "Allowed data dropout",
+      "No more than 1%"
+     ],
+     [
+      "Encoder check",
+      "Daily check, within 1% of measured length"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "encode",
+   "h2": "Encoding and data quality",
+   "paragraphs": [
+    "An encoder is a small wheel or string that records the probe's position. Without it, the S-scan is a live picture that disappears. With it, the scan becomes a file that another Level II or III can review next week or in ten years.",
+    "Watch four things during collection. Keep steady coupling, because a dry patch leaves a blank stripe. Hold the index offset constant with a guide or magnetic strip. Do not scan faster than the instrument can record. And mark the start point and direction on the steel, so a repair crew cuts in the right place.",
+    "More data is not always better. Angle steps of 0.5° to 1.0° suit most jobs. Finer steps slow the scan and enlarge the file without improving the result [1]. A sweep from 40° to 70° has 31 beams at one-degree steps and 61 at half-degree steps, so the choice nearly doubles the work of the instrument."
+   ]
+  },
+  {
+   "id": "read",
+   "h2": "Reading the S-scan without fooling yourself",
+   "paragraphs": [
+    "The coloured fan looks like a photograph, and that is its main danger. It is a map of echoes. Some of them are not flaws, and some flaws are drawn in the wrong place.",
+    "Go through the same steps for every indication:",
+    "Then use the A-scan to measure amplitude, size the length by the method in the procedure, and apply the acceptance table of the code. FHWA's study used the 6 dB drop method for length [2]. Report what you measured, not only \"accept\" or \"reject\"."
+   ],
+   "bullets": [
+    "**Which leg?** After the bounce, the image is reflected. An indication may appear below the plate and needs to be folded back to its true depth. Mirror images are a known source of error [1].",
+    "**Where in the weld?** Overlay the real bevel and check whether the signal sits at the root, on the sidewall, in the middle or outside the weld.",
+    "**Is it geometry?** Root penetration, cap edges and backing bars return strong, steady echoes. Compare with a sound part of the same weld.",
+    "**Can you see it from the other side?** A volumetric flaw such as [slag](/glossary/slag-inclusion) tends to show from both sides. A sidewall flaw is often much stronger from one.",
+    "**Does it have tips?** Weak signals above and below a strong one may be the ends of a crack, and help to measure its height."
+   ]
+  },
+  {
+   "id": "accuracy",
+   "h2": "How well does it agree with other methods?",
+   "paragraphs": [
+    "FHWA tested ten steel butt-weld specimens with PAUT, conventional ultrasonics and radiography. Depth from PAUT and conventional UT agreed closely, with a correlation of 0.95. Flaw length agreed at 0.91 between UT and PAUT, and at 0.89 between radiography and PAUT [2].",
+    "The decisions did not always match. Four flaws that radiography rejected were accepted or missed by PAUT. Three lack-of-fusion flaws found by PAUT were not seen by radiography. The report puts this mainly down to different acceptance criteria, and says more data is needed before PAUT fully replaces radiography on bridges [2].",
+    "So if you change method on a project, expect some welds to change result. Agree in advance which code clause applies, which acceptance table will be used, and what happens when an old radiograph and a new scan disagree."
+   ]
+  },
+  {
+   "id": "materials",
+   "h2": "Stainless, nickel and dissimilar welds",
+   "paragraphs": [
+    "Austenitic stainless and nickel weld metal has large, directional grains. Shear waves scatter in it and may bend. Longitudinal waves travel better, but they are limited to the first leg, because they lose too much energy and change mode when they bounce [1]. That means the weld cap must often be ground flush, so that the probe can move over the weld.",
+    "Calibration on a carbon steel block proves nothing here. Use a block with the same alloy, welding process and thickness, and check that you can detect realistic flaws through the weld metal and not only beside it. Allow time for this. Developing a procedure for a dissimilar weld can take longer than the inspection."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Who is qualified to do it",
+   "paragraphs": [
+    "PAUT needs its own qualification on top of conventional ultrasonic Level II. Course length shows how much there is to learn: SETSCO in Singapore teaches Level II phased array in 80 hours for S$3,270 [5], and one Houston school lists ten days for $3,200 [6].",
+    "A certificate shows that the person passed an examination on certain samples. Ask three more questions. Have they used this instrument? Have they inspected this joint type and thickness? Who will review the data files? A second pair of eyes on encoded data is one of the best benefits of the method, and it costs very little."
+   ]
+  },
+  {
+   "id": "buy",
+   "h2": "What to put in a PAUT request",
+   "paragraphs": [
+    "A clear request brings comparable quotes. Send the weld list with diameter, thickness, material and joint design, the construction code, access from one or both sides, surface and cap condition, temperature, and the percentage of welds to be tested. Then ask each bidder for:",
+    "Prices vary widely by region and thickness. Our [NDT inspection cost guide](/blog/ndt-inspection-cost-guide) lists published rates and explains why the cheapest day rate is often not the cheapest weld."
+   ],
+   "bullets": [
+    "A sample scan plan for your most difficult joint.",
+    "The procedure number, and proof that it has been demonstrated where the code asks for it.",
+    "The expected number of welds per shift, with assumptions.",
+    "Names and certificates of the people who will collect and review data.",
+    "Delivery of raw data files, not only a PDF."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Seven mistakes that cost money",
+   "paragraphs": [],
+   "bullets": [
+    "Showing full coverage on the scan plan but never checking the angle at which sound meets the bevel.",
+    "Using a nominal bevel when the shop welded a different one.",
+    "Setting a focal depth beyond the near field.",
+    "Calibrating at one angle and trusting the rest.",
+    "Scanning from one side only to save time, then finding out during repair.",
+    "Treating every bright colour as a flaw. Colour is amplitude, not danger.",
+    "Deleting raw data after the report is signed."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is phased array ultrasonic testing used for?",
+   "a": "Mostly for welds in pipes, vessels, tanks, bridges and ships, and for corrosion mapping. It is also used on forgings, shafts and composites with special probes."
+  },
+  {
+   "q": "Is PAUT better than conventional ultrasonic testing?",
+   "a": "It covers more angles in one pass and gives a recorded image. For a few simple welds, a skilled operator with a conventional set can be quicker and cheaper."
+  },
+  {
+   "q": "Can PAUT replace radiography?",
+   "a": "Often, when the code and client allow it. FHWA's bridge study found it feasible for typical butt welds but asked for more data before a full replacement [2]. Check your code edition before you change method."
+  },
+  {
+   "q": "What angles are used for weld inspection?",
+   "a": "A shear-wave sweep of about 40° to 70° is typical [1]. The exact range depends on the bevel and thickness."
+  },
+  {
+   "q": "What is the difference between PAUT and TFM?",
+   "a": "PAUT steers and focuses real beams. TFM records every element combination and calculates focus at every point in the image. See our [TFM and FMC guide](/blog/tfm-fmc-phased-array-weld-inspection-guide)."
+  },
+  {
+   "q": "What is the difference between PAUT and TOFD?",
+   "a": "TOFD uses two probes and measures signals from the tips of a flaw, which gives accurate height. PAUT uses reflected beams. Many thick-weld jobs use both. Our [PAUT and TOFD comparison](/compare/phased-array-ut-vs-tofd-testing) covers this."
+  },
+  {
+   "q": "How thick can PAUT inspect?",
+   "a": "There is no single limit. It depends on frequency, aperture, material and the number of offsets. Ask for a scan plan at your actual thickness and a demonstration on a suitable block."
+  }
+ ],
+ "related": [
+  {
+   "label": "TFM and FMC weld inspection",
+   "href": "/blog/tfm-fmc-phased-array-weld-inspection-guide"
+  },
+  {
+   "label": "Phased array vs TOFD",
+   "href": "/compare/phased-array-ut-vs-tofd-testing"
+  },
+  {
+   "label": "Radiography vs phased array",
+   "href": "/compare/radiographic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "Ultrasonic transducers guide",
+   "href": "/blog/ultrasonic-transducers-guide"
+  },
+  {
+   "label": "NDT inspection cost guide",
+   "href": "/blog/ndt-inspection-cost-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "ASNT — Phased array UT weld inspection: from scan plan to reliable evaluation (2026)",
+   "url": "https://www.asnt.org/me/26/6/phased-array-ut-weld-inspection-from-scan-plan-to-reliable-evaluation"
+  },
+  {
+   "title": "FHWA-HRT-24-010 — Implementation of phased array ultrasonic testing for bridge welds (February 2024, PDF)",
+   "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-24-010.pdf"
+  },
+  {
+   "title": "Evident — Phased array probe selection summary",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/transducers/summary"
+  },
+  {
+   "title": "Evident — Beam steering",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/transducers/pa-beam/steering"
+  },
+  {
+   "title": "SETSCO Services — 2026 NDT Course Programme (PDF)",
+   "url": "https://www.setsco.com/wp-content/uploads/2026/01/2026-NDT-Course-Program-Ver.-1.pdf"
+  },
+  {
+   "title": "NDT Consultancy Services, Houston — 2026 course fees",
+   "url": "https://ndtcs.com/fees"
+  }
+ ]
+}
