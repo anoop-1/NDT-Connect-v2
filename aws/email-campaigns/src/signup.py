@@ -20,7 +20,7 @@ import core
 import leads
 
 CAMPAIGN = "providers"
-SENDER = "NDT-Connect <hello@ndt-connect.com>"
+SENDER = "NDT-Connect <info@ndt-connect.com>"
 VALID_DAYS = 7
 DAILY_CONFIRMATIONS = 50  # a cap on what an abuser could make us send
 WHY = "You are receiving this because you asked for NDT-Connect emails with the form on our free tools and confirmed your address."
