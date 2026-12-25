@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { searchTitle } from '@/lib/seo-title';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import type { ComponentType } from 'react';
@@ -27,7 +28,7 @@ export function generateStaticParams() { return LEAD_TOOLS.map((t) => ({ slug: t
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const t = getLeadTool(params.slug); if (!t) return {};
   const url = `${BASE}/tools/${t.slug}`;
-  return { title: t.metaTitle, description: t.description, alternates: { canonical: url }, openGraph: { title: t.title, description: t.description, url, type: 'website' } };
+  return { title: searchTitle(t.metaTitle), description: t.description, alternates: { canonical: url }, openGraph: { title: t.title, description: t.description, url, type: 'website' } };
 }
 
 export default function LeadToolPage({ params }: { params: { slug: string } }) {

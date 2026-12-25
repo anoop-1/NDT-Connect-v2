@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { searchTitle } from '@/lib/seo-title';
 import { notFound } from 'next/navigation';
 import DtArticle from '@/components/dt/DtArticle';
 import { DT_PAGES, getDtPage } from '@/lib/content/dt-hubs';
@@ -9,7 +10,7 @@ export function generateStaticParams() { return DT_PAGES.map(c => ({ slug: c.slu
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const c = getDtPage(params.slug); if (!c) return {};
   const url = `${BASE}/${c.slug}`;
-  return { title: c.metaTitle, description: c.description, alternates: { canonical: url },
+  return { title: searchTitle(c.metaTitle), description: c.description, alternates: { canonical: url },
     openGraph: { title: c.title, description: c.description, url, type: 'article', modifiedTime: c.updated } };
 }
 export default function DtPage({ params }: { params: { slug: string } }) {

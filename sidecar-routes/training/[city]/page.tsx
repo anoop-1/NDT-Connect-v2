@@ -1,9 +1,11 @@
 import type { Metadata } from 'next';
+import { searchTitle } from '@/lib/seo-title';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowRight, MapPin, CalendarDays, BookOpen, Building2, Factory, GraduationCap } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { TRAINING_HUBS, getTrainingHub } from '@/lib/content/training-hubs';
+import { linkedFrom, samePlaceLinks } from '@/lib/content/cross-links';
 import { RichText } from '@/components/buyers-guide/RichText';
 import ProviderToolsBlock from '@/components/seo/ProviderToolsBlock';
 import AtlantisHandoff from '@/components/seo/AtlantisHandoff';
@@ -16,7 +18,7 @@ export function generateMetadata({ params }: { params: { city: string } }): Meta
   const c = getTrainingHub(params.city); if (!c) return {};
   const url = `${BASE}/training/${c.slug}`;
   return {
-    title: c.metaTitle, description: c.description, alternates: { canonical: url },
+    title: searchTitle(c.metaTitle), description: c.description, alternates: { canonical: url },
     openGraph: { title: c.title, description: c.description, url, type: 'article', modifiedTime: c.updated },
   };
 }
@@ -24,6 +26,7 @@ export function generateMetadata({ params }: { params: { city: string } }): Meta
 export default function TrainingHubPage({ params }: { params: { city: string } }) {
   const c = getTrainingHub(params.city); if (!c) notFound();
   const url = `${BASE}/training/${c.slug}`;
+  const samePlace = samePlaceLinks(c.slug, 'training');
   const strip = (s: string) => s.replace(/\*\*/g, '').replace(/\[\d+\]/g, '');
   const ld = {
     '@context': 'https://schema.org',
@@ -148,8 +151,15 @@ export default function TrainingHubPage({ params }: { params: { city: string } }
           <div className="rounded-xl border p-5">
             <p className="mb-3 flex items-center gap-1.5 font-semibold"><MapPin className="h-4 w-4 text-brand" />NDT training nearby</p>
             <ul className="space-y-1.5 text-sm">{c.nearby.map(n => <li key={n.href}><Link href={n.href} className="text-slate-600 hover:text-brand">NDT training in {n.name}</Link></li>)}
+              {linkedFrom(c.slug, 'training').map(l => <li key={l.href}><Link href={l.href} className="text-slate-600 hover:text-brand">{l.label}</Link></li>)}
               <li><Link href="/training" className="font-medium text-brand hover:underline">All NDT training →</Link></li></ul>
           </div>
+          {samePlace.length > 0 && (
+            <div className="rounded-xl border p-5">
+              <p className="mb-3 flex items-center gap-1.5 font-semibold"><BookOpen className="h-4 w-4 text-brand" />More for {c.city}</p>
+              <ul className="space-y-1.5 text-sm">{samePlace.map(l => <li key={l.href}><Link href={l.href} className="text-slate-600 hover:text-brand">{l.label}</Link></li>)}</ul>
+            </div>
+          )}
           <div className="rounded-xl border p-5">
             <p className="mb-3 flex items-center gap-1.5 font-semibold"><Building2 className="h-4 w-4 text-brand" />Tools and guides</p>
             <ul className="space-y-1.5 text-sm">{c.related.map(r => <li key={r.href}><Link href={r.href} className="text-slate-600 hover:text-brand">{r.label}</Link></li>)}</ul>

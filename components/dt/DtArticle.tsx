@@ -5,6 +5,7 @@ import ProviderToolsBlock from '@/components/seo/ProviderToolsBlock';
 import DtTryBlock from './DtTryBlock';
 import AtlantisHandoff from '@/components/seo/AtlantisHandoff';
 import { DT_APP_URL, DT_PAGES, type DtHub } from '@/lib/content/dt-hubs';
+import { samePlaceLinks } from '@/lib/content/cross-links';
 
 const BASE = 'https://ndt-connect.com';
 export const dtUrl = (c: DtHub) => c.kind === 'hub' ? `${BASE}/digital-twin-reporting` : `${BASE}/digital-twin-reporting/${c.slug}`;
@@ -26,6 +27,7 @@ export function dtJsonLd(c: DtHub) {
 
 export default function DtArticle({ c }: { c: DtHub }) {
   const place = c.kind === 'city' ? c.city : undefined;
+  const samePlace = c.kind === 'city' ? samePlaceLinks(c.slug, 'dt') : [];
   const assets = DT_PAGES.filter(p => p.kind === 'asset'); const cities = DT_PAGES.filter(p => p.kind === 'city');
   return (
     <div className="mx-auto max-w-6xl py-6">
@@ -91,6 +93,7 @@ export default function DtArticle({ c }: { c: DtHub }) {
             <ul className="space-y-1.5 text-sm">{c.sections.map(s => <li key={s.id}><a href={`#${s.id}`} className="text-slate-600 hover:text-brand">{s.h2}</a></li>)}<li><a href="#try-digital-twin" className="text-slate-600 hover:text-brand">Try it free</a></li><li><a href="#faq" className="text-slate-600 hover:text-brand">FAQs</a></li></ul></div>
           {c.industries.length > 0 && <div className="rounded-xl border p-5"><p className="mb-3 flex items-center gap-1.5 font-semibold"><Factory className="h-4 w-4 text-brand" />Assets covered</p><div className="flex flex-wrap gap-2">{c.industries.map(i => <span key={i} className="rounded-full bg-slate-100 px-3 py-1 text-xs text-slate-700">{i}</span>)}</div></div>}
           {assets.length > 0 && <div className="rounded-xl border p-5"><p className="mb-3 flex items-center gap-1.5 font-semibold"><Box className="h-4 w-4 text-brand" />Digital twins by asset</p><ul className="space-y-1.5 text-sm">{assets.map(a => <li key={a.slug}><Link href={`/digital-twin-reporting/${a.slug}`} className="text-slate-600 hover:text-brand">{a.asset}</Link></li>)}</ul></div>}
+          {samePlace.length > 0 && <div className="rounded-xl border p-5"><p className="mb-3 flex items-center gap-1.5 font-semibold"><BookOpen className="h-4 w-4 text-brand" />More for {c.city}</p><ul className="space-y-1.5 text-sm">{samePlace.map(l => <li key={l.href}><Link href={l.href} className="text-slate-600 hover:text-brand">{l.label}</Link></li>)}</ul></div>}
           {cities.length > 0 && <div className="rounded-xl border p-5"><p className="mb-3 flex items-center gap-1.5 font-semibold"><MapPin className="h-4 w-4 text-brand" />Digital twin reporting by city</p><ul className="space-y-1.5 text-sm">{cities.map(a => <li key={a.slug}><Link href={`/digital-twin-reporting/${a.slug}`} className="text-slate-600 hover:text-brand">{a.city}</Link></li>)}</ul></div>}
           <div className="rounded-xl border p-5"><p className="mb-3 font-semibold">Related</p><ul className="space-y-1.5 text-sm">{c.related.map(r => <li key={r.href}><Link href={r.href} className="text-slate-600 hover:text-brand">{r.label}</Link></li>)}</ul></div>
         </aside>

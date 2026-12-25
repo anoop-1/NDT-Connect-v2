@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { searchTitle } from '@/lib/seo-title';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { CalendarDays, Clock, BadgeCheck, BookOpen } from 'lucide-react';
@@ -13,7 +14,7 @@ const words = (a: NonNullable<ReturnType<typeof getArticle>>) => [a.quickAnswer,
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const a = getArticle(params.slug); if (!a) return {};
   const url = `${BASE}/blog/${a.slug}`;
-  return { title: a.metaTitle, description: a.description, alternates: { canonical: url }, authors: [{ name: a.author.name, url: a.author.url }],
+  return { title: searchTitle(a.metaTitle), description: a.description, alternates: { canonical: url }, authors: [{ name: a.author.name, url: a.author.url }],
     openGraph: { title: a.title, description: a.description, url, type: 'article', publishedTime: a.published, modifiedTime: a.updated, authors: [a.author.name] } };
 }
 

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { searchTitle } from '@/lib/seo-title';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { BookOpen, CalendarDays, BadgeCheck } from 'lucide-react';
@@ -12,7 +13,7 @@ export function generateStaticParams() { return GLOSSARY_HUBS.map((g) => ({ slug
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const g = getGlossaryHub(params.slug); if (!g) return {};
   const url = `${BASE}/glossary/${g.slug}`;
-  return { title: g.metaTitle, description: g.description, alternates: { canonical: url }, openGraph: { title: g.title, description: g.description, url, type: 'article', modifiedTime: g.updated } };
+  return { title: searchTitle(g.metaTitle), description: g.description, alternates: { canonical: url }, openGraph: { title: g.title, description: g.description, url, type: 'article', modifiedTime: g.updated } };
 }
 export default function GlossaryTermPage({ params }: { params: { slug: string } }) {
   const g = getGlossaryHub(params.slug); if (!g) notFound();

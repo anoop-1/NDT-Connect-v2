@@ -7,7 +7,7 @@ export const LEAD_TOOLS: LeadTool[] = [
   slug: 'ndt-certification-renewal-calculator', segment: 'inspector', alsoFor: ['provider'], updated: '2026-12-02',
   name: 'NDT Certification Renewal Calculator',
   title: 'NDT Certification Renewal & Eye-Exam Due-Date Calculator',
-  metaTitle: 'NDT Certification Renewal Calculator (SNT-TC-1A, ISO 9712, ASNT)',
+  metaTitle: 'NDT Certification Renewal Calculator: SNT-TC-1A, ISO 9712',
   description: 'Work out when your NDT certificates and eye exams expire under SNT-TC-1A, CP-189, ISO 9712 and ASNT Level III, and export the dates to your calendar.',
   intro: 'Add each method and level you hold. The calculator applies the renewal rules of your scheme, flags anything due within 90 days and exports the dates to your calendar.',
   sections: [
@@ -183,7 +183,7 @@ export const LEAD_TOOLS: LeadTool[] = [
   slug: 'ndt-rfq-builder', segment: 'client', updated: '2026-12-02',
   name: 'NDT Inspection RFQ Builder',
   title: 'NDT Inspection RFQ & Scope Builder',
-  metaTitle: 'NDT RFQ Builder — Write an Inspection Scope Providers Can Quote',
+  metaTitle: 'NDT RFQ Builder: Write a Scope Providers Can Quote',
   description: 'Build a complete NDT request for quotation: methods, code, acceptance criteria, quantities, access, personnel qualifications and deliverables. Copy it or post it free.',
   intro: 'Answer a few questions about the job. The builder writes a structured request for quotation, scores how complete it is, and lets you copy it or post it to NDT providers in one click.',
   sections: [
