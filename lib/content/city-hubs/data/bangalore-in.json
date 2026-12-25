@@ -1,0 +1,363 @@
+{
+ "slug": "bangalore-in",
+ "city": "Bangalore",
+ "region": "Karnataka",
+ "country": "India",
+ "countrySlug": "india",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Bangalore: Aerospace Labs, Peenya and Metro Steelwork",
+ "metaTitle": "NDT Services in Bangalore (Bengaluru) | Aerospace Labs & Metro",
+ "description": "NDT services in Bangalore: aerospace approvals, how to verify a test report, Peenya labs, ISNT course fees, metro steelwork, AERB rules and buyer checks.",
+ "quickAnswer": "Bangalore, officially Bengaluru, is India's main address for **aerospace NDT**. Most laboratories that matter to a buyer are in or near the Peenya industrial area. The key question here is not price but proof. In June 2026 it was reported that HAL had filed a police complaint about **199 allegedly forged test reports** for Tejas fighter components, NDT records among them [1]. Always confirm a report directly with the laboratory that is named on it.",
+ "keyFacts": [
+  {
+   "label": "Aerospace demand",
+   "value": "83 Tejas Mk-1A jets on contract, and an order for 97 more [2]"
+  },
+  {
+   "label": "Report verification case",
+   "value": "199 reports alleged to be forged, February to September 2023 [1]"
+  },
+  {
+   "label": "ISNT Level II course, PT or MT",
+   "value": "₹16,815 with exam and tax [3]"
+  },
+  {
+   "label": "ISNT film interpretation course",
+   "value": "₹20,355 with exam and tax [3]"
+  },
+  {
+   "label": "Metro steel girder example",
+   "value": "35.5 m composite girder on the Outer Ring Road line [4]"
+  }
+ ],
+ "industries": [
+  "Aerospace and defence",
+  "Castings and precision machining",
+  "Metro and bridge construction",
+  "Electronics",
+  "Machine building",
+  "Research"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "Why Bangalore is different from other Indian NDT cities",
+   "paragraphs": [
+    "Mumbai, Chennai and Vadodara live from refineries, chemicals and heavy fabrication. Bangalore lives from aircraft, engines, precision parts and research. The city is the home of Hindustan Aeronautics (HAL), national laboratories, and hundreds of machining and casting companies that supply them.",
+    "This changes the daily work of an NDT laboratory. Parts are small, numbers are high and drawings are strict. A typical order is not \"inspect this pipeline\" but \"inspect 400 machined brackets with fluorescent penetrant to this specification and return them in three days\". The laboratory works more like a production step than like a field service.",
+    "There is also a second market in construction: metro viaducts, flyovers, airport buildings and factories. It needs mobile crews and other codes. Few companies are equally good at both. Decide first which market your job belongs to."
+   ]
+  },
+  {
+   "id": "verify",
+   "h2": "The report case that every buyer should know",
+   "paragraphs": [
+    "In June 2026 it became public that HAL had filed a complaint with the police in Bengaluru against a supplier from Hyderabad. The supplier had received 18 purchase orders since March 2022. According to the report, HAL asked for the original records of tensile, hardness, shear, NDT and other tests, and the supplier could not produce them. HAL then audited the inspection company named on the documents. It found that none of the 199 reports had been issued by that company, which said that its name and signatures had been misused [1].",
+    "These are allegations in a police case, and the supplier had not answered at the time of the report. HAL excluded the supplier for three years, until March 2027 [1]. We draw no conclusion about guilt. But the method of discovery is a lesson for every purchasing department: the documents looked correct, and the problem appeared only when somebody asked the laboratory itself.",
+    "A simple verification routine takes ten minutes for each report:",
+    "Do not leave this check to the supplier who sends you the parts. Our article on [report templates by method](/blog/ndt-report-templates-by-method) lists the fields that every report should contain, so that missing data becomes visible."
+   ],
+   "bullets": [
+    "Find the laboratory's telephone number or e-mail in the accreditation directory, not on the report.",
+    "Send the report number, date and part number, and ask for confirmation.",
+    "Ask for the technician's certificate number and check who issued it.",
+    "Compare the test date with the delivery note and the heat treatment record.",
+    "For critical parts, ask for the film, the C-scan file or the penetrant line log.",
+    "Repeat a small sample at a second laboratory every quarter."
+   ]
+  },
+  {
+   "id": "approvals",
+   "h2": "Four kinds of approval, and what each one proves",
+   "paragraphs": [
+    "Bangalore laboratories show many logos on their websites. They do not mean the same thing.",
+    "One example shows how the elements fit together. Trinity NDT, in Peenya, states that it holds Nadcap accreditation for magnetic particle and fluorescent penetrant testing, NABL accreditation under ISO/IEC 17025:2017 and CEMILAC approval, and that HAL and Dassault Aviation have approved it [5]. Notice the detail: the Nadcap statement names two methods. An X-ray order at the same laboratory would need another proof.",
+    "Websites can be old. Ask for the current certificate and its scope pages, and look at the expiry date. We mention this company as an example of public information, not as a recommendation."
+   ],
+   "table": {
+    "caption": "Approvals that you will see in Bangalore",
+    "head": [
+     "Approval",
+     "What it covers",
+     "What it does not prove"
+    ],
+    "rows": [
+     [
+      "NABL, ISO/IEC 17025",
+      "Competence of the laboratory for the listed tests",
+      "That your aircraft customer accepts it"
+     ],
+     [
+      "Nadcap",
+      "Aerospace audit of a special process, such as penetrant",
+      "Other methods that are not on the certificate"
+     ],
+     [
+      "CEMILAC",
+      "Acceptance for Indian military airworthiness work",
+      "Civil aviation approval"
+     ],
+     [
+      "Customer approval, such as HAL",
+      "Permission to work for this customer",
+      "Quality in methods outside the approval"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "aero",
+   "h2": "What aerospace buyers order",
+   "paragraphs": [
+    "The largest programme in the city is the Tejas fighter. The contract for 83 Mk-1A aircraft was followed by an additional order for 97. HAL has assembly lines in Bengaluru and Nashik. In July 2026 it had received seven engines, and several finished airframes were waiting for engines [2]. When engines arrive faster, the demand for parts and inspection rises quickly too.",
+    "The person who tests such parts is normally certified under NAS 410 or EN 4179, not only under SNT-TC-1A. In these systems the employer has more responsibility and the training hours are controlled. The [comparison of certification schemes](/blog/ndt-certification-schemes-compared) shows the differences.",
+    "Two process details decide the quality of penetrant testing: cleaning before the test and light control during it. Ask to see the daily record of lamp intensity. If there is no record, the result cannot be trusted, even if the line looks modern."
+   ],
+   "table": {
+    "caption": "Aerospace parts and methods",
+    "head": [
+     "Part",
+     "Typical flaw",
+     "Usual method"
+    ],
+    "rows": [
+     [
+      "Machined aluminium and titanium",
+      "Surface cracks, laps",
+      "Fluorescent penetrant"
+     ],
+     [
+      "Steel landing gear parts",
+      "Grinding and fatigue cracks",
+      "Fluorescent magnetic particle"
+     ],
+     [
+      "Investment castings",
+      "Shrinkage, gas pores, inclusions",
+      "X-ray, digital radiography"
+     ],
+     [
+      "Composite skins and panels",
+      "Delamination, disbond",
+      "Ultrasonic C-scan, tap test, thermography"
+     ],
+     [
+      "Fastener holes in service",
+      "Fatigue cracks",
+      "Eddy current"
+     ],
+     [
+      "Forgings and bars",
+      "Internal inclusions",
+      "Immersion ultrasonic"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "peenya",
+   "h2": "Peenya and the small factories",
+   "paragraphs": [
+    "Peenya is a very large industrial estate in the northwest of the city. Machine shops, foundries, heat treaters and test laboratories stand close together. For a small manufacturer this is ideal, because a batch can be machined, heat treated and tested within a few streets.",
+    "The weakness is mixed traffic. Parts from many customers move in similar plastic boxes. Use a routing card that stays with the batch, mark accepted and rejected parts clearly, and count them before and after the test. A lost rejected part is more dangerous than a late delivery.",
+    "Small batches also have a cost problem. The laboratory needs the same time to prepare a penetrant line for 20 parts as for 200. Combine batches with the same material and specification, and agree on fixed collection days."
+   ]
+  },
+  {
+   "id": "metro",
+   "h2": "Metro viaducts and flyovers",
+   "paragraphs": [
+    "The metro is the city's largest source of site inspection. Afcons builds a 9.8-kilometre elevated part of the Blue Line between Silk Board and KR Puram. On 1 May 2026 the last two of five flyovers at the Silk Board junction were opened. Work there was limited to about five hours a night [6].",
+    "A short night window makes inspection planning difficult. If a crane, a welding team and an ultrasonic crew all need the same two hours, testing will lose. The solution is to test as much as possible before the steel comes to the road.",
+    "A girder for this line shows how. The 35.5-metre composite girder was made in Bhilai, about 1,350 kilometres away. It was assembled there for a trial, taken apart and sent to Bangalore [4]. Shop welds can be tested calmly at the factory. Only the site joints remain for the night. For these, the plan should state the waiting time after welding, the method, the bolt tension check and the person who can stop the lift.",
+    "The customer should send an own inspector to the distant workshop. Otherwise the first independent look at the welds will happen on a closed road at two o'clock in the morning."
+   ]
+  },
+  {
+   "id": "courses",
+   "h2": "Training and certification in the city",
+   "paragraphs": [
+    "The Bengaluru chapter of the Indian Society for Non-destructive Testing (ISNT) holds Level II courses under IS 13805. The address is a training centre in Peenya. The programme for April and May 2026 gives a good idea of cost and time.",
+    "An engineer or science graduate needs at least 12 months of experience in the method. A diploma holder needs 24 months [3]. So a Level II certificate after a three-day course is only correct when the experience exists. Buyers should ask for the experience letter as well.",
+    "Dates change every season, and the next programme should be checked with the chapter. Aerospace employers normally add their own training under NAS 410. For other options in the south, see our page on [NDT training in Chennai](/training/chennai-in)."
+   ],
+   "table": {
+    "caption": "ISNT Bengaluru chapter, spring 2026",
+    "head": [
+     "Course",
+     "Training days",
+     "Total with exam and tax"
+    ],
+    "rows": [
+     [
+      "Penetrant testing, Level II",
+      "3",
+      "₹16,815 [3]"
+     ],
+     [
+      "Magnetic particle testing, Level II",
+      "3",
+      "₹16,815 [3]"
+     ],
+     [
+      "Radiographic film interpretation",
+      "5",
+      "₹20,355 [3]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "aerb",
+   "h2": "Radiography rules",
+   "paragraphs": [
+    "Industrial radiography in India is regulated by the Atomic Energy Regulatory Board (AERB) under the radiation protection rules of 2004, and approvals go through its eLORA system [7]. A real licence issued to a radiography company shows the usual conditions. The equipment may be used only by trained workers who were reported to AERB. A source must not be moved to another place without prior approval. Incidents must be reported within 24 hours [8].",
+    "For open field work, AERB's leaflet asks for a certified radiographer under the guidance of a radiological safety officer, a cordon with warning signs and a warning light, a working survey meter and personal dosimeters. Helpers must not operate the device [9].",
+    "In the city, most radiography of parts is done in shielded rooms, which is safer and faster. If a site job really needs gamma testing, ask for the movement approval for your address, not only for the company's general licence."
+   ]
+  },
+  {
+   "id": "digital",
+   "h2": "Digital methods and research",
+   "paragraphs": [
+    "Bangalore has a strong electronics and software industry, so new products for inspection often appear here: automated defect recognition for X-ray images, robot scanners and digital reporting. They can be useful, but the buyer should ask how the system was tested. A good answer names the number of images, the types of flaws, the miss rate and the false call rate. A bad answer speaks only about artificial intelligence. Read our guide to [automated defect recognition](/blog/ai-automated-defect-recognition-radiography-ndt) before a demonstration.",
+    "Computed tomography is another option for complex castings and electronic parts. It shows the inside in three dimensions, but it is slow and has a size limit. Use it to understand a process problem, not as a normal test for every part."
+   ]
+  },
+  {
+   "id": "price",
+   "h2": "How to compare prices",
+   "paragraphs": [
+    "We found no reliable public price list for Bangalore laboratories. The [cost guide](/blog/ndt-inspection-cost-guide) gives sourced figures from other countries. For parts inspection, ask for a price that shows:",
+    "For site work, use a price per shift with a guaranteed crew, and a separate price for cancelled night windows."
+   ],
+   "bullets": [
+    "Price per part and minimum charge per batch.",
+    "Cleaning, masking and etching, if the specification asks for them.",
+    "Fixtures or technique development for X-ray, paid once.",
+    "Normal and express delivery times.",
+    "Report format, digital images and storage period.",
+    "Handling of rejected parts and repeat tests."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "How to choose",
+   "paragraphs": [
+    "For flight parts, begin with the customer's approved list. For commercial castings, NABL scope and a clear technique sheet may be enough. For metro steel, look for crews that know bridge codes and have worked in night closures.",
+    "Then visit. In a laboratory you can see in half an hour whether samples are separated, chemicals are controlled and calibration is current. Finally, agree in the contract that you may contact the laboratory directly and see original records for at least five years.",
+    "You can [send one request](/request-service) to several laboratories with the same drawing, quantity and specification. Suppliers without their own expert can use [outsourced Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) support to write a technique and prepare for a customer audit."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where are most NDT laboratories in Bangalore?",
+   "a": "Many are in or near the Peenya industrial area, close to machining, casting and heat treatment companies."
+  },
+  {
+   "q": "How do I check that an NDT report is real?",
+   "a": "Contact the laboratory through the accreditation directory and ask it to confirm the report number, date and part number. Do not use the contact details on the report."
+  },
+  {
+   "q": "What does Nadcap accreditation cover?",
+   "a": "Only the special processes and methods listed on the certificate. A laboratory with Nadcap for penetrant testing is not automatically accredited for X-ray."
+  },
+  {
+   "q": "What does a Level II course cost in Bangalore?",
+   "a": "The ISNT chapter listed ₹16,815 for penetrant or magnetic particle testing and ₹20,355 for film interpretation in spring 2026, with exam and tax [3]."
+  },
+  {
+   "q": "Can I get Level II without experience?",
+   "a": "Under the ISNT programme, graduates need at least 12 months and diploma holders 24 months of experience in the method [3]."
+  },
+  {
+   "q": "Who controls industrial radiography?",
+   "a": "The Atomic Energy Regulatory Board. Work outside the licensed place needs prior approval for the movement of the source [8]."
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT report templates by method",
+   "href": "/blog/ndt-report-templates-by-method"
+  },
+  {
+   "label": "NDT certification schemes compared",
+   "href": "/blog/ndt-certification-schemes-compared"
+  },
+  {
+   "label": "Automated defect recognition",
+   "href": "/blog/ai-automated-defect-recognition-radiography-ndt"
+  },
+  {
+   "label": "NDT inspection cost guide",
+   "href": "/blog/ndt-inspection-cost-guide"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Chennai training",
+   "href": "/training/chennai-in"
+  },
+  {
+   "name": "Mumbai",
+   "href": "/ndt-services/mumbai-in"
+  },
+  {
+   "name": "Ahmedabad",
+   "href": "/ndt-services/ahmedabad-in"
+  },
+  {
+   "name": "Singapore",
+   "href": "/ndt-services/singapore-sg"
+  },
+  {
+   "name": "Dubai",
+   "href": "/ndt-services/dubai-ae"
+  }
+ ],
+ "references": [
+  {
+   "title": "OneStopNDT — HAL probes fake test reports in Tejas programme (June 2026)",
+   "url": "https://www.onestopndt.com/ndt-news/hal-probes-fake-test-reports-in-tejas-program"
+  },
+  {
+   "title": "Telangana Today, IANS — HAL receives seventh GE engine for Tejas Mk-1A (July 2026)",
+   "url": "https://telanganatoday.com/hal-receives-seventh-ge-engine-for-tejas-mk-1a-fighters"
+  },
+  {
+   "title": "ISNT Bengaluru chapter — Course announcement 2026-27, PT, MT and RTFI",
+   "url": "https://isnt.in/assets/images/banners/Course-announcement-2026-27.PTMTand-RTFI.pdf"
+  },
+  {
+   "title": "The Metro Rail Guy — Trial assembly of the ORR line steel girder (March 2023)",
+   "url": "https://themetrorailguy.com/2023/03/01/trial-assembly-for-bangalore-metro-orr-lines-steel-girder-completed/"
+  },
+  {
+   "title": "AviationSpace India — Trinity NDT, approvals and services",
+   "url": "https://aviationspaceindia.com/node/3162"
+  },
+  {
+   "title": "PR Newswire — Afcons metro stretch at Silk Board inaugurated (May 2026)",
+   "url": "https://www.prnewswire.com/in/news-releases/most-difficult-metro-stretch-in-bengaluru-built-by-afcons-at-silk-board-inaugurated-302760160.html"
+  },
+  {
+   "title": "AERB — Industrial radiography",
+   "url": "https://www.aerb.gov.in/english/regulatory-facilities/radiation-facilities/application-in-industry/industrial-radiography"
+  },
+  {
+   "title": "AERB licence for industrial radiography, 2024 to 2027 (example with conditions)",
+   "url": "https://www.zetwerk.com/wp-content/uploads/2026/08/AERB-LICENCE-2024-2027.pdf"
+  },
+  {
+   "title": "AERB — Leaflet on open field radiography",
+   "url": "https://aerb.gov.in/images/PDF/Leaflet_NDE_Open-field-radiography.pdf"
+  }
+ ]
+}
