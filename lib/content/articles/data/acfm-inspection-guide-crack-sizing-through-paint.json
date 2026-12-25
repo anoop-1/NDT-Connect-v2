@@ -1,0 +1,367 @@
+{
+ "slug": "acfm-inspection-guide-crack-sizing-through-paint",
+ "title": "ACFM Inspection: How It Finds and Sizes Cracks Through Paint, Compared with MT and ECT",
+ "metaTitle": "ACFM Inspection Guide: Crack Sizing Through Paint",
+ "description": "A plain guide to alternating current field measurement (ACFM): how Bx and Bz signals work, crack depth through paint, limits, comparison with MT and training.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Methods",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "ACFM (alternating current field measurement) finds **surface cracks** in metal and estimates their **length and depth** without removing thin paint. A probe puts an even current into the surface; a crack bends this current, and sensors read the change in the magnetic field. It is used offshore, on bridges, cranes, drilling tools and vessels. Job posts show its value: Applus+ asked in November 2026 for **ACFM Level 2** next to penetrant and magnetic testing for offshore inspection in Macaé, Brazil [1]. For very small cracks on clean steel, magnetic particle testing is still more sensitive. ACFM saves blasting and painting, not judgement.",
+ "keyTakeaways": [
+  "- ACFM works through a few millimetres of non-conducting coating.",
+  "- It gives length and depth; MT gives only length.",
+  "- It sees only cracks that are open to the surface or very near to it.",
+  "- Material changes, edges and grinding marks can look like cracks.",
+  "- Use ACFM for the search and MT to confirm doubtful places."
+ ],
+ "sections": [
+  {
+   "id": "how",
+   "h2": "How it works, without mathematics",
+   "paragraphs": [
+    "Think of water flowing evenly over a flat table. Put a ruler on edge into the flow. The water goes around both ends and under it. If you could measure the direction of flow, you would know where the ruler ends and how deep it is.",
+    "In ACFM the water is an **alternating electric current** in a thin skin at the surface. The crack is the ruler. Two parts of the magnetic field above the surface are measured:",
+    "When both are drawn against each other, a crack makes a closed loop, called the **butterfly**. This picture does not depend on how fast the probe moves. A loop that closes is a strong sign for a crack. A line that moves away and does not come back is usually a change of material or lift."
+   ],
+   "bullets": [
+    "**Bx**, along the weld. It gets weaker where current is spread out around a deep crack. The size of the drop is linked with **depth**.",
+    "**Bz**, vertical. It has a peak at one crack end and a valley at the other, because the current turns there. The distance between them gives the **length**."
+   ],
+   "table": {
+    "caption": "What the operator sees",
+    "head": [
+     "Signal",
+     "Usual meaning"
+    ],
+    "rows": [
+     [
+      "Bx dip and Bz peak plus valley, loop closes",
+      "Crack"
+     ],
+     [
+      "Bx dip only, no Bz",
+      "Lift-off, thick paint, weld shape"
+     ],
+     [
+      "Bx rises at the end of the part",
+      "Edge effect"
+     ],
+     [
+      "Slow drift of Bx",
+      "Material or temperature change"
+     ],
+     [
+      "Several small loops",
+      "Row of short cracks"
+     ],
+     [
+      "One long loop, uneven Bx",
+      "Cracks joined together"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "depth",
+   "h2": "How exact is the depth?",
+   "paragraphs": [
+    "The depth comes from a model of a crack with a half-ellipse shape in a flat plate. Real cracks are different. So the number is an **estimate**.",
+    "**An example with our own numbers.** The screen gives a length of 42 mm and a depth of 6.0 mm. Under it, the plate is 25 mm thick. With an assumed error of about 20 percent, the real depth is between 4.8 and 7.2 mm. The engineer should calculate with 7.2 mm and not with 6.0.",
+    "What makes depth wrong:",
+    "1. **Crack at an angle.** ACFM follows the crack along its face, not straight down. A tilted crack looks deeper than the wall loss it means.",
+    "2. **Touching crack faces.** Current jumps over the contact, and the crack looks shallower.",
+    "3. **Several cracks side by side.** The current is disturbed by all.",
+    "4. **Coating thicker than the value entered.**",
+    "5. **Short cracks.** Below about 10 to 15 mm length, sizing is poor with standard probes.",
+    "Where depth decides about a repair, grind a small place and measure, or use TOFD or phased array from the other side. Two methods which agree are better than one number with a decimal."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "ACFM, MT, eddy current and penetrant",
+   "paragraphs": [
+    "The comparison shows our practical view and no laboratory result. For penetrant and MT basics see our [magnetic particle guide](/blog/magnetic-particle-testing-complete-guide).",
+    "**When MT is better:** new welds in a shop, small parts, short cracks, small budget.",
+    "**When ACFM is better:** hundreds of metres of painted welds, high places with rope access, under water, hot surfaces with special probes, and all places where the depth is needed today."
+   ],
+   "table": {
+    "caption": "Surface methods side by side",
+    "head": [
+     "Point",
+     "ACFM",
+     "MT",
+     "Eddy current array",
+     "PT"
+    ],
+    "rows": [
+     [
+      "Works through paint",
+      "Yes, some millimetres",
+      "Thin paint only, reduced",
+      "Thin to medium",
+      "No"
+     ],
+     [
+      "Smallest crack in practice",
+      "Medium",
+      "Small",
+      "Small to medium",
+      "Small, if open"
+     ],
+     [
+      "Depth",
+      "Yes, estimate",
+      "No",
+      "Limited, mostly shallow",
+      "No"
+     ],
+     [
+      "Material",
+      "Any metal, best on steel",
+      "Only magnetic steel",
+      "Any metal",
+      "Any non-porous"
+     ],
+     [
+      "Rough weld cap",
+      "Good",
+      "Good",
+      "Medium",
+      "Medium"
+     ],
+     [
+      "Speed on long welds",
+      "High",
+      "Medium",
+      "High on smooth surface",
+      "Low"
+     ],
+     [
+      "Record",
+      "Data file",
+      "Photo",
+      "Data file, picture",
+      "Photo"
+     ],
+     [
+      "Under water",
+      "Yes",
+      "With special lamps and ink",
+      "Possible",
+      "No"
+     ],
+     [
+      "Device cost",
+      "High",
+      "Low",
+      "High",
+      "Low"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "where",
+   "h2": "Where it pays off",
+   "paragraphs": [
+    "**Offshore structures.** Nodes of jackets, crane pedestals, hull brackets. Removal of paint, blasting and new paint is the largest cost. A coat damaged offshore is also a new corrosion place. The Macaé post combines ACFM with rope access and riser experience [1], because one person hanging on a rope should finish the job alone.",
+    "**Bridges and cranes.** Lead paint makes grinding expensive. ACFM or eddy current finds the few places that must be opened. See our guides to [steel bridges](/blog/steel-bridge-ndt-inspection-nstm-t1-steel-guide) and [crane hooks](/blog/overhead-crane-hook-ndt-inspection-guide).",
+    "**Drilling tools.** Threads of drill collars. A special probe follows the thread root.",
+    "**Vessels and piping.** Weld checks after a shutdown for cracks from outside, or cracks from amine on the inside after cleaning.",
+    "**Rail and rides.** Long parts with fatigue risk, painted, with a short time window at night.",
+    "**An example with our own numbers.** 200 m of painted weld on a crane. MT: paint removal 20 m per hour, test 15 m per hour, painting 20 m per hour, together about 33 hours. ACFM: 25 m per hour, 8 hours, plus 5 percent opened and confirmed by MT, 2 hours. Ten hours against 33. The higher day rate of the ACFM operator is paid back on the first day."
+   ]
+  },
+  {
+   "id": "procedure",
+   "h2": "A field procedure in ten steps",
+   "paragraphs": [
+    "1. Get drawings, material, coating type and thickness.",
+    "2. Select the probe: weld probe, pencil probe for tight corners, edge probe near ends.",
+    "3. Function check on a **slot block**: typical slots of 20 × 2 mm and 50 × 5 mm. Length and depth must come out within the limit of your procedure.",
+    "4. Clean loose rust and dirt. Tight paint stays.",
+    "5. Mark the weld with a zero point and a direction of scan.",
+    "6. Scan each weld toe, both sides, and the cap in one or more passes. Keep the speed even.",
+    "7. Repeat each signal that looks like a loop, slower and in the other direction.",
+    "8. Mark the crack ends by the Bz peaks. Measure length on the steel.",
+    "9. Enter coating thickness and length, and read depth.",
+    "10. Save data with weld number and position. Repeat the function check.",
+    "**Transverse cracks** are across the weld. A probe with current in one direction can miss them. Use a second scan or a probe with two field directions. Write in the report which direction was tested.",
+    "**Magnetized steel** disturbs. After work with a yoke, demagnetize before ACFM. So the order is ACFM first and MT second."
+   ]
+  },
+  {
+   "id": "setup",
+   "h2": "Probe, frequency and coating: three choices before the first scan",
+   "paragraphs": [
+    "**Probe size.** A standard weld probe is wide and gives the best sizing on long cracks. A small pencil probe reaches tight corners and shorter cracks, but its depth values are weaker. Array probes cover the weld toe and cap in one pass and are quicker on flat, open work. Take at least two types to an unknown job.",
+    "**Frequency.** Most steel work uses about 5 kHz. A higher frequency, around 50 kHz, concentrates the current in a thinner skin and helps with stainless steel, aluminium and other metals that conduct in a different way. If you change frequency, repeat the function check, because the depth table changes too.",
+    "**Coating.** Measure the thickness at several places along the weld with a gauge, not only at one. Two old paint layers, a repair patch or a filler can double the value locally.",
+    "With this small table a reviewer can repeat your depth values months later."
+   ],
+   "table": {
+    "caption": "Example record of a setup, our own form",
+    "head": [
+     "Field",
+     "Example entry"
+    ],
+    "rows": [
+     [
+      "Probe and serial number",
+      "Weld probe, 5 kHz, no. 117"
+     ],
+     [
+      "Slot block result, start",
+      "50 mm slot read 49 mm; 5 mm depth read 4.8 mm"
+     ],
+     [
+      "Coating, five readings",
+      "1.1, 1.3, 1.2, 1.9, 1.2 mm"
+     ],
+     [
+      "Value entered",
+      "1.3 mm, local 1.9 mm at mark 640"
+     ],
+     [
+      "Surface",
+      "Tight paint, light rust removed by brush"
+     ],
+     [
+      "Slot block result, end",
+      "50 mm slot read 50 mm; 5 mm depth read 4.9 mm"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "limits",
+   "h2": "When ACFM is the wrong tool",
+   "paragraphs": [
+    "There are jobs where we would advise against it, even if an operator is available:",
+    "Ask first which damage you expect. If the answer is \"fatigue crack from the weld toe\", ACFM fits well. If the answer is \"we do not know\", start with a visual inspection."
+   ],
+   "bullets": [
+    "**Pits and general corrosion.** The method is made for cracks. Use ultrasonic thickness tests or pulsed eddy current.",
+    "**Lack of fusion inside the weld.** It is not open to the surface. Use phased array.",
+    "**Very small parts and tight threads** without a special probe.",
+    "**New welds with strict acceptance of short flaws.** A code that asks for MT cannot be satisfied with ACFM without written agreement.",
+    "**Loose, blistered or metallic coatings.** Zinc or aluminium spray conducts current and changes the signal. Make a trial on a sample with the same coating."
+   ]
+  },
+  {
+   "id": "errors",
+   "h2": "Five errors that we would look for in a review",
+   "paragraphs": [
+    "A client without experience can check two things alone: is there a data file for each weld, and is there a function check at the start and at the end of the shift?"
+   ],
+   "bullets": [
+    "**Only one weld toe scanned.** The report says \"weld tested\". Ask for the file of both toes.",
+    "**No statement about missing areas.** Behind a bracket the probe did not fit.",
+    "**Depth reported with two decimals** and without error.",
+    "**Coating not measured.** 0 mm entered, 3 mm real.",
+    "**Grinding marks and weld repair zones** called cracks, or cracks called \"geometry\", without a second test."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Training and certification",
+   "paragraphs": [
+    "ACFM is a method with its own training. Schemes under ISO 9712 and company programs both exist; the Brazilian post names ISO 9712 with ABENDI or CEBRACI [1]. In the United States, employers usually certify under a [written practice](https://atlantisndt.com/ndt-written-practice-development) after SNT-TC-1A, which lets the employer define methods and hours [2].",
+    "A good way for a technician:",
+    "1. MT or eddy current Level II, with real crack experience.",
+    "2. ACFM course with practice on cracked welds, not only on slots.",
+    "3. Fifty hours beside an experienced operator.",
+    "4. Exam with hidden cracks and false signals.",
+    "5. Keep a private collection of screen pictures with the confirmed result. This is the best teacher.",
+    "The course is expensive, and the market for it is small in many cities. It makes sense for offshore, bridges and drilling tools. If you only test new shop welds, invest in phased array instead. For basics in MT, eddy current and Level III theory, Atlantis NDT offers online training."
+   ]
+  },
+  {
+   "id": "order",
+   "h2": "What to ask when you order ACFM",
+   "paragraphs": [
+    "Send photos of the painted weld and its access. Operators can tell from pictures whether their probe fits. Offers from several companies can be collected through a [service request](/request-service)."
+   ],
+   "bullets": [
+    "Which smallest crack can you find on my surface, and how did you prove it?",
+    "Which coating thickness is the limit for your probe?",
+    "Do you confirm all signals with MT, and is this in the price?",
+    "Do I receive raw files and a free viewer?",
+    "Who reviews the data, and within how many hours?",
+    "What is the plan if a crack deeper than 3 mm is found?"
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What does ACFM stand for?",
+   "a": "Alternating current field measurement. It is an electromagnetic method for cracks at the surface of metals."
+  },
+  {
+   "q": "Can ACFM test through paint?",
+   "a": "Yes, through some millimetres of non-conducting coating, if the thickness is known. Sensitivity drops with thickness."
+  },
+  {
+   "q": "Is ACFM better than magnetic particle testing?",
+   "a": "It is faster on painted welds and gives depth. MT is more sensitive to very small cracks on clean magnetic steel and much cheaper."
+  },
+  {
+   "q": "Does it find cracks below the surface?",
+   "a": "No, not in the normal use. Use ultrasonic testing for inner flaws."
+  },
+  {
+   "q": "Does it work on stainless steel and aluminium?",
+   "a": "Yes. The current goes deeper into these metals, so settings and sizing need care and a suitable sample."
+  },
+  {
+   "q": "Do I need a certificate?",
+   "a": "Customers ask for one. A 2026 offshore post required ACFM Level 2 under ISO 9712 [1]."
+  }
+ ],
+ "related": [
+  {
+   "label": "Magnetic particle testing guide",
+   "href": "/blog/magnetic-particle-testing-complete-guide"
+  },
+  {
+   "label": "Steel bridge NDT guide",
+   "href": "/blog/steel-bridge-ndt-inspection-nstm-t1-steel-guide"
+  },
+  {
+   "label": "Crane hook NDT guide",
+   "href": "/blog/overhead-crane-hook-ndt-inspection-guide"
+  },
+  {
+   "label": "NDT services in Macaé",
+   "href": "/ndt-services/macae-br"
+  }
+ ],
+ "references": [
+  {
+   "title": "Click Petróleo e Gás — Applus+ offshore inspector post in Macaé (16 November 2026)",
+   "url": "https://clickpetroleoegas.com.br/applus-abre-vaga-offshore-em-macae-para-tecnico-que-vai-procurar-trincas-e-vazamentos-a-bordo-com-uma-exigencia-atrelada-as-tubulacoes-que-conectam-o-fundo-do-mar-a-unidade-de-producao-caes/"
+  },
+  {
+   "title": "ASNT — Explaining employer-based certification programs (SNT-TC-1A)",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  }
+ ]
+}

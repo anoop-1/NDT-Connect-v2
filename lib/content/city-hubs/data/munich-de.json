@@ -1,0 +1,402 @@
+{
+ "slug": "munich-de",
+ "city": "Munich",
+ "region": "Bavaria",
+ "country": "Germany",
+ "countrySlug": "germany",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Munich: Aircraft Engines, Rockets, Laboratories and ISO 9712",
+ "metaTitle": "NDT Services in Munich | Engines, Space, ISO 9712",
+ "description": "NDT in Munich: engine part testing at MTU, rocket welds and carbon fibre in Ottobrunn, TUM research, EN 4179 and ISO 9712 certificates, pay and German rules.",
+ "quickAnswer": "Munich's NDT market is driven by **aerospace**. MTU looks for inspectors for **ultrasonic and eddy current testing of engine parts** under NAS 410 and DIN EN 4179 [1], and rocket builder Isar Aerospace tests metal, carbon fibre, bonds, welds and printed parts south-east of the city [2]. The Technical University has its own **Chair of Non-Destructive Testing** in Garching [3]. Pressure equipment follows BetrSichV [4] and radiography needs a licence [5]. StepStone gives a median salary of about **€43,800** for NDT inspectors in Munich [6].",
+ "keyFacts": [
+  {
+   "label": "Engine work",
+   "value": "UT and eddy current on engine components, MTU [1]"
+  },
+  {
+   "label": "Space work",
+   "value": "UT and PT Level 2, thermography training, Isar Aerospace [2]"
+  },
+  {
+   "label": "University",
+   "value": "TUM Chair of NDT, Garching [3]"
+  },
+  {
+   "label": "Typical pay",
+   "value": "€35,900 to €52,400 a year, median €43,800 [6]"
+  },
+  {
+   "label": "Pressure tests",
+   "value": "BetrSichV Annex 2 [4]"
+  },
+  {
+   "label": "Radiography",
+   "value": "Licence under section 12 StrlSchG [5]"
+  }
+ ],
+ "industries": [
+  "Aircraft engines",
+  "Space launch vehicles",
+  "Automotive and batteries",
+  "Testing laboratories and research",
+  "Pressure equipment and energy"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "A high-technology market, not a refinery market",
+   "paragraphs": [
+    "Most NDT cities live from oil, gas or ships. Munich does not. Its customers build engines, rockets, cars, machines and electronics, and many parts are small, expensive and tested in a laboratory and not on a scaffold.",
+    "For a service company this means less mass work and more questions about proof. A customer with 20 blades wants to know the smallest flaw you can find, in writing.",
+    "The region is also spread out. Engine work is in the north-west of the city, research in Garching in the north, space in Ottobrunn and Parsdorf in the south-east and east. Traffic on the ring road is a real cost, so place your laboratory with care."
+   ],
+   "table": {
+    "caption": "Who needs NDT around Munich",
+    "head": [
+     "Customer group",
+     "Typical parts",
+     "Main methods"
+    ],
+    "rows": [
+     [
+      "Engine makers and suppliers",
+      "Discs, blades, blisks, casings",
+      "Immersion UT, eddy current, FPI"
+     ],
+     [
+      "Space companies",
+      "Tanks, engine parts, carbon structures",
+      "PT, UT, thermography, X-ray"
+     ],
+     [
+      "Car industry",
+      "Castings, spot welds, battery cells",
+      "CT, X-ray, UT, eddy current"
+     ],
+     [
+      "Machine builders",
+      "Shafts, gears, welded frames",
+      "MT, UT, PT"
+     ],
+     [
+      "Buildings and bridges",
+      "Concrete, steel, anchors",
+      "Radar, ultrasonic echo, MT"
+     ],
+     [
+      "Heat and power plants",
+      "Boilers, steam pipe, vessels",
+      "UT, MT, RT, replica"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "engines",
+   "h2": "What an engine inspector does all day",
+   "paragraphs": [
+    "The posting for a quality inspector at MTU describes the work clearly. The person tests engine parts with ultrasound, in **immersion and contact technique**, and with **manual and automated eddy current**. The person reads A-, C- and D-scans, compares with the test instruction, decides if parts are free, and books deviations in the quality system [1].",
+    "Asked for are a finished trade in metal work, ideally **Level 1 or 2 in UT or ET to NAS 410 or DIN EN 4179**, a passed vision test, good German and English, and shift work, sometimes on Saturday. The first contract is for 12 months. Pay follows the collective agreement of the metal union IG Metall, with holiday and Christmas money and profit sharing [1].",
+    "What this teaches a candidate from another field:",
+    "More about the parts themselves is in our [guide to rotor inspection](/blog/jet-engine-rotor-inspection-ndt-guide)."
+   ],
+   "bullets": [
+    "A **trade** counts as much as the certificate. Milling, turning and tool making are good starts.",
+    "C-scan reading is the key skill. Weld experience alone is not enough.",
+    "Both languages are needed: instructions are often English, the shift speaks German.",
+    "The certificate belongs to the employer. EN 4179 approval ends when you leave."
+   ]
+  },
+  {
+   "id": "space",
+   "h2": "Rockets: mixed materials and first articles",
+   "paragraphs": [
+    "Isar Aerospace develops launch vehicles in Ottobrunn, with work in Parsdorf. An advertisement for an NDT inspector lists tests on **metals and non-metals**: carbon fibre, adhesive bonds, welds and additively made parts. Inspectors read drawings, choose the standard, calibrate, evaluate and plan **first article and special inspections**. UT and PT Level 2 to EN 4179 or ISO 9712 are welcome, and the company names infrared thermography as a method to be trained in. Beginners with strong results can apply [2].",
+    "This is another world than engine series production. In a series, the same part comes a thousand times. In a rocket company, the part of today did not exist last month.",
+    "For **printed parts**, penetrant testing on the rough surface gives much background. Computed tomography shows inner pores, but its resolution falls when the part becomes larger. Machining test samples from the same build plate is often the most honest check."
+   ],
+   "table": {
+    "caption": "Series work and development work compared",
+    "head": [
+     "Point",
+     "Engine series",
+     "Rocket development"
+    ],
+    "rows": [
+     [
+      "Instruction",
+      "Fixed, qualified",
+      "Often written by the inspector and engineer together"
+     ],
+     [
+      "Reference sample",
+      "Exists",
+      "Must be made"
+     ],
+     [
+      "Acceptance limit",
+      "Known",
+      "Discussed with design"
+     ],
+     [
+      "Volume",
+      "High",
+      "Low"
+     ],
+     [
+      "Change",
+      "Slow, controlled",
+      "Weekly"
+     ],
+     [
+      "Good for",
+      "People who like order",
+      "People who like open questions"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "composites",
+   "h2": "Carbon fibre and adhesive bonds",
+   "paragraphs": [
+    "Carbon parts fail in other ways than steel. Look for layers that separate, for pores, for foreign film left inside and for poor bonds.",
+    "No normal method can prove the **strength** of a bond. NDT can only show that there is contact and no gap. A so-called kissing bond, with contact and no strength, stays invisible. So surface preparation, witness samples and proof loads belong to the plan. A supplier who promises to \"test the strength\" with ultrasound should explain how."
+   ],
+   "bullets": [
+    "**Ultrasound** finds separated layers and pores well. Coupling with water must be allowed by design.",
+    "**Thermography** is quick on large thin skins. A flash or lamp warms the surface, and a camera shows places where the heat stays.",
+    "**Tap test** is simple and useful on honeycomb.",
+    "**X-ray** shows water and crushed core in honeycomb, but not flat separated layers."
+   ]
+  },
+  {
+   "id": "university",
+   "h2": "Research and students in Garching",
+   "paragraphs": [
+    "The Technical University of Munich runs a Chair of Non-Destructive Testing with its main address in Garching and branches in Pasing and Garching-Hochbrück. It works on material characterisation, on new materials and on automatic evaluation of large data sets with machine learning. Named methods include ultrasound, ground radar, X-ray computed tomography and eddy current. Students can write bachelor's and master's theses and work as assistants [3].",
+    "For companies this is useful in three ways:",
+    "1. **Difficult questions.** A thesis can study a problem that no service company can price.",
+    "2. **People.** A student who worked six months on your part is a good first engineer.",
+    "3. **Neutral opinion** when two laboratories disagree.",
+    "Do not use a university for a delivery that must be ready on Friday. The timetable of research is different, and test certificates to a standard are normally the work of an accredited laboratory."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "German rules in short",
+   "paragraphs": [
+    "**Pressure equipment in use** is tested under the Betriebssicherheitsverordnung. Annex 2 sets the longest times: for many vessels an external test every two years, with exceptions, an internal test every five years and a strength test every ten years; for piping five years [4]. An approved inspection body (ZÜS) does most of the larger tests. The owner fixes the actual period from a risk assessment, and it can be shorter.",
+    "**New equipment** above 0.5 bar follows the Pressure Equipment Directive [7]. Personnel for tests on permanent joints in the higher categories must be approved by a recognised third-party organisation [8]. An employer certificate alone is therefore not enough.",
+    "**Radiation.** Handling radioactive sources and running X-ray equipment need a licence or, for some devices, a notification, under section 12 of the Radiation Protection Act [5]. Each site with radiography needs a responsible protection officer with certified knowledge.",
+    "**Personnel.** ISO 9712 is the normal scheme for industry [9], and aerospace has EN 4179. The two are not exchangeable. In Germany the DGZfP trains and certifies in three levels, with exams valid for five years [10]."
+   ]
+  },
+  {
+   "id": "pay",
+   "h2": "Pay: what the numbers mean",
+   "paragraphs": [
+    "StepStone reports for NDT inspectors in Munich a range from **€35,900 to €52,400** a year with a median of **€43,800**, about €3,650 a month [6]. The figure is a statistic of the portal and may include assistants and small companies. A place with a collective agreement, as at MTU [1], can have extra money for shifts, holidays and profit.",
+    "**An example with our own numbers.** A Level 2 receives €46,000 basic. Shift extras add 8 percent, holiday and Christmas money 6 percent. Together about €52,400. A second offer pays €50,000 without extras and with 25 minutes less travel each way, about 180 hours a year. Which is better depends on what an hour is worth to you.",
+    "Munich is the most expensive large city in Germany for rent. Ask about company flats, the job ticket and remote days for report work before you compare with Leipzig or Hamburg.",
+    "For **service prices**, no public list exists. In our view, four things drive the invoice: travel, preparation of a reference sample, approval by a Level 3 and the form of the report. Ask for these as separate lines."
+   ]
+  },
+  {
+   "id": "career",
+   "h2": "Ways into NDT in Munich",
+   "paragraphs": [
+    "**Language.** In a laboratory English may be enough. In customer plants safety talks and permits are in German.",
+    "**Contracts.** A first contract of 12 months, as in the MTU advertisement [1], is common. Ask when the decision about a permanent contract is made, and who pays the training if you leave early.",
+    "Atlantis NDT offers online training for the basic theory in ultrasonic, magnetic, penetrant and radiographic testing. This prepares for a course, and does not replace the practical exam of a German certification body."
+   ],
+   "table": {
+    "caption": "Three starting points and a sensible plan",
+    "head": [
+     "You are",
+     "First step",
+     "Next step"
+    ],
+    "rows": [
+     [
+      "Skilled metal worker",
+      "Apply at an engine maker or supplier as inspector in training",
+      "EN 4179 Level 1, then Level 2 in UT or ET"
+     ],
+     [
+      "Student at TUM",
+      "Assistant job at the chair, thesis with a company",
+      "NDT engineer, later Level 3"
+     ],
+     [
+      "ISO 9712 technician from abroad",
+      "Recognise the certificate, German to B1 or B2",
+      "Service company, then special methods"
+     ],
+     [
+      "Laboratory worker in plastics",
+      "PT and thermography basics",
+      "Space or composites company"
+     ],
+     [
+      "Welder",
+      "MT and PT Level 2",
+      "UT Level 2 and weld supervision"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "suppliers",
+   "h2": "For small suppliers: how to become ready for an engine or space customer",
+   "paragraphs": [
+    "Upper Bavaria has hundreds of small machine shops. When one of them wins its first aerospace order, NDT is often the surprise.",
+    "1. Read which **standard and revision** the drawing names. An ISO 9712 laboratory is not automatically allowed.",
+    "2. Ask the customer if the test house must be **approved by them** or hold a Nadcap accreditation.",
+    "3. Plan the test **at the right step**. Penetrant after machining may need etching first. Ultrasound needs a simple shape, so test before the final contour.",
+    "4. Leave **extra material** and a place for the serial number.",
+    "5. Agree who decides on doubtful signs, and in how many days.",
+    "6. Keep the records for the time in the contract. It can be the life of the engine.",
+    "**An example with our own numbers.** A shop delivers 60 rings. FPI outside costs €35 each with four days of transport and waiting. An own line costs far more than €100,000 with approval, staff and water treatment. At 60 rings a month the outside way is right. At 3,000 rings the question becomes serious. Our [Nadcap and NAS 410 guide](/blog/aerospace-ndt-nadcap-nas-410-supplier-guide) explains the approval steps."
+   ]
+  },
+  {
+   "id": "automotive",
+   "h2": "Cars, castings and batteries",
+   "paragraphs": [
+    "Car production around Munich uses NDT inside the line, often without the name. **Eddy current** sorts bolts and shafts by hardness. **Ultrasound** checks spot welds in samples. **X-ray** machines look at aluminium castings in seconds, with software that marks pores. **Computed tomography** is used in development to measure inner shapes and to look into battery cells.",
+    "The questions are different from aerospace: cycle time, false rejects, connection to the plant software. A false reject rate of 2 percent at 4,000 parts a day means 80 good parts to be checked again by a person. Before you buy a system, ask for a trial with your own good and bad parts and count both kinds of error.",
+    "Batteries bring a special danger. A damaged cell can burn. A laboratory that scans cells needs a fire plan, a place to keep damaged cells and staff who know the smell of electrolyte."
+   ]
+  },
+  {
+   "id": "buildings",
+   "h2": "Buildings, underground railway and heat",
+   "paragraphs": [
+    "A city of this size has work in civil structures. Concrete is tested with radar and ultrasonic echo for reinforcement, thickness and voids. Steel bridges and escalator frames get MT and visual checks. Radiography inside the city is difficult, because people live next to the work, so phased array is often the better way.",
+    "Munich uses a large network of district heat and has many geothermal wells in the south of the region. Hot, salty water brings corrosion and scale. Ultrasonic thickness measurement at fixed points and camera inspection are the usual tools. Record the temperature, because hot steel gives a wrong reading if the sound speed is not corrected."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "Choosing an NDT partner in Munich",
+   "paragraphs": [
+    "Write a request with drawing, material, number of parts and acceptance rule. Several offers can be collected with one [service request](/request-service), and you may ask for a video call with the Level 3 before the order."
+   ],
+   "bullets": [
+    "For engine and space parts: EN 4179 or NAS 410 approval for **your** method, and a named responsible Level 3.",
+    "For pressure equipment: ISO 9712 and approval under the Pressure Equipment Directive [8].",
+    "For the laboratory: accreditation to ISO/IEC 17025 with the method in the annex, not only on the web page.",
+    "For X-ray: a copy of the licence and the name of the protection officer [5].",
+    "For composites: a sample panel with known separated layers in your lay-up.",
+    "For reports: language, digital format and time to delivery."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which NDT methods are most wanted in Munich?",
+   "a": "In aerospace ultrasonic, eddy current and penetrant testing. MTU asks for UT and ET [1], Isar Aerospace names UT, PT and thermography [2]."
+  },
+  {
+   "q": "Do I need ISO 9712 or EN 4179?",
+   "a": "EN 4179 or NAS 410 for aircraft and engine work, ISO 9712 for general industry and pressure equipment. Isar Aerospace accepts either [2]."
+  },
+  {
+   "q": "What does an NDT inspector earn in Munich?",
+   "a": "StepStone shows a median of about €43,800 a year and a range from €35,900 to €52,400 [6]. Shift extras and collective agreements can raise it."
+  },
+  {
+   "q": "Can I work without German?",
+   "a": "It is difficult. Both job advertisements we read ask for good German and also for English [1] [2]."
+  },
+  {
+   "q": "Does radiography need a licence in Bavaria?",
+   "a": "Yes, the federal Radiation Protection Act applies, with a licence or in some cases a notification [5]."
+  },
+  {
+   "q": "Can I study NDT in Munich?",
+   "a": "The TUM chair in Garching teaches it inside engineering courses and offers theses [3]. For technician certificates use a training centre such as those of DGZfP."
+  }
+ ],
+ "related": [
+  {
+   "label": "Jet engine rotor inspection",
+   "href": "/blog/jet-engine-rotor-inspection-ndt-guide"
+  },
+  {
+   "label": "Nadcap and NAS 410 supplier guide",
+   "href": "/blog/aerospace-ndt-nadcap-nas-410-supplier-guide"
+  },
+  {
+   "label": "NDT certification schemes compared",
+   "href": "/blog/ndt-certification-schemes-compared"
+  },
+  {
+   "label": "AI defect recognition in radiography",
+   "href": "/blog/ai-automated-defect-recognition-radiography-ndt"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Hamburg",
+   "href": "/ndt-services/hamburg-de"
+  },
+  {
+   "name": "Wilhelmshaven",
+   "href": "/ndt-services/wilhelmshaven-de"
+  },
+  {
+   "name": "London",
+   "href": "/ndt-services/london-uk"
+  },
+  {
+   "name": "Southampton",
+   "href": "/ndt-services/southampton-uk"
+  }
+ ],
+ "references": [
+  {
+   "title": "MTU Aero Engines — Quality inspector for ultrasonic and eddy current testing, Munich (job posting)",
+   "url": "https://mtuaero.dvinci-easy.com/en/jobs/60822/qualitatsprufer-zfp-fur-ultraschall-und-wirbelstromprufung-all-genders"
+  },
+  {
+   "title": "Arbeitnow — Isar Aerospace, NDT Inspector, Ottobrunn/Parsdorf (2026)",
+   "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/ndt-inspector-ottobrunn-bavaria-parsdorf-bavaria-484750"
+  },
+  {
+   "title": "Technical University of Munich — Chair of Non-destructive Testing (flyer)",
+   "url": "https://www.mae.ed.tum.de/fileadmin/w00bzp/zfp/2023/2025/Flyer_Lehrstuhl_Zerstoerungsfreie_Pruefung_EN.pdf"
+  },
+  {
+   "title": "Betriebssicherheitsverordnung (BetrSichV), Annex 2 — gesetze-im-internet.de",
+   "url": "https://www.gesetze-im-internet.de/betrsichv_2015/anhang_2.html"
+  },
+  {
+   "title": "Strahlenschutzgesetz (StrlSchG), section 12 — gesetze-im-internet.de",
+   "url": "https://www.gesetze-im-internet.de/strlschg/__12.html"
+  },
+  {
+   "title": "StepStone — Salary ZFP-Prüfer/in in Munich (October 2026)",
+   "url": "https://www.stepstone.de/gehalt/ZFP-Pruefer-in/city/Muenchen.html"
+  },
+  {
+   "title": "Directive 2014/68/EU (Pressure Equipment Directive), Article 1",
+   "url": "https://www.legislation.gov.uk/eudr/2014/68/article/1"
+  },
+  {
+   "title": "Directive 2014/68/EU, Annex I, points 3.1.2 and 3.1.3",
+   "url": "https://www.legislation.gov.uk/eudr/2014/68/annex/I/adopted"
+  },
+  {
+   "title": "ISO 9712:2021 — Qualification and certification of NDT personnel",
+   "url": "https://www.iso.org/standard/75614.html"
+  },
+  {
+   "title": "DGZfP — Training and certification to ISO 9712 (presentation, Kiwa)",
+   "url": "https://www.kiwa.com/globalassets/germany/training/2023/dgzfp-ausbildung-und-zertifizierung-nach-iso-9712-danne.pdf"
+  }
+ ]
+}

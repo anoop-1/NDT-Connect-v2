@@ -1,0 +1,376 @@
+{
+ "slug": "industrial-radiographer-radiation-dose-limits-alara-guide",
+ "title": "Industrial Radiographer Radiation Dose: Real Numbers, Limits and How to Lower It",
+ "metaTitle": "Radiographer Radiation Dose: Real Numbers and Limits",
+ "description": "How much radiation industrial radiographers really receive: Korean data from 13 offices, US and Indian limits, distance examples and a monthly dose review.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Radiation Safety",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "A normal year as an industrial radiographer gives a small dose. In a Korean study of 13 radiography offices, active workers received on average **1.14 to 1.40 mSv a year** between 2017 and 2019 [1]. But about one percent of the people had more than **10 mSv** and carried 10 to 16 percent of the total dose [1]. The legal limit is far higher: 50 mSv (5 rem) a year in the United States under 10 CFR Part 20, and in India **20 mSv** as a five-year average with a maximum of 30 in one year [2]. The aim is not to stay under the limit, but as low as reasonably possible.",
+ "keyTakeaways": [
+  "- Average dose is low; a few people and a few jobs make most of it.",
+  "- Distance is the strongest protection: double the distance, a quarter of the dose.",
+  "- Serious injuries come from sources that did not return, not from daily work.",
+  "- A survey meter after each exposure is the rule that saves hands.",
+  "- Review the five highest doses each month and change the job."
+ ],
+ "sections": [
+  {
+   "id": "numbers",
+   "h2": "What the real data show",
+   "paragraphs": [
+    "Most training slides show the limit and no real values. The Korean study is useful because it uses monthly readings of personal dosimeters.",
+    "Fewer than half of the registered people actually worked with radiation [1]. So a company that reports an \"average of 0.7 mSv\" may hide its real picture behind office staff. Ask for the average of **exposed** workers and for the highest value.",
+    "For comparison: people everywhere receive natural radiation of roughly 2 to 3 mSv a year, and more in some regions. So the average radiographer adds about half of what nature gives."
+   ],
+   "table": {
+    "caption": "Radiography workers in Korea, 2017 to 2019",
+    "head": [
+     "Value",
+     "Result [1]"
+    ],
+    "rows": [
+     [
+      "Average per registered worker",
+      "0.73, 0.74 and 0.53 mSv a year"
+     ],
+     [
+      "Average per worker who really did radiation work",
+      "1.40, 1.28 and 1.14 mSv a year"
+     ],
+     [
+      "Share of monthly readings below 0.5 mSv",
+      "80.7 percent"
+     ],
+     [
+      "Share between 0.5 and 1 mSv",
+      "13.2 percent"
+     ],
+     [
+      "Share above 1 mSv",
+      "6.1 percent"
+     ],
+     [
+      "Workers above 10 mSv in a year",
+      "20, 18 and 13 persons"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "limits",
+   "h2": "Limits in different countries",
+   "paragraphs": [
+    "In the US, lower limits apply to a declared pregnant worker and to persons under 18. Hands and skin have higher limits than the whole body, eyes have their own.",
+    "**Your own action level** should be much lower. The authors of the Korean study propose a constraint of about **5.15 mSv** a year, which would affect about five percent of the workers and lower the total dose clearly [1]. We think a monthly action level of 0.5 mSv is a good practical value: whoever is above it has a talk, not a punishment."
+   ],
+   "table": {
+    "caption": "Annual limits for the whole body",
+    "head": [
+     "Place",
+     "Limit",
+     "Note"
+    ],
+    "rows": [
+     [
+      "United States",
+      "50 mSv (5 rem) in a year",
+      "10 CFR Part 20; many companies set 20 mSv or less"
+     ],
+     [
+      "India",
+      "20 mSv average over five years, 30 mSv maximum in a year [2]",
+      "AERB"
+     ],
+     [
+      "Most other countries",
+      "20 mSv average over five years, 50 mSv maximum in a year",
+      "International recommendation"
+     ],
+     [
+      "Public, nearly everywhere",
+      "1 mSv in a year",
+      "Important for your barrier"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "distance",
+   "h2": "Time, distance, shielding: an example",
+   "paragraphs": [
+    "Iridium-192 gives about 4.8 mSv per hour at one metre for each 37 GBq (1 curie), as a rounded value from common tables. A source of 50 curies therefore gives about **240 mSv per hour at one metre** without collimator.",
+    "The table shows three things. First, a normal drive cable of 7 to 10 metres is short. Longer cables are cheap protection. Second, a **collimator** lowers the values outside the beam by a factor of 100 or more. Third, contact is another world: at one centimetre the value is 10,000 times higher than at one metre. A few seconds with a source in the hand destroy tissue.",
+    "The moment with the most dose in normal work is the **crank-out and return**, when the source travels unshielded. Fast and even cranking helps. Slow cranking \"to be careful\" gives more dose."
+   ],
+   "table": {
+    "caption": "Dose rate of a 50 curie Ir-192 source without collimator, our calculation",
+    "head": [
+     "Distance",
+     "Dose rate",
+     "Time until 1 mSv"
+    ],
+    "rows": [
+     [
+      "1 m",
+      "240 mSv/h",
+      "15 seconds"
+     ],
+     [
+      "5 m",
+      "9.6 mSv/h",
+      "6 minutes"
+     ],
+     [
+      "15 m",
+      "1.07 mSv/h",
+      "56 minutes"
+     ],
+     [
+      "50 m",
+      "0.096 mSv/h",
+      "10 hours"
+     ],
+     [
+      "100 m",
+      "0.024 mSv/h",
+      "42 hours"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "plan",
+   "h2": "Plan the barrier before the job, with numbers",
+   "paragraphs": [
+    "A barrier drawn by habit is either too small or closes half the plant. A short calculation takes five minutes. **An example with our own numbers:** 30 curies of iridium-192, collimator that reduces the free direction by a factor of 100, ten exposures of three minutes in one night.",
+    "1. Without collimator, one metre gives about 144 mSv per hour. With collimator, about 1.44 mSv per hour outside the beam.",
+    "2. At 10 metres this is 0.0144 mSv per hour.",
+    "3. The source is out for 30 minutes in total. So a person standing at 10 metres all night would receive about 0.007 mSv.",
+    "4. In the direction of the beam the full value counts, reduced only by the pipe and film. There the barrier must be much farther away, or a wall must stand behind the film.",
+    "5. The first and last seconds of each exposure, when the source is outside the collimator, are added.",
+    "The result is a plan with **two distances**, not one circle. Write it on the drawing, then confirm it with the survey meter during the first shot. If the reading does not fit the calculation, stop and find out why. Your license or national rule gives the values allowed at the boundary, and these come before our example."
+   ]
+  },
+  {
+   "id": "health",
+   "h2": "Dose units and health: the short version",
+   "paragraphs": [
+    "Many arguments on site come from mixed units. One **sievert** is 1,000 millisievert, and one millisievert is 1,000 microsievert. The old American unit is the **rem**: 1 rem is 10 mSv, and 100 millirem is 1 mSv.",
+    "There are two kinds of harm. **Tissue damage** such as burns needs a high dose in a short time and appears after hours to weeks. In radiography it comes from touching or carrying an unshielded source. **Cancer risk** is thought to grow slowly with total dose. At a few millisievert a year the additional risk is small compared with everyday risks, but it is not treated as zero. This is the reason for the principle \"as low as reasonably achievable\".",
+    "If skin becomes red some days after a night with a problem, do not wait. Tell the safety officer and a doctor at once that you work with radioactive sources. Doctors rarely see such burns and may think of heat or an insect bite."
+   ],
+   "table": {
+    "caption": "Quick conversion for reading a badge report",
+    "head": [
+     "Report says",
+     "In mSv"
+    ],
+    "rows": [
+     [
+      "10 mrem",
+      "0.1"
+     ],
+     [
+      "50 mrem",
+      "0.5"
+     ],
+     [
+      "100 mrem",
+      "1"
+     ],
+     [
+      "2 rem",
+      "20"
+     ],
+     [
+      "5 rem",
+      "50"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "who",
+   "h2": "Why a few people get much more",
+   "paragraphs": [
+    "When we look for reasons, we meet the same ones again and again:",
+    "1. **Small workshops and pipe racks** without space for distance.",
+    "2. **The good radiographer** who gets all difficult jobs.",
+    "3. **Old habits:** staying near the crank instead of walking away.",
+    "4. **No collimator** because it does not fit on small pipe.",
+    "5. **Weak source.** At the end of its life the time per shot is long and the team stays longer in the area. Dose per film is similar, but fatigue grows.",
+    "6. **Repeats.** Each bad film doubles the dose of this weld.",
+    "7. **Badge left in the wrong place,** in the truck beside the source. This gives false high values, and must be found out as well.",
+    "Point six is often forgotten: **film quality is dose protection.** A repeat rate of 8 percent instead of 3 means 5 percent more exposures for nothing."
+   ]
+  },
+  {
+   "id": "tools",
+   "h2": "Badge, alarm, meter: who does what",
+   "paragraphs": [
+    "US rules demand a personal dosimeter, a direct reading device and an alarming ratemeter for work outside permanent rooms, and at least two qualified persons [3]. A calibrated survey meter must be with the crew. Our [article on survey meter records](/blog/rt-survey-meter-calibration-records) explains the dates.",
+    "**The most important ten seconds of the job:** after each return, walk to the camera with the meter in front, check the camera and the guide tube to its end, then lock. People were injured because they trusted the crank counter. The meter knows; the counter guesses."
+   ],
+   "table": {
+    "caption": "Four devices and their job",
+    "head": [
+     "Device",
+     "Shows",
+     "Typical mistake"
+    ],
+    "rows": [
+     [
+      "Personal dosimeter (TLD, OSL)",
+      "Official dose of the month",
+      "Worn below the tool belt or forgotten"
+     ],
+     [
+      "Electronic or pocket dosimeter",
+      "Dose of the shift",
+      "Not written down"
+     ],
+     [
+      "Alarming ratemeter",
+      "Sound at high dose rate",
+      "Battery not tested"
+     ],
+     [
+      "Survey meter",
+      "Dose rate now",
+      "Not used after the last shot"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "stuck",
+   "h2": "When the source does not come back",
+   "paragraphs": [
+    "This is the event with real danger. The plan must be learned before:",
+    "Train it twice a year with a dummy. A team that has done it with cold hands at night does the right thing."
+   ],
+   "bullets": [
+    "Everybody leaves to the barrier. Count the people.",
+    "Do not pull harder more than the procedure allows, and do not go near.",
+    "Move the barrier farther out. Measure at the new line.",
+    "Call the radiation safety officer. One person talks, one watches the area.",
+    "Only trained persons with a plan, long tools and shielding recover the source.",
+    "Nobody touches a guide tube, however simple it looks.",
+    "Write times and positions of all people. Later the dose is calculated from this."
+   ]
+  },
+  {
+   "id": "law",
+   "h2": "Rules that lower dose in daily work",
+   "paragraphs": [
+    "The federal rules in the United States ask for training, written procedures, practical tests and a check of each radiographer in the field by the safety officer at least **every six months** [4]. India's leaflet for open sites recommends times with few people, a cordon with lights, and work under a certified radiographer [2]. Korea, Europe and Australia have similar systems.",
+    "Use the field check well. The officer should not only tick boxes, but measure where the crew stands during the shot. Moving the crew by five metres is free.",
+    "For women and men who plan a family, a fair company offers other work without discussion. Give this information at the start, so that nobody must ask in front of colleagues."
+   ]
+  },
+  {
+   "id": "replace",
+   "h2": "Sometimes the best dose is no dose",
+   "paragraphs": [
+    "Phased array with an encoder can replace radiography for many welds when the code permits. The crew then receives nothing. Our [guide to UT in lieu of RT](/blog/ultrasonic-testing-in-lieu-of-radiography) lists the conditions. Other choices: X-ray tube instead of isotope in shops, digital detectors with shorter time, and a shielded bunker for spools.",
+    "**An example with our own numbers:** a project has 2,000 welds. 1,400 are thick enough for phased array. If a weld in RT costs the crew 2 microsieverts on average, 2.8 mSv of team dose disappear. This is not much. But 1,400 night closings disappear as well, and with them 1,400 chances for an accident."
+   ]
+  },
+  {
+   "id": "month",
+   "h2": "A monthly review in half an hour",
+   "paragraphs": [
+    "1. Take the dose report. Sort from high to low.",
+    "2. Mark everybody above 0.5 mSv in the month.",
+    "3. Write beside each name the jobs of this month.",
+    "4. Compare badge with the sum of the daily readings. A difference of more than 30 percent needs an answer.",
+    "5. Look for one common reason: place, source, supervisor, repeat rate.",
+    "6. Decide one change and one date.",
+    "7. Tell the crew the result with thanks for the honest data.",
+    "**Never punish a high reading.** If people fear it, badges stay in the locker, and you become blind.",
+    "Keep dose records for the whole working life and longer. Workers have a right to a copy when they leave. New employers must ask for the dose of the current year. A radiation safety consultant or Level III can check the program once a year; Atlantis NDT offers consulting for procedures."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How much radiation does an industrial radiographer get per year?",
+   "a": "In the Korean study, workers with real radiation work had 1.14 to 1.40 mSv a year on average [1]. Individual values can be much higher."
+  },
+  {
+   "q": "Is this dangerous?",
+   "a": "Values around 1 mSv are lower than natural radiation in a year. The large danger is an accident with an unshielded source."
+  },
+  {
+   "q": "What is the annual limit in the USA?",
+   "a": "50 mSv, or 5 rem, for the whole body of an adult worker. Many companies use a lower internal limit."
+  },
+  {
+   "q": "What is the limit in India?",
+   "a": "20 mSv a year averaged over five years and not more than 30 mSv in one year [2]."
+  },
+  {
+   "q": "What protects best?",
+   "a": "Distance, a collimator and a survey meter after each exposure."
+  },
+  {
+   "q": "Can I get radiation from tested parts?",
+   "a": "No. Gamma or X-rays from radiography do not make the part radioactive."
+  }
+ ],
+ "related": [
+  {
+   "label": "Become an industrial radiographer",
+   "href": "/blog/how-to-become-an-industrial-radiographer-usa"
+  },
+  {
+   "label": "Survey meter calibration records",
+   "href": "/blog/rt-survey-meter-calibration-records"
+  },
+  {
+   "label": "UT in lieu of radiography",
+   "href": "/blog/ultrasonic-testing-in-lieu-of-radiography"
+  },
+  {
+   "label": "License reciprocity by state",
+   "href": "/blog/radiography-license-reciprocity-by-state"
+  }
+ ],
+ "references": [
+  {
+   "title": "Journal of the Korean Society of Radiology — Dose constraint for radiography testing workers (2024)",
+   "url": "https://koreascience.kr/article/JAKO202431849466149.page?lang=en"
+  },
+  {
+   "title": "AERB — Leaflet on open field radiography",
+   "url": "https://aerb.gov.in/images/PDF/Leaflet_NDE_Open-field-radiography.pdf"
+  },
+  {
+   "title": "eCFR — 10 CFR Part 34, Licenses for Industrial Radiography and Radiation Safety Requirements",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34"
+  },
+  {
+   "title": "eCFR — 10 CFR 34.43, Training (industrial radiography)",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34/subpart-D/section-34.43"
+  }
+ ]
+}

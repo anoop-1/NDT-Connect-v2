@@ -1,0 +1,373 @@
+{
+ "slug": "amusement-ride-ndt-inspection-requirements-by-state-guide",
+ "title": "Amusement Ride NDT Inspection: State Rules, Wall Thickness Tests and How to Prepare a Ride",
+ "metaTitle": "Amusement Ride NDT: State Rules and Test Methods",
+ "description": "Amusement ride NDT: Florida wall thickness rule for listed rides, South Carolina intervals, Illinois report contents, Ohio yearly check and ride preparation.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Industry Guides",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Amusement ride NDT in the United States is regulated by **states and manufacturers**, not by one federal rule. **Florida** requires nonvisual wall thickness testing of all sealed tubular parts on listed spinning and swinging rides, first on entry into the state and then **every five years**, by ASNT Level II or III technicians [1]. **South Carolina** publishes a list of rides that cannot operate without NDT, with periods from **six months or 1,000 hours** up to five years [2]. **Ohio** asks owners of towers and coasters for a yearly visual check of the structure and records for the life of the ride [3]. Manufacturer bulletins always come on top.",
+ "keyTakeaways": [
+  "- Check three sources for each ride: state rule, maker's bulletins and the ride's own history.",
+  "- Corrosion inside closed tubes is the danger that nobody sees from outside.",
+  "- Fatigue cracks start at weld ends, spindles, pins and seat brackets.",
+  "- Florida and South Carolina both name Level II or III personnel [1] [2].",
+  "- Take the ride apart and remove paint before the technician arrives."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why rides need NDT",
+   "paragraphs": [
+    "A ride is a crane that carries people and is built up and taken down thirty times a year. It sees three loads that a factory machine does not: changing passengers, transport on rough roads, and rain that runs into every tube.",
+    "The two main kinds of damage are different and need different tests:",
+    "**Fatigue.** Each cycle opens a small crack a little more. A ride with 100 cycles a day and 150 days a season collects 15,000 cycles a year, and each ride cycle can hold many swings. Cracks grow from weld ends, sharp corners, threads and holes.",
+    "**Hidden corrosion.** Water enters a square or round tube through a small hole, a bolt or a condensation cycle and stays. The paint outside looks perfect. The wall becomes thinner from inside until it breaks. Florida's rule looks exactly at this: **nonvisual** testing of the wall of **all sealed tubular components** on listed rides [1]. A visual check cannot satisfy it."
+   ]
+  },
+  {
+   "id": "florida",
+   "h2": "Florida: wall thickness of closed tubes",
+   "paragraphs": [
+    "Rule 5J-18.004 has two layers [1]. All rides get nondestructive testing at the points named by the maker and in bulletins, and a qualified inspector or professional engineer reports the results on the state's form. For a list of rides, the wall thickness test is added.",
+    "The dates [1]:",
+    "The owner must get the **thickness limits** from the maker. When the maker no longer exists or refuses, a licensed engineer sets them. A ride without the documents \"shall not be operated in Florida\" [1]. In practice, the missing limit value and not the test is what delays rides at the border. Ask the maker in winter."
+   ],
+   "table": {
+    "caption": "Florida's listed rides for tube wall testing [1]",
+    "head": [
+     "Maker",
+     "Rides named in the rule"
+    ],
+    "rows": [
+     [
+      "KMG",
+      "Fireball, Afterburner, Freakout, Fuerball, Wildclaw, Beach Party, Speed, Tango"
+     ],
+     [
+      "Technical Park",
+      "Chaos, Streetfighter, Dreamcatcher, High Energy, Pegasus, Delusion, Sky Fighter, Stinger, Extreme"
+     ],
+     [
+      "Zamperla",
+      "Discovery, Nitro, Powersurge"
+     ],
+     [
+      "Tivoli",
+      "Spin Out"
+     ],
+     [
+      "Confolding",
+      "Extreme"
+     ]
+    ]
+   },
+   "bullets": [
+    "Test when the ride **first enters** Florida, before the state inspection, then every five years.",
+    "If the ride was made after August 1, 2017, or all closed tubes were replaced after this date, the first test is due five years after manufacture or purchase.",
+    "If the maker publishes a schedule, this one counts instead."
+   ]
+  },
+  {
+   "id": "carolina",
+   "h2": "South Carolina: a list with periods",
+   "paragraphs": [
+    "The state publishes a list of rides that must have NDT before they may operate, done by a Level II or III under SNT-TC-1A. The report must show the **serial number** of the ride [2].",
+    "For adult Ferris wheels, the state wants the **journal spindles of the seats** tested by magnetic particle or X-ray. For all other rides it refers to bulletins, letters and manuals of the maker [2].",
+    "This list is useful outside South Carolina as well. If your ride is on it, a careful owner in any state will ask why."
+   ],
+   "table": {
+    "caption": "Examples from the South Carolina list [2]",
+    "head": [
+     "Period",
+     "Rides"
+    ],
+    "rows": [
+     [
+      "Every 6 months or 1,000 hours",
+      "Reverchon Explorer (Matterhorn)"
+     ],
+     [
+      "Yearly or every 2,000 hours",
+      "Arrow and Philadelphia Toboggan coasters"
+     ],
+     [
+      "Yearly",
+      "Chance Falling Star and Skywheel, Huss Enterprise, Wisdom Sizzler, Zamperla Crazy Bus and many others"
+     ],
+     [
+      "Every 2 years",
+      "A.R.M. Skymaster, Tivoli Scorpion"
+     ],
+     [
+      "Every 3 years",
+      "Adult Ferris wheels"
+     ],
+     [
+      "Every 5 years",
+      "Larson Super Loop and Ring of Fire, Venture parachute tower"
+     ],
+     [
+      "Yearly and every 5 years",
+      "Eyerly Monster, Octopus and Spider"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "illinois",
+   "h2": "Illinois: what the report must contain",
+   "paragraphs": [
+    "Illinois does not only ask for a test. Its Department of Labor describes the **report** and refuses it when something is missing. Each ride needs its own form or page [4]. This list is a very good template for every state:",
+    "1. Name of the ride and name of the company, the same as on the permit application.",
+    "2. Maker's name and **serial number, confirmed by the technician's signature**.",
+    "3. Date of the test.",
+    "4. A statement that names **each part** which the maker or the state board wants tested.",
+    "5. Numbers of the bulletins used.",
+    "6. The results.",
+    "7. Name, address and phone of the testing company.",
+    "8. Printed name, signature and ASNT level of the technician, who must be **Level II or III**.",
+    "Reports that are incomplete, blank in places, not readable or changed with correction fluid are not accepted [4]. When the maker had ordered an overhaul or new parts, papers for this must be in the permit application; for parts an invoice is enough [4].",
+    "Look at point 4 again. \"Ride tested, no defects\" is worthless. A useful report says: \"Sweep arms 1 to 6, inner weld, MT, no indications; seat spindle 4, crack 8 mm, rejected.\" If the technician sends a one-line letter, send it back the same day, because in May nobody has time to write it again."
+   ]
+  },
+  {
+   "id": "others",
+   "h2": "Ohio and other states",
+   "paragraphs": [
+    "Ohio's rule for intermediate rides, towers and coasters asks the owner for a **visual inspection of the structure every year**, with records kept for the life of the ride, and the state can stop a ride with an order [3]. NDT follows from the maker's instructions and the condition.",
+    "North Carolina, New Jersey, Pennsylvania, Maryland, Wisconsin and Arkansas have rules of their own. We do not repeat their details here, since they change; look at the state's current text before you travel. Some states leave the subject to insurers or cities.",
+    "**A simple method for a travelling show:** make one table with rides as rows and states of the season as columns. In each field write the test, the due date and the paper needed. Then plan all NDT to the **strictest** state of the tour. One full test in February is cheaper than three partial tests on fairgrounds."
+   ]
+  },
+  {
+   "id": "methods",
+   "h2": "Which method for which part",
+   "paragraphs": [
+    "**Where to measure a tube.** Water sits at the lowest point **in transport position** and in working position. These can be two places. Look at the ride folded on its trailer and mark the low points. Start with a scan along the lowest line, then go around the tube at the lowest value.",
+    "**An example with our own numbers.** A tube had 5.0 mm. Limit from the maker: 4.0 mm. Readings on the low line: 4.8, 4.7, 4.6, 3.7, 4.5. One point is below the limit. The average of 4.46 mm looks good and means nothing. The part stops here. The next steps are more points around the 3.7, then the engineer."
+   ],
+   "table": {
+    "caption": "Parts and suitable tests",
+    "head": [
+     "Part",
+     "Expected damage",
+     "Method"
+    ],
+    "rows": [
+     [
+      "Closed tubes of arms and sweeps",
+      "Inner corrosion",
+      "UT thickness, many points on the low side"
+     ],
+     [
+      "Weld ends on arms and hubs",
+      "Fatigue",
+      "MT, ACFM or eddy current on paint"
+     ],
+     [
+      "Spindles, pins, axles",
+      "Cracks at radius and holes",
+      "MT, UT from the end"
+     ],
+     [
+      "Aluminium seats and brackets",
+      "Cracks at bolts",
+      "PT, eddy current"
+     ],
+     [
+      "Slewing ring bolts",
+      "Thread cracks",
+      "UT from the bolt head"
+     ],
+     [
+      "Coaster track joints",
+      "Cracks, wear",
+      "Visual, MT, UT"
+     ],
+     [
+      "Wood coaster",
+      "Rot, loose bolts",
+      "Visual, probing, moisture"
+     ],
+     [
+      "Safety bars and locks",
+      "Wear, cracks",
+      "Measure, MT or PT"
+     ],
+     [
+      "Wire ropes",
+      "Broken wires",
+      "Visual, magnetic rope test"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "prepare",
+   "h2": "How to prepare a ride for the technician",
+   "paragraphs": [
+    "Half of the invoice is often waiting. The owner can shorten it:",
+    "1. **Papers on the table:** serial number, manuals, all bulletins, last NDT report, repair list.",
+    "2. **Point list.** Mark each NDT point of the maker on a drawing and with tape on the ride.",
+    "3. **Disassemble** pins and spindles. Clean off grease with solvent.",
+    "4. **Remove paint** at MT and PT points down to metal, about one inch to each side. Use a paint remover or fine disc. Coarse grinding and blasting close cracks.",
+    "5. **Remove padding and covers.** Florida asks for tests on parts hidden by padding in the yearly check [1].",
+    "6. Provide **power, lift, light and shade.** Fluorescent MT needs darkness, a tent helps.",
+    "7. Have a **mechanic** present who knows the ride.",
+    "8. Order **spare pins** before the test. A rejected pin on Thursday and an opening on Friday is a bad plan."
+   ]
+  },
+  {
+   "id": "cracks",
+   "h2": "When a crack is found",
+   "paragraphs": [
+    "Do not grind it away to \"see how deep it is\" before somebody has made photos and measured the length.",
+    "Ask for the reason. A crack from bad road transport needs another support on the trailer and not only a new weld."
+   ],
+   "bullets": [
+    "Stop the ride and tag it.",
+    "Photo with ruler, position, serial number.",
+    "Check the **same place on all other arms**. One crack is rarely alone.",
+    "Inform the maker and, when the rule says so, the state.",
+    "Repair only with a written procedure from the maker or an engineer. A welder's good will can create a harder and more dangerous place.",
+    "Test after repair, and again after the first weeks of operation."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Who may test, and how to check the technician",
+   "paragraphs": [
+    "Florida and South Carolina speak of ASNT **Level II or III** under SNT-TC-1A [1] [2]. In this system the employer certifies. So ask for the certificate, the **written practice**, the eye test of the year and the name of the responsible Level III. A one-person company needs an outside Level III for a system that can be trusted.",
+    "Experience on rides is not part of the certificate. Two good questions are: \"Which bulletins exist for this ride?\" and \"Show me a rejected part from the last season.\" A person who tests forty arms in two hours has not tested them.",
+    "**A state inspector and an NDT technician are different roles.** The first checks the whole ride and its papers, the second tests points. Neither replaces the daily check by the operator.",
+    "If you want to enter this field: MT, PT and UT thickness Level II cover most of the work, the season for it is winter, and customers stay for many years. Atlantis NDT has online theory courses for these methods."
+   ]
+  },
+  {
+   "id": "season",
+   "h2": "A yearly calendar for a ride owner",
+   "paragraphs": [
+    "Hour limits need an **hour meter** and a daily entry. South Carolina's period of 1,000 hours for one ride [2] can be over in the middle of a season: at ten hours a day it takes 100 days.",
+    "Keep all reports with the ride for life. When you sell, complete papers raise the price, and when you buy, missing papers are a reason to walk away. Quotes for winter testing can be collected through a [service request](/request-service)."
+   ],
+   "table": {
+    "caption": "Calendar for a show with a summer season",
+    "head": [
+     "Month",
+     "Work"
+    ],
+    "rows": [
+     [
+      "October",
+      "Wash, inspection with list, note noise and play"
+     ],
+     [
+      "November",
+      "Collect bulletins, ask makers for limits"
+     ],
+     [
+      "December to January",
+      "Disassemble, NDT, order parts"
+     ],
+     [
+      "February",
+      "Repairs, second NDT"
+     ],
+     [
+      "March",
+      "Assemble, function test with weights"
+     ],
+     [
+      "April",
+      "State inspection, papers into the trailer"
+     ],
+     [
+      "Season",
+      "Daily checks, NDT by hours for rides with hour limits"
+     ]
+    ]
+   }
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is NDT required by law for amusement rides?",
+   "a": "In several states yes, for certain rides. There is no single federal rule for all. Check the state and the maker's bulletins."
+  },
+  {
+   "q": "How often must a ride have NDT?",
+   "a": "From every six months to every five years, by ride and state. South Carolina's list shows typical periods [2], and Florida's wall test is every five years [1]."
+  },
+  {
+   "q": "Which method is used most?",
+   "a": "Magnetic particle testing for steel welds and pins, penetrant for aluminium, and ultrasonic thickness for closed tubes."
+  },
+  {
+   "q": "Can the test be done with paint on?",
+   "a": "MT and PT points should be free of paint. ACFM and eddy current work through thin paint if the maker and the state accept them."
+  },
+  {
+   "q": "Who can do the test?",
+   "a": "Florida and South Carolina ask for an ASNT Level II or III technician [1] [2]."
+  },
+  {
+   "q": "What if the maker is out of business?",
+   "a": "In Florida a licensed professional engineer sets the wall thickness limits [1]. This is good practice in other states too."
+  }
+ ],
+ "related": [
+  {
+   "label": "Magnetic particle testing guide",
+   "href": "/blog/magnetic-particle-testing-complete-guide"
+  },
+  {
+   "label": "ACFM through paint",
+   "href": "/blog/acfm-inspection-guide-crack-sizing-through-paint"
+  },
+  {
+   "label": "Crane hook inspection",
+   "href": "/blog/overhead-crane-hook-ndt-inspection-guide"
+  },
+  {
+   "label": "Written practice under SNT-TC-1A",
+   "href": "/blog/snt-tc-1a-written-practice-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "Florida Administrative Code 5J-18.004 — Nondestructive testing of amusement rides",
+   "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5J-18-004"
+  },
+  {
+   "title": "South Carolina LLR — List of rides that are required to have non-destructive testing",
+   "url": "https://llr.sc.gov/elevators/rides.aspx"
+  },
+  {
+   "title": "Ohio Administrative Code 901:9-1-04.1 — Yearly visual inspection by owners",
+   "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-901-9-1-04-1"
+  },
+  {
+   "title": "Illinois Department of Labor — Notice to non-destructive test companies and ride owners",
+   "url": "https://labor.illinois.gov/rides/notice-to-non-destructive-test-companies-and-ride-owners.html"
+  }
+ ]
+}

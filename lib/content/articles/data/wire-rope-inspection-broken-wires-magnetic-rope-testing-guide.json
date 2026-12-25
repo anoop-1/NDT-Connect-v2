@@ -1,0 +1,345 @@
+{
+ "slug": "wire-rope-inspection-broken-wires-magnetic-rope-testing-guide",
+ "title": "Wire Rope Inspection: OSHA Broken Wire Limits, Diameter Loss and Magnetic Rope Testing",
+ "metaTitle": "Wire Rope Inspection: OSHA Limits and Rope Testing",
+ "description": "Wire rope inspection for cranes: OSHA 1926.1413 shift, monthly and annual checks, broken wire counts, 5 percent diameter loss and magnetic rope testing.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Lifting Equipment",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "For construction cranes, OSHA 1926.1413 requires a visual check of wire ropes **each shift**, a documented check **each month** and a full-length inspection by a qualified person **at least every 12 months** [1]. A running rope reaches the broken wire limit with **6 broken wires spread in one rope lay, or 3 in one strand in one lay**; a rotation-resistant rope with **2 in six rope diameters or 4 in thirty**. A diameter loss of **more than 5 percent** is also a limit [1]. **Magnetic rope testing** finds broken wires and metal loss inside the rope that eyes and calipers cannot see.",
+ "keyTakeaways": [
+  "- Count broken wires per lay length, not per rope.",
+  "- Measure the diameter across the crowns, in two directions, at several places.",
+  "- Damage near end fittings has its own, stricter limits.",
+  "- Rotation-resistant ropes break inside first.",
+  "- Magnetic testing adds the inner view; it does not replace visual inspection."
+ ],
+ "sections": [
+  {
+   "id": "rule",
+   "h2": "What OSHA asks for",
+   "paragraphs": [
+    "The rule for cranes in construction, 29 CFR 1926.1413, has three levels [1]:",
+    "In the shift check, nobody must open the rope or lower the boom only for this purpose. In the annual check, the **whole length** is examined, with attention to places normally hidden, to reverse bends and to parts that run over sheaves. If the site makes this impossible, the inspection can move by up to six months for running ropes; standing ropes are checked at disassembly [1].",
+    "Lubricants that hide the rope from inspection are not allowed [1]. This small sentence is useful: a rope covered in black grease has **not** been inspected, whatever the form says.",
+    "Other places have other rules: general industry, slings, elevators, mines and ships. Use the text that fits your machine. The numbers here are for construction cranes."
+   ],
+   "table": {
+    "caption": "Three inspections compared",
+    "head": [
+     "Inspection",
+     "Who",
+     "When",
+     "Record"
+    ],
+    "rows": [
+     [
+      "Shift",
+      "Competent person",
+      "Before or during each shift with use",
+      "Not demanded in writing"
+     ],
+     [
+      "Monthly",
+      "Competent person",
+      "Each month in use",
+      "Yes"
+     ],
+     [
+      "Annual",
+      "Qualified person",
+      "At least every 12 months, full length",
+      "Yes"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "categories",
+   "h2": "Three categories of damage",
+   "paragraphs": [
+    "OSHA sorts damage in three groups with different consequences [1].",
+    "Joining two pieces by splicing to get a longer rope is forbidden. After cutting, at least **two wraps** must stay on the drum in the lowest position [1].",
+    "Why power line contact is so serious: current makes small melted and hardened spots inside. The rope looks normal and breaks later under normal load."
+   ],
+   "table": {
+    "caption": "Categories and consequences",
+    "head": [
+     "Category",
+     "Examples",
+     "What must happen"
+    ],
+    "rows": [
+     [
+      "I",
+      "Kinks, crushing, birdcage, core coming out, strong corrosion, heat or arc damage, bad end fittings",
+      "Competent person decides at once whether it is a hazard; if yes, no use until replaced or the damaged part is cut off"
+     ],
+     [
+      "II",
+      "Broken wires over the limit, diameter loss over 5 percent",
+      "No use until the maker's criteria are met, or rope replaced or cut"
+     ],
+     [
+      "III",
+      "Core damage in rotation-resistant rope, contact with a power line, broken strand",
+      "No use until replaced; after power line contact no repair"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "count",
+   "h2": "How to count broken wires",
+   "paragraphs": [
+    "**Step 1: find the lay length.** One lay is the length in which a strand goes once around the rope. Lay paper on the rope, rub with a crayon, count six strand marks for a six-strand rope and measure. For most ropes it is roughly six to seven times the diameter.",
+    "**Step 2: search the worst place.** Clean with a brush. Bend the rope slightly without load, if possible, so that broken ends stand up. Move a wooden stick or a rag along the rope, never the bare hand.",
+    "**Step 3: count in one lay.** Count all broken wires in this length and also the highest number in one strand.",
+    "**An example with our own numbers.** A 3/4 inch running rope has a lay of 4.9 inches. In the worst lay we count 5 broken wires: two in strand A, one each in C, D and E. The total is below 6, and no strand has 3. The rope may stay, but we write the place, shorten the interval and count again after a week. If the next check finds a third wire in strand A, the rope goes.",
+    "Wires that break in the **valley** between two strands are more serious than those on the crown. Crown breaks come from wear on sheaves. Valley breaks show that strands press on each other and the core is failing."
+   ],
+   "table": {
+    "caption": "Limits for broken wires under OSHA 1926.1413 [1]",
+    "head": [
+     "Rope",
+     "Limit"
+    ],
+    "rows": [
+     [
+      "Running rope",
+      "6 spread in one lay, or 3 in one strand in one lay"
+     ],
+     [
+      "Rotation-resistant",
+      "2 in six rope diameters, or 4 in thirty rope diameters"
+     ],
+     [
+      "Pendant or standing rope",
+      "More than 2 in one lay away from the end, or more than 1 in one lay at an end fitting"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "diameter",
+   "h2": "Measuring the diameter correctly",
+   "paragraphs": [
+    "Use a caliper with wide jaws, so that it rests on the **crowns** of two opposite strands. A narrow jaw falls into the valley and shows too little. Measure at each place twice, turned by 90 degrees, under light tension.",
+    "New ropes are normally a little thicker than the nominal value. So a rope of nominal 1 inch may start with 1.03. OSHA compares with the **nominal** diameter: more than 5 percent loss means below 0.95 inch [1]. A careful owner also writes down the real value after the first days of use and follows the trend from there.",
+    "Reading the loss:"
+   ],
+   "bullets": [
+    "**Even loss over the length:** normal wear and stretching.",
+    "**Sudden local loss:** core has failed. This is urgent even at 3 percent.",
+    "**Local increase:** birdcage or swelling by rust.",
+    "**Oval shape:** crushing on the drum."
+   ]
+  },
+  {
+   "id": "mrt",
+   "h2": "How magnetic rope testing works",
+   "paragraphs": [
+    "Magnetic rope testing, also called electromagnetic rope testing, sends a strong magnetic field from permanent magnets through a short length of rope. The rope moves through the head at walking speed or faster. Sensors measure two things:",
+    "**LMA, loss of metallic area.** The total magnetic flow in the rope falls when steel is missing. Wear and rust over some length appear as a slow change in percent.",
+    "**LF, local fault.** At a broken wire the field leaves the rope and gives a short peak.",
+    "Limits are important. The head needs some length to average, so a short deep loss appears smaller than it is. The last few feet at a socket cannot pass through the head. Stainless ropes of austenitic steel do not work. The number of broken wires is an estimate, since two breaks close together give one peak.",
+    "**Calibration of LMA:** take a reading with and without a steel rod of known area laid along the rope. For a rope with 200 square millimetres, a rod of 10 square millimetres should change the signal by 5 percent."
+   ],
+   "table": {
+    "caption": "What each test sees",
+    "head": [
+     "Damage",
+     "Eyes",
+     "Caliper",
+     "Magnetic: LMA",
+     "Magnetic: LF"
+    ],
+    "rows": [
+     [
+      "Broken wire outside",
+      "Yes",
+      "No",
+      "Hardly",
+      "Yes"
+     ],
+     [
+      "Broken wire inside",
+      "No",
+      "No",
+      "Hardly",
+      "Yes"
+     ],
+     [
+      "Outside wear",
+      "Partly",
+      "Yes",
+      "Yes",
+      "No"
+     ],
+     [
+      "Inside corrosion",
+      "No",
+      "Partly",
+      "Yes",
+      "Noise increases"
+     ],
+     [
+      "Kink, crushing",
+      "Yes",
+      "Yes",
+      "Partly",
+      "Partly"
+     ],
+     [
+      "Bad lubrication",
+      "Yes",
+      "No",
+      "No",
+      "No"
+     ],
+     [
+      "Loose socket",
+      "Partly",
+      "No",
+      "No",
+      "No"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "when",
+   "h2": "When is it worth the money?",
+   "paragraphs": [
+    "Magnetic testing is normal for mine hoists, ropeways, long bridge cables, offshore cranes and mooring ropes. For a small truck crane, a new rope is often cheaper than the test.",
+    "**An example with our own numbers.** An offshore crane has 600 metres of 38 mm rope. New rope with change costs about $45,000 and two days of standstill. The yearly test costs $4,000. If the test safely extends the use from four to six years, the owner pays in twelve years two ropes less one, plus tests, and saves money. More important, a rope with inner rust is found in year two and not by an accident.",
+    "Reasons to order a test:",
+    "**Take a first record when the rope is new.** All later records are compared with this one. A first test after five years shows the condition but no trend."
+   ],
+   "bullets": [
+    "You cannot see the core, and the rope works in salt, dust or water.",
+    "Rope is rotation-resistant, with many inner strands.",
+    "Changing the rope needs a long stop.",
+    "The rope is overloaded once and you want to know its condition.",
+    "The insurer or class society asks."
+   ]
+  },
+  {
+   "id": "places",
+   "h2": "Where ropes die",
+   "paragraphs": [
+    "OSHA names places that need special attention: rotation-resistant ropes, boom hoist ropes at reverse bends, crossover and pickup points on the drum, ends, and rope lying on saddles or equalizer sheaves with little movement [1]. We add practical hints:",
+    "1. **Pickup points.** When the same load is lifted at the same height daily, the same place lies on the sheave edge.",
+    "2. **Equalizer sheave.** It hardly turns, so everybody forgets it. Water stays there. Move the rope to see the contact line.",
+    "3. **Drum flange.** Each layer climbs here and is pressed.",
+    "4. **End termination.** Cut off some feet at a fixed time and make a new end. This moves all other bad places as well.",
+    "5. **Behind covers.** Open them once a month.",
+    "Check the **sheave** together with the rope. A groove gauge shows if the groove is too narrow or worn. A new rope in an old groove is damaged in weeks."
+   ]
+  },
+  {
+   "id": "life",
+   "h2": "Lubrication, storage and installation",
+   "paragraphs": [
+    "Many ropes are lost before the first load. Three points deserve a place in the inspection plan.",
+    "**Storage.** Keep the reel off the ground, covered but with air. Condensation under a plastic sheet rusts a new rope from outside within one winter. Turn the reel sometimes so that the grease does not run to one side.",
+    "**Installation.** Unwind the rope from a turning reel. If it is pulled off over the side of a standing reel, each turn puts a twist into it, and the twist becomes a kink. Wind the first layer onto the drum tight and close, under some tension. Run the crane several times with a light load before the first full lift.",
+    "**Lubrication.** The grease from the factory lasts for a time and not for the whole life. Clean first, then use a product thin enough to reach the core. Under OSHA, lubricants must not make the inspection harder [1], so ask the supplier for a clear product.",
+    "A dry rope makes a sound on the sheave, and red dust appears between the strands. This dust is fine rust from wires rubbing on each other. It is a sign that inner wires are already losing metal, and a good reason to order a magnetic test or to replace the rope."
+   ]
+  },
+  {
+   "id": "record",
+   "h2": "A record that can be read",
+   "paragraphs": [
+    "Place the values of the last five checks in one line. The number of broken wires usually grows slowly and then very fast. When it doubles between two checks, do not wait for the limit.",
+    "**Discarded rope:** cut it into pieces, so that it does not return as a sling. Open one piece from the worst place and look at the core. It is free training for your people and shows whether your inspection was right."
+   ],
+   "bullets": [
+    "Crane, rope position, reel number, construction, diameter, date of installation",
+    "Hours or cycles since then",
+    "Diameter at five fixed places, two directions",
+    "Highest number of broken wires in one lay, and in one strand, with place",
+    "Condition of lubrication, ends, sheaves, drum",
+    "Magnetic test file with date and speed",
+    "Decision, name, date of next check"
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Who does it",
+   "paragraphs": [
+    "OSHA separates the **competent person** for shift and month from the **qualified person** for the year [1]. The company names both. A magnetic rope tester has special training with the instrument, often from its maker, and certification by the employer or under a national scheme. Ask for sample records with an opened rope beside them. The best proof of skill is a prediction that was checked with a knife.",
+    "For hooks and frames of the same crane, use MT and visual tests; our [crane hook guide](/blog/overhead-crane-hook-ndt-inspection-guide) has the limits. Atlantis NDT offers training in magnetic methods. To find a rope tester, send diameter, length, construction and location with a [service request](/request-service)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How many broken wires are allowed in a crane rope?",
+   "a": "Under OSHA 1926.1413, a running rope reaches the limit with 6 spread broken wires in one lay or 3 in one strand in one lay [1]. Other rope types have lower limits."
+  },
+  {
+   "q": "How often must a wire rope be inspected?",
+   "a": "Each shift, each month with a record, and at least every 12 months over the full length for construction cranes [1]."
+  },
+  {
+   "q": "How much diameter loss is allowed?",
+   "a": "More than 5 percent below nominal is a Category II deficiency [1]."
+  },
+  {
+   "q": "Can a rope be used after touching a power line?",
+   "a": "No. It must be replaced, and repair is prohibited [1]."
+  },
+  {
+   "q": "Is magnetic rope testing required?",
+   "a": "The OSHA rule for construction cranes is based on visual checks and measurements. Other rules, for example for mines, ropeways or offshore, can ask for it."
+  },
+  {
+   "q": "Can I test a rope with ultrasound?",
+   "a": "Not usefully for the free length. Many small wires scatter the sound. Ultrasound helps for sockets and pins."
+  }
+ ],
+ "related": [
+  {
+   "label": "Crane hook and frame inspection",
+   "href": "/blog/overhead-crane-hook-ndt-inspection-guide"
+  },
+  {
+   "label": "Magnetic particle testing guide",
+   "href": "/blog/magnetic-particle-testing-complete-guide"
+  },
+  {
+   "label": "Amusement ride NDT rules",
+   "href": "/blog/amusement-ride-ndt-inspection-requirements-by-state-guide"
+  },
+  {
+   "label": "Steel bridge NDT guide",
+   "href": "/blog/steel-bridge-ndt-inspection-nstm-t1-steel-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "OSHA — 29 CFR 1926.1413, Wire rope: inspection",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1413"
+  }
+ ]
+}
