@@ -1,0 +1,46 @@
+{
+  "id": "buyers",
+  "from": "NDT-Connect <info@ndt-connect.com>",
+  "reply_to": "info@ndt-connect.com",
+  "required": [
+    "company",
+    "area"
+  ],
+  "why_you_get_this": "You are receiving this because this address is a published business contact for your company. If you do nothing, you will get at most two follow-ups, at least 10 days apart.",
+  "steps": [
+    {
+      "wait_days": 0,
+      "subject": "Finding inspection and testing companies in [[area]]",
+      "body": [
+        "Hello [[company]] team,",
+        "I work with NDT-Connect, a site where companies that need inspection find companies that provide it. If you ever need weld inspection, thickness readings or other nondestructive testing in [[area]], it may save you some searching.",
+        "You can browse providers by location and method.\n[Find an inspection company](https://ndt-connect.com/find-providers?utm_source=ses&utm_medium=email&utm_campaign=buyers&utm_content=email1)",
+        "You can also post what you need: the method, the place and the date. Posting is free for asset owners and manufacturers, and no card is required.\n[Post an inspection request](https://ndt-connect.com/request-service?utm_source=ses&utm_medium=email&utm_campaign=buyers&utm_content=email1)",
+        "If you have a question, just reply. I read the replies.",
+        "Regards,\nSathya\nSales Manager, NDT-Connect"
+      ]
+    },
+    {
+      "wait_days": 10,
+      "subject": "What should an NDT inspection cost?",
+      "body": [
+        "Hello [[company]] team,",
+        "I wrote recently about finding inspection companies on NDT-Connect. If you are planning a budget or checking a quote, these two free pages may help.",
+        "[Estimate an inspection cost](https://ndt-connect.com/tools/inspection-cost-estimator?utm_source=ses&utm_medium=email&utm_campaign=buyers&utm_content=email2)",
+        "[Choose a test method for your part or weld](https://ndt-connect.com/tools/ndt-method-selector?utm_source=ses&utm_medium=email&utm_campaign=buyers&utm_content=email2)",
+        "Regards,\nSathya\nSales Manager, NDT-Connect"
+      ]
+    },
+    {
+      "wait_days": 10,
+      "subject": "Last note about NDT-Connect",
+      "body": [
+        "Hello [[company]] team,",
+        "This is my last email about NDT-Connect. When you next need an inspection in [[area]], you can post the request for free and compare the companies that answer.",
+        "[Post an inspection request](https://ndt-connect.com/request-service?utm_source=ses&utm_medium=email&utm_campaign=buyers&utm_content=email3)",
+        "If someone else in your company arranges inspections, please forward this to them. Otherwise there is nothing you need to do, and I will not write again about this.",
+        "Regards,\nSathya\nSales Manager, NDT-Connect"
+      ]
+    }
+  ]
+}
