@@ -1,0 +1,31 @@
+{
+  "id": "us-providers",
+  "from": "NDT-Connect <hello@ndt-connect.com>",
+  "reply_to": "info@ndt-connect.com",
+  "required": ["company", "state"],
+  "why_you_get_this": "You are receiving this because this address is published as a business contact for your company. If you do nothing, you will get at most one follow-up.",
+  "steps": [
+    {
+      "wait_days": 0,
+      "subject": "A free provider profile for [[company]]",
+      "body": [
+        "Hello [[company]] team,",
+        "I run NDT-Connect, a directory where asset owners, contractors and shipyards look for inspection and testing companies. I am writing because your company offers inspection services in [[state]] and I would like you to be listed.",
+        "A provider profile is free. You add your services, qualifications and the areas you cover, and clients can contact you through the site.\n[Create your provider profile](https://ndt-connect.com/register?role=provider&utm_source=ses&utm_medium=email&utm_campaign=us-providers&utm_content=intro)",
+        "The same account includes free software for running an inspection business: quotes on your own letterhead, jobs, inspection reports, invoices, and email reminders before certificates and calibrations expire.\n[See what is included](https://ndt-connect.com/free-erp?utm_source=ses&utm_medium=email&utm_campaign=us-providers&utm_content=intro)",
+        "If you have a question, just reply. I read the replies.",
+        "Regards,\nAnoop Rayavarapu\nNDT-Connect"
+      ]
+    },
+    {
+      "wait_days": 8,
+      "subject": "Free certificate and calibration reminders for [[company]]",
+      "body": [
+        "Hello [[company]] team,",
+        "I wrote last week about a free provider profile on NDT-Connect. This is my only follow-up.",
+        "If a listing is not useful right now, the reminders may be. Add your technicians' certificates and your equipment calibrations, and you get an email before each one expires. It is free and needs no credit card.\n[Set up reminders](https://ndt-connect.com/free-erp?utm_source=ses&utm_medium=email&utm_campaign=us-providers&utm_content=followup)",
+        "Regards,\nAnoop Rayavarapu\nNDT-Connect"
+      ]
+    }
+  ]
+}

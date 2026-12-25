@@ -1,0 +1,31 @@
+{
+  "id": "training-enquirers",
+  "from": "NDT-Connect <hello@ndt-connect.com>",
+  "reply_to": "info@ndt-connect.com",
+  "required": ["first_name"],
+  "why_you_get_this": "You are receiving this because you contacted Atlantis NDT, which owns NDT-Connect, about NDT training. If you do nothing, you will get at most one follow-up.",
+  "steps": [
+    {
+      "wait_days": 0,
+      "subject": "Free tools for your NDT certification",
+      "body": [
+        "Hi [[first_name]],",
+        "You contacted Atlantis NDT this year about NDT training. We also run NDT-Connect, a free site for people who work in NDT or are starting out, and two parts of it may help you.",
+        "Compare training: courses, costs and qualification routes by city, including schools other than ours.\n[Browse NDT training](https://ndt-connect.com/training?utm_source=ses&utm_medium=email&utm_campaign=training-enquirers&utm_content=intro)",
+        "Track your certificates: save each method, level and expiry date, and turn on email reminders that start 30 days before a certificate expires.\n[Create a free inspector account](https://ndt-connect.com/register?role=inspector&utm_source=ses&utm_medium=email&utm_campaign=training-enquirers&utm_content=intro)",
+        "Still have a question about training? Reply to this email and I will help.",
+        "Regards,\nAnoop Rayavarapu\nAtlantis NDT and NDT-Connect"
+      ]
+    },
+    {
+      "wait_days": 8,
+      "subject": "Are you still looking at NDT training?",
+      "body": [
+        "Hi [[first_name]],",
+        "A short follow-up, and my last one. If you are still deciding on NDT training, reply with the method and level you want and I will tell you which route fits.",
+        "If you are already certified, you can keep your certificates and expiry reminders in one place for free.\n[See the certificate manager](https://ndt-connect.com/free-tools/certificate-manager?utm_source=ses&utm_medium=email&utm_campaign=training-enquirers&utm_content=followup)",
+        "Regards,\nAnoop Rayavarapu\nAtlantis NDT and NDT-Connect"
+      ]
+    }
+  ]
+}

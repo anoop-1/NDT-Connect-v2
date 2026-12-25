@@ -1,0 +1,190 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: NDT-Connect email campaigns on Amazon SES. Deploys paused; nothing sends until a campaign is resumed.
+
+Parameters:
+  ConfigSet: {Type: String, Default: outreach}
+  ContactList: {Type: String, Default: ndt-connect-outreach}
+  Topic: {Type: String, Description: Name of the NDT-Connect topic in the SES contact list}
+  EventsTopicArn: {Type: String, Description: SNS topic that receives SES events}
+  SendingDomain: {Type: String, Default: ndt-connect.com}
+  AlertEmail: {Type: String, Description: Where automatic-pause alerts go}
+  DailyCap: {Type: Number, Default: 20, MinValue: 1, MaxValue: 100, Description: Emails a day across all campaigns}
+  PerRun: {Type: Number, Default: 2, MinValue: 1, MaxValue: 10, Description: Emails per campaign in each run}
+
+Resources:
+  Table:
+    Type: AWS::DynamoDB::Table
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - {AttributeName: pk, AttributeType: S}
+        - {AttributeName: sk, AttributeType: S}
+      KeySchema:
+        - {AttributeName: pk, KeyType: HASH}
+        - {AttributeName: sk, KeyType: RANGE}
+      PointInTimeRecoverySpecification: {PointInTimeRecoveryEnabled: true}
+
+  AlertTopic:
+    Type: AWS::SNS::Topic
+    Properties:
+      Subscription:
+        - {Protocol: email, Endpoint: !Ref AlertEmail}
+
+  SenderLogs:
+    Type: AWS::Logs::LogGroup
+    Properties: {LogGroupName: !Sub "/ndt-email/${AWS::StackName}/sender", RetentionInDays: 90}
+  EventsLogs:
+    Type: AWS::Logs::LogGroup
+    Properties: {LogGroupName: !Sub "/ndt-email/${AWS::StackName}/events", RetentionInDays: 90}
+
+  SenderRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument: &lambda
+        Version: "2012-10-17"
+        Statement: [{Effect: Allow, Principal: {Service: lambda.amazonaws.com}, Action: "sts:AssumeRole"}]
+      Policies:
+        - PolicyName: sender
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: "ses:SendEmail"
+                Resource:
+                  - !Sub "arn:${AWS::Partition}:ses:${AWS::Region}:${AWS::AccountId}:identity/${SendingDomain}"
+                  - !Sub "arn:${AWS::Partition}:ses:${AWS::Region}:${AWS::AccountId}:configuration-set/${ConfigSet}"
+                  - !Sub "arn:${AWS::Partition}:ses:${AWS::Region}:${AWS::AccountId}:contact-list/${ContactList}"
+              - Effect: Allow
+                Action: "ses:GetContact"
+                Resource: !Sub "arn:${AWS::Partition}:ses:${AWS::Region}:${AWS::AccountId}:contact-list/${ContactList}"
+              - Effect: Allow
+                Action: ["dynamodb:GetItem", "dynamodb:Query", "dynamodb:UpdateItem"]
+                Resource: !GetAtt Table.Arn
+              - {Effect: Allow, Action: "sns:Publish", Resource: !Ref AlertTopic}
+              - Effect: Allow
+                Action: ["logs:CreateLogStream", "logs:PutLogEvents"]
+                Resource: !GetAtt SenderLogs.Arn
+
+  EventsRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument: *lambda
+      Policies:
+        - PolicyName: events
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: ["dynamodb:GetItem", "dynamodb:PutItem", "dynamodb:UpdateItem"]
+                Resource: !GetAtt Table.Arn
+              - {Effect: Allow, Action: "sns:Publish", Resource: !Ref AlertTopic}
+              - Effect: Allow
+                Action: ["logs:CreateLogStream", "logs:PutLogEvents"]
+                Resource: !GetAtt EventsLogs.Arn
+
+  Sender:
+    Type: AWS::Lambda::Function
+    Properties:
+      Runtime: python3.13
+      Handler: sender.handler
+      Code: ./src
+      Role: !GetAtt SenderRole.Arn
+      Timeout: 120
+      MemorySize: 256
+      LoggingConfig: {LogGroup: !Ref SenderLogs}
+      Environment:
+        Variables:
+          TABLE: !Ref Table
+          ALERT_TOPIC: !Ref AlertTopic
+          CONFIG_SET: !Ref ConfigSet
+          CONTACT_LIST: !Ref ContactList
+          TOPIC: !Ref Topic
+          DAILY_CAP: !Ref DailyCap
+          PER_RUN: !Ref PerRun
+
+  Events:
+    Type: AWS::Lambda::Function
+    Properties:
+      Runtime: python3.13
+      Handler: events.handler
+      Code: ./src
+      Role: !GetAtt EventsRole.Arn
+      Timeout: 30
+      MemorySize: 256
+      LoggingConfig: {LogGroup: !Ref EventsLogs}
+      Environment:
+        Variables:
+          TABLE: !Ref Table
+          ALERT_TOPIC: !Ref AlertTopic
+
+  EventsPermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      Action: lambda:InvokeFunction
+      FunctionName: !Ref Events
+      Principal: sns.amazonaws.com
+      SourceArn: !Ref EventsTopicArn
+  EventsSubscription:
+    Type: AWS::SNS::Subscription
+    DependsOn: EventsPermission
+    Properties: {TopicArn: !Ref EventsTopicArn, Protocol: lambda, Endpoint: !GetAtt Events.Arn}
+
+  ScheduleRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement: [{Effect: Allow, Principal: {Service: scheduler.amazonaws.com}, Action: "sts:AssumeRole"}]
+      Policies:
+        - PolicyName: invoke
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement: [{Effect: Allow, Action: "lambda:InvokeFunction", Resource: !GetAtt Sender.Arn}]
+  Schedule:
+    Type: AWS::Scheduler::Schedule
+    Properties:
+      Description: Every 30 minutes, 9:00 to 15:30 Houston time, Monday to Friday
+      ScheduleExpression: cron(0/30 9-15 ? * MON-FRI *)
+      ScheduleExpressionTimezone: America/Chicago
+      FlexibleTimeWindow: {Mode: FLEXIBLE, MaximumWindowInMinutes: 10}
+      Target:
+        Arn: !GetAtt Sender.Arn
+        RoleArn: !GetAtt ScheduleRole.Arn
+        RetryPolicy: {MaximumRetryAttempts: 0}
+
+  SenderErrors:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmDescription: The campaign sender failed. Check its log.
+      Namespace: AWS/Lambda
+      MetricName: Errors
+      Dimensions: [{Name: FunctionName, Value: !Ref Sender}]
+      Statistic: Sum
+      Period: 300
+      EvaluationPeriods: 1
+      Threshold: 1
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      TreatMissingData: notBreaching
+      AlarmActions: [!Ref AlertTopic]
+  EventsErrors:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      Namespace: AWS/Lambda
+      MetricName: Errors
+      Statistic: Sum
+      Period: 300
+      EvaluationPeriods: 1
+      Threshold: 1
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      TreatMissingData: notBreaching
+      AlarmActions: [!Ref AlertTopic]
+      AlarmDescription: Bounce and complaint handling failed. Pause the campaigns and check its log.
+      Dimensions: [{Name: FunctionName, Value: !Ref Events}]
+
+Outputs:
+  Table: {Value: !Ref Table}
+  ConfigSet: {Value: !Ref ConfigSet}
+  ContactList: {Value: !Ref ContactList}
+  Topic: {Value: !Ref Topic}
