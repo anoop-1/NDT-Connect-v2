@@ -21,6 +21,7 @@ import {
   Wrench, Award, ArrowRight, Building2,
 } from 'lucide-react';
 import type { GeneratedContent } from '@/lib/seo/generate-page-content';
+import { RATE_SOURCES } from '@/lib/content/published-rates';
 
 // ----------------------------------------------------------------------------
 // 1. LocalMarketOverview
@@ -136,8 +137,9 @@ export function LocalPricingBreakdown({
           </table>
         </div>
         <p className="mt-3 text-xs text-slate-500">
-          Effective multiplier vs national base: ×{data.multiplier.toFixed(2)} ·
-          transport surcharge band: {data.surchargeBand}.
+          Sources, checked December 2026:{' '}
+          <a href={RATE_SOURCES.industrialImaging.url} target="_blank" rel="noopener noreferrer" className="underline">{RATE_SOURCES.industrialImaging.name}</a>;{' '}
+          <a href={RATE_SOURCES.ndtIntel.url} target="_blank" rel="noopener noreferrer" className="underline">{RATE_SOURCES.ndtIntel.name}</a>.
         </p>
       </CardContent>
     </Card>

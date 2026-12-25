@@ -6,7 +6,7 @@ import { ArrowRight, DollarSign, MapPin } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'NDT Inspection Cost Guide (2026) | Rates by Method & City',
   description:
-    'What does NDT inspection cost? Typical 2026 rates by method — UT, RT, MT, PT, ET, PAUT — and by city, plus the cost drivers that move the price. Free, no signup.',
+    'What does NDT inspection cost? Published 2026 US rates by method, with sources, plus the cost drivers that move the price. Free, no signup.',
   keywords: ['NDT inspection cost', 'NDT cost guide', 'UT inspection cost', 'radiography cost', 'PAUT cost', 'NDT rates', 'NDT price'],
   openGraph: { title: 'NDT Inspection Cost Guide — Rates by Method & City', description: 'Typical NDT inspection rates by method and city, plus the cost drivers.', url: 'https://ndt-connect.com/cost-guide', type: 'website' },
   alternates: { canonical: 'https://ndt-connect.com/cost-guide' },
@@ -51,14 +51,14 @@ export default function CostGuideHubPage() {
       <h1 className="text-3xl md:text-4xl font-bold text-primary mb-4 flex items-center gap-2"><DollarSign className="h-7 w-7" /> NDT Inspection Cost Guide</h1>
       <p className="text-muted-foreground mb-8 max-w-2xl">
         What an NDT inspection costs depends on the method, scope, location, access and certification level. Use the
-        per-city, per-method cost guides below, or read the methodology-backed <Link href="/learn/ndt-inspection-cost-index" className="text-primary underline">NDT inspection cost index</Link>.
+        per-city, per-method cost guides below, or read the sourced <Link href="/learn/ndt-inspection-cost-index" className="text-primary underline">NDT inspection cost index</Link>.
       </p>
 
       <section className="mb-12">
         <h2 className="text-2xl font-bold text-foreground mb-5">By method</h2>
         <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
           {METHODS.map(([slug, label]) => (
-            <Link key={slug} href={`/cost-guide/${REP_CITY}/${slug}`} className="group">
+            <Link key={slug} href={slug === 'eddy-current-testing' ? '/blog/ndt-inspection-cost-guide' : `/cost-guide/${REP_CITY}/${slug}`} className="group">
               <Card className="h-full transition-colors hover:border-primary">
                 <CardContent className="pt-6">
                   <span className="font-semibold text-foreground group-hover:text-primary">{label} cost</span>

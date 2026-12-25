@@ -57,7 +57,7 @@ const FAQ_GROUPS = [
   {
     category: 'Cost & hiring',
     items: [
-      { question: 'How much does NDT inspection cost?', answer: 'Cost depends on method, scope, location, access and urgency — roughly $125-$375/hr for visual up to $400-$1,300/hr for phased array. Use the cost estimator or see the inspection cost index, or post a job for real quotes.' },
+      { question: 'How much does NDT inspection cost?', answer: 'Cost depends on method, scope, location, access and urgency — published 2026 US guides run from $65-$150/hr for visual to $125-$250/hr for phased array. Use the cost estimator or see the inspection cost index, or post a job for real quotes.' },
       { question: 'How do I choose the right NDT provider?', answer: 'Verify accreditations (ISO/IEC 17020, API Q1 where applicable), personnel certifications, calibrated equipment with traceable records, and adequate insurance. Quote the same scope to 2-3 providers and compare on price basis, certification and availability.' },
       { question: 'How fast can I get quotes?', answer: 'For a clearly defined scope, vetted providers typically quote within 24-48 hours.' },
       { question: 'What industries does NDT Connect serve?', answer: 'Oil & gas, aerospace, power generation, manufacturing, marine & offshore, construction, mining, automotive and more. See the industries section for method and code detail per sector.' },

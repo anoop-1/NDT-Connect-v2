@@ -95,23 +95,6 @@ export default async function LearnAuthoredPage({ params }: Props) {
       distribution: [{ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: 'https://ndt-connect.com/api/datasets/city-wages' }],
     });
   }
-  if (params.slug === 'ndt-inspection-cost-index') {
-    schema.push({
-      '@context': 'https://schema.org',
-      '@type': 'Dataset',
-      name: 'US NDT Inspection Cost Index (2026)',
-      description:
-        'Typical US NDT inspection rates for 2026 by method (UT, PAUT, RT, MT, PT, ET, VT) with regional tier multipliers and cost drivers.',
-      url: pageUrl,
-      creator: { '@type': 'Organization', name: 'NDT Connect', url: 'https://ndt-connect.com' },
-      spatialCoverage: 'United States',
-      temporalCoverage: '2026',
-      keywords: ['NDT inspection cost', 'NDT rates', 'UT cost', 'PAUT cost', 'radiography price', 'NDT price list'],
-      license: 'https://creativecommons.org/licenses/by/4.0/',
-      distribution: [{ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: 'https://ndt-connect.com/api/datasets/cost-index' }],
-    });
-  }
-
   return (
     <ContentPage
       title={l.metaTitle}

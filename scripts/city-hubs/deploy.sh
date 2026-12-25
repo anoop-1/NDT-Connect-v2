@@ -2,6 +2,8 @@
 # One-command city hub deploy (run on the build VM from anywhere):
 #   1) regenerate index + validate  2) sync into ~/erpbuild + build  3) ship release to VPS (:3002)
 #   4) regenerate nginx slug snippet from data/*.json  5) smoke test  6) submit new URLs (Indexing API + IndexNow)
+# COST_GUIDE=1 also routes the corrected /cost-guide pages and cost index to the side-car (owner approval needed;
+#   once approved, pass it on every later deploy, because the nginx file is regenerated each time).
 # Usage: VPS_KEY=~/work/vpskey scripts/city-hubs/deploy.sh <release-label> [slug ...to submit]
 set -euo pipefail
 R="$(cd "$(dirname "$0")/../.." && pwd)"; B=~/erpbuild; KEY=${VPS_KEY:-~/work/vpskey}; VPS=root@148.230.122.172
@@ -14,8 +16,10 @@ if ls lib/content/compare-hubs/data/*.json >/dev/null 2>&1; then CITY_DIR=lib/co
 if ls lib/content/articles/data/*.json >/dev/null 2>&1; then CITY_DIR=lib/content/articles/data python3 scripts/city-hubs/validate.py; fi
 if ls lib/content/glossary-hubs/data/*.json >/dev/null 2>&1; then CITY_DIR=lib/content/glossary-hubs/data python3 scripts/city-hubs/validate.py; fi
 if ls lib/content/dt-hubs/data/*.json >/dev/null 2>&1; then CITY_DIR=lib/content/dt-hubs/data python3 scripts/city-hubs/validate.py; fi
-rsync -a --delete "$R/lib/" $B/lib/; rsync -a --delete "$R/components/" $B/components/
-for d in erp free-erp buyers-guide ndt-leaders ndt-locations; do rsync -a --delete "$R/app/$d/" $B/app/$d/; done
+rsync -a --delete "$R/lib/" $B/lib/; rsync -a --delete "$R/components/" $B/components/; rsync -a "$R/data/" $B/data/
+mkdir -p "$B/app/learn" && rsync -a --delete "$R/app/learn/[slug]" "$B/app/learn/"
+mkdir -p "$B/app/api/datasets" && rsync -a --delete "$R/app/api/datasets/cost-index" "$B/app/api/datasets/"
+for d in erp free-erp buyers-guide ndt-leaders ndt-locations cost-guide; do rsync -a --delete "$R/app/$d/" $B/app/$d/; done
 rsync -a --delete "$R/app/api/erp/" $B/app/api/erp/
 rm -rf $B/app/ndt-services && cp -r "$R/sidecar-routes/ndt-services" $B/app/ndt-services
 rm -rf $B/app/training && cp -r "$R/sidecar-routes/training" $B/app/training
@@ -32,7 +36,7 @@ SLUGS=$(python3 -c "import glob,json,os;print('|'.join(sorted(json.load(open(f))
 TSLUGS=$(python3 -c "import glob,json,os;print('|'.join(sorted(json.load(open(f))['slug'] for f in glob.glob('$R/lib/content/training-hubs/data/*.json'))) or 'none-yet')")
 CSLUGS=$(python3 -c "import glob,json,os;print('|'.join(sorted(json.load(open(f))['slug'] for f in glob.glob('$R/lib/content/compare-hubs/data/*.json'))) or 'none-yet')")
 python3 - "$R/lib/content/sidecar-manifest.json" > /tmp/ndt-sidecar-extra.conf <<'PY'
-import json,sys
+import glob,json,os,sys
 m=json.load(open(sys.argv[1]))
 px="""    proxy_pass http://127.0.0.1:3002;
     proxy_http_version 1.1;
@@ -43,6 +47,15 @@ px="""    proxy_pass http://127.0.0.1:3002;
 print("# Side-car lead tools hub + new tools + Anoop Rayavarapu articles + guides sitemap. Regenerated on each deploy.")
 print("location = /tools {\n"+px+"\n}")
 print("location = /sitemap-guides.xml {\n"+px+"\n}")
+# Corrected cost pages. Opt-in (COST_GUIDE=1) because they replace main-app pages: needs the owner's approval.
+if os.environ.get('COST_GUIDE') == '1':
+    root=os.path.expanduser('~/erpbuild/.next/server/app/cost-guide')
+    pages=[f[len(root)+1:-5].split('/') for f in glob.glob(root+'/*/*.html')]
+    if not pages: sys.exit('no built cost-guide pages')
+    print("location = /cost-guide {\n"+px+"\n}")
+    print("location = /api/datasets/cost-index {\n"+px+"\n}")
+    print("location = /learn/ndt-inspection-cost-index {\n"+px+"\n}")
+    print("location ~ ^/cost-guide/("+"|".join(sorted({c for c,_ in pages}))+")/("+"|".join(sorted({m for _,m in pages}))+")$ {\n"+px+"\n}")
 if m['tools']: print("location ~ ^/tools/("+"|".join(m['tools'])+")$ {\n"+px+"\n}")
 if m['blog']: print("location ~ ^/blog/("+"|".join(m['blog'])+")$ {\n"+px+"\n}")
 if m.get('glossary'): print("location ~ ^/glossary/("+"|".join(m['glossary'])+")$ {\n"+px+"\n}")

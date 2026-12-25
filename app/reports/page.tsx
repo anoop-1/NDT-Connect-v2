@@ -23,7 +23,7 @@ const reports = [
   {
     title: 'NDT Inspection Cost Index (2026)',
     href: '/learn/ndt-inspection-cost-index',
-    desc: 'Typical US NDT inspection rates by method with regional tier multipliers and the five factors that move the price.',
+    desc: 'Published US NDT inspection rates by method, with sources, regional ranges and common add-ons.',
     csv: '/api/datasets/cost-index',
     csvLabel: 'Cost index (CSV)',
   },

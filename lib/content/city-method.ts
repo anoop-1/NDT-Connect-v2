@@ -26,7 +26,7 @@
 //   localMarketOverview    — paragraph using industries + facilities + region
 //   whyMethodMatters       — method × dominant industry narrative
 //   regionalCodeReqs       — local code authorities × method standards
-//   pricingBreakdown       — line-item rate card seeded by tier multiplier
+//   pricingBreakdown       — published US ranges with sources
 //   localProviders         — placeholder list (real provider directory wires
 //                            in later via providerLookup)
 //   certificationPath      — ASNT / AWS / API certification context per region
@@ -39,6 +39,7 @@
 // JSX uncluttered and makes the composer unit-testable in isolation.
 
 import type { City } from '@/data/cities';
+import { PUBLISHED_ADDONS, formatRate, publishedRate, rateScopeNote, regionalLevel2Range } from '@/lib/content/published-rates';
 
 // ----------------------------------------------------------------------------
 // Method profile — richer per-method data than the existing METHODS / METHOD_COSTS
@@ -51,13 +52,6 @@ export interface MethodProfile {
   name: string;             // full display name
   abbreviation: string;     // alias for code, used by existing route copy
   family: 'volumetric' | 'surface' | 'subsurface';
-  baseHourlyLow: number;
-  baseHourlyMid: number;
-  baseHourlyHigh: number;
-  dayRateMid: number;       // typical 8-hour day rate
-  equipmentSurcharge: number; // typical $/day for instrument package
-  travelMobilisation: number; // typical $/trip mobilisation
-  certPremium: { lvl2: number; lvl3: number };
   primaryStandards: string[];
   secondaryStandards: string[];
   defectsDetected: string[];
@@ -72,9 +66,6 @@ export const METHOD_PROFILES: Record<string, MethodProfile> = {
     slug: 'ultrasonic-testing',
     code: 'UT', name: 'Ultrasonic Testing', abbreviation: 'UT',
     family: 'volumetric',
-    baseHourlyLow: 225, baseHourlyMid: 425, baseHourlyHigh: 700,
-    dayRateMid: 3200, equipmentSurcharge: 285, travelMobilisation: 425,
-    certPremium: { lvl2: 0, lvl3: 0.18 },
     primaryStandards: ['ASME Section V Article 4', 'ASTM E164', 'ASTM E2375'],
     secondaryStandards: ['ISO 16810', 'AWS D1.1 Section 6 Part F', 'API 510 Appendix C', 'API 570 Section 5'],
     defectsDetected: ['planar lack-of-fusion', 'mid-wall hydrogen blistering', 'fatigue-crack initiation', 'corrosion thinning', 'lamination'],
@@ -87,9 +78,6 @@ export const METHOD_PROFILES: Record<string, MethodProfile> = {
     slug: 'radiographic-testing',
     code: 'RT', name: 'Radiographic Testing', abbreviation: 'RT',
     family: 'volumetric',
-    baseHourlyLow: 400, baseHourlyMid: 700, baseHourlyHigh: 1200,
-    dayRateMid: 5400, equipmentSurcharge: 640, travelMobilisation: 825,
-    certPremium: { lvl2: 0, lvl3: 0.22 },
     primaryStandards: ['ASME Section V Article 2', 'API 1104 Section 11', 'ASTM E94'],
     secondaryStandards: ['ISO 17636-1', 'ISO 17636-2 (digital)', 'ASTM E1032', 'NRC 10 CFR 34'],
     defectsDetected: ['volumetric porosity', 'slag inclusions', 'incomplete penetration', 'burn-through', 'tungsten inclusions in GTAW'],
@@ -102,9 +90,6 @@ export const METHOD_PROFILES: Record<string, MethodProfile> = {
     slug: 'magnetic-particle-testing',
     code: 'MT', name: 'Magnetic Particle Testing', abbreviation: 'MT',
     family: 'surface',
-    baseHourlyLow: 175, baseHourlyMid: 325, baseHourlyHigh: 550,
-    dayRateMid: 2400, equipmentSurcharge: 95, travelMobilisation: 325,
-    certPremium: { lvl2: 0, lvl3: 0.15 },
     primaryStandards: ['ASTM E709', 'ASTM E1444', 'ASME Section V Article 7'],
     secondaryStandards: ['ISO 9934-1', 'AWS D1.1 Section 6 Part E', 'NAVSEA T9074-AS-GIB'],
     defectsDetected: ['surface fatigue cracks', 'forging laps', 'casting cold shuts', 'grinding burns', 'sub-surface porosity within 6mm'],
@@ -117,9 +102,6 @@ export const METHOD_PROFILES: Record<string, MethodProfile> = {
     slug: 'penetrant-testing',
     code: 'PT', name: 'Liquid Penetrant Testing', abbreviation: 'PT',
     family: 'surface',
-    baseHourlyLow: 175, baseHourlyMid: 325, baseHourlyHigh: 525,
-    dayRateMid: 2300, equipmentSurcharge: 70, travelMobilisation: 295,
-    certPremium: { lvl2: 0, lvl3: 0.14 },
     primaryStandards: ['ASTM E165', 'ASTM E1417', 'ASME Section V Article 6'],
     secondaryStandards: ['ISO 3452-1', 'AMS 2644 Type I', 'NAS 410'],
     defectsDetected: ['hairline surface cracks', 'leak-path pinholes', 'machining tears', 'casting cold shuts', 'stress-corrosion cracking on austenitic'],
@@ -132,9 +114,6 @@ export const METHOD_PROFILES: Record<string, MethodProfile> = {
     slug: 'visual-testing',
     code: 'VT', name: 'Visual Testing', abbreviation: 'VT',
     family: 'surface',
-    baseHourlyLow: 125, baseHourlyMid: 225, baseHourlyHigh: 375,
-    dayRateMid: 1700, equipmentSurcharge: 45, travelMobilisation: 235,
-    certPremium: { lvl2: 0, lvl3: 0.12 },
     primaryStandards: ['AWS D1.1 Section 6', 'ASME Section V Article 9', 'API 510 Section 5'],
     secondaryStandards: ['ISO 17637', 'API 570 Section 6', 'API 653 Section 6'],
     defectsDetected: ['weld profile non-conformance', 'surface corrosion', 'coating breakdown', 'mechanical damage', 'misalignment'],
@@ -147,9 +126,6 @@ export const METHOD_PROFILES: Record<string, MethodProfile> = {
     slug: 'phased-array-ut',
     code: 'PAUT', name: 'Phased Array Ultrasonic Testing', abbreviation: 'PAUT',
     family: 'volumetric',
-    baseHourlyLow: 400, baseHourlyMid: 725, baseHourlyHigh: 1300,
-    dayRateMid: 5650, equipmentSurcharge: 720, travelMobilisation: 525,
-    certPremium: { lvl2: 0.08, lvl3: 0.24 },
     primaryStandards: ['ASME Section V Mandatory Appendix VII', 'ISO 13588', 'ISO 19285'],
     secondaryStandards: ['ASTM E2491', 'DNV-ST-F101 (offshore)', 'API 1104 Annex A'],
     defectsDetected: ['planar lack-of-fusion', 'crack-like indications', 'corrosion mapping', 'composite delamination', 'HIC blistering'],
@@ -162,9 +138,6 @@ export const METHOD_PROFILES: Record<string, MethodProfile> = {
     slug: 'eddy-current-testing',
     code: 'ET', name: 'Eddy Current Testing', abbreviation: 'ET',
     family: 'subsurface',
-    baseHourlyLow: 240, baseHourlyMid: 460, baseHourlyHigh: 780,
-    dayRateMid: 3400, equipmentSurcharge: 320, travelMobilisation: 380,
-    certPremium: { lvl2: 0, lvl3: 0.17 },
     primaryStandards: ['ASTM E309', 'ASTM E2884', 'ASME Section V Article 8'],
     secondaryStandards: ['ISO 15549', 'NAS 410', 'EN 4179 (aerospace)'],
     defectsDetected: ['heat-exchanger tube wall loss', 'fastener-hole cracking on aluminium', 'coating thickness variation', 'conductivity drift'],
@@ -299,9 +272,9 @@ const CODE_PARAGRAPH_OPENERS = [
 ];
 
 const PRICING_OPENERS = [
-  'A representative line-item rate card', 'A defensible pricing breakdown',
-  'A field-anchored cost build-up', 'A procurement-ready rate decomposition',
-  'A typical bid sheet decomposition', 'A scope-priced rate stack',
+  'A first budget', 'An early cost estimate',
+  'A planning figure', 'A budget estimate',
+  'A rough price check', 'A starting budget',
 ];
 
 const CASE_STUDY_OPENERS = [
@@ -320,15 +293,6 @@ const CERT_OPENERS = [
 // Pricing helpers
 // ----------------------------------------------------------------------------
 
-function tierMultiplier(tier: number): number {
-  switch (tier) {
-    case 1: return 1.18;
-    case 2: return 1.0;
-    case 3: return 0.9;
-    case 4: default: return 0.85;
-  }
-}
-
 export interface PricingLine {
   label: string;
   amount: string;
@@ -336,20 +300,20 @@ export interface PricingLine {
 }
 
 export function pricingLines(city: City, method: MethodProfile): PricingLine[] {
-  const m = tierMultiplier(city.tier);
-  const labour = Math.round(method.baseHourlyMid * m);
-  const equip = Math.round(method.equipmentSurcharge * m);
-  const travel = Math.round(method.travelMobilisation * m);
-  const lvl3Hourly = Math.round(method.baseHourlyMid * m * (1 + method.certPremium.lvl3));
-  const dayRate = Math.round(method.dayRateMid * m);
-  const lvl2Hourly = Math.round(method.baseHourlyMid * m * (1 + method.certPremium.lvl2));
+  const rate = publishedRate(method.slug);
+  const regional = regionalLevel2Range(city);
   return [
-    { label: 'Hourly labour (Level II)', amount: `$${lvl2Hourly}/hr`, detail: 'standard programme rate, single inspector' },
-    { label: 'Hourly labour (Level III sign-off)', amount: `$${lvl3Hourly}/hr`, detail: 'procedure qualification & disposition authority' },
-    { label: 'Equipment surcharge', amount: `$${equip}/day`, detail: `${method.typicalEquipment[0]} package` },
-    { label: 'Mobilisation', amount: `$${travel}/trip`, detail: `inbound to ${city.name} site, includes per-diem cap` },
-    { label: 'Full-day rate', amount: `$${dayRate}/day`, detail: '8 hours, ≤30 km from base' },
-    { label: 'Night-shift / turnaround uplift', amount: '+25–40%', detail: `applied to ${labour}/hr base for outage windows` },
+    ...(rate
+      ? [
+          { label: `${method.code}, published US range`, amount: formatRate(rate), detail: 'lowest to highest hourly figure in the two guides' },
+          { label: 'Industrial Imaging price list', amount: rate.industrialImaging, detail: 'October 2026' },
+          { label: 'NDTIntel rate guide', amount: rate.ndtIntel, detail: '2026 edition' },
+        ]
+      : []),
+    ...(regional
+      ? [{ label: `Level II technician, ${regional.label.replace(/^the /, '')}`, amount: formatRate(regional), detail: 'NDTIntel, all methods' }]
+      : []),
+    ...PUBLISHED_ADDONS,
   ];
 }
 
@@ -410,7 +374,7 @@ function localMarketOverview(city: City, method: MethodProfile, seed: number): C
     `${opener} ${city.name}, ${city.state} ${driver} ${ind1.toLowerCase()} ` +
     `and ${ind2.toLowerCase()}${ind3 ? ', with secondary load from ' + ind3.toLowerCase() : ''}. ` +
     `${city.name} sits in ${regionN}, with ${popBand} feeding a ${tierAdj} contractor pool. ` +
-    `That mix is what places ${city.name} in the Tier-${city.tier} labour band for ${method.code}.`;
+    `That mix shapes local demand for ${method.code}.`;
 
   const p2 =
     `Local operators ${facVerb} ${facList}. These named gates set the cadence for ${method.code} ` +
@@ -498,21 +462,17 @@ function regionalCodeReqs(city: City, method: MethodProfile, seed: number): Cont
 
 function pricingBreakdown(city: City, method: MethodProfile, seed: number): ContentBlock {
   const opener = pick(seed, 'price-open', PRICING_OPENERS);
-  const m = tierMultiplier(city.tier);
   const lines = pricingLines(city, method);
-  const total = lines.find((l) => l.label.startsWith('Full-day'))?.amount ?? '';
+  const rate = publishedRate(method.slug);
 
   const p1 =
-    `${opener} for ${method.code} work in ${city.name} starts from a national base band of ` +
-    `$${method.baseHourlyLow}–$${method.baseHourlyHigh}/hr and applies the Tier-${city.tier} ` +
-    `multiplier of ×${m.toFixed(2)}. Equipment, mobilisation, certification level, and shift premium ` +
-    `then layer on top to produce the all-in number that lands on the bid sheet.`;
+    `${opener} for ${method.code} work in ${city.name} starts from published 2026 US ranges` +
+    `${rate ? ` of ${formatRate(rate)}` : ''}. ${rateScopeNote(city.name, city)}`;
 
   const p2 =
-    `In aggregate, a routine ${method.code} day-rate in ${city.name} clears at roughly ${total}, with ` +
-    `outage windows pushing 25–40% over that floor. Volume programmes negotiate 8–15% off; spot-buys ` +
-    `pay 10–20% more than this band. Always solicit at least three parallel quotes before committing ` +
-    `programme spend — these numbers are field-anchored ranges, not contractor commitments.`;
+    `Travel, overtime, waiting time and reporting are charged on top. NDTIntel advises budgeting 25 to 40 percent ` +
+    `extra for them, and half-day minimums are common. The published guides explain little about their samples, so ` +
+    `use these figures for planning and get at least two written quotes before you commit money.`;
 
   return {
     title: `Pricing breakdown — ${method.code} in ${city.name}`,
@@ -647,8 +607,7 @@ function caseStudy(city: City, method: MethodProfile, seed: number): ContentBloc
 }
 
 function buildFaqs(city: City, method: MethodProfile, seed: number): CityMethodFAQ[] {
-  const m = tierMultiplier(city.tier);
-  const labour = Math.round(method.baseHourlyMid * m);
+  const rate = publishedRate(method.slug);
   const fac1 = city.namedFacilities[0]?.name ?? 'major local operators';
   const code1 = city.codeAuthorities[0] ?? method.primaryStandards[0];
   const defect1 = pick(seed, 'faq-def', method.defectsDetected);
@@ -674,10 +633,8 @@ function buildFaqs(city: City, method: MethodProfile, seed: number): CityMethodF
     {
       q: `What does ${method.code} cost per hour in ${city.name}?`,
       a:
-        `Field-anchored ${method.code} rates in ${city.name} cluster around $${labour}/hr for Level II work, ` +
-        `with Level III sign-off adding roughly ${Math.round(method.certPremium.lvl3 * 100)}% on top. Equipment, ` +
-        `mobilisation, and shift premium layer above that base — see the line-item rate card on this page for ` +
-        `the breakdown procurement teams use to scrub bids.`,
+        `${rate ? `Two public 2026 guides put ${method.code} at ${formatRate(rate)} in the US. ` : ''}` +
+        `${rateScopeNote(city.name, city)} Travel, overtime, waiting time and reporting are extra.`,
     },
     {
       q: `Can ${method.code} reliably detect ${defect1} on ${city.name} jobs?`,
@@ -698,14 +655,12 @@ function buildFaqs(city: City, method: MethodProfile, seed: number): CityMethodF
 }
 
 function factSheet(city: City, method: MethodProfile): FactSheetItem[] {
-  const m = tierMultiplier(city.tier);
+  const rate = publishedRate(method.slug);
   return [
     { label: 'Method', value: `${method.name} (${method.code})` },
     { label: 'City', value: `${city.name}, ${city.state}` },
     { label: 'Region', value: city.region.replace(/-/g, ' ') },
-    { label: 'Labour band', value: `Tier ${city.tier} (×${m.toFixed(2)})` },
-    { label: 'Typical Level II rate', value: `$${Math.round(method.baseHourlyMid * m)}/hr` },
-    { label: 'Day rate', value: `$${Math.round(method.dayRateMid * m)}/day` },
+    ...(rate ? [{ label: 'Published US range', value: formatRate(rate) }] : []),
     { label: 'Primary standards', value: method.primaryStandards.slice(0, 2).join(' / ') },
     { label: 'Local code authority', value: city.codeAuthorities[0] ?? '—' },
     { label: 'Method family', value: method.family },

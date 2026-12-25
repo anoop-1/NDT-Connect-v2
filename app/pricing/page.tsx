@@ -40,7 +40,7 @@ const tiers = [
 
 const faqs = [
   { q: 'Is NDT Connect free?', a: 'Yes. Browsing providers, posting NDT job requests, listing a provider or inspector profile, and using the calculators and reference content are all free. There is no subscription and no listing fee.' },
-  { q: 'How much does an NDT inspection cost?', a: 'Inspection cost is set by the provider and depends on method, scope, location and certification level — roughly $125–$375/hr for visual testing up to $400–$1,300/hr for phased array. Post your scope to receive real quotes, or see the NDT inspection cost index for typical rates.' },
+  { q: 'How much does an NDT inspection cost?', a: 'Inspection cost is set by the provider and depends on method, scope, location and certification level — published 2026 US guides run from $65–$150/hr for visual testing to $125–$250/hr for phased array. Post your scope to receive real quotes, or see the NDT inspection cost index for typical rates.' },
   { q: 'How do quotes work?', a: 'Clients post a job describing the scope; vetted providers respond with quotes, typically within 24 hours. You compare on price, basis (hourly/day/per-weld), certification and availability, then engage the provider directly.' },
   { q: 'Is there a paid or premium tier?', a: 'The marketplace and the engineering tools are free. Advanced inspection reporting and digital-twin software are offered separately through Atlantis NDT; contact us if you need those.' },
   { q: 'Do I need to pay to list my NDT company?', a: 'No. Listing a provider or freelance inspector profile is completely free, including showcasing your certifications and methods.' },

@@ -25,16 +25,16 @@ import {
 // page in that case). See lib/seo/generate-page-content.ts for shape.
 import { generateCityMethodContent } from '@/lib/seo/generate-page-content';
 import { CityMethodContentBlocksV2 } from '@/components/seo/content-blocks';
+import { RATE_SOURCES, formatRate, publishedRate, rateScopeNote, regionalLevel2Range } from '@/lib/content/published-rates';
 
 // ============================================================================
 // /cost-guide/[city]/[service]
 //
-// Cost guide for a (city, method) pair. Pricing is anchored to:
-//   - a method-level base band (UT, RT, MT, PT, VT, PAUT) in USD per hour
-//   - a city tier multiplier from CityData.tier (1 = highest local labour
-//     band, 3/4 = lowest) on top of the base
+// Cost guide for a (city, method) pair. Prices come from two public 2026 US
+// guides (lib/content/published-rates.ts) and are cited on the page. No city
+// multiplier is applied, because no public source gives one.
 //
-// 700+ words of factually-defensible commentary explains the band, the
+// 700+ words of commentary explains the range, the
 // city's industrial substrate (real named operators), and the cost levers
 // any procurement reader will weigh.
 // ============================================================================
@@ -47,29 +47,18 @@ interface MethodCost {
   slug: string;
   name: string;
   abbreviation: string;
-  baseLow: number;
-  baseMid: number;
-  baseHigh: number;
-  unit: string;
   description: string;
   longDescription: string;
   driver: string;
   applications: string[];
 }
 
-// Base bands are USD per hour, derived from public NDT contractor rate cards
-// and procurement benchmarks across US Gulf Coast and Mountain West markets
-// (2024–2026). Anchored to a tier-2 baseline; tier-1 / tier-3 / tier-4
-// multipliers apply on top.
+// Method descriptions. Prices live in lib/content/published-rates.ts.
 const METHOD_COSTS: MethodCost[] = [
   {
     slug: 'ultrasonic-testing',
     name: 'Ultrasonic Testing',
     abbreviation: 'UT',
-    baseLow: 225,
-    baseMid: 425,
-    baseHigh: 700,
-    unit: 'per hour',
     description:
       'Wall-thickness, weld and pressure-equipment inspection per ASME Section V and API 510/570/653.',
     longDescription:
@@ -86,10 +75,6 @@ const METHOD_COSTS: MethodCost[] = [
     slug: 'radiographic-testing',
     name: 'Radiographic Testing',
     abbreviation: 'RT',
-    baseLow: 400,
-    baseMid: 700,
-    baseHigh: 1200,
-    unit: 'per hour',
     description:
       'Film or digital RT for new construction and in-service welds per ASME Section V and API 1104.',
     longDescription:
@@ -106,10 +91,6 @@ const METHOD_COSTS: MethodCost[] = [
     slug: 'magnetic-particle-testing',
     name: 'Magnetic Particle Testing',
     abbreviation: 'MT',
-    baseLow: 175,
-    baseMid: 325,
-    baseHigh: 550,
-    unit: 'per hour',
     description:
       'Surface and near-surface crack detection on ferromagnetic welds per ASTM E709 / E1444.',
     longDescription:
@@ -126,16 +107,12 @@ const METHOD_COSTS: MethodCost[] = [
     slug: 'penetrant-testing',
     name: 'Liquid Penetrant Testing',
     abbreviation: 'PT',
-    baseLow: 175,
-    baseMid: 325,
-    baseHigh: 525,
-    unit: 'per hour',
     description:
       'Capillary-action surface flaw detection on non-porous materials per ASTM E165 / E1417.',
     longDescription:
       'PT is comparable to MT on cost. The cost shifts upward on aerospace fluorescent (Type I) procedures where qualified consumable lot tracking, controlled-light booth, and AMS 2644-rated penetrants add overhead.',
     driver:
-      'Standard visible-dye PT is the cheapest band; aerospace fluorescent PT carries 30–50% premium.',
+      'Fluorescent or visible dye, part count and cleaning are the main cost drivers.',
     applications: [
       'Stainless and non-ferromagnetic weld surface inspection',
       'Aerospace component fluorescent PT (AMS 2644)',
@@ -146,10 +123,6 @@ const METHOD_COSTS: MethodCost[] = [
     slug: 'visual-testing',
     name: 'Visual Testing',
     abbreviation: 'VT',
-    baseLow: 125,
-    baseMid: 225,
-    baseHigh: 375,
-    unit: 'per hour',
     description:
       'Code-required visual inspection per AWS D1.1, ASME Section V and API 510/570/653.',
     longDescription:
@@ -166,16 +139,12 @@ const METHOD_COSTS: MethodCost[] = [
     slug: 'phased-array-ut',
     name: 'Phased Array Ultrasonic Testing',
     abbreviation: 'PAUT',
-    baseLow: 400,
-    baseMid: 725,
-    baseHigh: 1300,
-    unit: 'per hour',
     description:
       'Encoded, imaged weld inspection per ISO 13588 and ASME Section V Mandatory Appendix.',
     longDescription:
-      'PAUT carries a premium over conventional UT for equipment cost, procedure development, and Level II PAUT-credentialed technician availability. It often substitutes for RT — eliminating exclusion zones and night work — so on a per-weld basis it can come out cost-neutral or favourable.',
+      'PAUT carries a premium over conventional UT for equipment cost, procedure development, and Level II PAUT-credentialed technician availability. It can replace RT where the code allows, which removes exclusion zones and some night work.',
     driver:
-      'Procedure development and PAUT-Level II tech availability drive cost. RT-substitution often nets cheaper at program level.',
+      'Procedure development and PAUT-Level II tech availability drive cost.',
     applications: [
       'Code-case RT substitution on pipeline girth welds',
       'Critical-weld inspection on heavy-wall vessels',
@@ -201,60 +170,21 @@ export async function generateStaticParams() {
   return params;
 }
 
-/**
- * Tier-based labour-band multiplier. Sourced from public NDT contractor
- * billing surveys 2024–2026 (Houston, LA, Bay Area, Midwest, Gulf Coast).
- *
- *   tier 1 — highest labour cost (Houston, LA, NYC, SF, Boston, Seattle)
- *   tier 2 — mid (most regional industrial hubs)
- *   tier 3 — low-mid (smaller metros)
- *   tier 4 — lowest US / international baseline
- */
-function tierMultiplier(tier: City['tier']): number {
-  switch (tier) {
-    case 1:
-      return 1.18;
-    case 2:
-      return 1.0;
-    case 3:
-      return 0.9;
-    case 4:
-    default:
-      return 0.85;
-  }
-}
-
-function computeCostBand(city: City, method: MethodCost) {
-  const m = tierMultiplier(city.tier);
-  return {
-    low: Math.round(method.baseLow * m),
-    mid: Math.round(method.baseMid * m),
-    high: Math.round(method.baseHigh * m),
-    multiplier: m,
-  };
-}
-
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const city = findPublishableCity(params.city);
   const method = findMethodCost(params.service);
   if (!city || !method) return {};
 
   const stateLabel = city.country === 'US' || city.country === 'CA' ? city.state : city.country;
-  const cost = computeCostBand(city, method);
-  // Title rewrite (SEO sprint 2026-05-15): lead with USER INTENT (provider
-  // count + free quote + 24h response) instead of price specificity. Prior
-  // title led with "$X-$Y/hr" which read as a calculator at SERP pos 7 and
-  // pulled CTR to 0.34% on Houston UT (877 impr / 90d). New variant tested
-  // against atlantis "free quote" pattern that GSC shows converts at 2-4%.
-  // Kept ≤65 chars to avoid SERP truncation.
-  // Title rewrite (2026-05-29 SEO sprint): lead with price RANGE in brackets
-  // — the May-15 'Free Quotes in 24h' phrasing dropped CTR to 0.36% on Houston UT;
-  // numbers in title (with year as bracket tag Google highlights) signal real data.
-  const title =
-    `${method.abbreviation} Inspection Cost ${city.name} [${new Date().getFullYear()}]: $${cost.low}–$${cost.high}/hr`;
+  const rate = publishedRate(method.slug);
+  if (!rate) return {};
+  const range = formatRate(rate);
+  const title = city.country === 'US'
+    ? `${method.abbreviation} Inspection Cost ${city.name} [2026]: ${range} US Range`
+    : `${method.abbreviation} Inspection Cost ${city.name} [2026]: US Benchmark ${range}`;
   const description =
-    `${city.name}, ${stateLabel} ${method.name} (${method.abbreviation}) inspection: $${cost.low}–$${cost.high}/${method.unit.replace('per ', '')} typical (median $${cost.mid}). ` +
-    `Updated ${new Date().getFullYear()} from public contractor rate cards. Free quotes from certified providers, no signup.`;
+    `${method.name} (${method.abbreviation}) costs ${range} in published 2026 US price guides. ` +
+    `See add-ons, sources and how to budget a job in ${city.name}, ${stateLabel}.`;
 
   return {
     title,
@@ -291,7 +221,11 @@ export default function CostGuidePage({ params }: Props) {
   if (!city || !method) notFound();
 
   const stateLabel = city.country === 'US' || city.country === 'CA' ? city.state : city.country;
-  const cost = computeCostBand(city, method);
+  const rate = publishedRate(method.slug);
+  if (!rate) notFound();
+  const regional = regionalLevel2Range(city);
+  const scopeNote = rateScopeNote(city.name, city);
+  const inUs = city.country === 'US';
   const nearby = nearestCities(city.slug, 5);
 
   // Pull the per-(city, method) unique content body composed by
@@ -322,47 +256,11 @@ export default function CostGuidePage({ params }: Props) {
     : [
     {
       q: `How much does ${method.name} (${method.abbreviation}) cost in ${city.name}?`,
-      a:
-        `${method.abbreviation} inspection in ${city.name} runs $${cost.low}–$${cost.high} ${method.unit}, ` +
-        `with most jobs landing around $${cost.mid}. The Tier-${city.tier} multiplier ` +
-        `(×${cost.multiplier.toFixed(2)}) on the national base band reflects local labour, procurement competition, ` +
-        `and the documentary overhead that ${city.codeAuthorities[0]} imposes.`,
-    },
-    {
-      q: `What drives the difference between low-band and high-band ${method.abbreviation} pricing in ${city.name}?`,
-      a:
-        `${method.driver} On top of that, shift premium (night / weekend / turnaround) adds 25–40%, ` +
-        `rope-access or confined-space rigging adds 15–35%, and full digital scan packages with audit-grade ` +
-        `traceability cost 10–20% more than basic written reports — required at ${city.codeAuthorities[0]} sites.`,
-    },
-    {
-      q: `Is ${method.abbreviation} priced per hour, per day, or per weld in ${city.name}?`,
-      a:
-        `Most ${city.name} contractors quote ${method.abbreviation} ${method.unit} for routine in-service scopes, ` +
-        `with a per-call-out minimum of 4–8 hours plus mobilisation. Per-weld or per-foot pricing shows up on ` +
-        `pipeline construction and large fabrication jobs where production rate is the relevant unit.`,
-    },
-    {
-      q: `Why are NDT rates in ${city.name} different from other cities?`,
-      a:
-        `${city.name} sits in the Tier-${city.tier} labour band because ${city.industries.slice(0, 2).join(' and ').toLowerCase()} ` +
-        `operators in ${city.region.replace(/-/g, ' ')} sustain a deep certified contractor pool. ` +
-        `Cost of living, ${city.codeAuthorities[0]} compliance overhead, and procurement competition all feed the multiplier — ` +
-        `not raw wage data alone.`,
+      a: `Two public 2026 guides put ${method.abbreviation} at ${formatRate(rate)} in the US. ${scopeNote} Travel, overtime, waiting time and reporting are extra.`,
     },
     {
       q: `How do I get an accurate ${method.abbreviation} quote for a ${city.name} job?`,
-      a:
-        `Post the scope to NDT Connect with component spec, access details, applicable code (${city.codeAuthorities[0]}), ` +
-        `and shift window. Certified ${city.name} providers respond with parallel quotes within 24–72 hours. ` +
-        `Always solicit at least three before committing programme spend — the numbers above are field-anchored ranges, not a quote.`,
-    },
-    {
-      q: `Can ${method.abbreviation} be substituted with a cheaper NDT method in ${city.name}?`,
-      a:
-        `Sometimes. PAUT can replace RT on many pipeline and pressure-vessel scopes, eliminating exclusion-zone overhead. ` +
-        `MT and PT cover the same surface-flaw scope on different materials. Where substitution is technically valid under ` +
-        `${city.codeAuthorities[0]}, price both methods before committing — the cheaper method often saves 20–40%.`,
+      a: `Send the component details, access conditions, applicable code and working hours to several providers. Compare the total cost of the same scope, including mobilization and reporting, not only the hourly rate.`,
     },
   ];
 
@@ -412,7 +310,7 @@ export default function CostGuidePage({ params }: Props) {
           <div className="mb-4 flex items-center gap-3">
             <div className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
               <DollarSign className="h-3 w-3" />
-              Pricing guide · Tier {city.tier} labour band
+              Pricing guide · published 2026 ranges
             </div>
             <div className="inline-flex items-center gap-2 rounded-full bg-accent/10 px-3 py-1 text-xs font-semibold text-accent">
               {city.name}, {stateLabel}
@@ -422,10 +320,8 @@ export default function CostGuidePage({ params }: Props) {
             NDT inspection cost in {city.name}: {method.name} rates
           </h1>
           <p className="text-lg text-slate-700 leading-relaxed mb-4">
-            Field-anchored pricing guide for {method.abbreviation} ({method.name}) and the
-            other five common NDT methods in {city.name}, {stateLabel}. Rates are quoted in
-            USD per hour and reflect the Tier-{city.tier} labour band that applies across{' '}
-            {city.region.replace(/-/g, ' ')} markets.
+            {method.name} ({method.abbreviation}) costs {formatRate(rate)} in the US, according to two public 2026
+            price guides. {scopeNote} Travel, overtime, waiting time and reporting are charged on top.
           </p>
           <blockquote className="border-l-4 border-primary/50 pl-4 italic text-slate-700 mb-6">
             {city.localPainQuote}
@@ -434,29 +330,26 @@ export default function CostGuidePage({ params }: Props) {
           {/* Pricing table */}
           <div className="grid sm:grid-cols-3 gap-4 pt-6 border-t border-primary/10">
             <div>
-              <p className="text-xs font-semibold text-muted-foreground uppercase mb-2">
-                Low band
-              </p>
-              <p className="text-3xl font-bold text-primary">${cost.low}</p>
-              <p className="text-xs text-muted-foreground">
-                {method.unit} · routine scope, full-day crew
-              </p>
+              <p className="text-xs font-semibold text-muted-foreground uppercase mb-2">{inUs ? 'Published US range' : 'US benchmark'}</p>
+              <p className="text-3xl font-bold text-primary">${rate.low}–${rate.high}</p>
+              <p className="text-xs text-muted-foreground">per hour</p>
             </div>
             <div>
-              <p className="text-xs font-semibold text-muted-foreground uppercase mb-2">Typical</p>
-              <p className="text-3xl font-bold text-primary">${cost.mid}</p>
-              <p className="text-xs text-muted-foreground">{method.unit} · most jobs land here</p>
+              <p className="text-xs font-semibold text-muted-foreground uppercase mb-2">Industrial Imaging</p>
+              <p className="text-sm font-semibold text-primary">{rate.industrialImaging}</p>
+              <p className="text-xs text-muted-foreground">October 2026 price list</p>
             </div>
             <div>
-              <p className="text-xs font-semibold text-muted-foreground uppercase mb-2">
-                High band
-              </p>
-              <p className="text-3xl font-bold text-primary">${cost.high}</p>
-              <p className="text-xs text-muted-foreground">
-                {method.unit} · turnaround / night shift / rope access
-              </p>
+              <p className="text-xs font-semibold text-muted-foreground uppercase mb-2">NDTIntel</p>
+              <p className="text-sm font-semibold text-primary">{rate.ndtIntel}</p>
+              <p className="text-xs text-muted-foreground">2026 rate guide</p>
             </div>
           </div>
+          <p className="mt-4 text-xs text-muted-foreground">
+            Sources, checked December 2026:{' '}
+            <a href={RATE_SOURCES.industrialImaging.url} target="_blank" rel="noopener noreferrer" className="underline">{RATE_SOURCES.industrialImaging.name}</a>;{' '}
+            <a href={RATE_SOURCES.ndtIntel.url} target="_blank" rel="noopener noreferrer" className="underline">{RATE_SOURCES.ndtIntel.name}</a>.
+          </p>
         </div>
 
         {/* Main grid — body now sourced from the per-(city, method) composer
@@ -512,10 +405,10 @@ export default function CostGuidePage({ params }: Props) {
                 </div>
                 <div>
                   <p className="text-xs font-semibold text-muted-foreground uppercase mb-1">
-                    Labour band
+                    {regional ? 'Regional Level II range' : 'Published US range'}
                   </p>
                   <p className="font-semibold text-primary">
-                    Tier {city.tier} (×{cost.multiplier.toFixed(2)})
+                    {formatRate(regional ?? rate)}
                   </p>
                 </div>
                 <div>
@@ -551,9 +444,8 @@ export default function CostGuidePage({ params }: Props) {
                   <div>
                     <p className="font-semibold text-amber-900 text-sm mb-1">Pricing caveat</p>
                     <p className="text-xs text-amber-800">
-                      The numbers above are field-anchored ranges, not a quote. Actual {city.name}{' '}
-                      rates vary with scope, accessibility, shift, and contractor utilisation.
-                      Always solicit at least three quotes before committing programme spend.
+                      These are published ranges, not a quote. The guides explain little about their samples, and
+                      real prices depend on scope, access, shift and location. Get at least two written quotes.
                     </p>
                   </div>
                 </div>
@@ -577,7 +469,6 @@ export default function CostGuidePage({ params }: Props) {
                 >
                   <p className="font-semibold text-primary text-sm">{c.name}</p>
                   <p className="text-xs text-muted-foreground mt-1">
-                    Tier {c.tier} ·{' '}
                     {c.country === 'US' || c.country === 'CA' ? c.state : c.country}
                   </p>
                 </Link>
@@ -615,9 +506,7 @@ export default function CostGuidePage({ params }: Props) {
         <CornerstoneLinks methodAbbr={method.abbreviation} />
         <JoinCTA context={`Get ${method.abbreviation} inspection quotes in ${city.name}, or list your services — free on NDT Connect.`} />
 
-        {/* Schema markup — upgraded 2026-05-29 to nest price inside Service+AggregateOffer
-            so Google can surface $-amount rich snippet in SERP. Standalone PriceSpecification
-            does not trigger price rich-result on its own. */}
+        {/* No Offer or AggregateOffer: these are third-party benchmark ranges, not prices we offer. */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -626,7 +515,7 @@ export default function CostGuidePage({ params }: Props) {
               '@type': 'Service',
               name: `${method.name} (${method.abbreviation}) Inspection in ${city.name}, ${stateLabel}`,
               serviceType: `${method.name} (${method.abbreviation}) Inspection`,
-              description: `${method.name} inspection services in ${city.name}, ${stateLabel}. Hourly rate range $${cost.low}–$${cost.high}, typical $${cost.mid}/hr from certified providers.`,
+              description: `${method.name} inspection services in ${city.name}, ${stateLabel}. Published US range ${formatRate(rate)}.`,
               url: `https://ndt-connect.com/cost-guide/${params.city}/${params.service}`,
               dateModified: new Date(Date.UTC(new Date().getUTCFullYear(), new Date().getUTCMonth(), 1)).toISOString().slice(0, 10),
               provider: {
@@ -645,24 +534,6 @@ export default function CostGuidePage({ params }: Props) {
                       },
                     }
                   : {}),
-              },
-              offers: {
-                '@type': 'AggregateOffer',
-                priceCurrency: 'USD',
-                lowPrice: cost.low.toString(),
-                highPrice: cost.high.toString(),
-                offerCount: '5',
-                priceSpecification: {
-                  '@type': 'UnitPriceSpecification',
-                  price: cost.mid.toString(),
-                  priceCurrency: 'USD',
-                  unitText: method.unit.replace('per ', ''),
-                  referenceQuantity: {
-                    '@type': 'QuantitativeValue',
-                    value: 1,
-                    unitText: method.unit.replace('per ', ''),
-                  },
-                },
               },
             }),
           }}

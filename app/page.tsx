@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   // pattern applies to homepage. Leads with year bracket + method anchors (UT/RT/PAUT)
   // that match top branded + transactional queries. Homepage at pos 14.7 @ 1.82% CTR.
   title: 'NDT Connect [2026] — Certified UT, RT, PAUT Inspectors in 180+ US Cities',
-  description: 'Hire ASNT- and API-certified NDT inspectors in 180+ US cities. Per-city rate ranges $266-$826/hr, refinery + pipeline + aerospace coverage. Browse rates and request quotes without signup.',
+  description: 'Hire ASNT- and API-certified NDT inspectors in 180+ US cities. Published rate guides by method, refinery + pipeline + aerospace coverage. Browse rates and request quotes without signup.',
   keywords: [
     'NDT Connect', 'NDT marketplace', 'NDT services', 'NDT inspectors near me',
     'find NDT provider', 'hire NDT inspector', 'NDT inspection quotes',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: 'NDT Connect [2026] — Certified UT, RT, PAUT Inspectors in 180+ US Cities',
-    description: 'Hire ASNT- and API-certified NDT inspectors in 180+ US cities. Per-city rate ranges $266-$826/hr, refinery + pipeline + aerospace coverage. Browse rates and request quotes without signup.',
+    description: 'Hire ASNT- and API-certified NDT inspectors in 180+ US cities. Published rate guides by method, refinery + pipeline + aerospace coverage. Browse rates and request quotes without signup.',
     url: 'https://ndt-connect.com',
     type: 'website',
     siteName: 'NDT Connect',

@@ -33,7 +33,6 @@
 
 import {
   findRichCity,
-  effectivePricingMultiplier,
   topIndustry,
   topIndustries,
   populationDescriptor,
@@ -41,11 +40,17 @@ import {
 } from './cities-rich';
 import {
   findRichMethodBySlug,
-  typicalLevel2DayRate,
   totalLevel2TrainingHours,
   aggregateCodeRefs,
   type RichMethod,
 } from './methods-rich';
+import {
+  PUBLISHED_ADDONS,
+  formatRate,
+  publishedRate,
+  rateScopeNote,
+  regionalLevel2Range,
+} from '@/lib/content/published-rates';
 import { vocabFor, type IndustryVocab } from './industry-vocabulary';
 
 // ----------------------------------------------------------------------------
@@ -84,8 +89,6 @@ export interface GeneratedContent {
   localPricingBreakdown: {
     paragraph: string; // 100-150 words
     table: GeneratedTableRow[];
-    multiplier: number;
-    surchargeBand: string;
   };
 
   // Block 4
@@ -184,8 +187,6 @@ function block1LocalMarketOverview(
   const assetClass = vocab ? vocab.assetClasses[(seed >> 2) % vocab.assetClasses.length] : null;
 
   const tmplIdx = pickIdx(seed, 'mkt1', 4);
-  const wage = city.avgInspectorWageUSD?.level2;
-  const colIdx = city.costOfLivingIndex;
   const angle2 = city.uniqueAngles?.[1];
   const turnaround = city.turnaroundSeasons?.[0];
 
@@ -195,28 +196,28 @@ function block1LocalMarketOverview(
   const t0 = [
     `${city.displayName} runs a ${tier === 1 ? 'top-tier' : tier === 2 ? 'mid-band' : 'compact'} NDT economy that pivots around ${ind1.name.toLowerCase()} (${Math.round(ind1.weight * 100)}% of the local industrial base) and ${ind2 ? ind2.name.toLowerCase() : 'allied heavy industry'}${ind3 ? `, with secondary load from ${ind3.name.toLowerCase()}` : ''}. ${ind1.context} feeds the ${method.code} workload that defines this market — ${popDesc} sustains a contractor pool calibrated to that demand cadence.`,
     `Anchor employers like ${employer1}${site1 ? ` and ${site1.name}` : ''} write ${method.name} into recurring scope packages. ${tradeTerm ? `${tradeTerm[0].toUpperCase() + tradeTerm.slice(1)} cycles` : 'Programme cycles'} dominate the calendar — pre-qualification at ${employer1} alone unlocks the volume backbone of the ${city.displayName} ${method.code} contractor base. ${angle ? endWithPeriod(angle) : ''}`.trim(),
-    `${wage ? `Local Level II inspector wages run roughly $${wage.toLocaleString()}/year per BLS, anchoring the day-rate band that providers quote in ${city.displayName}` : `The local labour band is anchored to regional BLS medians, with provider day-rates building from there`}${colIdx ? ` against a cost-of-living index of ${colIdx}` : ''}. ${turnaround ? `${turnaround} compresses the calendar; spot-buy crews cover the surge.` : `Outage-window surges layer on top of steady-state programme demand.`} ${method.code} is consistently among the methods most often written into procedure packs at the city's anchor sites.`,
+    `${turnaround ? `${turnaround} compresses the calendar; spot-buy crews cover the surge.` : `Outage-window surges layer on top of steady-state programme demand.`} ${method.code} is consistently among the methods most often written into procedure packs at the city's anchor sites.`,
   ];
 
   // Template 1 — anchored on regional narrative + named site
   const t1 = [
     `Inspection-services demand across ${city.displayName} flows out of ${ind1.name.toLowerCase()}, ${ind2 ? ind2.name.toLowerCase() : 'heavy industry'}${ind3 ? `, and ${ind3.name.toLowerCase()}` : ''}. The ${region} corridor — ${popDesc} — concentrates ${city.majorPortsRefineriesPlants?.length ?? 'multiple'} named industrial sites that ${method.code} crews mobilise to on a recurring cadence, with ${site1?.name ?? employer1} typically holding standing-order contractor coverage.`,
     `${tradeTerm ? `${tradeTerm[0].toUpperCase() + tradeTerm.slice(1)} dominates` : 'Steady-state programme work dominates'} the ${method.code} order book here. ${ind1.context}. Combined with ${employer2}'s capital-asset footprint, that is what makes ${city.displayName} a ${tier === 1 ? 'priority' : 'core'} ${method.code} market for local providers.`,
-    `${angle2 ?? angle ?? `Provider density in this metro keeps mobilisation lead times short — typically 24–72 hours for routine ${method.code} scope`}. ${wage ? `Wages, capital-equipment depreciation, and procedure overhead all feed into the ${method.code} rate band, which clears at the regional benchmark for Level II work` : `Rate bands for ${method.code} clear near the regional benchmark; outage windows push above it.`} Procurement teams should expect ${tier === 1 ? 'aggressive' : 'measured'} negotiation on volume contracts here.`,
+    `${angle2 ?? angle ?? `Provider density in this metro keeps mobilisation lead times short — typically 24–72 hours for routine ${method.code} scope`}. Labour, equipment and procedure work all feed into the ${method.code} price, and outage windows push it up. Procurement teams should expect ${tier === 1 ? 'aggressive' : 'measured'} negotiation on volume contracts here.`,
   ];
 
   // Template 2 — narrative led by uniqueAngles
   const t2 = [
     `The NDT footprint in ${city.displayName} reflects ${ind1.name.toLowerCase()}'s share of the local economy${ind2 ? ` and the supporting ${ind2.name.toLowerCase()} cluster` : ''}. ${angle ? endWithPeriod(angle) : endWithPeriod(ind1.context)} ${method.name} (${method.code}) sits inside the recurring scope mix that ${employer1}${site1 ? `, ${site1.name},` : ''} and the broader ${region} operator base put on contract every cycle.`,
     `${popDesc} keeps the certified-contractor base deep enough to absorb ${tradeTerm ? `${tradeTerm} surges` : 'demand surges'} without losing schedule. ${assetClass ? `Programmes typically rotate around ${assetClass} populations` : 'Programmes typically rotate on multi-year intervals'}, and ${method.code} is the examination most often written into the procedure pack at the gate.`,
-    `${angle2 ?? `Local providers compete on calibration currency, named-site experience, and Level III sign-off coverage rather than headline rate alone`}.${colIdx ? ` Cost-of-living index ${colIdx} and the ${city.transportSurchargeBand ?? 'medium'} transport surcharge band combine into the multiplier procurement teams budget against.` : ` Transport surcharge band and contractor density together set the multiplier procurement teams budget against.`}`,
+    `${angle2 ?? `Local providers compete on calibration currency, named-site experience, and Level III sign-off coverage rather than headline rate alone`}.`,
   ];
 
   // Template 3 — code-and-employer led
   const t3 = [
     `${city.displayName} hosts a ${tier === 1 ? 'mature' : tier === 2 ? 'developing' : 'lean'} NDT contractor ecosystem built around ${ind1.name.toLowerCase()}${ind2 ? ` and ${ind2.name.toLowerCase()}` : ''}. ${employer1}${employer2 !== 'tier-1 site operators' ? `, ${employer2},` : ''} and the wider ${region} operator pool route ${method.code} scope through pre-qualified providers — losing a Level II credential here costs real money on outage windows.`,
     `${ind1.context}. That industrial substrate is what places ${city.displayName} on the short list for ${method.code} programme contracts: ${tradeTerm ? `${tradeTerm} cadence` : 'inspection cadence'}, ${city.regionalCodes?.[0] ?? 'local regulator'} oversight, and ${site1 ? `the ${site1.type} footprint at ${site1.name}` : 'the named-site inventory'} all push the ${method.code} day-rate above generic regional benchmarks.`,
-    `${turnaround ? `${turnaround} brings the seasonal peak — expect crew rotation to tighten and spot-buy premiums to land at the upper bound of the published rate band.` : `Seasonal cycles bring rotation tightening and spot-buy premiums at the upper bound of the published rate band.`} ${angle2 ?? angle ?? `The volume backbone is steady-state programme work, not outage spikes — that is what stabilises the rate floor.`}`,
+    `${turnaround ? `${turnaround} brings the seasonal peak — expect crew rotation to tighten and short-notice work to cost more.` : `Seasonal cycles tighten crew rotations, and short-notice work costs more.`} ${angle2 ?? angle ?? `The volume backbone is steady-state programme work, not outage spikes — that is what stabilises the rate floor.`}`,
   ];
 
   return [t0, t1, t2, t3][tmplIdx];
@@ -268,86 +269,44 @@ function block2RegionalCodeContext(
 // Block 3 — Local pricing breakdown
 // ----------------------------------------------------------------------------
 
+const ratePlace = (city: RichCity) => ({ country: city.country, state: city.state, region: city.region ?? undefined });
+
 function block3LocalPricingBreakdown(
   city: RichCity,
   method: RichMethod,
   seed: number,
 ): GeneratedContent['localPricingBreakdown'] {
-  const mult = effectivePricingMultiplier(city);
-  const dr = typicalLevel2DayRate(method);
-  const lvl2Low = Math.round(dr.low * mult);
-  const lvl2High = Math.round(dr.high * mult);
-  const lvl2Mid = Math.round((lvl2Low + lvl2High) / 2);
+  const rate = publishedRate(method.code);
+  const place = ratePlace(city);
+  const regional = regionalLevel2Range(place);
+  const scope = rateScopeNote(city.displayName, place);
+  const range = rate ? formatRate(rate) : undefined;
+  const lead = range
+    ? `${method.name} (${method.code}) costs ${range} in the US, according to two public 2026 price guides.`
+    : `We have not found a reliable published hourly rate for ${method.name} (${method.code}).`;
 
-  const lvl3 = method.dayRateRangeUSD?.level3;
-  const lvl3Mid = lvl3
-    ? Math.round(((lvl3.low + lvl3.high) / 2) * mult)
-    : Math.round(lvl2Mid * 1.4);
-
-  const surcharge = city.transportSurchargeBand ?? 'medium';
-  const colIdx = city.costOfLivingIndex;
-  const wageRef = city.avgInspectorWageUSD?.level2;
-
-  const employer1 = city.majorEmployers?.[0] ?? 'tier-1 employers';
-  const region = (city.region ?? 'regional').replace(/-/g, ' ');
-
-  const tmplIdx = pickIdx(seed, 'price', 4);
   const paragraphs = [
-    `${method.name} (${method.code}) day-rates in ${city.displayName} cluster between $${lvl2Low}–$${lvl2High} for Level II crews, with a typical mid-point near $${lvl2Mid}. The ${city.transportSurchargeBand ?? 'medium'} transport-surcharge band${colIdx ? ` and a cost-of-living index of ${colIdx}` : ''} push rates ${mult >= 1.05 ? 'above' : mult <= 0.95 ? 'below' : 'near'} the national baseline (multiplier ×${mult.toFixed(2)}).${wageRef ? ` Local Level II inspector wages — $${wageRef.toLocaleString()} median per BLS — anchor that band.` : ''} Outage windows add 25–40%; volume programmes negotiate 8–15% off.`,
-
-    `A typical ${method.code} bid in ${city.displayName} lands at $${lvl2Mid}/day for Level II work and roughly $${lvl3Mid}/day for Level III sign-off authority. Mobilisation surcharge runs ${surcharge} (band-${surcharge.charAt(0).toUpperCase()})${colIdx ? `, with COL index ${colIdx} feeding the labour line` : ''}. ${employer1} programme contracts trade volume against rate; spot-buys pay the 10–20% premium. The full multiplier resolves at ×${mult.toFixed(2)} once transport and demand-density are layered in.`,
-
-    `Procurement-grade rates for ${method.code} in ${city.displayName}: $${lvl2Low}–$${lvl2High}/day Level II, $${lvl3Mid}/day Level III. ${wageRef ? `BLS reports median Level II inspector wages of $${wageRef.toLocaleString()} for the ${city.msa ?? city.displayName} MSA` : 'Wages track the regional BLS median'} — the day-rate covers wage plus equipment, mobilisation, calibration overhead, and contractor margin. Transport surcharge: ${surcharge}. Effective multiplier vs national base: ×${mult.toFixed(2)}.`,
-
-    `Field-anchored ${method.code} pricing in ${city.displayName} runs $${lvl2Mid}/day at the typical Level II point, scaling to $${lvl3Mid}/day for Level III procedural sign-off. The ${region} demand profile${colIdx ? `, COL index ${colIdx},` : ''} and ${surcharge} transport band combine into a ×${mult.toFixed(2)} multiplier on the national base ($${dr.low}–$${dr.high}/day). ${employer1} sets the high water mark — pre-qualified providers there typically collect the upper-band rate without negotiation.`,
+    `${lead} ${scope} Travel, overtime, waiting time and reporting are charged on top, and half-day minimums are common.`,
+    `${lead} ${scope} NDTIntel advises adding 25 to 40 percent to the labor figure for travel, access and reporting.`,
+    `${lead} ${scope} Compare quotes on the total cost of your scope, not on the hourly rate alone.`,
+    `${lead} ${scope} Small jobs often fall below the minimum charge, so combine visits where you can.`,
   ];
-
-  // Table
-  const baseHourLow = Math.round((dr.low * mult) / 8);
-  const baseHourHigh = Math.round((dr.high * mult) / 8);
-  const lvl3HourMid = Math.round(lvl3Mid / 8);
-  const mobilisation = surcharge === 'high' ? 850 : surcharge === 'medium' ? 525 : 325;
-  const equipPerDay = Math.round((method.dayRateRangeUSD?.scannerOpAddl ?? 280) * mult);
 
   const table: GeneratedTableRow[] = [
-    {
-      label: 'Hourly labour (Level II)',
-      value: `$${baseHourLow}–$${baseHourHigh}/hr`,
-      detail: 'standard programme rate',
-    },
-    {
-      label: 'Hourly labour (Level III)',
-      value: `$${lvl3HourMid}/hr`,
-      detail: 'procedure qualification + disposition',
-    },
-    {
-      label: 'Day rate (Level II)',
-      value: `$${lvl2Mid}/day`,
-      detail: '8 hours, ≤30 km from base',
-    },
-    {
-      label: 'Equipment surcharge',
-      value: `$${equipPerDay}/day`,
-      detail: 'instrument + consumables',
-    },
-    {
-      label: 'Mobilisation',
-      value: `$${mobilisation}/trip`,
-      detail: `${surcharge} transport-surcharge band`,
-    },
-    {
-      label: 'Outage / night-shift uplift',
-      value: '+25–40%',
-      detail: 'turnaround windows and weekend work',
-    },
+    ...(rate
+      ? [
+          { label: `${method.code}, published US range`, value: formatRate(rate), detail: 'lowest to highest hourly figure in the two guides' },
+          { label: 'Industrial Imaging price list', value: rate.industrialImaging, detail: 'October 2026' },
+          { label: 'NDTIntel rate guide', value: rate.ndtIntel, detail: '2026 edition' },
+        ]
+      : []),
+    ...(regional
+      ? [{ label: `Level II technician, ${regional.label.replace(/^the /, '')}`, value: formatRate(regional), detail: 'NDTIntel, all methods' }]
+      : []),
+    ...PUBLISHED_ADDONS.map((a) => ({ label: a.label, value: a.amount, detail: a.detail })),
   ];
 
-  return {
-    paragraph: paragraphs[tmplIdx],
-    table,
-    multiplier: mult,
-    surchargeBand: surcharge,
-  };
+  return { paragraph: paragraphs[pickIdx(seed, 'price', 4)], table };
 }
 
 // ----------------------------------------------------------------------------
@@ -498,10 +457,7 @@ function block7CityFAQ(
   vocab: IndustryVocab | null,
   seed: number,
 ): GeneratedFAQ[] {
-  const mult = effectivePricingMultiplier(city);
-  const dr = typicalLevel2DayRate(method);
-  const lvl2Mid = Math.round(((dr.low + dr.high) / 2) * mult);
-  const wage = city.avgInspectorWageUSD?.level2;
+  const rate = publishedRate(method.code);
   const employer1 = city.majorEmployers?.[0] ?? 'major local operators';
   const ind = topIndustry(city) ?? city.industries[0];
   const code1 = city.regionalCodes?.[0] ?? method.codeReferences?.asme?.[0] ?? `${method.code} primary standard`;
@@ -512,7 +468,7 @@ function block7CityFAQ(
   return [
     {
       question: `How much does ${method.code} cost in ${city.displayName}?`,
-      answer: `${method.code} (${method.name}) day-rates in ${city.displayName} typically clear at $${lvl2Mid}/day for Level II crews, with the pricing multiplier on the national base running ×${mult.toFixed(2)} (transport surcharge band: ${city.transportSurchargeBand ?? 'medium'}). ${wage ? `Local Level II inspector wages average $${wage.toLocaleString()}/year per BLS, which anchors that day-rate band.` : 'Wages track the regional BLS median.'} Always solicit at least three parallel quotes before committing programme spend.`,
+      answer: `${rate ? `Two public 2026 guides put ${method.code} at ${formatRate(rate)} in the US.` : `We have not found a reliable published hourly rate for ${method.code}.`} ${rateScopeNote(city.displayName, ratePlace(city))} Travel, overtime, waiting time and reporting are extra. Get at least two written quotes before you commit money.`,
     },
     {
       question: `Which ${city.displayName} sites use ${method.code} most often?`,
