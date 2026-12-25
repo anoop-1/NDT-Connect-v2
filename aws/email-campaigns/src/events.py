@@ -42,7 +42,7 @@ def apply(tbl, message):
             # Opt-outs are per topic and SES holds them, so only this campaign's contact is stopped.
             for email in filter(None, map(address, mail.get("destination", []))):
                 if campaign_id:
-                    core.set_contact_status(tbl, campaign_id, email, "unsubscribed", unless=("bounced", "complained"))
+                    core.set_contact_status(tbl, campaign_id, email, "unsubscribed", unless=core.CLOSED)
 
 
 def address(raw):

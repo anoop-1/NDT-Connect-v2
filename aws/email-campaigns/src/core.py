@@ -5,7 +5,10 @@ CAMPAIGN#<id>        META             status, counters since the last resume
 CAMPAIGN#<id>        CONTACT#<email>  status, step, next_due, merge fields
 SUPPRESS#<email>     SUPPRESS         never email again, any campaign
 DAY#<yyyy-mm-dd>     GLOBAL           emails sent that day, all campaigns
+LAST#<email>         LAST             when this person was last emailed, any campaign
+INTAKE#crm           STATE            how far the CRM has been read
 """
+import hashlib
 import html
 import json
 import os
@@ -22,8 +25,9 @@ EMAIL_RE = re.compile(r"^[a-z0-9._%+\-]+@[a-z0-9\-]+(\.[a-z0-9\-]+)+$")
 
 LINK_RE = re.compile(r"\[([^\[\]]+)\]\((https://[^)\s]+)\)")
 
-MIN_FOLLOWUP_DAYS = 7
-MAX_FOLLOWUPS = 2
+# The owner's rules of 2026-12-25: one email per person in any 10 days, at most 3 follow-ups.
+MIN_GAP_DAYS = 10
+MAX_FOLLOWUPS = 3
 # Limits promised to AWS when production access was requested.
 MAX_BOUNCE_RATE = 0.02
 MAX_COMPLAINT_RATE = 0.0008
@@ -36,6 +40,10 @@ FOOTER = (
     "NDT-Connect is operated by Atlantis Engineering Consultants LLC (Atlantis NDT), "
     "3 Greenway Plaza #1320, Houston, TX 77046, USA."
 )
+
+
+# Statuses that end a person's sequence for good.
+CLOSED = ("bounced", "complained", "unsubscribed", "stopped", "replied")
 
 
 def table():
@@ -60,9 +68,14 @@ def load_campaign(campaign_id):
     steps = campaign["steps"]
     if len(steps) - 1 > MAX_FOLLOWUPS:
         raise ValueError(f"{campaign_id}: at most {MAX_FOLLOWUPS} follow-ups are allowed")
-    if any(s["wait_days"] < MIN_FOLLOWUP_DAYS for s in steps[1:]):
-        raise ValueError(f"{campaign_id}: follow-ups must be at least {MIN_FOLLOWUP_DAYS} days apart")
+    if any(s["wait_days"] < MIN_GAP_DAYS for s in steps[1:]):
+        raise ValueError(f"{campaign_id}: follow-ups must be at least {MIN_GAP_DAYS} days apart")
     return campaign
+
+
+def fingerprint(campaign_id):
+    """Changes whenever the emails change, so approval covers exactly the approved text."""
+    return hashlib.sha256((CAMPAIGN_DIR / f"{campaign_id}.json").read_bytes() + FOOTER.encode()).hexdigest()
 
 
 def campaign_ids():
@@ -128,6 +141,33 @@ def is_suppressed(tbl, email):
 
 def suppress(tbl, email, reason):
     tbl.put_item(Item={"pk": f"SUPPRESS#{email}", "sk": "SUPPRESS", "reason": reason, "at": iso(now())})
+
+
+def reserve_person(tbl, email):
+    """Record that this person is being emailed now. Returns (allowed, previous time or None)."""
+    key = {"pk": f"LAST#{email}", "sk": "LAST"}
+    try:
+        old = tbl.update_item(
+            Key=key,
+            UpdateExpression="SET last_sent = :now",
+            ConditionExpression="attribute_not_exists(last_sent) OR last_sent <= :limit",
+            ExpressionAttributeValues={":now": iso(now()), ":limit": due_after(-MIN_GAP_DAYS)},
+            ReturnValues="UPDATED_OLD",
+        )
+        return True, old.get("Attributes", {}).get("last_sent")
+    except ClientError as error:
+        if error.response["Error"]["Code"] != "ConditionalCheckFailedException":
+            raise
+        return False, tbl.get_item(Key=key, ConsistentRead=True)["Item"]["last_sent"]
+
+
+def release_person(tbl, email, previous):
+    """Undo reserve_person after an email that was not sent."""
+    key = {"pk": f"LAST#{email}", "sk": "LAST"}
+    if previous:
+        tbl.put_item(Item={**key, "last_sent": previous})
+    else:
+        tbl.delete_item(Key=key)
 
 
 def set_contact_status(tbl, campaign_id, email, status, unless=()):
@@ -197,3 +237,7 @@ def pause(tbl, campaign_id, reason):
 
 def due_after(days):
     return iso(now() + timedelta(days=days))
+
+
+def after(stamp, days):
+    return iso(datetime.strptime(stamp, "%Y-%m-%dT%H:%M:%SZ") + timedelta(days=days))

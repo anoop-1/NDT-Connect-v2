@@ -2,8 +2,10 @@
   "id": "training-enquirers",
   "from": "NDT-Connect <hello@ndt-connect.com>",
   "reply_to": "info@ndt-connect.com",
-  "required": ["first_name"],
-  "why_you_get_this": "You are receiving this because you contacted Atlantis NDT, which owns NDT-Connect, about NDT training. If you do nothing, you will get at most one follow-up.",
+  "required": [
+    "first_name"
+  ],
+  "why_you_get_this": "You are receiving this because you contacted Atlantis NDT, which owns NDT-Connect, about NDT training. If you do nothing, you will get at most one follow-up, at least 10 days later.",
   "steps": [
     {
       "wait_days": 0,
@@ -18,7 +20,7 @@
       ]
     },
     {
-      "wait_days": 8,
+      "wait_days": 10,
       "subject": "Are you still looking at NDT training?",
       "body": [
         "Hi [[first_name]],",

@@ -24,6 +24,8 @@ def handler(event, context):
         if meta["status"] != "running":
             continue
         reason = core.pause_reason(meta)
+        if meta.get("approved") != core.fingerprint(campaign_id):
+            reason = "the emails changed after they were approved"
         if reason:
             core.pause(tbl, campaign_id, reason)
             continue
@@ -43,7 +45,7 @@ def run_campaign(tbl, ses, campaign):
             break
         email = contact["sk"].removeprefix("CONTACT#")
         if core.is_suppressed(tbl, email) or opted_out(ses, campaign, email):
-            core.set_contact_status(tbl, campaign["id"], email, "unsubscribed", unless=("bounced", "complained"))
+            core.set_contact_status(tbl, campaign["id"], email, "unsubscribed", unless=core.CLOSED)
             continue
         if not reserve_daily_slot(tbl):
             break
@@ -100,6 +102,25 @@ def release_daily_slot(tbl):
 def send_one(tbl, ses, campaign, contact, email):
     step = int(contact["step"])
     key = {"pk": contact["pk"], "sk": contact["sk"]}
+    allowed, previous = core.reserve_person(tbl, email)
+    if not allowed:
+        # Emailed less than 10 days ago by another campaign: wait until the gap has passed.
+        tbl.update_item(
+            Key=key,
+            UpdateExpression="SET next_due = :d",
+            ExpressionAttributeValues={":d": core.after(previous, core.MIN_GAP_DAYS)},
+        )
+        return "skipped"
+    outcome = "failed"
+    try:
+        outcome = deliver(tbl, ses, campaign, contact, email, step, key)
+        return outcome
+    finally:
+        if outcome in ("skipped", "stop"):
+            core.release_person(tbl, email, previous)
+
+
+def deliver(tbl, ses, campaign, contact, email, step, key):
     try:
         subject, text, body = core.render(campaign, step, contact)
     except KeyError as missing:
@@ -145,7 +166,7 @@ def send_one(tbl, ses, campaign, contact, email):
     except ClientError as error:
         code = error.response["Error"]["Code"]
         if code in RETRYABLE or code in STOP_EVERYTHING:
-            core.set_contact_status(tbl, campaign["id"], email, "active", unless=("bounced", "complained"))
+            core.set_contact_status(tbl, campaign["id"], email, "active", unless=core.CLOSED)
             if code in STOP_EVERYTHING:
                 core.pause(tbl, campaign["id"], f"Amazon SES refused to send ({code})")
             return "stop"

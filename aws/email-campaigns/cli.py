@@ -1,34 +1,29 @@
 #!/usr/bin/env python3
 """Manage NDT-Connect email campaigns. Run it from AWS CloudShell after deploy.sh.
 
-  cli.py preview us-providers                        print the emails
-  cli.py test us-providers --to me@example.com       send every step to one address
-  cli.py load us-providers people.csv [--apply]      check a list, then store it
+  cli.py preview providers                        print the emails
+  cli.py test providers --to me@example.com       send every step to one address
+  cli.py load providers people.csv [--apply]      check a list, then store it
   cli.py status                                      counts for every campaign
-  cli.py resume us-providers --confirm-people 60     start sending
-  cli.py pause us-providers                          stop sending
+  cli.py resume providers --confirm-people 60        approve the emails, start sending
+  cli.py pause providers                          stop sending
   cli.py stop someone@example.com                    never email this person again
 """
 import argparse
 import collections
 import csv
-import functools
-import json
 import os
 import sys
-import urllib.parse
-import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent / "src"))
 import boto3
 
 import core
+import leads
 
 STACK = os.environ.get("STACK", "ndt-email-campaigns")
-# Shared inboxes that never reach someone who can act on the email.
-WRONG_INBOX = {"hr", "careers", "jobs", "payables", "accounting", "billing", "noreply", "no-reply", "privacy"}
-SAMPLE = {"company": "Example Inspection Co", "state": "Texas", "first_name": "Sam"}
+SAMPLE = {"company": "Example Inspection Co", "area": "Texas", "first_name": "Sam"}
 
 
 def connect():
@@ -41,72 +36,19 @@ def connect():
     return core.table()
 
 
-def accepts_mail(domain):
-    """True if the domain publishes a mail server. Only the domain leaves this machine."""
-    url = "https://dns.google/resolve?" + urllib.parse.urlencode({"name": domain, "type": "MX"})
-    with urllib.request.urlopen(url, timeout=10) as response:
-        answers = json.load(response).get("Answer", [])
-    return any(a["type"] == 15 and a["data"].split()[-1] != "." for a in answers)
-
-
-def check_rows(campaign, rows, already_known, mail_check):
-    """Split rows into people to email and (email, reason) rejects."""
-    good, rejected, seen, domain_ok = [], [], set(), functools.cache(mail_check)
-    for row in rows:
-        row = {k.strip(): (v or "").strip() for k, v in row.items() if k}
-        email = core.normalise(row.pop("email", ""))
-        if not email:
-            rejected.append(("(blank or invalid)", "not a valid address"))
-            continue
-        local, domain = email.split("@")
-        missing = [f for f in campaign["required"] if not row.get(f)]
-        if email in seen:
-            reason = "listed twice"
-        elif local.split(".")[0] in WRONG_INBOX:
-            reason = "HR, billing or no-reply inbox"
-        elif missing:
-            reason = "missing " + ", ".join(missing)
-        elif already_known(email):
-            reason = "opted out, bounced or already in a campaign"
-        elif not domain_ok(domain):
-            reason = "domain does not accept email"
-        else:
-            reason = None
-        seen.add(email)
-        if reason:
-            rejected.append((email, reason))
-        else:
-            good.append({"email": email, **{f: row[f] for f in campaign["required"]}})
-    return good, rejected
-
-
-def load(tbl, campaign_id, path, apply, mail_check=accepts_mail):
-    campaign = core.load_campaign(campaign_id)
-
-    def known(email):
-        return core.is_suppressed(tbl, email) or any(
-            "Item" in tbl.get_item(Key={"pk": f"CAMPAIGN#{c}", "sk": f"CONTACT#{email}"})
-            for c in core.campaign_ids()
-        )
-
+def load(tbl, campaign_id, path, apply, mail_check=leads.accepts_mail):
     with open(path, newline="", encoding="utf-8-sig") as handle:
-        good, rejected = check_rows(campaign, csv.DictReader(handle), known, mail_check)
+        good, rejected = leads.check_rows(
+            core.load_campaign(campaign_id), csv.DictReader(handle), lambda e: leads.known(tbl, e), mail_check
+        )
     print(f"{len(good)} people can be emailed, {len(rejected)} left out")
     for email, reason in rejected:
         print(f"  left out: {email} ({reason})")
     if not apply:
         print("Nothing stored. Add --apply to store them.")
         return good
-    for person in good:
-        email = person.pop("email")
-        tbl.put_item(
-            Item={
-                "pk": f"CAMPAIGN#{campaign_id}", "sk": f"CONTACT#{email}", "status": "active",
-                "step": 0, "next_due": core.iso(core.now()), "added": core.iso(core.now()), **person,
-            },
-            ConditionExpression="attribute_not_exists(pk)",
-        )
-    print("Stored. The campaign stays paused until you run resume.")
+    leads.store(tbl, campaign_id, good)
+    print("Stored. A paused campaign stays paused. A running one starts emailing them.")
     return good
 
 
@@ -117,11 +59,11 @@ def resume(tbl, campaign_id, confirm_people):
         sys.exit(f"{waiting} people are waiting. Run again with --confirm-people {waiting} to start sending to them.")
     tbl.update_item(
         Key={"pk": f"CAMPAIGN#{campaign_id}", "sk": "META"},
-        UpdateExpression="SET #s = :r, sent = :z, bounced = :z, complained = :z, status_at = :t REMOVE pause_reason",
+        UpdateExpression="SET #s = :r, approved = :a, sent = :z, bounced = :z, complained = :z, status_at = :t REMOVE pause_reason",
         ExpressionAttributeNames={"#s": "status"},
-        ExpressionAttributeValues={":r": "running", ":z": 0, ":t": core.iso(core.now())},
+        ExpressionAttributeValues={":r": "running", ":a": core.fingerprint(campaign_id), ":z": 0, ":t": core.iso(core.now())},
     )
-    print(f"{campaign_id} is running. {waiting} people are waiting.")
+    print(f"{campaign_id} is running. {waiting} people are waiting, and new leads join as the daily intake finds them.")
 
 
 def status(tbl):

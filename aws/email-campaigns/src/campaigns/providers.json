@@ -1,0 +1,55 @@
+{
+  "id": "providers",
+  "from": "NDT-Connect <hello@ndt-connect.com>",
+  "reply_to": "info@ndt-connect.com",
+  "required": [
+    "company",
+    "area"
+  ],
+  "why_you_get_this": "You are receiving this because this address is a published business contact for your company, or because your company has been in touch with Atlantis NDT, which owns NDT-Connect. If you do nothing, you will get at most three follow-ups, at least 10 days apart.",
+  "steps": [
+    {
+      "wait_days": 0,
+      "subject": "A free provider profile for [[company]]",
+      "body": [
+        "Hello [[company]] team,",
+        "I run NDT-Connect, a directory where asset owners and contractors look for inspection and testing companies. I am writing because your company offers inspection services in [[area]] and I would like you to be listed.",
+        "A provider profile is free. You add your services, qualifications and the areas you cover, and clients can contact you through the site.\n[Create your provider profile](https://ndt-connect.com/register?role=provider&utm_source=ses&utm_medium=email&utm_campaign=providers&utm_content=email1)",
+        "The same account includes free software for running an inspection business: quotes on your own letterhead, jobs, inspection reports, invoices, and email reminders before certificates and calibrations expire.\n[See what is included](https://ndt-connect.com/free-erp?utm_source=ses&utm_medium=email&utm_campaign=providers&utm_content=email1)",
+        "If you have a question, just reply. I read the replies.",
+        "Regards,\nAnoop Rayavarapu\nNDT-Connect"
+      ]
+    },
+    {
+      "wait_days": 10,
+      "subject": "Free certificate and calibration reminders for [[company]]",
+      "body": [
+        "Hello [[company]] team,",
+        "I wrote recently about a free provider profile on NDT-Connect. If a listing is not useful right now, the reminders may be.",
+        "Add your technicians' certificates and your equipment calibrations, and you get an email before each one expires. It is free and needs no credit card.\n[Set up reminders](https://ndt-connect.com/free-erp?utm_source=ses&utm_medium=email&utm_campaign=providers&utm_content=email2)",
+        "Regards,\nAnoop Rayavarapu\nNDT-Connect"
+      ]
+    },
+    {
+      "wait_days": 10,
+      "subject": "Show clients wall loss in 3D",
+      "body": [
+        "Hello [[company]] team,",
+        "If your team takes ultrasonic thickness readings, this may save you some reporting time.",
+        "Digital Twin Reporting, made by Atlantis NDT, turns a CSV of readings into a color-coded 3D model of a tank, pipeline, heat exchanger, boiler or condenser, which you can export as a PDF for your client. It is free to try.\n[See how it works](https://ndt-connect.com/digital-twin-reporting?utm_source=ses&utm_medium=email&utm_campaign=providers&utm_content=email3)",
+        "Regards,\nAnoop Rayavarapu\nNDT-Connect"
+      ]
+    },
+    {
+      "wait_days": 10,
+      "subject": "Last note about your NDT-Connect profile",
+      "body": [
+        "Hello [[company]] team,",
+        "This is my last email about NDT-Connect. If you would like clients in [[area]] to be able to find [[company]] on the site, the profile is free and you can edit it at any time.",
+        "[Create your provider profile](https://ndt-connect.com/register?role=provider&utm_source=ses&utm_medium=email&utm_campaign=providers&utm_content=email4)",
+        "If someone else in your company looks after this, please forward it to them. Otherwise there is nothing you need to do, and I will not write again about this.",
+        "Regards,\nAnoop Rayavarapu\nNDT-Connect"
+      ]
+    }
+  ]
+}

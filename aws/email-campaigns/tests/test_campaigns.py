@@ -18,9 +18,11 @@ from moto import mock_aws
 import cli
 import core
 import events
+import intake
+import leads
 import sender
 
-CID = "us-providers"
+CID = "providers"
 
 
 class FakeSES:
@@ -55,7 +57,7 @@ def env(monkeypatch):
 
 def add(tbl, tmp_path, count, start=True):
     path = tmp_path / "p.csv"
-    path.write_text("email,company,state\n" + "".join(f"info@c{i}.com,Co {i},Texas\n" for i in range(count)))
+    path.write_text("email,company,area,country\n" + "".join(f"info@c{i}.com,Co {i},Texas,US\n" for i in range(count)))
     cli.load(tbl, CID, path, True, mail_check=lambda d: True)
     if start:
         cli.resume(tbl, CID, count)
@@ -84,21 +86,39 @@ def test_nothing_is_sent_until_resumed(env, tmp_path):
     assert core.get_meta(tbl, CID)["status"] == "paused"
 
 
-def test_one_email_then_follow_up_after_a_week_then_finished(env, tmp_path, monkeypatch):
+def test_three_follow_ups_ten_days_apart_then_finished(env, tmp_path, monkeypatch):
     tbl, ses = env
     add(tbl, tmp_path, 1)
-    sender.handler({}, None)
-    sender.handler({}, None)
-    assert len(ses.sent) == 1
-    base = core.now()
-    monkeypatch.setattr(core, "now", lambda: base + core.timedelta(days=7))
-    sender.handler({}, None)
-    assert len(ses.sent) == 1
-    monkeypatch.setattr(core, "now", lambda: base + core.timedelta(days=9))
-    sender.handler({}, None)
-    sender.handler({}, None)
-    assert len(ses.sent) == 2
+    base, days = core.now(), []
+    for day in range(60):
+        monkeypatch.setattr(core, "now", lambda: base + core.timedelta(days=day))
+        before = len(ses.sent)
+        sender.handler({}, None)
+        sender.handler({}, None)
+        days += [day] * (len(ses.sent) - before)
+    assert days == [0, 10, 20, 30]
     assert contact(tbl, 0)["status"] == "finished"
+
+
+def test_ten_day_gap_holds_across_campaigns(env, tmp_path, monkeypatch):
+    tbl, ses = env
+    add(tbl, tmp_path, 1)
+    base = core.now()
+    tbl.put_item(Item={"pk": "LAST#info@c0.com", "sk": "LAST", "last_sent": core.due_after(-4)})
+    sender.handler({}, None)
+    assert ses.sent == [] and contact(tbl, 0)["status"] == "active"
+    assert tbl.get_item(Key=sender.day_key())["Item"]["sent"] == 0
+    monkeypatch.setattr(core, "now", lambda: base + core.timedelta(days=6, minutes=1))
+    sender.handler({}, None)
+    assert len(ses.sent) == 1
+
+
+def test_changed_emails_need_a_new_approval(env, tmp_path, monkeypatch):
+    tbl, ses = env
+    add(tbl, tmp_path, 1)
+    monkeypatch.setattr(core, "fingerprint", lambda c: "different")
+    sender.handler({}, None)
+    assert ses.sent == [] and "approved" in core.get_meta(tbl, CID)["pause_reason"]
 
 
 def test_every_email_has_unsubscribe_address_and_tracking(env, tmp_path):
@@ -187,17 +207,83 @@ def test_rates_match_what_aws_was_promised():
     assert core.pause_reason({"sent": 2000, "complained": 1}) is None
 
 
-def test_list_check_leaves_out_bad_rows():
-    rows = [
-        {"email": "Info@Good.com", "company": "Good", "state": "Texas"},
-        {"email": "info@good.com", "company": "Good", "state": "Texas"},
-        {"email": "hr.general@big.com", "company": "Big", "state": "Texas"},
-        {"email": "a@nostate.com", "company": "X", "state": ""},
-        {"email": "a@dead.com", "company": "Dead", "state": "Texas"},
-        {"email": "nonsense", "company": "N", "state": "Texas"},
+def lead(email, **extra):
+    return {"email": email, "company": "Good Inspection", "area": "Texas", "country": "United States", **extra}
+
+
+@pytest.mark.parametrize("row,reason", [
+    (lead("Jo@good.com"), None),
+    (lead("hr.general@big.com"), "HR"),
+    (lead("a@noarea.com", area=""), "missing"),
+    (lead("a@dead.com"), "does not accept"),
+    (lead("nonsense"), "not a valid"),
+    (lead("info@x.com", company="Gulf Marine Inspection"), "maritime"),
+    (lead("info@x.com", tags="Shipyard"), "maritime"),
+    (lead("info@pv.com", company="Pressure Vessel Inspection Co"), None),
+    (lead("info@x.com", tags="Mega Scrape Mar 2026"), "scraped"),
+    (lead("info@x.com", country=""), "no country"),
+    (lead("info@x.de", country="Germany"), "needs consent"),
+    (lead("info@x.de", country="Germany", consent="yes"), None),
+    (lead("info@x.co.uk", country="UK"), None),
+    (lead("jane.doe@x.co.uk", country="UK"), "named person"),
+    (lead("info@x.ca", country="Canada"), "no record"),
+    (lead("info@x.ca", country="Canada", source_url="https://x.ca/contact", source_date="2026-12-25"), None),
+])
+def test_lead_rules(row, reason):
+    good, bad = leads.check_rows(core.load_campaign(CID), [row], lambda e: False, lambda d: d != "dead.com")
+    assert (bool(good) and not bad) if reason is None else reason in bad[0][1]
+
+
+def test_new_leads_join_a_running_campaign_from_files_and_crm(env, tmp_path, monkeypatch):
+    tbl, ses = env
+    monkeypatch.setattr(leads.check_rows, "__defaults__", (lambda d: True,))
+    add(tbl, tmp_path, 0)
+    s3, ssm = boto3.client("s3"), boto3.client("ssm")
+    s3.create_bucket(Bucket="leads-test", CreateBucketConfiguration={"LocationConstraint": "us-east-2"})
+    monkeypatch.setenv("LEADS_BUCKET", "leads-test")
+    monkeypatch.setenv("CRM_PARAMETER", "/crm")
+    monkeypatch.setenv("REPLIES_PARAMETER", "/replies")
+    s3.put_object(Bucket="leads-test", Key="new/providers/a.csv", Body="email,company,area,country\ninfo@file.com,File NDT,Texas,US\n")
+    assert intake.handler({}, None)["crm"] == "not connected"
+    assert [o["Key"].split("/")[0] for o in s3.list_objects_v2(Bucket="leads-test")["Contents"]] == ["done"]
+
+    ssm.put_parameter(Name="/crm", Type="SecureString", Value='{"url": "x"}')
+    people = [
+        {"email": "info@crm.com", "name": "CRM Inspection", "is_company": True, "commercial_company_name": "CRM Inspection",
+         "state_id": [1, "Texas (US)"], "country_id": [1, "United States"], "category_id": [], "industry_id": False},
+        {"email": "info@sea.com", "name": "Sea Inspection", "is_company": True, "commercial_company_name": "Sea Inspection",
+         "state_id": False, "country_id": [1, "United States"], "category_id": [7], "industry_id": False},
+        {"email": "info@deal.com", "name": "Deal NDT", "is_company": True, "commercial_company_name": "Deal NDT",
+         "state_id": False, "country_id": [1, "United States"], "category_id": [], "industry_id": False},
+        {"email": "info@bakery.com", "name": "Bakery", "is_company": True, "commercial_company_name": "Bakery",
+         "state_id": False, "country_id": [1, "United States"], "category_id": [], "industry_id": False},
     ]
-    good, bad = cli.check_rows(core.load_campaign(CID), rows, lambda e: False, lambda d: d != "dead.com")
-    assert [g["email"] for g in good] == ["info@good.com"] and len(bad) == 5
+    data = {"res.partner.category": [{"id": 7, "name": "Maritime"}], "res.partner": people,
+            "crm.lead": [{"email_from": "Deal <info@deal.com>"}]}
+    result = intake.from_crm(tbl, reader=lambda login: lambda model, domain, fields, offset: data[model][offset:])
+    assert result == {"added": 1, "left_out": {"maritime": 1, "not an inspection company": 1, "in a deal in the CRM": 1}}
+    sender.handler({}, None)
+    assert sorted(m["Destination"]["ToAddresses"][0] for m in ses.sent) == ["info@crm.com", "info@file.com"]
+
+
+def test_a_reply_stops_the_follow_ups(env, tmp_path, monkeypatch):
+    tbl, ses = env
+    add(tbl, tmp_path, 1)
+    sender.handler({}, None)
+    monkeypatch.setenv("REPLIES_PARAMETER", "/replies")
+    boto3.client("ssm").put_parameter(
+        Name="/replies", Type="SecureString", Value='{"host": "h", "user": "u", "password": "p"}')
+
+    class Box:
+        def __init__(self, host, timeout): pass
+        def login(self, user, password): pass
+        def select(self, name, readonly): assert readonly
+        def search(self, *a): return "OK", [b"1"]
+        def fetch(self, *a): return "OK", [(b"1", b"From: Co <INFO@c0.com>\r\n\r\n"), b")"]
+        def logout(self): pass
+
+    assert intake.stop_replies(tbl, connect=Box) == {"stopped": 1}
+    assert contact(tbl, 0)["status"] == "replied"
 
 
 @pytest.mark.parametrize("campaign_id", core.campaign_ids())
