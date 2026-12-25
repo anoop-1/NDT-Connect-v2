@@ -6,7 +6,7 @@
  "title": "Amplitude: Definition, Units and What It Means in Sound and Ultrasonic Testing",
  "metaTitle": "What Is Amplitude? Definition, Units and Examples",
  "description": "Amplitude is the maximum displacement of a wave from rest. Its units for sound, vibration and signals, and how inspectors read echo amplitude in % FSH and dB.",
- "shortDefinition": "**Amplitude** is the maximum distance a wave moves from its rest position, so it describes how strong the wave is [1]. Its unit depends on the wave: meters for displacement, pascals for sound pressure [3] and volts for electrical signals. In ultrasonic testing it is the height of an echo, given as a percentage of full screen height [5].",
+ "shortDefinition": "**Amplitude** is the maximum distance a wave moves from its rest position, so it describes how strong the wave is [1]. Its unit depends on the wave: meters for displacement, pascals for sound pressure [3] and volts for electrical signals. In ultrasonic testing it is the height of an echo, given as a percentage of full screen height [4].",
  "keyFacts": [
   {
    "label": "Definition",
@@ -22,11 +22,11 @@
   },
   {
    "label": "In ultrasonic testing",
-   "value": "Echo height, % of full screen height [5]"
+   "value": "Echo height, % of full screen height [4]"
   },
   {
    "label": "Handy ratio",
-   "value": "Half the amplitude is −6 dB; one tenth is −20 dB [4]"
+   "value": "Half the amplitude is −6 dB; one tenth is −20 dB [8]"
   }
  ],
  "sections": [
@@ -74,7 +74,7 @@
      [
       "UT flaw detector display",
       "Height of the signal on screen",
-      "% of full screen height (FSH) [5]"
+      "% of full screen height (FSH) [4]"
      ],
      [
       "Comparison of two amplitudes",
@@ -88,10 +88,10 @@
    "id": "sound",
    "h2": "What is amplitude in sound?",
    "paragraphs": [
-    "In sound, amplitude is the size of the pressure change above and below normal air pressure. OpenStax calls it pressure amplitude: half the difference between the highest and lowest pressure in the wave, in pascals [3]. Bigger pressure swings carry more energy, and we generally hear them as louder [4].",
+    "In sound, amplitude is the size of the pressure change above and below normal air pressure. OpenStax calls it pressure amplitude: half the difference between the highest and lowest pressure in the wave, in pascals [3]. Bigger pressure swings carry more energy, and we generally hear them as louder.",
     "Intensity, the power passing through each square meter, goes with the square of pressure amplitude [3]. Double the amplitude and the intensity is four times greater.",
     "**Worked example from OpenStax.** A sound in air with a pressure amplitude of 0.656 Pa has an intensity of about 5.04 × 10⁻⁴ W/m², which is a sound intensity level of 87 dB [3]. The pressure change is tiny next to atmospheric pressure of about 101,000 Pa, yet the sound is loud.",
-    "Loudness is not quite the same thing. The ear responds differently at different pitches, so two sounds of equal intensity can seem unequal [4]. Amplitude is a measurement; loudness is a perception."
+    "Loudness is not quite the same thing. The ear responds differently at different pitches, so two sounds of equal intensity can seem unequal [5]. Amplitude is a measurement; loudness is a perception."
    ]
   },
   {
@@ -131,7 +131,7 @@
      [
       "Phase",
       "Where in its cycle is the wave?",
-      "Visible on an RF display; can reveal a change in backing material [18]"
+      "Visible on an RF display"
      ]
     ]
    }
@@ -140,7 +140,7 @@
    "id": "ut",
    "h2": "Signal amplitude in ultrasonic testing",
    "paragraphs": [
-    "In ultrasonic testing, amplitude means the height of an echo on the [A-scan](/glossary/a-scan). It represents relative signal strength and is usually given as a percentage of full screen height [5]. The horizontal axis tells you where the reflector is; the vertical axis tells you how strongly it reflects [6].",
+    "In ultrasonic testing, amplitude means the height of an echo on the [A-scan](/glossary/a-scan). It represents relative signal strength and is usually given as a percentage of full screen height [4]. The horizontal axis tells you where the reflector is; the vertical axis tells you how strongly it reflects [6].",
     "Screen height by itself has no fixed meaning. Turn the gain up and the same echo grows. That is why every amplitude measurement needs a **reference**: the echo from a known reflector, such as a side-drilled hole in a calibration block, set to a chosen height at a recorded gain. Results are then reported as decibels above or below that reference.",
     "An electronic gate is used to read the height of one echo and ignore others [6]. If the gate is in the wrong place, the instrument will report the wrong signal quite confidently."
    ]
@@ -149,7 +149,7 @@
    "id": "peak",
    "h2": "Peak, peak-to-peak and rectified amplitude",
    "paragraphs": [
-    "The way a signal is displayed changes how its amplitude is read. A raw echo is a radio-frequency (RF) waveform that swings both above and below the baseline. Most flaw detectors rectify it. Full-wave rectification folds the negative half up so that all peaks point the same way, and it is the most commonly used format in flaw detection. Half-wave rectification shows only the positive or only the negative peaks [17].",
+    "The way a signal is displayed changes how its amplitude is read. A raw echo is a radio-frequency (RF) waveform that swings both above and below the baseline. Most flaw detectors rectify it. Full-wave rectification folds the negative half up so that all peaks point the same way, and it is the most commonly used format in flaw detection. Half-wave rectification shows only the positive or only the negative peaks [7].",
     "On a rectified screen, amplitude is simply the height of the tallest peak above the baseline. On an RF screen, two people can give different answers for the same echo, one quoting the largest positive peak and the other the full swing from lowest to highest point. Neither is wrong, but the numbers cannot be compared.",
     "The choice of half-wave mode matters too. If the strongest peak of an echo is negative, a positive half-wave display will show a smaller signal. Keep the same rectification, filter and pulser settings for the reference and the scan, and write them in the report."
    ]
@@ -158,7 +158,7 @@
    "id": "db",
    "h2": "Turning amplitude into decibels",
    "paragraphs": [
-    "For amplitude, voltage or screen height: **dB = 20 × log₁₀(A₂ ÷ A₁)** [4]. For intensity or power the multiplier is 10. The table lists the ratios inspectors use most."
+    "For amplitude, voltage or screen height: **dB = 20 × log₁₀(A₂ ÷ A₁)**. For intensity or power the multiplier is 10 [8]. The table lists the ratios inspectors use most."
    ],
    "bullets": [
     "Example: an indication reads 60% and the reference is 80% at the same gain. 20 × log(60 ÷ 80) = −2.5 dB, so it is 2.5 dB below reference.",
@@ -204,14 +204,14 @@
    "id": "causes",
    "h2": "What changes echo amplitude besides flaw size",
    "paragraphs": [
-    "A larger reflector generally gives a larger echo, but size is only one influence. A small flat reflector facing the beam can give a stronger signal than a big crack turned away from it. This is the single most important caution about amplitude."
+    "A larger reflector generally gives a larger echo, but size is only one influence. TWI calls amplitude a somewhat unreliable guide to size because it depends on the orientation of the flaw [9]. A small flat reflector facing the beam can give a stronger signal than a big crack turned away from it. This is the single most important caution about amplitude."
    ],
    "bullets": [
     "**Orientation:** sound reflecting off an angled face may never return to the probe.",
-    "**Shape and roughness:** drilled holes and notches are smoother than real flaws and usually reflect better than a natural flaw of similar size [9].",
+    "**Shape and roughness:** calibration blocks have smooth, machined features, while real weld flaws are generally not flat, smooth or square to the beam [10], so a hole and a flaw of the same size can read very differently.",
     "**Distance:** echoes fade with beam spread and [attenuation](/glossary/attenuation).",
-    "**Near field:** close to the probe, intensity rises and falls with depth, so height is unreliable there [15].",
-    "**Coupling:** a rough surface or thin couplant film lowers every echo [18].",
+    "**Near field:** close to the probe, sound pressure varies strongly [11], so height is unreliable there.",
+    "**Coupling:** a rough surface or thin couplant film lowers every echo [10].",
     "**What is inside the flaw:** an air-filled gap reflects more strongly than one filled with a solid of similar acoustic impedance."
    ]
   },
@@ -220,17 +220,17 @@
    "h2": "Distance correction: DAC, TCG and DGS",
    "paragraphs": [
     "Identical holes at different depths give different heights, so a single reference level is not fair to all depths. Three methods deal with this.",
-    "A **DAC curve** is drawn through the peaks from same-size reflectors at several distances [10]. Echoes above the curve are stronger than the reference reflector would be at that depth. **TVG**, also called TCG, raises gain with time so that those reference echoes all reach the same height, typically 80% [11]. **DGS** compares an echo with the calculated response of a flat-bottomed hole at the same depth and reports an equivalent reflector size [12].",
-    "Equivalent size is not actual size. If an instrument reports 1.5 mm, it means the echo is as strong as a 1.5 mm disk-shaped reflector would give. The real flaw could be much larger and badly oriented. Evident says plainly that it is up to the user to decide how the result relates to a real flaw [12]."
+    "A **DAC curve** is drawn through the peaks from same-size reflectors at several distances [10][12]. Echoes above the curve are stronger than the reference reflector would be at that depth. **TVG**, also called TCG, raises gain with time so that those reference echoes all reach the same height, typically 80% [13]. **DGS** compares an echo with the response of a disk-shaped reflector at the same distance and reports an equivalent reflector size [14].",
+    "Equivalent size is not actual size. If an instrument reports 1.5 mm, it means the echo is as strong as a 1.5 mm disk-shaped reflector would give. The real flaw could be much larger and badly oriented. Waygate describes the equivalent reflector as a substitute, used because the reflecting conditions of a natural flaw can never be fully read by ultrasound [14]."
    ]
   },
   {
    "id": "aws",
    "h2": "Amplitude in weld acceptance: the AWS D-rating",
    "paragraphs": [
-    "AWS D1.1 turns amplitude into a number called the indication rating: **D = A − B − C**. A is the gain in decibels that brings the indication to the reference height, B is the gain that does the same for the reference reflector, and C is an allowance for sound path, equal to 2 × (sound path in inches − 1) [7].",
-    "The sign catches people out. A and B are gain settings, so a strong echo needs less gain and gives a smaller number. **A lower or negative D-rating means a larger reflector response.** Evident's example shows −1.22 for a relatively large reflector and +5.44 for a small one [7].",
-    "**Worked example.** The reference needs 40 dB. An indication at a 3 inch sound path reaches the same height at 32 dB. C is 2 × (3 − 1) = 4 dB, so D = 32 − 40 − 4 = −12. That is a strong indication. A published example with a weaker echo gives 61.4 − 54.2 − 4.5 = +2.7 [8].",
+    "AWS D1.1 turns amplitude into a number called the indication rating: **D = A − B − C**. A is the gain in decibels that brings the indication to the reference height, B is the gain that does the same for the reference reflector, and C is an allowance for sound path, equal to 2 × (sound path in inches − 1) [15].",
+    "The sign catches people out. A and B are gain settings, so a strong echo needs less gain and gives a smaller number. **A lower or negative D-rating means a larger reflector response.** Evident's example shows −1.22 for a relatively large reflector and +5.44 for a small one [15].",
+    "**Worked example.** The reference needs 40 dB. An indication at a 3 inch sound path reaches the same height at 32 dB. C is 2 × (3 − 1) = 4 dB, so D = 32 − 40 − 4 = −12. That is a strong indication. A published example with a weaker echo gives 61.4 − 54.2 − 4.5 = +2.7 [16].",
     "D is then compared with the acceptance table in the code for the weld type, thickness and probe angle. We have not reproduced the table here. Use the edition named in the contract."
    ]
   },
@@ -238,15 +238,15 @@
    "id": "sizing",
    "h2": "Using amplitude to measure length: the 6 dB drop",
    "paragraphs": [
-    "Amplitude can also locate the edges of a flaw. The operator finds the highest echo, then moves the probe until the height falls to half, which is a 6 dB drop, and marks the position. Doing the same at the other end gives a length [13].",
-    "The idea is that at half height, half the beam is still on the flaw. It works best when the flaw is wider than the beam. For anything smaller, the measured length mostly describes the beam. Some procedures use a different drop, so follow the one you are working to [13]."
+    "Amplitude can also locate the edges of a flaw. The operator finds the highest echo, then moves the probe until the height falls to half, which is a 6 dB drop, and marks the position. Doing the same at the other end gives a length [17][10].",
+    "The idea is that at half height, half the beam is still on the flaw. It works best when the flaw is wider than the beam. For reflectors smaller than the beam the method cannot be used directly [17]. A 20 dB drop is also used [17], so follow the procedure you are working to."
    ]
   },
   {
    "id": "reliable",
    "h2": "Getting amplitude readings you can trust",
    "paragraphs": [
-    "Amplitude decisions are only as good as the setup. Instrument certification covers both the horizontal scale and the vertical, or amplitude, scale [14]. A display that does not respond evenly will misreport every percentage and decibel."
+    "Amplitude decisions are only as good as the setup. Instrument certification covers both the horizontal scale and the vertical, or amplitude, scale [18]. A display that does not respond evenly will misreport every percentage and decibel."
    ],
    "bullets": [
     "Set the reference with the same probe, cable, couplant and settings used for the scan.",
@@ -261,7 +261,7 @@
    "id": "other",
    "h2": "Amplitude in other NDT methods",
    "paragraphs": [
-    "The idea is not limited to ultrasonics. In eddy current testing, the size of the signal on the impedance display is read together with its phase angle. In acoustic emission testing, sensors turn small surface movements into a voltage, and a signal is counted as a hit when it passes a threshold set by the operator [16]. In each case the same rule applies: an amplitude means something only against a known reference and a recorded setting."
+    "The idea is not limited to ultrasonics. In eddy current testing, the size of the signal on the impedance display is read together with its phase angle. In acoustic emission testing, sensors convert stress waves into electrical signals, and amplitude is one of the features recorded. ASNT cautions that a stronger signal does not necessarily mean more severe damage [19]. In each case the same rule applies: an amplitude means something only against a known reference and a recorded setting."
    ]
   }
  ],
@@ -280,11 +280,11 @@
   },
   {
    "q": "Is amplitude measured in decibels?",
-   "a": "Not directly. Decibels compare an amplitude with a reference using 20 × log of the ratio [4]. The amplitude itself is in pascals, volts or meters."
+   "a": "Not directly. Decibels compare an amplitude with a reference using 20 × log of the ratio [8]. The amplitude itself is in pascals, volts or meters."
   },
   {
    "q": "What does amplitude measure in ultrasonic testing?",
-   "a": "The strength of an echo, shown as a percentage of full screen height [5] and compared with the echo from a reference reflector."
+   "a": "The strength of an echo, shown as a percentage of full screen height [4] and compared with the echo from a reference reflector."
   },
   {
    "q": "Does a higher amplitude mean a bigger flaw?",
@@ -313,64 +313,68 @@
    "url": "https://openstax.org/books/college-physics-2e/pages/17-3-sound-intensity-and-sound-level"
   },
   {
-   "title": "NDE-Ed (Iowa State University): The components of sound",
-   "url": "https://www.nde-ed.org/Physics/Sound/components.xhtml"
-  },
-  {
    "title": "Evident: Glossary of flaw detection terms",
    "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/glossary"
+  },
+  {
+   "title": "OpenStax College Physics 2e: Hearing",
+   "url": "https://openstax.org/books/college-physics-2e/pages/17-6-hearing"
   },
   {
    "title": "Evident: Display formats",
    "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/display-formats"
   },
   {
-   "title": "Evident: AWS D1.1 D-rating",
-   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/aws"
+   "title": "Evident: Pulser and receiver operation",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/pulser-and-receiver"
   },
   {
-   "title": "Holloway, CINDE Journal: Structural UT, variables affecting attenuation (2017)",
-   "url": "https://www.extende.com/files/extende/publications/2017_CINDE_Holloway_Structural_UT.pdf"
+   "title": "NIST Special Publication 811, Chapter 8: logarithmic quantities, neper and bel",
+   "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-8"
   },
   {
-   "title": "NDE-Ed: Calibration methods",
-   "url": "https://www.nde-ed.org/NDETechniques/Ultrasonics/CalibrationMeth/calibrationmethods.xhtml"
+   "title": "TWI Job Knowledge 129: Ultrasonics examination, part 3 (TOFD and PAUT)",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonics-examination-part-3-129"
   },
   {
-   "title": "NDE-Ed: Distance amplitude correction",
-   "url": "https://www.nde-ed.org/NDETechniques/Ultrasonics/CalibrationMeth/DAC_Curve.xhtml"
+   "title": "TWI Job Knowledge 128: Ultrasonic examination, part 2",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-2-128"
+  },
+  {
+   "title": "Waygate Technologies: Characteristics of sound beams in ultrasonic testing",
+   "url": "https://www.waygatetechnologies.com/blog/what-are-characteristics-sound-beams-ultrasonic-testing-materials"
+  },
+  {
+   "title": "Waygate Technologies: Principles of ultrasonic testing",
+   "url": "https://www.waygatetechnologies.com/blog/principles-ultrasonic-testing"
   },
   {
    "title": "Evident: DAC and TVG",
    "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/dac-tvg"
   },
   {
-   "title": "Evident: DGS/AVG",
-   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/dgs-avg"
+   "title": "Waygate Technologies: How to evaluate reflectors using the echo amplitude",
+   "url": "https://www.waygatetechnologies.com/blog/how-do-i-evaluate-reflectors-using-echo-amplitude"
   },
   {
-   "title": "Evident: Basic waveform interpretation",
-   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/basic-waveform-interpretation"
+   "title": "Evident: AWS D1.1 D-rating",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/aws"
+  },
+  {
+   "title": "Holloway, CINDE Journal: Structural UT, variables affecting attenuation and review of the 2 dB per inch model (2017)",
+   "url": "https://www.extende.com/files/extende/publications/2017_CINDE_Holloway_Structural_UT.pdf"
+  },
+  {
+   "title": "Waygate Technologies: How do I determine the size of a reflector by an ultrasonic scan?",
+   "url": "https://www.waygatetechnologies.com/blog/how-do-i-determine-size-reflector-ultrasonic-scan"
   },
   {
    "title": "Evident: Calibration concepts",
    "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/calibration-concepts"
   },
   {
-   "title": "NDE-Ed: Radiated fields of ultrasonic transducers",
-   "url": "https://www.nde-ed.org/NDETechniques/Ultrasonics/EquipmentTrans/radiatedfields.xhtml"
-  },
-  {
-   "title": "NDE-Ed: Acoustic emission equipment",
-   "url": "https://www.nde-ed.org/NDETechniques/AcousticEmission/AE_Equipment.xhtml"
-  },
-  {
-   "title": "Evident: Pulser and receiver operation",
-   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/pulser-and-receiver"
-  },
-  {
-   "title": "Evident: Factors that can impact ultrasonic gauging",
-   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/thickness-gauge/factors"
+   "title": "ASNT: Acoustic emission testing",
+   "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/acoustic-emission-testing"
   }
  ],
  "related": [
