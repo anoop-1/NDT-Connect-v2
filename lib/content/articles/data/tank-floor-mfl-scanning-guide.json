@@ -1,0 +1,341 @@
+{
+ "slug": "tank-floor-mfl-scanning-guide",
+ "title": "Tank Floor MFL Scanning: Procedure, Limits, Proof Testing and Report Checks",
+ "metaTitle": "Tank Floor MFL Scanning: Procedure, Limits, Report",
+ "description": "How magnetic flux leakage floor scanning works on storage tanks: preparation, reference plate, blind areas, UT proof-up, a worked example and report checks.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Storage tanks",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "**Magnetic flux leakage (MFL) floor scanning** finds corrosion in the steel floor of a storage tank, on the top side and on the hidden soil side. A strong magnet fills the plate with magnetic flux. Where metal is missing, part of the flux leaks out and sensors record it [1]. The scanner covers a large area quickly, but it does **not measure the remaining thickness exactly**. Every important indication needs an ultrasonic check. The strips beside welds, shell and roof columns cannot be scanned by the main machine and need their own test. A report that hides these areas is the most common weakness.",
+ "keyTakeaways": [
+  "- MFL is a screening method. Ultrasonics gives the depth that goes into the calculation.",
+  "- The sensitivity must be set on a plate with the same thickness and a similar coating.",
+  "- A scale layer, thick lining or dirt reduces the signal, so cleaning decides the quality.",
+  "- Ask for the percentage of floor area that was not scanned, with a map.",
+  "- The critical zone next to the shell needs separate testing."
+ ],
+ "sections": [
+  {
+   "id": "how",
+   "h2": "How the method works",
+   "paragraphs": [
+    "Two poles of a magnet touch or nearly touch the plate. The flux runs through the steel from one pole to the other. In sound plate it stays inside. A pit reduces the section, the steel is saturated there, and part of the flux passes through the air above and below. Sensors between the poles, normally Hall elements or coils, see this leak [1].",
+    "Three facts follow from this principle:",
+    "1. **Volume counts, not only depth.** A wide shallow area and a narrow deep pit may give similar signals.",
+    "2. **The steel must be nearly saturated.** A thick plate needs a stronger magnet. For this reason each scanner has a maximum thickness.",
+    "3. **Distance weakens the signal.** A lining of 3 mm between magnet and steel costs sensitivity.",
+    "A simple magnet scanner cannot say if a pit is on the top or on the bottom. Some modern scanners add eddy current sensors which react only to the top side. Then software can separate the two [2].",
+    "See also the comparison of [ultrasonic testing and magnetic flux leakage](/compare/ultrasonic-testing-vs-magnetic-flux-leakage)."
+   ],
+   "table": {
+    "caption": "MFL compared with other floor methods",
+    "head": [
+     "Method",
+     "Strength",
+     "Weakness"
+    ],
+    "rows": [
+     [
+      "MFL",
+      "Fast, finds both sides",
+      "Depth only as an estimate"
+     ],
+     [
+      "Manual UT",
+      "Exact depth at a point",
+      "Misses pits between the points"
+     ],
+     [
+      "Phased array or corrosion scan UT",
+      "Exact map",
+      "Slow, needs couplant and smooth surface"
+     ],
+     [
+      "Vacuum box",
+      "Leaks in welds",
+      "No information about thickness"
+     ],
+     [
+      "Acoustic emission",
+      "Tank stays in service",
+      "Shows activity, not depth"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "prepare",
+   "h2": "Preparation decides the result",
+   "paragraphs": [
+    "Before the scanner enters, check these points:",
+    "Brush-off blasting helps in most cases. A mirror finish is not needed. The aim is constant distance between sensor and steel."
+   ],
+   "bullets": [
+    "**Gas-free certificate and entry permit.** Valid for the day, with a person at the manway.",
+    "**Dry and clean floor.** Sludge, loose rust and blasting sand jam the wheels and lift the magnet.",
+    "**Lining.** Measure the thickness in at least ten places. Compare it with the limit of the scanner.",
+    "**Nominal thickness.** Measure sound plate with ultrasonics. Old drawings are often wrong after repairs.",
+    "**Patches.** Welded patches interrupt the scan and need a sketch.",
+    "**Light.** Pits on the top side should also be found by eye.",
+    "**Numbering.** Mark every plate with a number and an arrow to north before the first pass."
+   ]
+  },
+  {
+   "id": "calibrate",
+   "h2": "Setting sensitivity with a reference plate",
+   "paragraphs": [
+    "The reference plate must have the same nominal thickness as the floor. It contains machined pits with known depth, for example 20, 40, 60 and 80 percent of the wall. If the floor has a lining, put a plastic sheet with the same thickness on the plate.",
+    "If step 5 fails, all plates since the last good check must be scanned again. Therefore a check every four hours is cheaper than one check a day.",
+    "Step 4 is often forgotten. Sensors at the edges see less than sensors in the middle. The result tells you how much overlap the tracks need.",
+    "Remember that machined pits have smooth, round shapes. Natural corrosion has steps and slopes. The displayed \"percent loss\" is a comparison with the machined pit, not a measurement."
+   ],
+   "table": {
+    "caption": "A practical check of the settings",
+    "head": [
+     "Step",
+     "What to do",
+     "Accept when"
+    ],
+    "rows": [
+     [
+      "1",
+      "Scan the plate in normal direction",
+      "All pits from the reporting level upward appear"
+     ],
+     [
+      "2",
+      "Scan in the opposite direction",
+      "Amplitude is similar"
+     ],
+     [
+      "3",
+      "Scan with the plastic sheet",
+      "The reporting level is still visible"
+     ],
+     [
+      "4",
+      "Move the pit to the edge of the scan width",
+      "It is still found"
+     ],
+     [
+      "5",
+      "Repeat at the end of the shift",
+      "Result is within the limit in the procedure"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "scan",
+   "h2": "Scanning pattern and coverage",
+   "paragraphs": [
+    "Drive in parallel tracks along the long side of the plate, with overlap. Keep the speed constant. A change in direction or speed creates false signals. After each plate, look at the data before you go to the next. Correction is easy now and expensive after the tank is closed.",
+    "The strip next to the shell deserves special care. Here the shell pushes on the floor, moisture enters from the outside edge, and API 653 has special limits for the critical zone. The calculation is explained in [tank bottom remaining life](/blog/api-653-tank-bottom-remaining-life).",
+    "Calculate the covered area. An example with our own numbers: a tank of 100 feet diameter has a floor of 7,854 square feet. A strip of 6 inches along the shell is about 156 square feet, or 2 percent. Two inches on each side of 1,600 feet of lap welds are 533 square feet, or almost 7 percent. Together 9 percent of the floor has not been seen by the main machine. If the report says \"100 percent MFL\", ask what happened to these areas."
+   ],
+   "table": {
+    "caption": "Areas that the main scanner does not reach",
+    "head": [
+     "Area",
+     "Reason",
+     "What to do"
+    ],
+    "rows": [
+     [
+      "1 to 2 inches beside lap welds",
+      "Step in the plate",
+      "Small hand scanner or UT"
+     ],
+     [
+      "Strip next to the shell",
+      "Machine cannot approach the corner",
+      "Hand scanner, UT scan"
+     ],
+     [
+      "Under pipes, heating coils",
+      "No space",
+      "UT, visual, move the pipe if possible"
+     ],
+     [
+      "Around column bases and sumps",
+      "Shape",
+      "UT, visual"
+     ],
+     [
+      "Under and around patches",
+      "Two layers",
+      "UT from the top plate"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "prove",
+   "h2": "Proof testing with ultrasonics",
+   "paragraphs": [
+    "Every indication above the reporting level gets a check by ultrasonics. The usual way is a small grid or a B-scan around the mark, to find the deepest point.",
+    "1. Clean the spot on the top.",
+    "2. Scan with a dual-element probe, not only with a single point.",
+    "3. Look for the lowest stable reading and mark it.",
+    "4. Write down the distance to two plate edges.",
+    "5. Decide top side or soil side. If the top is smooth and the reading is low, the loss is below.",
+    "Also test some places **without** indication. Ten random plates with a small UT scan each show if the machine has missed something. This is the only honest proof of the sensitivity.",
+    "Wide smooth thinning is dangerous because the change is gentle and the flux adapts. A few UT readings in the middle of each plate protect against this."
+   ],
+   "table": {
+    "caption": "Typical causes of false or missed calls",
+    "head": [
+     "Signal",
+     "Possible cause"
+    ],
+    "rows": [
+     [
+      "Strong signal, UT shows full wall",
+      "Weld spatter, change of permeability, old arc strike"
+     ],
+     [
+      "Long line signal",
+      "Scratch, edge of a lining, plate edge"
+     ],
+     [
+      "No signal, but UT shows loss",
+      "Wide smooth thinning, too thick lining"
+     ],
+     [
+      "Noise in the whole plate",
+      "Dirt, worn wheel, magnetized plate"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "example",
+   "h2": "A worked example from signal to decision",
+   "paragraphs": [
+    "These are our own numbers. The floor has a nominal thickness of 0.250 inch. The scanner shows 55 percent loss in plate 14. Ultrasonics finds a minimum of 0.128 inch, a loss of 49 percent. The surface on top is smooth, so the loss is on the soil side.",
+    "The tank has stood for 20 years. The corrosion rate on the soil side is (0.250 − 0.128) divided by 20, thus 0.0061 inch a year. The next opening is planned in 10 years. The expected remaining wall is then 0.128 − 0.061 = 0.067 inch.",
+    "If the owner's plan needs at least 0.100 inch at the end of the interval, the plate fails. The options are a patch, a new plate, a lining from above that does nothing against soil corrosion, or a shorter interval. (0.128 − 0.100) divided by 0.0061 gives 4.6 years. The engineer decides, but the inspector has delivered all the numbers.",
+    "Now suppose somebody uses the 55 percent from the scanner directly. The wall would be 0.1125 inch and the interval only 2 years. The difference between estimate and measurement changes the whole budget."
+   ]
+  },
+  {
+   "id": "report",
+   "h2": "What a good report contains",
+   "paragraphs": [
+    "Ask for the raw data as a file. At the next opening, in ten years, it allows a real comparison plate by plate. Our [report templates by method](/blog/ndt-report-templates-by-method) include a table format that works for this purpose."
+   ],
+   "bullets": [
+    "Tank number, size, nominal thickness, date, names and levels.",
+    "Scanner type, serial number, magnet limit, settings.",
+    "Reference plate with thickness and pits, all checks with time.",
+    "Thickness of the lining.",
+    "Floor map with plate numbers and north arrow.",
+    "Table with plate, position, MFL estimate, UT minimum, side.",
+    "**Map of areas not scanned**, with reason and replacement method.",
+    "Results of the random UT checks.",
+    "Weld tests by vacuum box or magnetic particle as a separate part."
+   ]
+  },
+  {
+   "id": "plan",
+   "h2": "Time and crew for a floor scan",
+   "paragraphs": [
+    "Owners often ask how long a floor takes. The answer depends more on cleaning, obstacles and proof tests than on the speed of the machine. Here is a planning example with our own assumptions for the 100-foot tank:",
+    "The result is four to five shifts for two persons. If the floor is still dirty when the team arrives, add a day. If the owner wants the list of bad plates early, let the team scan the area with the worst history first. Then the repair crew can order steel while the scan continues.",
+    "Keep the ventilation running, and plan breaks. Working on hands and knees in a closed tank in summer is hard, and tired people miss marks."
+   ],
+   "bullets": [
+    "Floor area 7,854 square feet, of which 91 percent is open for the main scanner, thus about 7,150 square feet.",
+    "The machine covers 3,500 square feet in a shift, including checks and changes of direction. That makes about two shifts.",
+    "Hand scanning along welds and shell takes one more shift.",
+    "Forty indications with a UT grid of ten minutes each need seven hours, thus almost a full shift.",
+    "Mapping and the first list of plates take half a shift."
+   ]
+  },
+  {
+   "id": "buy",
+   "h2": "Questions before you hire a provider",
+   "paragraphs": [
+    "1. Which thickness and which lining can your scanner handle? Ask for the data sheet.",
+    "2. Who does the UT proof tests, and are they in the price?",
+    "3. How do you test the strip beside the shell?",
+    "4. How many square feet a shift do you plan, and what happens if the floor is dirty?",
+    "5. Do I get a preliminary list of plates on the same day? The repair crew needs it.",
+    "6. Does an API 653 inspector evaluate the data, or do you deliver only signals?",
+    "Price per tank looks simple, but compare the scope. An offer without hand scanning, proof tests and map may look 30 percent cheaper and miss the places where tanks leak first. If you need an independent look at a procedure or a report, a [Level III consultant](https://atlantisndt.com/consulting) can review it. For technicians who want to start with floors, a good base is [ultrasonic thickness training](https://atlantisndt.com/training), as the final number always comes from there."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is MFL floor scanning required by API 653?",
+   "a": "The standard asks for enough data on the floor to calculate its future, and leaves the choice of method open. MFL with UT proof testing is the usual practice for large floors."
+  },
+  {
+   "q": "Can MFL scan through a lining?",
+   "a": "Yes, up to a limit given by the maker of the scanner. The reference check must use a sheet with the same thickness."
+  },
+  {
+   "q": "Can MFL find cracks?",
+   "a": "It is not a reliable method for tight cracks. Use magnetic particle testing for weld toes and the corner weld between shell and floor."
+  },
+  {
+   "q": "Does it work on stainless steel floors?",
+   "a": "No, not on common austenitic stainless steel, as it is not magnetic. Use ultrasonics."
+  },
+  {
+   "q": "How accurate is the depth?",
+   "a": "It is an estimate that depends on shape and lift-off. Use it to sort the indications, and use ultrasonics for the number in the calculation."
+  },
+  {
+   "q": "Can a robot scan the floor while the tank is in service?",
+   "a": "Robots with ultrasonic sensors exist for some liquids. Coverage is smaller than in an empty tank. See our guide to [drones and crawlers](/blog/ut-drones-robotic-crawlers-thickness-inspection)."
+  }
+ ],
+ "related": [
+  {
+   "label": "Tank bottom remaining life",
+   "href": "/blog/api-653-tank-bottom-remaining-life"
+  },
+  {
+   "label": "Tank shell minimum thickness",
+   "href": "/blog/api-653-shell-minimum-thickness-explained"
+  },
+  {
+   "label": "Tank settlement, Annex B",
+   "href": "/blog/tank-shell-settlement-api-653-annex-b"
+  },
+  {
+   "label": "Ultrasonic testing vs magnetic flux leakage",
+   "href": "/compare/ultrasonic-testing-vs-magnetic-flux-leakage"
+  }
+ ],
+ "references": [
+  {
+   "title": "Wikipedia — Magnetic flux leakage",
+   "url": "https://en.wikipedia.org/wiki/Magnetic_flux_leakage"
+  },
+  {
+   "title": "Eddyfi Technologies — Inspecting aboveground storage tanks from top to bottom",
+   "url": "https://blog.eddyfi.com/en/inspecting-aboveground-storage-tanks-from-top-to-bottom"
+  }
+ ]
+}

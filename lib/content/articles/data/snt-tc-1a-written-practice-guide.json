@@ -1,0 +1,407 @@
+{
+ "slug": "snt-tc-1a-written-practice-guide",
+ "title": "How to Write an SNT-TC-1A Written Practice: Contents, Example Tables and Audit Traps",
+ "metaTitle": "SNT-TC-1A Written Practice: Contents and Audit Traps",
+ "description": "How to write an NDT written practice based on SNT-TC-1A: required contents, hours, exams, vision tests, recertification, Level III duties and audit traps.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Certification",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "A **written practice** is the document in which an employer describes how it trains, examines and certifies its own NDT personnel. SNT-TC-1A is a recommended practice of ASNT, so it gives guidelines, and the employer turns them into fixed rules in its own document [1]. A good written practice states the levels and their duties, training hours, experience, exams with pass marks, vision tests, recertification, and what happens when a person leaves. Auditors rarely complain about the text itself. They complain that the **records do not match the text**.",
+ "keyTakeaways": [
+  "- SNT-TC-1A says \"should\". Your written practice must say \"shall\".",
+  "- The certificate belongs to the employer's system and normally ends with the job.",
+  "- An outside Level III may write the document, but the employer remains responsible.",
+  "- Write only rules that you can really keep, because each one will be checked.",
+  "- Review the document after each new edition that a client or code requires."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What the document is and what it is not",
+   "paragraphs": [
+    "Our comparison of [certification schemes](/blog/ndt-certification-schemes-compared) goes deeper. For this article, one point is enough: the paper \"SNT-TC-1A certificate\" does not exist as an independent title. There is a certificate of company X, issued under its [written practice](https://atlantisndt.com/ndt-written-practice-development), which follows a certain edition of SNT-TC-1A.",
+    "So the first line of the document should name the edition. Codes such as ASME refer to a certain edition, and it is often not the newest. If you work for several industries, write the list of accepted editions and use the strictest rule where they differ."
+   ],
+   "table": {
+    "caption": "Three kinds of certification",
+    "head": [
+     "Question",
+     "Employer based (SNT-TC-1A)",
+     "Employer based with fixed minimum (CP-189)",
+     "Central (ISO 9712, ACCP)"
+    ],
+    "rows": [
+     [
+      "Who certifies?",
+      "Employer",
+      "Employer",
+      "Independent body"
+     ],
+     [
+      "Is the document flexible?",
+      "Yes, with reasons",
+      "Little",
+      "No"
+     ],
+     [
+      "Valid after leaving the company?",
+      "No",
+      "No",
+      "Usually yes, for the certificate holder"
+     ],
+     [
+      "Need for a written practice",
+      "Yes",
+      "Yes, a procedure",
+      "Often still for the authorization by the employer"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "contents",
+   "h2": "The twelve parts",
+   "paragraphs": [
+    "A complete written practice has these parts:",
+    "1. **Purpose and scope**: company, locations, methods and techniques.",
+    "2. **Reference documents** with editions.",
+    "3. **Definitions**: training, experience, certifying authority.",
+    "4. **Levels and duties**: trainee, Level I, Level II, Level III.",
+    "5. **Responsibility**: who writes, who approves, who certifies.",
+    "6. **Education, training and experience** for each method and level.",
+    "7. **Training program**: course outlines, teachers, acceptance of outside courses.",
+    "8. **Examinations**: general, specific, practical; number of questions; pass marks.",
+    "9. **Vision tests**: near vision and color or gray contrast, with interval.",
+    "10. **Certification**: content of the record, signature, period.",
+    "11. **Recertification, suspension, interruption of work, end of employment**.",
+    "12. **Records**: which, where, how long, and who may see them.",
+    "Ten to twenty pages are enough. A document of sixty pages copied from another company creates sixty pages of possible findings."
+   ]
+  },
+  {
+   "id": "hours",
+   "h2": "Training and experience tables",
+   "paragraphs": [
+    "The table of hours is the heart of the document. SNT-TC-1A gives recommended values, and they change between editions. A public summary shows the pattern for the common methods [2]. Take the final numbers from the edition that you name, and not from a website.",
+    "**Limited certifications** are useful. A person who only takes thickness readings does not need the same hours as a weld tester. But the limit must appear on the certificate and in the practical exam. Many companies forget this, and then a thickness technician stands before a weld with a full UT certificate.",
+    "**Reduced hours** are possible with a reason. The reason must be in the document, signed by the Level III. \"We always did it this way\" is not a reason. \"The product is a single part with one reference standard, and the practical exam covers all flaw types\" is one.",
+    "An example with our own numbers: a technician has 210 hours in magnetic particle testing and 210 hours in penetrant testing, collected in the same quarter. Do both count fully? Only if they were really separate working hours. A day has eight hours. If the log shows eight hours MT and eight hours PT on the same day, an auditor will find it in ten minutes. See our [guide to training and experience records](/blog/ndt-training-hours-and-experience-records)."
+   ],
+   "table": {
+    "caption": "How to build your own table (structure, not values)",
+    "head": [
+     "Column",
+     "Example entry"
+    ],
+    "rows": [
+     [
+      "Method and technique",
+      "UT, thickness only"
+     ],
+     [
+      "Level",
+      "Limited Level II"
+     ],
+     [
+      "Classroom hours",
+      "As in the named edition, or your justified value"
+     ],
+     [
+      "Experience in the method",
+      "Hours, not months"
+     ],
+     [
+      "Total NDT experience",
+      "Hours"
+     ],
+     [
+      "Education",
+      "Rule for high school or college"
+     ],
+     [
+      "Limit written on the certificate",
+      "\"Digital thickness gauge only\""
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exams",
+   "h2": "Exams that measure something",
+   "paragraphs": [
+    "For Level I and II, three exams are usual.",
+    "Fix the pass marks: for example at least 70 percent in each part and at least 80 percent on average, as is common under SNT-TC-1A. Fix the waiting time or additional training before a repeat exam.",
+    "**The specific exam** is the one that protects you. Ask about your own acceptance table, your probe, your report form. An outside certificate cannot replace this part, because the school does not know your procedure.",
+    "**The practical exam** needs samples with a master key. Record which flaws exist, which were found and which were missed. Three samples with clean, small and large flaws are better than one with a crack that everybody sees. Store the key away from the samples. This sounds obvious, but in many shops they lie in the same drawer.",
+    "**Question banks** need change. If you have only 40 questions for a 40-question exam, every candidate gets the same paper. Build at least twice the number."
+   ],
+   "table": {
+    "caption": "The three exams and their weak points",
+    "head": [
+     "Exam",
+     "Purpose",
+     "Typical weakness"
+    ],
+    "rows": [
+     [
+      "General",
+      "Principles of the method",
+      "Questions known for ten years"
+     ],
+     [
+      "Specific",
+      "Your procedures, codes and equipment",
+      "Contains only general questions again"
+     ],
+     [
+      "Practical",
+      "Work on real or artificial flaws, with a report",
+      "No checklist, no list of the flaws"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "level3",
+   "h2": "The Level III: inside or outside?",
+   "paragraphs": [
+    "Someone must take the technical responsibility. The options:",
+    "The contract with an outside Level III should list the duties: approve procedures, prepare and grade exams, visit the shop, answer technical questions within a certain time. A Level III who only signs once a year does not protect anybody. Ask for a visit with observation of real work at least once a year.",
+    "Who signs the certificate? The **employer** certifies. The Level III confirms that the person passed the exams. Use two signatures, to make this clear. Our parent company offers [Level III consulting](https://atlantisndt.com/consulting) for written practices, procedures and exams."
+   ],
+   "bullets": [
+    "**Own Level III.** Best when you have many technicians and methods.",
+    "**Outside Level III by contract.** Normal in small companies. The employer names this person in writing with methods and dates [1].",
+    "**Mixed.** Own person for daily methods, outside person for rare ones."
+   ]
+  },
+  {
+   "id": "vision",
+   "h2": "Vision, interruption and expiry",
+   "paragraphs": [
+    "These small rules cause most findings.",
+    "Take the last line seriously. If an eye test expired on 3 May and the technician worked until 20 May, which welds are in question? Write a rule: stop at once, test the eyes within a few days, evaluate the work, inform the client if required. A calendar with reminders 60 and 30 days before is cheaper than one such case. NDT-Connect offers a [free certificate tracker](/free-erp) for this."
+   ],
+   "table": {
+    "caption": "Rules that need a fixed number in your document",
+    "head": [
+     "Topic",
+     "What to fix"
+    ],
+    "rows": [
+     [
+      "Near vision",
+      "Chart type, distance, interval, usually every year"
+     ],
+     [
+      "Color or gray contrast",
+      "At first certification and with a fixed interval"
+     ],
+     [
+      "Who may test the eyes",
+      "Named role, trained by Level III or medical person"
+     ],
+     [
+      "Interruption",
+      "After how many months without work a new practical test is required"
+     ],
+     [
+      "Certification period",
+      "Usually up to five years"
+     ],
+     [
+      "Recertification",
+      "By exam, or by proof of continued good work"
+     ],
+     [
+      "Expiry of the eye test",
+      "What happens to work done after this date"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "write",
+   "h2": "Write it in five days",
+   "paragraphs": [
+    "A plan for a small company with 5 to 20 technicians:",
+    "Then test the document: take one personnel file and check it line by line as an auditor would. Repair the gaps **before** the first real audit."
+   ],
+   "bullets": [
+    "**Day 1:** List methods, techniques, products, codes and client rules. Collect the editions.",
+    "**Day 2:** Fill the table of hours. Compare it with the real records of your people. If nobody would pass your own table, stop and think.",
+    "**Day 3:** Write exams, vision, certification and recertification.",
+    "**Day 4:** Level III reviews. Let one technician read it too. If a technician does not understand a rule, it is badly written.",
+    "**Day 5:** Approve, give it a revision number, train the staff, and withdraw the old version."
+   ]
+  },
+  {
+   "id": "records",
+   "h2": "The personnel file that passes an audit",
+   "paragraphs": [
+    "Build each file in the same order as the written practice. An auditor who finds everything in the expected place asks fewer questions.",
+    "Page 8 deserves a real check. Call the former employer, note the date and the name of the person, and keep the note. Invented experience is a known problem in our trade, and the company that accepted it without a question shares the blame.",
+    "Protect the files. They contain personal data and exam papers. Give the auditor access to a copy in a separate folder, not to the whole drive."
+   ],
+   "table": {
+    "caption": "One personnel file, page by page",
+    "head": [
+     "Page",
+     "Content",
+     "Check"
+    ],
+    "rows": [
+     [
+      "1",
+      "Certificate with method, level, limit, dates, two signatures",
+      "Edition is the same as in the written practice"
+     ],
+     [
+      "2",
+      "Education",
+      "Copy of the school document"
+     ],
+     [
+      "3",
+      "Training certificates",
+      "Hours, dates, outline, teacher"
+     ],
+     [
+      "4",
+      "Experience log",
+      "Hours by method, signed by a supervisor"
+     ],
+     [
+      "5",
+      "Exam results",
+      "Three parts and average, question paper traceable"
+     ],
+     [
+      "6",
+      "Practical exam",
+      "Sample numbers, checklist, flaws found"
+     ],
+     [
+      "7",
+      "Vision tests",
+      "Every year without a gap"
+     ],
+     [
+      "8",
+      "Former employers",
+      "Letters with hours, confirmed by phone or mail"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "clients",
+   "h2": "When a client asks for more",
+   "paragraphs": [
+    "Many clients do not stop at your written practice. Some examples:",
+    "Do not try to press all of this into one document. Keep the main written practice simple and add one short annex for each client group. The annex says only what is different. When a new contract arrives, the Level III compares it with the annexes and answers one question before the price goes out: can our people do this work today? If not, how many weeks do training and exams take? This check costs an hour. A contract with the wrong certificates can cost the whole margin."
+   ],
+   "bullets": [
+    "**Nuclear plants** and their suppliers often ask for CP-189 or additional exams.",
+    "**Aerospace** clients in North America usually work with NAS 410, which has fixed minimum hours and no freedom to reduce them.",
+    "**Oil companies** may ask for a central certificate, a practical test on site, or approval by name.",
+    "**Canadian work** generally needs certification from the national body, not from the employer [3]."
+   ]
+  },
+  {
+   "id": "traps",
+   "h2": "Twelve audit traps",
+   "paragraphs": [
+    "1. The document names one edition, the certificates another.",
+    "2. The word \"should\" is still in the text.",
+    "3. Training certificate without hours or without a course outline.",
+    "4. Experience only as a sum, without daily or weekly record.",
+    "5. Specific exam missing because \"the school did it\".",
+    "6. Practical exam without a list of the flaws.",
+    "7. The same person teaches, examines and works as the only candidate's supervisor without a second look.",
+    "8. The Level III is not appointed in writing.",
+    "9. The Level III's own certificate has expired.",
+    "10. Limit of a certificate not visible.",
+    "11. Certificates of former staff still in the active folder.",
+    "12. Technicians use a new technique, for example phased array, under an old UT certificate.",
+    "Number 12 grows each year. New equipment arrives, the data looks beautiful, and nobody has changed the written practice. Add the technique, the hours, the exam and the practical samples before the first paid job. Courses for new techniques are part of the [training program](https://atlantisndt.com/training) of Atlantis NDT."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is SNT-TC-1A a law?",
+   "a": "No. It is a recommended practice. It becomes binding through a code, a contract or your own written practice."
+  },
+  {
+   "q": "Can I use the written practice of another company?",
+   "a": "As an example, yes. But it must describe your methods, people and exams. Copied rules that nobody follows create findings."
+  },
+  {
+   "q": "Does a certificate stay valid when a technician changes jobs?",
+   "a": "Employer-based certification ends with the employment. The new employer can accept training and experience records, but must certify again [1]."
+  },
+  {
+   "q": "Must a small company have its own Level III?",
+   "a": "No. It can appoint an outside person in writing. The employer remains responsible."
+  },
+  {
+   "q": "How often should the document be reviewed?",
+   "a": "Once a year is a good habit, and always when the edition, the methods or the client rules change."
+  },
+  {
+   "q": "Can online training count for the classroom hours?",
+   "a": "If your written practice allows it and the course has an outline, recorded hours and an exam. Practical training still needs real equipment."
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT certification schemes compared",
+   "href": "/blog/ndt-certification-schemes-compared"
+  },
+  {
+   "label": "Training hours and experience records",
+   "href": "/blog/ndt-training-hours-and-experience-records"
+  },
+  {
+   "label": "NDT course prices by country",
+   "href": "/blog/ndt-course-prices-by-country"
+  },
+  {
+   "label": "NDT report templates by method",
+   "href": "/blog/ndt-report-templates-by-method"
+  }
+ ],
+ "references": [
+  {
+   "title": "ASNT — Explaining employer-based certification programs (SNT-TC-1A)",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  },
+  {
+   "title": "Open Exam Prep — SNT-TC-1A recommended training hours by method and level",
+   "url": "https://open-exam-prep.com/study-guides/asnt-ndt-iii/ndt-training/training-program-design"
+  },
+  {
+   "title": "Natural Resources Canada — National Non-Destructive Testing Certification Body",
+   "url": "https://natural-resources.canada.ca/science-data/non-destructive-testing"
+  }
+ ]
+}
