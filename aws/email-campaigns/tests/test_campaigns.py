@@ -21,6 +21,7 @@ import events
 import intake
 import leads
 import sender
+import signup
 
 CID = "providers"
 
@@ -284,6 +285,58 @@ def test_a_reply_stops_the_follow_ups(env, tmp_path, monkeypatch):
 
     assert intake.stop_replies(tbl, connect=Box) == {"stopped": 1}
     assert contact(tbl, 0)["status"] == "replied"
+
+
+FORM = {"email": "Jo@acme.de", "company": "Acme Inspection", "area": "Germany", "consent": True, "tool": "ndt-job-quote-builder"}
+
+
+def call(method, path, body="", query=None):
+    return signup.handler({
+        "requestContext": {"http": {"method": method}, "domainName": "x.on.aws"}, "rawPath": path,
+        "body": body if isinstance(body, str) else json.dumps(body), "queryStringParameters": query,
+    }, None)
+
+
+def test_sign_up_joins_only_after_the_button_is_clicked(env, tmp_path, monkeypatch):
+    tbl, ses = env
+    monkeypatch.setattr(leads.check_rows, "__defaults__", (lambda d: True,))
+    add(tbl, tmp_path, 0)
+    assert call("POST", "/", FORM)["statusCode"] == 200
+    assert call("POST", "/", FORM)["statusCode"] == 200  # asked twice, emailed once
+    assert len(ses.sent) == 1 and ses.sent[0]["Destination"]["ToAddresses"] == ["jo@acme.de"]
+    text = ses.sent[0]["Content"]["Simple"]["Body"]["Text"]["Data"]
+    token = text.split("token=")[1].split()[0]
+    assert token in call("GET", "/confirm", query={"token": token})["body"]
+    sender.handler({}, None)
+    assert len(ses.sent) == 1
+    for _ in range(2):
+        assert "on the list" in call("POST", "/confirm", "token=" + token)["body"]
+    sender.handler({}, None)
+    assert len(ses.sent) == 2
+    assert signup.WHY in ses.sent[1]["Content"]["Simple"]["Body"]["Text"]["Data"]
+    assert "not valid" in call("GET", "/confirm", query={"token": '"><script>'})["body"]
+    assert call("POST", "/confirm", "token=unknown")["statusCode"] == 400
+
+
+@pytest.mark.parametrize("change,status", [
+    ({"consent": False}, 422), ({"email": "x"}, 422), ({"company": "Win http://bad.com"}, 422),
+    ({"company": "Gulf Shipyard"}, 422), ({"area": ""}, 422), ({"website": "bot"}, 200),
+])
+def test_bad_sign_ups_send_nothing(env, monkeypatch, change, status):
+    _, ses = env
+    monkeypatch.setattr(leads.check_rows, "__defaults__", (lambda d: True,))
+    assert call("POST", "/", {**FORM, **change})["statusCode"] == status
+    assert ses.sent == []
+
+
+def test_confirmation_emails_are_capped(env, monkeypatch):
+    _, ses = env
+    monkeypatch.setattr(leads.check_rows, "__defaults__", (lambda d: True,))
+    monkeypatch.setattr(signup, "DAILY_CONFIRMATIONS", 2)
+    for i in range(4):
+        call("POST", "/", {**FORM, "email": f"a{i}@acme.de"})
+    assert len(ses.sent) == 2
+    assert call("POST", "/", "[]")["statusCode"] == 400
 
 
 @pytest.mark.parametrize("campaign_id", core.campaign_ids())

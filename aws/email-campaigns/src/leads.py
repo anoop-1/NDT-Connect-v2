@@ -99,7 +99,7 @@ def check_rows(campaign, rows, already_known, mail_check=accepts_mail):
         if reason:
             rejected.append((email, reason))
         else:
-            kept = {f: row[f] for f in ("country", "source", "source_url", "source_date") if row.get(f)}
+            kept = {f: row[f] for f in ("country", "consent", "source", "source_url", "source_date") if row.get(f)}
             good.append({"email": email, **kept, **{f: row[f] for f in campaign["required"]}})
     return good, rejected
 

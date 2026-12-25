@@ -7,6 +7,8 @@ SUPPRESS#<email>     SUPPRESS         never email again, any campaign
 DAY#<yyyy-mm-dd>     GLOBAL           emails sent that day, all campaigns
 LAST#<email>         LAST             when this person was last emailed, any campaign
 INTAKE#crm           STATE            how far the CRM has been read
+SIGNUP#<token>       SIGNUP           form filled in, address not confirmed yet
+ASKED#<email>        ASKED            a confirmation email was sent in the last day
 """
 import hashlib
 import html
@@ -97,7 +99,7 @@ def render(campaign, step_index, contact):
         return re.sub(r"\[\[(\w+)\]\]", value, template)
 
     paragraphs = [fill(p) for p in step["body"]]
-    why = campaign["why_you_get_this"]
+    why = contact.get("why") or campaign["why_you_get_this"]
     plain = [LINK_RE.sub(r"\1: \2", p) for p in paragraphs]
     text = "\n\n".join(plain + ["--", why, f"Unsubscribe: {UNSUBSCRIBE}", FOOTER]) + "\n"
 

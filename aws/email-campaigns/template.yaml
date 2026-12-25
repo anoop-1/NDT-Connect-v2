@@ -24,6 +24,7 @@ Resources:
       KeySchema:
         - {AttributeName: pk, KeyType: HASH}
         - {AttributeName: sk, KeyType: RANGE}
+      TimeToLiveSpecification: {AttributeName: expires, Enabled: true}
       PointInTimeRecoverySpecification: {PointInTimeRecoveryEnabled: true}
 
   AlertTopic:
@@ -208,6 +209,74 @@ Resources:
       TreatMissingData: notBreaching
       AlarmActions: [!Ref AlertTopic]
 
+  SignupLogs:
+    Type: AWS::Logs::LogGroup
+    Properties: {LogGroupName: !Sub "/ndt-email/${AWS::StackName}/signup", RetentionInDays: 90}
+  SignupRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument: *lambda
+      Policies:
+        - PolicyName: signup
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: "ses:SendEmail"
+                Resource:
+                  - !Sub "arn:${AWS::Partition}:ses:${AWS::Region}:${AWS::AccountId}:identity/${SendingDomain}"
+                  - !Sub "arn:${AWS::Partition}:ses:${AWS::Region}:${AWS::AccountId}:configuration-set/${ConfigSet}"
+              - Effect: Allow
+                Action: ["dynamodb:GetItem", "dynamodb:PutItem", "dynamodb:UpdateItem"]
+                Resource: !GetAtt Table.Arn
+              - Effect: Allow
+                Action: ["logs:CreateLogStream", "logs:PutLogEvents"]
+                Resource: !GetAtt SignupLogs.Arn
+  Signup:
+    Type: AWS::Lambda::Function
+    Properties:
+      Runtime: python3.13
+      Handler: signup.handler
+      Code: ./src
+      Role: !GetAtt SignupRole.Arn
+      Timeout: 20
+      MemorySize: 256
+      LoggingConfig: {LogGroup: !Ref SignupLogs}
+      Environment: {Variables: {TABLE: !Ref Table, CONFIG_SET: !Ref ConfigSet}}
+  SignupUrl:
+    Type: AWS::Lambda::Url
+    Properties:
+      TargetFunctionArn: !Ref Signup
+      AuthType: NONE
+      Cors:
+        AllowOrigins: ["https://ndt-connect.com", "https://www.ndt-connect.com"]
+        AllowMethods: [POST]
+        AllowHeaders: [content-type]
+        MaxAge: 3600
+  # A public function URL needs both permissions.
+  SignupUrlPermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      {Action: "lambda:InvokeFunctionUrl", FunctionName: !Ref Signup, Principal: "*", FunctionUrlAuthType: NONE}
+  SignupInvokePermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      {Action: "lambda:InvokeFunction", FunctionName: !Ref Signup, Principal: "*", InvokedViaFunctionUrl: true}
+  SignupErrors:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmDescription: The sign-up form failed. Check its log.
+      Namespace: AWS/Lambda
+      MetricName: Errors
+      Dimensions: [{Name: FunctionName, Value: !Ref Signup}]
+      Statistic: Sum
+      Period: 300
+      EvaluationPeriods: 1
+      Threshold: 1
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      TreatMissingData: notBreaching
+      AlarmActions: [!Ref AlertTopic]
+
   ScheduleRole:
     Type: AWS::IAM::Role
     Properties:
@@ -266,3 +335,4 @@ Outputs:
   ContactList: {Value: !Ref ContactList}
   Topic: {Value: !Ref Topic}
   LeadsBucket: {Value: !Ref LeadsBucket}
+  SignupUrl: {Value: !GetAtt SignupUrl.FunctionUrl}

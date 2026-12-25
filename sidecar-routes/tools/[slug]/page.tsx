@@ -6,6 +6,7 @@ import { CalendarDays, Wrench } from 'lucide-react';
 import { LEAD_TOOLS, getLeadTool, SEGMENTS } from '@/lib/content/lead-tools';
 import { RichText } from '@/components/buyers-guide/RichText';
 import { LeadCTA } from '@/components/lead-tools/LeadCTA';
+import { EmailSignup } from '@/components/lead-tools/EmailSignup';
 import CertRenewalCalculator from '@/components/lead-tools/CertRenewalCalculator';
 import TofdPcsCalculator from '@/components/lead-tools/TofdPcsCalculator';
 import JobQuoteBuilder from '@/components/lead-tools/JobQuoteBuilder';
@@ -59,6 +60,7 @@ export default function LeadToolPage({ params }: { params: { slug: string } }) {
 
       <div className="mt-6"><Tool /></div>
       <div className="mt-6 print:hidden"><LeadCTA segment={t.segment} slug={t.slug} /></div>
+      {(t.segment === 'provider' || t.alsoFor?.includes('provider')) && <div className="mt-6 print:hidden"><EmailSignup slug={t.slug} /></div>}
 
       <div className="mt-10 grid gap-10 lg:grid-cols-[1fr_280px]">
         <article className="min-w-0 space-y-8">

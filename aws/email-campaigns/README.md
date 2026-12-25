@@ -6,6 +6,7 @@ Everything deploys paused, and only `cli.py resume` starts a campaign.
 | Part | Job |
 |---|---|
 | `src/intake.py` | Runs at 8:00 Houston time on weekdays: adds new leads, stops people who replied |
+| `src/signup.py` | The sign-up form on the free tools: confirmation email, then adds the company |
 | `src/leads.py` | Who may be emailed: countries, maritime and scraped lists, inbox checks |
 | `src/sender.py` | Runs every 30 minutes, 9:00 to 15:30 Houston time on weekdays, and sends what is due |
 | `src/events.py` | Applies bounces, complaints and unsubscribes from the SNS topic `ses-outreach-events` |
@@ -27,6 +28,9 @@ Everything deploys paused, and only `cli.py resume` starts a campaign.
 
 ## Lead sources
 
+- **Sign-up form:** `components/lead-tools/EmailSignup.tsx` on the free tools. Build the site with
+  `NEXT_PUBLIC_EMAIL_SIGNUP_URL` set to the stack output `SignupUrl`; without it the form does not show.
+  People join only after they click the link in a confirmation email.
 - **Files:** upload a CSV to `s3://<LeadsBucket>/new/providers/`. Columns: `email, company, area, country`, and
   optionally `sector, tags, source, source_url, source_date, consent`. Canada needs `source_url` and `source_date`.
 - **CRM (Odoo), read only:** store `{"url","db","user","key"}` as the SecureString parameter `/ndt-email/crm`.
