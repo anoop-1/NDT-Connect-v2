@@ -1,0 +1,438 @@
+{
+ "slug": "weirton-wv",
+ "city": "Weirton",
+ "region": "West Virginia",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Weirton, West Virginia: Battery Plant CT, Old Mill and Weld Tests",
+ "metaTitle": "NDT Services in Weirton, WV | Battery Plant and Steel",
+ "description": "NDT services in Weirton, West Virginia: Form Energy's battery factory and CT lab, the idled Cleveland-Cliffs mill, reuse of old steel, NRC radiography rules.",
+ "quickAnswer": "Weirton is changing from a steel town into a **battery** town, and NDT changes with it. Form Energy makes iron-air batteries in a **550,000-square-foot** factory on former mill land and hired a technician for **3D computed tomography and X-ray** in July 2026 [1]. It planned to have at least **750 employees by 2028** [2]. The Cleveland-Cliffs tin mill is idle, and the transformer plant planned for it was dropped in May 2025 [3]. Other NDT work comes from fabrication, reuse of old buildings, power plants, bridges and river terminals. Gamma radiography here is licensed by the NRC.",
+ "keyFacts": [
+  {
+   "label": "Growing employer",
+   "value": "Form Energy, 550,000 sq ft factory [1]"
+  },
+  {
+   "label": "Planned size",
+   "value": "More than 1 million sq ft and 750 jobs by 2028 [2]"
+  },
+  {
+   "label": "First deliveries",
+   "value": "Commercial production expected early 2027 [4]"
+  },
+  {
+   "label": "NDT job example",
+   "value": "CT and X-ray technician, July 2026 [1]"
+  },
+  {
+   "label": "Mill status",
+   "value": "Tin mill idle, transformer plan cancelled [3]"
+  }
+ ],
+ "industries": [
+  "Battery manufacturing",
+  "Former steel mill",
+  "Fabrication",
+  "Power",
+  "Bridges and river terminals"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "Between Pittsburgh and the Ohio River",
+   "paragraphs": [
+    "Weirton lies in the narrow Northern Panhandle of West Virginia. Ohio is across the river, and Pennsylvania starts at the eastern edge of town. Pittsburgh is about 35 miles away. A local inspection company can serve three states within half an hour, and must follow three sets of rules.",
+    "The market is small and honest: a single customer can fill a month, and then it may be quiet. Most companies which serve Weirton are based around Pittsburgh."
+   ],
+   "table": {
+    "caption": "Sources of NDT work in and near Weirton",
+    "head": [
+     "Source",
+     "Objects",
+     "Methods"
+    ],
+    "rows": [
+     [
+      "Battery factory",
+      "Cells, electrodes, welds, machines",
+      "CT, X-ray, leak test, visual"
+     ],
+     [
+      "Former mill buildings",
+      "Steel frames, cranes, tanks",
+      "UT, MT, visual"
+     ],
+     [
+      "Fabrication shops",
+      "Structural steel, tanks, pipe",
+      "MT, UT, RT, CWI visual"
+     ],
+     [
+      "Power plants on the river",
+      "Boilers, piping, turbines",
+      "UT, MT, PAUT"
+     ],
+     [
+      "Terminals and barges",
+      "Dolphins, conveyors, hulls",
+      "UT, visual"
+     ],
+     [
+      "Bridges",
+      "Trusses, cables, pins",
+      "Visual, UT, MT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "form",
+   "h2": "The battery factory and its laboratory",
+   "paragraphs": [
+    "Form Energy began to build in May 2023 on 55 acres of the former Weirton Steel mill. The first hall was ready about a year later. In October 2024 the company had about 300 employees in Weirton and wanted at least 750 by 2028, on more than one million square feet [2]. In May 2026 it signed an agreement with Crusoe for up to **12 gigawatt-hours** of storage for data centers. Commercial production and first shipments are expected in early 2027 [4].",
+    "The battery stores energy for 100 hours, by rusting and un-rusting iron [2]. For NDT this product is unusual: many large, similar cells with porous electrodes, liquid and air, made in high numbers.",
+    "The July 2026 post for a **CT and X-ray technician** gives an insight. The person runs industrial 3D CT and X-ray scanners, sets up scans, finds inner defects, compares parts with drawings and CAD models, writes reports and maintains the equipment. Experience with X-ray, laser, vision or coordinate machines is wanted, and training is provided. No pay is named [1]."
+   ],
+   "table": {
+    "caption": "What CT can show in a battery cell",
+    "head": [
+     "Question",
+     "CT answer"
+    ],
+    "rows": [
+     [
+      "Are electrodes straight and at the right distance?",
+      "Yes, in all directions"
+     ],
+     [
+      "Are there cracks or holes in the electrode?",
+      "Yes, above the resolution limit"
+     ],
+     [
+      "Is a weld closed?",
+      "Often, if the angle and the metal thickness fit"
+     ],
+     [
+      "Is there foreign metal?",
+      "Yes, bright spots"
+     ],
+     [
+      "Does the cell work well?",
+      "No. That needs electrical tests"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ct",
+   "h2": "Computed tomography: limits you should know",
+   "paragraphs": [
+    "CT turns a part in front of an X-ray tube and calculates a 3D image from many pictures. It is impressive, and it has limits.",
+    "1. **Size against detail.** A detector with 2,000 pixels over a part of 200 mm gives about 0.1 mm per voxel. Smaller parts give finer images.",
+    "2. **Thick steel** absorbs. A large cell with much iron needs high energy or long time.",
+    "3. **Artifacts.** Dense edges create streaks and dark zones which look like cracks. A second scan in another position helps.",
+    "4. **Time.** A fine scan can take an hour. So CT is a tool for samples, development and doubt, not for each piece.",
+    "5. **Data.** One scan can have tens of gigabytes. Decide what is kept, and for how long.",
+    "An example with our own numbers: a factory makes 2,000 cells a day. A scan of 20 minutes allows 72 cells a day on one machine around the clock, or 3.6 percent. To test each cell, fast 2D X-ray or electrical tests are needed. CT then explains why some cells were rejected.",
+    "A good laboratory has a **reference part** with known holes and lengths. It is scanned each week. If the measured length moves, the machine has a problem, not the product."
+   ]
+  },
+  {
+   "id": "leaks",
+   "h2": "Leak tests and welds in battery production",
+   "paragraphs": [
+    "Cells contain liquid and must stay tight for many years. The usual chain is:",
+    "A leak rate must be given as a number with unit, gas and pressure. \"Tight\" is not a specification. For plastic housings, some gas passes through the wall itself, so a very sensitive helium test may show a signal without any hole.",
+    "**Machines and piping** of the factory need classical NDT: tank welds, chemical lines, cranes and lifting tools. Potassium hydroxide or similar strong bases attack some metals and can crack stressed carbon steel when warm. PT and MT at welds of such tanks belong in the plan."
+   ],
+   "bullets": [
+    "visual check of weld seam or seal by camera,",
+    "pressure drop or flow test of the empty housing,",
+    "tracer gas test for samples or critical parts,",
+    "weight after filling,",
+    "a second visual check after some days for drops."
+   ]
+  },
+  {
+   "id": "mill",
+   "h2": "The idle mill and the cancelled project",
+   "paragraphs": [
+    "Cleveland-Cliffs stopped tin plate production in Weirton in 2024. In July 2024 it announced a plant for distribution transformers with about 600 jobs, supported by a $50 million forgivable loan from the state. On 8 May 2025 the company's head said that the partner had second thoughts about place and size, and that the project would not be built. The building stays available [3].",
+    "Many older web pages still list the transformer plant as coming. We mention it here so that nobody plans on it.",
+    "What an idle mill needs from inspection:"
+   ],
+   "table": {
+    "caption": "Checks on an idle industrial site",
+    "head": [
+     "Object",
+     "Risk",
+     "Check"
+    ],
+    "rows": [
+     [
+      "Roof and columns",
+      "Leaks, corrosion at the base",
+      "Visual, UT at column feet"
+     ],
+     [
+      "Cranes",
+      "Rust, unknown state",
+      "Full inspection before use"
+     ],
+     [
+      "Tanks and pits",
+      "Residues, holes",
+      "Gas test, UT, visual"
+     ],
+     [
+      "Pipes with asbestos insulation",
+      "Health",
+      "Expert before any opening"
+     ],
+     [
+      "River wall and intake",
+      "Scour, corrosion",
+      "Diver or sonar, UT"
+     ],
+     [
+      "Stacks",
+      "Falling parts",
+      "Drone, UT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "reuse",
+   "h2": "Using old steel buildings again",
+   "paragraphs": [
+    "Form Energy plans to use parts of a building from the 1920s [2]. Such reuse saves time and money, but the steel is a stranger. No mill certificate exists, and the welding of later changes is unknown.",
+    "A useful order of tests:",
+    "1. **Drawings.** Search archives before you measure.",
+    "2. **Geometry.** Measure flange and web of typical columns and beams.",
+    "3. **Material.** Take small samples or drillings for chemistry, and a few for tensile tests.",
+    "4. **Weldability.** Old steel may have high carbon, sulfur or phosphorus. The chemistry decides if you can weld, or should bolt.",
+    "5. **Rivets.** Tap them, look for rust between plates.",
+    "6. **Thickness** at column bases, below leaks and near former pickling lines, where acid was used.",
+    "7. **Crane runways.** Magnetic testing at brackets and stiffeners.",
+    "An example with our own numbers: a hall has 160 columns. Five samples per building part, 20 in total, give a first picture for perhaps $10,000. If one part shows high phosphorus, bolted connections are chosen there. Without the test, the first cracked weld would show it on the site, at a much higher price.",
+    "Radiographs of riveted joints bring little. Eyes, hammer and UT are the main tools."
+   ]
+  },
+  {
+   "id": "river",
+   "h2": "Bridges, terminals and power",
+   "paragraphs": [
+    "Several bridges connect Weirton and its neighbors with Ohio. Older trusses and suspension bridges have pins, eyebars and cables which need close inspection. Pins are tested by **ultrasonics from the end face**. A groove by wear looks like a crack at first; the position and the shape of the echo help to separate them.",
+    "River terminals load coal, stone, chemicals and steel. Mooring cells and conveyor frames rust in the splash zone. Barges need thickness measurements of the hull.",
+    "Power plants on both sides of the river have boilers, turbines and high-energy piping. Their planned stops are in spring and autumn, when loads are low. The steel and power side in Ohio is part of the same work area; see also our [Pittsburgh page](/ndt-services/pittsburgh-pa)."
+   ]
+  },
+  {
+   "id": "license",
+   "h2": "Radiography: three states, two systems",
+   "paragraphs": [
+    "West Virginia is not an Agreement State. Gamma sources are therefore licensed by the **NRC**. Ohio and Pennsylvania are Agreement States with their own programs.",
+    "X-ray devices are different: they are registered with each state, also in West Virginia. The CT scanner in a factory is an X-ray machine in a closed cabinet, and needs registration, interlock tests and a safety program, but no NRC license.",
+    "More details are in our [overview of reciprocity](/blog/radiography-license-reciprocity-by-state)."
+   ],
+   "table": {
+    "caption": "What a company needs in the region",
+    "head": [
+     "Home license",
+     "Job in West Virginia",
+     "Job in Ohio or Pennsylvania"
+    ],
+    "rows": [
+     [
+      "NRC",
+      "Allowed under the license",
+      "Reciprocity with the state"
+     ],
+     [
+      "Ohio",
+      "Notice to the NRC",
+      "Pennsylvania: reciprocity"
+     ],
+     [
+      "Pennsylvania",
+      "Notice to the NRC",
+      "Ohio: reciprocity"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "people",
+   "h2": "Changing from steel to new industry",
+   "paragraphs": [
+    "Many people in Weirton have worked in a mill for 20 years. Their knowledge is useful: metal, cranes, safety, shift work. For NDT they need method training and papers.",
+    "The CT job at Form Energy offers training on the job [1]. In classical NDT an employer needs documented classroom hours before the certificate. [Atlantis NDT](https://atlantisndt.com/training) offers such courses. The [guide to first jobs](/blog/ndt-apprenticeships-and-entry-level-jobs-usa) shows how to write an application without experience."
+   ],
+   "table": {
+    "caption": "From mill experience to an NDT job",
+    "head": [
+     "Experience",
+     "Suitable direction",
+     "First course"
+    ],
+    "rows": [
+     [
+      "Quality lab",
+      "CT, X-ray, metrology",
+      "Digital radiography basics"
+     ],
+     [
+      "Welder",
+      "Weld inspector",
+      "CWI preparation, VT, PT"
+     ],
+     [
+      "Maintenance mechanic",
+      "Plant inspection",
+      "UT thickness, MT"
+     ],
+     [
+      "Crane operator",
+      "Lifting equipment inspection",
+      "MT, crane rules"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "first",
+   "h2": "A first record for a new factory",
+   "paragraphs": [
+    "New plants often skip the first inspection, because everything is new. After five years nobody can say if a thin place is corrosion or was delivered thin. A baseline is cheap at the start and impossible later.",
+    "An example with our own numbers: 30 tanks with 12 points each and 2,000 feet of pipe with 150 points make 510 readings. Two people need about four days, including marking. If the same points are read again after two years, the first real corrosion rates are known, long before any wall becomes critical.",
+    "Mark each point with paint or a label that survives cleaning. A number on a drawing alone is not enough, because the next person will measure ten inches beside it."
+   ],
+   "table": {
+    "caption": "What belongs in a baseline for a battery or chemical hall",
+    "head": [
+     "Object",
+     "Record"
+    ],
+    "rows": [
+     [
+      "Tanks and vessels",
+      "Data plates, UT thickness at marked points, photos of nozzles"
+     ],
+     [
+      "Chemical lines",
+      "Material check at each spool, thickness at bends"
+     ],
+     [
+      "Cranes and hoists",
+      "Hook opening, MT of the hook, load test papers"
+     ],
+     [
+      "Racks and platforms",
+      "Weld and bolt check by a CWI"
+     ],
+     [
+      "Containment floors",
+      "Photos, coating thickness, crack map"
+     ],
+     [
+      "X-ray and CT cabinets",
+      "Registration, interlock test, radiation survey"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "choose",
+   "h2": "How to choose a provider in Weirton",
+   "paragraphs": [
+    "1. Where is the crew based, and is travel from Pittsburgh in the price?",
+    "2. May the company work with a source in all three states?",
+    "3. Has it tested **old riveted or unknown steel** before?",
+    "4. For CT: what voxel size is reached on our part, and who reads the data?",
+    "5. Does it have insurance for work over the river and on railroad land?",
+    "6. When does the written report arrive?",
+    "For a new factory, ask one company to make a **first record** of all vessels, cranes and lines in one visit. Later comparisons depend on it. If you need help with the scope, use a [Level III consultant](https://atlantisndt.com/consulting). General prices are in our [cost guide](/blog/ndt-inspection-cost-guide), and [requests](/request-service) are free."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does Form Energy hire NDT people in Weirton?",
+   "a": "In July 2026 it posted a job for a CT and X-ray technician at its Weirton factory, with training provided [1]."
+  },
+  {
+   "q": "Will Cleveland-Cliffs build transformers in Weirton?",
+   "a": "No. The company said on 8 May 2025 that the project would not go ahead [3]."
+  },
+  {
+   "q": "How large is the battery factory?",
+   "a": "About 550,000 square feet [1]. The plan is to pass one million square feet by 2028 [2]."
+  },
+  {
+   "q": "Who licenses gamma radiography in West Virginia?",
+   "a": "The Nuclear Regulatory Commission, because the state has no agreement for this."
+  },
+  {
+   "q": "Can old steel from the 1920s be welded?",
+   "a": "Sometimes. Chemical analysis must show it first. Bolting is often the safer choice."
+  },
+  {
+   "q": "Can CT replace all other tests on batteries?",
+   "a": "No. It shows the inside of samples. Leak tests, electrical tests and visual checks are still needed for each cell."
+  }
+ ],
+ "related": [
+  {
+   "label": "License reciprocity by state",
+   "href": "/blog/radiography-license-reciprocity-by-state"
+  },
+  {
+   "label": "Weld inspection guide",
+   "href": "/blog/weld-inspection-complete-guide"
+  },
+  {
+   "label": "Entry-level NDT jobs",
+   "href": "/blog/ndt-apprenticeships-and-entry-level-jobs-usa"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Pittsburgh",
+   "href": "/ndt-services/pittsburgh-pa"
+  },
+  {
+   "name": "Monroeville",
+   "href": "/ndt-services/monroeville-pa"
+  },
+  {
+   "name": "Cleveland",
+   "href": "/ndt-services/cleveland-oh"
+  }
+ ],
+ "references": [
+  {
+   "title": "Form Energy — CT/X-Ray Technician, Weirton WV (12 July 2026)",
+   "url": "https://jobs.engine.xyz/companies/form-energy/jobs/85987436-ct-x-ray-technician"
+  },
+  {
+   "title": "Renewable Energy World — Form Energy expanding its West Virginia factory (23 October 2024)",
+   "url": "https://www.renewableenergyworld.com/energy-storage/long-duration/form-energy-expanding-west-virginia-iron-air-battery-factory/"
+  },
+  {
+   "title": "T&D World — Cleveland-Cliffs cancels West Virginia transformer plant (May 2025)",
+   "url": "https://www.tdworld.com/utility-business/article/55289293/cleveland-cliffs-pulls-plug-on-plan-to-build-west-virginia-transformer-plant"
+  },
+  {
+   "title": "NBC Palm Springs — Form Energy signs AI battery deal (20 May 2026)",
+   "url": "https://www.nbcpalmsprings.com/2026/05/20/form-energy-powers-up-west-virginia-with-massive-ai-battery-deal"
+  }
+ ]
+}
