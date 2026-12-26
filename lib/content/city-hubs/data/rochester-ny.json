@@ -1,0 +1,364 @@
+{
+ "slug": "rochester-ny",
+ "city": "Rochester",
+ "region": "New York",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 8,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Rochester, NY: Precision Manufacturing, Pumps, Glass-Lined Vessels and Ginna",
+ "metaTitle": "NDT Services in Rochester, NY: Shops, Pumps and Ginna",
+ "description": "NDT services in Rochester, NY: gears, pumps, glass-lined vessels and nuclear work, plus New York rules for radiography, XRF analyzers and boilers.",
+ "quickAnswer": "Rochester is a precision manufacturing market, so most NDT here is **component inspection**: gears, pump castings, shafts, machined parts and pressure vessels. The main heavy-plant site is the 576 MW **Ginna nuclear plant** east of the city, which is seeking approval to run for another 20 years [1]. Expect to use penetrant, magnetic particle, eddy current, ultrasonic and X-ray testing in shops more than on towers or pipelines. New York licenses radioactive sources through the state Department of Health [13], and that includes most handheld XRF analyzers, a rule many out-of-state crews miss.",
+ "keyFacts": [
+  {
+   "label": "Nuclear plant",
+   "value": "Ginna, one unit, 576 MWe; license renewal under NRC review [1]"
+  },
+  {
+   "label": "Largest pump maker nearby",
+   "value": "Goulds Pumps, Seneca Falls: about 620 employees, $72.5 million planned investment [4]"
+  },
+  {
+   "label": "Gear technology",
+   "value": "The Gleason Works builds bevel and cylindrical gear machines in the city [5]"
+  },
+  {
+   "label": "Radiation regulator",
+   "value": "New York State Department of Health, 10 NYCRR 16 [13]"
+  },
+  {
+   "label": "Out-of-state licenses",
+   "value": "Reciprocity limited to 180 days in a calendar year [14]"
+  },
+  {
+   "label": "Median pay, NDT technician group",
+   "value": "$60,410 in the Rochester metro area [18]"
+  }
+ ],
+ "industries": [
+  "Gears and machine tools",
+  "Pumps and flow equipment",
+  "Optics and electronics",
+  "Process vessels",
+  "Nuclear power",
+  "Sheet metal fabrication"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "A shop-floor NDT market",
+   "paragraphs": [
+    "Rochester grew up around cameras, copiers, optics and machine tools. The work today is smaller in size and tighter in tolerance than in a refinery town. A typical order is a batch of parts that must be clean, tested to a drawing note and shipped with a certificate by Friday.",
+    "Recent projects show the direction. Sydor Optics is adding a 100,000-square-foot plant [9]. TE Connectivity will turn an empty Henrietta building into a factory for optical connection products, opening in spring 2027 [7]. McAlpin Industries planned a 300,000-square-foot sheet metal plant in Webster with laser cutting, forming and welding, due to be running in late 2026 [6].",
+    "Optics and fiber products need little conventional NDT themselves. The buildings, tooling, lifting gear, vacuum chambers and process piping behind them do. If you supply such a plant, ask early which welds and vessels need documented testing, because retrofitting records is slow."
+   ]
+  },
+  {
+   "id": "gears",
+   "h2": "Gears, shafts and hardened parts",
+   "paragraphs": [
+    "The Gleason Works describes its Rochester site as a competence center for bevel gear equipment, making gear machines and tooling [5]. A region with that history has many shops that cut, harden and grind gears and shafts.",
+    "Two defects dominate. Quench cracks form during hardening. Grinding cracks and burn come later, when a wheel overheats the surface. Fluorescent [magnetic particle testing](/methods/magnetic-particle-testing) on a wet bench finds fine surface cracks in both cases. Grinding burn is a change in the steel, not a crack, so it needs nital etch or a magnetic noise method instead. A clean magnetic particle report does not prove a part is free of burn.",
+    "Parts must be demagnetized after testing. Residual magnetism pulls chips into bearings and can disturb later grinding. Put the maximum residual field in the purchase order."
+   ]
+  },
+  {
+   "id": "pumps",
+   "h2": "Pump castings and rotating equipment",
+   "paragraphs": [
+    "Goulds Pumps in Seneca Falls, part of ITT, employs about 620 people and plans $72.5 million of investment over five years [4]. The company makes centrifugal pumps for process industries, and castings are the heart of a pump.",
+    "A casting is not a weld. Shrinkage, gas holes and sand inclusions are normal at some level, and the question is how much is allowed and where. Radiography shows internal shrinkage in casings and impellers. Penetrant testing suits stainless and nickel alloy surfaces. Ultrasonic testing works on thicker carbon steel but struggles with coarse-grained stainless castings.",
+    "The buyer should name the casting acceptance level for each zone. Nozzle ends and flange faces often need a stricter level than the volute body. Without that note, foundry, machine shop and laboratory will each assume something different."
+   ]
+  },
+  {
+   "id": "glass",
+   "h2": "Glass-lined vessels need special handling",
+   "paragraphs": [
+    "Pfaudler began in Rochester in 1884 and an industry profile describes a 500,000-square-foot plant there making glass-lined steel and alloy equipment [11]. The profile is not recent, so check present capacity with the company. Vessels of this type are used in chemical and pharmaceutical plants across the country.",
+    "The glass protects the steel from acid. It also limits which tests are safe. Welding, grinding or a hard knock on the outside can crack the lining. The usual inspection plan is visual examination of the glass, a high-voltage spark test for pinholes, checks of tantalum plugs and patches, and ultrasonic thickness readings from the outside to look for steel loss behind a damaged lining or under insulation.",
+    "Tell the NDT company that the vessel is glass lined before anyone arrives. Spark test voltage should come from the vessel maker, since too much voltage can damage sound glass."
+   ]
+  },
+  {
+   "id": "prepare",
+   "h2": "How to prepare parts for the lab",
+   "paragraphs": [
+    "Most delays in shop NDT come from preparation, not from testing. Send parts clean and dry, with the drawing, material, heat treatment condition and quantity on one sheet. Say which surfaces are finished, because a yoke or clamp can leave an arc mark or scratch on a ground face.",
+    "Order of work matters. Penetrant testing should come before shot blasting or heavy sanding, since both can smear metal over a crack and hide it. If the surface has already been blasted, ask whether a light etch is needed first. Magnetic particle testing normally follows heat treatment and is repeated after final grinding, because each step can create its own cracks.",
+    "New designs deserve a short technique review before the first batch. The laboratory marks the critical areas, chooses the direction of magnetization or the X-ray angles, and records the settings. The same settings are then used for every later batch, so results can be compared. For parts that need approval by a customer Level III, allow time for that review in the schedule.",
+    "Agree in advance what happens to a rejected part. Some buyers allow blending and retesting within drawing limits. Others want the part held and reported before anyone touches it. Write the choice on the order."
+   ]
+  },
+  {
+   "id": "ginna",
+   "h2": "Ginna nuclear plant",
+   "paragraphs": [
+    "Constellation applied on June 17, 2026 to extend operation of Ginna by 20 years, and the NRC has accepted the application for review [1]. The plant started in 1970 and its present license runs to 2029. It had a refueling outage in the second quarter of 2026 [2].",
+    "Federal rules bring ASME Section XI, the code for inservice inspection of nuclear components, into the plant's requirements [3]. That work needs people qualified under the nuclear owner's program, often with performance-demonstrated ultrasonic skills, plus site access clearance. An ordinary shop Level II certificate is not enough by itself.",
+    "Local companies more often meet Ginna through its suppliers: machined spares, lifting equipment, structural steel and tooling. Those orders can carry nuclear quality terms, so read the purchase order before quoting. Look for the quality program it names, how long records must be kept, and whether the buyer must witness the test."
+   ]
+  },
+  {
+   "id": "methods",
+   "h2": "Methods by Rochester part type",
+   "paragraphs": [
+    "This table is a planning guide. The drawing, code or customer specification always decides."
+   ],
+   "table": {
+    "caption": "Typical Rochester-area inspection jobs",
+    "head": [
+     "Part or asset",
+     "Main concern",
+     "Usual methods",
+     "What to specify"
+    ],
+    "rows": [
+     [
+      "Hardened gears and shafts",
+      "Quench and grinding cracks",
+      "Fluorescent MT, etch",
+      "Residual magnetism limit"
+     ],
+     [
+      "Pump casings and impellers",
+      "Shrinkage, porosity",
+      "RT, PT",
+      "Acceptance level by zone"
+     ],
+     [
+      "Machined aluminum and titanium",
+      "Surface cracks, laps",
+      "Fluorescent PT, ET",
+      "Sensitivity level, pre-clean"
+     ],
+     [
+      "Glass-lined reactors",
+      "Lining damage, steel loss",
+      "VT, spark test, UT thickness",
+      "Maker voltage limit"
+     ],
+     [
+      "Vacuum chambers",
+      "Leaks",
+      "Helium leak test, PT",
+      "Maximum leak rate"
+     ],
+     [
+      "Sheet metal weldments",
+      "Lack of fusion, cracks",
+      "VT, PT, MT",
+      "Weld class and sample size"
+     ],
+     [
+      "Plant boilers",
+      "Tube thinning, cracks",
+      "UT, MT, PT",
+      "Inspector agreement"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "imaging",
+   "h2": "Film, digital X-ray and an imaging city",
+   "paragraphs": [
+    "Rochester has a direct link to industrial radiography. Carestream still lists INDUSTREX film and chemicals for NDT from its Rochester address, while its digital NDT business now belongs to the Ekoscan Integrity Group [12].",
+    "For buyers the practical question is film or digital. Digital panels give quick results and suit repeat castings. Film still handles awkward shapes well. Neither is better for every job. Ask the laboratory to show the image quality indicator result for your thickness, and agree how long images are kept and in what file format.",
+    "Small parts are usually best taken to a shielded X-ray room rather than shot in your building. That avoids closing a production area. For dense or complex castings, compare [industrial CT with radiography](/blog/industrial-ct-vs-radiography-castings) before you commit to a technique."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "New York rules for sources and XRF",
+   "paragraphs": [
+    "The state Department of Health licenses radioactive materials under 10 NYCRR 16. Older guides still point to 12 NYCRR 38, and the department says the matching rules are now in Part 16 [13]. Use the current text when you check a contractor.",
+    "The industrial radiography section published in 12 NYCRR 38.34 calls for a second qualified person to watch the area, survey meters calibrated at least every six months, and refresher training every calendar year [15]. Those are fair questions for any crew.",
+    "One local trap is alloy checking. The department states that most portable XRF units need a specific license in New York, although some are marked exempt [13]. If a visiting crew plans positive material identification, ask for the license along with the calibration record.",
+    "Companies licensed elsewhere can work under reciprocity for up to 180 days a year, and industrial radiography is one of the services named [14]. Beyond that, they need a New York license."
+   ]
+  },
+  {
+   "id": "boilers",
+   "h2": "Boilers and pressure vessels",
+   "paragraphs": [
+    "New York's certificate of inspection lasts 12 months for high-pressure boilers and 24 months for low-pressure boilers. State construction and stamping rules cover boilers and most unfired pressure vessels, with exceptions such as vessels of five cubic feet or less or designed below 15 psi [16].",
+    "Eastman Business Park, the former Kodak complex, is taking new tenants, including a planned $375 million rare earth separation plant [8]. When a new user moves into an old industrial building, inherited vessels and piping deserve a baseline: find the nameplate and data report, measure thickness, and confirm the material. Do this before the lease or purchase is final if you can."
+   ]
+  },
+  {
+   "id": "careers",
+   "h2": "Certification, training and pay",
+   "paragraphs": [
+    "Aerospace parts usually call for technicians certified under NAS 410. General manufacturing more often uses an employer program based on SNT-TC-1A. Both are employer certifications. ISO 9712 is different: an independent body issues it. Match the scheme to the customer contract.",
+    "We could not confirm a dedicated NDT course in Rochester. Monroe Community College opened the Sydor Optics Advanced Technology Center in 2026 with precision tooling and other trades [10], which is a useful base for a shop inspector. Be careful with web searches: Monroe County Community College, which does teach NDT, is in Michigan. The [Rochester NDT training page](/training/rochester-ny) lists other options.",
+    "Median pay in 2025 was $48,370 for quality control inspectors [17]. The wider technician group that includes NDT specialists had a median of $60,410, and the top tenth earned $86,830 or more [18]."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "Choosing an NDT provider in Rochester",
+   "paragraphs": [
+    "First decide whether you need a laboratory or a field crew. Then ask for proof that fits the part."
+   ],
+   "bullets": [
+    "**Lab capacity.** What is the longest and heaviest part your bench, tank or X-ray room can take?",
+    "**Turnaround.** Is the quoted time from receipt to signed report, or only to testing?",
+    "**Approvals.** Which customer or aerospace process approvals are current, and for which methods?",
+    "**Cleaning.** Who removes oil and coating before penetrant testing, and who protects the part afterwards?",
+    "**Sampling.** If one part in a batch fails, what happens to the rest?",
+    "**Licensing.** Does the company hold New York authorization for its sources and XRF units [13]?",
+    "**Records.** Can certificates be traced to serial or heat numbers? A free [certificate manager](/free-tools/certificate-manager) helps track expiry dates."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What NDT services are common in Rochester, NY?",
+   "a": "Penetrant, magnetic particle, eddy current, ultrasonic and X-ray testing of machined parts, gears, castings and vessels are the core. Field work covers boilers, cranes, structural steel and plant piping."
+  },
+  {
+   "q": "Who regulates industrial radiography in Rochester?",
+   "a": "The New York State Department of Health licenses radioactive materials [13]. The NRC regulates the Ginna nuclear plant itself."
+  },
+  {
+   "q": "Do handheld XRF analyzers need a license in New York?",
+   "a": "Most do. The Department of Health says most portable XRF units are specifically licensed, while units labeled exempt are not [13]."
+  },
+  {
+   "q": "Can an out-of-state radiography company work in Rochester?",
+   "a": "Yes, under reciprocity for up to 180 days in a calendar year [14]. For more time it needs a New York license."
+  },
+  {
+   "q": "Is the Ginna nuclear plant staying open?",
+   "a": "Its license runs to 2029 [2]. Constellation has asked for 20 more years, and the NRC was expected to decide within about 12 months of accepting the application in July 2026 [1]."
+  },
+  {
+   "q": "How often are high-pressure boilers certified in New York?",
+   "a": "The certificate of inspection is valid for 12 months for high-pressure boilers and 24 months for low-pressure boilers [16]."
+  },
+  {
+   "q": "How much do NDT technicians earn in Rochester?",
+   "a": "The federal technician group that includes NDT specialists had a 2025 median of $60,410 in the Rochester area [18]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ANS Nuclear Newswire: NRC accepts Ginna license renewal application",
+   "url": "https://www.ans.org/news/2026-07-21/article-8230/nrc-accepts-ginna-slr-application-as-constellation-seeks-20year-extension/"
+  },
+  {
+   "title": "Industrial Info Resources: Constellation applies to extend lives of two New York reactors",
+   "url": "https://www.industrialinfo.com/iirenergy/industry-news/article/constellation-applies-to-extend-lives-of-two-new-york-reactors--359628"
+  },
+  {
+   "title": "10 CFR 50.55a: Codes and standards",
+   "url": "https://www.law.cornell.edu/cfr/text/10/50.55a"
+  },
+  {
+   "title": "Empire State Development: ITT expansion in Seneca, Onondaga and Erie Counties",
+   "url": "https://www.esd.ny.gov/esd-media-center/press-releases/esd-announces-itt-inc-multi-facility-improvements-job-creation-in-new-york-state"
+  },
+  {
+   "title": "Gleason: The Gleason Works, Rochester",
+   "url": "https://www.gleason.com/en/operations/the-gleason-works-rochester-ny-usa"
+  },
+  {
+   "title": "Empire State Development: McAlpin Industries expansion in Webster",
+   "url": "https://esd.ny.gov/esd-media-center/press-releases/empire-state-development-announces-support-mcalpin-industries"
+  },
+  {
+   "title": "New York Governor's Office: TE Connectivity to open in Henrietta",
+   "url": "https://www.governor.ny.gov/news/governor-hochul-announces-te-connectivity-establish-new-york-operations-monroe-county-creating"
+  },
+  {
+   "title": "New York Governor's Office: Phoenix Tailings at Eastman Business Park",
+   "url": "https://www.governor.ny.gov/news/governor-hochul-announces-phoenix-tailings-establish-375-million-commercial-scale-rare-earth"
+  },
+  {
+   "title": "Rochester Beacon: Sydor Optics plans $32 million expansion",
+   "url": "https://rochesterbeacon.com/2026/07/30/sydor-optics-plans-32-million-expansion/"
+  },
+  {
+   "title": "New York Governor's Office: Sydor Optics Advanced Technology Center at Monroe Community College",
+   "url": "https://www.governor.ny.gov/news/supporting-next-generation-workforce-development-governor-hochul-announces-completion-sydor"
+  },
+  {
+   "title": "Industry Today: Pfaudler company profile",
+   "url": "https://industrytoday.com/125-years-young/"
+  },
+  {
+   "title": "Carestream: Nondestructive testing products",
+   "url": "https://www.carestream.com/en/us/nondestructive-testing-ndt-solutions"
+  },
+  {
+   "title": "New York State Department of Health: Radioactive materials licensing",
+   "url": "https://healthweb-back.health.ny.gov/environmental/radiological/radon/radioactive_material_licensing/index.htm"
+  },
+  {
+   "title": "New York State Department of Health: Reciprocity for radioactive materials licenses",
+   "url": "https://healthweb-back.health.ny.gov/environmental/radiological/radon/radioactive_material_licensing/reciprocity.htm"
+  },
+  {
+   "title": "12 NYCRR 38.34: Additional requirements for industrial radiography",
+   "url": "https://www.law.cornell.edu/regulations/new-york/12-NYCRR-38.34"
+  },
+  {
+   "title": "New York State Department of Labor: Synopsis of boiler laws (PDF)",
+   "url": "https://dol.ny.gov/system/files/documents/2025/03/synopsis-of-new-york-state-boiler-laws.pdf"
+  },
+  {
+   "title": "O*NET OnLine: Rochester wages, quality control inspectors (BLS 2025 data)",
+   "url": "https://www.onetonline.org/link/localwages/51-9061.00?zip=14604"
+  },
+  {
+   "title": "O*NET OnLine: Rochester wages, SOC group for NDT specialists (BLS 2025 data)",
+   "url": "https://www.onetonline.org/link/localwages/17-3029.01?zip=14604"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Buffalo",
+   "href": "/ndt-services/buffalo-ny"
+  },
+  {
+   "name": "Erie",
+   "href": "/ndt-services/erie-pa"
+  },
+  {
+   "name": "Toronto",
+   "href": "/ndt-services/toronto-on"
+  },
+  {
+   "name": "New York City",
+   "href": "/ndt-services/new-york-ny"
+  },
+  {
+   "name": "Boston",
+   "href": "/ndt-services/boston-ma"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT training in Rochester",
+   "href": "/training/rochester-ny"
+  },
+  {
+   "label": "Manufacturing NDT",
+   "href": "/industries/manufacturing"
+  },
+  {
+   "label": "Liquid penetrant testing",
+   "href": "/methods/penetrant-testing"
+  },
+  {
+   "label": "Free calibration reminder",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ]
+}

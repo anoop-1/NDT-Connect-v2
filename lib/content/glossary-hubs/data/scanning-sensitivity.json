@@ -1,0 +1,369 @@
+{
+ "slug": "scanning-sensitivity",
+ "term": "Scanning Sensitivity",
+ "updated": "2026-12-25",
+ "category": "Ultrasonic testing",
+ "title": "Scanning Sensitivity in Ultrasonic Testing: Definition, dB Settings and Worked Examples",
+ "metaTitle": "Scanning Sensitivity in UT: Meaning and dB Levels",
+ "description": "Scanning sensitivity is the raised gain used to find indications before they are evaluated at reference level. How it is set, typical dB values and pitfalls.",
+ "shortDefinition": "**Scanning sensitivity** is the gain setting used while searching a part with an ultrasonic probe. It is set higher than the reference (evaluation) sensitivity by a stated amount, for example 6 dB, so that weak echoes are easier to see [1]. Once an indication is found, gain is returned to the reference level to judge it [2].",
+ "keyFacts": [
+  {
+   "label": "Purpose",
+   "value": "Find indications, not accept or reject them [1]"
+  },
+  {
+   "label": "Set relative to",
+   "value": "Reference level, plus any transfer correction [1]"
+  },
+  {
+   "label": "Common example",
+   "value": "+6 dB, which doubles echo height [1]"
+  },
+  {
+   "label": "AWS D1.1:2010 example",
+   "value": "+14 to +45 dB, by sound path and loading [1]"
+  },
+  {
+   "label": "Upper limit in practice",
+   "value": "Noise that hides or imitates real echoes"
+  }
+ ],
+ "sections": [
+  {
+   "id": "definition",
+   "h2": "What scanning sensitivity means",
+   "paragraphs": [
+    "An ultrasonic examination uses two sensitivities. The **evaluation sensitivity**, also called reference sensitivity or primary reference level, makes a known reflector give a known echo height. The **scanning sensitivity** is that setting plus extra gain, used in the first pass so that no relevant echo is overlooked [1]. Many instruments and procedures call it scanning gain [3].",
+    "The split exists because searching and judging are different tasks. A probe moving along a weld catches a flaw for a moment, often off-center and at a poor angle. The echo is therefore smaller than its true peak. Extra gain makes that brief, weak signal visible. The operator then stops, finds the peak and measures it at the reference level.",
+    "You will also see the phrase used loosely for how well a method finds small defects. That broader idea is the **sensitivity** of the test system: its ability to detect a reflector of a given size at a given distance [3]. This page keeps the two apart, because mixing them causes poor procedures."
+   ]
+  },
+  {
+   "id": "terms",
+   "h2": "Reference, scanning, recording and acceptance levels compared",
+   "paragraphs": [
+    "Four or five levels can appear in one procedure. ISO 11666, as described by TWI, separates reference, evaluation, recording and acceptance levels [4]. Scanning gain sits outside that list because nothing is accepted or rejected at it.",
+    "The AWS D1.1 system shows the split clearly. The indication rating is worked out from the gain that brings the indication to reference height, the reference gain and an allowance for sound path [5]. The extra scanning gain does not appear in that sum at all. It only helps the operator notice the indication in the first place."
+   ],
+   "table": {
+    "caption": "Sensitivity terms and what each one is for",
+    "head": [
+     "Term",
+     "What it is",
+     "What you do at this level"
+    ],
+    "rows": [
+     [
+      "Reference level",
+      "Echo from a known reflector set to a chosen height [3]",
+      "Fix the comparison point"
+     ],
+     [
+      "Transfer correction",
+      "Difference in response between block and part [6]",
+      "Add it to the reference gain"
+     ],
+     [
+      "Scanning sensitivity",
+      "Reference plus a stated number of dB [1]",
+      "Search the full volume"
+     ],
+     [
+      "Evaluation level",
+      "Height at which a reflector must be examined more closely [4]",
+      "Peak, locate and size it"
+     ],
+     [
+      "Recording level",
+      "Height at which size and position are written down [4]",
+      "Report it"
+     ],
+     [
+      "Acceptance level",
+      "Limit for rejection, with other criteria [4]",
+      "Decide"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "set",
+   "h2": "How to set scanning sensitivity, step by step",
+   "paragraphs": [
+    "The order matters. Each step builds on the last, and skipping one shifts every later result. Your approved procedure governs the actual values."
+   ],
+   "bullets": [
+    "**1. Calibrate distance.** Set velocity and zero on a block of matching material.",
+    "**2. Set the reference.** Peak the echo from the specified hole or notch and bring it to the stated height. Note the gain.",
+    "**3. Build the curve if required.** A [DAC curve](/tools/dac-tcg) gives a reference level that varies with distance [3].",
+    "**4. Measure transfer.** Compare the same type of reflector on the block and on the part, and add the difference [6].",
+    "**5. Add scanning gain.** Use the amount in the procedure. The IAEA manual describes twice the primary reference level, +6 dB, on top of transfer loss [1].",
+    "**6. Check the noise.** With the probe on the part, confirm that background signals stay well below the level where you must react.",
+    "**7. Scan, then drop back.** When something appears, remove the scanning gain and evaluate at reference plus transfer [2]."
+   ]
+  },
+  {
+   "id": "worked",
+   "h2": "Worked example with real numbers",
+   "paragraphs": [
+    "A side-drilled hole gives an 80% echo at **40 dB**. On the block, a back-wall comparison reads the same as on the part except that the part needs 4 dB more, because its surface is rougher. The procedure asks for scanning at +6 dB.",
+    "Evaluation gain is 40 + 4 = **44 dB**. Scanning gain is 44 + 6 = **50 dB**. The operator scans at 50 dB and sees an echo reach 90% of screen height. At 44 dB the same echo reads about 45%. Against the 80% reference that is 20 × log(45 ÷ 80), or **5 dB below reference**.",
+    "If the operator had judged it at scanning gain, the echo would have looked larger than the reference and might have been rejected. If the 4 dB transfer had been left out, it would have been under-reported by 4 dB. The [decibel calculator](/tools/ut-decibel-gain) handles these sums."
+   ]
+  },
+  {
+   "id": "values",
+   "h2": "How many dB above reference? Published examples",
+   "paragraphs": [
+    "There is no universal number. It depends on the code, the edition, the sound path and the material. The examples below come from public documents and show the range. They are not a substitute for the edition named in your contract."
+   ],
+   "bullets": [
+    "Longer sound paths get more gain because the echo from the same reflector weakens with distance.",
+    "The AWS figures are from the 2010 edition as reproduced by the IAEA. Later editions may differ, and we have not checked them here."
+   ],
+   "table": {
+    "caption": "Published scanning gain examples",
+    "head": [
+     "Source",
+     "Situation",
+     "Gain above reference"
+    ],
+    "rows": [
+     [
+      "IAEA manual on ASME Section V, Article 4",
+      "General, where practicable",
+      "At least 6 dB, twice the reference level [1]"
+     ],
+     [
+      "AWS D1.1:2010, statically loaded nontubular",
+      "Sound path to 2.5 in",
+      "14 dB [1]"
+     ],
+     [
+      "AWS D1.1:2010, statically loaded nontubular",
+      "Over 2.5 to 5 in, 5 to 10 in, 10 to 15 in",
+      "19, 29 and 39 dB [1]"
+     ],
+     [
+      "AWS D1.1:2010, cyclically loaded nontubular",
+      "The same four path ranges",
+      "20, 25, 35 and 45 dB [1]"
+     ],
+     [
+      "Colorado DOT QAP 5951",
+      "Two-probe (pitch-catch) butt weld test",
+      "20 dB [7]"
+     ],
+     [
+      "US military NDI manual",
+      "Straight beam example with DAC",
+      "Higher than evaluation gain; no figure given [2]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "why",
+   "h2": "What the extra gain does on the screen",
+   "paragraphs": [
+    "Adding gain does not make the probe hear anything new. It enlarges everything the probe already receives, including noise. The benefit is to the human eye and to gate alarms, which react more reliably to a tall signal than to a ripple near the baseline.",
+    "The table assumes a reference echo at 80% of screen height. A reflector at one fifth of the reference is easy to miss at 16% while the probe is moving. At +14 dB it stands as tall as the reference did."
+   ],
+   "table": {
+    "caption": "Calculated screen height of an echo at different scanning gains (reference = 80%)",
+    "head": [
+     "Echo relative to reference",
+     "At reference gain",
+     "At +6 dB",
+     "At +14 dB"
+    ],
+    "rows": [
+     [
+      "100% (0 dB)",
+      "80%",
+      "160%, off screen",
+      "400%, off screen"
+     ],
+     [
+      "50% (−6 dB)",
+      "40%",
+      "80%",
+      "200%, off screen"
+     ],
+     [
+      "20% (−14 dB)",
+      "16%",
+      "32%",
+      "80%"
+     ],
+     [
+      "10% (−20 dB)",
+      "8%",
+      "16%",
+      "40%"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "transfer",
+   "h2": "Transfer correction: the step people skip",
+   "paragraphs": [
+    "Reference blocks are smooth and clean. Real parts are not. Differences in surface finish and grain structure make the same flaw look smaller in the part than in the block [6]. Transfer correction measures that gap.",
+    "The US military manual asks for the same type of reflector on both pieces, at least four readings from different places on the part where possible, and the **lowest** of them for the comparison [6]. It works through a plate whose back-wall signal is 6 dB down, so 6 dB is added before evaluation [2]. It also warns against applying transfer using signals above 90% of saturation, where the display may not respond evenly [2].",
+    "Transfer belongs in the evaluation gain as well as the scanning gain. Coated surfaces need particular care. Colorado DOT permits evaluation over paint only if a transfer correction has been developed [7]."
+   ]
+  },
+  {
+   "id": "speed",
+   "h2": "Scan speed, overlap and coverage",
+   "paragraphs": [
+    "Gain alone does not find flaws. The beam has to pass over them slowly enough for the operator or the recorder to notice. The IAEA manual summarizes ASME Section V as calling for each pass to overlap by at least 10% of the element dimension, and for hand speed no greater than 150 mm (6 in) per second unless calibration is verified at a higher speed [1].",
+    "**A quick check.** At 150 mm per second, a 10 mm flaw is under the center of the beam for less than a tenth of a second. If you are watching a busy screen, that is not long. Slow down on rough surfaces, near geometry and wherever coupling is uncertain.",
+    "A small overlap is a minimum and not a target. Sound pressure falls towards the edge of the beam, so a reflector midway between two passes gives a weaker echo than one under the center. Closer passes recover some of that loss without adding noise."
+   ]
+  },
+  {
+   "id": "toohigh",
+   "h2": "Too much or too little scanning gain",
+   "paragraphs": [
+    "It is tempting to turn the gain up as far as it will go. Beyond a point this makes the test worse."
+   ],
+   "bullets": [
+    "**Too high:** grain noise fills the screen, geometry echoes merge with nearby flaws, large signals clip, and wedge reflections start to look real. Tired operators begin to ignore signals.",
+    "**Too low:** weak echoes from tilted or tight flaws never reach the level where anyone reacts, and the record shows a clean weld.",
+    "**Drifting:** gain changed during the scan and not written down. The result cannot be repeated.",
+    "**Practical test:** scan a sound area at the chosen gain. If noise sits close to the level where you must stop, the setup needs a different [frequency](/glossary/frequency), probe or technique. More gain raises signal and noise together."
+   ]
+  },
+  {
+   "id": "phased",
+   "h2": "Scanning sensitivity in phased array and encoded scans",
+   "paragraphs": [
+    "A phased array makes many beams, and each has a different path in the wedge and a different efficiency. Without correction, a reflector would look strong in one beam and weak in another. Calibration of sensitivity across all beams evens out the response [8]. Set scanning gain only after that is done.",
+    "Encoded data changes the role of scanning gain. If the raw waveforms are saved, software gain can be raised later, so the main concern at collection is to avoid clipping strong signals while keeping weak ones above the electronic noise. If only an image is saved, whatever was lost at collection stays lost. State in the procedure which gain applies to collection and which to analysis."
+   ]
+  },
+  {
+   "id": "other",
+   "h2": "Sensitivity in other NDT methods",
+   "paragraphs": [
+    "Other methods also have a search or system sensitivity, but they set it in their own ways, and dB above reference does not carry over."
+   ],
+   "bullets": [
+    "**Radiography:** image quality is shown with an [IQI or penetrameter](/glossary/penetrameter), not a gain figure.",
+    "**Penetrant testing:** the penetrant itself is classed by sensitivity level, and the process is checked on a known panel.",
+    "**Eddy current testing:** gain and phase are set on a reference piece with notches or holes, often with a separate alarm threshold.",
+    "**Magnetic particle testing:** field strength and direction are verified with indicators or a gaussmeter."
+   ]
+  },
+  {
+   "id": "procedure",
+   "h2": "What to write in the procedure and report",
+   "paragraphs": [
+    "A statement such as \"scan at high sensitivity\" is not enough. Another technician should be able to repeat the setting exactly."
+   ],
+   "bullets": [
+    "Reference reflector, block ID, echo height and reference gain.",
+    "Transfer correction value and how it was measured.",
+    "Scanning gain in dB above corrected reference, with any change by sound path.",
+    "Maximum speed, overlap, scan pattern and surfaces used.",
+    "The echo level that triggers evaluation, and the gain used to evaluate.",
+    "Areas where noise or access prevented the required gain.",
+    "Calibration check times. A [calibration reminder](/free-tools/calibration-reminder) helps with block and instrument dates.",
+    "If you need a starting draft, the [procedure generator](/tools/ndt-procedure-generator) can lay out the headings, but a qualified Level III must set and approve the values."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is scanning sensitivity in ultrasonic testing?",
+   "a": "The gain used while searching for indications. It is higher than the reference sensitivity by a specified number of decibels [1]."
+  },
+  {
+   "q": "What is the difference between scanning and reference sensitivity?",
+   "a": "Scanning sensitivity is for finding echoes. Reference sensitivity is for judging them against a known reflector and the acceptance criteria."
+  },
+  {
+   "q": "Why is scanning done at +6 dB?",
+   "a": "It doubles echo height, which makes weak or poorly angled reflectors easier to see. Some codes require more than 6 dB, so check yours."
+  },
+  {
+   "q": "Do you evaluate indications at scanning gain?",
+   "a": "No. Reduce the gain to the evaluation level, including any transfer correction, before comparing with the curve or criteria [2]."
+  },
+  {
+   "q": "Does higher gain find smaller flaws?",
+   "a": "Only until noise takes over. Gain raises signal and noise by the same amount. Finding smaller flaws usually needs a better frequency, beam angle or focus."
+  },
+  {
+   "q": "What is transfer correction?",
+   "a": "The dB difference between the same type of reflector in the reference block and in the part [6]. It allows for surface and material differences."
+  },
+  {
+   "q": "What is the maximum scanning speed for UT?",
+   "a": "The IAEA manual quotes ASME Section V as 150 mm (6 in) per second unless a higher speed is verified [1]. Follow the edition and procedure in your contract."
+  }
+ ],
+ "references": [
+  {
+   "title": "IAEA Training Course Series No. 67: Manual for Ultrasonic Testing at Level 2 (2018)",
+   "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TCS-67web.pdf"
+  },
+  {
+   "title": "US military NDI methods manual T.O. 33B-1-1 / TM 1-1500-335-23: Applying transfer and scanning gain",
+   "url": "https://chemical-biological.tpub.com/TM-1-1500-335-23/css/TM-1-1500-335-23_470.htm"
+  },
+  {
+   "title": "Evident: Glossary of flaw detection terms",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/glossary"
+  },
+  {
+   "title": "TWI Job Knowledge 128: Ultrasonic examination, part 2",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-2-128"
+  },
+  {
+   "title": "Evident: AWS D1.1 D-rating",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/aws"
+  },
+  {
+   "title": "US military NDI methods manual T.O. 33B-1-1 / TM 1-1500-335-23: Transfer, general procedure",
+   "url": "https://chemical-biological.tpub.com/TM-1-1500-335-23/css/TM-1-1500-335-23_469.htm"
+  },
+  {
+   "title": "Colorado Department of Transportation: QAP 5951, ultrasonic inspection procedure for butt welds (2018)",
+   "url": "https://www.codot.gov/programs/bridge/bridge-manuals/quality-assurance-procedures/qap_5951_2018_09.pdf/@@download/file/QAP%205951%202018%2009.pdf"
+  },
+  {
+   "title": "Evident: Phased array calibration and normalization",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/calibration/calibrationnormalization"
+  }
+ ],
+ "related": [
+  {
+   "label": "Sensitivity",
+   "href": "/glossary/sensitivity"
+  },
+  {
+   "label": "Gain",
+   "href": "/glossary/gain"
+  },
+  {
+   "label": "Decibel",
+   "href": "/glossary/decibel"
+  },
+  {
+   "label": "DAC and TCG tool",
+   "href": "/tools/dac-tcg"
+  },
+  {
+   "label": "Reference standard",
+   "href": "/glossary/reference-standard"
+  },
+  {
+   "label": "Calibration block",
+   "href": "/glossary/calibration-block"
+  }
+ ]
+}

@@ -1,0 +1,400 @@
+{
+ "slug": "transducer",
+ "term": "Transducer",
+ "updated": "2026-12-25",
+ "category": "Equipment",
+ "title": "Transducer: Definition, How It Works and the Types Used in Ultrasonic Testing",
+ "metaTitle": "What Is a Transducer? Definition, Types and Uses",
+ "description": "A transducer converts one form of energy to another. See how ultrasonic transducers work, the types used in NDT, how to read the specs and how to choose one.",
+ "shortDefinition": "A **transducer** is a device that converts energy from one form to another, such as sound into electricity or electricity into motion [1]. In non-destructive testing it usually means the ultrasonic probe element: it turns a voltage pulse into high-frequency sound, sends it into the part, and turns the returning echoes back into voltage [3].",
+ "keyFacts": [
+  {
+   "label": "Meaning",
+   "value": "Converts one form of energy to another [1]"
+  },
+  {
+   "label": "Working part in UT",
+   "value": "Piezoelectric element, often PZT ceramic [1]"
+  },
+  {
+   "label": "Common UT frequency range",
+   "value": "500 kHz to 20 MHz [11]"
+  },
+  {
+   "label": "Main UT types",
+   "value": "Contact, dual, delay line, angle beam, immersion, phased array"
+  },
+  {
+   "label": "Typical contact probe heat limit",
+   "value": "About 50 °C / 125 °F [9]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "definition",
+   "h2": "Transducer definition and meaning",
+   "paragraphs": [
+    "A transducer converts energy from one physical form to another [1]. The conversion might be sound to electricity, heat to electricity, or electricity to movement. In measurement work the output is usually an electrical signal, because electrical signals are easy to amplify, display and record [2].",
+    "The word covers a wide family. A microphone turns sound pressure into voltage. A loudspeaker does the reverse. A thermocouple turns a temperature difference into a small voltage, and a pressure transducer turns fluid pressure into an electrical signal. The part that connects them is the change of energy form, not the shape of the device.",
+    "In non-destructive testing, transducer nearly always means the ultrasonic kind: the small probe that sends sound into a part and listens for the echoes. The rest of this page starts with the general meaning and then concentrates on that device."
+   ]
+  },
+  {
+   "id": "sensor",
+   "h2": "Transducer, sensor, actuator and probe: the differences",
+   "paragraphs": [
+    "These words overlap, which causes a lot of confusion. IEEE describes sensors as a subset of transducers: the ones that turn a physical stimulus into an electrical signal for measurement or control [1]. Actuators go the other way and turn a signal into motion or force. Some transducers do both jobs."
+   ],
+   "table": {
+    "caption": "Related terms compared",
+    "head": [
+     "Term",
+     "What it does",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Transducer",
+      "Converts one form of energy to another [1]",
+      "Ultrasonic element, microphone, loudspeaker"
+     ],
+     [
+      "Sensor",
+      "Converts a physical stimulus to a signal [1]",
+      "Photodetector, thermocouple"
+     ],
+     [
+      "Actuator",
+      "Converts a signal to motion or force",
+      "Piezoelectric positioner, solenoid"
+     ],
+     [
+      "Probe or search unit",
+      "In UT, the transducer in its housing, sometimes with its wedge",
+      "70° angle beam probe"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "piezo",
+   "h2": "How an ultrasonic transducer works",
+   "paragraphs": [
+    "The working part is a thin piece of piezoelectric material called the active element, or informally the crystal. When a voltage pulse is applied, the element changes shape and launches a sound wave. When an echo returns and squeezes the element, it generates a voltage [3][4]. One device is therefore both the loudspeaker and the microphone.",
+    "The element is usually a manufactured ceramic rather than a natural crystal, despite the nickname. Barium titanate, lead metaniobate and lead zirconate titanate (PZT) are common choices [5][1]. Which one is used affects sensitivity and pulse shape, but most buyers choose by performance figures rather than by material.",
+    "Newer composite elements are made by dicing ceramic into tiny blocks and filling the gaps with epoxy. Evident reports that they can be up to 12 dB more sensitive than comparable conventional elements and couple more efficiently into wedges, water and plastics, at a higher manufacturing cost [6].",
+    "The same principle is used in medicine. The transducer in a hospital scanner sends a beam into the body, receives echoes from tissue boundaries and turns them into electrical signals, which the scanner uses to work out distance and build an image [7]."
+   ]
+  },
+  {
+   "id": "construction",
+   "h2": "What is inside: element, backing and wear plate",
+   "paragraphs": [
+    "Three parts do most to decide how an ultrasonic transducer behaves.",
+    "The **active element** sets the frequency. Its thickness determines the frequency of the pulse [4], and thinner elements run at higher frequencies.",
+    "The **backing** absorbs sound behind the element and stops it ringing. Heavy damping gives a short pulse and good resolution. Light damping gives a longer pulse in a narrower band of frequencies [4], which generally penetrates further [8].",
+    "The **wear plate** protects the element from damage [3]. It is a consumable. Once it is worn or uneven, coupling changes and so do the readings."
+   ]
+  },
+  {
+   "id": "types",
+   "h2": "Transducer types used in NDT",
+   "paragraphs": [
+    "The main ultrasonic types differ in how sound gets from the element into the part. Our [UT probe guide](/glossary/probe) covers each in more depth, including pitch-catch arrangements."
+   ],
+   "table": {
+    "caption": "Ultrasonic transducer types and uses",
+    "head": [
+     "Type",
+     "How it is built",
+     "Where it fits"
+    ],
+    "rows": [
+     [
+      "Contact, straight beam",
+      "Element behind a wear plate, held on the part",
+      "Plate, bar and forgings; laminations and thickness"
+     ],
+     [
+      "Dual element",
+      "Separate transmit and receive elements divided by a sound barrier [3]",
+      "Corrosion surveys, thin parts, near-surface flaws"
+     ],
+     [
+      "Delay line",
+      "A block of material between the element and the part",
+      "Very thin materials, tight curves and hot surfaces [9]"
+     ],
+     [
+      "Angle beam",
+      "Element on a wedge that sends sound in at an angle [10]",
+      "Welds and cracks not parallel to the surface"
+     ],
+     [
+      "Immersion",
+      "Waterproof, coupled through water [10]",
+      "Large metal and composite parts [10]"
+     ],
+     [
+      "Phased array",
+      "Many elements pulsed with time delays",
+      "Multi-angle weld and corrosion imaging"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "contact",
+   "h2": "Contact transducers in daily use",
+   "paragraphs": [
+    "Contact transducers are the everyday tool for hand inspection. They sit directly on the part with a film of [couplant](/glossary/couplant) and are moved over the surface by hand. Even an extremely thin air gap stops efficient sound transfer, so couplant is essential [3].",
+    "A single-element contact probe has one weakness: it cannot hear echoes until it has stopped ringing from its own transmit pulse. Anything just under the surface is hidden in that ring-down. Dual element probes separate the transmitting and receiving jobs [3][5], and delay lines move the echoes away from the transmit pulse in time.",
+    "Heat is the other limit. Evident gives about 50 °C (125 °F) as the usual ceiling for common contact transducers, because thermal expansion can damage them permanently. Hotter surfaces need heat-resistant delay lines, high-temperature duals or an immersion approach [9]."
+   ]
+  },
+  {
+   "id": "specs",
+   "h2": "Reading the label: frequency, diameter and bandwidth",
+   "paragraphs": [
+    "**Frequency** is the first number on the label, in megahertz. Most industrial ultrasonic testing uses 500 kHz to 20 MHz [11]. The printed value is the center of a range, not a single pure tone. **Bandwidth** describes the width of that range and is normally measured at the points where response falls by 6 dB, or half amplitude [11]. So a 5 MHz probe that responds from 3.5 to 6.5 MHz at those points has a 3 MHz bandwidth, or 60%.",
+    "**Element diameter** controls how the beam spreads and how large the contact patch is. **Damping** controls pulse length. Bandwidth is a trade: broadband probes resolve better near the surface but penetrate less [8].",
+    "The label may also show a refracted angle on angle beam probes. That angle is true only for the material it was made for, because the bend at the surface follows Snell's law [10] and depends on sound velocity. Most are marked for steel. Put the same probe on aluminum and the angle in the part is different; the [Snell's law calculator](/tools/snells-law-angle) shows by how much."
+   ]
+  },
+  {
+   "id": "beam",
+   "h2": "Near field and beam spread: a worked comparison",
+   "paragraphs": [
+    "A transducer does not produce a neat pencil of sound. Close to the face, waves from different parts of the element interfere and the intensity jumps up and down. This is the near field, and flaws inside it are hard to judge by signal height. The last pressure peak marks the end of the near field, where the beam is at its narrowest [12]. Beyond it, pressure falls steadily and the beam spreads.",
+    "For a round element, near field length is N = D²f ÷ 4c, where D is diameter, f is frequency and c is sound velocity [11]. The half-angle at which pressure falls to half can be estimated from sin θ = 0.51c ÷ (Df) [12]. The table applies both to steel at 5,900 m/s, the compression velocity used in a published UT model [13]."
+   ],
+   "bullets": [
+    "Doubling the diameter makes the near field four times longer and roughly halves the spread.",
+    "Halving the frequency halves the near field and roughly doubles the spread.",
+    "These are estimates for steady single-frequency sound. Real pulses contain a range of frequencies, so measured values differ a little."
+   ],
+   "table": {
+    "caption": "Calculated beam values in steel, longitudinal wave",
+    "head": [
+     "Transducer",
+     "Near field N",
+     "Half-angle to half pressure"
+    ],
+    "rows": [
+     [
+      "5 MHz, 10 mm",
+      "21 mm",
+      "3.5°"
+     ],
+     [
+      "2.25 MHz, 10 mm",
+      "9.5 mm",
+      "7.7°"
+     ],
+     [
+      "5 MHz, 20 mm",
+      "85 mm",
+      "1.7°"
+     ],
+     [
+      "10 MHz, 6 mm",
+      "15 mm",
+      "2.9°"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "choose",
+   "h2": "How to choose a transducer",
+   "paragraphs": [
+    "Start with the procedure or code, because many name the transducer to use [8]. If nothing is specified, work through the part rather than the catalogue. Larger diameters cover ground faster; smaller ones respond better to small reflectors and sit better on curves. Narrowband probes penetrate further, and broadband probes see better near the surface [8].",
+    "For thickness work, Evident suggests 2.25 MHz and below for thick, attenuating or scattering materials, and 5 MHz and above for thinner materials that carry sound well [9]. For construction welds, most testing falls between 2 and 5 MHz [14]. If the back-wall echo is weak or buried in noise, drop the frequency before simply adding gain; the [attenuation page](/glossary/attenuation) explains why."
+   ],
+   "bullets": [
+    "What flaw or measurement matters, and how small?",
+    "Which way does the flaw face? The beam should strike it as squarely as possible.",
+    "How thick, how coarse-grained and how hot is the part?",
+    "Is the surface flat, curved, rough or coated?",
+    "Does a reference block of the same material exist to prove the choice?"
+   ]
+  },
+  {
+   "id": "checks",
+   "h2": "Checking and caring for a transducer",
+   "paragraphs": [
+    "Two transducers with the same part number can still differ. Waygate's worked example shows a probe sold as 4 MHz and 20 mm that measured 3.9 MHz and 19 mm [15]. TWI's advice is that each probe used on a weld should be calibrated individually [16]. Record serial numbers, and recheck sensitivity after swapping one probe for another.",
+    "Keep any test certificate or waveform plot supplied with the probe. It is the baseline for spotting change later.",
+    "Treat a dropped probe as suspect until it has been checked on a reference block. Compare its [A-scan](/glossary/a-scan) with a saved screen from when it was new. Signs of trouble include a change in the initial pulse, a loss of sensitivity on the reference block, noise that changes when the cable moves, and a visibly uneven face. Log each probe, wedge and cable in an [equipment tracker](/free-tools/equipment-tracker) so that a poor performer can be traced to the jobs it was used on."
+   ]
+  },
+  {
+   "id": "emat",
+   "h2": "Transducers that need no couplant",
+   "paragraphs": [
+    "Electromagnetic acoustic transducers, or EMATs, work on a different principle. A coil and a magnet create two magnetic fields in the surface of a conductive part, and their interaction produces the force that launches the sound. The wave starts in the part itself, so no couplant is needed [17].",
+    "That suits very hot or cold parts and automated lines, and EMATs can work through coatings [17]. ASNT notes that they need special instruments and a larger than usual transducer [10]. The part must conduct electricity [17], so EMATs are not an option for plastics or glass."
+   ]
+  },
+  {
+   "id": "other",
+   "h2": "Transducers in other NDT methods",
+   "paragraphs": [
+    "Ultrasonic testing is not the only inspection method that depends on a transducer. Acoustic emission sensors sit on the surface and convert stress waves from inside the part into electrical signals [18]. The difference is that they only listen. Nothing is sent into the part; the sound comes from the structure itself, for example as a crack grows [18].",
+    "This matters when ordering or borrowing equipment. An acoustic emission sensor and an ultrasonic contact probe can look alike on a shelf and even share a connector style, but they are built for different frequencies and jobs. Check the model number and data sheet, not just the shape."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common mistakes with transducers",
+   "paragraphs": [
+    "Many poor results trace back to the probe rather than the instrument. These are the ones worth checking first."
+   ],
+   "bullets": [
+    "Choosing the highest frequency available for sharper resolution, then losing the back wall in coarse-grained metal.",
+    "Judging signal height from a flaw inside the near field, where intensity rises and falls [11].",
+    "Using a single-element contact probe to look for flaws just below the surface instead of a dual or delay line.",
+    "Assuming the angle printed on a wedge holds for every material.",
+    "Changing the probe or cable part-way through a job without rechecking calibration."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is a transducer?",
+   "a": "A device that converts energy from one form to another, such as sound to electricity or electricity to motion [1]."
+  },
+  {
+   "q": "What frequency should a weld probe be?",
+   "a": "TWI gives 2 to 5 MHz as the general range for weld examination, with lower frequencies for coarse-grained metal or rough surfaces and higher ones for fine cracks and lack of fusion [19]."
+  },
+  {
+   "q": "What does a transducer do in ultrasonic testing?",
+   "a": "It turns an electrical pulse into a sound wave, sends it into the part, then turns the returning echoes back into voltage for the instrument to display [3]."
+  },
+  {
+   "q": "What are transducers used for?",
+   "a": "Measuring, sending and controlling physical quantities. Examples include microphones, pressure transmitters, medical ultrasound scanners and flaw detectors."
+  },
+  {
+   "q": "What is the difference between a sensor and a transducer?",
+   "a": "A sensor is usually treated as a type of transducer that turns a physical stimulus into an electrical signal [1]. Transducer is the wider term and includes devices that send energy out."
+  },
+  {
+   "q": "What are the main types of NDT transducers?",
+   "a": "Contact, dual element, delay line, angle beam, immersion and phased array. EMATs are a couplant-free alternative for conductive materials."
+  },
+  {
+   "q": "What is a contact transducer?",
+   "a": "An ultrasonic transducer held directly on the part with couplant. It is the usual tool for hand scanning."
+  },
+  {
+   "q": "What material is in an ultrasonic transducer?",
+   "a": "Usually a piezoelectric ceramic, most commonly lead zirconate titanate (PZT), or a composite of ceramic and epoxy [1][6]."
+  },
+  {
+   "q": "Is a probe the same as a transducer?",
+   "a": "In everyday UT language, yes. Strictly, the transducer converts the energy, and the probe is the complete assembly in the operator's hand."
+  }
+ ],
+ "references": [
+  {
+   "title": "IEEE Technology Navigator: Transducers",
+   "url": "https://technav.ieee.org/topic/transducers/"
+  },
+  {
+   "title": "University of North Carolina at Charlotte: Transducer (terms glossary)",
+   "url": "https://webpages.charlotte.edu/~jamiller/terms/TRANSDUCER.htm"
+  },
+  {
+   "title": "Evident: Generating ultrasound (transducers)",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/generating-ultrasound"
+  },
+  {
+   "title": "Waygate Technologies: Principles of ultrasonic testing",
+   "url": "https://www.waygatetechnologies.com/blog/principles-ultrasonic-testing"
+  },
+  {
+   "title": "Waygate Technologies: What are the different types of ultrasonic probes?",
+   "url": "https://www.waygatetechnologies.com/blog/what-are-different-types-ultrasonic-probes"
+  },
+  {
+   "title": "Evident: Composite monolithic transducers",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/transducers/composite-mono"
+  },
+  {
+   "title": "NIBIB (US National Institutes of Health): Ultrasound",
+   "url": "https://www.nibib.nih.gov/science-education/science-topics/ultrasound"
+  },
+  {
+   "title": "Evident: General concepts of transducer selection",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/general-concepts"
+  },
+  {
+   "title": "Evident: Transducer selection for thickness gauging",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/thickness-gauge/transducers/selection"
+  },
+  {
+   "title": "ASNT: Ultrasonic testing",
+   "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/ultrasonic-testing"
+  },
+  {
+   "title": "Evident: Beam characteristics",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/beam-characteristics"
+  },
+  {
+   "title": "Waygate Technologies: Characteristics of sound beams in ultrasonic testing",
+   "url": "https://www.waygatetechnologies.com/blog/what-are-characteristics-sound-beams-ultrasonic-testing-materials"
+  },
+  {
+   "title": "Holloway, CINDE Journal: Structural UT, variables affecting attenuation and review of the 2 dB per inch model (2017)",
+   "url": "https://www.extende.com/files/extende/publications/2017_CINDE_Holloway_Structural_UT.pdf"
+  },
+  {
+   "title": "Evident: Angle beam probe selection",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/angle-beam-probe-selection"
+  },
+  {
+   "title": "Waygate Technologies: How to evaluate reflectors using the echo amplitude",
+   "url": "https://www.waygatetechnologies.com/blog/how-do-i-evaluate-reflectors-using-echo-amplitude"
+  },
+  {
+   "title": "TWI Job Knowledge 128: Ultrasonic examination, part 2",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-2-128"
+  },
+  {
+   "title": "Innerspec Technologies: EMAT technology",
+   "url": "https://www.innerspec.com/emat-technology"
+  },
+  {
+   "title": "ASNT: Acoustic emission testing",
+   "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/acoustic-emission-testing"
+  },
+  {
+   "title": "TWI Job Knowledge 127: Ultrasonic examination, part 1",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-1-127"
+  }
+ ],
+ "related": [
+  {
+   "label": "Probe types in ultrasonic testing",
+   "href": "/glossary/probe"
+  },
+  {
+   "label": "Phased array",
+   "href": "/glossary/phased-array"
+  },
+  {
+   "label": "Attenuation",
+   "href": "/glossary/attenuation"
+  },
+  {
+   "label": "Couplant",
+   "href": "/glossary/couplant"
+  },
+  {
+   "label": "Snell's law calculator",
+   "href": "/tools/snells-law-angle"
+  }
+ ]
+}

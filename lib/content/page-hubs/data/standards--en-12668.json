@@ -1,0 +1,339 @@
+{
+ "slug": "standards--en-12668",
+ "path": "/standards/en-12668",
+ "section": "standards",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Ultrasonic testing",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "EN 12668: Verifying Ultrasonic Flaw Detectors, Probes and Combined Equipment",
+ "metaTitle": "EN 12668 Explained: Parts 1, 2, 3 and EN ISO 22232",
+ "description": "EN 12668 covers checks on ultrasonic instruments, probes and combined equipment. See each part, daily and weekly checks, and its EN ISO 22232 replacement.",
+ "quickAnswer": "**EN 12668** is the European standard for checking that ultrasonic testing equipment performs correctly. Part 1 covers instruments, Part 2 probes and Part 3 the combined set used by the technician [6]. It has been **replaced by EN ISO 22232, Parts 1 to 3** [1][2][3], although older contracts still name it. Part 3 is the one used on site: probe index, beam angle and condition are checked daily, and linearity, sensitivity, noise and pulse duration at least weekly [6]. It is not a calibration block standard and sets no weld acceptance limits.",
+ "keyTakeaways": [
+  "EN 12668 verifies equipment; it does not define calibration blocks or accept flaws [6].",
+  "EN ISO 22232-1, -2 and -3 replace the three parts [1][2][3].",
+  "Some older flaw detectors need adjustment to pass the newer receiver test [4].",
+  "Part 3 sets daily and weekly checks for the technician [6].",
+  "Part 2 has no periodic probe tests; routine probe checks are in Part 3 [5]."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What EN 12668 is, and what it is not",
+   "paragraphs": [
+    "EN 12668 is a European standard for **characterising and verifying ultrasonic examination equipment**. It comes in three parts: instruments, probes, and combined equipment, meaning the instrument, cable and probe used together [6]. It answers one question: is this equipment performing as it should?",
+    "It is often mislabelled as a \"specification for calibration\". That is not its title, and the difference matters. It does not describe a calibration block; blocks have their own standards, EN ISO 2400 and EN ISO 7963, which Part 3 refers to [6]. It does not tell you how to scan a weld or accept a flaw either. Those rules sit in the method and product standards.",
+    "The scope text of Part 3 is candid about its limits. The checks are not meant to prove that the equipment suits a particular job, and they are written for manual, pulse-echo contact testing with an A-scan display. Automated systems may need different tests [1]."
+   ]
+  },
+  {
+   "id": "status",
+   "h2": "Is EN 12668 still current? It has been replaced by EN ISO 22232",
+   "paragraphs": [
+    "The three German adoptions are marked withdrawn or replaced at DIN Media, and each points to a matching part of **EN ISO 22232** published in September 2021 [1][2][3]. Equipment maker Karl Deutsch gives the same account for Part 1 [4]. National dates differ, so check the catalogue of your own standards body for the exact withdrawal date.",
+    "Withdrawn does not mean that it has vanished from use. Procedures, purchase orders and older product codes still name EN 12668. DNV's submarine pipeline standard, for example, lists all parts of it among its references [14]. Laboratories still offer it too: one UK price list for 2026 shows ISO 22232-1 as the main service and marks EN 12668-1 as \"legacy\" [9].",
+    "If your contract names EN 12668, do not swap the reference yourself. Ask the client to accept EN ISO 22232 in writing, or to confirm that the old text still applies."
+   ],
+   "table": {
+    "caption": "EN 12668 parts and their replacements",
+    "head": [
+     "Old part",
+     "Subject",
+     "Replacement",
+     "Who mainly uses it"
+    ],
+    "rows": [
+     [
+      "EN 12668-1:2010",
+      "Instruments",
+      "EN ISO 22232-1 [3]",
+      "Manufacturers and calibration laboratories"
+     ],
+     [
+      "EN 12668-2:2010",
+      "Probes",
+      "EN ISO 22232-2 [2]",
+      "Probe manufacturers, laboratories"
+     ],
+     [
+      "EN 12668-3:2013",
+      "Combined equipment",
+      "EN ISO 22232-3 [1]",
+      "Technicians on site and in the workshop"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "change",
+   "h2": "What changed in EN ISO 22232 for existing flaw detectors",
+   "paragraphs": [
+    "The change is not only a new cover. Karl Deutsch reports that many of the measuring methods for instruments changed and that the test criterion for the receiver amplifier became tighter. Some of its older instruments therefore need the receiver adjusted before they can pass the first test under the new standard. The company says this is a one-off cost, and that it can still issue a certificate to the old standard if the customer asks [4].",
+    "A Baker Hughes service list from July 2025 shows how uneven the move can be. Newer Krautkrämer models such as the USM 36 and USM 100 are calibrated to ISO 22232 with accreditation, while others, including the Phasor XS and USM 35, are listed against EN 12668-1 without it. A few obsolete models are checked only to the manufacturer's own method [7].",
+    "Before you promise a client \"certified to ISO 22232\", look up your exact model. If the answer is EN 12668-1, or the manufacturer's method, raise it at the quotation stage."
+   ]
+  },
+  {
+   "id": "part1",
+   "h2": "Part 1: checking the instrument",
+   "paragraphs": [
+    "Part 1 deals with the electronics. A laboratory feeds known signals into the flaw detector and measures how it transmits, amplifies and displays them. Applus+ lists the kind of properties covered by its service: amplifier frequency range, noise, vertical linearity, and the accuracy of the time axis [13].",
+    "Calibration providers often quote \"Group 2 tests\". This is the set of tests used for periodic checks and after repair, as opposed to the fuller characterisation a manufacturer does. Price lists show it can depend on the number of filters: one UK provider charges a base price for a single filter and extra for each additional one [9].",
+    "That detail has a practical consequence. If only one filter was tested and your procedure needs another frequency band, the certificate does not cover the setting you use. Tell the laboratory which filters and pulser settings you work with."
+   ]
+  },
+  {
+   "id": "part2",
+   "h2": "Part 2: probes and their certificates",
+   "paragraphs": [
+    "Part 2 covers probes with centre frequencies from 0.5 to 15 MHz, including single and twin contact probes for compression or shear waves, and single-element immersion probes [2][5]. It gives a common way to state how a probe behaves, so that two probes of the same type can be compared.",
+    "Suppliers sell probes that comply with it. One GE brochure describes a data sheet with every EN 12668-2 probe and an optional four-page calibration certificate, with stored results that can be reissued if the paper is lost [8]. Buy that option for critical work, because a nominal label such as \"4 MHz, 60 degrees\" tells you what was ordered and not what was made.",
+    "A common misunderstanding is that probes need annual recertification under Part 2. BSI's summary says that periodic probe tests are **not** included; routine on-site verification is in Part 3, and any extra checks during a probe's life are for the parties to agree [5]. Phased array probes are a separate subject, so ask which standard the manufacturer applies."
+   ]
+  },
+  {
+   "id": "part3",
+   "h2": "Part 3: the daily and weekly checks technicians do",
+   "paragraphs": [
+    "This is the part most users need. It is written for operators working on site or on the shop floor with standard blocks. The public preview shows seven checks in two groups [6].",
+    "**Every day of use:** probe index point, beam angle, and the physical condition of the instrument, cables and probe. Index point checks go up to every few hours when a probe is in continuous use, since a rough surface wears the shoe [6].",
+    "**At least weekly:** time base linearity, gain linearity, sensitivity and signal-to-noise ratio, and pulse duration. The document suggests that it may be easier to do the weekly checks each time the equipment is used, because the record is simpler [6]. The results are to be recorded on the test report.",
+    "Most limits belong in your licensed copy. As one example, the preview gives ±2% of full screen width for time base linearity [6]. Do not copy numbers from a web page into a procedure."
+   ],
+   "table": {
+    "caption": "What each routine check protects you from",
+    "head": [
+     "Check",
+     "What goes wrong if it is skipped"
+    ],
+    "rows": [
+     [
+      "Physical condition",
+      "Damaged cables and loose connectors cause lost or intermittent echoes"
+     ],
+     [
+      "Probe index point",
+      "Flaws are plotted in the wrong position across the weld"
+     ],
+     [
+      "Beam angle",
+      "Depth and position are wrong, and some fusion faces may be missed"
+     ],
+     [
+      "Time base linearity",
+      "Depth is right at the calibration points and wrong between them"
+     ],
+     [
+      "Gain linearity",
+      "Echo heights cannot be compared, so sizing by amplitude fails"
+     ],
+     [
+      "Sensitivity and signal-to-noise",
+      "Small flaws sink into the noise without anyone noticing"
+     ],
+     [
+      "Pulse duration",
+      "Close reflectors merge, and near-surface flaws are hidden"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "base",
+   "h2": "Record base values on day one",
+   "paragraphs": [
+    "Sensitivity, noise and pulse length are judged against how the same set performed at the start, and Part 3 has its own clause on measuring base values [6]. Without them, a technician can only say that the equipment looks normal.",
+    "Take base values when a new probe is first paired with an instrument, and again after a repair. Use the same block, reflector, cable, couplant and settings each time. Save the screen image with the numbers. A sensible record has:"
+   ],
+   "bullets": [
+    "Instrument model, serial number and software version.",
+    "Probe type, serial number, frequency, size and measured angle.",
+    "Cable type and length, because a longer cable can change the signal.",
+    "Block identity and reflector used.",
+    "Gain to reach the reference height, noise level and pulse length.",
+    "Date, name and signature of the person who measured it."
+   ]
+  },
+  {
+   "id": "interval",
+   "h2": "How often should a flaw detector be calibrated?",
+   "paragraphs": [
+    "Two clocks run side by side. The routine checks above are daily or weekly. The laboratory test of the instrument is normally yearly: Czech laboratory PTS states a 12-month interval for its ultrasonic calibrations [10], and a sample procedure for castings asks for a certificate obtained within the last year [12]. We could not confirm the interval in the withdrawn or current standard text, so take it from your procedure, contract or quality manual.",
+    "A calibration sticker does not replace the routine checks. A connector can fail the day after the instrument comes back. The reverse is also true: a good block check does not prove the amplifier is linear at every setting.",
+    "Put both on one schedule. The free [calibration reminder](/free-tools/calibration-reminder) and [equipment tracker](/free-tools/equipment-tracker) can hold instruments, probes and blocks together."
+   ]
+  },
+  {
+   "id": "buy",
+   "h2": "Buying a calibration: accredited or not?",
+   "paragraphs": [
+    "An accredited calibration costs more because the laboratory's competence and measurement uncertainty are assessed from outside. One UK price list valid to the end of 2026 shows a single-filter flaw detector calibration at £170 with UKAS accreditation and £130 without [9]. Another UK provider offers either an ISO 9001 route or an ISO 17025 accredited one [11]. Treat these as examples, not market prices.",
+    "Read the client's wording before choosing. \"Traceable\" and \"accredited\" are not the same request. Send this with the instrument:"
+   ],
+   "bullets": [
+    "The standard and part required, with its year.",
+    "Accredited or traceable certificate.",
+    "Filters, frequency range and probe connection modes used in your procedures.",
+    "As-found results before any adjustment, so that you can judge past work.",
+    "Whether probes, cables and blocks are included."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "EN 12668 compared with ASTM E317",
+   "paragraphs": [
+    "US readers usually meet ASTM E317 for the same purpose. E317 describes how to evaluate pulse-echo equipment, but leaves limits and frequency to the parties. EN 12668-3 gives both the checks and a frequency [6]. Our article on [flaw detector performance checks](/blog/ut-flaw-detector-performance-checks-astm-e317) covers the US route in detail.",
+    "Neither replaces the setup before each examination, when range and sensitivity are set for the part being tested. Think of three layers: a laboratory proves the instrument, routine checks prove the set, and the [reference block setup](/blog/ut-calibration-reference-blocks-guide) proves the examination. For the method itself, see [ultrasonic testing](/methods/ultrasonic-testing).",
+    "US companies working for European clients should ask early which layer the client will audit. A technician trained only on E317 records may have no daily index and angle log to show."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common mistakes",
+   "paragraphs": [
+    "Auditors find the same gaps in small and large companies. Use this list before the next audit:"
+   ],
+   "bullets": [
+    "Citing EN 12668 in a new procedure without noting that it has been replaced.",
+    "Calling it a calibration block standard, or listing it as an acceptance standard.",
+    "Holding a certificate for the instrument but no records for combined equipment checks.",
+    "Using a probe angle from the label and never measuring it, especially on worn 70° probes.",
+    "Having no base values, so that a slow loss of sensitivity cannot be seen.",
+    "Assuming that a conventional UT certificate also covers the phased array channels.",
+    "Keeping check sheets that show only ticks, with no measured values."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is EN 12668?",
+   "a": "A three-part European standard for characterising and verifying ultrasonic examination equipment: instruments, probes and combined equipment [6]. It has been replaced by EN ISO 22232 [1][2][3]."
+  },
+  {
+   "q": "Is BS EN 12668 withdrawn?",
+   "a": "The German editions are listed as withdrawn or replaced by EN ISO 22232 [1][2][3]. We could not open every BSI status page, so confirm the British listing with BSI before you cite a date."
+  },
+  {
+   "q": "What is EN 12668-1?",
+   "a": "The part on instruments. It covers laboratory tests of the flaw detector's electronics. Its replacement is EN ISO 22232-1 [3][4]."
+  },
+  {
+   "q": "What does EN 12668-3 require each day?",
+   "a": "The 2013 text lists probe index, beam angle and physical condition as daily checks, with linearity, sensitivity, noise and pulse duration at least weekly [6]."
+  },
+  {
+   "q": "Do ultrasonic probes need annual calibration to EN 12668-2?",
+   "a": "Part 2 does not contain periodic probe tests, according to BSI. Routine verification is in Part 3 [5]. A client can still ask for more."
+  },
+  {
+   "q": "Can I still get a certificate to EN 12668-1?",
+   "a": "Some providers still issue one on request [4][9]. Ask the client first, because a certificate to EN ISO 22232-1 may be preferred."
+  },
+  {
+   "q": "Does EN 12668 apply to phased array equipment?",
+   "a": "Part 3 is written for manual A-scan equipment, and it notes that automated testing can need different tests [1]. Baker Hughes lists a separate standard, ISO 18563-1, for the phased array side of one instrument [7]."
+  }
+ ],
+ "references": [
+  {
+   "title": "DIN Media: DIN EN 12668-3:2014-02, combined equipment (withdrawn)",
+   "url": "https://www.dinmedia.de/en/standard/din-en-12668-3/194597164"
+  },
+  {
+   "title": "DIN Media: DIN EN 12668-2:2010-06, probes (withdrawn)",
+   "url": "https://www.dinmedia.de/en/standard/din-en-12668-2/121084898"
+  },
+  {
+   "title": "DIN Media: DIN EN ISO 22232-1:2021-09, instruments (current)",
+   "url": "https://www.dinmedia.de/en/standard/din-en-iso-22232-1/322780191"
+  },
+  {
+   "title": "Karl Deutsch: DIN EN ISO 22232-1, new standard for ultrasonic testing equipment",
+   "url": "https://www.karldeutsch.de/echograph-neue-norm-fuer-ultraschallpruefgeraete-din-en-iso-22232-1/?lang=en"
+  },
+  {
+   "title": "BSI: BS EN 12668-2:2010, probes (scope summary)",
+   "url": "https://knowledge.bsigroup.com/products/non-destructive-testing-characterization-and-verification-of-ultrasonic-examination-equipment-probes"
+  },
+  {
+   "title": "SIST EN 12668-3:2014, public standard preview (PDF)",
+   "url": "https://cdn.standards.iteh.ai/samples/39253/59641cc223b2483fb0c43374e49aa05f/SIST-EN-12668-3-2014.pdf"
+  },
+  {
+   "title": "Baker Hughes: calibration list by instrument model, July 2025 (PDF)",
+   "url": "https://www.bakerhughes.com/sites/bakerhughes/files/2025-07/bhff-20302en_2025-07_utsp-ec_onepager_v02.pdf"
+  },
+  {
+   "title": "GE Inspection Technologies: EN 12668-2 certified probes (PDF)",
+   "url": "https://www.acutech.gr/media/pdf/EN12688-2%20Certified%20Probes.pdf"
+  },
+  {
+   "title": "NDT MainCal: service and equipment price list 2026 (PDF)",
+   "url": "https://maincal.co.uk/wp-content/uploads/2026/01/CAL-Pricelist-2026-v3.pdf"
+  },
+  {
+   "title": "PTS Josef Solnař: calibration for ultrasonic testing",
+   "url": "https://www.ptsndt.com/en/calibration/other-calibration/3671-ut-zkouseni-ultrazvukem-2/1095-ut-ultrasonic-testing"
+  },
+  {
+   "title": "TVC: calibration services for NDT equipment",
+   "url": "https://www.tvcalx.co.uk/calibration-services/"
+  },
+  {
+   "title": "n-d-t.com: sample ultrasonic procedure for castings (PDF)",
+   "url": "https://www.n-d-t.com/docs/proc_gen_ut_02-729Pt5-c_01_sample.pdf"
+  },
+  {
+   "title": "Applus+ Laboratories: impulse-based calibration of ultrasonic flaw detectors",
+   "url": "https://www.appluslaboratories.com/global/en/what-we-do/service-sheet/impulse-based-calibration-of-ultrasonic-flaw-detectors"
+  },
+  {
+   "title": "DNV-ST-F101, official preview copy: list of referenced standards (PDF)",
+   "url": "https://brandcentral.dnv.com/fr/gallery/10651/others/d902abcc63d34c60b49ddffae6ffe6e9_hi.pdf"
+  }
+ ],
+ "related": [
+  {
+   "label": "UT calibration and reference blocks",
+   "href": "/blog/ut-calibration-reference-blocks-guide"
+  },
+  {
+   "label": "Flaw detector performance checks",
+   "href": "/blog/ut-flaw-detector-performance-checks-astm-e317"
+  },
+  {
+   "label": "Calibration reminder",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "UT decibel gain calculator",
+   "href": "/tools/ut-decibel-gain"
+  },
+  {
+   "label": "DNV-ST-F101 pipeline standard",
+   "href": "/standards/dnvgl-st-f101"
+  }
+ ]
+}

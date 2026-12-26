@@ -1,0 +1,305 @@
+{
+ "slug": "services--eddy-current-testing",
+ "path": "/services/eddy-current-testing",
+ "section": "services",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "NDT services",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "Eddy Current Testing (ECT) Services: Tubes, Welds, Aircraft Parts and Metal Sorting",
+ "metaTitle": "Eddy Current Testing Services: Scope, Cost and Reports",
+ "description": "Buy the right eddy current testing: exchanger tube technique by material, weld and crack scans through paint, reference standards, plugging lists, cost drivers.",
+ "quickAnswer": "Eddy current testing (ET or ECT) uses a coil to induce currents in conductive metal and reads how flaws disturb them. Buyers use it for four main jobs: **heat exchanger and condenser tubes, surface cracks in welds and structures, aerospace holes and fasteners, and sorting metal by conductivity**. Start with the material. Standard eddy current suits nonmagnetic tubes such as stainless, brass, copper-nickel and titanium. Carbon steel tubes normally need remote field, near field or an ultrasonic method instead [1][2][3].",
+ "keyTakeaways": [
+  "Tube material and fins decide the technique. A quote that says only \"ECT of tubes\" is incomplete [2][3].",
+  "Eddy current reports a signal compared with a reference notch or defect, so the reference standard is part of what you buy [4].",
+  "On steel, it finds cracks at or very near the surface. It does not check the inside of a weld [5].",
+  "Paint can often stay on, but lift-off must be reproduced during calibration [4][5].",
+  "For tubes, agree the plugging rule and who applies it before the crew reaches site."
+ ],
+ "sections": [
+  {
+   "id": "match",
+   "h2": "Match the eddy current service to the job",
+   "paragraphs": [
+    "\"Eddy current inspection\" covers work done by different crews with different probes. A tube crew may have no weld probe, and an aerospace lab may have no tube probe pusher. The principle is covered on the [eddy current method page](/methods/eddy-current-testing); the table shows what to order."
+   ],
+   "table": {
+    "caption": "Common eddy current jobs and what to order",
+    "head": [
+     "Job",
+     "Service to ask for",
+     "Main thing to supply"
+    ],
+    "rows": [
+     [
+      "Condenser, chiller or stainless exchanger tubes",
+      "Bobbin-coil ECT, with array or special probes for cracks",
+      "Tube material, diameter, wall and tube sheet map"
+     ],
+     [
+      "Plain carbon steel exchanger tubes",
+      "Remote field testing (RFT) or IRIS ultrasonic",
+      "Same, plus cleaning plan"
+     ],
+     [
+      "Finned carbon steel tubes",
+      "Near field testing",
+      "Fin type and expected damage side"
+     ],
+     [
+      "Weld toes and structural steel",
+      "Weld probe or eddy current array (ECA)",
+      "Coating type and thickness, joint drawings"
+     ],
+     [
+      "Bolt holes, threads and small parts",
+      "Bolt-hole or pencil probe to a part technique",
+      "Alloy, target flaw size, access"
+     ],
+     [
+      "Mixed or suspect metal",
+      "Conductivity or comparator sorting",
+      "Known good and known bad samples"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tubes",
+   "h2": "Heat exchanger tubes: choosing by material",
+   "paragraphs": [
+    "Evident, an instrument maker, lists nonferromagnetic tubing for eddy current: austenitic stainless, brass, copper-nickel, titanium, copper-fin and Monel [1]. It assigns remote field to unfinned carbon steel and near field to finned carbon steel [2]. Eddyfi, another maker, says ferrous tubes are commonly tested with remote field, near field, magnetic flux leakage and IRIS in various combinations, and that no single technique is adequate for all tubes and defects [3].",
+    "IRIS is not eddy current. It is an ultrasonic probe with a rotating mirror that measures wall, and it runs in water. Speed is the main difference. Evident gives a limit of 2 inches a second for IRIS and up to 6.6 feet a second for an eddy current pull [1]. Those are capability figures from a seller, not a promised job rate.",
+    "A frequent approach on carbon steel bundles is to test many tubes with remote field, then prove a sample with IRIS. Ask bidders to price it that way as an option."
+   ]
+  },
+  {
+   "id": "evidence",
+   "h2": "Remote field or IRIS: what a refinery study found",
+   "paragraphs": [
+    "A Brazilian study compared the two methods on carbon steel refinery tubes. Three remote field inspectors with different experience reviewed the data, and sections were cut out and scanned in 3D as the reference. The authors found the results statistically equivalent and the influence of the inspector low [6]. The work covered corrosion in one type of bundle, so it is encouraging rather than universal.",
+    "The same paper cites other research where remote field and eddy current were less accurate than IRIS [6]. Location matters as well. Eddyfi says conventional remote field has blind zones at baffles and supports, where defects can be hard to separate from the support signal [7]. It sells an array probe as the answer, so treat that as a vendor claim. The practical point stands: ask each bidder to state what is not covered at tube sheets, supports and U-bends."
+   ]
+  },
+  {
+   "id": "cleaning",
+   "h2": "Tube cleaning and access",
+   "paragraphs": [
+    "Dirty tubes cause more lost shifts than instrument faults. The Brazilian authors describe a high degree of cleaning for IRIS and a moderate degree for remote field, with hydroblasting in both cases, and note that IRIS also needs a constant supply of clean water [6]. Put cleaning in a named company's scope and set a check: a dummy probe of the right diameter should pass through a sample of tubes before the crew is mobilized.",
+    "Also confirm that both channel heads are off or that one end is enough, that there is clear pull space in front of the tube sheet, and that power, lighting and scaffold are ready. Blocked tubes should be logged and reported as not tested, never left out of the count."
+   ]
+  },
+  {
+   "id": "sampling",
+   "h2": "How many tubes, and when to plug",
+   "paragraphs": [
+    "You can test every tube or a sample. A sample saves time only if it is chosen well. Include tubes near inlets, the outer rows, areas with past leaks and the zones where flow or vibration is worst. Write an expansion rule: for example, if any tube in a zone exceeds a chosen loss, test all its neighbors.",
+    "The plugging limit belongs to the owner's engineer. It depends on pressure, tube wall, corrosion rate and time to the next outage. Nuclear steam generators are a special case: the Nuclear Regulatory Commission (NRC) says each plant's technical specifications set inspection frequency and scope, repair limits and reporting [8]. Do not borrow those limits for a chiller or refinery bundle.",
+    "Ask for preliminary results by shift, marked as preliminary, so plugging can start. The final list should match tube numbers on a map that you supply. Agree row and column numbering, and which end is being viewed, before the first pull."
+   ]
+  },
+  {
+   "id": "surface",
+   "h2": "Weld and surface crack inspection through paint",
+   "paragraphs": [
+    "The Federal Highway Administration (FHWA) describes eddy current as a low-cost portable way to find surface cracks in steel bridges without removing the coating. It also gives the limits: only surface-breaking or near-surface cracks can be found in steel, weld magnetic properties affect the signal, and operator skill matters [5]. Differential probes with two coils are normally used on welds [5].",
+    "Array probes put many coils side by side and make a map. FHWA says they can find near-surface defects through paint and handle lift-off better than a single coil, but cost more and are hard to use in tight spaces [9].",
+    "This is often an alternative to magnetic particle work. Eddyfi's published case on refinery vessel welds says its array probe gave crack depth and a permanent record, with wet magnetic particle testing used to confirm the cracks [10]. If you want to avoid blasting, run both methods on a few welds first. See [MT compared with eddy current](/compare/magnetic-particle-testing-vs-eddy-current-testing)."
+   ]
+  },
+  {
+   "id": "aero",
+   "h2": "Aerospace parts and fastener holes",
+   "paragraphs": [
+    "NASA's 2026 eddy current specification is a free example of what a controlled job looks like. It covers flat surfaces, fastener holes, threaded fasteners and tubing in nonmagnetic alloys such as aluminum and stainless steel. The drawing or order must give the acceptance criteria, and a part-specific technique must be written and approved by a Level III or NDE engineer [4].",
+    "It also limits hand scanning. Areas over two square feet need automated, array or wide-area equipment, and surfaces need a finish of 125 microinches or better [4]. If your part is large or rough, expect a different technique or a machining step. Ask your customer whether Nadcap accreditation is required. The program covers nondestructive testing, so check that eddy current is listed in the shop's scope [11]."
+   ]
+  },
+  {
+   "id": "standards",
+   "h2": "Reference standards: agree these before pricing",
+   "paragraphs": [
+    "An eddy current signal means little without a comparison. For crack work the reference is usually a block with small spark-eroded notches. For tubes it is a tube of the same material and size with machined pits, grooves or holes. Making one can take longer than the inspection.",
+    "NASA's rules show the level of detail involved. The block's conductivity must be close to the part's. If the part is coated, a matching coating or shim goes on the block. Calibration is checked at the start, at the end and at least every four hours, and parts tested since the last good check are repeated if sensitivity has dropped [4]. NASA rejects any signal above 50% of the reference notch response [4]. That is NASA's limit, not a general rule.",
+    "Ask three questions: who owns the standard, what are its measured dimensions, and does it represent the damage I expect? A tube standard with round pits does not prove that a bobbin probe will find a crack around the tube. Eddyfi notes that cracks and small pits need specialized probes to size [3]. Log standards and instruments in the free [equipment tracker](/free-tools/equipment-tracker)."
+   ]
+  },
+  {
+   "id": "scope",
+   "h2": "Scope checklist for an ECT quote",
+   "paragraphs": [
+    "Use the general list plus the lines for your job. The [NDT RFQ builder](/tools/ndt-rfq-builder) will format them."
+   ],
+   "bullets": [
+    "**All jobs:** alloy and heat treatment, code or specification with edition, acceptance criteria, expected damage, dates and access.",
+    "**Tubes:** number, outside diameter, wall, length, straight or U-bend, fins, inserts or sleeves, tube sheet map, percentage to test, plugged tubes and leak history.",
+    "**Tubes:** who opens, cleans, dries and closes the exchanger, and who installs plugs.",
+    "**Welds:** joint type, length, coating thickness, surface condition, and follow-up method for indications.",
+    "**Parts:** drawing, area and direction of expected cracks, smallest flaw that must be found, and quantity.",
+    "**Sorting:** the grades to be separated, with certified samples.",
+    "**Data:** file format, reader software and time allowed for the final report."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "What affects the price",
+   "paragraphs": [
+    "We did not find dependable public US rates for eddy current work, so none are quoted. These are the points that make bids differ:"
+   ],
+   "bullets": [
+    "**Tubes per shift.** A supplier's case study describes 2,159 straight passes in about five shifts with a motorized pusher [12]. Hand pulls, U-bends and dirty tubes will be slower.",
+    "**Technique mix.** A second method on a sample adds a second setup.",
+    "**Analysis.** Large jobs may have an analyst working off site. Ask if that is included.",
+    "**Reference standards**, when size and alloy are not in stock.",
+    "**Technique development** for a new part number.",
+    "**Waiting time** for cleaning, permits or a crane to pull channel heads.",
+    "**Night work and outage rates.**"
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Checking analysts and technicians",
+   "paragraphs": [
+    "Reading the signal is harder than pulling the probe. ASNT lists complex interpretation as a limitation of electromagnetic testing and says skilled, experienced staff are needed [13]. Ask who acquires data, who analyzes it and what each person has done on your tube material or part type.",
+    "In general US industry, certification is through the employer, and SNT-TC-1A is a guideline applied through a [written practice](https://atlantisndt.com/ndt-written-practice-development) [14]. NASA uses NAS 410 for its higher-class hardware [4]. For critical tube work, ask for a second independent analysis and a rule for settling differences. A short blind test on a tube with known defects is a useful check alongside the certificate."
+   ]
+  },
+  {
+   "id": "deliverables",
+   "h2": "Deliverables and acceptance",
+   "paragraphs": [
+    "For tube work, require: a color-coded tube sheet map, a table by row and column with percent loss, inside or outside origin and position along the tube, a list of tubes not tested or only partly tested, the calibration curve, reference standard drawing, frequencies, probe sizes, and all raw data. Compare with the last survey if the numbering matches.",
+    "For weld and part work, ask for the technique sheet, scan plan with areas not covered, calibration times, indication location and length, signal screenshots and any confirming test.",
+    "Before you accept, check the tube count against the map and reopen a few raw files. Pull and split one badly rated tube if you are replacing any, since that is the best check on sizing. Keep the data: next time, growth is more useful than a single reading."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is eddy current testing?",
+   "a": "It is an electromagnetic NDT method. A coil carrying alternating current induces small currents in conductive metal. Cracks, wall loss or changes in the metal alter those currents, and the instrument shows the change."
+  },
+  {
+   "q": "Is ET the same as ECT?",
+   "a": "ECT means eddy current testing. ET is the wider electromagnetic testing method, which also includes related techniques such as remote field testing. In everyday quotes the two are often used for the same work."
+  },
+  {
+   "q": "Can eddy current be used on carbon steel tubes?",
+   "a": "Not usually in its standard form, because the steel is magnetic. Remote field, near field, flux leakage or IRIS are the common choices [2][3]."
+  },
+  {
+   "q": "Does paint have to be removed for eddy current testing?",
+   "a": "Often not. The coating thickness must be uniform enough and must be matched during calibration. Loose paint should be cleaned off [4][5]."
+  },
+  {
+   "q": "How deep can eddy current testing see?",
+   "a": "It depends on the metal and frequency. In steel it is limited to surface or very near-surface cracks. Nonmagnetic metals such as aluminum allow deeper penetration [5]."
+  },
+  {
+   "q": "What is NDI eddy current testing?",
+   "a": "NDI means nondestructive inspection, a term common in aviation. It is the same method applied to aircraft skins, holes, wheels and engine parts."
+  },
+  {
+   "q": "How fast is heat exchanger tube inspection?",
+   "a": "It depends on length, cleaning, access and technique. Eddy current and remote field are much faster than IRIS [1][6]. Ask for a planned number of tubes per shift."
+  }
+ ],
+ "references": [
+  {
+   "title": "Evident: 3 methods to inspect heat exchanger tubes",
+   "url": "https://ims.evidentscientific.com/en/insights/a-faster-way-to-inspect-heat-exchanger-tubes"
+  },
+  {
+   "title": "Evident: Testing tubes, a portable solution for inspecting exchangers",
+   "url": "https://ims.evidentscientific.com/en/insights/testing-tubes-a-portable-solution"
+  },
+  {
+   "title": "Eddyfi Technologies: Heat exchanger tubing defects",
+   "url": "https://eddyfi.com/en/application/heat-exchanger-tubing-defects"
+  },
+  {
+   "title": "NASA Johnson Space Center: PRC-6509 Rev. F, Process specification for eddy current inspection (2026)",
+   "url": "https://www.nasa.gov/wp-content/uploads/2026/11/prc-6509-rev-f.pdf"
+  },
+  {
+   "title": "FHWA InfoTechnology: Eddy current testing (ECT) for bridges",
+   "url": "https://infotechnology.fhwa.dot.gov/eddy-current-testing-ect/"
+  },
+  {
+   "title": "Soldagem & Inspeção (SciELO): Comparative analysis of RFT and IRIS on carbon steel exchanger tubes",
+   "url": "https://www.scielo.br/j/si/a/jNbJYzJ4L35R43DwhnTdfbN/?lang=en"
+  },
+  {
+   "title": "Eddyfi Technologies: Remote field array and inspection near baffle plates",
+   "url": "https://blog.eddyfi.com/en/baffled-no-more-how-rfa-technology-makes-ferromagnetic-tubing-inspections-a-breeze"
+  },
+  {
+   "title": "US NRC: Backgrounder on steam generator tube issues",
+   "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-steam-generator-tube-issues"
+  },
+  {
+   "title": "FHWA InfoTechnology: Eddy current array testing (ECA)",
+   "url": "https://infotechnology.fhwa.dot.gov/eddy-current-array-testing-eca/"
+  },
+  {
+   "title": "Eddyfi Technologies: Pressure vessel weld cracking with an eddy current array probe",
+   "url": "https://eddyfi.com/en/appnote/keeping-pressure-vessels-safe-with-the-sharck-probe"
+  },
+  {
+   "title": "Performance Review Institute: The Nadcap program",
+   "url": "https://www.p-r-i.org/nadcap"
+  },
+  {
+   "title": "Eddyfi Technologies: High-speed remote field testing in carbon steel tubing",
+   "url": "https://eddyfi.com/en/appnote/highspeed-remotefield-testing-in-carbon-steel-tubing-with-probot"
+  },
+  {
+   "title": "ASNT: Electromagnetic testing",
+   "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/electromagnetic-testing"
+  },
+  {
+   "title": "ASNT Materials Evaluation (July 2024), page 57: SNT-TC-1A, CP-105 and CP-189 compared",
+   "url": "https://source.asnt.org/22d6m27/59"
+  }
+ ],
+ "related": [
+  {
+   "label": "Eddy current testing method page",
+   "href": "/methods/eddy-current-testing"
+  },
+  {
+   "label": "Heat exchanger tube inspection guide",
+   "href": "/pillars/heat-exchanger-tube-inspection-pillar"
+  },
+  {
+   "label": "Eddy current frequency tool",
+   "href": "/tools/ec-frequency"
+  },
+  {
+   "label": "Skin depth calculator",
+   "href": "/tools/ec-skin-depth"
+  },
+  {
+   "label": "Tube fill factor calculator",
+   "href": "/tools/ec-fill-factor"
+  }
+ ]
+}

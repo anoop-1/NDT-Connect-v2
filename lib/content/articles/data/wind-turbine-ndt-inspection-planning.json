@@ -1,0 +1,377 @@
+{
+ "slug": "wind-turbine-ndt-inspection-planning",
+ "published": "2026-10-31",
+ "updated": "2026-12-25",
+ "category": "Applications",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "Wind Turbine NDT: Blade, Tower, Bolt and Drivetrain Inspection Methods",
+ "metaTitle": "Wind Turbine NDT: Blade, Tower & Bolt Inspection Methods",
+ "description": "How wind turbine blades, tower welds, bolts, gearboxes and foundations are inspected, which NDT method suits each part, and what to put in the scope.",
+ "quickAnswer": "Wind turbine NDT is several different inspections. **Blades** are composite, so surface damage is found by drone or rope-access visual inspection and internal flaws by ultrasonic testing, thermography or shearography, depending on the region [3][4]. **Tower welds** are steel and suit ultrasonic methods such as phased array and TOFD [8]. **Bolts** are checked for fatigue cracks with ultrasonics in place, or magnetic particle testing when removed [6]. **Gearboxes** are viewed with a videoscope [7]. Start with the component and the decision you need to make, then choose the method.",
+ "keyTakeaways": [
+  "A drone survey records surface condition. It does not clear the bond lines or laminate beneath the skin.",
+  "Sandia laboratory results rate pulse-echo and phased array ultrasonics excellent on spar caps, but insufficient on sandwich panels, where thermography and shearography do well [3].",
+  "GE Vernova attributed the 2024 Vineyard Wind blade failure to a manufacturing deviation, insufficient bonding, that quality checks should have caught [12].",
+  "In a national gearbox database, bearings caused 76% of recorded gearbox failures [9].",
+  "Record blade serial numbers as well as turbine numbers, because blades can be replaced or moved."
+ ],
+ "sections": [
+  {
+   "id": "parts",
+   "h2": "What gets inspected on a wind turbine",
+   "paragraphs": [
+    "A turbine combines a composite rotor, a tall tower, many highly loaded bolts, a drivetrain and a foundation. Each has its own damage types, access and methods, so a quote for “turbine NDT” means little until it is broken down by component.",
+    "The table gives the usual starting points. The manufacturer's maintenance manual, the owner's engineer and the contract decide what is required on a particular machine."
+   ],
+   "table": {
+    "caption": "Wind turbine components, typical damage and inspection methods",
+    "head": [
+     "Component",
+     "Damage of concern",
+     "Usual methods"
+    ],
+    "rows": [
+     [
+      "Blade surface",
+      "Erosion, lightning damage, cracks",
+      "Drone or rope-access visual inspection [3][4]"
+     ],
+     [
+      "Blade spar cap and bond lines",
+      "Waviness, voids, disbonds, missing adhesive",
+      "Pulse-echo or phased array ultrasonics [3]"
+     ],
+     [
+      "Blade sandwich panels",
+      "Skin-to-core disbond, impact damage",
+      "Thermography or shearography [3]"
+     ],
+     [
+      "Tower welds",
+      "Lack of fusion, porosity, fatigue cracks",
+      "Ultrasonic, phased array, TOFD; eddy current array through paint [7][8]"
+     ],
+     [
+      "Tower and blade bolts",
+      "Fatigue cracks, corrosion, thread damage",
+      "Ultrasonics in place; magnetic particle after removal [6]"
+     ],
+     [
+      "Gearbox and bearings",
+      "Axial cracks, pitting, chipped teeth",
+      "Videoscope inspection [7], with vibration and oil monitoring"
+     ],
+     [
+      "Foundation",
+      "Cracks, spalling, water entry at the tower joint",
+      "Visual crack survey, low-frequency ultrasonics [10]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "blade",
+   "h2": "Wind turbine blade inspection methods",
+   "paragraphs": [
+    "A blade has several structures inside one shell. The **spar cap** is a thick laminate. The **shell** is laminate with a balsa or foam core. **Bond lines** join the shear webs and the leading and trailing edges, and the **root** is a very thick, multi-piece laminate [3]. A technique that works on one may be blind on the next.",
+    "Sandia National Laboratories compared methods on purpose-built specimens with known flaws. The table repeats laboratory ratings it presented in 2015. They are a guide to method choice, not a performance guarantee for a given blade, instrument or inspector.",
+    "Practical limits matter too. Contact ultrasonics needs a coupling fluid, air-coupled ultrasonics in this comparison needs access to both sides, and thermography needs time for heat to soak in [3]. A 2022 review adds that shearography equipment is generally more expensive and complex than equipment for other methods, although portable units exist [5]."
+   ],
+   "table": {
+    "caption": "Sandia laboratory ratings of blade inspection methods by blade region [3]",
+    "head": [
+     "Method",
+     "Spar cap",
+     "Spar cap to shear web bond",
+     "Leading and trailing edge",
+     "Sandwich structure",
+     "Deep flaws"
+    ],
+    "rows": [
+     [
+      "Pulse-echo ultrasonics",
+      "Excellent",
+      "Excellent",
+      "Satisfactory",
+      "Insufficient",
+      "Excellent"
+     ],
+     [
+      "Phased or linear array ultrasonics",
+      "Excellent",
+      "Excellent",
+      "Satisfactory",
+      "Insufficient",
+      "Excellent"
+     ],
+     [
+      "Air-coupled ultrasonics",
+      "Good",
+      "Good",
+      "Good",
+      "Good",
+      "Good"
+     ],
+     [
+      "Shearography",
+      "Satisfactory",
+      "Poor",
+      "Limited",
+      "Excellent",
+      "Insufficient"
+     ],
+     [
+      "Thermography",
+      "Limited",
+      "Poor",
+      "Limited",
+      "Excellent",
+      "Insufficient"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "drone",
+   "h2": "What drone blade inspection can and cannot do",
+   "paragraphs": [
+    "Drones have become a common alternative to rope access, cranes and ground telescopes for surface inspection. They reduce work at height and can photograph a blade quickly, though a multirotor battery typically lasts 20 to 30 minutes [4]. Images can show erosion, cracks and surface wear.",
+    "Thermal cameras on drones can point to possible delamination or trapped moisture through temperature differences [4]. Treat those images as leads for follow-up. Drone-mounted ultrasonic inspection exists, but a 2025 review describes it as much less explored than camera work [4].",
+    "Ask for image resolution on the blade surface, coverage of all sides, the distance reference from root to tip, and a list of areas that were missed or blurred. If software sorts the images, ask how it was validated and who reviews uncertain calls. Our guide to [validating AI-assisted NDT](/blog/ai-assisted-ndt-validation-guide) covers those questions."
+   ]
+  },
+  {
+   "id": "bond",
+   "h2": "Why bond lines deserve attention: the Vineyard Wind failure",
+   "paragraphs": [
+    "On July 13, 2024, a blade failed on turbine AW-38 at the Vineyard Wind 1 project off Massachusetts and released debris into the ocean. The federal safety bureau, BSEE, suspended power production and further blade installation. The manufacturer's root-cause analysis pointed to a manufacturing deviation. BSEE lifted the suspension on January 17, 2025, the day a revised plan covering blade removal was approved [11].",
+    "GE Vernova described the deviation as insufficient bonding and said its quality program should have found it. It planned to check about 150 other blades from the same plant with non-destructive testing [12]. In May 2026 BSEE's own investigation was still open, with no completion date [13], so this account of the cause is the manufacturer's, not a federal finding.",
+    "The planning lesson is modest but useful. Bond quality cannot be judged from outside photographs. Buyers can ask for the factory inspection records of each blade, which bond lines were scanned, what the acceptance limits were and how deviations were closed, before the blade is lifted."
+   ]
+  },
+  {
+   "id": "tower",
+   "h2": "Wind turbine tower weld inspection",
+   "paragraphs": [
+    "Steel tower sections are made by rolling plate, welding the seam, then joining the rings with circumferential welds. Sections are connected on site through flanges [7]. Common fabrication problems are lack of fusion and porosity [7].",
+    "In the factory, the tower section can be rotated while a technician holds the scanner in place, which suits encoded ultrasonics. One equipment maker describes two setups: TOFD with pulse-echo probes covering the top and bottom of the weld, or phased array with or without TOFD. Both store the data for later review [8]. The same supplier notes that manual shear-wave results depend heavily on flaw orientation and operator diligence [8]. Compare the techniques in [phased array vs TOFD](/compare/phased-array-ut-vs-tofd-testing).",
+    "In service, the concern shifts to **fatigue cracks** and corrosion. Phased array can look for both, and eddy current array can check welds without stripping the paint [7]. Door frames, flange welds and brackets deserve a specific question to the tower designer, because geometry and access there are harder than on a plain ring weld."
+   ]
+  },
+  {
+   "id": "bolts",
+   "h2": "Tower flange and blade bolts",
+   "paragraphs": [
+    "Bolts can fail with little outward warning. Fatigue and stress corrosion cracks are among the known defects, and a published review links the 2015 collapse of a turbine tower at Lemnhult, Sweden to bolt fatigue [6].",
+    "Ultrasonic testing can look for cracks without removing the bolt. Phased array gives an image rather than a single trace, which helps with interpretation. Couplant stability and accurate probe placement are real problems at height and in wind [6]. When a bolt is removed, magnetic particle testing is the natural surface method for high-strength steel, while penetrant testing suits non-magnetic alloys [6].",
+    "Keep crack detection and **tension** checks apart in the scope. A torque check does not find a crack, and an ultrasonic crack test does not prove preload. State which bolts, what sample size, and what happens if one is rejected."
+   ]
+  },
+  {
+   "id": "drive",
+   "h2": "Gearbox, bearing and turbine rotor inspection",
+   "paragraphs": [
+    "The National Renewable Energy Laboratory's gearbox database held 750 confirmed damage records from 2009 to August 2015. Bearings accounted for 76% of failures and gears for 17.1%, with axial cracks in high- and intermediate-speed bearings the leading bearing problem [9]. Main bearings also suffer from micropitting and progressive wear [18].",
+    "A videoscope lets the inspector see gears and bearings inside the box, looking for pitting, scratches, cracks and chipping [7]. Vibration trends and oil debris help decide when to look. They indicate that something may be changing; the visual record shows what it is.",
+    "If you searched for **turbine rotor NDT** and mean a steam or gas turbine, that is a different job: forged rotors, blade attachments and discs, usually during a planned outage. See [NDT in power generation](/industries/power-generation)."
+   ]
+  },
+  {
+   "id": "foundation",
+   "h2": "Wind turbine foundation investigations",
+   "paragraphs": [
+    "A German study of concrete foundations reports that one of the main problems is the connection between tower and foundation. Signs include circumferential cracks, spalling and water intrusion [10]. Cracks let in rain, which can corrode reinforcement and widen the damage as it freezes.",
+    "The first step is a crack map with position, width, length and date, repeated at intervals so change is visible. The study cites a crack width limit of 0.3 mm [10]; do not carry that figure to a US site without your engineer's agreement. Low-frequency ultrasonics can help locate internal damage, but the authors stress that interpretation takes experience [10]."
+   ]
+  },
+  {
+   "id": "access",
+   "h2": "Access and safety planning",
+   "paragraphs": [
+    "Access often decides what can be inspected. The site owner's safety program and OSHA rules come first, and this article is not a work instruction.",
+    "Federal fall protection rules start at 6 feet for construction work [14] and 4 feet on general industry walking-working surfaces [15]. Nacelles, hubs and blade interiors should be checked against OSHA's confined space definition: large enough to enter, limited ways in or out, and not designed for continuous occupancy. A space with serious hazards needs a written permit program [16]. Lockout/tagout covers servicing where unexpected start-up or stored energy could injure someone [17].",
+    "Agree who stops and locks the rotor, who provides rescue cover, what wind limit applies and who pays for weather days. If radiography is proposed, the radiation regulator's rules apply too."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "Making repeat surveys comparable",
+   "paragraphs": [
+    "A photograph from 2024 helps in 2026 only if both show the same place on the same blade. Use one location system: turbine number, blade serial number, side, distance from the root, and distance from the leading or trailing edge.",
+    "Record blade swaps with dates. If the register holds only the turbine number, a new blade can appear to have healed the old one's damage. Note changes in camera, lighting, surface cleaning and technique, since these can create apparent growth. Treat repairs the same way: link the original finding, the approved repair instruction, the inspection at each hold point and the final photographs.",
+    "**A hypothetical example.** A drone survey of ten turbines finds one blade with a crack near a past repair, one with worn leading-edge coating and one with incomplete images. Ordering ultrasonics on all three would waste money. The first needs a targeted internal examination, the second a repair decision, and the third a repeat flight."
+   ]
+  },
+  {
+   "id": "scope",
+   "h2": "What to include in a wind turbine inspection scope",
+   "paragraphs": [
+    "Blades accounted for 11% of turbine downtime in figures published by Sandia's Blade Reliability Collaborative, which adds that many field failures trace back to the factory floor [1]. Sandia also ran a flaw detection experiment to measure how reliably inspection methods find blade defects [2]. It is fair to ask a bidder for the same kind of evidence: trials on a specimen that resembles your blade."
+   ],
+   "bullets": [
+    "Turbine model, blade type and serial numbers, hub height and access method.",
+    "The concern: routine survey, lightning event, repair check, end-of-warranty or purchase review.",
+    "Regions to be examined and the smallest flaw that matters.",
+    "Method, procedure, reference specimen and personnel qualifications.",
+    "Acceptance criteria and the person who makes the engineering decision.",
+    "Report contents: coverage map, missed areas, original data files and ranked findings.",
+    "Commercial terms for wind delays, repeat visits and extra bolts or blades."
+   ]
+  },
+  {
+   "id": "buy",
+   "h2": "Choosing an inspection provider",
+   "paragraphs": [
+    "Wind work crosses trades. A company with excellent rope access may subcontract ultrasonic analysis, while a weld inspection firm may have no composite experience. Ask who performs each part and see a sample report. For blade ultrasonics, ask for training and trials on thick composite laminates, not only a general UT Level II certificate.",
+    "The [composite NDT method guide](/blog/composite-ndt-method-selection) explains laminate and core inspection, and the [NDT RFQ builder](/tools/ndt-rfq-builder) helps put the scope in writing."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How are wind turbine blades inspected?",
+   "a": "Usually by a visual survey from a drone, ropes or the ground, followed by targeted methods where needed. Ultrasonics suits spar caps and their bond lines, while thermography and shearography suit sandwich panels [3][4]."
+  },
+  {
+   "q": "Can a drone find internal blade damage?",
+   "a": "Not with an ordinary camera alone. Thermal images may suggest delamination or moisture [4], but internal findings need a suitable technique and expert review."
+  },
+  {
+   "q": "Which NDT method is used for wind tower welds?",
+   "a": "Ultrasonic testing, including phased array and TOFD on circumferential welds during fabrication [8]. Eddy current array can help inspect painted welds in service [7]."
+  },
+  {
+   "q": "How often should wind turbines be inspected?",
+   "a": "No single interval fits every machine. Use the manufacturer's manual, the owner's engineering requirements, certification or insurance conditions, and events such as lightning or overspeed."
+  },
+  {
+   "q": "Can bolts be tested without removing them?",
+   "a": "Yes. Ultrasonic testing, including phased array, can look for cracks with the bolt in place, although access, couplant and probe position affect the result [6]."
+  },
+  {
+   "q": "Does condition monitoring replace NDT?",
+   "a": "No. Vibration, oil and sensor trends show that a component may need attention. NDT or visual examination shows the condition of a specific part."
+  },
+  {
+   "q": "What should a blade inspection report contain?",
+   "a": "Blade serial number, date, method, coverage, missed areas, each finding with location, size and image, the basis for its severity rating, and links to earlier findings and repairs."
+  }
+ ],
+ "references": [
+  {
+   "title": "Sandia National Laboratories: Blade Reliability Collaborative",
+   "url": "https://energy.sandia.gov/programs/renewable-energy/wind-power/blade-reliability/"
+  },
+  {
+   "title": "OSTI / Sandia 2017: Probability of Detection Study of NDI Methods for Wind Turbine Blades (abstract)",
+   "url": "https://www.osti.gov/biblio/1374030"
+  },
+  {
+   "title": "Sandia SAND2015-2005C: Non-Destructive Inspection of Blades",
+   "url": "https://www.osti.gov/servlets/purl/1244426"
+  },
+  {
+   "title": "Electronics (MDPI) 2025: Review of drone-based technologies for wind turbine blade inspection",
+   "url": "https://www.mdpi.com/2079-9292/14/2/227"
+  },
+  {
+   "title": "Sensors 2022: Non-Destructive Techniques for Condition and Structural Health Monitoring of Wind Turbines",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8874634/"
+  },
+  {
+   "title": "Sensors 2025: Review of Non-Destructive Testing for Wind Turbine Bolts",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12473553/"
+  },
+  {
+   "title": "Evident: NDT of wind tower blades, gearboxes and towers",
+   "url": "https://ims.evidentscientific.com/en/insights/avoid-wind-tower-downtime"
+  },
+  {
+   "title": "Evident: Wind turbine tower inspection with encoded ultrasonics",
+   "url": "https://ims.evidentscientific.com/en/applications/pv100-and-pv200-efficient-wind-turbine-tower-inspection-with-encoded-ultrasonics"
+  },
+  {
+   "title": "US Department of Energy: Bearing problems cause the majority of wind turbine gearbox failures",
+   "url": "https://www.energy.gov/node/1246711"
+  },
+  {
+   "title": "FIG Congress 2018: Ultrasonic measurement on concrete foundations of wind energy plants",
+   "url": "https://fig.net/resources/proceedings/fig_proceedings/fig2018/papers/ts08e/TS08E_resnik_9251.pdf"
+  },
+  {
+   "title": "BOEM: Vineyard Wind 1 project page",
+   "url": "https://www.boem.gov/vineyard-wind"
+  },
+  {
+   "title": "Utility Dive 2024: GE Vernova on the Vineyard Wind blade failure",
+   "url": "https://www.utilitydive.com/news/ge-vernova-blade-vineyard-wind-manufacturing-failure/722345/"
+  },
+  {
+   "title": "Vineyard Gazette, May 2026: Broken blade investigation continues",
+   "url": "https://vineyardgazette.com/news/2026/05/06/nearly-two-years-later-broken-blade-investigation-continues"
+  },
+  {
+   "title": "29 CFR 1926.501 (OSHA): Duty to have fall protection, construction",
+   "url": "https://www.law.cornell.edu/cfr/text/29/1926.501"
+  },
+  {
+   "title": "29 CFR 1910.28 (OSHA): Duty to have fall protection, general industry",
+   "url": "https://www.law.cornell.edu/cfr/text/29/1910.28"
+  },
+  {
+   "title": "29 CFR 1910.146 (OSHA): Permit-required confined spaces",
+   "url": "https://www.law.cornell.edu/cfr/text/29/1910.146"
+  },
+  {
+   "title": "29 CFR 1910.147 (OSHA): Control of hazardous energy, lockout/tagout",
+   "url": "https://www.law.cornell.edu/cfr/text/29/1910.147"
+  },
+  {
+   "title": "US Department of Energy: Research on premature drivetrain gearbox failure",
+   "url": "https://www.energy.gov/eere/wind/articles/site-research-determine-causes-premature-drivetrain-gearbox-failure"
+  }
+ ],
+ "related": [
+  {
+   "label": "Composite NDT method selection",
+   "href": "/blog/composite-ndt-method-selection"
+  },
+  {
+   "label": "Phased array vs TOFD",
+   "href": "/compare/phased-array-ut-vs-tofd-testing"
+  },
+  {
+   "label": "NDT in power generation",
+   "href": "/industries/power-generation"
+  },
+  {
+   "label": "NDT RFQ builder",
+   "href": "/tools/ndt-rfq-builder"
+  },
+  {
+   "label": "Certificate manager",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "Equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  }
+ ]
+}

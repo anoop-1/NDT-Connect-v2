@@ -1,0 +1,412 @@
+{
+ "slug": "a-scan",
+ "term": "A-scan",
+ "updated": "2026-12-25",
+ "category": "Ultrasonic testing",
+ "title": "A-Scan in Ultrasonic Testing: Meaning, How to Read It and How It Compares With B-Scan and C-Scan",
+ "metaTitle": "A-Scan in Ultrasonic Testing: How to Read It",
+ "description": "An A-scan plots echo amplitude against time. Learn its full form, how to read each peak, how to work out depth, and how it differs from B-scan and C-scan.",
+ "shortDefinition": "An **A-scan** (amplitude scan) is the basic ultrasonic display. It plots echo strength on the vertical axis against travel time or distance on the horizontal axis, for one probe position [2][5]. Each peak is a reflection: its place along the screen gives depth, and its height shows how much sound came back.",
+ "keyFacts": [
+  {
+   "label": "Full form",
+   "value": "Amplitude scan [1]"
+  },
+  {
+   "label": "Vertical axis",
+   "value": "Echo amplitude, usually as % of full screen height"
+  },
+  {
+   "label": "Horizontal axis",
+   "value": "Time, or distance after calibration [5]"
+  },
+  {
+   "label": "Depth formula",
+   "value": "d = velocity × time ÷ 2 [6]"
+  },
+  {
+   "label": "Built from it",
+   "value": "B-scan, C-scan and S-scan images"
+  }
+ ],
+ "sections": [
+  {
+   "id": "full-form",
+   "h2": "A-scan full form and meaning",
+   "paragraphs": [
+    "The A in A-scan is generally taken to stand for **amplitude**, so the full form is amplitude scan [1]. The name describes the picture: a graph of echo amplitude against time. No image of the part is drawn. You see a baseline with peaks rising from it, and each peak is sound that came back to the probe.",
+    "The same display is used in more than one field. In ultrasonic testing (UT) of metals and composites it shows echoes from flaws and back walls. In eye clinics it shows spikes from the cornea, lens and retina and is used to measure the length of the eye [1]. This page covers the industrial use, with a short note on the medical one near the end.",
+    "An A-scan is a way of presenting data, not a separate inspection method. A thickness gauge, a flaw detector and a phased array unit can all show one."
+   ]
+  },
+  {
+   "id": "axes",
+   "h2": "What the two axes show",
+   "paragraphs": [
+    "The horizontal axis is time. The instrument starts a clock when it fires the probe, and echoes from deeper in the part arrive later, so they sit further right. Once the instrument knows the sound velocity, that time can be shown as distance [2][3].",
+    "The vertical axis is the amount of energy received [4], usually marked from 0 to 100% of full screen height. A taller peak means more energy returned. It does not directly mean a bigger flaw, for the reasons set out on our [amplitude page](/glossary/amplitude).",
+    "So an A-scan answers two questions at a single probe position: **how far away is the reflector, and how strongly does it reflect?** It does not say what the reflector is. That takes probe movement, knowledge of the part and trained judgement."
+   ]
+  },
+  {
+   "id": "read",
+   "h2": "How to read an A-scan from left to right",
+   "paragraphs": [
+    "Picture a straight beam probe on a steel plate with a small internal flaw. Three signals appear in order."
+   ],
+   "bullets": [
+    "A repeatable echo between the entry signal and the back wall comes from a reflector inside the part, such as a flaw [2].",
+    "A back wall that shrinks while another echo grows suggests the reflector is blocking part of the beam.",
+    "A back wall that vanishes with no new echo may mean lost coupling, a tilted reflector or heavy scatter. Do not record the area as clear."
+   ],
+   "table": {
+    "caption": "Signals on a simple straight beam A-scan",
+    "head": [
+     "Signal",
+     "Where it sits",
+     "What it tells you"
+    ],
+    "rows": [
+     [
+      "Initial pulse",
+      "At the left edge of the screen [5]",
+      "The probe firing and ringing; hides anything just below the surface"
+     ],
+     [
+      "Flaw echo",
+      "Between the initial pulse and back wall",
+      "A reflector at that depth; half way along means half way through"
+     ],
+     [
+      "Back-wall echo",
+      "At the full thickness",
+      "Sound crossed the part and returned"
+     ],
+     [
+      "Repeat back-wall echoes",
+      "At two, three or more times the thickness",
+      "Further round trips, normally getting smaller"
+     ],
+     [
+      "Low, ragged signals",
+      "Along the baseline",
+      "Grain noise, electrical noise or surface effects"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "math",
+   "h2": "From time to depth: a worked example",
+   "paragraphs": [
+    "In pulse-echo work the sound goes down and comes back, so depth is half the total path: **d = v × t ÷ 2** [6].",
+    "Take a steel plate with a compression velocity of 5,900 m/s, the value used in a published UT model [7]. A back-wall echo arrives 13.6 microseconds after the sound enters. The total path is 5,900 × 0.0000136 = 0.0802 m, or 80.2 mm. Half of that is **40.1 mm**. An echo at 6.8 microseconds would come from a reflector about 20 mm deep.",
+    "The commonest slip is forgetting the two. The other is using the wrong velocity. If the instrument were set to 6,300 m/s for the same plate, it would read 42.8 mm, almost 7% too thick. On a corrosion survey that error is in the unsafe direction, because it hides wall loss. Our [UT thickness calculator](/tools/ut-thickness) lets you test the effect of velocity.",
+    "For angle beam probes, the horizontal scale shows the sloping sound path. Depth is the sound path multiplied by the cosine of the refracted angle, with a correction when the beam has bounced off the far wall. A 50 mm path at 60° in the first leg is therefore 25 mm deep."
+   ]
+  },
+  {
+   "id": "waveform",
+   "h2": "RF, full-wave and half-wave displays",
+   "paragraphs": [
+    "The raw echo is an alternating signal that swings above and below the baseline. The instrument can show it as it is or tidy it first."
+   ],
+   "bullets": [
+    "Changing mode can change the measured height and the exact point where a gate triggers, so keep the calibration mode for the inspection."
+   ],
+   "table": {
+    "caption": "Waveform display choices",
+    "head": [
+     "Mode",
+     "What you see",
+     "When it helps"
+    ],
+    "rows": [
+     [
+      "RF (unrectified)",
+      "Both positive and negative swings",
+      "Thin materials and checking phase changes [8]"
+     ],
+     [
+      "Full-wave rectified",
+      "Everything folded above the baseline",
+      "General flaw detection; the most common mode [8]"
+     ],
+     [
+      "Half-wave positive or negative",
+      "One side of the signal only",
+      "Cases where one half gives a cleaner echo"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "controls",
+   "h2": "Gates, gain, range and reject",
+   "paragraphs": [
+    "Four controls shape what an operator sees. **Range** sets how much distance fits across the screen. It should show at least the full thickness, or the full sound path for a weld. **Gain** makes every signal taller or shorter, including noise.",
+    "A **gate** is a marker placed over part of the time axis. The instrument measures the signals inside it. If the gate is set wrongly, real indications can be missed [9]. Gates do not remove other signals; they only decide which are measured. An echo outside the gate can still matter.",
+    "**Reject** hides everything below a chosen height. It cleans up the screen but can also hide small flaws, and some codes prohibit it [10]. If reject is on, say so in the record.",
+    "**Peak memory** draws the outline of the highest signals as the probe moves, while **freeze** holds one moment for study [10]. Both make it easier to find and record the true peak."
+   ]
+  },
+  {
+   "id": "calibration",
+   "h2": "Calibrating the A-scan display",
+   "paragraphs": [
+    "An uncalibrated A-scan gives a pattern but not a trustworthy depth. Calibration links the screen to the real part in two ways.",
+    "**Horizontal:** set velocity and zero offset. The offset removes time spent in the wear plate, delay line or wedge. A two-point calibration on known thicknesses of the same material solves for both at once [3].",
+    "**Vertical:** set a reference echo from a known reflector to a chosen screen height and note the gain. Calibration blocks have smooth, machined features that do not truly represent weld flaws [11], so the reference is a comparison level, not a size chart."
+   ],
+   "bullets": [
+    "Use a [calibration block](/glossary/calibration-block) that matches the part in material and is close to it in temperature.",
+    "Recheck after changing the probe, cable, wedge or operator, and at the intervals in the procedure.",
+    "Keep block and instrument due dates in a [calibration reminder](/free-tools/calibration-reminder)."
+   ]
+  },
+  {
+   "id": "patterns",
+   "h2": "Typical A-scan patterns and what they may mean",
+   "paragraphs": [
+    "Patterns suggest; they do not prove. Evident's guidance on angle beam weld testing describes tendencies such as those below, and stresses that interpretation needs proper training [12]."
+   ],
+   "bullets": [
+    "A small echo can come from the tip of a large crack. Time of flight diffraction is built on this: it uses the weak signals diffracted from flaw tips, and their arrival times rather than their height, to work out depth [13]."
+   ],
+   "table": {
+    "caption": "Echo patterns in weld testing and their usual reading",
+    "head": [
+     "Pattern on the screen",
+     "Possible cause",
+     "How to test the idea"
+    ],
+    "rows": [
+     [
+      "Single sharp echo that drops quickly when the probe rotates",
+      "Flat, crack-like reflector",
+      "Scan from the other side and at another angle"
+     ],
+     [
+      "Strong echo from one side, weak or missing from the other",
+      "Lack of sidewall fusion [12]",
+      "Compare position with the bevel drawing"
+     ],
+     [
+      "Cluster of small peaks that change as the probe moves",
+      "Porosity or slag [12]",
+      "Rotate around it; it tends to stay visible"
+     ],
+     [
+      "Steady echo at the root along the whole weld",
+      "Root geometry or incomplete penetration",
+      "Measure exact position; check the root visually if possible"
+     ],
+     [
+      "Noise that rises evenly with gain",
+      "Coarse grain structure [11]",
+      "Try a lower frequency or dual element probe"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "compare",
+   "h2": "A-scan vs B-scan vs C-scan vs S-scan",
+   "paragraphs": [
+    "The other scan types are built from A-scans. The instrument collects a waveform at each position or angle, picks out time or height, and draws a picture."
+   ],
+   "bullets": [
+    "**C-scan definition:** a top-down map in which color shows echo height or depth at each point. It needs the probe position to be recorded, normally with an encoder [9].",
+    "More on image types is on the [phased array page](/glossary/phased-array)."
+   ],
+   "table": {
+    "caption": "Ultrasonic scan types compared",
+    "head": [
+     "Type",
+     "Picture",
+     "Best for",
+     "Main limit"
+    ],
+    "rows": [
+     [
+      "A-scan",
+      "Amplitude against time at one point [4]",
+      "Measuring and judging one signal",
+      "No image of shape or extent"
+     ],
+     [
+      "B-scan",
+      "Cross-section along a line [4]",
+      "Wall profile and depth of laminar flaws [9]",
+      "Shows only the line that was scanned"
+     ],
+     [
+      "C-scan",
+      "Plan view of an area [4]",
+      "Corrosion maps and composite panels",
+      "Shows only what is inside the gate"
+     ],
+     [
+      "S-scan",
+      "Fan of angles from one probe position [9]",
+      "Weld cross-sections",
+      "Needs phased array equipment"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "limits",
+   "h2": "Limits of the A-scan",
+   "paragraphs": [
+    "The A-scan shows one beam position at a time, so coverage depends on the operator moving the probe properly. Unless waveforms are stored with position data, there is little for a second person to review later.",
+    "It also cannot see everything. Reflectors under the initial pulse are hidden, which is why a [dead zone](/glossary/dead-zone) must be allowed for. A reflector turned away from the beam may send nothing back. And a clean screen can come from a sound part or from a probe that is not coupled, which is why operators watch the back wall or another known signal throughout.",
+    "The strengths are speed, low cost and detail. The waveform keeps information that a colored image compresses, so good practice with phased array is still to open the A-scan behind an indication before calling it."
+   ]
+  },
+  {
+   "id": "record",
+   "h2": "What to record with an A-scan",
+   "paragraphs": [
+    "A saved screen without settings is hard to defend. Include enough for another technician to repeat the test."
+   ],
+   "bullets": [
+    "Part, location, probe position and scan direction from a marked datum.",
+    "Instrument and probe serial numbers, frequency, element size and angle.",
+    "Velocity, zero offset, range, reference gain and scanning gain.",
+    "Rectification, filter, reject and gate settings.",
+    "Block used, calibration times and couplant.",
+    "Echo height relative to reference, sound path, depth and length.",
+    "Any area that could not be scanned, and why."
+   ]
+  },
+  {
+   "id": "probe-fault",
+   "h2": "Using the A-scan to check the equipment",
+   "paragraphs": [
+    "The display is also a health check. Look for a change in the shape or width of the initial pulse, a weaker echo from the same block, or new noise near the start of the trace. A signal that flickers when the cable is moved points to a bad connector. Save a reference screen from each probe on the same block when it is new, then compare."
+   ]
+  },
+  {
+   "id": "medical",
+   "h2": "The medical A-scan",
+   "paragraphs": [
+    "If you arrived here after an eye appointment, the principle is the same but the purpose differs. EyeWiki describes a single beam sent into the eye at about 8 MHz, with returning echoes drawn as spikes from the tissue boundaries. The distance between spikes gives the length of the eye, which helps in choosing a lens implant [1]. Ask your eye care team about your own results; nothing on this page is medical advice."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is an A-scan in ultrasonic testing?",
+   "a": "A graph of echo height against time or distance for one probe position [2]. Peaks show where sound was reflected and how strongly."
+  },
+  {
+   "q": "What is the full form of A-scan?",
+   "a": "Amplitude scan [1]. The name comes from the vertical axis, which shows echo amplitude."
+  },
+  {
+   "q": "What is the difference between A-scan, B-scan and C-scan?",
+   "a": "An A-scan is a waveform at one point, a B-scan is a cross-section along a line, and a C-scan is a plan view of an area [4]."
+  },
+  {
+   "q": "How do you calculate depth from an A-scan?",
+   "a": "Multiply the sound velocity by the travel time and divide by two [6]. For steel at 5,900 m/s, 13.6 microseconds is about 40 mm."
+  },
+  {
+   "q": "What is the first peak on an A-scan?",
+   "a": "Usually the initial pulse, made by the probe as it fires [5]. It is not a flaw, but it can hide flaws close to the surface."
+  },
+  {
+   "q": "Can an A-scan show the size of a flaw?",
+   "a": "Not directly. It shows echo height and distance. Size is estimated by comparison with a reference reflector, by moving the probe, or by timing signals from a crack tip."
+  },
+  {
+   "q": "Does phased array use A-scans?",
+   "a": "Yes. Each beam in a phased array image is an A-scan converted to color [9], and the operator can open any one of them."
+  },
+  {
+   "q": "What does a missing back-wall echo mean?",
+   "a": "The sound did not return. Causes include poor coupling, a blocking flaw, a sloping back wall or heavy scatter. Treat the area as not inspected until you know which."
+  }
+ ],
+ "references": [
+  {
+   "title": "EyeWiki (American Academy of Ophthalmology): Ophthalmologic ultrasound",
+   "url": "https://eyewiki.org/Ophthalmologic_Ultrasound"
+  },
+  {
+   "title": "TWI Job Knowledge 127: Ultrasonic examination, part 1",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-1-127"
+  },
+  {
+   "title": "Evident: Calibration concepts",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/calibration-concepts"
+  },
+  {
+   "title": "ASNT: Ultrasonic testing",
+   "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/ultrasonic-testing"
+  },
+  {
+   "title": "Waygate Technologies: Principles of ultrasonic testing",
+   "url": "https://www.waygatetechnologies.com/blog/principles-ultrasonic-testing"
+  },
+  {
+   "title": "Evident: How do ultrasonic thickness gauges work?",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/thickness-gauge/how-do-thickness-gauges-work"
+  },
+  {
+   "title": "Holloway, CINDE Journal: Structural UT, variables affecting attenuation and review of the 2 dB per inch model (2017)",
+   "url": "https://www.extende.com/files/extende/publications/2017_CINDE_Holloway_Structural_UT.pdf"
+  },
+  {
+   "title": "Evident: Pulser and receiver operation",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/pulser-and-receiver"
+  },
+  {
+   "title": "Waygate Technologies: What is phased array ultrasonic testing (PAUT)?",
+   "url": "https://www.waygatetechnologies.com/blog/what-phased-array-ultrasonic-testing-paut"
+  },
+  {
+   "title": "Evident: Display formats",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/display-formats"
+  },
+  {
+   "title": "TWI Job Knowledge 128: Ultrasonic examination, part 2",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-2-128"
+  },
+  {
+   "title": "Evident: Basic waveform interpretation",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/basic-waveform-interpretation"
+  },
+  {
+   "title": "Waygate Technologies: What is time of flight diffraction (TOFD)?",
+   "url": "https://www.waygatetechnologies.com/blog/what-is-time-of-flight-diffraction-tofd"
+  }
+ ],
+ "related": [
+  {
+   "label": "Amplitude",
+   "href": "/glossary/amplitude"
+  },
+  {
+   "label": "Phased array",
+   "href": "/glossary/phased-array"
+  },
+  {
+   "label": "Transducer",
+   "href": "/glossary/transducer"
+  },
+  {
+   "label": "Attenuation",
+   "href": "/glossary/attenuation"
+  },
+  {
+   "label": "UT thickness calculator",
+   "href": "/tools/ut-thickness"
+  },
+  {
+   "label": "Calibration block",
+   "href": "/glossary/calibration-block"
+  }
+ ]
+}

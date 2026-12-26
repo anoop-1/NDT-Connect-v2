@@ -1,0 +1,342 @@
+{
+ "slug": "ndt-technology-trends-2026",
+ "published": "2026-10-11",
+ "updated": "2026-12-25",
+ "category": "Technology",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "NDT Technology Trends 2026: TFM, AI, Robotics and Digital Reporting",
+ "metaTitle": "NDT Technology Trends 2026: AI, TFM, Drones and Data",
+ "description": "NDT technology trends for 2026: TFM and phase coherence imaging, AI review, drones, open data, digital twins and simulators, with evidence and limits.",
+ "quickAnswer": "The main **NDT technology trends in 2026** are TFM and phase coherence imaging, AI-assisted data review, robotic access, open data formats and digital twins. AI has the most notable milestone: a qualified ultrasonic process at a Swedish nuclear plant cut review workload by up to 95% [6]. That result applies to one inspection, not to NDT in general. For most teams, the best next step is a small trial against the method they already trust.",
+ "keyTakeaways": [
+  "TFM improves focus but keeps the acoustic limits of phased array [1].",
+  "AI has been formally qualified for one nuclear ultrasonic inspection, with a frozen model and blind tests [7].",
+  "Drones and crawlers reduce entry into dangerous spaces, but coverage must still be recorded.",
+  "The final US rule for drone flights beyond visual line of sight was still pending in December 2026 [14].",
+  "Trial new tools on realistic parts, with hidden flaws and pass rules set in advance."
+ ],
+ "sections": [
+  {
+   "id": "short-list",
+   "h2": "NDT technology trends for 2026 at a glance",
+   "paragraphs": [
+    "This table compares the main developments by the problem they address, how strong the public evidence is, and where the claim should stop. The maturity wording is our editorial reading of the sources on this page."
+   ],
+   "table": {
+    "caption": "NDT technology trends compared by need, evidence and boundary",
+    "head": [
+     "Technology",
+     "Need it addresses",
+     "Evidence we found",
+     "Boundary to keep"
+    ],
+    "rows": [
+     [
+      "FMC/TFM and phase coherence imaging",
+      "Small, awkward or noisy flaws",
+      "Commercial instruments, maker guidance [1][2][3]",
+      "Physics and wave mode choice still limit detection"
+     ],
+     [
+      "AI-assisted ultrasonic review",
+      "Hours of low-value data screening",
+      "Formal qualification and use at a Swedish plant [6][7]",
+      "Valid only for the qualified setup and data"
+     ],
+     [
+      "Drones and crawlers",
+      "People in tanks, vessels and at height",
+      "Commercial use and EU-funded development [11][12]",
+      "Access is not the same as coverage"
+     ],
+     [
+      "Open data formats",
+      "Results locked to one program",
+      "Published formats, industry groups [15][16]",
+      "Check that settings and notes survive export"
+     ],
+     [
+      "Digital twins",
+      "Scattered inspection history",
+      "Growing interest, limited adoption [17]",
+      "A 3D picture alone is not a twin"
+     ],
+     [
+      "In-process monitoring of printed parts",
+      "Flaws buried in additive parts",
+      "NASA comparison work [18]",
+      "Still being compared with conventional NDE"
+     ],
+     [
+      "Simulators",
+      "Limited practice time and specimens",
+      "Commercial products [19]",
+      "Not a replacement for real specimens"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tfm",
+   "h2": "TFM and FMC: sharper images, same physics",
+   "paragraphs": [
+    "Full matrix capture (FMC) records the A-scan for every pair of transmitting and receiving elements in the probe. The total focusing method (TFM) then uses that data to calculate a focused image at each point in a chosen area [1]. The result is easier to read than a beam focused at one depth.",
+    "The limits matter as much as the picture. Evident's own application note says TFM remains affected by the same acoustic limitations as phased array, and that the volume of data can make it less productive with the same aperture [1]. Its guidance on common mistakes shows an inside-surface crack that looks weak in one wave mode and clear in another. In the same example, a 5% error in sound velocity made the signal from a vertical notch disappear [2].",
+    "So the 2026 question is not whether an instrument has TFM. Ask which wave modes the procedure uses, why they suit the expected flaw, and how the velocity and thickness were measured."
+   ]
+  },
+  {
+   "id": "pci",
+   "h2": "Phase coherence and plane wave imaging",
+   "paragraphs": [
+    "Phase coherence imaging (PCI) works from the same FMC data but uses the phase of the signal and disregards amplitude. An article on ASNT's site explains that this helps with crack tips, small flaws and grainy materials, and that gain no longer needs adjusting [3]. Suggested uses include early high-temperature hydrogen attack and stress corrosion cracking [3].",
+    "That changes how results are judged. A procedure or acceptance rule based on signal amplitude cannot simply be applied to an image with no amplitude in it. Agree the sizing and evaluation method before the job, and check what the governing code edition allows.",
+    "Plane wave imaging fires angled waves across many elements at once, usually to gain speed. New instruments now combine these options. The Eddyfi Cypher, reported by BINDT in July 2026, supports TFM, phased array, TOFD, PCI and plane wave imaging [4]. Sonatest announced its XEO phased array platform in June 2026 [5]. Speed and ease-of-use claims come from the makers, so test them on your own parts. Our [PAUT, TFM and PCI trial guide](/blog/paut-tfm-pci-inspection-trial) shows how to set up a fair comparison."
+   ]
+  },
+  {
+   "id": "ai",
+   "h2": "AI in NDT: the first regulated use is now on record",
+   "paragraphs": [
+    "The strongest recent example comes from nuclear power. Vattenfall in Sweden qualified an AI-assisted ultrasonic process with the Swedish Qualification Centre and used it on reactor vessel head penetrations at Ringhals-3 in 2025. Nuclear News reports that it cut data review workload by up to 95%, and that a later use at Ringhals-4 saved about a week [6].",
+    "EPRI describes how that trust was earned. The AI had to flag every known flaw in blind test samples before analysts saw the results. At the first outage, analysts still checked 100% of the data themselves. The model was also frozen after qualification, so the same data always gives the same answer [7].",
+    "This does not show that AI is ready for every weld. It covers one component, one data type and one qualified process. Research for other cases is continuing: a 2025 presentation from US national laboratory researchers covers how machine learning performs on dissimilar metal weld piping and describes current work as assisted analysis, not full automation [8]."
+   ]
+  },
+  {
+   "id": "ai-checks",
+   "h2": "How to judge an AI claim",
+   "paragraphs": [
+    "Accuracy alone is a poor guide, because most inspection data contains no flaw. A tool that never raises an alarm can still score well. Ask for these items instead."
+   ],
+   "bullets": [
+    "**Missed flaws:** the number missed, with type, size and location, and not only an average score.",
+    "**False calls:** how many clean areas were flagged, because each one costs review time.",
+    "**Independent data:** test parts that were never used to train or tune the model.",
+    "**Matching conditions:** the same material, thickness, probe, settings and surface as your work.",
+    "**Version control:** what happens to the approval when the software is updated.",
+    "**Responsibility:** which qualified person accepts the result and signs the report."
+   ]
+  },
+  {
+   "id": "ai-frameworks",
+   "h2": "AI evaluation guidance to watch",
+   "paragraphs": [
+    "General guidance on testing AI is developing quickly. In August 2026, NIST published a first public draft of its TEVV-Athlon framework, a four-stage method for building tests around an organization's own goals. Comments closed on October 6, 2026 [9]. TEVV stands for test, evaluation, verification and validation.",
+    "NIST's AI Risk Management Framework is voluntary, and a draft second version is open for comment until February 8, 2027 [10]. Neither document is an NDT standard or an approval to use a tool on code work. They are useful for writing better questions. The [AI-assisted NDT validation guide](/blog/ai-assisted-ndt-validation-guide) turns those questions into a test plan."
+   ]
+  },
+  {
+   "id": "robots",
+   "h2": "Drones, crawlers and remote access",
+   "paragraphs": [
+    "Robots are gaining ground mainly because they keep people out of dangerous places. In December 2026, BINDT carried a drone maker's announcement that Bureau Veritas Marine & Offshore is using its confined-space drone for remote inspection [11]. The EU-funded TankRob project built a crawler that measures wall thickness inside a fuel tank while the liquid stays in place, and reported ATEX certification for explosive atmospheres [12].",
+    "Camera access and measurement are different things. A drone video can show coating damage or a leak, but it does not give a thickness reading unless it carries a suitable sensor. Ask for a map of what was covered, what was missed and why. The [robotic tank inspection guide](/blog/robotic-tank-inspection-coverage-data) covers this record in detail.",
+    "For long outdoor routes, US rules are still in transition. The FAA proposed rules for flights beyond visual line of sight in August 2025 [13]. According to a December 2026 trade report, the final rule missed its December 7 deadline, and operators still need a waiver or another approval [14]. Check the current FAA position before you plan a flight."
+   ]
+  },
+  {
+   "id": "data",
+   "h2": "Open data and digital reporting",
+   "paragraphs": [
+    "New imaging methods create large files, so being able to read them later has become a buying issue. Evident publishes its .nde format as an open file format [15]. Eddyfi has described work on a shared format called ONDE, developed with industry groups including COFREND and EPRI [16]. For radiography, DICONDE plays a similar role by keeping images and inspection details together. See our [DICONDE handover guide](/blog/diconde-digital-radiography-data-handover).",
+    "\"Can export\" is not enough. Open an exported file in a different program and check that the scan position, probe setup, calibration, gain and analyst notes are still there. Keep the original raw data too. The [NDT software selection guide](/blog/ndt-software-selection-guide) includes a fuller list of tests."
+   ]
+  },
+  {
+   "id": "twins",
+   "h2": "Digital twins: high interest, early use",
+   "paragraphs": [
+    "A digital twin links a virtual model to a real asset and keeps it current. An international survey published in ASNT's Materials Evaluation in July 2026 shows the gap between interest and use. Of 52 bridge owners who answered, 33% said they use digital twins for bridges. Of 46, 89% were interested in using them for individual structures [17]. The sample is small and covers bridges only.",
+    "For most plants, the practical first step is modest: put thickness readings, images and reports on the right location, with dates, so that change over time is visible. That needs consistent location names before it needs 3D graphics. See the [NDT digital twins guide](/blog/ndt-digital-twins-guide) and our [digital twin reporting](/digital-twin-reporting) page."
+   ]
+  },
+  {
+   "id": "materials",
+   "h2": "New materials and energy: additive parts and hydrogen",
+   "paragraphs": [
+    "Printed metal parts can hide flaws in shapes that are hard to inspect. NASA has compared monitoring during the build with CT scanning and sectioning. In one sample with deliberately skipped layers, CT showed no seeded defects, while monitoring recorded the layers and sectioning found a few remnants [18]. NASA's stated aim is to understand the risk of relying on such monitoring, so treat it as added evidence. Our [additive manufacturing inspection guide](/blog/ndt-additive-manufacturing-inspection-plan) covers planning.",
+    "Hydrogen is a second driver. A November 2024 report for PHMSA found that crack-like flaws and hard spots are likely to be the greatest threat to existing pipelines moved to hydrogen. It said inspection intervals may need to change, and that in-line tools may need to detect smaller anomalies and size them more accurately [20]. Any such change belongs to the operator, its engineers and the regulator."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Skills, simulators and the future of NDT work",
+   "paragraphs": [
+    "New tools change what inspectors do more than they remove the need for them. EPRI frames AI as a way to take over the monotonous part of screening so that analysts can focus on difficult judgments [7]. Someone still has to choose the technique, check the setup and defend the result.",
+    "Browser simulators give trainees more repetitions than limited specimens allow. Practical NDT, from Atlantis NDT, is one example, and Atlantis NDT also owns NDT-Connect. Its own page says the simulator does not replace real specimens, experience hours or the practical examination [19]. [NDT training courses](https://atlantisndt.com/training) should therefore pair screen practice with real equipment. For workforce numbers, see our [NDT industry statistics](/blog/ndt-industry-statistics)."
+   ]
+  },
+  {
+   "id": "pilot",
+   "h2": "How to test a new NDT technology before you buy",
+   "paragraphs": [
+    "A small, honest trial tells you more than a demonstration on the maker's sample. Keep the method you trust running beside the new one."
+   ],
+   "bullets": [
+    "**1. Name the problem.** State the flaw, part and decision that the current method handles badly.",
+    "**2. Set pass and stop rules first.** Include missed flaws, false calls, time and cost.",
+    "**3. Use realistic parts.** Include known flaws, clean areas and awkward access.",
+    "**4. Hide the answers.** Operators should not know where the flaws are.",
+    "**5. Count all the time.** Include setup, file transfer, analysis and reporting.",
+    "**6. Get the right approval.** Have the responsible Level III, customer and code authority agree before production use.",
+    "**7. Review after three months.** Keep, limit or drop the tool based on the record."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the future of NDT?",
+   "a": "More data, better images and more remote access, with people still responsible for decisions. Current AI work in nuclear inspection is mostly about assisting analysts [7][8]. Skills in setup, data review and technique choice are likely to matter more."
+  },
+  {
+   "q": "What is the latest technology in NDT?",
+   "a": "Recent portable instruments combine phased array, TFM, phase coherence imaging and plane wave imaging [4]. AI-assisted review, confined-space drones and open file formats are the other notable developments."
+  },
+  {
+   "q": "Will AI replace NDT inspectors?",
+   "a": "The evidence does not show that. In the Swedish nuclear case, AI screened the data and human analysts evaluated the flagged areas with access to the full data set [7]."
+  },
+  {
+   "q": "Is TFM better than phased array?",
+   "a": "It can give a sharper image across the area of interest, but it shares phased array's acoustic limits and can be slower [1]. The better choice depends on the flaw, part, wave mode and procedure."
+  },
+  {
+   "q": "Can drones do ultrasonic thickness testing?",
+   "a": "Some systems can carry contact sensors, but many inspection drones only capture images. Ask what sensor is fitted, how readings are verified and which areas were not reached."
+  },
+  {
+   "q": "Can a simulator count toward NDT certification?",
+   "a": "Do not assume so. The Practical NDT page says simulator time is recorded as training, not experience, and does not replace the practical examination [19]. Check your employer's [written practice](https://atlantisndt.com/ndt-written-practice-development) or your certification body's rules."
+  },
+  {
+   "q": "How should a small NDT company start with new technology?",
+   "a": "Start with one costly problem and rent or trial before you buy. Moving to consistent digital reports and location names often helps every later step, including digital twins and AI."
+  }
+ ],
+ "references": [
+  {
+   "title": "Evident: Using the total focusing method to improve phased array imaging",
+   "url": "https://ims.evidentscientific.com/en/applications/using-the-total-focusing-method-to-improve-phased-array-ultrasonic-imaging"
+  },
+  {
+   "title": "Evident: 5 pitfalls to avoid in a TFM inspection",
+   "url": "https://ims.evidentscientific.com/en/insights/5-pitfalls-avoid-tfm-inspection"
+  },
+  {
+   "title": "ASNT Pulse: Is phase coherence imaging right for your application?",
+   "url": "https://www.asnt.org/standards-publications/blog/is-phase-coherence-imaging-right-for-your-application"
+  },
+  {
+   "title": "BINDT News, July 2026: Portable ultrasonic inspection platform",
+   "url": "https://www.bindt.org/News/july-2026/portable-ultrasonic-inspection-platform/"
+  },
+  {
+   "title": "Inspenet: Sonatest launches XEO, June 2026",
+   "url": "https://inspenet.com/en/news/sonatest-portable-phased-array-inspection/"
+  },
+  {
+   "title": "Nuclear News (ANS), October 2026: Advanced NDE and repair technologies",
+   "url": "https://www.ans.org/news/2026-10-07/article-8411/seeing-more-repairing-smarter-how-advanced-nde-and-repair-technologies-are-changing-nuclear-asset-management/"
+  },
+  {
+   "title": "EPRI Journal: How AI is transforming nuclear reactor head inspections",
+   "url": "https://eprijournal.com/from-hours-to-minutes-how-ai-is-transforming-nuclear-reactor-head-inspections/"
+  },
+  {
+   "title": "OSTI, June 2025: Evaluation of machine learning models for automated data analysis in nuclear in-service inspection",
+   "url": "https://www.osti.gov/biblio/2571749"
+  },
+  {
+   "title": "NIST AI 200-2 draft: The TEVV-Athlon framework for evaluating AI systems",
+   "url": "https://www.nist.gov/artificial-intelligence/ai-research/tevv-athlon-framework-evaluating-ai-systems"
+  },
+  {
+   "title": "NIST: AI Risk Management Framework",
+   "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+  },
+  {
+   "title": "BINDT News, December 2026: Confined-space drone for remote inspection",
+   "url": "https://www.bindt.org/News/december-2026/from-manned-entry-to-remote-inspection-nolvis-indoor-and-confined-space-inspection-drone-supports-bureau-veritas-remote-inspection-activities/"
+  },
+  {
+   "title": "European Commission CORDIS: TankRob in-service tank inspection robot",
+   "url": "https://cordis.europa.eu/article/id/410229-robo-inspector-checks-industrial-tanks-from-inside"
+  },
+  {
+   "title": "FAA: Beyond visual line of sight proposed rule, August 2025",
+   "url": "https://www.faa.gov/newsroom/beyond-visual-line-sight-bvlos"
+  },
+  {
+   "title": "UAV Coach, December 7, 2026: FAA misses Part 108 deadline",
+   "url": "https://uavcoach.com/faa-misses-part-108-deadline/"
+  },
+  {
+   "title": "Evident: FAQs about the open file format .nde",
+   "url": "https://ims.evidentscientific.com/en/learn/resources/faqs/open-file-format-nde-faq"
+  },
+  {
+   "title": "Eddyfi: Path to open, accessible and interoperable NDT data",
+   "url": "https://blog.eddyfi.com/en/path-to-open-accessible-and-interoperable-ndt-data"
+  },
+  {
+   "title": "ASNT Materials Evaluation, July 2026: Digital twins for bridge management",
+   "url": "https://www.asnt.org/me/26/7/digital-twins-for-bridge-management"
+  },
+  {
+   "title": "NASA, 2024: NDE of additively manufactured parts (conference presentation)",
+   "url": "https://ntrs.nasa.gov/api/citations/20240013267/downloads/ASTM-ICAM-2024-Burke_NDE.pdf"
+  },
+  {
+   "title": "Atlantis NDT: Practical NDT simulator",
+   "url": "https://atlantisndt.com/practical-ndt"
+  },
+  {
+   "title": "PHMSA project report, November 2024: Integrity threats from hydrogen gas pipeline service",
+   "url": "https://primis.phmsa.dot.gov/rd/FileGet/20581/Final_Report_Project_693JK32210013POTA_Threat_Changes-R1.pdf"
+  }
+ ],
+ "related": [
+  {
+   "label": "PAUT, TFM and PCI trial guide",
+   "href": "/blog/paut-tfm-pci-inspection-trial"
+  },
+  {
+   "label": "AI-assisted NDT validation guide",
+   "href": "/blog/ai-assisted-ndt-validation-guide"
+  },
+  {
+   "label": "NDT digital twins guide",
+   "href": "/blog/ndt-digital-twins-guide"
+  },
+  {
+   "label": "NDT software selection guide",
+   "href": "/blog/ndt-software-selection-guide"
+  },
+  {
+   "label": "NDT simulators and practical training",
+   "href": "/blog/ndt-simulator-practical-training"
+  },
+  {
+   "label": "NDT industry statistics",
+   "href": "/blog/ndt-industry-statistics"
+  }
+ ]
+}

@@ -1,0 +1,408 @@
+{
+ "slug": "duqm-om",
+ "city": "Duqm",
+ "region": "Al Wusta",
+ "country": "Oman",
+ "countrySlug": "oman",
+ "wave": 8,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Duqm: Refinery, Ras Markaz Tanks and Ship Repair",
+ "metaTitle": "NDT Services in Duqm, Oman: Refinery, Tanks and Drydock",
+ "description": "NDT in Duqm: OQ8 refinery and coke drums, Ras Markaz crude tanks, Asyad Drydock hull surveys, radiation permits and the January 2027 Omanisation rule.",
+ "quickAnswer": "NDT services in Duqm cover three main customers: the OQ8 refinery, the Ras Markaz crude tanks and the Asyad Drydock. Each needs a different approval, so match the provider to the asset first. Then check a current Environment Authority radiation licence, a mobilisation plan for a site about 600 km from Muscat [1], and staffing that meets the Omanisation rule starting in January 2027 [23].",
+ "keyFacts": [
+  {
+   "label": "Refinery",
+   "value": "OQ8, about 255,000 barrels a day in 2026 [3]"
+  },
+  {
+   "label": "Crude storage",
+   "value": "Ras Markaz, about 70 km south of the port [8]"
+  },
+  {
+   "label": "Ship repair",
+   "value": "119 repair and maintenance projects, January to August 2026 [9]"
+  },
+  {
+   "label": "Radiation regulator",
+   "value": "Environment Authority, plus zone authority requirements [18][20]"
+  },
+  {
+   "label": "New rule",
+   "value": "130 oil and gas job titles reserved for Omanis from January 2027 [23]"
+  },
+  {
+   "label": "Midday break",
+   "value": "12:30 to 15:30, June to August [22]"
+  }
+ ],
+ "industries": [
+  "Oil refining",
+  "Crude oil storage",
+  "Ship repair",
+  "Ports",
+  "Steel",
+  "Green ammonia"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "The Duqm market in one view",
+   "paragraphs": [
+    "Duqm is a planned industrial city on the Arabian Sea, about 600 km south of Muscat [1]. It has three established sources of inspection work: the OQ8 refinery, the Ras Markaz crude storage park and the Asyad drydock. A fourth, large-scale construction, is still at the agreement and early building stage.",
+    "What sets it apart is distance and timing. The refinery only began trial crude runs in April 2023 [5], so its equipment is still early in its inspection history. At the same time the shipyard had a very busy 2026. Crews, cranes and beds can be short even when the plant itself is quiet. For providers with head offices and laboratories in the capital, see [NDT services in Muscat](/ndt-services/muscat-om)."
+   ]
+  },
+  {
+   "id": "assets",
+   "h2": "Who owns what, and what needs testing",
+   "paragraphs": [
+    "The last column is our reading of typical needs for each asset type. It is not a published scope from any of these owners."
+   ],
+   "table": {
+    "caption": "Main assets in and around Duqm",
+    "head": [
+     "Asset",
+     "Verified facts",
+     "Typical inspection need"
+    ],
+    "rows": [
+     [
+      "OQ8 refinery",
+      "Joint venture of OQ and Kuwait Petroleum International; designed for 230,000 barrels a day, running near 255,000 in 2026 [1][3]",
+      "Coke drums, hydrocracker welds, furnaces, piping"
+     ],
+     [
+      "Ras Markaz crude park",
+      "Eight tanks of about 650,000 barrels each in the first phase [8]; eight more out to tender in 2026 [7]",
+      "Floor scanning, annular welds, settlement and shell checks"
+     ],
+     [
+      "Ras Markaz to refinery pipeline",
+      "80.7 km long, 28 inches, underground [1]",
+      "In-line inspection, coating surveys, dig verification"
+     ],
+     [
+      "Product export terminal",
+      "Tanks and handling equipment at the Port of Duqm [1]",
+      "Tank inspection, jetty piping, loading arms"
+     ],
+     [
+      "Asyad Drydock",
+      "Two graving docks and a 2,800-metre quay [12]",
+      "Hull thickness, structural welds, shafts and rudders"
+     ],
+     [
+      "Green steel complex",
+      "6 million tonnes a year planned; described in 2024 as under construction with first steel in 2027 [17]",
+      "Construction welds, cranes, pressure parts"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "refinery",
+   "h2": "OQ8 refinery: a young plant with fast-ageing parts",
+   "paragraphs": [
+    "New does not mean low risk. The refinery runs roughly 10% above its design rate, achieved by tuning operations rather than major new construction [2]. The chief executive has also described buying cheaper, heavier crudes when margins favour them [2]. Higher flow and a changing diet can move corrosion to places the original risk assessment did not rank highly.",
+    "That makes the early thickness data valuable. Two good readings, taken years apart at exactly the same marked point, give a measured corrosion rate. One reading compared with the drawing gives only a guess, because pipe is delivered with a wall tolerance. If the construction baseline has gaps, close them now. The [corrosion rate calculator](/tools/corrosion-rate-remaining-life) shows how sensitive remaining life is to a weak first reading.",
+    "The planned unit list includes a 74,000 barrel-a-day hydrocracker, two hydrogen trains, amine and sour water units, and three sulphur recovery trains [4]. Each has its own damage mechanisms: high-temperature hydrogen in the reactor loop, wet hydrogen sulphide cracking in amine and sour service, and acid condensation in sulphur plants. One general procedure will not cover them. A reformer is at the engineering study stage and would add another high-temperature hydrogen system if approved [2]. We found no public date for the refinery's next major shutdown."
+   ]
+  },
+  {
+   "id": "coker",
+   "h2": "Coke drums: the first asset to watch",
+   "paragraphs": [
+    "Duqm's planned coker capacity is 52,000 barrels a day [4]. Coke drums are heated and quenched in every cycle, and that is why they age faster than most refinery vessels. An industry guide describes cycles of 16 to 24 hours, feed above 480 °C and a water quench. It names thermal fatigue as the main damage: bulging of the shell, cracks at circumferential welds and cracks where the support skirt joins the drum [6].",
+    "The same guide sets out a workable mix of techniques [6]:"
+   ],
+   "bullets": [
+    "**Laser scanning** inside the drum, repeated at each shutdown, to measure how bulges grow.",
+    "**Automated ultrasonics** on the main welds and skirt area, with [TOFD](/services/tofd-testing) or [phased array](/services/phased-array-ut) for crack height.",
+    "**Magnetic particle or penetrant testing** on skirt welds, nozzles and old repairs.",
+    "**Acoustic emission** as an extra between shutdowns only. Thermal and process noise makes the signals hard to interpret, and the method cannot size a crack."
+   ]
+  },
+  {
+   "id": "rasmarkaz",
+   "h2": "Ras Markaz: big tanks a long way from anywhere",
+   "paragraphs": [
+    "Ras Markaz lies about 70 km south of the port [8]. The Oman Tank Terminal Company asked contractors in 2026 to prequalify for eight more tanks of about 650,000 barrels each, which would add some 5.2 million barrels. Expressions of interest closed on 4 August 2026 [7]. We found no contract award.",
+    "Tanks of this size reward planning. Emptying one takes storage out of the market, so the floor should be inspected once and properly. A sound scope combines [magnetic flux leakage](/services/magnetic-flux-leakage) scanning of the plates with ultrasonic proving, a separate method for the strip next to the shell that scanners cannot reach, vacuum box testing of lap welds and a settlement survey. [API 653](/standards/api-653) is the usual reference for tanks in service, and our guide to [tank bottom remaining life](/blog/api-653-tank-bottom-remaining-life) explains how the results set the next interval.",
+    "For the new tanks, ask the builder for the floor plate thickness map before first filling. It costs a day or two then and cannot be recreated later."
+   ]
+  },
+  {
+   "id": "shipyard",
+   "h2": "Asyad Drydock: the busiest inspection customer of 2026",
+   "paragraphs": [
+    "The yard finished 130 projects in the first eight months of 2026. Of these, 119 were ship repair and maintenance and 11 were industrial [9]. The Maritime Executive linked the rise to owners who could not reach yards inside the Gulf, and reported 13 ships handled on the floating dock against two a year earlier [10]. The yard has two graving docks, rated for vessels up to 500,000 and 600,000 deadweight tonnes, and has moved into shipbuilding [11].",
+    "Ship work follows class rules, not refinery codes. Classification societies approve the firms that measure hull thickness. Under the shared IACS requirement, the company submits its procedures, equipment list and staff qualifications, passes an audit and receives a certificate that states its scope. For thickness measurement firms the certificate must be renewed or endorsed at least every three years [13]. The public copy we read is Revision 16, and later revisions exist, so ask the vessel's society for the current text.",
+    "In practice, a refinery contractor cannot simply walk across to the dock. Check that the approval names the right society, covers thickness measurement and has not expired. Then agree who marks the frames, who provides staging and how fast suspect readings reach the surveyor. A ship in dock costs its owner money every hour."
+   ]
+  },
+  {
+   "id": "attack",
+   "h2": "The March 2026 drone strikes and what was reported",
+   "paragraphs": [
+    "Several drones targeted fuel tanks at the Port of Duqm on 3 March 2026. The state news agency said one tank was hit, the damage was contained and nobody was hurt. Port and drydock activity was suspended for a time [14]. Security consultancy Windward gave a more serious picture, with extensive damage to the docks and ship repair complex and six foreign vessels possibly affected [15]. We could not reconcile the two accounts.",
+    "The yard's later output shows that work resumed. If you own equipment that was near the site, do not rely on either account. Ask for a dated visual survey, hardness checks on steel exposed to heat, and dimensional checks on tanks and supports. Keep the results with the asset record even when they are clean."
+   ]
+  },
+  {
+   "id": "construction",
+   "h2": "New projects: real demand, uncertain dates",
+   "paragraphs": [
+    "The zone authority announced agreements worth US$7.5 billion in 2026 [16]. Several would create heavy NDT demand if they are built. Treat the table as a list to monitor, not as an order book, because some entries are only memoranda of cooperation."
+   ],
+   "table": {
+    "caption": "Announced Duqm projects with likely weld testing demand",
+    "head": [
+     "Project",
+     "Stated size",
+     "Stated timing"
+    ],
+    "rows": [
+     [
+      "ACME green ammonia, phases 2 and 3",
+      "US$4.2 billion; 800,000 tonnes of ammonia a year",
+      "Operations planned for 2030 and 2033 [16]"
+     ],
+     [
+      "Power station",
+      "890 MW; US$910 million",
+      "Early commissioning 2028, commercial operation 2029 [16]"
+     ],
+     [
+      "Natural gas liquids plant (OQ)",
+      "US$750 million",
+      "Memorandum only, no date given [16]"
+     ],
+     [
+      "Green steel complex",
+      "About US$3 billion",
+      "First production reported for 2027, as of June 2024 [17]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "radiation",
+   "h2": "Radiography in the zone: two layers of approval",
+   "paragraphs": [
+    "The Environment Authority licenses radiation sources nationally. In June 2026 it gave unlicensed users six months to regularise, with penalties to follow [20]. By our reading that window closed in mid-December, so ask for a current licence rather than proof of an application.",
+    "Special economic zones add a second layer. Decision 17/2021 of the zones authority tells projects to give its environmental department information, maps and plans for storing and using radioactive materials, approved by the competent authorities [18]. The text addresses projects, so agree with the plant owner who files the plan when a visiting contractor brings the source.",
+    "To bring in an isotope, the customs page lists a storage licence, a vehicle permit from civil defence, a leak test and the manufacturer's undertaking to take the source back [19]. Over a 600 km supply route, decay and changeout matter too. The [source decay tool](/tools/source-decay) helps you judge whether a source will still give reasonable exposure times when it arrives. Where a code permits it, phased array avoids most of this chain."
+   ]
+  },
+  {
+   "id": "weather",
+   "h2": "Wind and rain matter more than heat",
+   "paragraphs": [
+    "Duqm is not like the inner Gulf. The zone's own climate study found an average of only 3.5 days a year above 40 °C, using 2004 to 2019 records from the station at Masirah because long local records do not exist [21]. That is a comfortable climate for technicians by regional standards.",
+    "The hazards are different. The same study estimated one-day rainfall of about 288 mm for a one-in-100-year event, and projected more days with gusts above 15 metres a second [21]. For inspection work this means wind limits on rope access and tank roofs, blown salt and sand on prepared surfaces, and insulation that may have been soaked in a rare storm and never opened since. Write a weather standby rate into the contract.",
+    "The national midday rule still applies. In 2026 outdoor work was banned from 12:30 to 15:30 in June, July and August, with some exemptions for port operations and emergency repairs that need prior approval [22]."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Omanisation from January 2027, certificates and pay",
+   "paragraphs": [
+    "The rule most likely to change your crew list is new. The Ministry of Energy and Minerals has said that 130 oil and gas job titles must be filled by Omanis from January 2027. It covers contracting and service companies, and the listed fields include quality control and inspection [23]. The report does not list each title, so confirm with the ministry or the client whether NDT technician is one of them before you mobilise expatriate staff.",
+    "We found no Omani national certification body for NDT personnel. Expect the owner to name [ISO 9712](/certifications/iso-9712), PCN or an employer's [written practice](https://atlantisndt.com/ndt-written-practice-development) under SNT-TC-1A. These are not equal: the first two are independent central certification, the last is issued by the employer and ends with the job.",
+    "No official wage figure exists for NDT staff in Duqm. An IMF paper estimates that Omanis in the private sector earn about twice as much as expatriates in similar roles, with the gap widest in low- and medium-skilled jobs [24]. Tight Omanisation rules may therefore raise day rates. For the job routes themselves, see [NDT training for Duqm](/training/duqm-om)."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "How to choose a provider for Duqm",
+   "paragraphs": [
+    "A remote site punishes small omissions. Before you sign, check these points:"
+   ],
+   "bullets": [
+    "**Scope match:** refinery, tank and ship work need different approvals. Ask for the one that fits your job.",
+    "**Mobilisation:** a named team, vehicle, accommodation and arrival date, not \"available on request\".",
+    "**Spares:** second instrument, probes, batteries and calibration blocks on site. The nearest replacement may be a day away.",
+    "**Licence:** radiation licence, storage plan and transport permit for the actual source.",
+    "**Local staffing:** an Omanisation plan that will still be compliant in 2027.",
+    "**Reporting:** results within a fixed number of hours, with coordinates and coverage gaps marked."
+   ]
+  },
+  {
+   "id": "price",
+   "h2": "Setting out a fair price request",
+   "paragraphs": [
+    "We found no published NDT price list for Duqm. Ask for mobilisation, daily crew rate, equipment, standby and reporting as separate lines, so that a low day rate cannot hide a high travel charge. Sharing one mobilisation between two owners can cut cost, provided the approvals cover both. Use the [RFQ builder](/tools/ndt-rfq-builder) for the scope and [find providers](/find-providers) to search the directory.",
+    "NDT-Connect is owned by Atlantis NDT, which has no base in Duqm. We make no claim that a listed company is approved by OQ8, Asyad or the zone authority."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What NDT work is there in Duqm?",
+   "a": "Mainly refinery piping and vessels at OQ8, large crude tanks at Ras Markaz, and hull and structural testing at the Asyad Drydock. The yard alone completed 119 ship repair and maintenance projects in the first eight months of 2026 [9]."
+  },
+  {
+   "q": "Is the Duqm refinery operating in 2026?",
+   "a": "Yes. Its chief executive reported about 255,000 barrels a day in 2026, against a design capacity of 230,000 [3]."
+  },
+  {
+   "q": "Who regulates industrial radiography in Duqm?",
+   "a": "The Environment Authority licenses radiation sources [20]. The zones authority also requires projects to submit information and plans for storing and using radioactive materials [18]."
+  },
+  {
+   "q": "Can a refinery NDT company measure ship hull thickness?",
+   "a": "Only if the vessel's classification society accepts it. Societies approve thickness measurement firms after a document review and audit, with renewal or endorsement at least every three years [13]."
+  },
+  {
+   "q": "Was Duqm damaged in the March 2026 attacks?",
+   "a": "One fuel tank was hit, according to the state news agency [14]. A security consultancy reported much wider damage to the docks [15]. The shipyard went on to report strong output for the first eight months of the year [9]."
+  },
+  {
+   "q": "Do NDT technicians in Duqm have to be Omani?",
+   "a": "From January 2027, 130 oil and gas job titles at contracting and service companies are reserved for Omanis, and inspection is among the listed fields [23]. We could not see the full list, so check your exact job title with the ministry."
+  },
+  {
+   "q": "How far is Ras Markaz from Duqm?",
+   "a": "The crude storage park is about 70 km south of the port [8], and the underground pipeline to the refinery is 80.7 km long [1]. Plan it as a separate site with its own transport and welfare."
+  }
+ ],
+ "references": [
+  {
+   "title": "NS Energy: Duqm Refinery and Petrochemicals Project profile",
+   "url": "https://www.nsenergybusiness.com/projects/duqm-refinery-and-petrochemicals-project/"
+  },
+  {
+   "title": "Oman Observer: Duqm Refinery charts next growth phase after capacity boost",
+   "url": "https://www.omanobserver.om/article/1183925/business/duqm-refinery-charts-next-growth-phase-after-capacity-boost"
+  },
+  {
+   "title": "Times of Oman: Duqm Refinery production reaches 255,000 bpd (2026)",
+   "url": "https://timesofoman.com/article/177375-duqm-refinery-production-reaches-255000bpd"
+  },
+  {
+   "title": "Refining Community: Duqm refinery and coker, planned unit capacities",
+   "url": "https://coking.com/duqm-planning-new-refinery-and-coker-in-oman/"
+  },
+  {
+   "title": "Enerdata: Oman inaugurates the Duqm refinery",
+   "url": "https://www.enerdata.net/publications/daily-energy-news/omans-government-inaugurates-230-kbd-duqm-oil-refinery.html"
+  },
+  {
+   "title": "Inspenet: Coke drum inspection and integrity management",
+   "url": "https://inspenet.com/en/articles/coke-drum-inspection-and-management/"
+  },
+  {
+   "title": "Zawya: Tender for Ras Markaz oil storage expansion (2026)",
+   "url": "https://www.zawya.com/en/economy/gcc/oman-launches-tender-for-ras-markaz-oil-storage-expansion-417713"
+  },
+  {
+   "title": "Offshore Technology: Ras Markaz crude oil storage terminal",
+   "url": "https://www.offshore-technology.com/projects/ras-markaz-crude-oil-storage-terminal/"
+  },
+  {
+   "title": "Times of Oman: Asyad Drydock completes 130 projects in eight months of 2026",
+   "url": "https://timesofoman.com/article/177620-asyad-drydock-completes-130-projects-and-attracts-56-new-international-clients"
+  },
+  {
+   "title": "The Maritime Executive: Duqm drydock sees business boom",
+   "url": "https://maritime-executive.com/article/amidst-conflict-in-the-gulf-oman-s-duqm-drydock-sees-business-boom"
+  },
+  {
+   "title": "Ship & Offshore: Asyad Drydock marks 2,200th drydocking",
+   "url": "https://www.shipandoffshore.net/ship-repair/detail/news/asyad-drydock-marks-2200th-drydocking-milestone-as-duqm-capacity-expands.html"
+  },
+  {
+   "title": "Asyad: About the Drydock",
+   "url": "https://www.asyad.com/maritime/drydock/about"
+  },
+  {
+   "title": "Indian Register of Shipping: Sections of IACS UR Z17 Rev. 16, service suppliers (PDF)",
+   "url": "https://irclass.org/media/5751/2-relevant-sections-of-ur-z17-rev16.pdf"
+  },
+  {
+   "title": "Kuehne+Nagel: Drone strikes suspend operations at Duqm and Salalah (March 2026)",
+   "url": "https://mykn.kuehne-nagel.com/news/article/salalah-port-closes-temporarily-hormuz"
+  },
+  {
+   "title": "The Maritime Executive: Drone strikes reported in Fujairah and Duqm",
+   "url": "https://maritime-executive.com/article/drone-strikes-reported-in-fujairah-and-duqm"
+  },
+  {
+   "title": "Special Economic Zone at Duqm: Global investors sign major agreements (2026)",
+   "url": "https://duqm.gov.om/en/sezad/media/news/2026/global-investors-sign-major-agreements-in-duqm"
+  },
+  {
+   "title": "Oman Observer: Duqm green steel project secures offtake pledges (June 2024)",
+   "url": "https://www.omanobserver.om/article/1155400/business/energy/omani-green-steel-project-secures-offtake-pledges-covering-100-of-capacity"
+  },
+  {
+   "title": "OPAZ Decision 17/2021: Environmental permits in special economic zones and free zones (PDF)",
+   "url": "https://opaz.gov.om/upload/files/en-regulations-for-the-regulation-of-issuance-of-environmental-permits.pdf"
+  },
+  {
+   "title": "Oman Customs: Permit to import or use radioactive materials in industry",
+   "url": "https://customs.gov.om/en/business-services/permit/Permit_of_import/use_radioactive_materials_in_Industrial/Commercial"
+  },
+  {
+   "title": "Oman Observer: Six-month grace period for radiation licences (13 June 2026)",
+   "url": "https://www.omanobserver.om/article/1191180/oman/ea-grants-6-month-grace-for-radiation-licences"
+  },
+  {
+   "title": "Special Economic Zone at Duqm: Climate change risk assessment, technical report 2020 (PDF)",
+   "url": "https://duqm.gov.om/upload/files/guidelines/Climate%20Change_Identification%20of%20Risks%20and%20Impacts%20&%20Resource%20Efficiency_Greenhouse%20Gases.pdf"
+  },
+  {
+   "title": "Oman Observer: Midday work break, June to August 2026",
+   "url": "https://www.omanobserver.om/article/1190457/oman/mol-announces-mid-day-break-as-temperatures-rise-near-to-50c"
+  },
+  {
+   "title": "Oman Observer: Omanisation of 130 oil and gas job titles from January 2027",
+   "url": "https://www.omanobserver.om/article/1201458/oman/labour/mandatory-omanisation-of-130-oil-and-gas-job-titles-from-january"
+  },
+  {
+   "title": "IMF: Labor Market Dynamics in Oman, 2025 (PDF)",
+   "url": "https://meetings.imf.org/-/media/Files/Publications/Selected-Issues-Papers/2025/English/SIPEA2025034.ashx"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Muscat",
+   "href": "/ndt-services/muscat-om"
+  },
+  {
+   "name": "Sur",
+   "href": "/ndt-services/sur-om"
+  },
+  {
+   "name": "Sohar",
+   "href": "/ndt-services/sohar-om"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT training for Duqm",
+   "href": "/training/duqm-om"
+  },
+  {
+   "label": "API 653 tank inspection",
+   "href": "/standards/api-653"
+  },
+  {
+   "label": "Magnetic flux leakage services",
+   "href": "/services/magnetic-flux-leakage"
+  },
+  {
+   "label": "Marine and offshore NDT",
+   "href": "/industries/marine-and-offshore"
+  },
+  {
+   "label": "NDT RFQ builder",
+   "href": "/tools/ndt-rfq-builder"
+  },
+  {
+   "label": "Equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  }
+ ]
+}

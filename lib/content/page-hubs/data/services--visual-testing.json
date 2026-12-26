@@ -1,0 +1,366 @@
+{
+ "slug": "services--visual-testing",
+ "path": "/services/visual-testing",
+ "section": "services",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "NDT services",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "Visual Testing (VT) Services: Weld Inspection, Remote Cameras, Borescopes and Drones",
+ "metaTitle": "Visual Testing (VT) Services: Direct, Borescope, Drone",
+ "description": "Hire visual testing (VT) for welds, vessels and turbines: direct or remote scope, inspection stages, camera proof, inspector credentials and records.",
+ "quickAnswer": "Visual testing (VT) is a planned examination of a surface by a qualified inspector, either directly or through a mirror, borescope, videoscope, crawler or drone camera. Buy it as **direct VT** when an eye can get within 24 inches of the surface at 30 degrees or more, and as **remote VT** when it cannot [1][2]. Your order should define the inspection stage, areas, acceptance criteria, measurements and photographs. Ask remote providers to prove image resolution at the actual working distance before the job starts.",
+ "keyTakeaways": [
+  "Direct and remote VT are different services with different equipment, crews and evidence. State which one each area needs.",
+  "Weld VT is worth most before and during welding, when fit-up, preheat and root problems can still be corrected [1].",
+  "In a Sandia study of 82 inspectors, 85% of defective parts were rejected, but so were 35% of good ones [3]. Clear criteria and reference photographs matter.",
+  "A drone can collect images. It does not decide fitness for service, and the vessel or tank may still need isolation and entry controls.",
+  "VT sees surfaces only. It cannot confirm internal weld soundness or remaining wall thickness [2]."
+ ],
+ "sections": [
+  {
+   "id": "choose",
+   "h2": "Start with access: direct, aided or remote",
+   "paragraphs": [
+    "The first question is whether an inspector can see the surface properly. A public Los Alamos National Laboratory procedure prefers direct VT when the eye can be placed within 24 inches at an angle of at least 30 degrees. It allows mirrors and magnifiers up to 10x to help, and permits borescopes, telescopes or cameras if their resolution is at least equal to direct viewing [1]. ASNT describes the same split between direct visual testing (DVT) and remote visual testing (RVT) [2]."
+   ],
+   "table": {
+    "caption": "Which visual service fits the job",
+    "head": [
+     "Situation",
+     "Service to request",
+     "Ask for as proof"
+    ],
+    "rows": [
+     [
+      "Shop welds, accessible structural steel",
+      "Direct VT with weld gauges",
+      "Marked weld map and size readings"
+     ],
+     [
+      "Behind brackets, inside short bores",
+      "Direct VT with mirror or magnifier",
+      "Note of the aids used and any blind areas"
+     ],
+     [
+      "Pipe bores, gearboxes, exchangers, turbines",
+      "Borescope or videoscope",
+      "Resolution check, probe size and insertion depth"
+     ],
+     [
+      "Long pipes, ducts, drains",
+      "Crawler or push camera",
+      "Distance counter check and full video"
+     ],
+     [
+      "High stacks, roofs, bridges, tall tanks",
+      "Drone or zoom camera, or rope access",
+      "Image resolution at standoff and coverage map"
+     ],
+     [
+      "Translucent laminates",
+      "Translucent VT with light behind the part",
+      "Separate written technique [1]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "stage",
+   "h2": "Buying weld VT: put inspection stages on the order",
+   "paragraphs": [
+    "If the only instruction is \"inspect the welds\", you may get a look at finished caps. The Los Alamos procedure shows what a fuller service covers [1]. Use its three stages as a menu and choose the ones your code and risk call for."
+   ],
+   "table": {
+    "caption": "Weld inspection stages and what each can prevent",
+    "head": [
+     "Stage",
+     "Typical checks",
+     "Why it earns its cost"
+    ],
+    "rows": [
+     [
+      "Before welding",
+      "Approved procedure, welder qualification, base metal, filler, joint geometry, root opening, preheat, cleanliness, tack welds",
+      "Fit-up errors are cheap to fix here"
+     ],
+     [
+      "During welding",
+      "Root pass, temperature and cleaning between passes",
+      "Defects are found before they are buried"
+     ],
+     [
+      "After welding",
+      "Size, profile, surface condition and comparison with acceptance criteria",
+      "Confirms the visible condition of the finished weld"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "timing",
+   "h2": "Agree when the final look happens",
+   "paragraphs": [
+    "Final VT should be done in the final surface and heat-treated condition [1]. Grinding, blasting or stress relief after the inspection may expose or create something new, so decide who calls the inspector back.",
+    "Some steels also need a waiting period because cracks can appear after the weld cools. The Los Alamos procedure requires at least 48 hours after welding for the high-strength grades A514, A517, and A709 Grades 100 and 100W [1]. Check the current edition of your own code for the grade and wait time, and put the date in the schedule. Paint should wait too.",
+    "Our [weld inspection guide](/blog/weld-inspection-complete-guide) explains how VT fits with other methods."
+   ]
+  },
+  {
+   "id": "scope",
+   "h2": "What to send with a direct VT request",
+   "paragraphs": [
+    "A complete request lets the inspector plan the visit and lets you compare quotes. Send:"
+   ],
+   "bullets": [
+    "Drawings, weld map and the number, size and type of welds.",
+    "Construction code or specification with edition, and the acceptance class.",
+    "Inspection stages and any hold or witness points.",
+    "100% or sample inspection. If it is a sample, state the sampling plan and what happens after a failure.",
+    "Dimensional checks wanted, such as fillet size, offset, undercut, flatness or hole position.",
+    "Surface condition and who removes slag, spatter, rust or paint.",
+    "Width of base metal to include. One older Los Alamos site procedure examined 3 inches on each side of the weld [6].",
+    "Lighting, scaffold, lifts, power and work permits.",
+    "Report format, photo rules and delivery time."
+   ]
+  },
+  {
+   "id": "rvi",
+   "h2": "Scope for borescope and videoscope work",
+   "paragraphs": [
+    "Remote work succeeds or fails before the probe goes in. Provide the smallest opening along the whole route, not just the entry port. A probe that fits through the port may not clear a later restriction, as one equipment supplier warns for turbines [5]. Add the distance to the target, number of bends, internal temperature, fluid residue and magnetic or loose debris.",
+    "For a gas turbine or engine, name the model, stages and ports. Turning the rotor slowly past a fixed probe while counting blades from a known reference lets each finding be tied to one blade [5]. The equipment must be cool and locked out before anyone inserts a probe or turns a shaft.",
+    "Decide whether you need a picture or a measurement. Stereo and projected-pattern scopes can size a dent or crack, but accuracy falls as the tip moves away. The supplier says no method standard covers the uncertainty of videoscope measurement, and suggests a repeatability study on a representative part [5]. Our [borescope measurement questions](/learn/equipment-record-borescope-measurement-buyer-questions) give you a list to send."
+   ]
+  },
+  {
+   "id": "proof",
+   "h2": "Make the camera prove what it can see",
+   "paragraphs": [
+    "A high pixel count is not proof. Distance, light, glare, motion and focus decide what is visible. The practical test is simple: place a target with fine lines or small characters at the real working distance and angle, in the real light, and record the image. The Los Alamos procedure treats direct lighting as sufficient when a 1/32 inch black line can be seen on an 18% gray card, or the same increment on a scale [1].",
+    "Tighter needs call for tighter tests. A nuclear industry paper describes an enhanced visual technique, EVT-1, that calls for resolving a wire 0.0005 inch in diameter. The same paper says this is excessive for components that can tolerate mature cracks [9]. The lesson for buyers is to choose the target from the flaw that matters.",
+    "Ask for the check at the start and end of each shift, and after a tip, lens or light change. Keep that footage with the report."
+   ]
+  },
+  {
+   "id": "drone",
+   "h2": "Drone visual inspection: what it changes and what it does not",
+   "paragraphs": [
+    "Drones reduce climbing and scaffold for flares, roofs, stacks and tall shells. They are less helpful where dirt, insulation or coating hides the surface. Plan these points:"
+   ],
+   "bullets": [
+    "**Pilot.** Under federal rules for small unmanned aircraft, the person at the controls generally needs a remote pilot certificate or direct supervision by someone who holds one [8]. That license says nothing about inspection skill.",
+    "**Inspector.** Name the qualified person who reviews the images and signs the findings.",
+    "**Hazardous areas.** One drone supplier says aircraft certified for explosive atmospheres remain rare and that a tank must still be isolated and made safe for an internal flight [10].",
+    "**Confined space.** OSHA counts entry as soon as any part of a person's body breaks the plane of an opening into a permit space [7]. Reaching in to launch or recover a drone could count, so involve your permit program.",
+    "**Code credit.** Ask the authorized inspector, owner or jurisdiction in advance whether drone images will be accepted for a required inspection.",
+    "**Coverage.** Request a map showing what was seen, at what standoff, and what was missed."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "What drives the cost of visual testing",
+   "paragraphs": [
+    "ASNT describes VT as generally less expensive than methods needing sophisticated equipment [2]. The inspection may be simple while access is not. We give no prices because we did not find reliable public US rates. Compare quotes on:"
+   ],
+   "bullets": [
+    "Hours or shifts, minimum call-out and travel.",
+    "Number of visits. Three stages means at least three.",
+    "Access equipment, permits, rescue cover and standby time.",
+    "Cleaning, insulation removal and lighting.",
+    "Camera, crawler, measuring scope or drone, plus a second operator.",
+    "Report effort: every weld photographed is very different from exceptions only.",
+    "Video review time and data storage.",
+    "Specialized credentials or engine-type experience."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Which inspector do you need?",
+   "paragraphs": [
+    "\"Certified visual inspector\" can mean several things. Do not treat them as interchangeable."
+   ],
+   "table": {
+    "caption": "Common credentials offered for visual work",
+    "head": [
+     "Credential",
+     "How it is issued",
+     "Good question to ask"
+    ],
+    "rows": [
+     [
+      "VT Level II under SNT-TC-1A or CP-189",
+      "By the employer, under its own certification program",
+      "May I see the certificate, written practice and eye exam?"
+     ],
+     [
+      "VT Level 1, 2 or 3 under ISO 9712",
+      "By a certification body, with sector and scope",
+      "Which sector, and does it cover remote VT?"
+     ],
+     [
+      "AWS Certified Welding Inspector (CWI)",
+      "By the American Welding Society",
+      "Does the project code or client accept a CWI for this work?"
+     ],
+     [
+      "Authorized or in-service inspector",
+      "Under the relevant code or jurisdiction",
+      "Is the credential valid for this equipment and state?"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "people2",
+   "h2": "Look past the certificate",
+   "paragraphs": [
+    "The recommended training total for VT Level II in the 2024 edition of SNT-TC-1A is 24 hours, which an ASNT journal article calls noticeably lower than the CWI or ISO 9712 comparison. The same article says videoscopes, telescopes and remote cameras need significantly more training time than basic tools [4]. For remote work, ask how many similar inspections the person has done and with which equipment.",
+    "Near vision is a basic requirement. SNT-TC-1A uses the Jaeger No. 2 chart at not less than 12 inches, in at least one eye, with or without glasses [4]. Confirm the exam is current; our note on [NDT vision exam records](/blog/ndt-vision-exam-records) shows what to look for. The [CWI certification page](/certifications/cwi-certification) explains that route."
+   ]
+  },
+  {
+   "id": "deliver",
+   "h2": "Deliverables that can be checked later",
+   "paragraphs": [
+    "A good VT report lets another person find the same spot next year. Require:"
+   ],
+   "bullets": [
+    "Item, drawing, weld or blade number, stage and date.",
+    "Procedure, revision, code and acceptance criteria.",
+    "Direct or remote technique, aids, light and equipment serial numbers.",
+    "Areas not inspected and the reason.",
+    "Each finding with location, type, size, photograph, scale and result.",
+    "An overview picture and a close-up for each reject.",
+    "Original image or video files with a clear naming rule.",
+    "Resolution check for remote work and measurement verification.",
+    "Inspector name, certification, signature and any review by a Level III.",
+    "Repair and reinspection status."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "Human limits, and when to add another method",
+   "paragraphs": [
+    "Visual inspection is demanding work. Sandia's inspectors examined 140 precision parts for eight types of defect, and the study found the task heavy in mental effort. Its author cites an industry average of about 80% of defects found [3]. Your job will differ, but it is unwise to assume that a clean VT report means no flaws.",
+    "You can improve the odds with clean surfaces, good light, sample photographs of accept and reject conditions, sensible shift lengths and an agreed way to settle borderline calls. Do not simply add a second quick look.",
+    "Add [penetrant testing](/services/penetrant-testing) or magnetic particle testing for tight surface cracks, and ultrasonic or radiographic testing for internal flaws. If corrosion is found, VT can describe its extent, but [corrosion mapping](/services/corrosion-mapping) or thickness readings are needed for wall loss. For the method itself, see the [visual testing method page](/methods/visual-testing)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What does VT mean in NDT?",
+   "a": "VT means visual testing. It covers direct viewing and remote viewing through borescopes, videoscopes or cameras [2]. VDT usually refers to a video display terminal and is not an NDT method."
+  },
+  {
+   "q": "What is the difference between DVT and RVT?",
+   "a": "Direct visual testing uses the eye, possibly with a mirror or magnifier. Remote visual testing uses an optical instrument or camera where the eye cannot get close enough [2]."
+  },
+  {
+   "q": "How much light is needed for visual testing?",
+   "a": "Follow your procedure. One public weld procedure sets at least 100 foot-candles in the test area [6], while another uses the ability to see a 1/32 inch line on a gray card [1]."
+  },
+  {
+   "q": "Can a CWI perform VT?",
+   "a": "Often, but acceptance depends on the project code and client. Los Alamos accepts CWIs for visual examination under ASME and AWS requirements [1]. Confirm for your job."
+  },
+  {
+   "q": "Can drone photographs replace an internal tank inspection?",
+   "a": "Do not assume so. They may support the inspection, but the authorized inspector and governing code decide what counts, and other measurements are often needed."
+  },
+  {
+   "q": "Should VT be done before other NDT?",
+   "a": "Usually yes. It finds obvious surface problems and points to areas needing closer testing [2]. It may also show that the surface is not ready for the next method."
+  },
+  {
+   "q": "Can VT find cracks?",
+   "a": "It can find cracks that are open to the surface and large enough to see under the conditions used. Tight or hidden cracks need another method."
+  }
+ ],
+ "references": [
+  {
+   "title": "Los Alamos National Laboratory: ITM-1306-NDE-VT-101 Rev. 1, Visual and dimensional examination",
+   "url": "https://engstandards.lanl.gov/esm/welding/vol6/ITM-1306-NDE-VT-101-R1.pdf"
+  },
+  {
+   "title": "ASNT: Visual testing method",
+   "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/visual-testing"
+  },
+  {
+   "title": "Sandia National Laboratories: Visual inspection reliability for precision manufactured parts (2015)",
+   "url": "https://www.sandia.gov/research/publications/details/visual-inspection-reliability-for-precision-manufactured-parts-2015-12-01/"
+  },
+  {
+   "title": "ASNT Materials Evaluation (July 2024), page 57: Visual testing personnel qualification and certification",
+   "url": "https://source.asnt.org/22d6m27/59"
+  },
+  {
+   "title": "Dipitech: Borescope inspection of turbines and engines",
+   "url": "https://www.dipitech.com/en/technical-resources/borescope-inspection-turbines-engines/"
+  },
+  {
+   "title": "KSL procedure 16-30-008 (2006), hosted by Los Alamos National Laboratory: Visual weld inspection",
+   "url": "https://engstandards.lanl.gov/esm/welding/vol1/KSL_16-30-008.pdf"
+  },
+  {
+   "title": "Cornell LII: 29 CFR 1910.146, Permit-required confined spaces (OSHA)",
+   "url": "https://www.law.cornell.edu/cfr/text/29/1910.146"
+  },
+  {
+   "title": "Cornell LII: 14 CFR 107.12, Remote pilot certificate requirement",
+   "url": "https://www.law.cornell.edu/cfr/text/14/107.12"
+  },
+  {
+   "title": "OSTI: Technical justification for ASME Code Section XI crack detection by visual examination",
+   "url": "https://www.osti.gov/etdeweb/servlets/purl/20224864"
+  },
+  {
+   "title": "Dronehub: Refinery drone inspection checklist",
+   "url": "https://dronehub.ai/blog/refinery-drone-inspection-checklist"
+  }
+ ],
+ "related": [
+  {
+   "label": "Visual testing method page",
+   "href": "/methods/visual-testing"
+  },
+  {
+   "label": "Borescope measurement questions",
+   "href": "/learn/equipment-record-borescope-measurement-buyer-questions"
+  },
+  {
+   "label": "VT vs PT",
+   "href": "/compare/penetrant-testing-vs-visual-testing"
+  },
+  {
+   "label": "RT vs VT",
+   "href": "/compare/radiographic-testing-vs-visual-testing"
+  },
+  {
+   "label": "NDT RFQ builder",
+   "href": "/tools/ndt-rfq-builder"
+  },
+  {
+   "label": "Digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  }
+ ]
+}

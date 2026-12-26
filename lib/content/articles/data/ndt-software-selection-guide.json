@@ -1,0 +1,384 @@
+{
+ "slug": "ndt-software-selection-guide",
+ "published": "2026-10-31",
+ "updated": "2026-12-25",
+ "category": "Buying Guides",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "NDT Software: How to Choose the Right Tool for Reporting, Analysis, Setup and Records",
+ "metaTitle": "NDT Software Guide: Compare Types, Costs and Data Formats",
+ "description": "NDT software compared by job: setup builders, analysis, cloud workflow, archives and records. Includes file formats, security, a trial plan and a scorecard.",
+ "quickAnswer": "**NDT software** covers at least seven different jobs, from building a phased array setup to tracking certificates, so there is no single best product. Name the job that is failing, shortlist two or three tools in that category, and trial them on your own files. Check three things before price: whether you can export raw data in a documented format, whether corrections to issued reports stay visible, and whether your client contracts allow cloud storage. Disclosure: Atlantis NDT owns NDT-Connect, which offers free record and reporting tools included in this guide.",
+ "keyTakeaways": [
+  "Setup, analysis, workflow, archive and record tools solve different problems and should not be ranked together.",
+  "Open formats such as DICONDE and .nde help, but only a round-trip test proves you can reuse a file [5][8].",
+  "US defense data in an external cloud brings FedRAMP Moderate equivalent requirements [11].",
+  "Some pipeline weld inspection records must be kept for the life of the pipeline [12].",
+  "Published prices are rare; compare user bands, storage and exit terms."
+ ],
+ "sections": [
+  {
+   "id": "disclosure",
+   "h2": "Who wrote this, and what we sell",
+   "paragraphs": [
+    "**Disclosure:** Atlantis NDT owns NDT-Connect. NDT-Connect provides free record and reporting tools that appear in this guide, and Atlantis NDT offers a [digital twin reporting](/digital-twin-reporting) product. We therefore have a commercial interest in some of the categories below.",
+    "To keep that in check, this page has no scores and no \"best\" pick. Products from other companies are named as examples of a category, described from each maker's own public pages, and not tested by us. Leaving a product out means nothing about its quality. Use the trial steps below on our tools exactly as you would on anyone else's."
+   ]
+  },
+  {
+   "id": "map",
+   "h2": "The NDT software map: seven categories that rarely compete",
+   "paragraphs": [
+    "Search for \"NDT software\" and you will find ultrasonic analysis packages next to certificate trackers. They are not rivals. Decide which job is failing, find its row, and ignore the rest until that job is fixed."
+   ],
+   "table": {
+    "caption": "NDT software categories, with public examples",
+    "head": [
+     "Job to be done",
+     "Category",
+     "Examples and what the maker says"
+    ],
+    "rows": [
+     [
+      "Prepare a scan plan or setup file",
+      "Setup builder",
+      "NDT SetupBuilder: PC setup and beam visualization with export to OmniScan units [1]. BeamTool: models and documents phased array, TOFD and conventional UT scan plans [2]"
+     ],
+     [
+      "Predict whether a technique will work",
+      "Simulation",
+      "CIVA: models probe, part geometry, material and flaws to help choose or assess a procedure [3]"
+     ],
+     [
+      "Collect and interpret signals",
+      "Acquisition and analysis",
+      "Magnifi: acquisition, analysis and reporting for tubing and surface array eddy current work [4]"
+     ],
+     [
+      "Run jobs, staff and reports",
+      "Workflow management",
+      "DRIVE NDT: cloud system covering orders, test reports, staff, customers and devices [9]"
+     ],
+     [
+      "Store and find images and scans",
+      "Archive and data platform",
+      "InspectionWorks: stores, catalogs and analyzes data from several NDT tools [7]"
+     ],
+     [
+      "Show findings on the asset",
+      "Digital twin or asset model",
+      "Several vendors, including Atlantis NDT; compare on a real asset of yours"
+     ],
+     [
+      "Track dates and issue simple reports",
+      "Records and reporting",
+      "NDT-Connect free tools, spreadsheets, or modules inside the workflow systems above"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "small",
+   "h2": "What a small inspection company usually needs first",
+   "paragraphs": [
+    "Most small firms do not start with a file format problem. They lose time to expired certificates, missing calibration records and reports retyped from field notes. Those are record problems, and they can often be fixed at no software cost.",
+    "NDT-Connect covers that layer. The [certificate manager](/free-tools/certificate-manager) stores qualification dates and can send emails from 30 days before expiry. The [equipment tracker](/free-tools/equipment-tracker) holds the instrument register, with separate calibration reminders. The [digital reporting tool](/free-tools/digital-ndt-reporting) turns a Word or Excel template into a PDF, and a free account saves report numbers and revisions.",
+    "Know the limits as well. These tools do not read instrument files, analyze scans, verify a certificate with its issuer or approve a result. They have no SMS alerts and no bulk CSV import of certificates, and report issue status is not a digital signature. If you have dozens of inspectors, dispatch rules or an ERP to connect, look at a full workflow system. Our [free report software guide](/blog/free-ndt-report-software-guide) goes deeper on reporting alone."
+   ]
+  },
+  {
+   "id": "setup",
+   "h2": "Setup builders and simulation: check the instrument match",
+   "paragraphs": [
+    "A setup builder saves instrument time by letting you plan groups, probes and wedges at a desk. The catch is compatibility. Evident's own SetupBuilder page shows why you should ask about exact versions: its text describes export to the OmniScan MX2, SX, X3 and X4, while the feature list mentions the .ondt setup format for the MX2 and SX, with unsupported groups exported as .law files [1]. Confirm which route applies to your unit and firmware before you count on it.",
+    "Simulation answers a different question. CIVA's developer describes using it to select a method, assess an existing procedure and reduce the number of mock-ups [3]. That can cut trial cost, but a model is only as good as its inputs. Your code, client or Level III may still require a demonstration on a real specimen with known flaws.",
+    "For either type, bring one of your own joint drawings to the demo and have your own technician drive."
+   ]
+  },
+  {
+   "id": "analysis",
+   "h2": "Acquisition and analysis: buy for your files, not the feature list",
+   "paragraphs": [
+    "Analysis software sits closest to the technical decision, so test it with your data. Ask which instruments and file types it opens, whether analysis needs a paid seat, and whether a client can view results without one.",
+    "Assisted analysis is now a normal feature. Eddyfi says Magnifi offers assisted analysis for tubing techniques, with an artificial intelligence module in version 5 [4]. Waygate's listing for InspectionWorks mentions assisted and automatic defect recognition [7]. Treat such features as a claim to test on your own parts. Ask what data the model was tested on, what it misses and how an analyst's override is recorded.",
+    "NIST's AI Risk Management Framework is a useful question list. It is voluntary, and a draft version 2.0 was released on December 9, 2026 for comment until February 8, 2027 [16]. It does not approve products. Our [guide to validating AI-assisted NDT](/blog/ai-assisted-ndt-validation-guide) covers the pilot design."
+   ]
+  },
+  {
+   "id": "formats",
+   "h2": "File formats: will you be able to open the data in ten years?",
+   "paragraphs": [
+    "Some records must outlast the software. Under federal gas pipeline rules, when girth weld testing is required, the operator must keep a record for the life of the pipeline showing the welds made, tested and rejected, and what was done about the rejects [12]. For nuclear work, quality assurance records must be identifiable and retrievable, and include the inspector, the result and its acceptability [13].",
+    "Three format routes come up in current buying talks:"
+   ],
+   "bullets": [
+    "**DICONDE** adapts the medical DICOM image format for NDT. Waygate recommends open, non-proprietary formats such as DICONDE for archive use, with redundant storage [8].",
+    "**.nde** is Evident's open format, built on HDF5, introduced for the OmniScan X3 with software release 5.11. Evident says any software able to read HDF5 or JSON can open the data [5].",
+    "**ONDE** is a newer shared effort by COFREND and EPRI, aimed first at advanced UT and then eddy current. Eddyfi says it is contributing and plans import and export before native support [6]."
+   ]
+  },
+  {
+   "id": "formats2",
+   "h2": "How to test data portability before you sign",
+   "paragraphs": [
+    "\"Open format\" does not settle whether your receiving system can use the file. Run a round trip. Export a real scan, open it on a computer without the vendor's paid software, and try to rebuild one reported finding: position, size, gain, probe and calibration. List what went missing.",
+    "If you work in Europe, the law helps. The EU Data Act has applied since September 12, 2025, and gives users of connected products the right to access the data they generate [10]. Whether a given NDT instrument is covered is a question for the maker or your lawyer. US buyers should write the same right into the contract: full export in a documented format, during the term and for a set period after it ends."
+   ]
+  },
+  {
+   "id": "cloud",
+   "h2": "Cloud or on-premises: security questions that decide it",
+   "paragraphs": [
+    "Cloud NDT software makes sharing easier. An on-premises NDT server gives you control, along with the backups, updates and access rules. Neither is safer by default. Start with your client contracts, since they may decide for you.",
+    "US defense work is the clearest case. If a contractor uses an external cloud provider for covered defense information, the DFARS clause requires it to ensure that the provider meets security requirements equivalent to the FedRAMP Moderate baseline [11]. Drawings and inspection data for defense parts may fall under that clause, so ask your contracts lead before uploading anything.",
+    "For everyone else, NIST's Cybersecurity Framework 2.0 is a free structure for the discussion [17]. Two basics are easy to check in a demo. CISA advises turning on multifactor authentication [15]. It also recommends the 3-2-1 backup rule: three copies, on two types of media, with one off site, along with scheduled recovery tests [14]. Ask who does each part, you or the vendor."
+   ]
+  },
+  {
+   "id": "price",
+   "h2": "What NDT software costs, and how to compare quotes",
+   "paragraphs": [
+    "Few vendors publish prices. One that can be checked is the AWS Marketplace listing for InspectionWorks, which showed $10,000 for a 12-month contract covering up to 10 users and 1 TB of storage in December 2026 [7]. That is a list price for one bundle. It does not tell you what other products cost, and AWS notes that extra infrastructure charges may apply [7].",
+    "On those figures, a full 10-user team pays $1,000 per user per year, while a three-person team on the same bundle pays about $3,333 each. That is why user bands matter more than the headline. Ask every vendor for the same breakdown:"
+   ],
+   "bullets": [
+    "Licenses: named or shared users, view-only seats, client access.",
+    "Storage: included volume, price above it, and typical file sizes for your method.",
+    "Setup: data migration, templates, training and integration work.",
+    "Updates: whether new versions and new instruments are included.",
+    "Exit: export help, read-only access afterward and deletion of your data."
+   ]
+  },
+  {
+   "id": "trial",
+   "h2": "A two-week trial that shows real problems",
+   "paragraphs": [
+    "Vendor demos follow the happy path. Your trial should not. Use five to ten real but de-identified jobs, and let the people who will use the system do the work."
+   ],
+   "bullets": [
+    "**Day 1:** write down the one job you want to improve and time how long it takes today.",
+    "**Days 2-4:** load people, instruments and templates. Include one certificate with no expiry date.",
+    "**Days 5-7:** complete reports from the field, including one with the internet switched off.",
+    "**Day 8:** correct a wrong asset number on an issued report. Can the client tell which version is current?",
+    "**Day 9:** export everything and open it elsewhere.",
+    "**Day 10:** remove a user and confirm that access ends. Then time the original job again."
+   ]
+  },
+  {
+   "id": "score",
+   "h2": "Questions to score each NDT software option",
+   "paragraphs": [
+    "Score each answer yes, partly or no, and write down the evidence. A \"no\" on a must-have ends the discussion, however good the rest looks."
+   ],
+   "table": {
+    "caption": "NDT software scorecard",
+    "head": [
+     "Area",
+     "Question",
+     "Evidence to keep"
+    ],
+    "rows": [
+     [
+      "Fit",
+      "Does it do our one job from start to finish?",
+      "Timed trial, before and after"
+     ],
+     [
+      "Data",
+      "Can we export raw data and reports in a documented format?",
+      "Exported file opened elsewhere"
+     ],
+     [
+      "Control",
+      "Are changes to issued reports visible, with name and date?",
+      "Corrected report from the trial"
+     ],
+     [
+      "People",
+      "Does it separate employer certification from central certificates?",
+      "Sample record for each"
+     ],
+     [
+      "Security",
+      "Can we set roles, require MFA and remove users?",
+      "Screenshots of the settings"
+     ],
+     [
+      "Field use",
+      "What happens without a connection?",
+      "Offline report from day 5"
+     ],
+     [
+      "Support",
+      "Who answers, in which hours, and how fast?",
+      "Written support terms"
+     ],
+     [
+      "Exit",
+      "How do we leave with our records intact?",
+      "Contract clause"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common buying mistakes",
+   "paragraphs": [
+    "The first is buying a platform to fix a discipline problem. If nobody updates the calibration log today, a paid system will hold the same gaps. Agree who owns each record before you buy.",
+    "The second is treating a digital model as an assessment. A thickness value shown on a 3D vessel helps people find data. It does not establish remaining life or fitness for service, which need an engineer and a defined method.",
+    "The third is letting generated text stand as a procedure. The [NDT procedure generator](/tools/ndt-procedure-generator) on this site produces a draft for technical review, and any similar tool should be handled the same way. A responsible Level III still has to check, complete and approve it."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is NDT software used for?",
+   "a": "Planning scans, simulating techniques, collecting and analyzing data, managing jobs and staff, archiving images, showing findings on an asset, and tracking certificates and calibration dates."
+  },
+  {
+   "q": "What is the best NDT software?",
+   "a": "There is no single best product, because the categories do different jobs. Pick the category first, then trial two or three tools with your own data and score them on the same questions."
+  },
+  {
+   "q": "Is there free NDT software?",
+   "a": "Yes. NDT-Connect, owned by Atlantis NDT, has free certificate, equipment, calibration reminder and report tools. They do not analyze instrument files. Ask the maker of your instrument whether it offers a free viewer for its files."
+  },
+  {
+   "q": "What is an NDT setup builder?",
+   "a": "Desktop software for planning ultrasonic setups before going to site. Evident's NDT SetupBuilder, for example, defines probes, wedges and beams and exports setups to OmniScan instruments [1]."
+  },
+  {
+   "q": "Is cloud NDT software secure enough?",
+   "a": "It depends on the provider, your settings and your contract. Check roles, multifactor authentication, backups and data location. Defense work has specific cloud requirements [11]."
+  },
+  {
+   "q": "What are the alternatives to Atlantis NDT software?",
+   "a": "It depends on the job. DRIVE NDT covers workflow [9], InspectionWorks covers data management [7], and Magnifi [4] and BeamTool [2] cover analysis and scan planning. We are not neutral here, so run your own trial."
+  },
+  {
+   "q": "Does DICONDE guarantee two systems can exchange files?",
+   "a": "No. Ask both vendors for conformance information and test a real file in both directions, including the metadata you need for the report."
+  },
+  {
+   "q": "Can NDT software approve inspection results?",
+   "a": "Software can flag or sort indications. Acceptance stays with the qualified person named by your procedure, code and client."
+  }
+ ],
+ "references": [
+  {
+   "title": "Evident: NDT SetupBuilder",
+   "url": "https://ims.evidentscientific.com/en/products/software/ndt-setupbuilder"
+  },
+  {
+   "title": "Eclipse Scientific: BeamTool",
+   "url": "https://eclipsescientific.com/beamtool/"
+  },
+  {
+   "title": "EXTENDE: About CIVA NDT simulation software",
+   "url": "https://www.extende.com/civa-ndt-simulation-software/about-civa/"
+  },
+  {
+   "title": "Eddyfi: Magnifi acquisition and analysis software",
+   "url": "https://www.eddyfi.com/en/product/magnifi"
+  },
+  {
+   "title": "Evident: FAQs about the open file format .nde",
+   "url": "https://ims.evidentscientific.com/en/learn/resources/faqs/open-file-format-nde-faq"
+  },
+  {
+   "title": "Eddyfi: Path to open, accessible and interoperable NDT data",
+   "url": "https://blog.eddyfi.com/en/path-to-open-accessible-and-interoperable-ndt-data"
+  },
+  {
+   "title": "AWS Marketplace: InspectionWorks by Waygate Technologies",
+   "url": "https://aws.amazon.com/marketplace/pp/prodview-tfukpdddg77z6"
+  },
+  {
+   "title": "Waygate Technologies: Archiving and retrieving digital NDT images",
+   "url": "https://www.waygatetechnologies.com/blog/how-archive-and-retrieve-digital-ndt-images-securely"
+  },
+  {
+   "title": "DÜRR NDT: DRIVE NDT management software",
+   "url": "https://www.duerr-ndt.com/products/ndt-software/drive-ndt-management-software.html"
+  },
+  {
+   "title": "European Commission: Data Act explained",
+   "url": "https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained"
+  },
+  {
+   "title": "DFARS 252.204-7012: Safeguarding covered defense information",
+   "url": "https://www.acquisition.gov/dfars/252.204-7012-safeguarding-covered-defense-information-and-cyber-incident-reporting."
+  },
+  {
+   "title": "49 CFR 192.243: Nondestructive testing of pipeline welds (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/49/192.243"
+  },
+  {
+   "title": "10 CFR Part 50 Appendix B: Quality assurance criteria (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/10/appendix-B_to_part_50"
+  },
+  {
+   "title": "CISA: Back up business data",
+   "url": "https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data"
+  },
+  {
+   "title": "CISA: Multifactor authentication",
+   "url": "https://www.cisa.gov/MFA"
+  },
+  {
+   "title": "NIST: AI Risk Management Framework",
+   "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+  },
+  {
+   "title": "NIST: Cybersecurity Framework",
+   "url": "https://www.nist.gov/cyberframework"
+  }
+ ],
+ "related": [
+  {
+   "label": "Free NDT report software guide",
+   "href": "/blog/free-ndt-report-software-guide"
+  },
+  {
+   "label": "Free digital NDT reporting",
+   "href": "/free-tools/digital-ndt-reporting"
+  },
+  {
+   "label": "Free certificate manager",
+   "href": "/free-tools/certificate-manager"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "AI-assisted NDT validation guide",
+   "href": "/blog/ai-assisted-ndt-validation-guide"
+  },
+  {
+   "label": "Digital twin service exit checklist",
+   "href": "/learn/career-practice-digital-twin-service-exit"
+  },
+  {
+   "label": "NDT equipment RFQ guide",
+   "href": "/blog/ndt-equipment-rfq-guide"
+  }
+ ]
+}

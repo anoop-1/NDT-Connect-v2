@@ -1,0 +1,431 @@
+{
+ "slug": "iridium-192",
+ "term": "Iridium-192",
+ "updated": "2026-12-25",
+ "category": "Radiographic testing",
+ "title": "Iridium-192 (Ir-192): Half-Life, Decay, Gamma Energy, Uses and Safety Rules",
+ "metaTitle": "Iridium-192: Half-Life, Decay, Uses and Safety",
+ "description": "Iridium-192 is the gamma source used most in industrial radiography. Half-life 73.8 days, decay to Pt-192 and Os-192, steel range, Co-60 comparison, NRC rules.",
+ "shortDefinition": "**Iridium-192** (Ir-192) is a radioactive isotope of iridium with a half-life of about 73.8 days [1]. It gives off gamma rays that pass through steel, which makes it the radionuclide used most often for industrial gamma radiography of welds and castings [2]. An unshielded source can cause severe injury or death, so it is tightly regulated.",
+ "keyFacts": [
+  {
+   "label": "Half-life",
+   "value": "73.827 days, usually rounded to 74 days [1]"
+  },
+  {
+   "label": "Decay products",
+   "value": "Platinum-192 (95.13%) and osmium-192 (4.87%) [1]"
+  },
+  {
+   "label": "Main gamma energies",
+   "value": "About 296, 308, 317, 468, 604 and 612 keV [1]"
+  },
+  {
+   "label": "Typical steel range",
+   "value": "12 to 70 mm, about 0.5 to 2.75 in [2]"
+  },
+  {
+   "label": "Made from",
+   "value": "Iridium-191, by neutron activation in a reactor [3]"
+  },
+  {
+   "label": "US rules",
+   "value": "10 CFR Part 34 for industrial radiography, or the matching Agreement State rules [4]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What is iridium-192?",
+   "paragraphs": [
+    "Iridium is a hard, dense, silvery metal. In nature it has two stable isotopes, iridium-191 and iridium-193, and neither is radioactive [3]. Iridium-192 is a third, man-made isotope with 77 protons and 115 neutrons. It is unstable and gives off radiation as it decays.",
+    "For inspection work, the iridium is a small stack of metal discs or pellets sealed inside a welded stainless steel capsule [3]. The capsule stays inside a shielded exposure device, often called a camera, except during an exposure. Unlike an X-ray tube, **the source can never be switched off** [5]. That single fact drives almost every safety rule on this page."
+   ]
+  },
+  {
+   "id": "half-life",
+   "h2": "Iridium-192 half-life and decay chart",
+   "paragraphs": [
+    "The half-life of iridium-192 is 73.827 days in the evaluated decay data published by France's national metrology laboratory for radioactivity [1]. After each half-life, half of the activity is left. As a rule of thumb, a source loses a little under 1 percent of its activity each day.",
+    "The formula is A = A0 x 0.5^(t / 73.83), where t is the time in days. For a source that starts at 100 Ci, the activity after 90 days is 100 x 0.5^(90 / 73.83), or about 43 Ci. Exposure time has to rise in the same proportion as activity falls."
+   ],
+   "table": {
+    "caption": "Ir-192 activity over time for a source that starts at 100 Ci (3.7 TBq), calculated with a 73.83 day half-life",
+    "head": [
+     "Days",
+     "Activity left",
+     "Exposure time compared with day 0"
+    ],
+    "rows": [
+     [
+      "0",
+      "100 Ci",
+      "1.0 x"
+     ],
+     [
+      "30",
+      "75.5 Ci",
+      "1.3 x"
+     ],
+     [
+      "74",
+      "50 Ci",
+      "2.0 x"
+     ],
+     [
+      "90",
+      "43.0 Ci",
+      "2.3 x"
+     ],
+     [
+      "148",
+      "25 Ci",
+      "4.0 x"
+     ],
+     [
+      "180",
+      "18.5 Ci",
+      "5.4 x"
+     ],
+     [
+      "365",
+      "3.2 Ci",
+      "31 x"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "decay",
+   "h2": "What does Ir-192 decay into? Pt-192 and Os-192",
+   "paragraphs": [
+    "Iridium-192 decays in two ways. About 95.13 percent of decays are beta minus, which turn it into excited platinum-192. The other 4.87 percent are electron capture, which leads to excited osmium-192 [1].",
+    "The useful gamma rays come from those daughter nuclei as they settle to their ground state. This is why a decay table lists the lines under platinum or osmium even though everyone calls them iridium gammas. A decayed source is still a radiation hazard for a long time: after one year, a 100 Ci source still holds about 3 Ci."
+   ],
+   "table": {
+    "caption": "Strongest Ir-192 gamma lines [1]",
+    "head": [
+     "Energy (keV)",
+     "Photons per 100 decays",
+     "Daughter"
+    ],
+    "rows": [
+     [
+      "296.0",
+      "28.7",
+      "Pt-192"
+     ],
+     [
+      "308.5",
+      "29.7",
+      "Pt-192"
+     ],
+     [
+      "316.5",
+      "82.8",
+      "Pt-192"
+     ],
+     [
+      "468.1",
+      "47.8",
+      "Pt-192"
+     ],
+     [
+      "588.6",
+      "4.5",
+      "Pt-192"
+     ],
+     [
+      "604.4",
+      "8.2",
+      "Pt-192"
+     ],
+     [
+      "612.5",
+      "5.3",
+      "Pt-192"
+     ],
+     [
+      "205.8",
+      "3.3",
+      "Os-192"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "made",
+   "h2": "How it is made: from Ir-191 discs to a sealed source",
+   "paragraphs": [
+    "Suppliers place iridium metal, often as thin discs, in a nuclear reactor. Iridium-191 atoms capture a neutron and become iridium-192. One supplier lists discs 2.7 mm across and 0.150 mm thick, with a specific activity of roughly 550 to 600 curies per gram at calibration [3].",
+    "Natural iridium also contains iridium-193. It becomes iridium-194, which has a half-life of only 19 hours and is gone within days [3]. High specific activity matters to radiographers because a strong source can be physically small, and a small source gives a sharper image. You can see the effect with the [geometric unsharpness calculator](/tools/rt-geometric-unsharpness)."
+   ]
+  },
+  {
+   "id": "uses",
+   "h2": "What is iridium-192 used for?",
+   "paragraphs": [
+    "The main industrial use is nondestructive testing [3]. Typical jobs include:"
+   ],
+   "bullets": [
+    "**Weld radiography** on pressure piping, pressure vessels, pipelines, storage tanks and some structural welds [3]",
+    "**Castings**, to find internal flaws [3]",
+    "**Corrosion and mechanical damage** checks on pipe walls [3]",
+    "**Concrete**, to locate rebar and conduit [3]",
+    "**Medicine**, where Ir-192 is used for brachytherapy under separate medical rules. The IAEA lists iridium-192 among the sources used in brachytherapy [6]"
+   ]
+  },
+  {
+   "id": "choice",
+   "h2": "Iridium-192 vs cobalt-60, selenium-75 and X-ray",
+   "paragraphs": [
+    "Source choice is mostly about thickness. Too much energy for a thin wall gives poor contrast. Too little energy for a thick wall means very long exposures. The IAEA gives typical steel ranges for the common isotopes [2]. Your code or procedure may set different limits, and those take priority."
+   ],
+   "table": {
+    "caption": "Common radiography isotopes, from IAEA Safety Standards Series No. SSG-11 [2]",
+    "head": [
+     "Source",
+     "Gamma energy",
+     "Half-life",
+     "Typical steel thickness"
+    ],
+    "rows": [
+     [
+      "Iridium-192",
+      "206 to 612 keV",
+      "74 days",
+      "12 to 70 mm"
+     ],
+     [
+      "Cobalt-60",
+      "1.17 and 1.33 MeV",
+      "5.3 years",
+      "50 to 120 mm"
+     ],
+     [
+      "Selenium-75",
+      "97 to 401 keV",
+      "120 days",
+      "8 to 30 mm"
+     ],
+     [
+      "Ytterbium-169",
+      "63 to 308 keV",
+      "32 days",
+      "4 to 20 mm"
+     ],
+     [
+      "Thulium-170",
+      "51 to 84 keV",
+      "128 days",
+      "2.5 to 12.5 mm"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "field",
+   "h2": "Why field crews use it, and its limits",
+   "paragraphs": [
+    "Isotope sources need no electric power supply and are easy to use in the field [5]. Iridium devices are also much lighter than cobalt-60 ones. One maker, India's Board of Radiation and Isotope Technology, lists its two iridium-192 cameras at about 25 kg and 38 kg (55 and 84 lb) and its cobalt-60 camera at about 316 kg (697 lb) [10]. Weights differ by model, so check the data sheet for the device you will use.",
+    "The limits are real too. The energy is fixed, so you cannot lower it for thin parts as you can with an [X-ray tube](/glossary/x-ray-tube). Activity falls every day, so exposure charts must be corrected for decay. And the job needs a controlled area, licensing, transport and security. Where these are a problem, [ultrasonic testing may be an alternative](/blog/ut-vs-rt-comparison) if the code allows it."
+   ]
+  },
+  {
+   "id": "hazard",
+   "h2": "How dangerous is iridium-192? Lessons from accidents",
+   "paragraphs": [
+    "Very dangerous when unshielded. The IAEA lists an output of 4.8 mSv per hour at 1 meter for each 37 GBq (1 Ci) [2]. By simple multiplication, a bare 100 Ci source gives roughly 480 mSv per hour at 1 meter. A worker at that distance would pass the US annual whole body limit of 50 mSv (5 rem) [7] in a little over six minutes. Closer in, dose rates climb steeply, and touching a source can cause serious burns in a very short time.",
+    "The IAEA ranks sources from Category 1, the most dangerous, to Category 5. Radiography sources are in Category 2: if not safely managed, they could permanently injure a person who handles them for minutes to hours, and could possibly kill someone close by for hours to days [6].",
+    "This is not theory. In 1984 a 30 Ci iridium-192 source came loose from its drive cable and was left on the ground. A passer-by took the small metal cylinder home, and eight people died. The IAEA notes that no radiation surveys were made, and that a survey would have revealed the problem [2].",
+    "The case reports in the IAEA safety guide follow a pattern: the source is not where people think it is, and nobody checks with a meter. In one case, a device with an 80 Ci iridium source was tilted while being put on a shelf and the source assembly fell to the floor. The latch had jammed because dirt had built up in it. A radiation alarm in the storage room warned the worker [2].",
+    "The lessons are plain. Keep the equipment maintained, use a working survey meter every time, and never assume that a crank handle position proves the source is shielded. NRC rules also require the crew to keep continuous direct visual watch over the operation to prevent unauthorized entry, except at permanent installations with locked entryways that meet the rule (10 CFR 34.51) [4]."
+   ]
+  },
+  {
+   "id": "units",
+   "h2": "Reading the source label: curies, becquerels and dates",
+   "paragraphs": [
+    "Source strength is given in curies (Ci) in most US paperwork and in becquerels elsewhere. One curie is 37 GBq, so a 100 Ci source is 3.7 TBq. The IAEA lists 100 Ci as a typical iridium-192 radiography source and 200 Ci as a high one [6].",
+    "An activity number means little without its date. NRC rules require a durable label on each exposure device showing the radionuclide and mass number, the activity and the date it was last measured, the source model and serial number, the source manufacturer, and the licensee's name, address and phone number (10 CFR 34.20) [4]. Work out today's activity from that date before using an exposure chart."
+   ],
+   "bullets": [
+    "**Using the delivery activity weeks later** makes the film or image underexposed. After 30 days, about a quarter of the activity has gone.",
+    "**Mixing up curies and terabecquerels** gives an error of 27 times.",
+    "**Treating an old source as harmless** is dangerous. Even 3 Ci of unshielded iridium-192 gives about 14 mSv per hour at 1 meter, using the IAEA output figure [2]."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "US safety rules for Ir-192 radiography",
+   "paragraphs": [
+    "The Nuclear Regulatory Commission (NRC) sets the federal rules, and Agreement States run their own matching programs. This is a summary for orientation, not a procedure. The license, the current regulation and the radiation safety officer (RSO) decide what happens on a job."
+   ],
+   "table": {
+    "caption": "Selected NRC requirements for industrial radiography",
+    "head": [
+     "Topic",
+     "What the rule says"
+    ],
+    "rows": [
+     [
+      "Two-person rule",
+      "Away from a permanent installation, at least two qualified people must be present (10 CFR 34.41) [4]"
+     ],
+     [
+      "Radiographer training",
+      "Training, at least 2 months on the job and certification by a recognized certifying entity (10 CFR 34.43) [4]"
+     ],
+     [
+      "Personal monitoring",
+      "Direct reading dosimeter, personnel dosimeter and operating alarm ratemeter on the trunk of the body (10 CFR 34.47) [4]"
+     ],
+     [
+      "Alarm setting",
+      "Ratemeter alarms at 5 mSv/h (500 mrem/h) (10 CFR 34.47) [4]"
+     ],
+     [
+      "Survey after every exposure",
+      "Survey the device and guide tube to confirm the source is back in its shield (10 CFR 34.49) [4]"
+     ],
+     [
+      "Survey meter calibration",
+      "At least every 6 months and after servicing, except battery changes (10 CFR 34.25) [4]"
+     ],
+     [
+      "Leak test",
+      "Sealed sources in use tested at least every 6 months (10 CFR 34.27) [4]"
+     ],
+     [
+      "Worker dose limit",
+      "5 rem (0.05 Sv) total effective dose per year [7]"
+     ],
+     [
+      "Public limits",
+      "0.1 rem (1 mSv) per year, and 0.002 rem (0.02 mSv) in any one hour in unrestricted areas [8]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "security",
+   "h2": "Security and licensing thresholds",
+   "paragraphs": [
+    "Iridium-192 is also a security concern. Under 10 CFR Part 37, the Category 2 threshold for iridium-192 is 0.8 TBq (21.6 Ci) and the Category 1 threshold is 80 TBq (2,160 Ci) [9]. A fresh radiography source is usually well above the Category 2 line. By decay alone, a 100 Ci source takes about 163 days to drop below it, and sources stored together are added up.",
+    "Buying radiography from a contractor does not remove your own duties on site. Ask for the license, the reciprocity paperwork if the crew comes from another jurisdiction, the radiographer cards and the survey meter calibration dates. Our note on [survey meter calibration records](/blog/rt-survey-meter-calibration-records) explains what to look for."
+   ]
+  },
+  {
+   "id": "emergency",
+   "h2": "If something goes wrong",
+   "paragraphs": [
+    "**If you are not part of the radiography crew:** stay outside the barriers. If you ever find a small unmarked metal capsule or cable end near a work site, do not touch it. Move away, keep other people away, and call emergency services and the site RSO.",
+    "**If you are on the crew:** follow your licensed operating and emergency procedures, keep people out and contact the RSO at once. Source recovery is only for people who are specifically trained, equipped and authorized. No web page is a substitute for that plan.",
+    "US licensees must send the NRC a written report within 30 days if a source assembly disconnects unintentionally, cannot be returned to its fully shielded position and secured, or if a safety-critical component fails (10 CFR 34.101) [4]. Other rules can require much faster notice, so the RSO should check every reporting duty that applies."
+   ]
+  },
+  {
+   "id": "tools",
+   "h2": "Free calculators for Ir-192 planning",
+   "paragraphs": [
+    "These help with estimates and training. They do not replace a survey meter, a license condition or the RSO's instructions."
+   ],
+   "bullets": [
+    "[Source decay calculator](/tools/source-decay) for today's activity from the source certificate",
+    "[Radiation distance calculator](/tools/radiation-safe-distance) to understand how dose rate falls with distance; actual boundaries must be confirmed by survey",
+    "[Half-value layer calculator](/tools/half-value-layer) for shielding estimates",
+    "[RT exposure time calculator](/tools/rt-exposure-time) for a starting exposure"
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the half-life of iridium-192?",
+   "a": "About 73.8 days. The evaluated value is 73.827 days [1], and many documents round it to 74 days."
+  },
+  {
+   "q": "Is iridium radioactive?",
+   "a": "Natural iridium is not. Its two natural isotopes, Ir-191 and Ir-193, are stable [3]. Iridium-192 is man-made and strongly radioactive."
+  },
+  {
+   "q": "What does iridium-192 decay to?",
+   "a": "Mostly platinum-192, by beta minus decay (95.13 percent), and osmium-192 by electron capture (4.87 percent) [1]."
+  },
+  {
+   "q": "What is the difference between Ir-191 and Ir-192?",
+   "a": "Ir-191 is a stable natural isotope. When it absorbs a neutron in a reactor, it becomes radioactive Ir-192 [3]."
+  },
+  {
+   "q": "What thickness of steel can iridium-192 radiograph?",
+   "a": "The IAEA gives a typical range of 12 to 70 mm, about 0.5 to 2.75 inches [2]. Check the minimum and maximum in your own code and procedure."
+  },
+  {
+   "q": "Is iridium-192 better than cobalt-60?",
+   "a": "It suits thinner steel and lighter equipment. Cobalt-60 has higher energy for thicker sections and a longer half-life, but its exposure devices are far heavier [2][10]."
+  },
+  {
+   "q": "Who can use an iridium-192 source in the US?",
+   "a": "Only people working under an NRC or Agreement State license. Radiographers need the required training, on-the-job experience and certification (10 CFR 34.43) [4]. A Level II certificate in radiographic testing alone does not authorize source use."
+  }
+ ],
+ "references": [
+  {
+   "title": "LNHB (CEA, France): Table of Radionuclides, Ir-192",
+   "url": "http://www.lnhb.fr/nuclides/Ir-192_tables.pdf"
+  },
+  {
+   "title": "IAEA Safety Standards Series No. SSG-11: Radiation Safety in Industrial Radiography",
+   "url": "https://www-pub.iaea.org/MTCD/publications/PDF/Pub1466_web.pdf"
+  },
+  {
+   "title": "ISOFLEX USA: Iridium-192 product sheet",
+   "url": "https://www.isoflex.com/index.php/docman-all-categories/general/135-iridium-192-pdf-1/file"
+  },
+  {
+   "title": "US Code of Federal Regulations, 10 CFR Part 34: Industrial radiography (govinfo, 1 January 2026 edition)",
+   "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part34.pdf"
+  },
+  {
+   "title": "GE Inspection Technologies: Industrial Radiography, Image forming techniques",
+   "url": "https://www.jwjndt.com/wp-content/uploads/2016/01/industrial_radiography_image_forming_techniques.pdf"
+  },
+  {
+   "title": "IAEA Safety Guide RS-G-1.9: Categorization of Radioactive Sources",
+   "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1227_web.pdf"
+  },
+  {
+   "title": "NRC, 10 CFR 20.1201: Occupational dose limits for adults (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/10/20.1201"
+  },
+  {
+   "title": "NRC, 10 CFR 20.1301: Dose limits for individual members of the public (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/10/20.1301"
+  },
+  {
+   "title": "NRC, 10 CFR Part 37 Appendix A: Category 1 and Category 2 materials (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/10/appendix-A_to_part_37"
+  },
+  {
+   "title": "Board of Radiation and Isotope Technology, Government of India: Radiation technology equipment",
+   "url": "https://britatom.gov.in/en/product/radiation-technology-equipment"
+  }
+ ],
+ "related": [
+  {
+   "label": "Radiation safety",
+   "href": "/glossary/radiation-safety"
+  },
+  {
+   "label": "Radiographic testing services",
+   "href": "/services/radiographic-testing"
+  },
+  {
+   "label": "Half-value layer",
+   "href": "/glossary/half-value-layer"
+  },
+  {
+   "label": "Radiograph",
+   "href": "/glossary/radiograph"
+  }
+ ]
+}

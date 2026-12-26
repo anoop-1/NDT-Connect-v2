@@ -1,0 +1,412 @@
+{
+ "slug": "standards--aws-d1-1",
+ "path": "/standards/aws-d1-1",
+ "section": "standards",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Welding codes",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "AWS D1.1 Structural Welding Code (Steel): Scope, Inspection and NDT Requirements",
+ "metaTitle": "AWS D1.1 Structural Welding Code: Scope, NDT, Certification",
+ "description": "AWS D1.1 explained: the 2025 edition and Amendment 1, clause map, visual inspection, undercut limits, who sets UT and MT, welder qualification and CWIs.",
+ "quickAnswer": "**AWS D1.1/D1.1M, Structural Welding Code: Steel**, is the American Welding Society code for fabricating, erecting and inspecting welded structures made from commonly used carbon and low-alloy steels. The current edition is **2025, reprinted with Amendment 1 in 2026** [1]. Visual inspection is the baseline. Other nondestructive testing, such as ultrasonic, magnetic particle, penetrant or radiographic testing, generally applies because the Engineer, the contract or the building code asks for it [2][5].",
+ "keyTakeaways": [
+  "The 2025 edition is the 25th. Inspection is Clause 8, while many older specifications still quote Clause 6 [1][8].",
+  "US military building specifications have a Certified Welding Inspector look at 100% of welds [2].",
+  "For US buildings, the amount of ultrasonic testing usually comes from AISC 360 Chapter N, not from D1.1 [5].",
+  "Static and cyclic loading use different ultrasonic acceptance tables, so the drawings must say which applies [2].",
+  "D1.1 is a code, not a personal certificate. Welders are qualified by test, and inspectors through separate schemes [3]."
+ ],
+ "sections": [
+  {
+   "id": "covers",
+   "h2": "What AWS D1.1 covers, and what it leaves out",
+   "paragraphs": [
+    "D1.1 sets requirements for fabricating and erecting welded steel structures. When contract documents invoke it, all of its provisions apply unless the Engineer or the contract modifies or exempts them [1]. A US Army welding guide, written around a 1990s edition and now cancelled, described the reach as carbon and low-alloy steel 1/8 in and thicker with specified yield strength up to 100 ksi, and not pressure vessels or pressure piping [3]. Check the limits in the edition your contract names.",
+    "Neighboring work belongs to other documents. Aluminum goes to [AWS D1.2](/standards/aws-d1-2), stainless steel to D1.6 [8], sheet steel to D1.3 and reinforcing bar to D1.4 [3]. Highway bridges use [AASHTO/AWS D1.5](/standards/aws-d1-5) [4], and pipelines have [API 1104](/standards/api-1104). If a thin sheet is welded to a heavier structural member, both D1.3 and D1.1 can apply to the same joint [3].",
+    "The code has eleven clauses. An inspector spends most of the day in Clause 8, but nearly every finding refers back to the clause that set the requirement."
+   ],
+   "table": {
+    "caption": "AWS D1.1:2025 clauses and who uses them (subjects from [1])",
+    "head": [
+     "Clause",
+     "Subject",
+     "Main user"
+    ],
+    "rows": [
+     [
+      "1 to 3",
+      "General requirements, normative references, definitions",
+      "Everyone"
+     ],
+     [
+      "4",
+      "Design of welded connections",
+      "Engineer"
+     ],
+     [
+      "5",
+      "Prequalified welding procedures",
+      "Welding engineer, fabricator"
+     ],
+     [
+      "6",
+      "Qualification of procedures and welding personnel",
+      "Fabricator, test lab, CWI"
+     ],
+     [
+      "7",
+      "Fabrication",
+      "Shop and field supervision"
+     ],
+     [
+      "8",
+      "Inspection: inspectors, acceptance criteria, visual and NDT procedures",
+      "Inspectors and NDT technicians"
+     ],
+     [
+      "9",
+      "Stud welding",
+      "Deck and composite crews"
+     ],
+     [
+      "10",
+      "Tubular structures",
+      "Hollow section fabricators"
+     ],
+     [
+      "11",
+      "Strengthening and repair of existing structures",
+      "Engineer, repair contractor"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "edition",
+   "h2": "Current edition and why the clause numbers moved",
+   "paragraphs": [
+    "AWS sells the current document as D1.1/D1.1M:2025-AMD1. On December 25, 2026, its bookstore listed the code at $784 for non-members and $588 for members, in print or PDF [11]. The first code in the line dates from 1928. In 1972 the building and bridge specifications were combined and given the D1.1 number, and bridges moved out again when D1.5 was first published in 1988. The five-year cycle is meant to line up with AISC 360 and the International Building Code [1].",
+    "Old clause numbers are a common source of confusion. A Florida transportation manual from 2020 sends readers to Clauses 6.1.4 and 6.14.6 for inspection personnel [8]. A military ultrasonic testing specification has been updated to list the 2025 code, yet still tells the contractor to inspect to \"Clause 6, Part F\" [10]. In the 2025 book, inspection is Clause 8 and Clause 6 is about qualification [1]. If your specification quotes Clause 6 for inspection, raise it before work starts.",
+    "AWS lists the main 2025 changes in the front matter [1]:"
+   ],
+   "bullets": [
+    "The prequalified procedure table was split into four, and a Group V was added to the matching filler metal table.",
+    "Preheat and interpass rules for procedure qualification were revised.",
+    "More provisions were added for magnetic particle and penetrant testing.",
+    "Visual acceptance criteria were updated and NDT personnel certification was clarified.",
+    "References to AWS A5.36 filler metal classifications were removed."
+   ]
+  },
+  {
+   "id": "mandatory",
+   "h2": "Who has to follow it",
+   "paragraphs": [
+    "AWS says its standards are voluntary. They gain legal force when a law or a contract adopts them, and the edition that counts is the one adopted [1]. For buildings, AISC 360 Chapter N sets the inspection program [5]. For military work, the guide specification for structural steel brings in D1.1 directly [2].",
+    "Government users do not all sit on the same edition. For federal-aid highways, 23 CFR 625.4 incorporates the 2015 version of D1.1, next to the D1.5 bridge code [4]. A state transportation project may therefore follow a different edition from a commercial building across the road. Confirm the edition in writing, and keep that edition on site."
+   ]
+  },
+  {
+   "id": "visual",
+   "h2": "Visual inspection and the Table 8.1 criteria",
+   "paragraphs": [
+    "Clause 8.9 covers visual inspection. Table 8.1 holds the visual criteria, and tubular connections have their own table, 10.14 [1]. The US military specification asks for a Certified Welding Inspector to examine 100% of welds and record the result in an inspection log [2]. NASA's Stennis Space Center likewise requires all structural welds in its Class IV to be visually examined, to the extent the AWS structural code specifies [6].",
+    "Cracks and lack of fusion are not accepted, while undercut, porosity and undersized welds are allowed within limits [3]. Most of those limits are in the purchased code. One item is public because AWS printed it in Amendment 1, which added a missing \"no\" before \"greater than\" in the rule for short welds [1].",
+    "For a 10 in weld in 3/4 in plate, the short-weld rule gives 10 x 0.16, or 1.6 in of accumulated undercut up to 1/16 in deep. These figures come from one column of the table. The preview does not show the limits for cyclically loaded members, so do not use them there."
+   ],
+   "table": {
+    "caption": "Undercut entry of Table 8.1(7)(A)(1) and (2), as printed in Amendment 1 [1]",
+    "head": [
+     "Material thickness",
+     "Basic depth limit",
+     "Exception"
+    ],
+    "rows": [
+     [
+      "Under 1 in, weld 12 in or longer",
+      "1/32 in",
+      "Up to 1/16 in deep for a total of 2 in in any 12 in of weld"
+     ],
+     [
+      "Under 1 in, weld shorter than 12 in",
+      "1/32 in",
+      "Up to 1/16 in deep, total length no more than weld length x 0.16"
+     ],
+     [
+      "1 in and over",
+      "1/16 in",
+      "None listed"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "timing",
+   "h2": "When to inspect: allow for delayed cracking",
+   "paragraphs": [
+    "Hydrogen cracking is also called cold or delayed cracking. It occurs in ferritic steel at or near room temperature, either immediately or a short time after welding, and it needs three things together: hydrogen, a hard microstructure and tensile stress [9]. A weld that looks clean while warm can therefore crack later.",
+    "The cancelled Army guide advised considering a wait of 24 to 48 hours before final NDT on higher-strength steels, and pointed to D1.1's own visual criteria table for the rule [3]. Look up the hold for your steel grade in the current Table 8.1 and put it in the erection schedule. An early look is still useful for correcting technique, but it should not replace the acceptance inspection."
+   ]
+  },
+  {
+   "id": "ndt",
+   "h2": "RT, UT, MT and PT under D1.1",
+   "paragraphs": [
+    "The military guide specification explains the position plainly: D1.1 does not require NDT beyond visual inspection unless the Engineer specifies it, while the seismic supplement, D1.8, does require it for seismic connections. The Engineer has to say which welds are tested [2]. A drawing note that reads only \"NDT per D1.1\" gives the inspector nothing to count against.",
+    "Each method has its own part of Clause 8 and its own acceptance rules. Do not judge an ultrasonic indication with radiographic limits, or the reverse, because the two methods respond differently to the same flaw.",
+    "Phased array has a normative annex, Annex H, in the 2025 code [1]. The military ultrasonic specification still tells engineers to set acceptance criteria and ask for a separate procedure before accepting phased array or time-of-flight diffraction in place of conventional UT [10]. For the methods themselves, see [ultrasonic testing](/methods/ultrasonic-testing) and [magnetic particle testing](/methods/magnetic-particle-testing)."
+   ],
+   "table": {
+    "caption": "Where each method sits in D1.1:2025",
+    "head": [
+     "Method",
+     "Location in the code [1]",
+     "Planning note"
+    ],
+    "rows": [
+     [
+      "Visual",
+      "8.9; Tables 8.1 and 10.14",
+      "Do it first; other methods add to it"
+     ],
+     [
+      "Magnetic particle, penetrant",
+      "8.10",
+      "Surface methods; MT works only on ferromagnetic material [6]"
+     ],
+     [
+      "Radiographic",
+      "8.12; 8.16 to 8.18",
+      "Specify the welds and the loading condition"
+     ],
+     [
+      "Ultrasonic, static loading",
+      "8.13; Table 8.2; Part F",
+      "Used for statically loaded welds [2]"
+     ],
+     [
+      "Ultrasonic, cyclic tension",
+      "8.13; Table 8.3; Part F",
+      "Mark these welds on the drawings [2]"
+     ],
+     [
+      "Phased array",
+      "8.34; Annex H",
+      "Agree the procedure before work starts [10]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "aisc",
+   "h2": "How much ultrasonic testing a building needs",
+   "paragraphs": [
+    "This is the question buyers ask most, and for buildings the answer sits in AISC 360 Chapter N, Section 5b. As the engineering firm Froehling & Robertson quotes it, the rule applies to complete joint penetration (CJP) groove welds in butt, T and corner joints that carry transverse tension, in material 5/16 in or thicker. It covers shop welds as well as field welds [5].",
+    "Risk category comes from the building code and should be on the structural drawings. The same firm advises testing shop welds before the steel ships, because UT on site means removing paint to reach the weld [5]. Our [weld NDE sampling planner](/tools/weld-nde-sampling-planner) helps lay out the count.",
+    "Other owners set other amounts. The military guide starts from 50% of CJP welds by UT and 50% of partial penetration and fillet welds by MT or PT, as editable defaults. If more than 20% of a welder's welds are found defective, all of that welder's groove welds go to UT and all fillet welds to MT or PT [2]."
+   ],
+   "table": {
+    "caption": "Ultrasonic testing of qualifying CJP groove welds: two public models",
+    "head": [
+     "Basis",
+     "Amount"
+    ],
+    "rows": [
+     [
+      "AISC 360, Risk Category II [5]",
+      "10%"
+     ],
+     [
+      "AISC 360, Risk Category III or IV [5]",
+      "All"
+     ],
+     [
+      "UFGS 05 12 00 default, editable by the specifier [2]",
+      "50% of CJP welds"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "groups",
+   "h2": "Material groups and welding consumables",
+   "paragraphs": [
+    "D1.1 sorts steels for prequalified procedures into **Groups I to V**. Table 5.6 lists the base metals, Table 5.7 the matching filler metals and Table 5.11 the minimum preheat [1]. People often mix these up. The group tells you which filler metals match; preheat is a separate lookup.",
+    "Consumables matter because the main source of hydrogen is moisture in the flux of covered electrodes, flux-cored wire and submerged arc flux. Basic electrodes normally give less hydrogen than rutile or cellulosic types [9]. Thicker sections, higher carbon equivalent and high restraint all raise the cracking risk [9]. That is why the code has a table for how long low-hydrogen electrodes may be exposed to air, Table 7.1 [1].",
+    "For an inspector, the check is simple. The electrode in the welder's hand must match the welding procedure specification (WPS), the WPS must cover the steel on the mill test report, and low-hydrogen electrodes must have been stored as required."
+   ]
+  },
+  {
+   "id": "welders",
+   "h2": "Welder qualification and \"D1.1 certification\"",
+   "paragraphs": [
+    "People searching for D1.1 certification usually mean one of two things. A **welder** passes a performance test for a process, position, weld type and thickness range. The Army guide, based on an earlier edition, explains the logic: a vertical test also covers flat and horizontal, overhead is separate, and a groove weld test covers fillet welds in the same position and process. A 1 in test plate covered unlimited thickness [3]. The current limits are in Clause 6, Tables 6.11 to 6.14 [1].",
+    "Qualification for a process expires after six months without using it. Los Alamos National Laboratory applies the rule process by process and lets a D1.1 welder renew with one satisfactory test joint on 3/8 in plate [7]. Keep a continuity log, since the test certificate alone does not prove recent work.",
+    "An **inspector** is a different role. The same Army guide listed three routes accepted under D1.1: AWS Certified Welding Inspector (CWI), the equivalent Canadian certification, or an engineer or technician competent by training and experience [3]. A CWI may have taken the code exam on a different code, so ask for D1.1 experience [3]. Read more in our [CWI certification guide](/certifications/cwi-certification)."
+   ]
+  },
+  {
+   "id": "personnel",
+   "h2": "NDT personnel and the written practice",
+   "paragraphs": [
+    "A CWI is not automatically an ultrasonic or radiographic technician. The military steel specification requires NDT technicians to be certified to ANSI/ASNT CP-189 in the method they perform [2]. The ultrasonic specification calls for Level II, or Level I under direct supervision [10].",
+    "SNT-TC-1A and CP-189 are employer-based systems, where the employer is responsible for certifying its own people even if outside trainers and examiners help [3]. ISO 9712 is a separate, central certification system. AWS says the 2025 edition clarified the certification of NDT personnel, but the public preview does not show the wording [1]. Read the clause in your own copy before accepting certificates.",
+    "Ask for the [written practice](https://atlantisndt.com/ndt-written-practice-development), the method certificate, the vision test and the procedure used on the sample. A company without its own Level III can use [outsourced Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) support for the written practice and procedures."
+   ]
+  },
+  {
+   "id": "records",
+   "h2": "Records to keep for a D1.1 job",
+   "paragraphs": [
+    "Good records let another inspector find the same weld and reach the same decision."
+   ],
+   "bullets": [
+    "Contract edition of D1.1, loading condition, risk category and inspection scope.",
+    "All WPSs. The military specification asks for prequalified ones too [2].",
+    "Welder qualification and process continuity records.",
+    "Mill test reports and filler metal certificates.",
+    "Visual reports, plus UT, RT, MT and PT reports tied to piece marks.",
+    "NDT certificates, vision records and instrument calibration, tracked in tools such as the [certificate manager](/free-tools/certificate-manager) and [calibration reminder](/free-tools/calibration-reminder).",
+    "Repair records, with retest results for every repaired area."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common mistakes",
+   "paragraphs": [
+    "Most disputes on D1.1 projects come from scope and paperwork, not from difficult flaws."
+   ],
+   "bullets": [
+    "Using static limits on a crane girder or other cyclically loaded member.",
+    "Quoting an old clause number against the current edition.",
+    "Assuming D1.1 covers a bridge, an aluminum frame or a pressure pipe.",
+    "Painting CJP welds before the required UT has been done.",
+    "Accepting a CWI card as proof of UT qualification.",
+    "Working from a web summary, including this page, instead of the purchased code."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is AWS D1.1?",
+   "a": "It is the American Welding Society's structural welding code for commonly used carbon and low-alloy steels. It covers welded connection design, procedures, welder qualification, fabrication and inspection [1]."
+  },
+  {
+   "q": "What is the latest edition of AWS D1.1?",
+   "a": "The 2025 edition, with Amendment 1 dated January 12, 2026 [1]. Your contract may still require an earlier one; federal highway rules, for instance, incorporate the 2015 code [4]."
+  },
+  {
+   "q": "What is AWS D1.1 certification?",
+   "a": "Usually it means a welder has passed a performance test for a given process, position and thickness range. Inspectors are qualified separately, most often as an AWS CWI [3]."
+  },
+  {
+   "q": "Does AWS D1.1 require ultrasonic testing?",
+   "a": "Generally only where the Engineer specifies it [2]. For buildings, AISC 360 calls for UT on 10% of qualifying CJP groove welds in Risk Category II and all of them in III and IV [5]."
+  },
+  {
+   "q": "How much undercut does AWS D1.1 allow?",
+   "a": "Amendment 1 prints a basic limit of 1/32 in for material under 1 in and 1/16 in for 1 in and over, with length-limited exceptions on thinner material [1]. Check your copy for cyclically loaded members."
+  },
+  {
+   "q": "What are the AWS D1.1 material groups?",
+   "a": "Table 5.6 lists steels for prequalified procedures, and Table 5.7 matches filler metals to them by group. The 2025 edition added Group V to Table 5.7 [1]."
+  },
+  {
+   "q": "What is the difference between AWS D1.1 and D1.5?",
+   "a": "D1.1 covers general steel structures; D1.5 is the AASHTO/AWS bridge code, first published in 1988 [1]. Federal highway design standards list both [4]."
+  },
+  {
+   "q": "How long does a D1.1 welder qualification last?",
+   "a": "It stays in effect as long as the welder keeps using the process. After six months without using it, the qualification for that process expires and must be renewed [3][7]."
+  }
+ ],
+ "references": [
+  {
+   "title": "AWS D1.1/D1.1M:2025-AMD1, official preview: amendment, foreword, changes, contents (PDF)",
+   "url": "https://pubs.aws.org/Download_PDFS/D1.1-D1.1M-2025-AMD1_PV.pdf"
+  },
+  {
+   "title": "UFGS 05 12 00, Structural Steel (US DoD, WBDG)",
+   "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2012%2000.pdf"
+  },
+  {
+   "title": "TI 809-26 / UFC 3-320-01A, Welding Design Procedures and Inspections (US Army, 2000, cancelled)",
+   "url": "https://www.wbdg.org/api/documents/media/73aff390-e87d-4433-adca-09216d22a61b/file"
+  },
+  {
+   "title": "23 CFR 625.4, Standards, policies and standard specifications (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/23/625.4"
+  },
+  {
+   "title": "Froehling & Robertson: Is ultrasonic testing required in steel fabrication shops?",
+   "url": "https://www.fandr.com/is-ultrasonic-testing-ut-required-in-steel-fabrication-shops/"
+  },
+  {
+   "title": "NASA Stennis SSTD-8070-0013-WELD Rev. D, Classes of Welding Inspection (2025)",
+   "url": "https://ssctdpub.ssc.nasa.gov/servlet/sm.web.Fetch/SSTD-8070-0013-WELD_Basic.pdf?rhid=1000&did=106044&type=released"
+  },
+  {
+   "title": "Los Alamos National Laboratory GWS 1-05 Rev. 4, Welder Performance Qualification and Certification",
+   "url": "https://engstandards.lanl.gov/esm/welding/vol1/GWS%201-05%20Procedure-R4.pdf"
+  },
+  {
+   "title": "Florida DOT Materials Manual, Section 11.1, Structural Metal (January 2020)",
+   "url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/specifications/by-year/2020/january-2020/materials-manual/section111-010120-cln.pdf?sfvrsn=81421500_4"
+  },
+  {
+   "title": "TWI Job Knowledge 45: Hydrogen cracks in steels, identification",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/defects-hydrogen-cracks-in-steels-identification-045"
+  },
+  {
+   "title": "UFGS 05 05 23.13 10, Ultrasonic Inspection of Weldments (US DoD, WBDG)",
+   "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2005%2023.13%2010.pdf"
+  },
+  {
+   "title": "AWS Bookstore: D1.1/D1.1M:2025-AMD1",
+   "url": "https://pubs.aws.org/p/2330/d11d11m2025-amd1-structural-welding-code-steel"
+  }
+ ],
+ "related": [
+  {
+   "label": "Weld NDE sampling planner",
+   "href": "/tools/weld-nde-sampling-planner"
+  },
+  {
+   "label": "AWS D1.2 aluminum code",
+   "href": "/standards/aws-d1-2"
+  },
+  {
+   "label": "AWS D1.5 bridge welding code",
+   "href": "/standards/aws-d1-5"
+  },
+  {
+   "label": "CWI certification guide",
+   "href": "/certifications/cwi-certification"
+  },
+  {
+   "label": "Weld inspection guide",
+   "href": "/blog/weld-inspection-complete-guide"
+  },
+  {
+   "label": "Example MT procedure for D1.1",
+   "href": "/tools/ndt-procedure-generator/examples/mt-structural-weld-aws-d1-1"
+  }
+ ]
+}

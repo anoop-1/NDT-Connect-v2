@@ -1,0 +1,350 @@
+{
+ "slug": "relevant-indication",
+ "term": "Relevant Indication",
+ "updated": "2026-12-25",
+ "category": "Inspection results",
+ "title": "Relevant Indication in NDT: Definition, Size Threshold, and Nonrelevant vs False Indications",
+ "metaTitle": "Relevant Indication vs Nonrelevant and False in NDT",
+ "description": "A relevant indication is caused by a real imperfection and must be evaluated. How it differs from nonrelevant and false indications, with the 1/16 in. rule.",
+ "shortDefinition": "A **relevant indication** is an NDT indication caused by an actual imperfection in the part, so it must be evaluated against the acceptance criteria [1]. Nonrelevant indications come from real but harmless features such as keyways or section changes, and false ones come from the test itself. Relevant does not mean rejectable: many relevant indications are accepted.",
+ "keyFacts": [
+  {
+   "label": "Definition",
+   "value": "An indication caused by an imperfection (API 1104, 1999) [1]"
+  },
+  {
+   "label": "The three classes",
+   "value": "False, nonrelevant or relevant [2][3]"
+  },
+  {
+   "label": "Size screen in API 1104 MT and PT",
+   "value": "1/16 in. or less is classed as nonrelevant [1]"
+  },
+  {
+   "label": "When unsure",
+   "value": "Treat a larger indication as relevant until re-examination proves otherwise [1]"
+  },
+  {
+   "label": "Next step",
+   "value": "Evaluation, leading to accept or reject [2]"
+  },
+  {
+   "label": "Common trap",
+   "value": "Calling a relevant indication a defect before evaluating it"
+  }
+ ],
+ "sections": [
+  {
+   "id": "meaning",
+   "h2": "What makes an indication relevant",
+   "paragraphs": [
+    "Relevance is about cause. If the mark, echo or particle line was produced by an imperfection in the material, it is relevant. If it was produced by the shape of the part, a change in its magnetic properties or a slip in the test, it is not. API 1104 states it directly: relevant indications are those caused by imperfections [1].",
+    "The classification is a gate in the inspection process. Magnaflux describes it this way: everything found is first an indication, its cause decides whether it is relevant or nonrelevant, and only then are the acceptance criteria consulted to see whether the part is rejected [2]. TWI's version has a third class, spurious, for what many inspectors call false [3]. Our page on the [indication](/glossary/indication) covers detection, sizing and recording. This page is about that gate."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "Relevant, nonrelevant and false indications compared",
+   "paragraphs": [
+    "The three classes lead to different actions, so mixing them up has a cost. Dismissing a relevant indication can leave a crack in service. Treating a nonrelevant one as a crack can scrap a good part."
+   ],
+   "table": {
+    "caption": "Three classes of indication",
+    "head": [
+     "Class",
+     "Cause",
+     "Example",
+     "Action"
+    ],
+    "rows": [
+     [
+      "**Relevant**",
+      "An imperfection in the part [1]",
+      "Fatigue crack, lack of fusion, open pore",
+      "Evaluate against the acceptance criteria"
+     ],
+     [
+      "**Nonrelevant**",
+      "A real response to design or metallurgy [3]",
+      "Leakage field over an internal spline",
+      "Explain the cause, record as the procedure requires"
+     ],
+     [
+      "**False (spurious)**",
+      "Something other than the part condition",
+      "Lint, scale, dirt or hairs holding particles [3]",
+      "Clean and repeat the test"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "names",
+   "h2": "Why sources use different names",
+   "paragraphs": [
+    "Terminology varies. TWI uses relevant, spurious and non-relevant for magnetic particle work, where spurious indications are those not held by flux leakage [3]. The military manual TM 1-1500-335-23 says indications from field distortion are sometimes called false or erroneous but should be called non-relevant, because they are true indications with no unintentional interruption of the material [4].",
+    "There is also a difference over size. Some codes class very small indications as nonrelevant even when something real caused them. In that setting \"nonrelevant\" means \"too small to count under this code\", not \"imaginary\". Check which sense your procedure uses, and use its spelling: nonrelevant and non-relevant mean the same."
+   ]
+  },
+  {
+   "id": "threshold",
+   "h2": "The 1/16 inch rule",
+   "paragraphs": [
+    "For magnetic particle and penetrant testing, the 1999 edition of API 1104 classes any indication with a maximum dimension of 1/16 in. or less as nonrelevant. A larger indication that the inspector believes is nonrelevant must still be regarded as relevant until it is re-examined and shown not to come from an actual imperfection. The surface may be ground or conditioned first [1].",
+    "Two details are easy to miss. The dimension is that of the **indication**, not of the opening beneath it, so penetrant bleed-out can make a small pore measure large. And once an indication is shown to be nonrelevant, others of the same type need not be re-examined [1], which saves time on parts with repeating features.",
+    "Do not carry this figure to other work. Another code, or a customer specification for highly stressed parts, may set a different threshold or none. Magnaflux makes the point that a discontinuity which makes one part defective may be entirely harmless in another part designed for a different service [2]."
+   ]
+  },
+  {
+   "id": "nonrelevant",
+   "h2": "Typical causes of nonrelevant indications",
+   "paragraphs": [
+    "Magnetic particle testing produces the most nonrelevant indications, because anything that bends the field can attract particles. FAA guidance lists sharp fillet radii under 0.10 in., thread roots, keyways, drilled holes and abrupt changes in geometry or magnetic properties [5]. TWI adds force fits, brazed joints, cold working, grain boundaries and forging flow lines [3]."
+   ],
+   "table": {
+    "caption": "Nonrelevant sources by method",
+    "head": [
+     "Method",
+     "Typical source",
+     "Quick check"
+    ],
+    "rows": [
+     [
+      "Magnetic particle",
+      "Splines, keyways, hard or soft spots, magnetic writing [4][6]",
+      "Demagnetize and retest at lower current [7]"
+     ],
+     [
+      "Penetrant",
+      "Machining marks, scratches, surface condition [1]",
+      "Clean or condition the surface, then retest"
+     ],
+     [
+      "Ultrasonic",
+      "Misaligned pipe ends, root and cap profile, mode conversion [1]",
+      "Plot the echo position against the real geometry"
+     ],
+     [
+      "Radiography",
+      "Diffraction mottling in thin austenitic steel [8]",
+      "Re-expose from a slightly different angle [8]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "clues",
+   "h2": "Four clues that a magnetic particle indication is nonrelevant",
+   "paragraphs": [
+    "TM 1-1500-335-23 gives characteristics that help an inspector recognize non-relevant indications [7]. They are clues, not proof, and one that fits only some of them deserves a second look."
+   ],
+   "bullets": [
+    "It appears in the same place with the same pattern on every similar part magnetized the same way.",
+    "It is usually uniform in direction and size.",
+    "It usually looks fuzzy, not sharp and well defined.",
+    "It can always be related to a feature of construction or cross section that explains the leakage field."
+   ]
+  },
+  {
+   "id": "prove",
+   "h2": "How to prove whether an indication is relevant",
+   "paragraphs": [
+    "The manual's method for magnetic particles is to demagnetize the part and inspect again at a lower current, repeating if necessary until the non-relevant indications disappear, without going below the current needed to show real discontinuities. It warns that this may not work where there is an abrupt change of section [7].",
+    "The same logic applies elsewhere: change one thing about the test and see whether the indication behaves like the part or like an imperfection. Record what you changed. \"Judged nonrelevant\" with no reason will not survive an audit."
+   ],
+   "bullets": [
+    "Clean the area and repeat the same test, which removes most false indications.",
+    "Look for a design feature at or beneath the location, using the drawing.",
+    "Compare with an identical part, or with the opposite side of the same part.",
+    "Change field direction, beam angle or exposure angle.",
+    "Verify with a second method, which API 1104 allows when the type of imperfection is in doubt [1].",
+    "If doubt remains, classify it as relevant and evaluate it."
+   ]
+  },
+  {
+   "id": "ut",
+   "h2": "Relevance in ultrasonic and radiographic testing",
+   "paragraphs": [
+    "Volumetric methods need more reasoning, because the source of the response cannot be seen. In ultrasonic weld testing, API 1104 lists offset pipe ends, changes in root and cap reinforcement, internal chamfers and wave mode conversion as causes of geometric indications that resemble imperfections but are not relevant to acceptability [1]. The check is to plot the echo. If it falls on the root or cap surface and moves with the visible profile, geometry is the likely source. If it falls on the fusion line or inside the weld body, treat it as relevant.",
+    "Relevant ultrasonic indications are then evaluated singly and together. In the 1999 edition, an accumulation of relevant indications above the evaluation level is a defect if it totals more than 2 in. in any 12 in. of weld, or more than 8 percent of the weld length [1]. Several indications that each pass can therefore fail as a group, which is a strong reason not to drop small relevant ones from the record.",
+    "In radiography, ask first whether the mark is in the part or only on the image. Film scratches, processing marks and dust on a digital plate can copy the look of a discontinuity. A repeat exposure, or a second film in the same holder, separates the two, because a mark in the part appears on both."
+   ]
+  },
+  {
+   "id": "false",
+   "h2": "Reducing false indications before they happen",
+   "paragraphs": [
+    "False indications waste time and train inspectors to dismiss what they see. Most trace back to preparation. TWI lists lint, scale, dirt, hairs and drainage lines as sources of spurious magnetic particle indications [3]. In penetrant testing, the usual sources are penetrant left on the surface by poor removal, and penetrant transferred from gloves, benches or neighboring parts.",
+    "A high rate of false indications is a process fault, so fix the cause rather than asking inspectors to be more tolerant."
+   ],
+   "bullets": [
+    "Clean and dry the part before testing, and again before any retest.",
+    "Check particle suspension and penetrant materials at the intervals in the procedure.",
+    "Handle parts with clean gloves and keep developer free of contamination.",
+    "Verify the equipment on a known reference before starting, and keep calibration dates visible."
+   ]
+  },
+  {
+   "id": "masking",
+   "h2": "When a nonrelevant indication hides a relevant one",
+   "paragraphs": [
+    "Nonrelevant indications are more than a nuisance. The military manual notes that they increase inspection time and may mask indications of actual defects, so they should be eliminated where possible [7]. The places that create them, such as thread roots, keyway corners and fillets, are also places where stress concentrates and fatigue cracks begin.",
+    "FAA guidance describes a residual magnetism technique for sharp radii. After particles have built up, the part is gently washed in clean suspension liquid. Weakly held particles come away, while those at true cracks are held more strongly and persist. Over-washing can remove small crack indications too, so trials are needed to set the time [5]. Use it only through an approved procedure."
+   ]
+  },
+  {
+   "id": "shape",
+   "h2": "After relevance: linear or rounded",
+   "paragraphs": [
+    "Once an indication is relevant, its shape usually decides which limit applies. In API 1104 (1999) surface testing, linear means length more than three times width, and rounded means three times or less [1]. A 6 mm by 1 mm mark is linear, and a 3 mm by 2 mm mark is rounded.",
+    "Linear indications evaluated as cracks, other than crater or star cracks, are defects. Crater or star cracks are defects above 5/32 in. Rounded indications are judged by the porosity criteria, using the maximum dimension as the size [1]. See [linear indication](/glossary/linear-indication) for more."
+   ]
+  },
+  {
+   "id": "example",
+   "h2": "Worked example: five indications, one weld",
+   "paragraphs": [
+    "A magnetic particle test of a pipe girth weld to API 1104 (1999) shows five indications. The table takes each through the gate and then, if it is relevant, through evaluation.",
+    "Two indications are relevant and only one is a defect. That is why \"relevant\" and \"[rejectable](/glossary/rejectable-indication)\" should never be used as synonyms. The third row also needs care: dressing can smear metal over a crack or remove a shallow one, so the retest must follow the procedure's surface preparation rules.",
+    "This illustration uses an older public edition. Work to the edition named in the contract, and check whether the owner has stricter limits."
+   ],
+   "table": {
+    "caption": "Classification and result",
+    "head": [
+     "Indication",
+     "Classification",
+     "Result"
+    ],
+    "rows": [
+     [
+      "Rounded, 1/32 in.",
+      "Nonrelevant: at or below 1/16 in. [1]",
+      "No evaluation needed"
+     ],
+     [
+      "Particles on a fiber, gone after cleaning",
+      "False",
+      "None; retest is clear"
+     ],
+     [
+      "Fuzzy line at the cap edge, gone after light dressing and retest",
+      "Nonrelevant, with the reason recorded",
+      "None"
+     ],
+     [
+      "Linear, 1/8 in., identified as a shallow crater crack",
+      "Relevant",
+      "Accepted: does not exceed 5/32 in. [1]"
+     ],
+     [
+      "Linear, 1/4 in., identified as a toe crack",
+      "Relevant",
+      "Defect [1]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "report",
+   "h2": "Reporting relevant and nonrelevant indications",
+   "paragraphs": [
+    "Record every relevant indication the procedure tells you to, including accepted ones, with its location, size, shape, identification and result. For nonrelevant indications, a short note of cause and proof is usually enough, for example: \"Fuzzy line above internal keyway, same on three parts, absent at reduced current.\" That sentence saves the next inspector from repeating the work.",
+    "Who may make the call matters too. API 1104 (1999) says only Level II or III radiographers shall interpret production weld radiographs, and sets a similar rule for ultrasonic results [1]. Keep evidence of qualification with the report; a [certificate manager](/free-tools/certificate-manager) helps track expiry dates."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is a relevant indication?",
+   "a": "An indication caused by an actual imperfection in the part, which must be evaluated against the acceptance criteria [1]."
+  },
+  {
+   "q": "Is a relevant indication a defect?",
+   "a": "Not necessarily. It is a defect only if evaluation shows that it exceeds the acceptance limits."
+  },
+  {
+   "q": "What is the difference between nonrelevant and false indications?",
+   "a": "A nonrelevant indication is a genuine response to a harmless feature. A false one comes from contamination or an error in the test."
+  },
+  {
+   "q": "What size is a relevant indication?",
+   "a": "In API 1104 (1999) surface testing, indications of 1/16 in. or less are classed as nonrelevant [1]. Other codes may differ."
+  },
+  {
+   "q": "What is an example of a nonrelevant indication?",
+   "a": "Particles gathering on the outside of a shaft above an internal spline or keyway [6]."
+  },
+  {
+   "q": "What should I do if I cannot decide?",
+   "a": "Treat it as relevant, re-examine it, and verify with another method if needed [1]."
+  },
+  {
+   "q": "Can several accepted indications add up to a rejection?",
+   "a": "Yes. Codes often limit accumulated length. API 1104 (1999) limits the total of relevant ultrasonic indications in any 12 in. of weld and over the whole weld [1]."
+  },
+  {
+   "q": "Does relevance apply to ultrasonic testing?",
+   "a": "Yes. Echoes from weld geometry are not relevant to acceptability, while those caused by imperfections are [1]."
+  }
+ ],
+ "references": [
+  {
+   "title": "API 1104, Welding of Pipelines and Related Facilities, 19th ed., September 1999 (public copy)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.1104.1999.pdf"
+  },
+  {
+   "title": "Magnaflux, Magnetic Particle Defect Encyclopedia",
+   "url": "https://magnaflux.com/Files/Brochures/Magnetic-Particle-Defect-Encyclopedia.pdf"
+  },
+  {
+   "title": "TWI, What are the subclasses of magnetic particle indications?",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-are-the-subclasses-of-magnetic-particle-indications"
+  },
+  {
+   "title": "TM 1-1500-335-23 / T.O. 33B-1-1, Nondestructive Inspection Methods: magnetic writing, cold working, hard and soft spots",
+   "url": "https://chemical-biological.tpub.com/TM-1-1500-335-23/css/TM-1-1500-335-23_305.htm"
+  },
+  {
+   "title": "FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices: Aircraft Inspection and Repair, Chapter 5 and glossary",
+   "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43.13-1B_w-chg1.pdf"
+  },
+  {
+   "title": "TM 1-1500-335-23 / T.O. 33B-1-1, Nondestructive Inspection Methods: indications from keyways and splines",
+   "url": "https://chemical-biological.tpub.com/TM-1-1500-335-23/css/TM-1-1500-335-23_307.htm"
+  },
+  {
+   "title": "TM 1-1500-335-23 / T.O. 33B-1-1, Nondestructive Inspection Methods: interpretation and elimination of non-relevant indications",
+   "url": "https://chemical-biological.tpub.com/TM-1-1500-335-23/css/TM-1-1500-335-23_309.htm"
+  },
+  {
+   "title": "US Air Force T.O. 33B-1-1 / TM 1-1500-335-23, Nondestructive Inspection Methods: Interpretation of radiographs",
+   "url": "https://content.ndtsupply.com/media/Radiography-USAF-Tech-Manual%20Part%20C.pdf"
+  }
+ ],
+ "related": [
+  {
+   "label": "Indication",
+   "href": "/glossary/indication"
+  },
+  {
+   "label": "Rejectable indication",
+   "href": "/glossary/rejectable-indication"
+  },
+  {
+   "label": "Discontinuity",
+   "href": "/glossary/discontinuity"
+  },
+  {
+   "label": "Flaw",
+   "href": "/glossary/flaw"
+  },
+  {
+   "label": "Magnetic particle testing",
+   "href": "/methods/magnetic-particle-testing"
+  },
+  {
+   "label": "MT field strength tool",
+   "href": "/tools/mt-field-strength"
+  }
+ ]
+}

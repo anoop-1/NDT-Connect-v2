@@ -1,0 +1,401 @@
+{
+ "slug": "radiographic-testing-vs-penetrant-testing",
+ "methodA": "Radiographic Testing",
+ "methodB": "Liquid Penetrant Testing",
+ "shortA": "RT",
+ "shortB": "PT",
+ "updated": "2026-12-25",
+ "title": "Radiographic Testing vs Penetrant Testing (RT vs PT)",
+ "metaTitle": "RT vs PT: Radiographic vs Penetrant Testing",
+ "description": "Radiographic vs penetrant testing for welds and castings: what each finds, crack size limits, radiation rules, cost, records and when a job needs both.",
+ "quickAnswer": "**Radiographic testing (RT)** looks through a part and is best for internal volume flaws: porosity, slag, shrinkage and incomplete penetration. **Penetrant testing (PT)** looks only at the surface and is best for fine cracks and pores that are open to it, on almost any non-porous material. They are rarely substitutes. A tight surface crack that PT shows clearly can be invisible on a radiograph, and a large internal cavity that RT shows clearly gives no penetrant indication at all. Castings and critical welds in stainless steel, nickel or aluminum often need both.",
+ "keyFacts": [
+  {
+   "label": "Where each looks",
+   "value": "RT: through the full thickness. PT: only flaws open to the tested surface."
+  },
+  {
+   "label": "Best at",
+   "value": "RT: porosity, slag, shrinkage, voids. PT: tight surface cracks, laps, surface porosity."
+  },
+  {
+   "label": "Weak at",
+   "value": "RT: tight cracks not lined up with the beam. PT: anything below the surface."
+  },
+  {
+   "label": "Access",
+   "value": "RT: both sides [1]. PT: only the side being tested."
+  },
+  {
+   "label": "Safety",
+   "value": "RT: ionizing radiation, licensing and a controlled area. PT: solvents, flammability and skin contact."
+  },
+  {
+   "label": "Record",
+   "value": "RT: film or digital image. PT: photo or sketch of the indication."
+  }
+ ],
+ "matrix": {
+  "caption": "Radiographic testing vs liquid penetrant testing",
+  "rows": [
+   [
+    "Internal porosity, slag, shrinkage",
+    "Strong",
+    "Not detected"
+   ],
+   [
+    "Tight surface crack",
+    "Weak, and depends on beam angle [2]",
+    "Strong if the crack is open and clean"
+   ],
+   [
+    "Lack of sidewall fusion",
+    "Often missed at normal beam angles",
+    "Only if it breaks the surface"
+   ],
+   [
+    "Materials",
+    "Most materials [1]",
+    "Metals, plastics and ceramics that are not porous [3]"
+   ],
+   [
+    "Complex shape",
+    "Difficult; thickness changes affect the image",
+    "Good, whatever the crack direction [2]"
+   ],
+   [
+    "Thickness",
+    "Limited by source energy and exposure time",
+    "No limit; thickness is irrelevant"
+   ],
+   [
+    "Painted surface",
+    "Paint usually has little effect",
+    "Not normally possible; coating must be removed [4]"
+   ],
+   [
+    "Flaw depth",
+    "Not from a single exposure [2]",
+    "No"
+   ],
+   [
+    "Time",
+    "Set-up, exposure, processing, reading",
+    "Rarely complete in under 30 minutes [4]"
+   ],
+   [
+    "Effect on other work",
+    "Area cleared during exposure",
+    "Local ventilation and ignition control"
+   ],
+   [
+    "Equipment cost",
+    "High",
+    "Low"
+   ],
+   [
+    "Permanent record",
+    "Yes, the image itself",
+    "Limited to photos and report"
+   ]
+  ]
+ },
+ "chooseA": [
+  "The code calls for volumetric examination of a butt weld.",
+  "You are checking a casting for shrinkage, gas or inclusions.",
+  "You need an image that a third party can review later.",
+  "Corrosion or wall loss must be seen without removing insulation, and access allows it.",
+  "The likely flaws have volume and are not tight planar cracks."
+ ],
+ "chooseB": [
+  "Fine surface cracks are the main concern.",
+  "The part is austenitic stainless steel, aluminum, titanium or nickel alloy, so MT is not an option.",
+  "The shape is complex, or only one side can be reached.",
+  "You need to check root passes, back-gouged surfaces or repair cavities.",
+  "The site cannot be cleared for radiation work."
+ ],
+ "sections": [
+  {
+   "id": "how",
+   "h2": "How the two methods work",
+   "paragraphs": [
+    "In RT, X-rays or gamma rays pass through the part and expose film or a digital detector on the other side. A void or slag line absorbs less radiation than solid metal, so it appears as a darker area. The image shows position and outline in two dimensions. FAA guidance on aging aircraft notes that a single exposure does not give the depth of a flaw, and that differences of about 2 percent of thickness can be detected [2].",
+    "In PT, a colored or fluorescent liquid is applied to a clean surface and left to soak into openings. The excess is removed and a developer draws the trapped liquid back out, leaving a visible mark [3]. The [dye penetrant glossary entry](/glossary/dye-penetrant) covers the terms.",
+    "This explains almost every practical difference. RT depends on how much metal is missing along the beam. PT depends on whether liquid can get in from the surface."
+   ]
+  },
+  {
+   "id": "cracks",
+   "h2": "Crack sensitivity: the numbers are far apart",
+   "paragraphs": [
+    "NASA publishes flaw sizes that standard methods are assumed to detect with 90 percent probability and 95 percent confidence on fracture-critical hardware [5]. The example below applies its formulas to a flat part 10 mm (0.39 in) thick."
+   ],
+   "table": {
+    "caption": "NASA-STD-5009C assumed detectable surface cracks, applied to a 10 mm part [5]",
+    "head": [
+     "Method",
+     "Crack depth",
+     "Crack length",
+     "Conditions"
+    ],
+    "rows": [
+     [
+      "PT, long shallow crack",
+      "0.64 mm",
+      "6.36 mm",
+      "Fluorescent penetrant, sensitivity level 3 or 4"
+     ],
+     [
+      "PT, short deep crack",
+      "1.91 mm",
+      "3.82 mm",
+      "Same; machined or smeared surfaces etched first"
+     ],
+     [
+      "Film X-ray RT",
+      "7.0 mm (0.7 x thickness)",
+      "14 mm (1.4 x thickness)",
+      "Beam within 5 degrees of the crack plane"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "meaning",
+   "h2": "What that comparison does and does not mean",
+   "paragraphs": [
+    "For radiography, the assumed crack is most of the way through the part. The FAA report agrees in words: RT is generally less sensitive than other methods to tight defects, and is especially poor at finding fatigue cracks [2].",
+    "These are design assumptions for flat parts under controlled conditions, and NASA cautions that they may not apply to weldments, thick sections or threads. They also cover cracks, not porosity or shrinkage. RT is far better on those than the table suggests. A clean radiograph is therefore good evidence about volume flaws and weak evidence about cracks."
+   ]
+  },
+  {
+   "id": "castings",
+   "h2": "Castings: a clear case for using both",
+   "paragraphs": [
+    "Castings can have shrinkage and gas inside, and hot tears and cold shuts at the surface. US aircraft rules show how the two methods share that work. Under 14 CFR 25.621, critical structural castings on transport airplanes must have 100 percent of the surface inspected by visual and penetrant or equivalent methods. Structurally significant internal areas, and places where defects are likely, must be inspected by radiographic or equivalent methods [6].",
+    "The same rule relaxes in steps for non-critical castings. With a casting factor of 1.5, visual and penetrant are enough. With a factor of 2.0, visual inspection alone is allowed [6]. In other words, the designer can add strength margin or add inspection.",
+    "For complex internal shapes, computed tomography may be a better answer than either. See [industrial CT vs radiography for castings](/blog/industrial-ct-vs-radiography-castings)."
+   ]
+  },
+  {
+   "id": "welds",
+   "h2": "Welds: which flaw belongs to which method",
+   "paragraphs": [
+    "On a butt weld, match the method to the flaw you expect. The [radiograph interpretation lesson](/learn/how-to-interpret-radiograph-weld-defects) shows how the internal types look on film."
+   ],
+   "table": {
+    "caption": "Typical weld flaws and the better method",
+    "head": [
+     "Flaw",
+     "Better choice",
+     "Reason"
+    ],
+    "rows": [
+     [
+      "Internal porosity",
+      "RT",
+      "Has volume; no path to the surface"
+     ],
+     [
+      "Slag inclusion",
+      "RT",
+      "Density difference along the beam"
+     ],
+     [
+      "Incomplete root penetration",
+      "RT, if the root cannot be reached",
+      "PT works only if the root side is accessible"
+     ],
+     [
+      "Crater crack",
+      "PT",
+      "Fine and open to the surface"
+     ],
+     [
+      "Toe crack",
+      "PT, or MT on ferritic steel",
+      "Tight, and masked by the weld profile on film"
+     ],
+     [
+      "Lack of sidewall fusion",
+      "Neither is reliable",
+      "Angle beam ultrasonics usually suits it better"
+     ],
+     [
+      "Surface pinholes in stainless cladding",
+      "PT",
+      "Shallow, but open to the surface"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "safety",
+   "h2": "Radiation safety and chemical safety",
+   "paragraphs": [
+    "RT can cause serious injury if controls fail. In the United States, gamma radiography with licensed material falls under 10 CFR Part 34 or matching Agreement State rules. Away from a permanent installation, a radiographer must be accompanied by at least one other qualified person, and work may not go ahead with only one [7]. Someone must keep continuous direct visual watch to prevent entry to the high radiation area [8]. X-ray machines come under separate, mostly state, rules.",
+    "Leave boundary distances and exposure planning to the licensed contractor's radiation safety officer. Our [radiation safe distance tool](/tools/radiation-safe-distance) is for learning and early planning only, never for setting a live boundary.",
+    "PT has hazards too. ASNT lists skin irritation, health effects and disposal of chemicals [3], and TWI adds fumes in confined spaces [4]. NASA warns that an incompatible penetrant in contact with liquid oxygen, combined with impact, can cause an explosion [9]. Oxygen system parts need specially approved materials and verified cleaning."
+   ]
+  },
+  {
+   "id": "prep",
+   "h2": "Surface preparation decides whether PT works",
+   "paragraphs": [
+    "A crack filled with paint, oil, water or smeared metal cannot take in penetrant. NASA guidance advises against wire brushing and abrasive cleaning because they can close the opening, and calls for a light etch where mechanical cleaning has been used. It also says to test before painting or coating [9].",
+    "Temperature and dwell time matter as well. Follow the penetrant maker's data and the qualified procedure, and use the [penetrant dwell time tool](/tools/pt-dwell-time) as a planning aid. RT is more tolerant of the surface, but rough weld ripples and spatter can hide or imitate flaws on the image, so dressing may still be needed."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "Cost, schedule and disruption",
+   "paragraphs": [
+    "RT costs more. ASNT calls it relatively expensive [1], and a site crew also brings licensing, transport of the source and a cleared area. Night shifts are common because other trades must stay out. PT needs a few cans or a small line, one side of access and good light.",
+    "PT is not free of delay. TWI says it can rarely be completed in under 30 minutes, and that preparation can be slow and costly [4]. It becomes economical when many parts are processed in a batch. RT becomes economical when many welds can be shot in one set-up.",
+    "Ask for prices per exposure and per weld, not only a day rate, and state film or digital, pipe size, thickness and working hours. The [inspection cost estimator](/tools/inspection-cost-estimator) and [exposure time tool](/tools/rt-exposure-time) help with a first draft."
+   ]
+  },
+  {
+   "id": "codes",
+   "h2": "Can one replace the other under a code?",
+   "paragraphs": [
+    "Usually not. A requirement for radiography is a requirement for volumetric examination. PT cannot meet it, because it sees only the surface. When radiography is impractical, the normal alternative is ultrasonic testing, if the code permits it.",
+    "Some rules are written by result. For gas pipelines, 49 CFR 192.243 accepts any nondestructive process, except trepanning, that will clearly indicate defects that may affect weld integrity [10]. Penetrant alone would not show buried flaws in a girth weld, so it is hard to see it meeting that test by itself. It remains useful as an extra check on repair areas and attachments.",
+    "Codes also use PT where RT cannot be interpreted, such as fillet, socket and some branch welds. Check the edition named in your contract."
+   ]
+  },
+  {
+   "id": "variants",
+   "h2": "Which version of RT or PT are you being quoted?",
+   "paragraphs": [
+    "Two bids for the same method can describe very different work. For RT, ask whether the source is an X-ray tube or an isotope. A tube can be switched off and its energy adjusted. An isotope needs no electrical power, which suits remote sites, but it emits all the time and must be shielded. Also ask whether the image is film, computed radiography or a digital detector, and which image quality indicator proves the sensitivity.",
+    "For PT, ask whether the penetrant is color contrast or fluorescent. Color contrast dye is read in white light and is common on site welds. Fluorescent dye is read under ultraviolet light in a darkened area and is usually chosen where the smallest flaws matter. Ask too for the sensitivity level, the removal method and the developer type. NASA's crack sizes above assume fluorescent penetrant of level 3 or 4 [5], so they should not be quoted for a spray-can color contrast test."
+   ]
+  },
+  {
+   "id": "sequence",
+   "h2": "Doing both on the same part",
+   "paragraphs": [
+    "There is no single correct order, but this one avoids most rework."
+   ],
+   "bullets": [
+    "Visual inspection first, with profile and spatter corrected.",
+    "PT on the root pass or back-gouge, where the procedure calls for it.",
+    "Full cleaning before any more welding, because penetrant residue can cause weld defects.",
+    "PT of the finished surface, so surface cracks are repaired before paying for exposures.",
+    "RT of the completed weld or casting.",
+    "After any repair, PT of the cavity, then PT and RT again of the finished repair."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Qualifications and records",
+   "paragraphs": [
+    "Each method needs its own certification. An RT Level II cannot sign a PT report without PT certification. Under SNT-TC-1A or CP-189 the employer certifies its staff; ISO 9712 certificates are issued by an independent body. Gamma radiographers in the United States also need radiation safety certification under 10 CFR 34.43, which is separate from their NDT level [11].",
+    "For records, keep the radiographs or original digital files, the reader sheets and the image quality indicator details. For PT, keep the product batch numbers, dwell times, light readings and photos with a scale. [Digital NDT reporting](/free-tools/digital-ndt-reporting) can hold both sets together."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between RT and PT?",
+   "a": "RT uses X-rays or gamma rays to image the inside of a part. PT uses a liquid that soaks into openings at the surface. RT finds internal flaws; PT finds only surface-breaking ones."
+  },
+  {
+   "q": "Which is better for finding cracks?",
+   "a": "PT, for cracks open to an accessible surface. RT is generally less sensitive to tight cracks and needs the beam almost in line with them [2]. For buried cracks, consider ultrasonic testing."
+  },
+  {
+   "q": "Can PT replace RT on a weld?",
+   "a": "Not where volumetric examination is required. PT gives no information below the surface. Ultrasonic testing is the usual alternative, if the code allows it."
+  },
+  {
+   "q": "Can radiography find surface defects?",
+   "a": "Yes, if they change the thickness enough, such as undercut or open pores. Fine surface cracks may not show, so a surface method is still needed."
+  },
+  {
+   "q": "Is penetrant testing cheaper than radiography?",
+   "a": "Normally, yes. Equipment and safety costs are much lower. Surface preparation and waiting time can narrow the gap on a small job."
+  },
+  {
+   "q": "Do RT-qualified inspectors also cover PT?",
+   "a": "No. Certification is by method in the common schemes. Many inspectors hold both, so ask to see each certificate."
+  },
+  {
+   "q": "Which one gives a permanent record?",
+   "a": "RT produces an image that can be reviewed later. PT indications are temporary, so the record is a photo, a sketch and the report."
+  }
+ ],
+ "related": [
+  {
+   "label": "Radiographic testing method",
+   "href": "/methods/radiographic-testing"
+  },
+  {
+   "label": "Penetrant testing method",
+   "href": "/methods/penetrant-testing"
+  },
+  {
+   "label": "Ultrasonic vs radiographic testing",
+   "href": "/compare/ultrasonic-testing-vs-radiographic-testing"
+  },
+  {
+   "label": "Radiographic vs visual testing",
+   "href": "/compare/radiographic-testing-vs-visual-testing"
+  },
+  {
+   "label": "Penetrant vs visual testing",
+   "href": "/compare/penetrant-testing-vs-visual-testing"
+  },
+  {
+   "label": "Radiographic testing guide",
+   "href": "/pillars/radiographic-testing-complete-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "ASNT: Radiographic Testing method overview",
+   "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/radiographic-testing"
+  },
+  {
+   "title": "Federal Aviation Administration, DOT/FAA/CT-91/5: Current Nondestructive Inspection Methods for Aging Aircraft (PDF)",
+   "url": "https://rosap.ntl.bts.gov/view/dot/93243/dot_93243_DS1.pdf"
+  },
+  {
+   "title": "ASNT: Liquid Penetrant Testing method overview",
+   "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/liquid-penetrant-testing"
+  },
+  {
+   "title": "TWI: Advantages and disadvantages of penetrant examination",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-are-the-advantages-and-disadvantages-of-penetrant-examination-in-non-destructive-examination-nde"
+  },
+  {
+   "title": "NASA-STD-5009C: Nondestructive Evaluation Requirements for Fracture-Critical Metallic Components (PDF)",
+   "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/C/0/2023-08-03-NASA-STD-5009C-Approved.pdf"
+  },
+  {
+   "title": "LII: 14 CFR 25.621, Casting factors",
+   "url": "https://www.law.cornell.edu/cfr/text/14/25.621"
+  },
+  {
+   "title": "LII: 10 CFR 34.41, Conducting industrial radiographic operations",
+   "url": "https://www.law.cornell.edu/cfr/text/10/34.41"
+  },
+  {
+   "title": "LII: 10 CFR 34.51, Surveillance",
+   "url": "https://www.law.cornell.edu/cfr/text/10/34.51"
+  },
+  {
+   "title": "NASA Preferred Reliability Practice PT-TE-1426: Penetrant Testing of Aerospace Materials (PDF)",
+   "url": "https://extapps.ksc.nasa.gov/Reliability/Documents/Preferred_Practices/1426.pdf"
+  },
+  {
+   "title": "LII: 49 CFR 192.243, Nondestructive testing",
+   "url": "https://www.law.cornell.edu/cfr/text/49/192.243"
+  },
+  {
+   "title": "LII: 10 CFR 34.43, Training",
+   "url": "https://www.law.cornell.edu/cfr/text/10/34.43"
+  }
+ ]
+}

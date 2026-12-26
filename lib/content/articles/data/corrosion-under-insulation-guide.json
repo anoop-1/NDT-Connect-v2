@@ -1,0 +1,345 @@
+{
+ "slug": "corrosion-under-insulation-guide",
+ "published": "2026-01-20",
+ "updated": "2026-12-25",
+ "category": "Corrosion & integrity",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "Corrosion Under Insulation (CUI): Causes, Inspection Methods, Pipeline Rules and Prevention",
+ "metaTitle": "Corrosion Under Insulation (CUI): Inspection & Prevention",
+ "description": "Where CUI starts, which temperatures matter, how eight inspection methods compare, what US pipeline rules require, and how to build a CUI program.",
+ "quickAnswer": "**Corrosion under insulation (CUI)** is external corrosion of pipe, vessels or tanks caused by water trapped beneath insulation. Carbon steel usually thins or pits; austenitic stainless steel can crack from chlorides [2][4]. No single inspection method finds every case. Moisture surveys and thermography show where risk is high, guided waves, pulsed eddy current and radiography point to suspect areas, and visual inspection with ultrasonic thickness measurement after the insulation is opened confirms the damage [1]. Prevention rests on a sound coating, dry insulation and sealed jacketing.",
+ "keyTakeaways": [
+  "Wet insulation is a risk condition, not proof of metal loss, and dry insulation today does not prove the pipe is sound [1].",
+  "Published temperature ranges differ. API 510, as cited by Inspectioneering, flags carbon steel from 10 °F to 350 °F (–12 °C to 177 °C) [4].",
+  "US pipeline rules name pipe under thermal insulation as a place that needs particular attention during atmospheric corrosion inspections [9][10].",
+  "On the Line 901 pipeline, in-line inspection predicted 47% wall loss at the failure site; the measured depth was 89% [8].",
+  "Use screening to choose where to strip, and direct measurement to decide on repair."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What is corrosion under insulation?",
+   "paragraphs": [
+    "CUI is corrosion on the outside of insulated equipment. Rain, washdown water, cooling tower drift, sprinkler water or condensation gets past the jacketing, soaks the insulation and stays against the metal [2]. The insulation that saves energy also hides the damage and slows drying.",
+    "It matters because it is common, expensive and quiet. A 2022 review quotes ExxonMobil figures that put CUI at about 40 to 60% of piping maintenance spending, and says carbon steel under insulation can corrode up to 20 times faster than in open air [2]. The same review describes a refinery fire and explosion after a pipe wall fell from 8 mm to 0.5 mm. A walkway bracket had been fitted too close to the insulated line, so water collected between the two [2].",
+    "The related problem beneath fireproofing is called corrosion under fireproofing, or CUF. API Recommended Practice 583 covers both, for pressure vessels, piping, storage tanks and spheres [3]."
+   ]
+  },
+  {
+   "id": "temp",
+   "h2": "CUI temperature range for carbon and stainless steel",
+   "paragraphs": [
+    "Temperature controls how long the surface stays wet and how fast it corrodes. Below freezing, ice limits the oxygen supply and corrosion slows sharply [6]. On hot equipment, water may boil away from the wall, but it can condense under the jacket and return when the unit cools [6][13]. That is why **cycling service, intermittent operation and long shutdowns** deserve priority even where the normal temperature looks safe.",
+    "Sources do not agree on one range, partly because they describe different things: where CUI is possible, where inspection is required, or where it is fastest. Use the table for orientation and take the working limits from the edition of the code your site applies."
+   ],
+   "table": {
+    "caption": "Published CUI temperature ranges and what they describe",
+    "head": [
+     "Material",
+     "Range",
+     "What the source says"
+    ],
+    "rows": [
+     [
+      "Carbon steel vessels",
+      "10 °F to 350 °F (–12 °C to 177 °C)",
+      "API 510 range for considering CUI inspection, as reported by Inspectioneering; intermittent service is also included [4]"
+     ],
+     [
+      "Carbon steel piping, one reported case",
+      "60 °C to 120 °C",
+      "Corrosion rate of 1 mm per year reported [2]"
+     ],
+     [
+      "Carbon, austenitic and duplex steels",
+      "50 °C to 175 °C",
+      "Highest-risk band, as summarized in a 2022 review of NACE SP0198 and API RP 583 [2]"
+     ],
+     [
+      "Austenitic stainless steel",
+      "120 °F to 300 °F (49 °C to 149 °C)",
+      "Range in which most chloride stress corrosion cracking failures occur, per Insulation Outlook [6]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "where",
+   "h2": "Where CUI starts: susceptible locations",
+   "paragraphs": [
+    "Water needs a way in and a place to collect. Damage is often found at the six o'clock position of horizontal pipe, where gravity takes the water [2]. Start a walkdown at breaks in the jacketing and follow the likely water path downhill, because the worst corrosion may be some distance from the leak in the cladding.",
+    "Insulation age helps too. One inspection guide in Insulation Outlook ranks systems as under 7 years, 7 to 15 years, and 15 years or older, then combines age with exposure, so an old system in a constantly wet, contaminated area is inspected first [6]."
+   ],
+   "bullets": [
+    "Pipe supports, hangers and instrument connections that pass through the jacket [6].",
+    "Low points and the underside of horizontal lines, especially below rust or water stains [6].",
+    "Insulation terminations, damaged cladding and failed sealant [1].",
+    "Vessel nozzles, manholes, and the area above insulation support rings [6].",
+    "Flat surfaces, angle brackets and I-beams that hold water [2].",
+    "Vapor barrier breaks on cold lines, such as where pipe passes through a wall [6].",
+    "Areas wetted by cooling towers, sprinklers or washdown [2]."
+   ]
+  },
+  {
+   "id": "steels",
+   "h2": "Carbon steel thins, stainless steel cracks",
+   "paragraphs": [
+    "On **carbon and low-alloy steel**, CUI is wall loss: broad thinning, local pitting or both. Rates vary from almost nothing to more than 1 mm (40 mils) per year in severe conditions [4]. Thickness methods are therefore the natural choice for confirmation.",
+    "On **austenitic stainless steel**, the concern is external chloride stress corrosion cracking. Chlorides arrive in rain, coastal air or process leaks, or leach from the insulation, and concentrate as water evaporates [2][6]. A thickness gauge will not find these cracks. Once the surface is open and clean, the usual choices are penetrant testing or a surface eddy current technique. Duplex grades are more resistant, but not immune [5].",
+    "State the alloy on every CUI work order. A pulsed eddy current survey designed for carbon steel is the wrong tool for a 304L line, and a clean thickness report on that line says nothing about cracking."
+   ]
+  },
+  {
+   "id": "methods",
+   "h2": "CUI inspection methods compared",
+   "paragraphs": [
+    "Ask what evidence each method gives. A 2026 review sorts CUI techniques into risk indication, screening, activity monitoring and local confirmation, and warns against using weaker evidence for a stronger decision [1]. A warm patch on a thermal image can justify opening the insulation. It cannot support a remaining-life calculation."
+   ],
+   "table": {
+    "caption": "What each CUI inspection method can and cannot tell you",
+    "head": [
+     "Method",
+     "Insulation removed?",
+     "What it shows",
+     "Main limit"
+    ],
+    "rows": [
+     [
+      "External visual survey",
+      "No",
+      "Damaged jacket, stains, failed seals",
+      "Finds risk, not wall loss [1]"
+     ],
+     [
+      "Infrared thermography",
+      "No",
+      "Thermal anomalies and possible wet insulation",
+      "Affected by sun, wind, emissivity and process temperature [1]"
+     ],
+     [
+      "Neutron backscatter",
+      "No",
+      "Water in the insulation",
+      "Moisture is not metal loss; uses a radioactive source [7]"
+     ],
+     [
+      "Guided wave testing",
+      "Only at the collar, in most setups",
+      "Suspect areas along a pipe run",
+      "Ranks suspect areas; weak at precise local sizing [1]"
+     ],
+     [
+      "Pulsed eddy current",
+      "No",
+      "Average wall over a footprint",
+      "Misses isolated pits; carbon and low-alloy steel only [7]"
+     ],
+     [
+      "Profile or real-time radiography",
+      "No",
+      "Outside profile and local wall loss in selected areas",
+      "Radiation controls, geometry and two-sided access [1][7]"
+     ],
+     [
+      "UT through inspection plugs",
+      "Small openings",
+      "Accurate spot thickness",
+      "Low coverage; poor resealing lets water in [7]"
+     ],
+     [
+      "Full strip with visual and UT",
+      "Yes",
+      "Actual surface condition and wall",
+      "Cost, access and reinstatement [1]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "screen",
+   "h2": "Choosing a screening method",
+   "paragraphs": [
+    "For **long, straight runs** on pipe racks, guided wave testing covers the most pipe from one position. It is stronger at finding and ranking suspicious regions than at measuring them, so plan follow-up by ultrasonic thickness or another local method [1]. Bends, branches, supports and heavy coatings complicate the signal [1]. See [guided wave testing](/services/guided-wave-testing) for how a survey is scoped.",
+    "For **vessels, larger pipe and general thinning**, pulsed eddy current reads through jacket and insulation. Its footprint averages the wall, so a small deep pit can disappear. Our separate article on [PEC screening for CUI](/blog/pulsed-eddy-current-cui-screening) deals with that method in detail.",
+    "For **small-bore pipe, fittings and supports**, targeted radiography can show the outside profile of the pipe. In US NRC jurisdiction, radiography away from a permanent installation needs a radiographer plus at least one other qualified person, who watches the operation and helps keep people out [12]. Agreement States run their own programs, so check the state rules, and plan the work with the radiation safety officer.",
+    "A clean screening result lowers priority. It does not prove that CUI is absent, because pits, poor coverage and difficult geometry can all hide damage [1]."
+   ]
+  },
+  {
+   "id": "pipeline",
+   "h2": "Corrosion under insulation on pipelines: US rules and the Line 901 lesson",
+   "paragraphs": [
+    "Insulated pipelines bring two separate duties. **Above ground**, federal rules require operators to inspect pipe exposed to the atmosphere and to give particular attention to pipe under thermal insulation, at supports and at soil-to-air interfaces [9][10]. For hazardous liquid lines the interval is at least once every 3 calendar years onshore, not exceeding 39 months, and yearly offshore, not exceeding 15 months [9]. Gas lines have the same onshore and offshore intervals, with a separate schedule of up to 5 years for service lines [10].",
+    "**Buried insulated pipe** is harder. On May 19, 2015, the 24-inch Line 901 in Santa Barbara County, California ruptured and released about 2,934 barrels of crude oil. PHMSA found the direct cause was external corrosion beneath the coating and foam insulation system [8]. Cathodic protection records showed levels that would normally protect uninsulated coated pipe, but the protection did not work under the insulation [8].",
+    "The inspection data also misled. An in-line inspection run two weeks before the failure predicted a maximum depth of 47% at the site, though the operator had not yet received the report. Laboratory measurement found 89% [8]. PHMSA's advisory bulletin told operators to check that coatings and cathodic protection work on buried insulated segments, that the tool suits the threat, and that tool findings are verified [8].",
+    "The practical lesson applies to plants as well: compare every screening call with what is found when the pipe is opened, and send the differences back to the analyst. Our [gas pipeline CUI case study](/case-studies/gas-pipeline-cui-discovery) shows how such a job can be structured."
+   ]
+  },
+  {
+   "id": "program",
+   "h2": "How to build a CUI inspection program",
+   "paragraphs": [
+    "API RP 583 is the main US reference. It covers damage causes, susceptible areas, examination methods, risk assessment, design and maintenance [3]. It is a recommended practice, so the inspection code, the owner's procedures and local law decide what is mandatory. For covered chemical processes, OSHA's process safety rule requires equipment inspections that follow recognized good engineering practice, at a suitable frequency, with documented results [11]."
+   ],
+   "bullets": [
+    "**1. List** every insulated and fireproofed item, including dead legs and idle equipment.",
+    "**2. Rank** by alloy, temperature, cycling, coating age, jacket condition, exposure and consequence of a leak.",
+    "**3. Walk down** the high-risk items and photograph defects in the jacketing.",
+    "**4. Screen** with a method matched to the geometry and alloy.",
+    "**5. Open** the flagged areas, plus some areas that looked clean, to test the screening.",
+    "**6. Measure** the damage with visual inspection, pit depth and ultrasonic thickness.",
+    "**7. Assess and repair** under the applicable code, with a fitness-for-service review where needed.",
+    "**8. Recoat, reseal and record**, then update the risk ranking and next date."
+   ]
+  },
+  {
+   "id": "confirm",
+   "h2": "What to do when the insulation comes off",
+   "paragraphs": [
+    "Treat stripping as both an inspection and a safety task. Heavy scale can be the only thing holding back pressure on a thinned wall, so agree with operations beforehand on pressure, scale removal and stop-work limits. Older insulation may contain asbestos; have it identified before anyone disturbs it.",
+    "Photograph the insulation and scale before cleaning, since the water pattern shows where to look next. Extend the opening until sound coating is visible on all sides. Then plan the ultrasonic grid around the expected damage: widely spaced spot readings can miss the deepest pit [1]. An encoded scan gives a fuller picture on larger areas, as our [corrosion mapping guide](/blog/corrosion-mapping-guide) explains.",
+    "For trending, enter the readings and dates in the [corrosion rate and remaining life calculator](/tools/corrosion-rate-remaining-life). Be careful with averages. CUI can sit dormant in dry periods and speed up when the insulation is wet [1], so a rate averaged over the life of the pipe may understate the current one. If the jacket failed five years ago, metal loss may have started then."
+   ]
+  },
+  {
+   "id": "prevent",
+   "h2": "Preventing CUI: coatings, insulation and jacketing",
+   "paragraphs": [
+    "**Coating** is the main barrier, because water eventually reaches the metal in most systems. Epoxy phenolic and epoxy novolac are among the organic coatings recommended in NACE SP0198 [2]. Thermal spray aluminum (TSA) gives both a barrier and sacrificial protection, with a reported life above 25 years when it is applied well [2][5]. One corrosion specialist puts typical replacement cycles at 8 to 15 years for liquid coatings and 15 to 30 years for TSA [13]. TSA application involves flame or arc spraying, so repairs may need a partial shutdown [2].",
+    "**Insulation choice** affects how much water stays in contact with the pipe. Mineral wool is economical and common but lets liquid and vapor through; cellular glass does not absorb water but is fragile [13]. On stainless steel, check leachable chlorides. Spacers that hold insulation off the pipe, and drain holes at low points, have both reduced corrosion in published tests [2].",
+    "**Jacketing and design** keep water out. Seal every penetration, lap joints to shed water, and avoid brackets that touch the cladding. If insulation is there only to prevent burns, a wire standoff cage does the job without creating a CUI site [5]."
+   ]
+  },
+  {
+   "id": "buy",
+   "h2": "Specifying a CUI survey",
+   "paragraphs": [
+    "A useful request for quotation gives the line list, alloy, diameter, wall, insulation type and thickness, jacket metal, operating temperature, access and the smallest damage that matters. It also says who removes and reinstates insulation, and who repairs any inspection openings.",
+    "Ask for the coverage achieved, areas not inspected, calibration records, technician qualifications in the specific technique, and a list of indications ranked for follow-up. Ask how the contractor will prove the result: a few opened locations, both flagged and clear, are a fair test. The [NDT RFQ builder](/tools/ndt-rfq-builder) puts these points in a form that bidders can answer on equal terms."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What temperature range is most at risk for CUI?",
+   "a": "It depends on the source and alloy. API 510, as cited by Inspectioneering, flags carbon steel vessels from 10 °F to 350 °F (–12 °C to 177 °C) [4]. For stainless steel, most chloride cracking failures are reported between 120 °F and 300 °F (49 °C to 149 °C) [6]."
+  },
+  {
+   "q": "Can you detect corrosion under insulation without removing it?",
+   "a": "You can screen for it. Pulsed eddy current, guided waves and radiography can indicate suspect areas through insulation, but repair or remaining-life decisions normally need local confirmation by visual inspection, UT or another suitable method [1]."
+  },
+  {
+   "q": "Which NDT method is best for CUI?",
+   "a": "There is no single best method. Guided waves suit long straight pipe, pulsed eddy current suits general thinning of carbon steel, and radiography suits selected small areas. Combine one of them with direct measurement [1][7]."
+  },
+  {
+   "q": "What is API 583?",
+   "a": "API RP 583, Corrosion Under Insulation and Fireproofing, is a recommended practice covering design, maintenance, inspection and mitigation of external corrosion on insulated and fireproofed equipment [3]."
+  },
+  {
+   "q": "Does wet insulation mean the pipe is corroded?",
+   "a": "No. Wet insulation raises the likelihood of corrosion but does not measure wall loss. Dry insulation does not rule out damage from earlier wetting either [1]."
+  },
+  {
+   "q": "How often must insulated pipelines be inspected for atmospheric corrosion?",
+   "a": "Under 49 CFR 195.583, hazardous liquid pipe exposed to the atmosphere onshore must be inspected at least once every 3 calendar years, not exceeding 39 months, with particular attention to pipe under thermal insulation [9]."
+  },
+  {
+   "q": "Does cathodic protection stop CUI on buried pipe?",
+   "a": "Do not rely on it. A NACE report summarized by PHMSA concluded that external cathodic protection of thermally insulated metal has generally been ineffective, and that the coating is the primary protection [8]."
+  }
+ ],
+ "references": [
+  {
+   "title": "Corrosion and Materials Degradation (MDPI) 2026: The Screening-Confirmation Gap in Corrosion Under Insulation Inspection",
+   "url": "https://www.mdpi.com/2624-5558/7/4/70"
+  },
+  {
+   "title": "Metals (MDPI) 2022: A Review of Corrosion under Insulation",
+   "url": "https://www.mdpi.com/2075-4701/12/4/561"
+  },
+  {
+   "title": "API: Recommended Practice 583, Corrosion Under Insulation and Fireproofing (scope and contents, first edition)",
+   "url": "https://www.api.org/~/media/files/publications/whats%20new/583%20e1%20pa.pdf"
+  },
+  {
+   "title": "Inspectioneering Journal: Corrosion Under Insulation of Chemical Plant Pressure Vessels",
+   "url": "https://inspectioneering.com/journal/2019-06-27/8529/corrosion-under-insulation-of-chemical-plant-pressure-vessels"
+  },
+  {
+   "title": "Insulation Outlook: Corrosion Under Insulation, Prevention Measures",
+   "url": "https://insulation.org/io/?p=7191"
+  },
+  {
+   "title": "Insulation Outlook: Corrosion Under Insulation, The Inspection Process",
+   "url": "https://insulation.org/io/articles/corrosion-under-insulation-the-inspection-process/"
+  },
+  {
+   "title": "Eddyfi Technologies: Corrosion Under Insulation, The 7 Inspection Methods",
+   "url": "https://blog.eddyfi.com/corrosion-under-insulation-the-7-inspection-methods-you-must-know-about"
+  },
+  {
+   "title": "PHMSA Advisory Bulletin ADB-2016-04, 81 FR 40398: Corrosion From Insulated Coatings on Buried Pipelines",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2016-06-21/pdf/2016-14651.pdf"
+  },
+  {
+   "title": "49 CFR 195.583: Monitoring atmospheric corrosion control (hazardous liquid pipelines)",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.583"
+  },
+  {
+   "title": "49 CFR 192.481: Atmospheric corrosion control, monitoring (gas pipelines)",
+   "url": "https://www.law.cornell.edu/cfr/text/49/192.481"
+  },
+  {
+   "title": "29 CFR 1910.119 (OSHA): Process safety management of highly hazardous chemicals",
+   "url": "https://www.law.cornell.edu/cfr/text/29/1910.119"
+  },
+  {
+   "title": "10 CFR 34.41: Conducting industrial radiographic operations",
+   "url": "https://www.law.cornell.edu/cfr/text/10/34.41"
+  },
+  {
+   "title": "National Insulation Association / P. Bock: Understanding Issues Surrounding Corrosion Under Insulation",
+   "url": "https://insulation.org/wp-content/uploads/sites/7/2016/11/Efficient-Design-to-Mitigate-CUI_2.pdf"
+  }
+ ],
+ "related": [
+  {
+   "label": "PEC screening for CUI",
+   "href": "/blog/pulsed-eddy-current-cui-screening"
+  },
+  {
+   "label": "Corrosion rate and remaining life calculator",
+   "href": "/tools/corrosion-rate-remaining-life"
+  },
+  {
+   "label": "Risk-based inspection and corrosion management",
+   "href": "/blog/rbi-corrosion-management"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "API 570 piping inspection",
+   "href": "/standards/api-570"
+  }
+ ]
+}

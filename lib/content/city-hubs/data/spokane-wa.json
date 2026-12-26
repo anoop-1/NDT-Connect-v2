@@ -1,0 +1,368 @@
+{
+ "slug": "spokane-wa",
+ "city": "Spokane",
+ "region": "Washington",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 8,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Spokane, WA: Aerospace Aluminum, Hydropower and Cross-Border Radiography Rules",
+ "metaTitle": "NDT Services in Spokane, WA: Aerospace, Hydro, Boilers",
+ "description": "NDT in Spokane: aluminum plate at Trentwood, carbon brakes, Avista dams, the 2026 boiler program change, and radiography rules for Washington and Idaho jobs.",
+ "quickAnswer": "NDT in Spokane is led by **aerospace materials and hydropower**. Kaiser's Trentwood mill rolls aircraft plate and uses ultrasonic inspection on it [1][3], Collins Aerospace makes carbon brakes [4], and Avista runs dams from downtown Spokane to Montana [5]. Two local rules matter. City boiler inspection moved to **Washington L&I on July 1, 2026** [10]. And a Washington radiography license does not by itself cover Idaho or Montana, which are under the NRC [12][13].",
+ "keyFacts": [
+  {
+   "label": "Aluminum plate",
+   "value": "Kaiser Trentwood: one of three US mills making heat-treated aerospace plate [1]"
+  },
+  {
+   "label": "Carbon brakes",
+   "value": "Collins Aerospace: 70,000 sq ft expansion begun August 2024 [4]"
+  },
+  {
+   "label": "Hydropower",
+   "value": "Long Lake 71 MW, Cabinet Gorge 263 MW, Noxon Rapids 488 MW [5]"
+  },
+  {
+   "label": "Boilers",
+   "value": "City program moved to Washington L&I on July 1, 2026 [10]"
+  },
+  {
+   "label": "Radiography",
+   "value": "Washington licenses its own users; Idaho and Montana are NRC territory [12]"
+  },
+  {
+   "label": "Pay",
+   "value": "Median $39.30 an hour for the technician group that includes NDT [16]"
+  }
+ ],
+ "industries": [
+  "Aluminum rolling",
+  "Aerospace components",
+  "Hydropower",
+  "Military aviation",
+  "Gas transmission",
+  "Boilers and pressure vessels"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "Three kinds of NDT work in one inland market",
+   "paragraphs": [
+    "Spokane is the industrial center of the Inland Northwest, and its NDT demand comes from three directions. **Aluminum and aerospace** is the largest: a rolling mill in Spokane Valley that makes aircraft plate, and a carbon brake plant on the West Plains [1][4]. **Hydropower** is the second. Dams run from downtown Spokane out into Idaho and Montana [5]. **Air Force tankers** at Fairchild are the third, although that inspection is done by airmen and not by contractors [8].",
+    "The work is different from the western side of the state. There are no shipyards or refineries here, so there is less hull gauging and turnaround work. Buyers more often need ultrasonic testing of thick aluminum, penetrant testing of machined parts, and crack and thickness checks on gates, penstocks and plant equipment.",
+    "Distance is the other local feature. Many jobs are a long drive away, some of them across a state line where the radiation rules change. Sort that out before the crew leaves."
+   ]
+  },
+  {
+   "id": "kaiser",
+   "h2": "Kaiser Trentwood: ultrasonic testing of aluminum plate",
+   "paragraphs": [
+    "Kaiser Aluminum's Trentwood mill in Spokane Valley makes plate and sheet for aerospace and general engineering [2]. A November 2025 report says it is one of three US mills making heat-treated aerospace plate, and that a $25 million furnace project had just been finished, taking investment there to about $415 million over 20 years [1].",
+    "Ultrasonic inspection is part of that investment. Kaiser staff told an ASM conference in 2007 that the program added new heat treat furnaces, a large stretcher and an advanced ultrasonic inspection system, with aerospace plate up to **8.5 inches** thick and general plate up to 10 inches [3].",
+    "Thick aluminum is a good ultrasonic material because sound travels through it with little loss. The aim is to find small inclusions, porosity and cracks before a customer machines most of the plate away. Local machine shops face the same question later. If a flaw turns up during machining, was it in the plate or made in the shop? Keep the mill's ultrasonic certificate with the job, record heat and plate numbers, and agree who pays for a re-test. The [UT near field calculator](/tools/ut-near-field) helps when you pick a probe for thin or near-surface work."
+   ]
+  },
+  {
+   "id": "brakes",
+   "h2": "Collins Aerospace carbon brakes",
+   "paragraphs": [
+    "Collins Aerospace broke ground in August 2024 on a $200 million expansion of its Spokane carbon brake plant. The company said it would add 70,000 square feet, half as much space again, and about 80 jobs [4]. We did not find a public notice that the whole expansion is finished.",
+    "Carbon-carbon brake discs do not suit magnetic particle testing and are porous, so penetrant can contaminate them. Through-transmission or air-coupled ultrasonics, radiography or computed tomography and careful visual checks are the methods usually discussed for this material. The manufacturer's own specification controls which are used. The steel and titanium parts of a brake assembly are more ordinary NDT work, such as magnetic particle, penetrant and eddy current testing.",
+    "Plant expansion also creates general inspection work: furnace and gas piping welds, vacuum equipment, lifting gear and structural steel."
+   ]
+  },
+  {
+   "id": "hydro",
+   "h2": "Dams on the Spokane and Clark Fork rivers",
+   "paragraphs": [
+    "Avista lists five developments on the Spokane River. They range from Upper Falls (10 MW) and Monroe Street (15 MW) in downtown Spokane to Nine Mile (26 MW) and Long Lake (71 MW), whose dam is 213 feet high and about 30 miles northwest of the city. Post Falls (15 MW) is in Idaho. On the Clark Fork, Cabinet Gorge in Idaho has 263 MW and Noxon Rapids in Montana has 488 MW [5].",
+    "Hydro plants need inspection in short windows when a unit is drained. Typical targets are cavitation damage and cracks on turbine runners, thickness loss in penstocks and scroll cases, shaft and coupling bolt cracks, and lifting beams and cranes. Several of these plants are very old. Post Falls has units that have run since 1908 [5], so material records may be thin. A hardness check and chemical analysis before weld repair can save a poor decision."
+   ]
+  },
+  {
+   "id": "gates",
+   "h2": "Spillway gates and the ten-year FERC report",
+   "paragraphs": [
+    "Federal guidance gives gate inspection a fixed rhythm. FERC's Tainter Gate Initiative began in 1998 after a radial gate failed at Folsom Dam. For gates whose failure could endanger people downstream, or cause a large uncontrolled change in reservoir level, the owner submits a detailed gate inspection report **every ten years**, or sooner if the regional engineer asks [6].",
+    "The guidance asks the team to look closely at each gate. It lists cracked welds, poor details, loose or non-matching bolts and rivets, the type and extent of corrosion, coatings, drainage, lifting parts and hoists. Members should be sorted into critical and non-critical using the structural analysis, and each team needs an engineer who can review that analysis [6].",
+    "It does not name one mandatory NDT method in the text we read. In practice the engineer picks the critical welds, a visual inspector works through them at arm's length, and magnetic particle or ultrasonic testing is used where a crack is suspected. An NDT company should ask for the critical member drawing first. Without it, crews test the easy welds and miss the ones that matter."
+   ]
+  },
+  {
+   "id": "pipelines",
+   "h2": "Gas transmission through Spokane County",
+   "paragraphs": [
+    "TC Energy's Gas Transmission Northwest line, built in 1961, crosses the region and passes under the Spokane River at Liberty Lake [7]. Federal regulators approved more capacity on the line in 2023 [7].",
+    "Pipeline NDT is mostly direct examination. An in-line tool reports a feature, a crew digs, and technicians clean the pipe, map corrosion, test for cracks with magnetic particle and measure remaining wall with ultrasonics. Operators require their own qualifications on top of NDT certification, so ask about those before pricing. Our [pipeline inspection techniques guide](/blog/pipeline-inspection-techniques) explains the methods."
+   ]
+  },
+  {
+   "id": "fairchild",
+   "h2": "Fairchild tankers and aerospace parts",
+   "paragraphs": [
+    "The 92nd Maintenance Squadron at Fairchild Air Force Base has its own nondestructive inspection section. A 2019 base article says it uses ultrasonic, fluorescent penetrant, magnetic particle, radiography and eddy current methods on KC-135 parts, and that the aim is to find cracks without taking the aircraft apart [8].",
+    "This matters to local employers mainly as a source of people. Airmen who leave with documented inspection hours can be a good fit for plate, brake or machine shop work. Their military training does not transfer as a certificate, however. The new employer has to review the records, fill any gaps and examine them under its own [written practice](https://atlantisndt.com/ndt-written-practice-development).",
+    "A planned aerospace composites center in the former Triumph plant near the airport is **not a source of work yet**. Its $48 million federal award was withdrawn in 2025, and a new application was turned down in late 2025 [9]."
+   ]
+  },
+  {
+   "id": "table",
+   "h2": "Methods by asset",
+   "paragraphs": [
+    "The customer's specification or the owner's engineer has the final say. Treat this as a list for the first phone call."
+   ],
+   "table": {
+    "caption": "Inland Northwest assets and NDT methods to discuss",
+    "head": [
+     "Asset",
+     "Looking for",
+     "Methods to discuss"
+    ],
+    "rows": [
+     [
+      "Thick aluminum plate",
+      "Inclusions, porosity, cracks",
+      "Immersion or contact UT, conductivity checks"
+     ],
+     [
+      "Machined aluminum parts",
+      "Surface cracks, laps, wrong temper",
+      "Penetrant, eddy current, conductivity"
+     ],
+     [
+      "Carbon brake discs",
+      "Delamination, density variation",
+      "UT, radiography or CT, visual"
+     ],
+     [
+      "Turbine runners and shafts",
+      "Cavitation, fatigue cracks",
+      "VT, MT or PT by alloy, UT of shafts and bolts"
+     ],
+     [
+      "Penstocks and scroll cases",
+      "Wall loss, weld cracks",
+      "UT thickness grid, VT, MT"
+     ],
+     [
+      "Spillway gates",
+      "Cracked welds, corrosion, loose fasteners",
+      "Close visual, MT, UT thickness"
+     ],
+     [
+      "Gas transmission pipe",
+      "Corrosion, cracking, dents",
+      "UT, MT, profile measurement"
+     ],
+     [
+      "Boilers and pressure vessels",
+      "Thinning, nozzle cracks",
+      "UT thickness, MT or PT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "boilers",
+   "h2": "A 2026 change: Spokane boilers moved to the state",
+   "paragraphs": [
+    "Until this summer the City of Spokane ran its own boiler inspection program. On **July 1, 2026** those duties passed to the Washington State Department of Labor & Industries. The state now handles permits, inspections, registrations and questions for boilers and pressure vessels in the city. Spokane kept its boiler operator licensing, so operators still need a city license [10].",
+    "If you own a boiler in the city, check that your contact details and object numbers moved across correctly. A state permit is needed before a boiler or unfired pressure vessel is installed, reinstalled or moved, and the owner is responsible for contacting the assigned inspector [11]. An NDT company can supply thickness and crack data for that visit, but it does not replace the inspector."
+   ]
+  },
+  {
+   "id": "radiography",
+   "h2": "Radiography across Washington, Idaho and Montana",
+   "paragraphs": [
+    "This is the rule most likely to catch out a Spokane job. **Washington is an NRC Agreement State. Idaho and Montana are not** [12]. A crew licensed by Washington can work in Spokane, yet needs NRC authorization for the same job in Post Falls, Coeur d'Alene or at Noxon Rapids. Washington's own rule says so: before using radioactive material at a temporary site in another state, get approval from that state, or from the NRC if it is not an Agreement State [13].",
+    "Federal rules offer a route. A company with a specific Agreement State license can work in non-Agreement States under a general license, subject to the conditions in 10 CFR 150.20 [14]. Read those conditions and file before you travel.",
+    "Coming the other way, an out-of-state licensee must notify Washington in writing at least three days before each entry and may work here for no more than 180 days in the approval year [13]. Radiographers in Washington also need two months of on-the-job training and certification from a recognized body [15]. If the timing does not work, ask whether the code allows [phased array ultrasonic testing](/services/phased-array-ut) instead."
+   ]
+  },
+  {
+   "id": "pay",
+   "h2": "NDT pay in Spokane",
+   "paragraphs": [
+    "Federal pay data place NDT specialists in a broader group of engineering technicians. In Spokane-Spokane Valley the 2025 median for that group is **$81,740 a year, or $39.30 an hour**. The middle half earn between $69,620 and $92,110 [16].",
+    "Washington as a whole is higher, with a median of $99,720 for the same group [16]. General inspectors and testers in Spokane have a median of $55,120 [17]. Use the numbers as a guide only, since none of them is an NDT-only survey. Our [salary guide](/learn/ndt-inspector-salary-guide) explains how level and method change pay."
+   ]
+  },
+  {
+   "id": "training",
+   "h2": "Where Spokane technicians train",
+   "paragraphs": [
+    "We found no dedicated NDT program at a college in Spokane. The full public program in Washington is at Clover Park Technical College in Lakewood, on the other side of the state. It offers a degree of eight quarters and certificates of two to three quarters in eddy current, magnetic particle and penetrant, radiographic and ultrasonic testing [18].",
+    "Because that means moving or a long commute, many local employers train people in-house and buy in the classroom part. The employer still has to certify. Aerospace shops commonly work to NAS 410, while general industrial firms usually follow SNT-TC-1A through a written practice [19]. Both are employer-based and differ from central schemes such as ISO 9712. See our [Spokane NDT training page](/training/spokane-wa) for more."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "Choosing a provider in the Inland Northwest",
+   "paragraphs": [
+    "Start with the furthest and hardest part of the job. If it is a gate on a remote dam, access and rescue planning matter more than the instrument. If it is aerospace plate, the reference block and the customer's approval matter most.",
+    "Questions worth asking:"
+   ],
+   "bullets": [
+    "Which states and which NRC approvals does your radioactive material license cover, and can I see them?",
+    "Do you have reference blocks in the same alloy and thickness range as my parts?",
+    "For aerospace work, which customer approvals or accreditations do you hold, and for which methods?",
+    "For dam work, who on the crew is trained for rope access or confined space?",
+    "How will you number welds, plates or gate members so the next inspection can be compared?",
+    "Who is your Level III, and will they review unusual indications the same day?"
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What NDT work is there in Spokane?",
+   "a": "Mostly aluminum and aerospace parts, hydroelectric equipment, gas pipeline digs, and boilers and pressure vessels. Ultrasonic, penetrant, magnetic particle and eddy current testing are the methods to look for first."
+  },
+  {
+   "q": "Who inspects boilers in the City of Spokane now?",
+   "a": "Washington L&I has done so since July 1, 2026. The city still licenses boiler operators [10]."
+  },
+  {
+   "q": "Can a Washington radiography company work in Coeur d'Alene?",
+   "a": "Not on its Washington license alone. Idaho is not an Agreement State, so the NRC has authority [12]. Federal reciprocity in 10 CFR 150.20 may apply if its conditions are met [14]."
+  },
+  {
+   "q": "How often are spillway gates inspected?",
+   "a": "Under FERC guidance, critical radial gates need a detailed inspection report every ten years, or more often if the regional engineer asks [6]. Owners also run their own routine checks."
+  },
+  {
+   "q": "Does Fairchild Air Force Base hire outside NDT companies?",
+   "a": "We could not confirm any contract. The base has its own inspection section in the 92nd Maintenance Squadron [8]. Contract opportunities would appear on federal procurement sites."
+  },
+  {
+   "q": "How much do NDT technicians earn in Spokane?",
+   "a": "The 2025 median for the federal group that includes NDT specialists is $81,740 a year [16]. Method count, aerospace qualification and travel all affect an offer."
+  },
+  {
+   "q": "Is there an NDT course in Spokane?",
+   "a": "We did not find a dedicated college program in the city. Clover Park Technical College in Lakewood has a degree and method certificates [18]."
+  }
+ ],
+ "references": [
+  {
+   "title": "Spokane Journal of Business: Kaiser completes $25M expansion at Trentwood (November 2025)",
+   "url": "https://www.spokanejournal.com/articles/17684-kaiser-aluminum-completes-25m-expansion-at-trentwood-facility"
+  },
+  {
+   "title": "Kaiser Aluminum: Locations",
+   "url": "https://www.kaiseraluminum.com/about-us/locations/"
+  },
+  {
+   "title": "ASM AeroMat 2007: Kaiser Aluminum investments for aerospace sheet and plate",
+   "url": "https://studio.m-anage.com/asm/aero07/techprogram/paper_16417.htm"
+  },
+  {
+   "title": "RTX: Collins Aerospace breaks ground on $200 million Spokane expansion (August 2024)",
+   "url": "https://www.rtx.com/news/news-center/2024/08/27/rtx-breaks-ground-on-$200-million-expansion-in-spokane-washington"
+  },
+  {
+   "title": "Avista: About our energy mix",
+   "url": "https://www.myavista.com/about-us/about-our-energy-mix"
+  },
+  {
+   "title": "FERC Engineering Guidelines, Chapter 14 Appendix L: Radial gate inspection reports",
+   "url": "https://www.ferc.gov/sites/default/files/2020-04/appendix-l.pdf"
+  },
+  {
+   "title": "The Spokesman-Review: Natural gas pipeline through Washington approved to expand (October 2023)",
+   "url": "https://www.spokesman.com/stories/2023/oct/19/natural-gas-pipeline-through-washington-approved-t/"
+  },
+  {
+   "title": "DVIDS: Non-destructive inspections Airmen keep KC-135 flying (Fairchild AFB)",
+   "url": "https://www.dvidshub.net/news/printable/369985"
+  },
+  {
+   "title": "Spokane Journal of Business: Aerospace tech hub director on lost funding (January 2026)",
+   "url": "https://www.spokanejournal.com/articles/17862-catching-up-with-patrick-mchail-american-aerospace-materials-manufacturing-center-tech-hub-director"
+  },
+  {
+   "title": "Washington L&I: About the Boiler Program",
+   "url": "https://lni.wa.gov/licensing-permits/boilers/about-the-boiler-program/"
+  },
+  {
+   "title": "Washington L&I: Boiler permits, fees and inspections",
+   "url": "https://lni.wa.gov/licensing-permits/boilers/permits-fees-inspections"
+  },
+  {
+   "title": "US NRC: Agreement States",
+   "url": "https://www.nrc.gov/agreement-states"
+  },
+  {
+   "title": "WAC 246-232-040: Reciprocal recognition of licenses",
+   "url": "https://lawfilesext.leg.wa.gov/Law/WAC/WAC%20246%20%20TITLE/WAC%20246%20-232%20%20CHAPTER/WAC%20246%20-232%20-040.htm"
+  },
+  {
+   "title": "10 CFR 150.20: Recognition of Agreement State licenses",
+   "url": "https://www.law.cornell.edu/cfr/text/10/150.20"
+  },
+  {
+   "title": "WAC 246-243-130: Radiographer training and certification",
+   "url": "https://lawfilesext.leg.wa.gov/Law/WAC/WAC%20246%20%20TITLE/WAC%20246%20-243%20%20CHAPTER/WAC%20246%20-243%20-130.htm"
+  },
+  {
+   "title": "O*NET OnLine: NDT specialist wages near Spokane (BLS 2025 data)",
+   "url": "https://www.onetonline.org/link/localwages/17-3029.01?zip=99201"
+  },
+  {
+   "title": "O*NET OnLine: Inspector and tester wages near Spokane (BLS 2025 data)",
+   "url": "https://www.onetonline.org/link/localwages/51-9061.00?zip=99201"
+  },
+  {
+   "title": "Clover Park Technical College: Nondestructive Testing",
+   "url": "https://www.cptc.edu/programs/ndt"
+  },
+  {
+   "title": "ASNT: Explaining employer-based certification programs",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Seattle",
+   "href": "/ndt-services/seattle-wa"
+  },
+  {
+   "name": "Tacoma",
+   "href": "/ndt-services/tacoma-wa"
+  },
+  {
+   "name": "Boise",
+   "href": "/ndt-services/boise-id"
+  },
+  {
+   "name": "Billings",
+   "href": "/ndt-services/billings-mt"
+  },
+  {
+   "name": "Portland",
+   "href": "/ndt-services/portland-or"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT training in Spokane",
+   "href": "/training/spokane-wa"
+  },
+  {
+   "label": "NDT services for aerospace",
+   "href": "/industries/aerospace"
+  },
+  {
+   "label": "UT near field calculator",
+   "href": "/tools/ut-near-field"
+  },
+  {
+   "label": "Calibration reminders",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Find NDT providers",
+   "href": "/find-providers"
+  }
+ ]
+}

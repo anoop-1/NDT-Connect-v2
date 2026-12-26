@@ -1,0 +1,348 @@
+{
+ "slug": "magnetic-particle-testing-vs-phased-array-ut",
+ "methodA": "Magnetic Particle Testing",
+ "methodB": "Phased Array Ultrasonic Testing",
+ "shortA": "MT",
+ "shortB": "PAUT",
+ "updated": "2026-12-25",
+ "title": "Magnetic Particle Testing vs Phased Array UT: Surface Cracks or the Whole Weld?",
+ "metaTitle": "MT vs PAUT: Magnetic Particle or Phased Array UT?",
+ "description": "MT vs PAUT for steel welds: measured crack detection rates, what each misses, equipment price drivers, matrix arrays, code status and when to use both.",
+ "quickAnswer": "Use **magnetic particle testing (MT)** to find cracks at or just below the surface of ferromagnetic steel, quickly and with simple equipment. Use **phased array ultrasonic testing (PAUT)** when flaws may be buried, when you need their depth and height, or when the client wants a stored image. MT shows where a crack meets the surface and how long it is there, but not how deep it goes. PAUT can show depth, but it can miss short surface cracks that MT finds easily. On critical steel welds the two are often specified together.",
+ "keyFacts": [
+  {
+   "label": "Coverage",
+   "value": "MT: surface and slightly below. PAUT: through the thickness, where the beam reaches."
+  },
+  {
+   "label": "Material",
+   "value": "MT: ferromagnetic only, so not austenitic stainless steel [1]. PAUT: most metals; coarse grain is difficult."
+  },
+  {
+   "label": "Result",
+   "value": "MT: visible powder indication giving position and length. PAUT: stored cross-section images with depth and height."
+  },
+  {
+   "label": "Tank car trial, 1 in cracks",
+   "value": "MT detected 54 and 81 percent for two companies; manual shear wave UT 34 and 77 percent [2]."
+  },
+  {
+   "label": "Equipment",
+   "value": "MT: yoke, particles, light. PAUT: multichannel instrument, array probes, wedges, encoder, software."
+  },
+  {
+   "label": "Qualification",
+   "value": "MT is its own method. PAUT is a technique within ultrasonic testing that needs extra training."
+  }
+ ],
+ "matrix": {
+  "caption": "Magnetic particle testing vs phased array ultrasonic testing on steel welds",
+  "rows": [
+   [
+    "Surface-breaking toe cracks",
+    "Strong, if the field crosses the crack",
+    "Possible with the right angles; short, shallow cracks are easily missed"
+   ],
+   [
+    "Buried lack of fusion, slag, cracks",
+    "Not detected",
+    "Strong when the beam faces the flaw"
+   ],
+   [
+    "Flaw depth and height",
+    "No",
+    "Yes, within the procedure's sizing error"
+   ],
+   [
+    "Flaw length",
+    "Seen directly on the surface",
+    "Measured from the encoded scan"
+   ],
+   [
+    "Austenitic stainless and nickel alloys",
+    "Not possible [1]",
+    "Possible with special probes and a demonstrated procedure"
+   ],
+   [
+    "Coatings",
+    "Thin coatings only; not suitable with thick paint [1]",
+    "Sound paint may stay if the procedure allows; loose paint must go"
+   ],
+   [
+    "Surface condition",
+    "Clean and fairly smooth [2]",
+    "Clean scanning strip on each side; spatter removed"
+   ],
+   [
+    "Permanent record",
+    "Photo or sketch",
+    "Encoded data file that can be re-analyzed"
+   ],
+   [
+    "Set-up",
+    "Minutes",
+    "Scan plan, calibration, coupling and encoder checks"
+   ],
+   [
+    "Fillet and small attachment welds",
+    "Good fit",
+    "Often restricted by geometry"
+   ],
+   [
+    "After the test",
+    "Clean off particles; demagnetize if required",
+    "Remove couplant; data analysis follows"
+   ],
+   [
+    "Skill needed",
+    "Field direction, lighting, interpretation",
+    "Set-up, scanning and a separate analysis skill"
+   ]
+  ]
+ },
+ "chooseA": [
+  "The part is carbon or low alloy steel and surface cracking is the concern.",
+  "You are checking fillet welds, attachment welds, lifting lugs or crane hooks.",
+  "You need to confirm that a crack has been completely ground out before welding.",
+  "The geometry gives no room to slide an ultrasonic probe.",
+  "You need results on the spot with little equipment."
+ ],
+ "chooseB": [
+  "The code or client requires volumetric examination of a butt weld.",
+  "Flaw height and depth are needed for a fracture mechanics assessment.",
+  "You want to replace radiography to avoid clearing the area, and the code allows it.",
+  "The far side or root cannot be reached for a surface test.",
+  "The inspection will be repeated and compared over years."
+ ],
+ "sections": [
+  {
+   "id": "how",
+   "h2": "What each method is looking at",
+   "paragraphs": [
+    "MT magnetizes the steel, usually with a hand-held yoke. A crack crossing the field forces some of the flux out of the surface, and iron particles gather there. The operator sees a line on the steel. TWI lists the attractions as speed, simplicity and immediate indications, and points out that surface flaws are the ones that concentrate stress most [1].",
+    "PAUT uses many small ultrasonic elements in one probe. By delaying each element slightly, the instrument steers and focuses the beam without moving the probe, and can sweep through a range of angles such as 40 to 70 degrees [3]. The echoes are drawn as a cross-section of the weld. An encoder ties each slice to a position along the joint.",
+    "So this is not a contest between an old method and a new one. MT answers whether there is a crack at this surface. PAUT answers what is inside this weld and how deep it sits."
+   ]
+  },
+  {
+   "id": "data",
+   "h2": "What measured detection rates show",
+   "paragraphs": [
+    "The US Federal Railroad Administration sponsored trials on panels cut from retired tank cars, with real fatigue cracks at the weld toes. Technicians from two companies used their own procedures [2]. The ultrasonic work was conventional shear wave, not phased array, so read it as a guide to ultrasound at the weld toe rather than a PAUT score."
+   ],
+   "table": {
+    "caption": "FRA tank car butt weld trials: combined detection rate by crack length, companies A and B [2]",
+    "head": [
+     "Crack length",
+     "MT, company A",
+     "MT, company B",
+     "Shear wave UT, company A",
+     "Shear wave UT, company B"
+    ],
+    "rows": [
+     [
+      "0.25 in",
+      "27%",
+      "38%",
+      "17%",
+      "35%"
+     ],
+     [
+      "0.50 in",
+      "39%",
+      "70%",
+      "25%",
+      "56%"
+     ],
+     [
+      "1.00 in",
+      "54%",
+      "81%",
+      "34%",
+      "77%"
+     ],
+     [
+      "2.00 in",
+      "68%",
+      "88%",
+      "43%",
+      "89%"
+     ],
+     [
+      "3.00 in",
+      "75%",
+      "91%",
+      "47%",
+      "93%"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "lessons",
+   "h2": "What to take from those numbers",
+   "paragraphs": [
+    "First, MT did better on short cracks in both companies. Ultrasound caught up or passed it only on long ones, and only for company B. Second, the two companies differed widely with the same method, most of all with ultrasound: 34 against 77 percent on 1 in cracks. Third, false calls matter: company B's higher MT score came with 68 false calls against 15 for company A, and the report warns that those results are skewed [2].",
+    "NASA's published standard sizes point the same way about conditions. For long shallow surface cracks in flat parts they assume 0.97 mm depth for MT and 0.76 mm for ultrasonics, which is close, but the standard cautions that the values may not hold for weldments [4]. A flat plate is kind to ultrasound. A weld toe, with a cap that reflects sound right beside the crack, is not.",
+    "A small 2026 university study used a phased array instrument directly against MT on 12 mm welds. It reported 98.7 percent detection of surface cracks for MT and 65.2 percent for ultrasound, with the order reversed for buried flaws: 94.8 percent for ultrasound against 5.3 percent [5]. Its surface cracks were machined slots, not natural fatigue cracks, so treat the direction as useful and the exact figures with caution."
+   ]
+  },
+  {
+   "id": "blind",
+   "h2": "Blind spots worth knowing before you specify",
+   "paragraphs": [
+    "Each method fails in predictable ways, which is why pairing them works."
+   ],
+   "bullets": [
+    "**MT, field direction:** a crack lying parallel to the field may not show. Magnetize in two directions at roughly right angles.",
+    "**MT, weak field:** TWI notes that it can be unclear whether the field is strong enough [1]. Use a field indicator, and see the [field strength tool](/tools/mt-field-strength).",
+    "**MT, false indications:** sharp changes in section and weld undercut hold particles without a crack. Interpretation is a skilled task [1].",
+    "**PAUT, near surface:** echoes from the wedge and the cap can hide a shallow crack on the scanning side.",
+    "**PAUT, orientation:** a flaw that is edge-on to every angle in the sweep returns little. Transverse cracks need a separate scan.",
+    "**PAUT, coupling loss:** a dry patch looks like clean steel. Coupling should be monitored and gaps rescanned.",
+    "**PAUT, coarse grain:** austenitic weld metal scatters and bends the beam. A carbon steel procedure does not transfer."
+   ]
+  },
+  {
+   "id": "matrix",
+   "h2": "Matrix array probes and conventional UT: where they fit",
+   "paragraphs": [
+    "People comparing these methods often meet two other terms. **Conventional UT** uses a probe with one fixed angle. Phased array covers several angles at once, and ASNT material describes electronic scanning as typically about ten times faster than a mechanically scanned single probe [3]. The physics in the steel is the same, so PAUT does not turn a poor beam direction into a good one. See [UT vs PAUT](/compare/ultrasonic-testing-vs-phased-array-ut) for that decision.",
+    "**Matrix array ultrasonic testing** uses elements arranged in a grid instead of a line. That lets the beam be skewed sideways as well as steered up and down. A manufacturer's demonstration found that holes drilled at different angles in a test block each showed best at a different skew setting [6]. This helps where access is limited or flaws are not parallel to the weld. Matrix probes cost more, need more channels and take longer to set up. Most weld work still uses linear arrays [3].",
+    "None of these variants changes the surface question. If toe cracking is the main risk in carbon steel, a yoke remains the direct way to look."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "Equipment price and inspection cost",
+   "paragraphs": [
+    "PAUT equipment prices are rarely published. The 2026 study used US$85,000 for its phased array system and US$15,000 for its MT equipment, and measured 4.5 m of weld per hour for ultrasound against 8.2 m per hour for MT [5]. That is one laboratory's figure, not a market price. A basic yoke kit is a far smaller purchase than a production bench, and phased array totals depend on channel count, probes, wedges, scanners, software and service.",
+    "For a hired inspection, equipment is only part of the cost. PAUT carries [procedure development](https://atlantisndt.com/consulting/ndt-technical-procedure-development), demonstration blocks, a scan plan and off-line analysis, so the first weld is expensive and the hundredth is not. MT has almost no fixed cost, but access and surface preparation repeat at every weld. Compare total price per accepted weld with the [cost estimator](/tools/inspection-cost-estimator), and read our [NDT inspection cost guide](/blog/ndt-inspection-cost-guide).",
+    "If you are weighing purchase against rental, count how many days a year the set would really be used, and add training and annual calibration. The [equipment tracker](/free-tools/equipment-tracker) can hold serial numbers, probes and due dates."
+   ]
+  },
+  {
+   "id": "codes",
+   "h2": "Codes: they are not interchangeable",
+   "paragraphs": [
+    "Fabrication codes usually assign surface methods and volumetric methods to different joints. MT does not satisfy a volumetric requirement, and PAUT does not automatically satisfy a surface one. Substitution needs a rule in the code or written agreement from the engineer.",
+    "Bridge work shows how recent the change is. PAUT entered the AWS D1.5 bridge welding code in the 2015 edition, in Annex K. A Purdue University researcher noted that its acceptance criteria were adapted from existing conventional ultrasonic criteria in AWS D1.1, that they were workmanship-based, and that PAUT and conventional UT could reject different flaws [7]. Check the edition named in your contract, because these rules have continued to develop.",
+    "In service, railroad tank car owners have an explicit choice. 49 CFR 180.509 allows structural integrity inspection by penetrant, radiographic, magnetic particle, ultrasonic or visual methods, or a combination [8]. The choice should follow the flaw expected at each weld, not only the cheapest option on the list."
+   ]
+  },
+  {
+   "id": "together",
+   "h2": "A practical sequence for using both",
+   "paragraphs": [
+    "On a carbon steel butt weld in a fatigue or sour service application, a sensible order is as follows. Check local procedure requirements first, since some alloys need a waiting period after welding before final examination, to allow delayed cracking to appear."
+   ],
+   "bullets": [
+    "Visual inspection of the finished weld, with the profile corrected where needed.",
+    "MT of the cap, toes and heat-affected zone on every accessible side.",
+    "Removal of particles and residue, so that the scanning surface is clean.",
+    "Encoded PAUT to the approved scan plan, including a transverse scan if cracks across the weld are possible.",
+    "PAUT sizing of any MT crack that will be assessed instead of removed.",
+    "MT of each excavation before repair welding, then both methods again after it."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Who should do the work",
+   "paragraphs": [
+    "Certification is method by method. An MT Level II cannot sign an ultrasonic report. A UT Level II is not automatically ready for phased array either: employers normally require added training, experience and a specific examination. Ask to see the PAUT endorsement, and separate evidence for the person who analyzes the data.",
+    "In both cases the employer certifies under its [written practice](https://atlantisndt.com/ndt-written-practice-development) in the SNT-TC-1A or CP-189 system, while ISO 9712 certificates come from an independent body. A Level III must approve the procedure, and [outsourced Level III](https://atlantisndt.com/consulting/ndt-consulting-level-iii) support is common for a company's first PAUT project. The [certification pathway tool](/tools/certification-pathway) outlines the steps.",
+    "When comparing bids, ask each contractor for a sample report on a similar joint. For MT it should state the field check, particle type and lighting. For PAUT it should show the scan plan, probe and wedge, calibration, coverage and any areas not scanned."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is PAUT better than magnetic particle testing?",
+   "a": "Not in general. PAUT is better for buried flaws and for measuring depth. MT is usually better, faster and cheaper for surface cracks in ferromagnetic steel."
+  },
+  {
+   "q": "Can phased array replace MT?",
+   "a": "Only if the governing code or client accepts it and the procedure has been demonstrated on surface cracks of the size that matters. Many specifications keep both."
+  },
+  {
+   "q": "Can MT tell how deep a crack is?",
+   "a": "No. It shows surface position and length. Use ultrasonics, or an electromagnetic crack-sizing technique, to estimate depth."
+  },
+  {
+   "q": "Does MT work on stainless steel?",
+   "a": "Not on austenitic grades such as 304 and 316, which are not ferromagnetic [1]. Use penetrant or eddy current for the surface. Ferritic and martensitic grades can usually be tested by MT."
+  },
+  {
+   "q": "What is the difference between phased array and conventional ultrasonic testing?",
+   "a": "Conventional probes send one fixed beam. Phased array steers and focuses beams electronically from many elements and displays cross-section images [3]. The sound behaves the same way in the steel."
+  },
+  {
+   "q": "How much does PAUT equipment cost?",
+   "a": "Suppliers quote by configuration. One 2026 study used US$85,000 for its system [5]. Ask for a price that includes probes, wedges, scanner, software, training and calibration."
+  },
+  {
+   "q": "What is matrix array ultrasonic testing?",
+   "a": "Phased array with elements in a two-dimensional grid. It can skew the beam sideways as well as change its angle, which helps with limited access and awkwardly oriented flaws [6]."
+  }
+ ],
+ "related": [
+  {
+   "label": "Magnetic particle testing method",
+   "href": "/methods/magnetic-particle-testing"
+  },
+  {
+   "label": "Phased array UT method",
+   "href": "/methods/phased-array-ut"
+  },
+  {
+   "label": "UT vs magnetic particle testing",
+   "href": "/compare/ultrasonic-testing-vs-magnetic-particle-testing"
+  },
+  {
+   "label": "Radiography vs phased array",
+   "href": "/compare/radiographic-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "Magnetic particle guide",
+   "href": "/blog/magnetic-particle-testing-complete-guide"
+  },
+  {
+   "label": "MT vs visual testing",
+   "href": "/compare/magnetic-particle-testing-vs-visual-testing"
+  }
+ ],
+ "references": [
+  {
+   "title": "TWI: Advantages and disadvantages of magnetic particle inspection",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-are-the-advantages-and-disadvantages-of-magnetic-particle-inspection-mpi-in-non-destructive-examination-nde"
+  },
+  {
+   "title": "Federal Railroad Administration, DOT/FRA/ORD-16/13: Probability of Detection Evaluation Results for Railroad Tank Cars (PDF)",
+   "url": "https://rosap.ntl.bts.gov/view/dot/31185/dot_31185_DS1.pdf"
+  },
+  {
+   "title": "ASNT: An Introduction to Phased Array Ultrasonic Testing",
+   "url": "https://www.asnt.org/standards-publications/blog/ndt-overview-an-introduction-to-phased-array-ultrasonic-testing"
+  },
+  {
+   "title": "NASA-STD-5009C: Nondestructive Evaluation Requirements for Fracture-Critical Metallic Components (PDF)",
+   "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/C/0/2023-08-03-NASA-STD-5009C-Approved.pdf"
+  },
+  {
+   "title": "World Journal of Advanced Engineering Technology and Sciences, 2026: Evaluation of ultrasonic and magnetic particle testing for weld defect detection (PDF)",
+   "url": "https://wjaets.com/sites/default/files/fulltext_pdf/WJAETS-2026-0480.pdf"
+  },
+  {
+   "title": "Eddyfi Technologies: Maximizing the use of matrix array probes",
+   "url": "https://blog.eddyfi.com/en/maximizing-the-use-of-matrix-array-probes-with-capture-software"
+  },
+  {
+   "title": "Purdue University: Inspection of Steel Bridge Welds Using Phased Array Ultrasonic Testing (dissertation abstract)",
+   "url": "https://docs.lib.purdue.edu/dissertations/AAI30501931"
+  },
+  {
+   "title": "LII: 49 CFR 180.509, Requirements for inspection and test of specification tank cars",
+   "url": "https://www.law.cornell.edu/cfr/text/49/180.509"
+  }
+ ]
+}

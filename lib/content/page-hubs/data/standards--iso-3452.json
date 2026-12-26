@@ -1,0 +1,375 @@
+{
+ "slug": "standards--iso-3452",
+ "path": "/standards/iso-3452",
+ "section": "standards",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "NDT standards",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "ISO 3452 Penetrant Testing: All Six Parts, Sensitivity Levels and Product Codes",
+ "metaTitle": "ISO 3452 Penetrant Testing: Parts, Levels and Codes",
+ "description": "ISO 3452 explained: what each of the six parts covers, latest editions, product codes such as IAa Level 2, sensitivity levels, and how ISO 23277 fits.",
+ "quickAnswer": "**ISO 3452** is a six-part series on penetrant testing, not a single document [3]. **Part 1** gives the test method, **Part 2** covers testing of the penetrant materials, **Part 3** the reference blocks, **Part 4** equipment, and **Parts 5 and 6** work above 50 °C and below 10 °C [3]. The latest editions we found listed are **ISO 3452-1:2021** and **ISO 3452-2:2021** [5][6]. Part 1 says it is not intended for acceptance criteria [1]. For welds, limits usually come from **ISO 23277** [4].",
+ "keyTakeaways": [
+  "Cite the part you mean. “PT to ISO 3452” leaves the reader guessing [3].",
+  "A code such as “IAa Level 2” names the penetrant type, removal method, developer and sensitivity [1].",
+  "Fluorescent systems have five sensitivity levels; color contrast systems have two [2].",
+  "Penetration time must be 5 to 60 minutes and never less than the maker recommends for the required sensitivity [1].",
+  "For welds, order an ISO 23277 acceptance level by number; level 1 is the strictest of three [4]."
+ ],
+ "sections": [
+  {
+   "id": "parts",
+   "h2": "The six parts of ISO 3452",
+   "paragraphs": [
+    "Most confusion about this standard comes from treating it as one document. Each part has its own date and its own user. An inspector lives in Part 1. A penetrant manufacturer lives in Part 2. The person who checks the process each day needs Part 3.",
+    "Our own earlier page described ISO 3452 as if it were a single standard. The table sets out the series, with dates taken from the previews and from the public catalogs of the Swedish, British and Estonian standards bodies.",
+    "Editions change, so check your supplier's catalog before you order. **This guide uses public previews and does not replace the purchased parts.**"
+   ],
+   "table": {
+    "caption": "The ISO 3452 series and the latest edition we found listed",
+    "head": [
+     "Part",
+     "Subject",
+     "Edition found",
+     "Who needs it"
+    ],
+    "rows": [
+     [
+      "ISO 3452-1",
+      "General principles: the test method [1]",
+      "2021 [5]",
+      "Inspectors and procedure writers"
+     ],
+     [
+      "ISO 3452-2",
+      "Testing of penetrant materials [2]",
+      "2021 [6]",
+      "Manufacturers, laboratories and buyers of consumables"
+     ],
+     [
+      "ISO 3452-3",
+      "Reference test blocks [3]",
+      "2013 [3]",
+      "Process control staff"
+     ],
+     [
+      "ISO 3452-4",
+      "Equipment [3]",
+      "1998 [7]",
+      "Buyers of penetrant lines and lamps"
+     ],
+     [
+      "ISO 3452-5",
+      "Testing above 50 °C [3]",
+      "2008 [8]",
+      "Hot plant work"
+     ],
+     [
+      "ISO 3452-6",
+      "Testing below 10 °C [3]",
+      "2008 [9]",
+      "Cold site work"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "changes",
+   "h2": "What changed in the 2021 editions",
+   "paragraphs": [
+    "For Part 1, the listed changes from 2013 are a clearer explanation of the product family, a new “no developer” procedure and a general technical update [1]. Part 2 lists corrected tables, changes to the sensitivity and personnel clauses, a revised washability test and removal of a former annex [2].",
+    "If your procedure still cites ISO 3452-1:2013, compare the product family wording first. The clause explains that a family can include products from different makers, but the combination must be type tested to Part 2 [1]. Mixing one supplier's penetrant with another's developer is therefore a decision that needs evidence.",
+    "National versions carry prefixes such as BS EN, DIN EN or NF EN. Match the year as well as the number."
+   ]
+  },
+  {
+   "id": "scope",
+   "h2": "What penetrant testing to Part 1 can and cannot find",
+   "paragraphs": [
+    "Part 1 covers discontinuities open to the surface, such as cracks, laps, folds, porosity and lack of fusion, viewed in white light or UV-A at 365 nm. It is mainly used on metals. Other materials are possible if the chemicals do not attack them and they are not too porous [1].",
+    "The limits follow from that. A flaw that does not reach the surface will not show. Neither will a crack smeared shut by grinding or filled with paint. Magnetic steel may be better served by magnetic particle testing; our [MT versus PT comparison](/compare/magnetic-particle-testing-vs-penetrant-testing) goes through the choice.",
+    "Part 1 also says it gives no advice on whether a given test system suits a particular job [1]. That decision belongs to the procedure writer."
+   ]
+  },
+  {
+   "id": "codes",
+   "h2": "How to read a product code such as IAa Level 2",
+   "paragraphs": [
+    "Part 1 builds a short designation from the penetrant type, the way excess penetrant is removed, the developer form and the sensitivity level. Its own example is “product family ISO 3452-2, IAa Level 2”: fluorescent penetrant, water removal, dry powder developer, sensitivity level 2 [1].",
+    "Read it from left to right. The Roman numeral is the dye: I for fluorescent, II for color contrast, III for dual purpose. The capital letter is the removal method, and the small letter is the developer [1][2]. The full key is in the standard. The four codes below cover much of what a buyer will meet; the notes on use are ours.",
+    "Developer codes d and e are easy to mix up. Both are solvent-based, but d belongs with fluorescent penetrants and e with the other two types. Form g, no developer, is limited to fluorescent penetrants, and a development time is still needed [1]."
+   ],
+   "table": {
+    "caption": "Four designations decoded, with typical uses (our notes)",
+    "head": [
+     "Code",
+     "What is in the kit",
+     "Where it tends to suit"
+    ],
+    "rows": [
+     [
+      "IICe",
+      "Red dye, solvent wipe, solvent-based spray developer",
+      "Site welds and small areas with no water or dark booth"
+     ],
+     [
+      "IIAe",
+      "Red dye, water removal, solvent-based spray developer",
+      "Larger welds and castings with a water supply"
+     ],
+     [
+      "IAa",
+      "Fluorescent dye, water removal, dry powder",
+      "Batches of parts on a workshop line"
+     ],
+     [
+      "IDa",
+      "Fluorescent dye, hydrophilic emulsifier, dry powder",
+      "Fine flaws on smooth machined parts, with close control of emulsifier time"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "levels",
+   "h2": "Sensitivity levels under ISO 3452-2",
+   "paragraphs": [
+    "Fluorescent systems are graded 1/2 (very low), 1 (low), 2 (medium), 3 (high) and 4 (ultra-high). Level 1/2 applies only to water-washable products. Color contrast systems have just two grades, 1 (normal) and 2 (high). A dual-purpose product has no fluorescent level, though it may be classed as color contrast [2].",
+    "**The two scales are not the same scale.** Color contrast level 2 and fluorescent level 2 are set in different ways. Fluorescent grades are defined against reference products. Color contrast grades are defined with the Type 1 block from Part 3 [2]. Always write the type next to the level.",
+    "Part 2 also separates **penetrant baseline sensitivity**, which holds only with the designated remover, from **product family sensitivity**, which holds only for the complete set tested [2]. When you read a certificate, check which one it claims.",
+    "Higher is not always better. Part 1 warns that a high sensitivity penetrant on a rough surface may give a less sensitive test than a lower one, because the background gets in the way [1]."
+   ]
+  },
+  {
+   "id": "sequence",
+   "h2": "The test sequence, step by step",
+   "paragraphs": [
+    "Part 1 sets out a continuous process with no undue delay between stages. If the process parameters are not met, the surface has to be cleaned and processed again [1].",
+    "The free [PT dwell time tool](/tools/pt-dwell-time) helps with planning. The penetrant maker's data sheet and your approved procedure decide the actual time."
+   ],
+   "bullets": [
+    "**Prepare and preclean.** Remove scale, rust, oil, paint and water. Mechanical cleaning can close a crack, so etching may be needed afterward.",
+    "**Dry.** No water or solvent may remain on the surface or in the discontinuities.",
+    "**Check temperature.** Materials, surface and surroundings must be within 10 °C to 50 °C. Outside that range use Part 5 or Part 6.",
+    "**Apply penetrant** by spray, brush, flood, dip or immersion, and keep the surface wet for the full time.",
+    "**Wait.** Between 5 and 60 minutes, as fixed in the written procedure.",
+    "**Remove the excess.** With solvent, wipe with a dry lint-free cloth first, then one lightly moistened. Spraying solvent straight on the part needs technical approval and agreement.",
+    "**Develop, inspect and record.**",
+    "**Clean again** and protect against corrosion where needed."
+   ]
+  },
+  {
+   "id": "blocks",
+   "h2": "Reference blocks in Part 3",
+   "paragraphs": [
+    "The two block types do different jobs [3].",
+    "**Type 1** is a set of four nickel-chrome plated panels, each with a different plating thickness and with cracks made by stretching the panel. The full set serves fluorescent systems, and only the two thickest platings are used for color contrast [3]. This is the block for sensitivity.",
+    "**Type 2** is a single panel for routine checks. One half is plated and has five star-shaped defects. The other half has areas of set roughness [3], which are useful for seeing how well the penetrant rinses off.",
+    "Use the Type 2 panel in the same way each time, with the same dwell and rinse, and compare the result with a stored photograph. Clean it well afterward, since dried penetrant left in the stars makes a healthy process look weak."
+   ]
+  },
+  {
+   "id": "acceptance",
+   "h2": "Acceptance: choosing an ISO 23277 level for welds",
+   "paragraphs": [
+    "Part 1 finds and describes. It does not accept or reject [1]. For metallic welds the companion is ISO 23277:2015, which sets three acceptance levels for indications, with level 1 the strictest [4]. We do not reprint its limits here. Buy the standard and take them from the current text.",
+    "What you measure is the indication, not the flaw beneath it. Long, narrow indications are treated as linear and judged more strictly at levels 1 and 2 than rounded ones. Adjacent parent metal is part of the test area, not only the weld bead [4].",
+    "Surface finish should drive the choice as much as the design does. The standard's recommendations tie the strictest level to a fine surface, and the most lenient to a general as-welded one [4]. The suffix **X**, as in “2X”, means that all linear indications are evaluated to level 1. The standard cautions that the chance of detecting the smaller ones may be low [4].",
+    "Grouped indications are not covered [4]. If clusters matter on your product, write a rule into the order."
+   ],
+   "table": {
+    "caption": "Choosing a level: practical questions (our guidance)",
+    "head": [
+     "Your situation",
+     "Sensible starting point",
+     "Action before testing"
+    ],
+    "rows": [
+     [
+      "The design code names a level",
+      "Use that level",
+      "Check that the surface can support it"
+     ],
+     [
+      "Critical weld, ground or machined smooth",
+      "Level 1",
+      "Agree fluorescent or high-sensitivity color contrast products"
+     ],
+     [
+      "General fabrication with a tidy cap",
+      "Level 2",
+      "Remove spatter and blend sharp ripples"
+     ],
+     [
+      "General fabrication, but no linear flaws wanted",
+      "Level 2X",
+      "Improve the surface first, or small lines may be missed"
+     ],
+     [
+      "Rough as-welded surface, low consequence",
+      "Level 3",
+      "Ask whether visual testing alone would serve"
+     ],
+     [
+      "Clusters or pores in groups are a concern",
+      "Any level plus a written rule",
+      "Define group size and spacing in the order"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "example",
+   "h2": "Worked example: when two short lines become one",
+   "paragraphs": [
+    "A stainless butt weld is tested to ISO 23277 level 2, where the public preview shows a limit of **4 mm** for a linear indication [4]. The inspector finds two marks in line, one 2.5 mm long and one 1.5 mm long, with a 1 mm gap.",
+    "Taken alone, each is under the limit. But the standard treats indications roughly in line as one when the gap is shorter than the smaller of them [4]. Adding the marks and the gap gives 2.5 + 1 + 1.5 = 5 mm, so the weld is not acceptable at level 2.",
+    "Now widen the gap to 2 mm. It is no longer shorter than the smaller mark, so each is judged separately and both pass. This is why the report needs positions as well as lengths. Counting the gap in the total is our reading of “single, continuous indication”; confirm it in your procedure."
+   ]
+  },
+  {
+   "id": "us",
+   "h2": "ISO 3452 compared with US practice",
+   "paragraphs": [
+    "US aerospace and defense work normally follows ASTM E1417 with materials qualified to AMS 2644. NASA's Johnson Space Center specification is a public example: it calls for ASTM E1417, limits materials to the AMS 2644 qualified products list, and uses only fluorescent penetrant of level 3 or 4 for final inspection of flight hardware [10].",
+    "The names look alike. NASA's specification also uses Type I and Type II and levels 1/2 to 4 [10]. Do not take that as proof of equivalence. The approval route, product lists and process checks are separate, so a product with an AMS 2644 listing needs its own ISO 3452-2 evidence if the order asks for it.",
+    "Acceptance differs as well. By default NASA rejects every linear indication, whatever its length [10], while ISO 23277 allows short ones up to a limit set by the level [4]. Read more in our pages on [ASTM E1417](/standards/astm-e1417), [ASTM E165](/standards/astm-e165) and [AMS 2644](/standards/ams-2644).",
+    "Personnel rules differ too. Part 1 recommends certification to ISO 9712 or an equivalent formalized system [1]. NASA asks for NAS 410, or SNT-TC-1A on lower class hardware [10]. The first is third-party certification and the others are employer-based."
+   ]
+  },
+  {
+   "id": "order",
+   "h2": "Writing the order and checking the report",
+   "paragraphs": [
+    "A workable clause might read: “Penetrant testing to ISO 3452-1:2021, product family IICe Level 2, on all accessible weld surfaces after final grinding. Acceptance to ISO 23277:2015 level 2X.” Change each item to suit your product and design code.",
+    "For stainless steel, nickel alloys and titanium, ask whether low sulfur and halogen products are needed. Part 2 has tests for these contents on products sold with that label [2]. Keep batch certificates with the job file, and log lamp, meter and panel dates in the [equipment tracker](/free-tools/equipment-tracker).",
+    "When the report arrives, look for:"
+   ],
+   "bullets": [
+    "Part and edition of the standard.",
+    "Product names, batch numbers and full designation with level.",
+    "Surface condition and temperature.",
+    "Penetration and development times.",
+    "Viewing conditions and the meter used.",
+    "Size, type and position of recorded indications.",
+    "Acceptance standard, result, and inspector's certification."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is ISO 3452?",
+   "a": "It is the international series of standards for penetrant testing. It has six parts, covering the method, materials, reference blocks, equipment, and testing at high and low temperatures [3]."
+  },
+  {
+   "q": "What is the latest edition of ISO 3452-1?",
+   "a": "The latest we found listed is ISO 3452-1:2021, which replaced the 2013 edition [5]. Confirm with your standards supplier before ordering."
+  },
+  {
+   "q": "What does ISO 3452-2 cover?",
+   "a": "It gives requirements and test procedures for type testing and batch testing of penetrant materials, from 10 °C to 50 °C [2]. It also defines the sensitivity levels."
+  },
+  {
+   "q": "Does ISO 3452 include acceptance criteria?",
+   "a": "Part 1 says it is not intended for acceptance criteria [1]. For welds, ISO 23277 provides acceptance levels [4]. For other products, use the product standard or drawing."
+  },
+  {
+   "q": "What penetration time does ISO 3452-1 require?",
+   "a": "Between 5 and 60 minutes, and not less than the manufacturer recommends for the required sensitivity. The written procedure must state the time [1]."
+  },
+  {
+   "q": "Can penetrant testing be done below 10 °C?",
+   "a": "Yes, but under ISO 3452-6, which covers low temperatures and how to qualify suitable products [9]. Above 50 °C, use ISO 3452-5, which the British catalog marks as current but under review [8]."
+  },
+  {
+   "q": "Is ISO 3452 the same as ASTM E1417?",
+   "a": "No. They describe the same method and share some terms, but qualification, controls and contract acceptance differ. Follow the one your order names."
+  }
+ ],
+ "references": [
+  {
+   "title": "ISO 3452-1:2021, public preview hosted by iTeh Standards",
+   "url": "https://cdn.standards.iteh.ai/samples/75696/3be573db3e0943f5b96acc492ad6c0fb/ISO-3452-1-2021.pdf"
+  },
+  {
+   "title": "ISO 3452-2:2021, public preview hosted by iTeh Standards",
+   "url": "https://cdn.standards.iteh.ai/samples/75697/b0efcdf972d24bbaa86fafa69fe8e0d0/ISO-3452-2-2021.pdf"
+  },
+  {
+   "title": "ISO 3452-3:2013, public preview hosted by the Swedish Institute for Standards (SIS)",
+   "url": "https://www.sis.se/api/document/preview/916766/"
+  },
+  {
+   "title": "ISO 23277:2015, public preview hosted by iTeh Standards",
+   "url": "https://cdn.standards.iteh.ai/samples/62315/b01129ca462943f5b31e848a626012b8/ISO-23277-2015.pdf"
+  },
+  {
+   "title": "Swedish Institute for Standards (SIS): SS-EN ISO 3452-1:2021 listing",
+   "url": "https://www.sis.se/en/produkter/testing/nondestructive-testing/ss-en-iso-3452-12021/"
+  },
+  {
+   "title": "BSI Knowledge (UK): BS EN ISO 3452-2:2021 listing",
+   "url": "https://knowledge.bsigroup.com/products/non-destructive-testing-penetrant-testing-testing-of-penetrant-materials-3"
+  },
+  {
+   "title": "Estonian Centre for Standardisation and Accreditation: ISO 3452-4:1998 listing",
+   "url": "https://www.evs.ee/en/iso-3452-4-1998"
+  },
+  {
+   "title": "BSI Knowledge (UK): BS EN ISO 3452-5:2008 listing",
+   "url": "https://knowledge.bsigroup.com/products/non-destructive-testing-penetrant-testing-penetrant-testing-at-temperatures-higher-than-50-degrees-c"
+  },
+  {
+   "title": "Estonian Centre for Standardisation and Accreditation: ISO 3452-6:2008 listing",
+   "url": "https://www.evs.ee/en/iso-3452-6-2008"
+  },
+  {
+   "title": "NASA Johnson Space Center: PRC-6506 Rev. F, Process Specification for Liquid Penetrant Inspection",
+   "url": "https://www.nasa.gov/wp-content/uploads/2023/03/prc-6506-current.pdf"
+  }
+ ],
+ "related": [
+  {
+   "label": "Penetrant testing method guide",
+   "href": "/methods/penetrant-testing"
+  },
+  {
+   "label": "Complete guide to penetrant testing",
+   "href": "/pillars/penetrant-testing-complete-guide"
+  },
+  {
+   "label": "ASTM E1417: liquid penetrant testing",
+   "href": "/standards/astm-e1417"
+  },
+  {
+   "label": "AMS 2644: penetrant materials",
+   "href": "/standards/ams-2644"
+  },
+  {
+   "label": "ISO 5817: weld quality levels",
+   "href": "/standards/iso-5817"
+  },
+  {
+   "label": "PT dwell time tool",
+   "href": "/tools/pt-dwell-time"
+  }
+ ]
+}

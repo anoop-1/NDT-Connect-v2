@@ -1,0 +1,418 @@
+{
+ "slug": "standards--api-570",
+ "path": "/standards/api-570",
+ "section": "standards",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Inspection codes",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "API 570 Piping Inspection Code: Scope, Classes, Intervals and Inspector Requirements",
+ "metaTitle": "API 570 Piping Inspection Code: Intervals and Checklist",
+ "description": "API 570 explained: in-service piping scope, 5th edition, Class 1 to 4 inspection intervals, a worked remaining-life example, NDT methods and a checklist.",
+ "quickAnswer": "**API 570, Piping Inspection Code**, covers the in-service inspection, rating, repair and alteration of metallic piping systems and their pressure-relieving devices [1][2]. It is for piping inside refineries, chemical plants and similar facilities, **not cross-country pipelines**. The exam edition for 2026 is the **5th, dated February 2024** [3]. A widely published summary gives maximum thickness intervals of 5 years for Class 1 and 10 years for Classes 2 and 3, or half the remaining life if that is shorter [4].",
+ "keyTakeaways": [
+  "The title is Piping Inspection Code. It is often misquoted as \"Pipeline Inspection Code\".",
+  "Intervals come from two limits, the service class and the remaining life; the shorter one wins [4].",
+  "OSHA and EPA require process piping to be inspected using recognized good practice and to be documented [5][6].",
+  "An API 570 inspector certificate and an NDT Level II certificate are different things, and most programs need both.",
+  "Average corrosion rates can hide one fast-thinning component, as a 2012 refinery pipe rupture showed [7]."
+ ],
+ "sections": [
+  {
+   "id": "covers",
+   "h2": "What API 570 covers",
+   "paragraphs": [
+    "The code starts where construction ends. New process piping is normally built to [ASME B31.3](/standards/asme-b31-3). Once it is in service, API 570 gives the owner a way to inspect it, work out how long it can stay in service, and control repairs, alterations and rerating.",
+    "The scope is metallic piping systems and the relief devices that protect them [2]. API names the refining and petrochemical industries as the main users [2]. Terminals, gas plants and chemical sites often adopt it too.",
+    "API 570 tells you what must be managed. API RP 574 gives the practical guidance on inspecting pipe, valves and fittings [2]. API RP 571 describes the damage mechanisms, and API RP 578 covers material verification; all are on the current inspector exam list [3]."
+   ]
+  },
+  {
+   "id": "pipeline",
+   "h2": "Piping or pipeline: use the right rules",
+   "paragraphs": [
+    "Many people reach this page looking for oil pipeline inspection. The difference matters because the wrong standard means the wrong legal duties.",
+    "A transmission pipeline crossing open country falls under the US Department of Transportation. In-line inspection tools (smart pigs), class locations and high consequence areas belong to that system, not to API 570. A terminal or midstream site can contain both, with the change of jurisdiction at a particular valve or flange. Have the owner mark that point on the drawings."
+   ],
+   "table": {
+    "caption": "Which document fits which job",
+    "head": [
+     "Job",
+     "Start with"
+    ],
+    "rows": [
+     [
+      "Inspecting process piping in a plant",
+      "API 570"
+     ],
+     [
+      "Building new process piping",
+      "[ASME B31.3](/standards/asme-b31-3)"
+     ],
+     [
+      "Welding a transmission pipeline",
+      "[API 1104](/standards/api-1104)"
+     ],
+     [
+      "Inspecting an operating oil or gas pipeline",
+      "DOT rules, 49 CFR Parts 192 and 195; see [pipeline inspection techniques](/blog/pipeline-inspection-techniques)"
+     ],
+     [
+      "Inspecting a pressure vessel",
+      "[API 510](/standards/api-510)"
+     ],
+     [
+      "Inspecting a storage tank",
+      "[API 653](/standards/api-653)"
+     ],
+     [
+      "Judging a flaw or thin area",
+      "[API 579](/standards/api-579)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "edition",
+   "h2": "Current edition: what changed in the 5th",
+   "paragraphs": [
+    "API announced the 5th edition of API 570 together with the 5th edition of RP 574 [2]. API's exam sheet dates both February 2024 and lists an Addendum 1 to RP 574 from March 2025 [3].",
+    "API highlights three changes in API 570: a defined role for an Inspection Supervisor, stronger requirements for relief devices, and rules for reviewing repair recommendations and deferring their due dates [2]. The third deserves attention. If your site has overdue repair recommendations, check how each deferral was reviewed and approved.",
+    "Reseller listings also show an addendum to API 570 itself dated October 2025. We could not confirm its content from API, so check the API store before buying."
+   ]
+  },
+  {
+   "id": "law",
+   "h2": "Is API 570 a legal requirement?",
+   "paragraphs": [
+    "API 570 is a voluntary code. In the United States it usually becomes binding through process safety rules. OSHA's PSM standard covers piping systems including valves. It requires inspections and tests that follow recognized and generally accepted good engineering practices, at a frequency consistent with manufacturers' recommendations, good practice and operating experience [5]. EPA's Risk Management Program rule has parallel wording [6].",
+    "Neither passage names API 570. In practice it is the document most US sites use to show they meet that duty. Some states go further: California's petroleum safety orders for drilling and production require an authorized piping inspector as defined in API 570, citing an older edition [8]. If a rule names an edition, follow that rule and ask the regulator before using a newer one."
+   ]
+  },
+  {
+   "id": "classes",
+   "h2": "Piping service classes 1 to 4",
+   "paragraphs": [
+    "Every circuit is given a class based mainly on what happens if it leaks. California's regulation publishes class descriptions that are free to read, and they make a good introduction [8].",
+    "The class belongs to the circuit, not to the whole unit. Review it when the fluid, temperature or nearby occupancy changes."
+   ],
+   "table": {
+    "caption": "Class descriptions in California Title 8, Section 6533 [8]",
+    "head": [
+     "Class",
+     "Description",
+     "Examples given"
+    ],
+    "rows": [
+     [
+      "1",
+      "A leak would cause an immediate emergency",
+      "Flammables that may auto-refrigerate, hydrogen sulfide above 3%, hydrofluoric acid, piping over public roads or waterways"
+     ],
+     [
+      "2",
+      "Hydrocarbons that vaporize slowly, and other hazardous services",
+      "Strong acids and caustics, hydrogen, fuel gas, natural gas"
+     ],
+     [
+      "3",
+      "Flammable liquids that do not significantly vaporize",
+      "Potentially harmful to tissue but in remote areas"
+     ],
+     [
+      "4",
+      "Minimal risk",
+      "Low-pressure water, lube oil"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "intervals",
+   "h2": "API 570 inspection intervals, including Class 1 hydrocarbon service",
+   "paragraphs": [
+    "For a Class 1 hydrocarbon circuit at a refinery or midstream site, plan on both a thickness survey and an external visual inspection at least every five years. Shorten the thickness interval if half the remaining life is less [4].",
+    "Guides disagree on some entries. At least one online guide lists 10 years for Class 1 thickness readings [9], and California's drilling and production rule allows Class 3 up to 15 years [8]. Take the final value from Table 1 of your own copy, which the API exam outline identifies as the interval table [10].",
+    "**Corrosion under insulation** needs its own plan. External visual inspection alone cannot see under sound-looking jacketing, so the program should set how much insulation is removed or examined by NDT. We did not find an open source for the current percentages, so none are quoted here. Our [CUI guide](/blog/corrosion-under-insulation-guide) explains where to look first."
+   ],
+   "table": {
+    "caption": "Published summary of maximum intervals [4]",
+    "head": [
+     "Class",
+     "Thickness measurement",
+     "External visual"
+    ],
+    "rows": [
+     [
+      "1",
+      "5 years or half remaining life",
+      "5 years"
+     ],
+     [
+      "2",
+      "10 years or half remaining life",
+      "5 years"
+     ],
+     [
+      "3",
+      "10 years or half remaining life",
+      "10 years"
+     ],
+     [
+      "4",
+      "Optional",
+      "Optional"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "life",
+   "h2": "Worked example: remaining life and next inspection",
+   "paragraphs": [
+    "The arithmetic is simple. The judgment lies in picking the right corrosion rate."
+   ],
+   "bullets": [
+    "Reading in 2018: 0.280 in. Reading in 2026: 0.250 in.",
+    "Corrosion rate: 0.030 in over 8 years = 0.00375 in per year.",
+    "Required thickness from the design calculation: 0.180 in.",
+    "Remaining life: (0.250 − 0.180) ÷ 0.00375 = 18.7 years.",
+    "Half of that is 9.3 years.",
+    "Class 1 circuit: the 5-year maximum governs. Class 2 circuit: 9.3 years governs, because it is less than 10."
+   ]
+  },
+  {
+   "id": "rates",
+   "h2": "Choosing the rate and locations: why one component can matter",
+   "paragraphs": [
+    "Compare the short-term rate (last two readings) with the long-term rate (first to last) and find out why they differ. The usual practice is to use the higher one unless a corrosion specialist can justify otherwise [9]. The [remaining life calculator](/tools/corrosion-rate-remaining-life) and [inspection interval tool](/tools/inspection-interval) run these steps, and our [API 570 remaining life article](/blog/api-570-piping-corrosion-rate-and-remaining-life) goes through more cases.",
+    "Readings are taken at condition monitoring locations. Elbows, tees, reducers, dead legs, injection points, supports and soil-to-air interfaces deserve priority because damage there is often local [9]. A survey made up only of straight pipe can look healthy while an elbow is close to failure. See [CML selection](/blog/cml-selection-and-thickness-monitoring-locations).",
+    "On August 6, 2012, piping at the Chevron refinery in Richmond, California released flammable vapor that caught fire [7]. Laboratory work found that an 8-inch line had thinned from sulfidation corrosion. The failed section had low silicon content and corroded faster than its neighbors [11].",
+    "The Chemical Safety Board then recommended that API 570 require users to find low-silicon components in susceptible carbon steel circuits, by checking every component once or by upgrading the material [7]. For an inspector the lesson is practical. Ask whether the damage mechanism is uniform before trusting a few spot readings."
+   ]
+  },
+  {
+   "id": "ndt",
+   "h2": "NDT methods used in an API 570 program",
+   "paragraphs": [
+    "Choose the method for the damage expected, then confirm that access and temperature allow it."
+   ],
+   "table": {
+    "caption": "Matching NDT to piping damage",
+    "head": [
+     "Damage or question",
+     "Usual method",
+     "Main limit"
+    ],
+    "rows": [
+     [
+      "General internal thinning",
+      "Ultrasonic thickness readings",
+      "Only measures the spot under the probe"
+     ],
+     [
+      "Local thinning or pitting",
+      "UT scanning or [corrosion mapping](/services/corrosion-mapping), profile radiography",
+      "Coverage and access"
+     ],
+     [
+      "Corrosion under insulation",
+      "Insulation removal, profile RT, pulsed eddy current or guided wave screening",
+      "Screening results need follow-up"
+     ],
+     [
+      "Surface cracks",
+      "Magnetic particle on ferritic steel, penetrant on stainless",
+      "Needs a clean, exposed surface"
+     ],
+     [
+      "Repair welds",
+      "RT or angle beam UT, plus visual",
+      "Acceptance follows the construction code"
+     ],
+     [
+      "Wrong alloy",
+      "Positive material identification",
+      "Shows chemistry, not thickness"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "repairs",
+   "h2": "Repairs, alterations and rerating",
+   "paragraphs": [
+    "A repair returns the piping to safe service. An alteration changes the piping in a way that can affect its pressure design, and rerating changes the approved pressure or temperature. Each one needs review before work starts, and the inspector and piping engineer both have a part. In-service welding and relief device changes deserve extra care.",
+    "ASME PCC-2 is the usual companion for repair methods. The parts on the current API 570 exam list include full encirclement sleeves, fillet welded patches, weld buildup and mechanical clamps [3]. When a pressure test is not practical, PCC-2 also has an article on using NDT in its place [3]. That is an engineering decision to record, not a shortcut for the repair crew."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "API 570 inspector and NDT technician roles",
+   "paragraphs": [
+    "The API 570 inspector plans the work, reviews the results and accepts repairs. API sets education and experience requirements, from one year of inspection experience with an engineering degree to five or more years with no formal education. The exam has 170 questions, of which 140 are scored, and certification lasts three years [12].",
+    "To renew, inspectors must show that at least 20% of their time over the period went into in-service piping inspection and complete 24 professional development hours. A web quiz applies every six years [12]. Our [API recertification guide](/blog/api-inspector-recertification-tracking) covers tracking.",
+    "The technician who takes UT readings is qualified separately, usually under the employer's [written practice](https://atlantisndt.com/ndt-written-practice-development) based on SNT-TC-1A or CP-189. ISO 9712 is a central certification scheme and works differently. Neither one makes a person an API 570 inspector."
+   ]
+  },
+  {
+   "id": "checklist",
+   "h2": "API 570 piping inspection checklist and records",
+   "paragraphs": [
+    "OSHA requires each inspection record to show the date, the person's name, the equipment identifier, what was done and the result [5]. A full circuit file normally contains more:"
+   ],
+   "bullets": [
+    "Circuit drawing with numbered measurement locations and the piping class.",
+    "Design data, required thickness, material and any clamps or temporary repairs.",
+    "Damage mechanisms expected, with dead legs and injection points marked.",
+    "External visual findings: leaks, supports, vibration, coating, insulation and jacketing.",
+    "Thickness readings with instrument, calibration check and technician.",
+    "Corrosion rates, remaining life, next due date and who approved it.",
+    "Repair recommendations with owner, due date and any approved deferral.",
+    "The [digital NDT reporting tool](/free-tools/digital-ndt-reporting) can help keep readings and photos together."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common mistakes",
+   "paragraphs": [
+    "These are the errors worth looking for in an internal audit."
+   ],
+   "bullets": [
+    "Using API 570 for a DOT pipeline, or DOT rules for plant piping.",
+    "Setting every circuit to the class maximum without calculating half the remaining life.",
+    "Building circuits from old P&IDs without walking the line to find dead legs.",
+    "Averaging readings so that one thin elbow disappears.",
+    "Letting temporary clamps become permanent with no review date.",
+    "Treating a UT technician's certificate as API 570 authorization."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is API 570?",
+   "a": "It is the American Petroleum Institute's Piping Inspection Code. It covers in-service inspection, rating, repair and alteration of metallic piping systems, mainly in refineries and chemical plants [2]."
+  },
+  {
+   "q": "Does API 570 apply to pipelines?",
+   "a": "It is written for in-service piping systems in facilities. Oil and gas transmission pipelines in the US follow DOT rules in 49 CFR Parts 192 and 195."
+  },
+  {
+   "q": "What is the latest edition of API 570?",
+   "a": "The 5th edition, dated February 2024 on API's 2026 exam sheet [3]. Check the API store for addenda."
+  },
+  {
+   "q": "How often must Class 1 piping be inspected under API 570?",
+   "a": "A published summary gives five years for external visual inspection and five years or half the remaining life, whichever is less, for thickness [4]. Confirm this in Table 1 of your edition."
+  },
+  {
+   "q": "How is remaining life calculated?",
+   "a": "Subtract the required thickness from the latest reading, then divide by the corrosion rate. Use consistent units and a rate that reflects current service."
+  },
+  {
+   "q": "Is API 570 mandatory?",
+   "a": "Not by itself. OSHA and EPA rules require recognized good engineering practice for covered process piping [5][6], and contracts or state rules may name API 570 directly."
+  },
+  {
+   "q": "How do I become an API 570 inspector?",
+   "a": "Meet API's education and experience rules, then pass the 170-question exam [12]. See our [API 570 certification guide](/certifications/api-570)."
+  },
+  {
+   "q": "What is the difference between API 570 and API 574?",
+   "a": "API 570 sets the requirements. API RP 574 is the companion recommended practice on how to inspect pipe, valves and fittings [2]."
+  }
+ ],
+ "references": [
+  {
+   "title": "API: API Standard 570, 5th Edition",
+   "url": "https://www.api.org/products-and-services/standards/important-standards-announcements/std570"
+  },
+  {
+   "title": "API: New updates to piping inspection standards 570 and 574",
+   "url": "https://www.api.org/products-and-services/standards/important-standards-announcements/570-574-tradepress"
+  },
+  {
+   "title": "API: 570 exam publications effectivity sheet for 2026 (PDF)",
+   "url": "https://www.api.org/-/media/Files/Certification/ICP/ICP-Certification-Programs/570/2026%20Files/Feburary%202026_570_Publications%20EffectivitySheet_Final.pdf"
+  },
+  {
+   "title": "Genesis Environmental Solutions: Understanding API 570 piping inspections",
+   "url": "https://www.genesisenviro.com/news/api-570-piping-inspections"
+  },
+  {
+   "title": "29 CFR 1910.119: Process safety management",
+   "url": "https://www.law.cornell.edu/cfr/text/29/1910.119"
+  },
+  {
+   "title": "40 CFR 68.73: Mechanical integrity",
+   "url": "https://www.law.cornell.edu/cfr/text/40/68.73"
+  },
+  {
+   "title": "US Chemical Safety Board: Chevron Richmond refinery fire",
+   "url": "https://www.csb.gov/chevron-richmond-refinery-fire/"
+  },
+  {
+   "title": "California Title 8, Section 6533: Pipe lines, fittings and valves",
+   "url": "https://www.dir.ca.gov/title8/6533.html"
+  },
+  {
+   "title": "WeldFabWorld: API 570 in-service inspection guide",
+   "url": "https://www.weldfabworld.com/api-570-piping-inspection-code/"
+  },
+  {
+   "title": "API: 570 exam body of knowledge for 2026 (PDF)",
+   "url": "https://www.api.org/-/media/files/certification/icp/icp-certification-programs/570/2026%20files/feburary%202026_570_bok_final.pdf"
+  },
+  {
+   "title": "US Chemical Safety Board: Technical report on the 2012 pipe rupture",
+   "url": "https://www.csb.gov/in-cooperation-with-cal-osha-csb-releases-technical-report-on-chevron-2012-pipe-rupture-and-fire-extensive-sulfidation-corrosion-noted/"
+  },
+  {
+   "title": "API: 570 Piping Inspector certification",
+   "url": "https://www.api.org/products-and-services/individual-certification-programs/certifications/api570"
+  }
+ ],
+ "related": [
+  {
+   "label": "API 510 pressure vessel inspection",
+   "href": "/standards/api-510"
+  },
+  {
+   "label": "API 653 tank inspection",
+   "href": "/standards/api-653"
+  },
+  {
+   "label": "API 579 fitness for service",
+   "href": "/standards/api-579"
+  },
+  {
+   "label": "API 570 certification",
+   "href": "/certifications/api-570"
+  },
+  {
+   "label": "Remaining life calculator",
+   "href": "/tools/corrosion-rate-remaining-life"
+  },
+  {
+   "label": "How to perform a piping thickness survey",
+   "href": "/learn/how-to-perform-thickness-survey-piping"
+  }
+ ]
+}

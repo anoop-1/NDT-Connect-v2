@@ -1,0 +1,407 @@
+{
+ "slug": "standards--aws-d1-2",
+ "path": "/standards/aws-d1-2",
+ "section": "standards",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Welding codes",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "AWS D1.2 Structural Welding Code (Aluminum): 2026 Edition, Scope and Inspection",
+ "metaTitle": "AWS D1.2 Structural Welding Code, Aluminum: 2026 Guide",
+ "description": "AWS D1.2 for structural aluminum: the new 2026 edition, clause changes from 2014, WPS and welder qualification, and visual, PT, RT and UT inspection.",
+ "quickAnswer": "**AWS D1.2/D1.2M, Structural Welding Code: Aluminum**, sets the welding, qualification and inspection rules for structures made from structural aluminum alloys. It excludes aluminum pressure vessels and pressure piping [1]. The current edition is the **seventh, approved March 16, 2026**, which revises the 2014 edition and renumbers most clauses [1]. Inspection now sits in Clause 7. The code covers visual, radiographic and dye penetrant testing; ultrasonic testing is allowed, but the contract must supply the procedure and acceptance criteria [1].",
+ "keyTakeaways": [
+  "The 2026 edition replaced 2014; clause numbers in older procedures and specifications no longer line up [1].",
+  "There are no prequalified welding procedures: every WPS must be qualified by test [1].",
+  "UT needs project-specific procedure and acceptance criteria written into the contract [1].",
+  "Magnetic particle testing is for ferromagnetic materials only, so it has no place on an aluminum weld [9].",
+  "Porosity and cracking are among the most likely flaws in aluminum fusion welds [4]."
+ ],
+ "sections": [
+  {
+   "id": "covers",
+   "h2": "What AWS D1.2 covers",
+   "paragraphs": [
+    "D1.2 applies to any type of structure made from structural aluminum alloys, apart from pressure vessels and pressure piping. When contract documents stipulate it, all of its requirements apply unless the Engineer or the contract modifies or exempts them [1].",
+    "State highway work shows the range. Florida's materials manual requires structural aluminum to be welded to D1.2, and its list of fabricated items includes aluminum light poles, railing and J-arms [6]. Common alloys include 5083, used in ships, rail wagons and bridges, and 6061, used for structural members and pipe [4]. For process, a Los Alamos National Laboratory procedure written to D1.2 permits gas tungsten arc, plasma arc and gas metal arc welding [3]. The code also has separate clauses for stud welding and friction stir welding [1].",
+    "The code does not tell you how to design the member. Its foreword leaves loading, layout and stress calculation to a general specification such as the Aluminum Association's Specification for Aluminum Structures [1]."
+   ]
+  },
+  {
+   "id": "edition",
+   "h2": "The 2026 edition: what moved",
+   "paragraphs": [
+    "The 2014 edition stood for about twelve years, so many procedures and purchase orders still quote its clause numbers. The 2026 book was reorganized to follow other AWS codes, with normative references and definitions becoming clauses of their own [1].",
+    "The practical effect is that \"Clause 5\" used to mean inspection and now means qualification. A specification that says \"inspect to Clause 5 of the latest edition\" now points at the wrong subject. Even the US military guide specification, which has already been updated to list the 2026 edition, still sends readers to \"Sections 3 and 5\" for qualified procedures, welders and inspectors, the old numbers [2]. Correct that wording when you edit it for a project."
+   ],
+   "table": {
+    "caption": "Clause relocation from D1.2:2014 to D1.2:2026 [1]",
+    "head": [
+     "Subject",
+     "2014 clause",
+     "2026 clause"
+    ],
+    "rows": [
+     [
+      "General requirements",
+      "1",
+      "1"
+     ],
+     [
+      "Normative references",
+      "1.8",
+      "2"
+     ],
+     [
+      "Terms and definitions",
+      "1.2",
+      "3"
+     ],
+     [
+      "Design",
+      "2",
+      "4"
+     ],
+     [
+      "Qualification",
+      "3",
+      "5"
+     ],
+     [
+      "Fabrication",
+      "4",
+      "6"
+     ],
+     [
+      "Inspection",
+      "5",
+      "7"
+     ],
+     [
+      "Stud welding",
+      "6",
+      "8"
+     ],
+     [
+      "Friction stir welding",
+      "7",
+      "9"
+     ],
+     [
+      "Strengthening and repair",
+      "8",
+      "10"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "changes",
+   "h2": "Technical changes worth checking",
+   "paragraphs": [
+    "AWS lists the most significant revisions in the front matter of the new edition. Several of them affect documents a fabricator already has on file [1]."
+   ],
+   "bullets": [
+    "Detailed lists of what the contract documents and the contractor's drawings must include.",
+    "Base metal group and filler metal group designations converted into tables.",
+    "Clearer wording for several WPS essential variables, and a rebuilt table for the number and type of qualification tests.",
+    "Revised rules on distortion correction, in-process cleaning and cleaning of finished welds.",
+    "Vertical welding may now go uphill or downhill for gas metal arc and gas tungsten arc welding.",
+    "The penetrant testing acceptance subclause, 7.17, was revised for clarity.",
+    "Some recommended groove angles changed from 60 to 45 degrees."
+   ]
+  },
+  {
+   "id": "who",
+   "h2": "Who specifies it",
+   "paragraphs": [
+    "D1.2 becomes mandatory when a contract or an owner's specification calls for it. The US military guide specification for structural aluminum framing (UFGS 05 14 00.13) lists the 2026 edition and requires examination in accordance with it [2]. Florida DOT makes D1.2 the rule for production facilities that weld structural aluminum, as modified by its own Specification 965 [6].",
+    "If you are writing the specification, name the edition, state the loading condition and list which welds get which test. The Engineer is responsible for the contract documents under the code [1]. D1.2 leaves more to those documents than many buyers expect, especially for ultrasonic testing."
+   ]
+  },
+  {
+   "id": "inspection",
+   "h2": "Inspection methods under D1.2",
+   "paragraphs": [
+    "Clause 7 is divided into general requirements, radiographic testing of groove welds in butt joints, ultrasonic testing of groove welds and acceptance criteria. Table 7.3 holds the visual criteria and Table 7.4 covers discontinuities in radiographs for tubular and cyclically loaded connections [1]. We could see the contents list and foreword of the 2026 edition, not the tables, so this page does not state acceptance limits."
+   ],
+   "table": {
+    "caption": "How each NDT method fits D1.2",
+    "head": [
+     "Method",
+     "Position in the code",
+     "Practical note for aluminum"
+    ],
+    "rows": [
+     [
+      "Visual",
+      "Covered, with its own acceptance table [1]",
+      "Check craters and weld ends for cracks first"
+     ],
+     [
+      "Dye penetrant",
+      "Covered, acceptance in 7.17 [1]",
+      "The usual surface method. NASA has aluminum weld repairs etched before penetrant testing [8]"
+     ],
+     [
+      "Radiography",
+      "Covered for groove welds in butt joints [1]",
+      "Suited to porosity; needs access to both sides"
+     ],
+     [
+      "Ultrasonic",
+      "Permitted; contract sets procedure and criteria [1]",
+      "Calibrate on matching aluminum, not a steel block"
+     ],
+     [
+      "Magnetic particle",
+      "Not a method the foreword lists [1]",
+      "Only for ferromagnetic materials [9]; aluminum is not one"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "level",
+   "h2": "How much NDT to specify: a worked model",
+   "paragraphs": [
+    "The code tells you how to examine a weld. How many welds to examine is a project decision. The UFGS section gives a useful public model that sorts welds by the consequence of failure and then assigns an examination level [2].",
+    "It also calls for a Certified Welding Inspector to look at every weld, with at least 1,000 lux (100 foot-candles) of light. One caution: the same section includes MT as an option for fillet welds in its rejection-rate paragraph [2]. Remove that wording for aluminum work and specify penetrant testing.",
+    "NASA's Johnson Space Center uses the same idea in its aluminum welding specification. Class A welds get visual, penetrant and radiographic inspection, Class B welds get visual and penetrant, and Class C welds get visual only [8]."
+   ],
+   "table": {
+    "caption": "Fabrication class and examination in UFGS 05 14 00.13 [2]",
+    "head": [
+     "Class",
+     "Consequence of failure",
+     "Examination"
+    ],
+    "rows": [
+     [
+      "A",
+      "Loss of the system and hazard to people; no redundancy",
+      "100% visual and 100% RT, or PT of root and final surface where RT is not practical"
+     ],
+     [
+      "B",
+      "Reduced efficiency, but no loss of system or hazard",
+      "100% visual and PT of the final surface"
+     ],
+     [
+      "C",
+      "No effect on system efficiency or on people; secondary connections",
+      "100% visual"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "flaws",
+   "h2": "Flaws to expect in aluminum welds",
+   "paragraphs": [
+    "Aluminum is one of the metals most prone to **porosity**. The usual cause is hydrogen from oil, grease or moisture on the plate and filler wire, or water vapor in the shielding gas [4]. Air drawn into the gas shield, a leaking gas line or too high a gas flow also causes pores, and pores that break the surface usually mean many more inside [10]. The source has to be found, because repair welding with the same dirty wire repeats the flaw.",
+    "**Solidification cracks** run along the weld centerline or sit in the crater at the end of a pass. The wrong filler, poor weld geometry and high restraint are the main causes [4]. Aluminum expands about twice as much as steel when heated and shrinks more as it solidifies, which adds to the strain [11]. Penetrant testing is well suited to finding cracks that reach the surface.",
+    "Heat-treatable alloys, 6xxx and 7xxx in particular, can also suffer **liquation cracks** in the heat-affected zone beside the weld [4]. Extend the examined area past the weld toes so these are not missed. The [porosity](/glossary/porosity) and [lack of fusion](/glossary/lack-of-fusion) entries explain how two common flaws look on different tests."
+   ]
+  },
+  {
+   "id": "wps",
+   "h2": "WPS qualification: no prequalified route",
+   "paragraphs": [
+    "This is the largest difference from the steel code. [AWS D1.1](/standards/aws-d1-1) lets a fabricator use prequalified procedures. D1.2 does not, because of the range of semiautomatic welding variables and of alloys involved. Annex B gives recommended joint details, but each joint and procedure still has to be qualified and written into the WPS [1].",
+    "Florida's qualification record for D1.2 shows what gets written down: alloy and temper, oxide and oil cleaning steps, gas dew point, preheat and interpass temperature, then tension, bend, macroetch or fracture results depending on the weld type [7]. It is a good checklist even outside Florida.",
+    "Heat is limited, not simply added. The Los Alamos procedure keeps preheat and interpass temperature at or below 250°F for heat-treatable alloys and for 5xxx alloys above 3% magnesium, held no longer than 15 minutes [3]. That document dates from 2006. The 2026 rules are in subclause 6.9 and Table 6.5 [1], so confirm the values there. Overheating matters because welding already reduces strength beside the weld in heat-treated and work-hardened alloys [4].",
+    "Filler choice follows the alloy. For 6061, TWI lists 4043A and 5356 fillers. It warns against 4xxx filler on high-magnesium alloys such as 5083, because brittle magnesium silicide can form at the fusion boundary [4]. An inspector should check the filler spool against the WPS as carefully as the weld itself."
+   ]
+  },
+  {
+   "id": "fabrication",
+   "h2": "Shop checks before and during welding",
+   "paragraphs": [
+    "Most aluminum weld flaws are easier to prevent than to repair. The points below come from two public documents, the Los Alamos D1.2 procedure and the UFGS section. Your WPS governs the actual values."
+   ],
+   "bullets": [
+    "Clean joint surfaces of paint, oil, grease and oxide before welding, and brush at least 1 in either side before welding over earlier passes [3].",
+    "Remove 1/8 in of metal from plasma-cut edges of heat-treatable alloys that will be welded [3].",
+    "Measure interpass temperature on the part, and keep temperature crayons out of the weld zone [3].",
+    "Stop when surfaces are wet or exposed to rain, snow or high wind [2].",
+    "Use weld tabs so groove welds end outside the joint, then remove them and grind flush [3].",
+    "Remove copper and tungsten inclusions back to sound metal [3]."
+   ]
+  },
+  {
+   "id": "welders",
+   "h2": "AWS D1.2 certification for welders and inspectors",
+   "paragraphs": [
+    "A search for \"AWS D1.2 certification\" usually refers to a welder performance qualification. The welder makes a test weld that is then examined and tested. In the 2026 edition the rules are in Clause 5, Part D, with separate tables for position limits, test specimens and the changes that require requalification. Subclause 5.23 sets the period of effectiveness [1].",
+    "Many US programs treat an AWS qualification as expired after six months without using the process. Los Alamos applies that period to its ASME and AWS qualifications [12]. The public preview does not show the 2026 wording for aluminum, so check 5.23 before relying on an old test record.",
+    "For inspectors, the UFGS model asks for an AWS Certified Welding Inspector [2]. Florida's 2020 manual asks for more on aluminum railing and J-arms: three years of experience and an active AWS D1.2 endorsement for quality control management [6]. Experience with aluminum matters more than the card alone. See our [CWI certification guide](/certifications/cwi-certification) for the credential itself."
+   ]
+  },
+  {
+   "id": "ndtpeople",
+   "h2": "Choosing NDT personnel and procedures",
+   "paragraphs": [
+    "Many US employers certify technicians under a [written practice](https://atlantisndt.com/ndt-written-practice-development) based on SNT-TC-1A or [CP-189](/standards/asnt-cp-189). ISO 9712 is a different, central certification system. We could not read the 2026 personnel clause, so check which the code and your contract accept.",
+    "Then look past the certificate. Ask for a penetrant procedure that includes aluminum, with materials checked for compatibility and a stated cleaning method after testing. For UT, ask for the aluminum reference block, the velocity used, and evidence that the procedure finds the flaws you care about. UFGS points to ASTM E164 for UT and ASTM E165 for penetrant testing [2]. A [method selector](/tools/ndt-method-selector) can help when the scope is still open."
+   ]
+  },
+  {
+   "id": "records",
+   "h2": "Records and hand-over",
+   "paragraphs": [
+    "Keep one file that ties each weld to its evidence. It should survive a change of inspector, and it should show which edition was used."
+   ],
+   "bullets": [
+    "D1.2 edition in the contract, with any engineer-approved changes.",
+    "WPS and procedure qualification record for every joint type.",
+    "Welder qualification and process continuity records.",
+    "Alloy and temper identification for base metal, plus filler certificates.",
+    "Visual, PT, RT or UT reports with weld numbers and a location sketch.",
+    "Repair history and the repeat test result.",
+    "Technician certificates and instrument calibration dates. The free [certificate manager](/free-tools/certificate-manager) and [equipment tracker](/free-tools/equipment-tracker) can hold these."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common mistakes with D1.2",
+   "paragraphs": [
+    "The errors below are easy to avoid at the quotation stage and expensive to fix after fabrication."
+   ],
+   "bullets": [
+    "Copying a steel specification and leaving MT or prequalified WPSs in it.",
+    "Calling for \"UT per D1.2\" without giving the procedure and acceptance criteria.",
+    "Mixing 2014 clause numbers with the 2026 edition.",
+    "Using D1.2 for a pressure vessel or process pipe.",
+    "Assuming a steel welder or a steel UT procedure can move to aluminum unchanged."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is AWS D1.2?",
+   "a": "It is the American Welding Society's structural welding code for aluminum. It covers weld design details, qualification, fabrication and inspection of structures made from structural aluminum alloys, but not pressure vessels or pressure piping [1]."
+  },
+  {
+   "q": "What is the latest edition of AWS D1.2?",
+   "a": "AWS D1.2/D1.2M:2026, the seventh edition, approved on March 16, 2026. It revises the 2014 edition [1]."
+  },
+  {
+   "q": "What is the difference between AWS D1.1 and D1.2?",
+   "a": "D1.1 covers steel; D1.2 covers aluminum. D1.1 allows prequalified procedures, while every D1.2 procedure must be qualified by test [1]."
+  },
+  {
+   "q": "Does AWS D1.2 require ultrasonic testing?",
+   "a": "It permits UT, but the procedure and acceptance criteria must be given in the contract documents [1]. Without them, a UT requirement cannot be applied consistently."
+  },
+  {
+   "q": "Can magnetic particle testing be used on aluminum welds?",
+   "a": "No. MT is only for ferromagnetic materials [9], and aluminum is not one. Use penetrant testing for flaws open to the surface."
+  },
+  {
+   "q": "How do I get AWS D1.2 certified?",
+   "a": "Welders pass a performance test on aluminum under Clause 5, Part D of the 2026 code [1]. Inspectors normally hold a CWI, and some owners, such as Florida DOT, also ask for a D1.2 endorsement on certain items [6]."
+  },
+  {
+   "q": "How much does AWS D1.2 cost?",
+   "a": "On December 25, 2026, the AWS bookstore listed the 2026 edition at $288 for non-members and $216 for members, in print or PDF [5]."
+  },
+  {
+   "q": "Is AWS D1.2 used for aircraft or space hardware?",
+   "a": "It is a structural code. NASA's Johnson Space Center, for example, controls aluminum hardware welds with its own process specification, which has its own weld classes and acceptance criteria [8]. Apply D1.2 there only when the contract calls for it."
+  }
+ ],
+ "references": [
+  {
+   "title": "AWS D1.2/D1.2M:2026, official preview: abstract, changes, contents (PDF)",
+   "url": "https://pubs.aws.org/Download_PDFS/D1.2-D1.2M-2026-Web_PV.pdf"
+  },
+  {
+   "title": "UFGS 05 14 00.13, Welding Structural Aluminum Framing (US DoD, WBDG)",
+   "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2014%2000.13.pdf"
+  },
+  {
+   "title": "Los Alamos National Laboratory WFP 2-05 Rev. 1, AWS D1.2 Structural Aluminum (2006)",
+   "url": "https://engstandards.lanl.gov/esm/welding/vol2/WFP%202-05%20Procedure-R1.pdf"
+  },
+  {
+   "title": "TWI Job Knowledge 21: Weldability of aluminium alloys",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/weldability-of-materials-aluminium-alloys-021"
+  },
+  {
+   "title": "AWS Bookstore: D1.2/D1.2M:2026",
+   "url": "https://pubs.aws.org/p/2354/d12d12m2026-structural-welding-code-aluminum"
+  },
+  {
+   "title": "Florida DOT Materials Manual, Section 11.1, Structural Metal (January 2020)",
+   "url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/specifications/by-year/2020/january-2020/materials-manual/section111-010120-cln.pdf?sfvrsn=81421500_4"
+  },
+  {
+   "title": "Florida DOT Form 675-070-04, Procedure Qualification Record, AWS D1.2 Aluminum",
+   "url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/materials/structural/fieldoperations/commericalinspection/documents/d1-2-pqr-675-070-04-digital-form.pdf?sfvrsn=afe57a6_4"
+  },
+  {
+   "title": "NASA Johnson Space Center PRC-0001 Rev. J, Manual Arc Welding of Aluminum Alloy Hardware (2026)",
+   "url": "https://www.nasa.gov/wp-content/uploads/2026/07/prc-0001-rev-j.pdf?emrc=dedd89"
+  },
+  {
+   "title": "NASA Stennis SSTD-8070-0013-WELD Rev. D, Classes of Welding Inspection (2025)",
+   "url": "https://ssctdpub.ssc.nasa.gov/servlet/sm.web.Fetch/SSTD-8070-0013-WELD_Basic.pdf?rhid=1000&did=106044&type=released"
+  },
+  {
+   "title": "TWI Job Knowledge 42: Porosity in welds",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/defects-imperfections-in-welds-porosity-042"
+  },
+  {
+   "title": "TWI Job Knowledge 44: Solidification cracking",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/defects-solidification-cracking-044"
+  },
+  {
+   "title": "Los Alamos National Laboratory GWS 1-05 Rev. 4, Welder Performance Qualification and Certification",
+   "url": "https://engstandards.lanl.gov/esm/welding/vol1/GWS%201-05%20Procedure-R4.pdf"
+  }
+ ],
+ "related": [
+  {
+   "label": "AWS D1.1 steel code",
+   "href": "/standards/aws-d1-1"
+  },
+  {
+   "label": "AWS D1.5 bridge code",
+   "href": "/standards/aws-d1-5"
+  },
+  {
+   "label": "Penetrant testing method",
+   "href": "/methods/penetrant-testing"
+  },
+  {
+   "label": "Penetrant vs ultrasonic for surface and buried flaws",
+   "href": "/compare/ultrasonic-testing-vs-penetrant-testing"
+  },
+  {
+   "label": "PT dwell time tool",
+   "href": "/tools/pt-dwell-time"
+  },
+  {
+   "label": "CWI certification guide",
+   "href": "/certifications/cwi-certification"
+  }
+ ]
+}

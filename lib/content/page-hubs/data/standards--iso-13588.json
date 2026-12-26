@@ -1,0 +1,359 @@
+{
+ "slug": "standards--iso-13588",
+ "path": "/standards/iso-13588",
+ "section": "standards",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "NDT standards",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "ISO 13588: Automated Phased Array Testing of Welds, Testing Levels and Scan Plans",
+ "metaTitle": "ISO 13588: Phased Array Ultrasonic Testing of Welds",
+ "description": "ISO 13588:2019 explained: scope from 6 mm, testing levels A to D, encoded scanning, the 6 degree rule, reference blocks, and acceptance through ISO 19285.",
+ "quickAnswer": "**ISO 13588** sets out how to use **semi- or fully automated phased array ultrasonics on fusion welds** in metal at least **6 mm** thick [1]. The latest edition we found listed is **ISO 13588:2019**, which replaced the 2012 version [2]. It is written for full penetration welds of simple shape in low-alloy or fine-grained steel, and gives guidance for other steels [1]. It defines four testing levels, A to D, but **contains no acceptance levels** [1]. Those come from a companion standard, **ISO 19285**, or from your construction code [3].",
+ "keyTakeaways": [
+  "It covers encoded scanning with a guide, not freehand phased array [1].",
+  "Testing levels and ISO 5817 quality levels use the same letters for different things. Write both in full.",
+  "If you judge by amplitude alone, the beam must meet the bevel within 6° of square [1].",
+  "A written procedure is required at every testing level [1].",
+  "For steel from 3.2 to 8 mm, look at ISO 20601 [4]."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What ISO 13588 covers",
+   "paragraphs": [
+    "The full title is “Non-destructive testing of welds — Ultrasonic testing — Use of automated phased array technology” [1]. Our earlier page shortened this to “phased array testing”, which hides the two words that matter most: **welds** and **automated**.",
+    "The scope is full penetration welds of simple geometry in plate, pipe and vessels. It can be used during manufacture, before service or in service, alone or with other methods [1].",
+    "Some work falls outside. The standard does not apply to automated weld testing during the production of steel products covered by ISO 10893-8, ISO 10893-11 and ISO 3183, which takes in pipe mill inspection. Coarse-grained and austenitic steels need ISO 22825 as well [1].",
+    "**We worked from the public preview, which stops partway through the preparation clause. Later clauses on sensitivity, blocks, sizing and reporting must be read in the purchased standard.**"
+   ]
+  },
+  {
+   "id": "family",
+   "h2": "The standards that work with it",
+   "paragraphs": [
+    "ISO 13588 is one piece of a set. An order that names it alone leaves out the acceptance limits and the equipment checks.",
+    "Two of the supporting parts have moved on since 2019. The British catalog lists a 2022 edition of ISO 18563-1 [6], and the Swedish catalog a 2024 edition of ISO 18563-3 [7]. Undated references in ISO 13588 point to the latest edition [1], so your equipment records may need an update even though the main standard has not changed."
+   ],
+   "table": {
+    "caption": "Which document answers which question",
+    "head": [
+     "Question",
+     "Document"
+    ],
+    "rows": [
+     [
+      "How do I run encoded phased array on a steel weld of 6 mm or more?",
+      "ISO 13588 [1]"
+     ],
+     [
+      "What size of indication is acceptable?",
+      "[ISO 19285](/standards/iso-19285), which covers full penetration welds in ferritic steel from 6 mm [3]"
+     ],
+     [
+      "What about steel tube walls of 3.2 to 8 mm?",
+      "ISO 20601 [4]"
+     ],
+     [
+      "What about stainless, nickel alloy or dissimilar welds?",
+      "ISO 22825 in addition [5]"
+     ],
+     [
+      "How is the instrument checked?",
+      "ISO 18563-1 [6]"
+     ],
+     [
+      "How is the whole system checked?",
+      "ISO 18563-3 [7]"
+     ],
+     [
+      "What if TOFD is part of the job?",
+      "[ISO 10863](/standards/iso-10863) [8]"
+     ],
+     [
+      "What about manual ultrasonic testing?",
+      "ISO 17640 [9]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "levels",
+   "h2": "Testing levels A, B, C and D",
+   "paragraphs": [
+    "A testing level describes how hard you look. It is not a pass mark. From A to C, the probability of detection rises because the weld is covered from more directions or by more techniques [1].",
+    "Level D is for special cases under a written procedure, such as metals other than ferritic steel, partial penetration welds, or work outside the temperature range [1].",
+    "The letters cause trouble because ISO 5817 uses B, C and D for quality. They run in different directions. Quality level C is less strict than B, while testing level C is more searching than B. When ISO 17635 is specified, ISO 13588 says which testing level goes with each quality level; the easy one to remember is that testing level B serves quality level B [1]."
+   ]
+  },
+  {
+   "id": "setups",
+   "h2": "How to choose a testing level, and what it does to the job",
+   "paragraphs": [
+    "Start with the contract. A product standard or ISO 17635 may already fix the level [1]. If the choice is open, the designer and the ultrasonic Level III should make it together, because every step up adds probe positions, scan time and data to review.",
+    "The reason is simple. Moving up from A generally means working from both sides of the weld, or from more than one probe position or angle. Level C means combining at least two different setups, one of which has to be an S-scan or TOFD [1]. A joint with access from one side only may not be able to meet the level you want, so check the drawing first.",
+    "Scanning from one face also needs more clear plate, since both half skip and full skip have to be used and stored [1]. The [skip distance calculator](/tools/skip-distance) shows how much. Cracks running across the weld need an extra setup with a skewed probe or beam if the specification asks for them [1]."
+   ],
+   "table": {
+    "caption": "Choosing a testing level (our guidance; the contract comes first)",
+    "head": [
+     "Your situation",
+     "Level to discuss",
+     "What to expect"
+    ],
+    "rows": [
+     [
+      "Moderate quality requirement, plain butt weld, good access",
+      "A",
+      "Fewest setups and the quickest scan"
+     ],
+     [
+      "High quality requirement, manufacturing inspection",
+      "B",
+      "More sides, angles or positions; more time on data review"
+     ],
+     [
+      "Critical weld, or phased array replacing another volumetric method",
+      "C",
+      "Two techniques, a longer demonstration and larger files"
+     ],
+     [
+      "Unusual material, partial penetration, hot or cold surface",
+      "D",
+      "A special procedure and trial on a representative sample"
+     ],
+     [
+      "Access from one side only",
+      "Ask before ordering",
+      "Some arrangements may be impossible; consider changing the joint or timing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "six",
+   "h2": "The 6 degree rule, with a worked example",
+   "paragraphs": [
+    "If discontinuities are judged on amplitude alone, the beam may be no more than **6° away from square to the weld bevel**. Where the joint shape prevents this, the scan plan must say how the area will be covered with enough sensitivity [1].",
+    "Take a V-joint with a 60° included angle. Each fusion face leans 30° from vertical, so a beam at 60° from vertical meets it squarely. The allowed window is 54° to 66°. An S-scan from 40° to 70° looks as if it covers the face, but only the middle of the sweep counts for amplitude.",
+    "Now take a narrow gap joint with a 5° face. Square incidence needs 85°, and the window starts at 79°. A normal shear wave S-scan will not get there. The options are tandem techniques, TOFD, sizing by height, or a different method.",
+    "These figures are our geometry, not values from the standard. Eddyfi, an equipment maker, builds the same 6° check into its scan plan software [10]."
+   ]
+  },
+  {
+   "id": "scanplan",
+   "h2": "What the procedure and scan plan must show",
+   "paragraphs": [
+    "A written test procedure is required for all levels. It has to include a documented strategy or scan plan with probe position, probe movement and component coverage, plus beam angles, their direction relative to the weld centerline, and the volume to be tested [1].",
+    "For manufacturing tests the volume is more than the weld metal. It takes in a strip of parent metal on each side, widened where the heat-affected zone is wider, with a separate rule for laser and electron beam welds [1]. Ask the fabricator for the heat-affected zone width early, because the plan cannot be drawn without it.",
+    "Eddyfi's guidance gives a sound test of a finished plan: check that coverage includes the weld and heat-affected zone, find the dead zones, and confirm that the probe positions can really be reached [10]. Our [scan plan walkthrough](/learn/how-to-set-up-paut-scan-plan) covers the practical steps."
+   ],
+   "bullets": [
+    "Joint drawing with real thickness, bevel, root and cap width.",
+    "Probe, wedge, aperture, focal laws and index position.",
+    "Coverage plot for each leg, with gaps marked.",
+    "Beam angle at the bevel wherever amplitude is used.",
+    "Scan direction, datum, encoder and increment.",
+    "Reference block and reflectors used to prove the setup."
+   ]
+  },
+  {
+   "id": "encoder",
+   "h2": "Encoder, increment and data quality",
+   "paragraphs": [
+    "Guiding mechanisms and encoders are required so that images are consistent. For walls up to 10 mm, the scan increment may be no more than 1 mm [1]. Larger steps are possible on thicker material; take the values from the standard.",
+    "In plain numbers, one meter of 8 mm weld at a 1 mm increment gives at least 1,000 data positions for each pass. Missing lines leave blind strips, so decide in advance how much lost data triggers a rescan.",
+    "The standard also limits how many dead elements a probe may have, does not allow them side by side, and recommends a minimum digitizing rate linked to probe frequency [1]. Dead elements weaken and distort the beam, so a probe that passed last year may not pass today.",
+    "Ask for the element check from the day of the job, not from the last annual service."
+   ]
+  },
+  {
+   "id": "blocks",
+   "h2": "Proving the setup on a reference block",
+   "paragraphs": [
+    "In all cases the setup must be verified with a reference block. The standard links typical blocks A, B and C to the matching testing levels in an informative annex [1].",
+    "The block should look like the job in thickness, material and shape. Prove the entire chain on it: probe, wedge, scanner, cable length, focal laws and software settings. A setup that finds every reflector in a flat block can still fail on a curved pipe if the wedge rocks.",
+    "For the amplitude side, see our [DAC and TCG tool](/tools/dac-tcg). For the array itself, [ASTM E2491](/standards/astm-e2491) is the document often met on US jobs for checking phased array instruments."
+   ]
+  },
+  {
+   "id": "acceptance",
+   "h2": "Acceptance: ISO 19285 or your code",
+   "paragraphs": [
+    "ISO 13588 allows two ways to judge a discontinuity: amplitude and length, or height and length. It sets no limits for either [1].",
+    "ISO 19285:2017 supplies acceptance levels for full penetration welds in ferritic steel of 6 mm and up, matched to the ISO 5817 quality levels, for indications classified under ISO 13588 [3]. We could not confirm whether a newer edition is in force, so check before you cite the year.",
+    "Choose the route before the first scan. Height sizing depends on tip signals and focusing, while amplitude needs the 6° condition. If the operator learns after scanning that the client wanted the other route, the data may not support it.",
+    "Where a construction code governs, its own limits apply. State one acceptance document in the order, and only one."
+   ]
+  },
+  {
+   "id": "us",
+   "h2": "Using ISO 13588 on a US project",
+   "paragraphs": [
+    "Most US pressure and structural work is controlled by ASME or AWS documents. If the project is built to one of those, ISO 13588 does not replace the code's own phased array rules, even if the scan looks identical. See our guides to [ASME Section V](/standards/asme-section-v) and [AWS D1.1](/standards/aws-d1-1).",
+    "ISO 13588 tends to appear on equipment going to Europe, on wind and offshore work with international owners, or where a buyer has standardized on ISO documents. In those cases ask three things early: which testing level, which acceptance level, and who qualifies the procedure.",
+    "Personnel must be qualified to ISO 9712 or equivalent in the relevant sector, and need practical phased array experience shown on representative pieces [1]. ISO 9712 is certification by an independent body. An employer's SNT-TC-1A certification is a different system, so get written agreement before offering it as equivalent."
+   ]
+  },
+  {
+   "id": "buy",
+   "h2": "What to write in the purchase order",
+   "paragraphs": [
+    "The standard wants a list of items settled before a procedure is written, including testing level, acceptance criteria, reference blocks, access and reporting [1]. The sample wording below turns the main ones into order text. The [NDT RFQ builder](/tools/ndt-rfq-builder) can hold the rest.",
+    "Attach weld drawings with material, thickness, welding process and heat treatment stage. Ask for the raw data and the name of the viewer needed to open it. Stored files are one of the main advantages of encoded scanning, and they have little value if nobody can read them later."
+   ],
+   "table": {
+    "caption": "Sample order wording to adapt",
+    "head": [
+     "Point",
+     "Example wording"
+    ],
+    "rows": [
+     [
+      "Method and level",
+      "“Encoded phased array testing to ISO 13588:2019, testing level B.”"
+     ],
+     [
+      "Acceptance",
+      "“Acceptance to ISO 19285, level as stated in the inspection plan.”"
+     ],
+     [
+      "Transverse flaws",
+      "“Include a setup for transverse discontinuities on joints W1 to W6.”"
+     ],
+     [
+      "Demonstration",
+      "“Demonstrate the setup on an agreed reference block before production scanning; client to witness.”"
+     ],
+     [
+      "Lost data",
+      "“Rescan any length where missing data exceeds the limit in the approved procedure.”"
+     ],
+     [
+      "Records",
+      "“Deliver scan plan, raw files, report and calibration records within five working days.”"
+     ]
+    ]
+   }
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is ISO 13588?",
+   "a": "It is the international standard for using semi- or fully automated phased array ultrasonics on fusion welds in metallic materials at least 6 mm thick [1]."
+  },
+  {
+   "q": "What is the current edition of ISO 13588?",
+   "a": "ISO 13588:2019 is the latest edition we found listed. It replaced ISO 13588:2012 [2]. Confirm with your standards supplier."
+  },
+  {
+   "q": "Does ISO 13588 include acceptance criteria?",
+   "a": "No. It says so in its scope [1]. ISO 19285 gives acceptance levels for phased array testing of ferritic steel welds [3]."
+  },
+  {
+   "q": "What are the testing levels in ISO 13588?",
+   "a": "There are four. A, B and C give increasing probability of detection, and D is for special applications under a written procedure [1]."
+  },
+  {
+   "q": "Can ISO 13588 be used on stainless steel welds?",
+   "a": "It gives guidance for other steels, but ISO 22825 must be used as well for coarse-grained or austenitic steels [1]. Expect a trial on a representative sample."
+  },
+  {
+   "q": "Is an encoder required by ISO 13588?",
+   "a": "Yes. Guiding mechanisms and scan encoders are required so that the images are consistent [1]."
+  },
+  {
+   "q": "What is the difference between ISO 13588 and ISO 17640?",
+   "a": "ISO 17640 covers manual ultrasonic testing of fusion welds 8 mm thick and over [9]. ISO 13588 covers semi- or fully automated phased array from 6 mm [1]."
+  },
+  {
+   "q": "What is the minimum thickness for ISO 13588?",
+   "a": "6 mm [1]. For steel between 3.2 and 8 mm, ISO 20601 was written for the purpose, with boiler tube walls as a main use. It has two testing levels, C and D, not four [4]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ISO 13588:2019, public preview hosted by iTeh Standards",
+   "url": "https://cdn.standards.iteh.ai/samples/72747/6acbd5b07bc84ee086428dc51d1c8fa4/ISO-13588-2019.pdf"
+  },
+  {
+   "title": "Estonian Centre for Standardisation and Accreditation: ISO 13588:2019 listing",
+   "url": "https://www.evs.ee/en/iso-13588-2019"
+  },
+  {
+   "title": "ISO 19285:2017, public preview hosted by the Swedish Institute for Standards (SIS)",
+   "url": "https://www.sis.se/api/document/preview/922244/"
+  },
+  {
+   "title": "ISO 20601:2018, public preview hosted by iTeh Standards",
+   "url": "https://cdn.standards.iteh.ai/samples/68499/f1325699437049eea03b2276f83eaade/ISO-20601-2018.pdf"
+  },
+  {
+   "title": "AFNOR Editions (France): ISO 22825:2017 listing",
+   "url": "https://www.boutique.afnor.org/en-gb/standard/iso-228252017/nondestructive-testing-of-welds-ultrasonic-testing-testing-of-welds-in-aust/xs128614/127344"
+  },
+  {
+   "title": "BSI Knowledge (UK): BS EN ISO 18563-1:2022 listing",
+   "url": "https://knowledge.bsigroup.com/products/non-destructive-testing-characterization-and-verification-of-ultrasonic-phased-array-equipment-instruments-1"
+  },
+  {
+   "title": "Swedish Institute for Standards (SIS): SS-EN ISO 18563-3:2024 listing",
+   "url": "https://www.sis.se/en/produkter/testing/nondestructive-testing/ss-en-iso-18563-32024/"
+  },
+  {
+   "title": "AFNOR Editions (France): ISO 10863:2020 listing",
+   "url": "https://www.boutique.afnor.org/en-gb/standard/iso-108632020/nondestructive-testing-of-welds-ultrasonic-testing-use-of-timeofflight-diff/xs133631/131001"
+  },
+  {
+   "title": "ISO 17640:2017, public preview hosted by the Swedish Institute for Standards (SIS)",
+   "url": "https://www.sis.se/api/document/preview/922554/"
+  },
+  {
+   "title": "Eddyfi Technologies: How to set the perfect scan plan for weld inspection using TOFD, PAUT and TFM",
+   "url": "https://blog.eddyfi.com/en/how-to-set-the-perfect-scan-plan-for-weld-inspection-using-tofd-paut-and-tfm"
+  }
+ ],
+ "related": [
+  {
+   "label": "ISO 19285: phased array acceptance levels",
+   "href": "/standards/iso-19285"
+  },
+  {
+   "label": "ISO 5817: weld quality levels",
+   "href": "/standards/iso-5817"
+  },
+  {
+   "label": "Phased array method guide",
+   "href": "/methods/phased-array-ut"
+  },
+  {
+   "label": "Phased array vs TOFD",
+   "href": "/compare/phased-array-ut-vs-tofd-testing"
+  },
+  {
+   "label": "Phased array services",
+   "href": "/services/phased-array-ut"
+  },
+  {
+   "label": "How to set up a PAUT scan plan",
+   "href": "/learn/how-to-set-up-paut-scan-plan"
+  }
+ ]
+}

@@ -1,0 +1,409 @@
+{
+ "slug": "fitness-for-service",
+ "term": "Fitness-For-Service Assessment",
+ "updated": "2026-12-25",
+ "category": "Codes and standards",
+ "title": "Fitness for Service (FFS) Assessment: API 579 Levels, Steps and the NDT Data Behind It",
+ "metaTitle": "Fitness for Service (FFS) Assessment: API 579 Guide",
+ "description": "What a fitness for service assessment is, how API 579 Levels 1, 2 and 3 differ, the eight-step procedure, RSF worked examples and the NDT data engineers need.",
+ "shortDefinition": "A **fitness for service (FFS) assessment** is an engineering evaluation of whether in-service equipment with a flaw or damage can keep operating safely, and for how long [4]. In the US the usual standard is API 579-1/ASME FFS-1 [1]. The outcome is run as is, run at reduced pressure, monitor, repair or replace, and it rests on nondestructive testing data.",
+ "keyFacts": [
+  {
+   "label": "Main US standard",
+   "value": "API 579-1/ASME FFS-1; the 2021 edition has 14 Parts, organized by damage type [1]"
+  },
+  {
+   "label": "Assessment levels",
+   "value": "Level 1 is the simplest and most conservative, Level 3 the most detailed and least conservative [2]"
+  },
+  {
+   "label": "Common pass criterion",
+   "value": "Remaining strength factor (RSF) compared with an allowable value, commonly 0.90 [2]"
+  },
+  {
+   "label": "Typical trigger",
+   "value": "Thinning, pitting, cracks, laminations, dents or fire damage found on equipment in service [1]"
+  },
+  {
+   "label": "UK counterpart",
+   "value": "BS 7910, used for weld flaws in metallic structures [9]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "meaning",
+   "h2": "What fitness for service means",
+   "paragraphs": [
+    "Construction codes tell you how to design, build and test new equipment. They were not written to judge a vessel that has been corroding for twenty years. ASME and API recognized that gap, and API issued the first edition of API 579 in 2000 to cover it [4]. A joint API/ASME edition followed in 2007, with updates in 2016 and 2021 [2].",
+    "An FFS assessment answers two questions. Is the component strong enough today, with the damage it has? And how long will that remain true as the damage grows? The California pressure vessel overview of API 579 puts it the same way: evaluate present integrity, then projected remaining life [4].",
+    "FFS is not a way to excuse bad equipment. It replaces a rule of thumb with a calculation. Sometimes the calculation shows that a repair would add more risk than it removes, because welding can introduce new flaws and residual stress [10]. Sometimes it shows the pressure has to come down now."
+   ]
+  },
+  {
+   "id": "when",
+   "h2": "When an FFS assessment is needed",
+   "paragraphs": [
+    "The usual trigger is an inspection result that falls outside the limit in the inspection code or the design calculation. Common examples are a thickness reading below the required minimum, a crack found at a nozzle weld, a dent, or a vessel that has been through a fire. FFS can also be used for equipment that lacks its original documents or turns out not to have been built to its original design criteria [4].",
+    "In-service codes point to it. A TAPPI paper on digester thinning notes that API 510, API 570 and API 653 all reference API 579, and that the National Board Inspection Code (NB-23) addresses it in Part 2 [2]. Our guide to [API 510 inspection intervals](/blog/api-510-inspection-interval-explained) covers the inspection planning side.",
+    "For US plants under the OSHA process safety management rule, equipment deficiencies outside acceptable limits must be corrected before further use, or in a safe and timely manner when necessary means are taken to assure safe operation [6]. An FFS report is one way owners document that second route. OSHA's refinery inspection directive lists API RP 579 among its references and tells inspectors to look for FFS assessment documents in vessel files [7]."
+   ]
+  },
+  {
+   "id": "parts",
+   "h2": "What API 579 covers: Parts 3 to 14",
+   "paragraphs": [
+    "Part 1 is the introduction and Part 2 sets out the general procedure. Each remaining Part handles one type of damage [1]. The acceptance test is not the same in every Part, which matters when an inspector asks what data the engineer wants [3]."
+   ],
+   "table": {
+    "caption": "API 579-1/ASME FFS-1 (2021) Parts and their acceptance basis",
+    "head": [
+     "Part",
+     "Damage type [1]",
+     "Acceptance basis [3]"
+    ],
+    "rows": [
+     [
+      "3",
+      "Brittle fracture of existing equipment",
+      "Exemption curves or fracture mechanics"
+     ],
+     [
+      "4",
+      "General metal loss",
+      "Remaining strength factor"
+     ],
+     [
+      "5",
+      "Local metal loss",
+      "Remaining strength factor"
+     ],
+     [
+      "6",
+      "Pitting corrosion",
+      "Remaining strength factor"
+     ],
+     [
+      "7",
+      "Hydrogen blisters and hydrogen damage",
+      "RSF for hydrogen induced cracking"
+     ],
+     [
+      "8",
+      "Weld misalignment and shell distortion",
+      "Remaining strength factor"
+     ],
+     [
+      "9",
+      "Crack-like flaws",
+      "Failure assessment diagram (FAD)"
+     ],
+     [
+      "10",
+      "Components in the creep range",
+      "Creep damage models"
+     ],
+     [
+      "11",
+      "Fire damage",
+      "Various"
+     ],
+     [
+      "12",
+      "Dents, gouges and combinations",
+      "Remaining strength factor"
+     ],
+     [
+      "13",
+      "Laminations",
+      "Rule-based"
+     ],
+     [
+      "14",
+      "Fatigue damage",
+      "Fatigue curves"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "levels",
+   "h2": "Level 1, Level 2 and Level 3 compared",
+   "paragraphs": [
+    "All three levels are valid routes under the same standard. They trade effort against conservatism: a Level 1 check is quick and builds in the most margin, while a Level 3 analysis needs the most work and gives the least conservative answer [2].",
+    "A failed Level 1 result does not mean the equipment is unfit. It means the screening assumptions are too coarse to prove that it is fit, and the next step may be better data and a Level 2 calculation [5]. The TAPPI paper describes Level 3 as the route when Levels 1 and 2 give unacceptable results, usually by finite element analysis [2]."
+   ],
+   "table": {
+    "caption": "How the three FFS assessment levels differ",
+    "head": [
+     "",
+     "Level 1",
+     "Level 2",
+     "Level 3"
+    ],
+    "rows": [
+     [
+      "Typical user [5]",
+      "Trained inspector",
+      "Engineer",
+      "Specialist analyst"
+     ],
+     [
+      "Method",
+      "Charts, tables and simple screening [2][5]",
+      "Closed-form equations and full thickness profiles [5]",
+      "Numerical stress analysis, usually finite element [2]"
+     ],
+     [
+      "Data needed",
+      "Minimum thickness, flaw length, basic design data [5]",
+      "Thickness grid or properly sized crack [5]",
+      "Detailed geometry, loads and material behavior [2]"
+     ],
+     [
+      "Conservatism [2]",
+      "Highest",
+      "Middle",
+      "Lowest"
+     ],
+     [
+      "Best for",
+      "Simple shells under internal pressure [2]",
+      "Irregular corrosion, more load types [2][5]",
+      "Damage near nozzles, cyclic or complex loading [5]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "steps",
+   "h2": "The eight-step FFS procedure",
+   "paragraphs": [
+    "Part 2 of the standard gives a common sequence, whatever the damage type. The California DIR overview lists it as follows [4]:"
+   ],
+   "bullets": [
+    "**1. Identify the flaw and damage mechanism.** If the cause is wrong, the growth rate and the choice of Part will be wrong too.",
+    "**2. Check applicability and limitations.** Each Part restricts component type, loading, temperature or cyclic service.",
+    "**3. Gather data.** Design records, operating history, material and inspection results.",
+    "**4. Apply the assessment techniques and acceptance criteria** at Level 1, 2 or 3.",
+    "**5. Calculate remaining life,** which then sets the inspection plan and interval.",
+    "**6. Decide on remediation,** such as a coating or lining, repair, or a process change.",
+    "**7. Set up in-service monitoring** to confirm the remaining life estimate.",
+    "**8. Document everything,** including all calculations."
+   ]
+  },
+  {
+   "id": "rsf",
+   "h2": "Remaining strength factor: the number most reports turn on",
+   "paragraphs": [
+    "The remaining strength factor is the collapse load of the damaged component divided by the collapse load of the same component undamaged. If an undamaged cylinder would fail at 400 psi and the corroded one at 300 psi, RSF is 0.75 [3].",
+    "The result is compared with an allowable value, RSFa. API 579 recommends 0.90 unless another value can be justified, a figure based on burst tests [2]. If RSF is too low, the pressure can be reduced in proportion instead of scrapping the vessel.",
+    "**Worked example.** One published illustration takes a 36 inch carbon steel shell designed for 300 psig with a local thin area 8 inches long [5]. After allowing for future corrosion, the remaining thickness ratio is 0.549. Level 1 treats the thin spot as if it were that deep along its whole length and gives RSF = 0.715, which fails. The reduced pressure would be 300 × 0.715 ÷ 0.90 = 238 psig.",
+    "Level 2 uses the actual thickness profile from the same grid. Because the deep spot is narrow, RSF comes out at 0.915 and the shell passes at full pressure [5]. Nothing about the steel changed; the second calculation simply used more of the inspection data. The figures are illustrative, not a template for another vessel."
+   ]
+  },
+  {
+   "id": "ndt-data",
+   "h2": "NDT data an engineer needs for an FFS assessment",
+   "paragraphs": [
+    "FFS quality is limited by inspection quality. A single low spot reading rarely supports anything beyond a guess. For metal loss, API 579 describes two ways to collect thickness: point readings, at least 15 in general and only where loss is confirmed to be uniform, and critical thickness profiles, which are ordered readings along the length and around the circumference. The profile method works for both general and local loss and is preferred [2].",
+    "That makes [corrosion mapping](/services/corrosion-mapping) a natural fit, because an encoded grid lets the engineer pull the profile in any direction. For cracks, the engineer needs length, height, depth below the surface, orientation and distance to the next flaw. Real cracks are irregular, so categorization rules turn them into a simplified, conservative shape before the fracture calculation [13]."
+   ],
+   "table": {
+    "caption": "Inspection methods and the FFS inputs they support",
+    "head": [
+     "Damage",
+     "Useful methods",
+     "What to report"
+    ],
+    "rows": [
+     [
+      "General or local thinning",
+      "UT thickness grid, phased array or automated corrosion mapping",
+      "Grid spacing, minimum, full profile, distance to nozzles and welds"
+     ],
+     [
+      "Pitting",
+      "Pit gauge, photographs with scale, UT from the far side",
+      "Maximum depth, pit diameter, density [2]"
+     ],
+     [
+      "Cracks",
+      "MT or PT for surface length; TOFD or phased array for height",
+      "Length, height, ligament, orientation, position"
+     ],
+     [
+      "Laminations and blisters",
+      "Straight-beam UT or phased array C-scan",
+      "Extent, depth, distance to welds, any step toward the surface"
+     ],
+     [
+      "Dents and distortion",
+      "Laser scan, profile gauge, dimensional survey",
+      "Shape, depth, any gouge or crack inside the dent"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "uncertainty",
+   "h2": "Sizing error and why it changes the answer",
+   "paragraphs": [
+    "Every measurement has uncertainty, and the engineer has to cover it. Reducing uncertainty in NDE results lets the FFS assessment be less conservative [12]. The same source warns that results from laboratory round-robin trials are often too optimistic for field work, because those tests tend to use highly qualified operators in good conditions [12].",
+    "In practice, state the technique, the calibration block, the grid, surface condition, access limits and any area that could not be scanned. Report the measured values rather than a rounded pass or fail. A [TOFD](/services/tofd-testing) height with its stated tolerance is worth far more to a Part 9 calculation than an amplitude comparison.",
+    "Keep calibration and personnel records with the report. The free [certificate manager](/free-tools/certificate-manager) and [equipment tracker](/free-tools/equipment-tracker) can hold both, so the data can be defended later."
+   ]
+  },
+  {
+   "id": "life",
+   "h2": "Remaining life and future corrosion allowance",
+   "paragraphs": [
+    "Passing today is only half of the result. The assessment subtracts a future corrosion allowance: the metal expected to be lost before the next inspection or shutdown [2]. Historical corrosion rates help for uniform loss; local attack and erosion are harder to predict and need conservative assumptions [2].",
+    "The TAPPI paper shows how this works on a digester shell. The average reading was 1.134 inches, the calculated minimum 1.141 inches and the allowance 0.015 inches. Level 1 failed because 1.134 minus 0.015 is below 1.141. At Level 2, with the allowable RSF applied, the required thickness became 1.026 inches and the shell passed until the planned repair the next year [2].",
+    "For a first look at trend data, try our [corrosion rate and remaining life calculator](/tools/corrosion-rate-remaining-life). It is a planning aid and does not replace an FFS assessment."
+   ]
+  },
+  {
+   "id": "who",
+   "h2": "Who performs FFS, and what regulators may require",
+   "paragraphs": [
+    "The standard divides responsibility between the owner-user, the inspector and the engineer, and sets out qualifications for each [1]. The NDT technician supplies measurements; the disposition belongs to the responsible engineer and the owner. Plant staff still need to stay involved, because a consultant working from a few emailed drawings can miss damage mechanisms and load cases that operators know about [11].",
+    "Some jurisdictions add their own rules. California's petroleum safety orders allow a written FFS program for pressure vessels only when the state Division has reviewed and accepted it, and they call for notice by the next business day when a Level 2 or 3 evaluation starts [8]. That text cites older API editions, so check the current wording with the Division. Under NB-23, the inspector's acceptance on a National Board form may also be needed where the jurisdiction requires it [2].",
+    "Never assume that an FFS pass overrides a jurisdiction, an insurer or the owner's own procedure. Until the evaluation is complete, the question of whether to keep the equipment in service belongs to the owner's competent engineer."
+   ]
+  },
+  {
+   "id": "services",
+   "h2": "How to buy fitness for service consulting or inspection",
+   "paragraphs": [
+    "Many FFS projects involve two suppliers: an inspection company that collects data and an engineering firm that does the calculation. Agree the data list between them before anyone mobilizes. A second trip for a missing grid line usually costs more than planning it once.",
+    "You can look for inspection companies in the [NDT provider directory](/find-providers). Ask each bidder the following:"
+   ],
+   "bullets": [
+    "Which API 579 Part and level do you expect to use, and which edition?",
+    "Who signs the assessment, and are they licensed where the equipment operates?",
+    "What grid, sizing technique and tolerance do you need from the NDT crew?",
+    "What material properties will you assume if mill certificates are missing?",
+    "Will the report give remaining life, a monitoring plan and a reduced pressure if needed?",
+    "How will a borderline Level 2 result be handled?"
+   ]
+  },
+  {
+   "id": "standards",
+   "h2": "API 579, BS 7910 and engineering critical assessment",
+   "paragraphs": [
+    "API 579 is not the only route. TWI traces the UK approach from PD 6493 in 1980 to BS 7910, first issued in 1999 and revised several times since, alongside the R6 procedure from the UK power industry [9]. The same TWI page lists Japan's WES 2805 and the European FITNET procedure, and notes that ASME Sections III and XI contain fracture mechanics guidelines [9].",
+    "The term **engineering critical assessment (ECA)** is common in pipeline and offshore work. It normally means a fracture mechanics evaluation of weld flaws, so it overlaps most with Part 9 of API 579 and less with thinning or fire damage. Use whichever standard the contract, regulator or owner specifies, and do not mix acceptance rules from two documents in one calculation."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is a fitness for service assessment?",
+   "a": "An engineering evaluation of whether damaged or flawed equipment can keep operating safely, and for how long. In the US it is usually done to API 579-1/ASME FFS-1 [1][4]."
+  },
+  {
+   "q": "What does FFS stand for in inspection?",
+   "a": "Fitness for service. You will also see FFS evaluation, FFS analysis and fit for service used for the same thing."
+  },
+  {
+   "q": "What are the three levels of FFS assessment?",
+   "a": "Level 1 is conservative screening, Level 2 uses more data and closed-form equations, and Level 3 uses detailed numerical analysis such as finite element [2][5]."
+  },
+  {
+   "q": "Does failing Level 1 mean the equipment must be repaired?",
+   "a": "No. It means that the screen could not show fitness. Options include a Level 2 or 3 assessment, a reduced pressure, repair or replacement [5]."
+  },
+  {
+   "q": "What is an acceptable remaining strength factor?",
+   "a": "API 579 recommends an allowable value of 0.90 unless another value can be justified [2]. Several Parts do not use RSF at all; cracks, for example, use a failure assessment diagram [3]."
+  },
+  {
+   "q": "Can an NDT technician do an FFS assessment?",
+   "a": "A trained inspector may run Level 1 screening, while Level 2 calls for an engineer and Level 3 for a specialist [5]. Technicians mainly supply the thickness and flaw data."
+  },
+  {
+   "q": "What is the latest edition of API 579?",
+   "a": "The newest edition we could confirm is December 2021 [1]. Check with API or ASME for later editions or errata before you cite it."
+  },
+  {
+   "q": "Can FFS be used on storage tanks and piping?",
+   "a": "Yes. The scope includes equipment built to codes such as ASME B31.3, API 650 and API 620, not only pressure vessels [4]."
+  }
+ ],
+ "references": [
+  {
+   "title": "API 579-1/ASME FFS-1 2021, Fitness-For-Service: title page and table of contents (ASME)",
+   "url": "https://www.asme.org/getmedia/5726e673-eb65-456e-913d-3d0dce0359ff/asme-ffs-1_2021_toc.pdf"
+  },
+  {
+   "title": "TAPPI: Evaluation of Thinning in Continuous Digesters with Fitness-for-Service Methods (D. J. Perkins)",
+   "url": "https://www.tappi.org/globalassets/nano-2023/9.1_perkins.m.pdf"
+  },
+  {
+   "title": "Inspectioneering Journal: FFS Forum, Remaining Strength Factors",
+   "url": "https://inspectioneering.com/journal/2022-10-27/10328/fitness-for-service-forum-remaining-strength-factors"
+  },
+  {
+   "title": "California DIR: API 579 Fitness For Service Overview (2017 presentation)",
+   "url": "https://www.dir.ca.gov/dosh/pressure-vessels/documents/API-579-Fitness-for-Service-Overview.pdf"
+  },
+  {
+   "title": "Inspenet / AsInt: When Level 1 Fails, the FFS decision made under pressure",
+   "url": "https://inspenet.com/en/articles/fitness-for-service-assessment/"
+  },
+  {
+   "title": "OSHA 29 CFR 1910.119, Process safety management of highly hazardous chemicals",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119"
+  },
+  {
+   "title": "OSHA Instruction CPL 03-00-004, Petroleum Refinery Process Safety Management National Emphasis Program",
+   "url": "https://www.osha.gov/enforcement/directives/cpl-03-00-004"
+  },
+  {
+   "title": "California Code of Regulations, Title 8, Section 6857",
+   "url": "https://www.dir.ca.gov/title8/6857.html"
+  },
+  {
+   "title": "TWI: Are there any codified procedures to evaluate the significance of weld flaws?",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-are-there-any-codified-procedures-to-evaluate-the-significance-of-weld-flaws-in-metallic-structures-and-components"
+  },
+  {
+   "title": "Inspectioneering Journal: FFS Forum, Local Thin Areas, How Bad Is Too Bad?",
+   "url": "https://inspectioneering.com/journal/2023-04-27/10561/ffs-forum-local-thin-areas-ltas-how-bad-is-too-bad"
+  },
+  {
+   "title": "Inspectioneering Journal: FFS Forum, Nine Recommendations for Better FFS Assessments",
+   "url": "https://inspectioneering.com/journal/2022-04-28/10094/ffs-forum-nine-recommendations-for-better-ffs-assessments"
+  },
+  {
+   "title": "Inspectioneering Journal: NDE Input to Fitness for Service Decision Making",
+   "url": "https://inspectioneering.com/journal/2002-05-01/353/nde-input-to-fitness-for-servi"
+  },
+  {
+   "title": "Inspectioneering Journal: FFS Forum, Crack-like Flaw Categorization Rules",
+   "url": "https://inspectioneering.com/journal/2023-10-26/10806/ffs-forum-crack-like-flaw-categorization-rules"
+  }
+ ],
+ "related": [
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Lamination",
+   "href": "/glossary/lamination"
+  },
+  {
+   "label": "Corrosion allowance",
+   "href": "/glossary/corrosion-allowance"
+  },
+  {
+   "label": "RBI and corrosion management",
+   "href": "/blog/rbi-corrosion-management"
+  },
+  {
+   "label": "Corrosion rate and remaining life calculator",
+   "href": "/tools/corrosion-rate-remaining-life"
+  }
+ ]
+}

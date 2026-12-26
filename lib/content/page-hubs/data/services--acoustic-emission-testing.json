@@ -1,0 +1,340 @@
+{
+ "slug": "services--acoustic-emission-testing",
+ "path": "/services/acoustic-emission-testing",
+ "section": "services",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "NDT services",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "Acoustic Emission Testing (AE) Services: Test Types, Loading Plans, Results and Follow-Up",
+ "metaTitle": "Acoustic Emission Testing Services: A Buyer's Guide",
+ "description": "Plan an acoustic emission (AE) test: vessels, tank floors, FRP, tube trailers and bridges, loading and noise control, grading, follow-up NDT and cost drivers.",
+ "quickAnswer": "Acoustic emission testing (AE or AET) listens for stress waves released by damage that is growing, leaking or corroding while a structure is loaded. A provider fixes sensors to the surface, records during a pressure rise, a quiet hold or normal service, and reports **where activity came from and how strong it was**. It covers a large area in one test, but it does not measure crack size or remaining wall, and it misses flaws that are not active. Budget for follow-up ultrasonic or other testing from the start [1][2][3].",
+ "keyTakeaways": [
+  "The load is part of the test. If the structure is not stressed enough to make damage grow, silence proves little [2][3].",
+  "A result is a location and a grade, not a dimension. Follow-up NDT turns it into a repair decision [1][4].",
+  "Noise decides whether a test is possible. Rain, condensation, leaking valves and roof movement all make signals [1].",
+  "Published evidence on tank floor AE is mixed, so use it to rank tanks, not as the only reason to skip an internal inspection [5][6].",
+  "Agree on who can stop the pressure rise, and at what signal, before the test starts."
+ ],
+ "sections": [
+  {
+   "id": "answers",
+   "h2": "What an AE test can and cannot tell you",
+   "paragraphs": [
+    "Most NDT methods send energy into the part and look for what is there. AE is passive: the energy comes from the flaw itself [1]. That difference should shape the order you place. Ask an AE provider \"is anything active in this vessel, and where?\" Do not ask \"how thick is the wall?\" or \"how deep is the crack?\"",
+    "The Federal Highway Administration (FHWA) makes the limit clear for bridges. A fatigue crack that is not getting longer generally gives no signal, so AE is not effective for arrested cracks [2]. ASNT adds that a strong signal does not necessarily mean more severe damage [3]. Both points matter when a report reaches a manager who wants a yes or no."
+   ],
+   "table": {
+    "caption": "Questions AE can answer, and those that need another service",
+    "head": [
+     "Your question",
+     "AE?",
+     "What to add or use instead"
+    ],
+    "rows": [
+     [
+      "Is damage growing under this load?",
+      "Yes, main use",
+      "Follow-up at active locations"
+     ],
+     [
+      "Where should we inspect a large vessel first?",
+      "Yes",
+      "Ultrasonic, MT or PT at located sources"
+     ],
+     [
+      "Which tanks should be opened first?",
+      "Useful for ranking",
+      "Internal inspection and floor scanning"
+     ],
+     [
+      "Has the retrofit stopped the crack?",
+      "Yes, with monitoring over time [2]",
+      "Visual and surface testing"
+     ],
+     [
+      "How deep is the crack?",
+      "No",
+      "Phased array or TOFD"
+     ],
+     [
+      "How much wall is left?",
+      "No",
+      "Ultrasonic thickness or mapping"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "types",
+   "h2": "Six jobs sold as acoustic emission testing",
+   "paragraphs": [
+    "The sensors look alike, but the loading, duration and standard change completely. Name the job in your enquiry."
+   ],
+   "bullets": [
+    "**New vessel proof test.** AE runs during the first hydrotest. MISTRAS, a large AE contractor, describes its vessel service as performed to ASME Section V, Article 12 [4].",
+    "**In-service vessel, sphere or column.** Pressure is raised on line with the process fluid. Insulation can mostly stay, with local holes cut for sensors [4].",
+    "**Storage tank floor.** Sensors sit on the outside of the shell while the tank is isolated and quiet. The source is corrosion, not pressure [1].",
+    "**Fiberglass (FRP) tank or vessel.** Fiber and resin damage gives signals as the tank is filled or reloaded. Some jurisdictions require periodic AE for FRP tanks to stay in service [7].",
+    "**Tube trailer retest.** AE has replaced hydrostatic retests for the long steel tubes that carry compressed gas [8]. In the US this depends on a Department of Transportation special permit, so ask for the permit number and check that your tubes are covered.",
+    "**Structural monitoring.** Bridges, cables, cranes and large bearings are watched for hours, months or years under normal loads [1][2]."
+   ]
+  },
+  {
+   "id": "plan",
+   "h2": "The loading plan comes before the sensor plan",
+   "paragraphs": [
+    "Metals usually stay quiet until the load passes what they have already seen. MISTRAS lists dependence on stress history among the main restrictions of the method, along with attenuation and noise [1]. A vessel that was over-pressured last month may be silent this month for that reason alone. Give the provider the operating history, recent peak pressure and temperature, and any hydrotest since the last AE test.",
+    "For composites, engineers look at the Felicity ratio: the stress at which emission returns on reloading, divided by the earlier stress that produced the same level. Values below 1.0 are common in FRP and describe damage from earlier loading [7]. Even a simple water fill counts as loading, so do not fill the tank \"to get ready\" before the AE crew arrives.",
+    "The loading plan should show maximum pressure or level, rate of rise, hold points, hold times, who controls the pump, and the relief protection in place. The owner's engineer sets these values, using the governing code. The AE provider comments on whether they will produce a useful test."
+   ]
+  },
+  {
+   "id": "safety",
+   "h2": "Pressure safety and stop rules",
+   "paragraphs": [
+    "AE is often described as an early warning during a pressure test. It can help, but it does not make the test safe by itself. Follow the pressure-test plan, keep people out of the exclusion zone and apply the site's rules, especially for gas or pneumatic tests where stored energy is high.",
+    "Write a stop rule into the plan. It should name the signal pattern that triggers a hold, the person with authority to stop the pump, how the AE operator reaches them, and what happens next. The control room and the AE station need a direct line. Rehearse it once before the pressure rises."
+   ]
+  },
+  {
+   "id": "noise",
+   "h2": "Noise survey: the step that saves the most money",
+   "paragraphs": [
+    "AE sensors pick up waves far above human hearing, but many ordinary events make them too. For tanks, one contractor's list of sounds to remove includes roof movement, structural movement, pipe-borne noise, condensation, particle impacts, valve leakage and rain. It states that not every tank can be tested because of noise or condensation [1].",
+    "Bridges have the same trouble. A Virginia study of a stay cable recorded signals that may have come from wind or debris striking the cable, and tested in both quiet and busy traffic periods [9]. FHWA describes using extra guard sensors to reject sounds from outside the area of interest [2].",
+    "Ask for a short noise check before the full crew is booked. Then list what your operators can turn off: mixers, heaters, transfer pumps, nearby grinding, passing vehicles. Reserve a weather window for outdoor work."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank floor AE: what the evidence says",
+   "paragraphs": [
+    "The attraction is obvious. Floors cannot be reached while a tank is in use, and opening one is expensive. MISTRAS's published procedure mounts sensors about one meter above the floor, records for around one to two hours after the tank settles, and grades activity from A to E. It suggests retest intervals from four or five years for the quietest results down to six months for the most active [1].",
+    "The evidence is more cautious. A 2019 paper compared AE with magnetic flux leakage (MFL) results on tank floors, found a noticeable mismatch, and proposed alternatives to AE for deferring internal inspection [5]. A US patent that reanalyzed an earlier set of tank results put correct decisions at 76.7%, false alarms at 14.5% and missed detections at 8.8% [6]. The patent promotes a competing approach, so read it with that in mind.",
+    "There is now an international method, ISO 24489, for corrosion on atmospheric and low-pressure tank floors. Its scope limits it to structural steel floors with an active corrosion process, where floor corrosion is the governing damage [10]. A cleaned tank is a poor candidate, because cleaning resets the activity on the inside surface [1].",
+    "In practice, use AE to decide the order in which tanks are opened, and confirm with [MFL floor scanning](/services/magnetic-flux-leakage). Ask your tank inspector or regulator whether AE has any standing in your inspection interval before you rely on it."
+   ]
+  },
+  {
+   "id": "scope",
+   "h2": "What to send for an AE quote",
+   "paragraphs": [
+    "Channel count, crew size and test time all depend on geometry. The [NDT RFQ builder](/tools/ndt-rfq-builder) can hold this list."
+   ],
+   "bullets": [
+    "General arrangement drawing with diameter, length, wall thickness, material, nozzles and supports.",
+    "Reason for the test and the damage you suspect.",
+    "Contents, temperature, insulation and coating.",
+    "Normal, design and proposed test pressure or level, and the highest value seen recently.",
+    "Past inspection results and known repairs. These can be compared with active locations.",
+    "Noise sources and who can shut them down.",
+    "Hazardous area classification, since electronics and cables need to suit it.",
+    "Access for sensors: scaffold, rope access, or holes in insulation.",
+    "The standard, permit or client specification to be met.",
+    "Whether follow-up NDT should be priced now, with rates."
+   ]
+  },
+  {
+   "id": "proposal",
+   "h2": "How to compare AE proposals",
+   "paragraphs": [
+    "Two bids with the same channel count can be very different. Ask each bidder for the points below in writing, then compare them side by side."
+   ],
+   "table": {
+    "caption": "Questions that separate AE bidders",
+    "head": [
+     "Ask",
+     "A useful answer looks like"
+    ],
+    "rows": [
+     [
+      "How was sensor spacing chosen?",
+      "Attenuation measured on the structure. EN 15495, for zone location on metal pressure equipment, uses this approach [11]"
+     ],
+     [
+      "How will each sensor be checked?",
+      "Pencil lead breaks after mounting and again at the end, with recorded responses"
+     ],
+     [
+      "Zone or point location?",
+      "A clear statement. Zone methods name the sensor area; planar location calculates a position from arrival times"
+     ],
+     [
+      "What are the evaluation criteria?",
+      "A named procedure or code, given before the test"
+     ],
+     [
+      "How is noise filtered?",
+      "Rules set in advance, with raw data kept"
+     ],
+     [
+      "Who reviews the data?",
+      "A named Level II or III with experience of this structure type"
+     ],
+     [
+      "What if the test is too noisy?",
+      "A stated price and plan for a repeat or an alternative method"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "people",
+   "h2": "Checking experience and qualification",
+   "paragraphs": [
+    "Interpretation is the difficult part. ASNT says results depend on advanced analysis and highly trained people, and it offers a Level III certification in AE [3]. Technicians in the US are usually certified by their employer. SNT-TC-1A is a guideline, so the employer's [written practice](https://atlantisndt.com/ndt-written-practice-development) decides the training and experience required [12]. Ask for that document and not only a card.",
+    "General AE training is not enough for specialized work. For tank floors, one contractor expects ASNT Level II in AE plus its own class, written and practical exams, and experience of about 50 tanks, with Level II or III review of the report [1]. Use that as a benchmark question for any bidder: how many of this exact test have you done, and can we speak to an owner who opened the asset afterward? Our [certificate manager](/free-tools/certificate-manager) can keep the records you collect."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "What drives AE testing cost",
+   "paragraphs": [
+    "We found no reliable public price list for AE services. Compare total cost, including your own operations team, over these items:"
+   ],
+   "bullets": [
+    "**Number of channels**, set by size, wall, insulation and attenuation.",
+    "**Access** to mount sensors at height or through insulation.",
+    "**Test duration.** A tank floor may need hours; a bridge may need months of rental, power and data links.",
+    "**Loading.** Water, pumps, nitrogen, product movement and operators can cost more than the AE crew.",
+    "**Waiting and repeats** because of weather, noise or process changes.",
+    "**Analysis and reporting**, often longer than the time on site.",
+    "**Follow-up NDT** on active locations."
+   ]
+  },
+  {
+   "id": "report",
+   "h2": "Report and follow-up",
+   "paragraphs": [
+    "Require a report that a different specialist could review: sensor map with dimensions, sensor and system identification, before-and-after checks, load or level plotted against time, filters used, activity by location, grade with the criteria behind it, test limitations, and the raw data files.",
+    "Then act on it. EN 15495 itself says zone results need further evaluation or follow-up by other NDT in localized areas [11]. Agree on the method for each location in advance, and who decides on return to service. In one contractor's published case, ultrasonic follow-up on an in-service sphere found cracks up to 54 inches long, although the vessel had met its hydrotest requirement [1].",
+    "Keep the first test as a baseline. Repeat with the same positions, thresholds and loading if you want to compare. Our [guide to AE system data packages](/learn/equipment-record-acoustic-emission-system-data-package) covers what to ask for. If the question is only wall loss, compare AE with [corrosion mapping](/compare/acoustic-emission-testing-vs-corrosion-mapping) before buying either."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is acoustic emission testing used for?",
+   "a": "Common uses are pressure vessel tests, storage tank floor ranking, fiberglass tanks, gas tube retests, bridge and cable monitoring, leak detection and slow-turning bearings [1][2][8]."
+  },
+  {
+   "q": "Is acoustic emission the same as ultrasonic testing?",
+   "a": "No. Ultrasonic testing sends sound into the part and reads the echo. Acoustic emission only listens for waves made by the material as damage grows [1]."
+  },
+  {
+   "q": "Can AE testing be done while equipment is running?",
+   "a": "Often, yes. Vessels can be tested on line with process fluid [4], and bridges are monitored under traffic [2]. Background noise may still rule it out."
+  },
+  {
+   "q": "Can acoustic emission find old cracks?",
+   "a": "Only if they are active under the load applied. Dormant or arrested cracks generally stay silent [2]."
+  },
+  {
+   "q": "Does AE replace an internal tank inspection?",
+   "a": "Do not assume so. Published comparisons with floor scanning show mismatches [5]. Ask your tank inspector and regulator, and treat AE as a way to set priorities."
+  },
+  {
+   "q": "How long does an AE test take?",
+   "a": "It depends on size, access and loading. One published tank floor procedure records for about one to two hours, plus setup and settling time [1]. Structural monitoring may run for years."
+  },
+  {
+   "q": "Which standards apply to AE testing?",
+   "a": "It depends on the asset. ASME Section V, Article 12 is used for metal vessels during pressure tests [4], EN 15495 covers zone location on pressure equipment [11], and ISO 24489 covers tank floors [10]."
+  }
+ ],
+ "references": [
+  {
+   "title": "MISTRAS Group for ICorr/IMechE: Listening for corrosion, using acoustic emission to inspect storage tank floors",
+   "url": "https://www.icorr.org/wp-content/uploads/2024/06/ICorr-IMechE-Listening-for-Corrosion-%E2%80%93-Using-Acoustic-Emission-to-Inspect-Storage-Tank-Floors.pdf"
+  },
+  {
+   "title": "FHWA InfoTechnology: Acoustic emission (AE) for bridges",
+   "url": "https://infotechnology.fhwa.dot.gov/acoustic-emission-ae/"
+  },
+  {
+   "title": "ASNT: Acoustic emission testing",
+   "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/acoustic-emission-testing"
+  },
+  {
+   "title": "MISTRAS Group: MONPAC acoustic emission pressure vessel testing",
+   "url": "https://www.mistrasgroup.com/field-services/acoustic-diagnostics/monpac/"
+  },
+  {
+   "title": "BINDT NDT 2019: Effectiveness of AE testing in qualifying the deferral of storage tank turnarounds",
+   "url": "https://www.bindt.org/events-and-awards/NDT-2019/the-effectiveness-of-acoustic-emission-testing-in-corrosion-monitoring-and-qualifying-the-deferral-of-storage-tank-turnarounds/"
+  },
+  {
+   "title": "US Patent 10,281,387 (Google Patents), analysis of published tank floor AE results",
+   "url": "https://patents.google.com/patent/US10281387"
+  },
+  {
+   "title": "Inspectioneering Journal: Bridging acoustic emission testing and ultrasonics for FRP",
+   "url": "https://inspectioneering.com/journal/2019-08-29/8678/bridging-acoustic-emission-testing-and-ultrasonics-for-frp"
+  },
+  {
+   "title": "OSTI: Acoustic emission testing and structural evaluation of seamless steel tubes in compressed gas service",
+   "url": "https://www.osti.gov/biblio/5582125"
+  },
+  {
+   "title": "Virginia Transportation Research Council 10-R24: Short-term evaluation of a bridge cable using AE sensors",
+   "url": "https://vtrc.virginia.gov/reports/all-reports/10-r24/"
+  },
+  {
+   "title": "BSI Knowledge: BS ISO 24489:2024, AE detection of corrosion at storage tank floors",
+   "url": "https://knowledge.bsigroup.com/products/non-destructive-testing-acoustic-emission-testing-detection-of-corrosion-at-atmospheric-and-low-pressure-metallic-storage-tank-floors"
+  },
+  {
+   "title": "BSI Knowledge: BS EN 15495, AE examination of metallic pressure equipment, zone location",
+   "url": "https://knowledge.bsigroup.com/products/non-destructive-testing-acoustic-emission-examination-of-metallic-pressure-equipment-during-proof-testing-zone-location-of-ae-sources"
+  },
+  {
+   "title": "ASNT Materials Evaluation (July 2024), page 57: SNT-TC-1A, CP-105 and CP-189 compared",
+   "url": "https://source.asnt.org/22d6m27/59"
+  }
+ ],
+ "related": [
+  {
+   "label": "Magnetic flux leakage services",
+   "href": "/services/magnetic-flux-leakage"
+  },
+  {
+   "label": "AE vs magnetic flux leakage",
+   "href": "/compare/acoustic-emission-testing-vs-magnetic-flux-leakage"
+  },
+  {
+   "label": "Ultrasonic testing vs acoustic emission",
+   "href": "/compare/ultrasonic-testing-vs-acoustic-emission-testing"
+  },
+  {
+   "label": "Storage tank inspection guide",
+   "href": "/pillars/tank-inspection-pillar"
+  },
+  {
+   "label": "Bridge steel fatigue crack inspection",
+   "href": "/blog/bridge-steel-fatigue-crack-inspection"
+  },
+  {
+   "label": "Ultrasonic testing services",
+   "href": "/services/ultrasonic-testing"
+  }
+ ]
+}

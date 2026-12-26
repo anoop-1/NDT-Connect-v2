@@ -1,0 +1,357 @@
+{
+ "slug": "standards--iso-5817",
+ "path": "/standards/iso-5817",
+ "section": "standards",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "NDT standards",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "ISO 5817 Explained: Weld Quality Levels B, C and D, Limits and How to Specify Them",
+ "metaTitle": "ISO 5817: Weld Quality Levels B, C and D Explained",
+ "description": "ISO 5817:2023 guide: what quality levels B, C and D mean, how to choose one, NDT acceptance levels, purchase order wording, ISO 10042 and AWS D1.1 differences.",
+ "quickAnswer": "**ISO 5817** sets quality levels for imperfections in fusion-welded joints in steel, nickel, titanium and their alloys, at 0.5 mm thickness and above, with beam welding excluded [1]. There are three levels: **B is the strictest, C is in the middle and D is the most lenient** [1][2]. The latest edition is **ISO 5817:2023** (fourth edition), which replaced the 2014 version [1][3]. It tells you how big an imperfection may be. It does not choose the level for you, say how to inspect, or prove that a weld is fit for service [1].",
+ "keyTakeaways": [
+  "Name the level before production starts, ideally at the inquiry or order stage [1].",
+  "Cracks and lack of fusion are not permitted at any of the three levels [1].",
+  "The limits apply directly to visual testing. RT, UT, MT and PT need separate acceptance levels, linked through ISO 17635 [1][4].",
+  "Aluminum has its own standard, ISO 10042 [5].",
+  "AWS D1.1 has its own acceptance criteria inside the code, so the two are not interchangeable [2]."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What ISO 5817 is, in plain terms",
+   "paragraphs": [
+    "The full title is “Welding — Fusion-welded joints in steel, nickel, titanium and their alloys (beam welding excluded) — Quality levels for imperfections” [1]. It is a table of allowable imperfections, sorted by type, thickness and level. A fabricator, an inspector and a customer can all look at the same undercut and reach the same answer.",
+    "It covers fully penetrated butt welds and all fillet welds, and its principles can be used for partial penetration butt welds. It applies to manual, mechanized and automatic welding in all positions, for common arc processes such as submerged arc, MIG/MAG, TIG and plasma, plus oxyfuel gas welding on steel [1].",
+    "Metallurgical matters such as grain size and hardness are outside its scope [1]. So is fitness for service. The main body takes no account of design purpose, although an informative Annex B adds guidance for welds under fatigue [1].",
+    "A correction to our own earlier page: it gave the title as covering joints in steel only, and called the document a defects classification. The current standard also covers nickel and titanium, and it sets quality levels for imperfections [1].",
+    "**This page draws on the public preview and on public guidance. The full table is in the purchased standard, and you must work from the edition your contract names.**"
+   ]
+  },
+  {
+   "id": "names",
+   "h2": "BS EN, DIN EN, UNE-EN: is it the same standard?",
+   "paragraphs": [
+    "Prefixes such as BS EN ISO 5817, DIN EN ISO 5817 and UNE-EN ISO 5817 show that a national body has adopted the European version of the ISO text. The Estonian standards body, for example, sells both ISO 5817:2023 and EVS-EN ISO 5817:2023, the latter valid from April 3, 2023, when the 2014 version was withdrawn [3].",
+    "A suffix such as “5817-C” on a drawing is shop shorthand for quality level C. It is clearer to write “ISO 5817:2023, quality level C”.",
+    "The changes listed for 2023 include use of the actual throat thickness for some imperfections, new or changed figures, a change to how multiple imperfections are treated, and removal of the former Annex B [1]. If your welding procedures and inspection sheets were built on the 2014 edition, check those points first."
+   ]
+  },
+  {
+   "id": "levels",
+   "h2": "Quality levels B, C and D",
+   "paragraphs": [
+    "TWI describes the levels informally as moderate for D, intermediate for C and stringent for B, and notes that those words are its authors' own [2]. The standard simply says that B corresponds to the highest requirement on the finished weld [1].",
+    "The letters run in the opposite direction from what many people expect. B is not “second best”. There is no level A.",
+    "Some imperfections do not depend on the level at all. Cracks and lack of fusion are refused at B, C and D alike [1]. For most others, such as undercut, porosity and excess weld metal, the allowance gets smaller as you move from D to B.",
+    "Reaching level B may need more than careful welding. The introduction says its tighter values may call for extra manufacturing steps such as grinding or TIG dressing [1]. That is a real cost, so do not ask for B across a whole product if only a few joints need it. Different joints in the same product may have different levels, and a single joint may even have different levels for different imperfections [1]."
+   ]
+  },
+  {
+   "id": "worked",
+   "h2": "How a limit works: one undercut example",
+   "paragraphs": [
+    "Many limits combine a fraction of the plate thickness with a fixed cap, and the smaller figure controls. This is where shop mistakes happen. One illustration is enough to show the idea. For continuous undercut in material over 3 mm thick, the public preview gives level B as **5% of thickness, but never more than 0.5 mm** [1].",
+    "On a 6 mm plate, 5% is 0.3 mm, so the fraction controls. On a 20 mm plate, 5% would be 1 mm, but the cap holds the allowance at 0.5 mm. The two rules meet at 10 mm. Below that, thinner plate means a tighter limit. Above it, extra thickness buys nothing.",
+    "The lesson for the shop is to work out the limit for each thickness on the job before inspection starts, and to write the result on the inspection sheet. An inspector should not be doing that sum on a ladder. Take every value from the purchased standard, because the fractions and caps differ by imperfection, joint type and thickness range.",
+    "Undercut also needs a smooth transition to be acceptable [1]. A shallow, sharp notch can fail even when its depth is inside the number."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Rules that change the answer",
+   "paragraphs": [
+    "The limits table comes with general rules, and they matter as much as the numbers. These come from the public preview [1]."
+   ],
+   "bullets": [
+    "**Short imperfection.** In a longer weld, it is judged on the worst stretch of the weld. In a shorter weld, it is judged as a share of the weld length. Look up both definitions before you call anything “short”.",
+    "**Systematic imperfections.** Imperfections repeated along the weld are allowed only at level D, even when each one is inside the limit.",
+    "**Neighbors count as one.** If the gap between two imperfections is smaller than the major dimension of the smaller one, treat them as a single imperfection.",
+    "**One type at a time.** Assess each type separately, then apply the multiple imperfection rule where several types meet at a cross-section.",
+    "**Macro-examination.** The standard caps the magnification used to look for imperfections, with exceptions for microscopic flaws. Do not reject a section on what only a stronger microscope shows."
+   ]
+  },
+  {
+   "id": "ndt",
+   "h2": "ISO 5817 is not an NDT procedure",
+   "paragraphs": [
+    "The introduction is clear. ISO 5817 applies directly to visual testing, does not address detection methods, and warns that it is hard to turn its limits into criteria for UT, RT, ET, PT or MT [1]. A radiograph shows a projected image. An ultrasonic signal shows reflected sound. Neither measures the actual imperfection the way a gauge measures undercut.",
+    "The link is **ISO 17635**, the general rules for NDT of welds, with a 2025 edition listed as current by BSI [4]. It explains that acceptance levels cannot be read directly from the quality levels in ISO 5817. Its Annex A sets out how quality level, testing level and acceptance level correspond for each technique [4].",
+    "A complete weld inspection instruction therefore has three parts: the quality level, the testing standard with its testing level, and the acceptance level for that method. Start from our pages on [ISO 17637 visual testing](/standards/iso-17637), [ISO 17636 radiography](/standards/iso-17636), [ISO 3452 penetrant testing](/standards/iso-3452) and [ISO 13588 phased array](/standards/iso-13588)."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "Who picks the level, and how to choose it",
+   "paragraphs": [
+    "The level should be set by the application standard, or by the responsible designer with the manufacturer, user and other parties. Points to weigh are design, later processing such as coating, static or dynamic stress, temperature and environment, and the consequences of failure. Cost matters too, including the cost of inspection and repair [1].",
+    "Structural steel in Europe is the best-known case. For execution class EXC3 under BS EN 1090-2, the acceptance criterion for weld imperfections is quality level B [6]. TWI adds that the first five joints made to a new welding procedure must be inspected to twice the normal extent and to level B [7].",
+    "Procedure tests are another case. TWI explains that a procedure test to ISO 15614-1 is judged against level B, with level C for certain shape imperfections such as excess weld metal, excess penetration and undercut [2]. Application standards may set tighter limits [2].",
+    "If no standard decides for you, the questions below help. They are our own guidance, not text from ISO 5817, and the designer makes the final call."
+   ],
+   "table": {
+    "caption": "Questions that point toward a level (our guidance; the designer decides)",
+    "head": [
+     "Ask",
+     "If yes",
+     "If no"
+    ],
+    "rows": [
+     [
+      "Does a design code or application standard name a level?",
+      "Use it and stop here",
+      "Go on to the next question"
+     ],
+     [
+      "Could failure of this joint injure someone or release a dangerous fluid?",
+      "Start from B and check whether fatigue rules also apply",
+      "Consider C"
+     ],
+     [
+      "Is the joint loaded in repeated cycles?",
+      "Ask the designer for a fatigue check; a level letter alone may not be enough",
+      "A static design may accept C"
+     ],
+     [
+      "Will the weld be coated, sealed or on show?",
+      "Tighten the shape and surface items only, not the whole joint",
+      "Leave the general level alone"
+     ],
+     [
+      "Is it a lightly loaded bracket, guard or cover?",
+      "D may be enough if the designer agrees",
+      "Stay with C or B"
+     ],
+     [
+      "Can the shop reach and dress the weld?",
+      "B is realistic",
+      "Redesign the joint before asking for B"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "compare",
+   "h2": "ISO 5817 compared with ISO 10042, ISO 13919-1 and AWS D1.1",
+   "paragraphs": [
+    "**ISO 10042** does the same job for arc-welded joints in aluminum and its alloys, also with levels B, C and D [5]. The difference is the material. Do not apply steel limits to an aluminum weld because the letters match.",
+    "**ISO 13919-1** is the document ISO 5817 points to for beam-welded steel joints, such as laser and electron beam welds [1].",
+    "**AWS D1.1** is different in kind. ISO 5817 is a separate quality standard that other standards call up. TWI notes that for AWS D1.1 and ASME Section IX the acceptance levels sit inside the document itself [2]. AWS D1.1 has its own rules for loading and weld type, so there is no letter-for-letter match."
+   ],
+   "table": {
+    "caption": "Which document fits the weld?",
+    "head": [
+     "Weld",
+     "Start with"
+    ],
+    "rows": [
+     [
+      "Arc weld in steel, nickel or titanium under an ISO or EN contract",
+      "ISO 5817 [1]"
+     ],
+     [
+      "Arc weld in aluminum under an ISO or EN contract",
+      "ISO 10042 [5]"
+     ],
+     [
+      "Laser or electron beam weld in steel",
+      "ISO 13919-1 [1]"
+     ],
+     [
+      "Structural steel under a US building contract",
+      "[AWS D1.1](/standards/aws-d1-1), if the contract cites it"
+     ],
+     [
+      "Pressure equipment under ASME",
+      "The construction code; see [ASME BPVC](/standards/asme-bpvc)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "us",
+   "h2": "When a US shop meets ISO 5817",
+   "paragraphs": [
+    "American fabricators usually see ISO 5817 through an export order, a European parent company, or a machine builder that uses ISO drawings. The work is manageable if the contract review catches it early.",
+    "Do not promise ISO 5817 compliance on the strength of an AWS inspection. The inspector needs metric gauges, the correct table, and practice with the short and systematic rules. If the order also asks for ISO 9712 personnel, remember that it is third-party certification. It is different from employer-based certification under SNT-TC-1A or CP-189."
+   ],
+   "bullets": [
+    "Ask which edition and level apply, joint by joint.",
+    "Ask which NDT methods, testing levels and acceptance levels go with them.",
+    "Check that welding procedures and welder tests meet the standards the order names.",
+    "Agree how a joint is reported when one imperfection is over the limit.",
+    "Agree a repair and re-inspection route before the first reject."
+   ]
+  },
+  {
+   "id": "howto",
+   "h2": "How to assess a weld to ISO 5817, step by step",
+   "paragraphs": [
+    "A simple routine keeps results consistent between inspectors."
+   ],
+   "bullets": [
+    "Confirm material, process, thickness, joint type, edition and quality level.",
+    "Clean the weld and look at the whole length, both faces where possible.",
+    "Reject cracks and lack of fusion straight away.",
+    "Identify each imperfection by type and measure it with a suitable gauge.",
+    "Look up the limit for that thickness and level, and use the smaller of the fraction and the cap.",
+    "Apply the short, systematic and neighboring rules.",
+    "Check for several imperfections at the same cross-section.",
+    "Record joint number, position, type, measured size, limit and decision."
+   ]
+  },
+  {
+   "id": "records",
+   "h2": "Purchase order and drawing wording",
+   "paragraphs": [
+    "A report that says “acceptable to ISO 5817” is not enough, and neither is an order that says “weld to ISO 5817”. Both leave the level open. Use wording that settles the points people argue about later.",
+    "In return, ask for a report with the joint identity, the extent examined, the gauges used, the inspector's certification, and the measured size of anything close to the limit. Store certificates in the free [certificate manager](/free-tools/certificate-manager), and use the [weld NDE sampling planner](/tools/weld-nde-sampling-planner) when the contract calls for a percentage."
+   ],
+   "table": {
+    "caption": "Sample wording to adapt",
+    "head": [
+     "Point to settle",
+     "Example wording"
+    ],
+    "rows": [
+     [
+      "Edition and level",
+      "“Welds to ISO 5817:2023, quality level C.”"
+     ],
+     [
+      "Joints that differ",
+      "“Joints W4 to W9, quality level B.”"
+     ],
+     [
+      "One imperfection that differs",
+      "“Undercut on W2 to quality level B; all other imperfections level C.”"
+     ],
+     [
+      "Visual testing",
+      "“100% visual testing after cleaning and before coating.”"
+     ],
+     [
+      "Other NDT",
+      "“Method, testing level and acceptance level per inspection plan, selected through ISO 17635.”"
+     ],
+     [
+      "Repairs",
+      "“Repair by approved procedure; re-inspect the full repair and adjacent weld.”"
+     ],
+     [
+      "Order of precedence",
+      "“Where the drawing and ISO 5817 differ, the drawing governs.”"
+     ]
+    ]
+   }
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the ISO 5817 welding standard?",
+   "a": "It is the international standard for quality levels of imperfections in fusion-welded joints in steel, nickel, titanium and their alloys, excluding beam welding [1]."
+  },
+  {
+   "q": "What is the difference between level B, C and D in ISO 5817?",
+   "a": "B is the strictest, D the most lenient and C sits between them [1][2]. The allowed size of most imperfections shrinks from D to B, while cracks and lack of fusion are refused at all three [1]."
+  },
+  {
+   "q": "What is the latest edition of ISO 5817?",
+   "a": "ISO 5817:2023, the fourth edition, published in February 2023. It replaced the 2014 edition [1][3]."
+  },
+  {
+   "q": "What is BS EN ISO 5817?",
+   "a": "It is the British adoption of the European version of ISO 5817. DIN EN ISO 5817 and UNE-EN ISO 5817 are the German and Spanish equivalents. Check that the year matches your contract."
+  },
+  {
+   "q": "What is the difference between ISO 10042 and ISO 5817?",
+   "a": "The material. ISO 10042 covers arc-welded joints in aluminum and its alloys [5], while ISO 5817 covers steel, nickel and titanium [1]. Both use levels B, C and D."
+  },
+  {
+   "q": "Can ISO 5817 be used directly for ultrasonic or radiographic testing?",
+   "a": "No. It applies directly to visual testing. For other methods use the matching acceptance level standard, chosen through ISO 17635 [1][4]."
+  },
+  {
+   "q": "Does ISO 5817 allow cracks?",
+   "a": "No. Cracks are not permitted at any quality level, and neither is lack of fusion [1]. Microscopic lack of fusion is treated separately [1]."
+  },
+  {
+   "q": "Is ISO 5817 the same as AWS D1.1?",
+   "a": "No. AWS D1.1 contains its own acceptance criteria [2]. A weld accepted under one has not been accepted under the other."
+  }
+ ],
+ "references": [
+  {
+   "title": "ISO 5817:2023, public preview hosted by iTeh Standards (foreword, introduction, scope and first pages of Table 1)",
+   "url": "https://cdn.standards.iteh.ai/samples/80209/8c36b0ac8b8543bdbf704329da39262c/ISO-5817-2023.pdf"
+  },
+  {
+   "title": "TWI: Standards, application standards, codes of practice and quality levels",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/standards-application-standards-codes-of-practice-and-quality-levels-038"
+  },
+  {
+   "title": "Estonian Centre for Standardisation and Accreditation: ISO 5817:2023 listing and history",
+   "url": "https://www.evs.ee/en/iso-5817-2023"
+  },
+  {
+   "title": "BSI Knowledge: BS EN ISO 17635:2025, Non-destructive testing of welds, General rules for metallic materials",
+   "url": "https://knowledge.bsigroup.com/products/non-destructive-testing-of-welds-general-rules-for-metallic-materials-3"
+  },
+  {
+   "title": "Estonian Centre for Standardisation and Accreditation: ISO 10042:2018 listing",
+   "url": "https://www.evs.ee/en/iso-10042-2018"
+  },
+  {
+   "title": "SteelConstruction.info: Welding",
+   "url": "https://www.steelconstruction.info/Welding"
+  },
+  {
+   "title": "TWI: Fabrication requirements of BS EN 1090 Part 2",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/fabrication-requirements-of-bs-en-1090-part-2-131"
+  }
+ ],
+ "related": [
+  {
+   "label": "ISO 17637: visual testing of welds",
+   "href": "/standards/iso-17637"
+  },
+  {
+   "label": "ISO 13588: phased array of welds",
+   "href": "/standards/iso-13588"
+  },
+  {
+   "label": "ISO 3452: penetrant testing",
+   "href": "/standards/iso-3452"
+  },
+  {
+   "label": "Weld defect types",
+   "href": "/topics/weld-defect-types"
+  },
+  {
+   "label": "Weld NDE sampling planner",
+   "href": "/tools/weld-nde-sampling-planner"
+  },
+  {
+   "label": "Undercut explained",
+   "href": "/glossary/undercut"
+  }
+ ]
+}

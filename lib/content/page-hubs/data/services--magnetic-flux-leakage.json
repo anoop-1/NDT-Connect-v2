@@ -1,0 +1,307 @@
+{
+ "slug": "services--magnetic-flux-leakage",
+ "path": "/services/magnetic-flux-leakage",
+ "section": "services",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "NDT services",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "Magnetic Flux Leakage (MFL) Testing Services: Tank Floors, Pipelines, Wire Rope and Bridge Strand",
+ "metaTitle": "Magnetic Flux Leakage Testing Services: Buyer Guide",
+ "description": "What to specify when you buy magnetic flux leakage testing for tank floors, pipelines, wire rope or bridge strand: coverage gaps, UT prove-up and reports.",
+ "quickAnswer": "Magnetic flux leakage (MFL) testing magnetizes steel until it is nearly saturated and uses sensors to find places where the field escapes. Those places usually mean metal loss. The four main services are **tank floor scanning, pipeline inline inspection, wire rope testing and bridge strand testing**, and they use different machines and crews. MFL is a fast way to find corrosion. It is weaker at measuring exact remaining thickness, so tank work normally includes **ultrasonic prove-up** of the areas it flags [1][2].",
+ "keyTakeaways": [
+  "Name the asset first. A tank floor crew cannot run an inline inspection tool.",
+  "A floor scanner cannot reach right up to the shell or other obstructions, so ask how those strips will be inspected [1].",
+  "Signal size follows the volume of missing metal and does not directly give pit depth [1][2].",
+  "US pipeline rules name API 1163, ASNT ILI-PQ and NACE SP0102 for required inline inspections [3][4].",
+  "Ask for a coverage map that shows unscanned areas, as well as the corrosion map."
+ ],
+ "sections": [
+  {
+   "id": "which",
+   "h2": "Which MFL service do you need?",
+   "paragraphs": [
+    "The word MFL appears in quotes for very different jobs. Find your row, then read the matching section. A bidder who is good at one line may have no equipment for another."
+   ],
+   "table": {
+    "caption": "MFL services and the first thing to settle",
+    "head": [
+     "Asset",
+     "What is hired",
+     "Settle this first"
+    ],
+    "rows": [
+     [
+      "Aboveground storage tank floor",
+      "Floor scanner, edge scanner and UT prove-up crew",
+      "Cleaning, coating and plate thickness"
+     ],
+     [
+      "Buried or long pipeline",
+      "Inline inspection vendor with tool, tracking and data analysis",
+      "Whether the line can pass a tool"
+     ],
+     [
+      "Hoist, crane or ropeway cable",
+      "Rope test head and rope analyst",
+      "Rope diameter and access to a moving rope"
+     ],
+     [
+      "Bridge strand, tendon or stay cable",
+      "Specialist bridge NDE team",
+      "Depth of concrete cover and nearby steel"
+     ],
+     [
+      "Carbon steel exchanger tubes",
+      "Tube inspection crew",
+      "Whether another tube method is better"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tank",
+   "h2": "Tank floor scanning: what it does well",
+   "paragraphs": [
+    "The underside of a tank floor sits on a foundation and cannot be seen. Before scanners were developed, owners relied on cut coupons or scattered thickness readings, and one scanner maker recalls that tanks still leaked in alarming numbers [2]. Britain's Health and Safety Executive (HSE) says MFL is widely used on floors because it is quick and responds to loss on both surfaces [1].",
+    "A technical paper from scanner maker Silverwing gives a useful idea of performance. On clean, unpitted plate up to 10 mm thick, it says 20% loss can be reliably detected. On less clean surfaces and plate up to 13 mm, the figure becomes 40% [5]. These are a manufacturer's statements from some years ago. Ask your bidder to show its own figure on a test plate that matches your floor thickness and coating."
+   ]
+  },
+  {
+   "id": "gaps",
+   "h2": "Tank floor areas MFL can miss",
+   "paragraphs": [
+    "HSE is direct about the main gap: because the sensor sits between magnet poles, a scanner cannot cover the floor right up to walls and vertical obstructions [1]. That matters because the outer ring beside the shell is a critical place.",
+    "An inspection company's conference presentation gives a sobering example. A hot oil tank collapsed 12 months after an internal inspection that included ultrasonic testing (UT) and MFL. The cause was a narrow band of corrosion in the annular ring. MFL could not get close enough to the shell, and the UT procedure did not detect it [6].",
+    "Write the gap areas into the scope and assign a method to each one:"
+   ],
+   "bullets": [
+    "**The strip beside the shell:** edge scanner or close-spaced ultrasonic scan, with the width stated.",
+    "**Lap welds, patches and weld spatter:** Silverwing warns that spatter and ground repairs give large false signals [5].",
+    "**Sumps, column bases, pipe supports and heating coils:** visual and ultrasonic checks.",
+    "**Buckled plate:** note where the scanner lifted off the floor.",
+    "**Thick annular plate:** confirm that the magnet can saturate it."
+   ]
+  },
+  {
+   "id": "proveup",
+   "h2": "UT prove-up and the repair threshold",
+   "paragraphs": [
+    "MFL finds the spot; UT measures what is left. The scanner maker MFE explains why: a shallow, wide pit and a deep, narrow one can lose similar volumes and give similar signals [2]. HSE calls the technique qualitative and says it cannot accurately assess the remaining wall [1].",
+    "UT is not perfect either. In Silverwing's comparison with cut floor samples, MFL overestimated pit depth by about 10% on average and UT underestimated it by about 10%. One UT team missed two pits even though their locations had been marked [5]. Ask for a scanning UT technique with an A-scan display, as the paper says simple digital thickness meters are not suitable for pitting [5].",
+    "Agree in writing the MFL signal level that triggers prove-up, the number of lower-level signals to be checked as a control, and the remaining thickness that triggers repair. The last number should come from the tank inspector's calculation for the next service period. See [API 653 bottom life](/blog/api-653-tank-bottom-remaining-life)."
+   ]
+  },
+  {
+   "id": "sides",
+   "h2": "Coatings, plate thickness and top or bottom corrosion",
+   "paragraphs": [
+    "Coated floors can often be scanned. MISTRAS advertises scanning through nonmagnetic coatings up to 6 mm on plate up to 0.500 inch [7]. The Silverwing paper also reports work through 6 mm fiberglass [5]. Give the bidder your real coating thickness, because distance from the steel weakens the signal.",
+    "Do not assume the map shows which side is corroded. HSE says the basic technique cannot tell near-surface loss from far-surface loss [1]. Newer equipment adds another sensor for that purpose, and MISTRAS says its 3D system separates product-side from soil-side loss [7]. MFE warns that uneven floors can upset such features [2]. If side matters to your repair plan, ask for a demonstration."
+   ]
+  },
+  {
+   "id": "tankrules",
+   "h2": "Where tank floor results fit in US compliance",
+   "paragraphs": [
+    "The Environmental Protection Agency's oil spill rules require covered facilities to inspect bulk containers. EPA's fact sheet lists API 653 as a common industry standard and says the plan must state the type and frequency of tests [8]. A scanning report is one input. It does not replace the inspector's evaluation of settlement, shell, welds and corrosion rate. Our [tank inspection guide](/pillars/tank-inspection-pillar) covers the wider program.",
+    "MFE notes that API 653 has an annex on qualifying bottom inspection procedures and personnel [2]. Ask bidders whether they have qualified that way and to show the record."
+   ]
+  },
+  {
+   "id": "ili",
+   "h2": "Pipeline inline inspection with MFL tools",
+   "paragraphs": [
+    "For pipelines, sensors ride inside the pipe on a tool called a smart pig. The Pipeline and Hazardous Materials Safety Administration (PHMSA) explains that standard MFL tools measure metal loss such as corrosion and gouges. A transverse tool turns the field 90 degrees to find long, narrow corrosion along the pipe, including seam corrosion [9]. It may detect some axial cracks, but PHMSA says less reliably. It describes shear wave ultrasonic tools as the most reliable for lengthwise cracks [9].",
+    "So match the tool to the threat. One MFL run does not answer dents, cracks and corrosion together. For hazardous liquid lines in the integrity program, federal rules require tools that can detect corrosion and deformation, and crack-capable tools where cracking is a threat [10]. Our [pipeline MFL guide](/pillars/mfl-pipeline-inspection-pillar) goes deeper."
+   ]
+  },
+  {
+   "id": "ilibuy",
+   "h2": "What to settle with an inline inspection vendor",
+   "paragraphs": [
+    "Both the gas rule and the hazardous liquid rule call for compliance with API 1163, ASNT ILI-PQ and NACE SP0102 when a required inspection is done inline [3][4]. Put those names in the contract, then agree these points:"
+   ],
+   "bullets": [
+    "**Can the tool pass?** Supply bore changes, bends, valves, tees and launcher and receiver sizes.",
+    "**Conditions:** product, pressure, temperature, flow and planned tool speed.",
+    "**Cleaning:** who runs cleaning tools and what result is acceptable.",
+    "**Performance specification:** detection and sizing limits by defect type, with confidence level.",
+    "**Rerun terms:** how much sensor loss or overspeed triggers a free second run.",
+    "**Urgent findings:** who is called and how quickly. Liquid rules treat metal loss above 80% of nominal wall as an immediate repair condition [10].",
+    "**Validation digs:** number, selection and who measures the pipe in the ditch.",
+    "**Data timing:** operators must have enough information to identify threatening conditions within 180 days of the assessment, unless that is shown to be impracticable [10]."
+   ]
+  },
+  {
+   "id": "rope",
+   "h2": "Wire rope MFL testing",
+   "paragraphs": [
+    "A rope can look sound while its core is corroding. The Mine Safety and Health Administration (MSHA) described a mine hoist rope that failed even though a contractor had measured its diameter and pull-tested cut ends every six months. The damage was in the inner wires [11]. MSHA says electromagnetic testing can find internal corrosion and broken wires that other methods cannot reliably detect [11].",
+    "For underground metal and nonmetal mines, the hoisting rule requires a nondestructive test of the active length or diameter measurements at least every six months [12]. Electromagnetic testing is therefore an option that MSHA encourages, and is not the only permitted route. Other cranes, elevators and ropeways have their own rules.",
+    "In the order, give rope construction, diameter, length and last retirement date, and ask for two results: loss of metallic area and local flaws such as broken wires. Request a baseline test on new rope, since later loss is easier to judge against it."
+   ]
+  },
+  {
+   "id": "bridge",
+   "h2": "Bridge strand and cable testing",
+   "paragraphs": [
+    "The Federal Highway Administration (FHWA) lists MFL for corrosion and breaks in prestressing strand, post-tensioning tendons and bridge cables. It gives a depth limit of about 6 inches from the concrete surface, warns that other steel nearby makes data hard to interpret, and says only a limited number of private firms have the equipment [13]. Plan early, supply reinforcement drawings and ask for a trial over a location that can be opened for confirmation."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "Cost drivers and a scope to send",
+   "paragraphs": [
+    "We found no dependable public US price list, so we give none. For tanks, cost follows diameter, cleaning, coating, number of obstructions, confined space cover and the amount of UT prove-up. For pipelines, look at tool size, line length, mobilization, cleaning runs, reruns and digs. Rope jobs depend on access and how many ropes can be tested in one visit.",
+    "Send every bidder the same package. The [NDT RFQ builder](/tools/ndt-rfq-builder) helps, and this list covers tank floors:"
+   ],
+   "bullets": [
+    "Tank diameter, plate layout, floor and annular plate thickness, and year of floor.",
+    "Coating type and thickness, past repairs and last inspection report.",
+    "Cleaning standard, gas-free certificate, ventilation, lighting and rescue cover, with a named owner for each.",
+    "Coverage required, including the edge strip and obstructions.",
+    "Reference plate thickness, artificial pits and calibration checks per shift.",
+    "Prove-up trigger, control checks and minimum thickness table.",
+    "Price for extra prove-up points, so a badly corroded floor does not cause a dispute."
+   ]
+  },
+  {
+   "id": "report",
+   "h2": "Report and provider checks",
+   "paragraphs": [
+    "For a tank, the report should contain a plate-by-plate map, coordinates from a marked datum, coverage and unscanned areas, equipment and serial numbers, calibration records, threshold used, UT readings with technique, photos and raw data. Walk the floor with the crew before they leave and compare several marks with the draft map.",
+    "HSE says MFL setup is prone to human error and calls for clear procedures and qualified, experienced operators [1]. Ask for each person's MFL and UT certifications separately, the employer's [written practice](https://atlantisndt.com/ndt-written-practice-development) and recent work of the same type. Applus+ describes setting thresholds to focus on the worst areas instead of proving up everything [14]. That can be sensible, but the client should approve the threshold.",
+    "If the tank cannot be opened yet, [acoustic emission testing](/services/acoustic-emission-testing) can help rank it. For detailed thickness maps of smaller areas, compare [corrosion mapping](/services/corrosion-mapping)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is magnetic flux leakage testing used for?",
+   "a": "It is used to find corrosion, pitting and other metal loss in steel tank floors, pipelines and tubes, and broken wires or lost area in steel rope and bridge strand."
+  },
+  {
+   "q": "Is MFL the same as magnetic particle testing?",
+   "a": "No. Both magnetize steel. Magnetic particle testing uses particles to show surface cracks, while MFL uses electronic sensors and is mostly used for metal loss [13]."
+  },
+  {
+   "q": "Can MFL measure remaining wall thickness?",
+   "a": "Only as an estimate. HSE says it cannot accurately assess remaining wall [1]. Tank floor indications should be measured with ultrasonic testing."
+  },
+  {
+   "q": "Does the tank need to be empty and clean?",
+   "a": "Yes for a floor scanner that a crew operates inside the tank. Product must be removed and the tank made safe to enter. Silverwing says water jetting after product removal is generally enough for scanning [5]."
+  },
+  {
+   "q": "Can MFL inspect stainless steel or aluminum?",
+   "a": "Not the usual nonmagnetic grades. The part must be ferromagnetic, such as carbon steel. Use eddy current or ultrasonic methods for nonmagnetic metals."
+  },
+  {
+   "q": "Does MFL find cracks in pipelines?",
+   "a": "Standard tools are meant for metal loss. Transverse MFL may detect some lengthwise cracks, but less reliably than corrosion. PHMSA points to shear wave ultrasonic tools for that job [9]."
+  },
+  {
+   "q": "Do these rules apply outside the United States?",
+   "a": "No. The pipeline, mine and oil spill rules on this page are US federal rules. Buyers elsewhere, such as in New Zealand, should replace them with local requirements and keep the technical questions."
+  }
+ ],
+ "references": [
+  {
+   "title": "UK Health and Safety Executive: Inspection and non-destructive testing, technical measures",
+   "url": "https://www.hse.gov.uk/comah/sragtech/techmeasndt.htm"
+  },
+  {
+   "title": "MFE Enterprises: Tank floor MFL testing guide",
+   "url": "https://mfeenterprises.com/tank-floor-mfl-testing-guide/"
+  },
+  {
+   "title": "49 CFR 192.493, In-line inspection of pipelines (gas), Cornell LII",
+   "url": "https://www.law.cornell.edu/cfr/text/49/192.493"
+  },
+  {
+   "title": "49 CFR 195.591, In-line inspection of pipelines (hazardous liquids), Cornell LII",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.591"
+  },
+  {
+   "title": "Silverwing (hosted by Eddyfi): Comparison of MFL and ultrasonic methods for corrosion pitting",
+   "url": "https://www.eddyfi.com/doc/Downloadables/magnetic_flux_leakage_technology_comparison-01.pdf"
+  },
+  {
+   "title": "MISTRAS Group for ICorr/IMechE: Listening for corrosion, tank floor presentation",
+   "url": "https://www.icorr.org/wp-content/uploads/2024/06/ICorr-IMechE-Listening-for-Corrosion-%E2%80%93-Using-Acoustic-Emission-to-Inspect-Storage-Tank-Floors.pdf"
+  },
+  {
+   "title": "MISTRAS Group: Magnetic flux leakage inspection",
+   "url": "https://www.mistrasgroup.com/field-services/core-ndt-services/magnetic-flux-leakage-inspection/"
+  },
+  {
+   "title": "US EPA: Bulk storage container inspection fact sheet (SPCC)",
+   "url": "https://www.epa.gov/sites/default/files/2014-05/documents/bulk_storage_container_integrity-testing-factsheet.pdf"
+  },
+  {
+   "title": "PHMSA: Fact sheet, in-line inspections (smart pig)",
+   "url": "https://primis.phmsa.dot.gov/stakeholder-comms/factsheets/fssmartpig/"
+  },
+  {
+   "title": "49 CFR 195.452, Pipeline integrity management in high consequence areas, Cornell LII",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.452"
+  },
+  {
+   "title": "MSHA Program Information Bulletin P09-10: Electromagnetic testing of wire rope",
+   "url": "https://www.msha.gov/compliance-and-enforcement/compliance-assistance/program-information-bulletins/p09-10"
+  },
+  {
+   "title": "30 CFR 57.19023, Wire rope examinations, Cornell LII",
+   "url": "https://www.law.cornell.edu/cfr/text/30/57.19023"
+  },
+  {
+   "title": "FHWA InfoTechnology: Magnetic flux leakage (MFL)",
+   "url": "https://infotechnology.fhwa.dot.gov/magnetic-flux-leakage-mfl/"
+  },
+  {
+   "title": "Applus+: Magnetic flux leakage",
+   "url": "https://www.applus.com/au/en/what-we-do/service-sheet/magnetic-flux-leakage-(mfl)"
+  }
+ ],
+ "related": [
+  {
+   "label": "Pipeline MFL inspection guide",
+   "href": "/pillars/mfl-pipeline-inspection-pillar"
+  },
+  {
+   "label": "Tank floor scanner reporting package",
+   "href": "/learn/equipment-record-tank-floor-scanner-reporting-package"
+  },
+  {
+   "label": "Eddy current compared with MFL",
+   "href": "/compare/eddy-current-testing-vs-magnetic-flux-leakage"
+  },
+  {
+   "label": "MFL compared with corrosion mapping",
+   "href": "/compare/magnetic-flux-leakage-vs-corrosion-mapping"
+  },
+  {
+   "label": "API 653 overview",
+   "href": "/standards/api-653"
+  }
+ ]
+}

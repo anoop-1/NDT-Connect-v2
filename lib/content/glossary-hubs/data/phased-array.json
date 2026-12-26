@@ -1,0 +1,385 @@
+{
+ "slug": "phased-array",
+ "term": "Phased Array Ultrasonic Testing",
+ "updated": "2026-12-25",
+ "category": "Ultrasonic testing",
+ "title": "Phased Array Ultrasonic Testing (PAUT): How It Works, Equipment, Probes and Weld Inspection",
+ "metaTitle": "Phased Array Ultrasonic Testing (PAUT) Explained",
+ "description": "What phased array ultrasonic testing is, how focal laws steer the beam, how to read probe and instrument specs, and how PAUT weld inspection is done.",
+ "shortDefinition": "**Phased array** ultrasonic testing (PAUT) uses a probe with many small elements, commonly 16 to 128, that are pulsed at slightly different times [1][4]. The timing pattern, called a focal law, steers and focuses the sound beam electronically, so one probe can inspect at many angles and show the results as a cross-sectional image [3].",
+ "keyFacts": [
+  {
+   "label": "Elements",
+   "value": "Commonly 16 to 128, up to 256 [4]"
+  },
+  {
+   "label": "Usual frequency",
+   "value": "2 to 10 MHz [4]"
+  },
+  {
+   "label": "Typical group for welds",
+   "value": "16 elements fired together [2]"
+  },
+  {
+   "label": "Main images",
+   "value": "S-scan, E-scan and C-scan, all built from A-scans [3]"
+  },
+  {
+   "label": "Main trade-off",
+   "value": "More coverage per pass, but higher cost and more training [5]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "what-it-is",
+   "h2": "What phased array means in NDT",
+   "paragraphs": [
+    "A conventional ultrasonic probe has one element, or a pair with one transmitting and one receiving. A phased array probe has many: typically 16 to as many as 256 small elements in one housing, each of which can be pulsed separately [4][8]. The instrument fires those elements at slightly different times. The individual wave fronts add together in some directions and cancel in others, and the result is one beam whose angle and focus are set by timing rather than by the shape of a wedge alone [1].",
+    "The method is usually written PAUT, for phased array ultrasonic testing. You will also see phased array UT, PA-UT and simply PA. It is still ultrasonic testing. As ASNT's training text puts it, once the sound is in the material it does not matter how it was generated, so the ordinary rules on frequency, aperture, focal length and incident angle still apply [2]. ASNT's weld tutorial makes the same point: sound still refracts, reflects and changes mode as it does in conventional testing [7]. A technician who understands conventional ultrasonic testing already knows most of the physics.",
+    "Phased array is not a different kind of energy, and it does not remove the need for couplant, reference blocks or a skilled operator. What it changes is how many beam angles and positions can be collected from one probe location, and how the results are displayed."
+   ]
+  },
+  {
+   "id": "how-it-works",
+   "h2": "How a phased array beam is formed",
+   "paragraphs": [
+    "Think of a row of people dropping stones into a pond one after another. If they all drop at once, the ripples form a front parallel to the row. If each waits a fraction longer than the last, the front leaves at an angle. Phased array does the same thing with sound: a steady delay from one element to the next steers the beam, and a curved delay pattern brings it to a focus.",
+    "Reception works the same way in reverse. Echoes arrive at each element at slightly different times. The instrument shifts each signal to compensate, then sums them, so that the combined signal represents one angle, one position or one focal depth [3].",
+    "**Worked example.** For steering straight into a part, the delay between neighboring elements is approximately pitch × sin(angle) ÷ velocity. Take a 0.6 mm pitch, a 30° longitudinal beam and steel at 5,900 m/s, the compression velocity used in one published weld model [12]. The delay is 0.0006 × 0.5 ÷ 5,900, or about 51 nanoseconds per element. Across 16 elements the last one fires roughly 760 nanoseconds after the first. That is why timing matters: ASNT's text says delay circuits must be accurate to around 2 nanoseconds [2]. A wedge adds its own refraction and path differences, so the real calculation is done by software."
+   ]
+  },
+  {
+   "id": "focal-laws",
+   "h2": "What a focal law is",
+   "paragraphs": [
+    "A **focal law** is the set of instructions that produces one beam. In practice it lists which elements fire, the transmit delay for each and the matching receive delays. The definition quoted by ASNT is wider and covers all the hardware and software parameters that affect the sensitivity field of the search unit [2].",
+    "The instrument's delay law calculator works out the transmit and receive delays for each channel [3]. It relies on the probe, wedge, part geometry and material values the operator enters, so wrong inputs give a confident but wrong picture. If the wedge angle, element pitch or material velocity is entered incorrectly, indications will plot in the wrong place even though the screen looks normal.",
+    "One image needs many focal laws. A sectorial scan from 40° to 70° in 1° steps uses about 30 laws; 2° steps use about 15. Evident's comparison of three side-drilled holes found that finer steps sharpened the image slightly but that detection at coarser steps was still adequate [10]. More laws is not automatically better, because each one adds waveforms, file size and processing. ASNT's weld tutorial says 0.5° to 1.0° works well for most inspections [7]."
+   ]
+  },
+  {
+   "id": "scans",
+   "h2": "S-scan, E-scan and C-scan displays",
+   "paragraphs": [
+    "Every phased array image is built from [A-scans](/glossary/a-scan). Each focal law returns one waveform; the instrument converts height to color and stacks the waveforms side by side [3]. Reading the image well means being able to go back to the A-scan behind any pixel."
+   ],
+   "table": {
+    "caption": "Phased array displays and what they show",
+    "head": [
+     "Display",
+     "How the beam moves",
+     "What you see",
+     "Typical use"
+    ],
+    "rows": [
+     [
+      "S-scan (sectorial)",
+      "Same elements, changing angle [3]",
+      "Pie-shaped cross-section",
+      "Weld volumes, limited access"
+     ],
+     [
+      "E-scan (linear or electronic)",
+      "Same angle, active group steps along the probe [3]",
+      "Cross-section along the probe length",
+      "Fixed-angle weld passes, laminations"
+     ],
+     [
+      "C-scan",
+      "Probe moves on one axis while the beam scans the other [3]",
+      "Plan view colored by amplitude or depth",
+      "Corrosion maps, composites"
+     ],
+     [
+      "A-scan",
+      "One focal law",
+      "Amplitude against time",
+      "Confirming and measuring each indication"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "probes",
+   "h2": "Phased array probe: elements, pitch and aperture",
+   "paragraphs": [
+    "Five numbers describe most linear phased array probes: frequency, element count, pitch, elevation and total aperture. **Pitch** is the center-to-center distance between neighboring elements. **Elevation** is the length of each element in the direction the beam is not steered [4]. **Active aperture** is the width of the group fired together.",
+    "Most flaw detection is done between 2 and 10 MHz, so most phased array probes sit in that band. As with any transducer, lower frequency penetrates further and higher frequency resolves better [4]. Smaller elements steer further, but more of them are then needed to keep sensitivity, which raises cost for both the probe and the instrument [4].",
+    "**Grating lobes** set the limit on pitch. These are unwanted side beams that can bounce off part surfaces and create false indications. They do not form when the element is smaller than half a wavelength, and they will form when it is a full wavelength or larger; in between it depends on the steering angle [6]. In steel at 5 MHz, the shear wavelength is about 0.65 mm (3,230 m/s ÷ 5 MHz, using the shear velocity in [12]). Half of that is roughly 0.32 mm, so a 0.6 mm pitch shear-wave probe has to be kept within its designed steering range.",
+    "Most arrays are linear because they are the easiest to program and cost less than matrix or annular designs [2]. Matrix arrays can steer in almost any direction, which helps on complex shapes [3][8]. Annular arrays focus well at different depths but are harder to make [4]. The [transducer page](/glossary/transducer) covers how the elements themselves work."
+   ]
+  },
+  {
+   "id": "focusing",
+   "h2": "Focusing, and where it stops working",
+   "paragraphs": [
+    "Electronic focusing concentrates energy at a chosen depth and raises sensitivity to small reflectors there. It has a hard limit: a beam cannot be focused beyond the end of its near field, the zone close to the probe [3]. If you enter a deeper focus, the instrument may simply ignore it and fire an unfocused beam [3]. On a linear probe the elements are lined up along one axis only, called the active axis, so steering and focusing act in that direction and not across the probe [3].",
+    "A quick estimate shows why aperture matters. Near field length rises with the square of the aperture. Sixteen elements at 0.6 mm pitch give a 9.6 mm aperture. In steel with 5 MHz shear waves, 9.6² × 5 ÷ (4 × 3.23) gives a near field of about 36 mm before any correction for element shape or wedge path. Asking that group to focus at 80 mm does nothing useful. Doubling the group to 32 elements multiplies the estimate by four. You can test other sizes in the [UT near field calculator](/tools/ut-near-field).",
+    "Tight focus also has a cost. The beam is sharp at one depth and wider before and after it, so a single focus is not suited to checking a thick weld from root to cap."
+   ]
+  },
+  {
+   "id": "equipment",
+   "h2": "Phased array equipment: what the numbers mean",
+   "paragraphs": [
+    "A field kit includes the instrument, one or more probes, matching wedges, a scanner or encoder, couplant supply, reference blocks and analysis software. The instrument specification that causes most confusion is the channel count, written as two numbers such as 16:64 or 32:128."
+   ],
+   "bullets": [
+    "Portable instruments are commonly sold from 16:16 to 32:128 [10].",
+    "Check that the wedge data in the instrument matches the wedge in your hand, then confirm that reference reflectors plot at the right depth across all angles [7].",
+    "Most instruments in current use can fire 16 elements at once. Longer probes are covered by switching the active group along the array [3]."
+   ],
+   "table": {
+    "caption": "Reading a phased array instrument specification",
+    "head": [
+     "Specification",
+     "What it means",
+     "Why it matters"
+    ],
+    "rows": [
+     [
+      "First number (pulsers)",
+      "Most elements that can form one active group [10]",
+      "Limits aperture, and so focusing depth"
+     ],
+     [
+      "Second number (receivers)",
+      "Total elements available for stepping the group [10]",
+      "Limits probe length covered in an E-scan"
+     ],
+     [
+      "Number of focal laws",
+      "Beams that can be combined in an image [10]",
+      "Must cover all groups in the scan plan"
+     ],
+     [
+      "Multi-group support",
+      "Several scans run at once, for example from both sides of a weld [3]",
+      "Fewer passes per weld"
+     ],
+     [
+      "Encoder input",
+      "Links data to probe position [3]",
+      "Needed for scaled C-scans and repeatable records"
+     ],
+     [
+      "Waveform storage",
+      "Keeps the raw signal, so gates can be corrected and images rebuilt later [3]",
+      "Allows analysis and audit after the job"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "weld-inspection",
+   "h2": "Phased array weld inspection, step by step",
+   "paragraphs": [
+    "Weld inspection is one of the main uses of phased array, along with corrosion mapping and checking composites [8]. The gain is practical: several angles cover the root, sidewalls and cap from one pass along the weld, where a conventional probe needs separate raster scans at each angle. Elements are usually fired in groups of 4 to 32, and typically 16 for welds [2].",
+    "A sound job follows a written procedure and a scan plan. ASNT describes a scan plan as a one- to two-page instruction sheet with a sketch of the joint, probe positions, angle range, aperture, focal depths and calibration details [7]. Covering the weld with sound is not enough. The plan must show that sound will reflect back to the probe from the flaws you expect, such as lack of fusion on a bevel face [7]. Our guide on [setting up a PAUT scan plan](/learn/how-to-set-up-paut-scan-plan) works through one."
+   ],
+   "bullets": [
+    "Confirm the code, procedure, acceptance criteria and joint details, including thickness and bevel angle.",
+    "Choose probe, wedge, angles, focus and index offset, then draw the scan plan.",
+    "Calibrate velocity and wedge delay, then set sensitivity on a reference block.",
+    "Check the encoder over a measured length.",
+    "Check the base metal for laminations that could block the angled beam.",
+    "Scan, watching for lost coupling and missing data lines, and rescan any gaps.",
+    "Analyze indications using the image and the A-scan together, then size and report them against the acceptance criteria."
+   ]
+  },
+  {
+   "id": "calibration",
+   "h2": "Calibration is more than one beam",
+   "paragraphs": [
+    "A single-angle probe needs one sensitivity setting. A phased array setup may have dozens of beams, and they do not all start equal. Elements vary slightly, and sound passing through the wedge at a high angle loses more than sound at a low angle. The response from each focal law therefore has to be normalized so that the same reflector gives the same signal at every angle [11]. ASNT gives 80% of full screen height for every reference reflector, across the whole angle range, as an example of a good result [7].",
+    "Depth needs correcting too. Echoes weaken with distance through beam spread and [attenuation](/glossary/attenuation). Time corrected gain (TCG) raises gain with depth, while a DAC curve draws the expected fall-off on the screen [11]. Some instruments build TCG over all focal laws; many calibrate only one law at a time [11], so check this before buying or renting.",
+    "Dead elements, a worn wedge and a loose cable all change the result without an obvious warning. Record element checks and calibration files with the job, and track due dates for instruments and blocks with a [calibration reminder](/free-tools/calibration-reminder)."
+   ]
+  },
+  {
+   "id": "evidence",
+   "h2": "How well does it work? Published studies",
+   "paragraphs": [
+    "Pacific Northwest National Laboratory has tested the method for the US Nuclear Regulatory Commission. One study compared phased array with radiography on four carbon steel pipe welds between 19.05 and 27.8 mm thick, containing incomplete fusion, incomplete penetration, cracks, porosity and slag. The authors noted technical gaps that must be settled before the two methods can be used interchangeably for nuclear repair and replacement work [15].",
+    "Another looked at a much harder material: cast austenitic stainless steel surge line piping, using implanted thermal fatigue cracks and measuring how the coarse-grained metal's own noise affects detection [14]. That work is a useful reminder that phased array does not cancel out grain noise. Probe design and procedure still have to suit the metal. ASNT's tutorial notes that shear waves may not penetrate austenitic stainless welds well and that longitudinal waves can do better, though they are limited to the direct, half-vee path [7].",
+    "The lesson for buyers is to ask for evidence on parts like yours. A demonstration on a mock-up with the same thickness, material and flaw types is worth more than a general claim about detection."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "Phased array compared with conventional UT, RT and TOFD",
+   "paragraphs": [
+    "Compared with single-element UT, one phased array probe can cover many angles, and its small footprint helps where access is tight. TWI's work suggests a scan can take about 20% of the time of a conventional one with better coverage, although interpreting the results afterwards may take longer [5]. The drawbacks are more expensive probes and instruments, and results that depend heavily on the interpreter. TWI found that person's skill was by far the most important factor in getting accurate, repeatable results [5]. Our full comparisons cover [phased array vs TOFD](/compare/phased-array-ut-vs-tofd-testing) and [ultrasonic testing vs phased array](/compare/ultrasonic-testing-vs-phased-array-ut)."
+   ],
+   "table": {
+    "caption": "Choosing between related methods",
+    "head": [
+     "If you need",
+     "Consider",
+     "Reason"
+    ],
+    "rows": [
+     [
+      "A quick check of a few welds or a thickness reading",
+      "Conventional UT",
+      "Lower cost and simpler setup"
+     ],
+     [
+      "Multi-angle weld coverage with a stored image",
+      "Phased array",
+      "Several angles in one encoded pass"
+     ],
+     [
+      "Accurate height sizing of planar flaws",
+      "TOFD, often with phased array",
+      "Uses diffracted signals from flaw tips"
+     ],
+     [
+      "A film-like image of porosity and slag",
+      "Radiography",
+      "Strong on volumetric flaws; needs radiation controls"
+     ],
+     [
+      "Wall loss over an area",
+      "Phased array corrosion mapping",
+      "Wide probe footprint gives a fast thickness map [9]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "history",
+   "h2": "Where the technology came from",
+   "paragraphs": [
+    "Researchers began building ultrasonic phased arrays in the 1960s, and medical systems reached the market in the early 1970s. Industrial units followed in the 1980s. They were very large, needed a separate computer and were used mainly for in-service inspection in power generation. Battery-powered portable instruments arrived in the 1990s [13].",
+    "Industrial use lagged behind medicine for a reason. The human body is fairly predictable acoustically. Metals, composites, plastics and ceramics vary widely in properties, thickness and shape [13]."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Standards and people",
+   "paragraphs": [
+    "The contract or construction code decides which standard applies. Documents you may see named for phased array weld work include ASTM E2700, ISO 13588 and ASME Section V. We did not review their text for this page, so no requirements are quoted here. Work from the edition named in your contract.",
+    "Operators normally qualify in ultrasonic testing first and then add phased array training and practice. How that is certified depends on the scheme. Under an employer-based program such as SNT-TC-1A, the employer's [written practice](https://atlantisndt.com/ndt-written-practice-development) sets the requirements and the employer certifies. Under a central scheme such as ISO 9712, an independent body does. Ask for evidence of phased array competence specifically, since a general UT certificate may not cover it."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is phased array in simple terms?",
+   "a": "It is ultrasonic testing with a probe made of many small elements. Firing them at slightly different times steers and focuses the beam electronically, so one probe can inspect at many angles [1]."
+  },
+  {
+   "q": "What does PAUT stand for?",
+   "a": "Phased array ultrasonic testing. It is an ultrasonic technique, not a separate form of energy."
+  },
+  {
+   "q": "What is a focal law in phased array?",
+   "a": "The set of element selections and time delays that creates one beam at a given angle and focus. The instrument calculates it from the probe, wedge, part and material data entered [3]."
+  },
+  {
+   "q": "How many elements does a phased array probe have?",
+   "a": "Commonly 16 to 128, with some probes having up to 256 [4]."
+  },
+  {
+   "q": "What frequency is used for phased array testing?",
+   "a": "Most phased array probes are between 2 and 10 MHz. Lower frequencies penetrate further; higher frequencies give better resolution [4]."
+  },
+  {
+   "q": "What does 16:64 mean on a phased array instrument?",
+   "a": "The first number is the pulsers, which limits how many elements fire together. The second is the receivers, which limits the total elements the instrument can step through [10]."
+  },
+  {
+   "q": "Can phased array replace radiography on welds?",
+   "a": "Sometimes, where the governing code and customer allow it. PNNL's comparison for the US NRC listed technical gaps to resolve before the methods could be used interchangeably in nuclear repair work [15]."
+  },
+  {
+   "q": "Is phased array better than conventional UT?",
+   "a": "It covers more angles per pass and gives a stored image, but costs more and needs trained interpretation [5]. For a simple thickness check, conventional UT is often enough."
+  }
+ ],
+ "references": [
+  {
+   "title": "Eddyfi Technologies: Phased array ultrasonic testing (PAUT)",
+   "url": "https://www.eddyfi.com/en/technology/phased-array-ultrasonic-testing-paut"
+  },
+  {
+   "title": "ASNT Pulse: NDT overview, an introduction to phased array ultrasonic testing",
+   "url": "https://www.asnt.org/standards-publications/blog/ndt-overview-an-introduction-to-phased-array-ultrasonic-testing"
+  },
+  {
+   "title": "Waygate Technologies: What is phased array ultrasonic testing (PAUT)?",
+   "url": "https://www.waygatetechnologies.com/blog/what-phased-array-ultrasonic-testing-paut"
+  },
+  {
+   "title": "Evident: What is a phased array transducer?",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/transducers/phased-array-transducer"
+  },
+  {
+   "title": "TWI Job Knowledge 129: Ultrasonics examination, part 3 (TOFD and PAUT)",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonics-examination-part-3-129"
+  },
+  {
+   "title": "Evident: Grating lobes and side lobes",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/transducers/lobes"
+  },
+  {
+   "title": "ASNT Materials Evaluation: Phased array UT weld inspection, from scan plan to reliable evaluation (2026)",
+   "url": "https://www.asnt.org/me/26/6/phased-array-ut-weld-inspection-from-scan-plan-to-reliable-evaluation"
+  },
+  {
+   "title": "TWI: Phased array ultrasonic testing technique",
+   "url": "https://www.twi-global.com/what-we-do/services-and-support/asset-management/non-destructive-testing/ndt-techniques/phased-array-ultrasonic-testing"
+  },
+  {
+   "title": "Eddyfi Technologies: Phased array corrosion mapping",
+   "url": "https://www.eddyfi.com/en/application/phased-array-corrosion-mapping"
+  },
+  {
+   "title": "Evident: Specifications of phased array instruments",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/calibration/specifationspa"
+  },
+  {
+   "title": "Evident: Calibration and normalization for phased array",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/calibration/calibrationnormalization"
+  },
+  {
+   "title": "Holloway, CINDE Journal: Structural UT, variables affecting attenuation (2017)",
+   "url": "https://www.extende.com/files/extende/publications/2017_CINDE_Holloway_Structural_UT.pdf"
+  },
+  {
+   "title": "Evident: A brief history of phased array testing",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/intro/breif-history"
+  },
+  {
+   "title": "PNNL: Assessment of ultrasonic phased array inspection for welds in cast austenitic stainless steel surge line piping (2009)",
+   "url": "https://www.pnnl.gov/publications/technical-letter-report-assessment-ultrasonic-phased-array-inspection-method-welds"
+  },
+  {
+   "title": "PNNL: An empirical study on ultrasonic testing in lieu of radiography for nuclear power plants (2012)",
+   "url": "https://www.pnnl.gov/publications/empirical-study-ultrasonic-testing-lieu-radiography-nuclear-power-plants"
+  }
+ ],
+ "related": [
+  {
+   "label": "How to set up a PAUT scan plan",
+   "href": "/learn/how-to-set-up-paut-scan-plan"
+  },
+  {
+   "label": "Phased array vs TOFD",
+   "href": "/compare/phased-array-ut-vs-tofd-testing"
+  },
+  {
+   "label": "UT near field calculator",
+   "href": "/tools/ut-near-field"
+  },
+  {
+   "label": "Transducer",
+   "href": "/glossary/transducer"
+  },
+  {
+   "label": "A-scan",
+   "href": "/glossary/a-scan"
+  }
+ ]
+}

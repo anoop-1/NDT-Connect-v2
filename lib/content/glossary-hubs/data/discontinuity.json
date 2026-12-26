@@ -1,0 +1,331 @@
+{
+ "slug": "discontinuity",
+ "term": "Discontinuity",
+ "updated": "2026-12-25",
+ "category": "Defects",
+ "title": "Discontinuity: Meaning, Types by Origin, and Discontinuity vs Defect in NDT",
+ "metaTitle": "What Is a Discontinuity? Types and vs Defect in NDT",
+ "description": "A discontinuity is any break in the normal structure of a part. Inherent, processing and service types, surface vs internal, and when it becomes a defect.",
+ "shortDefinition": "A **discontinuity** is any interruption in the normal physical structure or configuration of a part, such as a crack, lap, seam, inclusion or porosity [1]. It is a neutral term: it says the material is interrupted, not that the part is bad. A discontinuity becomes a **defect** only when it is serious enough to be rejected under the governing standard [6].",
+ "keyFacts": [
+  {
+   "label": "Plain meaning",
+   "value": "A break or gap in something that should be continuous"
+  },
+  {
+   "label": "Four origins",
+   "value": "Inherent, primary processing, secondary processing (finishing) and service [3]"
+  },
+  {
+   "label": "By position",
+   "value": "Surface-breaking, near-surface or internal"
+  },
+  {
+   "label": "By shape",
+   "value": "Planar (cracks, laminations) or volumetric (pores, inclusions)"
+  },
+  {
+   "label": "Discontinuity vs defect",
+   "value": "Every defect is a discontinuity; many discontinuities are not defects [6][3]"
+  },
+  {
+   "label": "Can it be intentional?",
+   "value": "Yes. A keyway or thread interrupts the shape by design [3][4]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "meaning",
+   "h2": "What does discontinuity mean?",
+   "paragraphs": [
+    "In everyday English a discontinuity is a break in something that would otherwise carry on without interruption. In nondestructive testing the \"something\" is the material. The FAA's aircraft inspection guidance defines the word as an interruption in the normal physical structure or configuration of a part and gives crack, lap, seam, inclusion and porosity as examples [1]. The API 1104 pipeline welding standard builds on the same word: it calls a discontinuity or irregularity that its test methods can detect an “imperfection” [6].",
+    "The plural is discontinuities. The word also has separate uses in mathematics, geology and medicine, which this page does not cover. If you saw it in an inspection report, the material sense is the one intended, and the report is telling you what was found before anyone has judged it."
+   ]
+  },
+  {
+   "id": "vs-defect",
+   "h2": "What is the difference between a discontinuity and a defect?",
+   "paragraphs": [
+    "The difference is a decision. A discontinuity is found; a defect is judged. API 1104 reserves the word defect for an imperfection large enough to be rejected under that standard [6]. Magnaflux adds that a discontinuity which makes one part defective may be harmless in another part designed for a different service [3].",
+    "The same source gives an everyday illustration. A stain would not affect a connecting rod inside an engine, but on a stainless steel exterior panel the same stain could make the panel unusable [3]. The condition is identical and the requirement is different.",
+    "TWI prefers the word **imperfection** for the neutral sense, because an imperfection may not make a component unsuitable for its purpose [5]. In the 1999 edition of API 1104, an imperfection is a discontinuity or irregularity detectable by the standard's methods, and a defect is an imperfection large enough to warrant rejection [6]. Different words, same two-step logic."
+   ]
+  },
+  {
+   "id": "origin",
+   "h2": "Types of discontinuity by origin",
+   "paragraphs": [
+    "The classic way to sort discontinuities is by when they formed. It is useful because the stage of manufacture tells you what to look for, where, and which direction it probably runs. Magnaflux describes the same four groups that appear in many NDT courses [3], and FAA guidance uses matching categories for flaws, with corrosion listed separately [1]."
+   ],
+   "table": {
+    "caption": "Four origins with typical examples",
+    "head": [
+     "Stage",
+     "When it forms",
+     "Examples"
+    ],
+    "rows": [
+     [
+      "Inherent",
+      "First solidification from molten metal",
+      "Pipe, blowholes, segregation, non-metallic inclusions [3]"
+     ],
+     [
+      "Primary processing",
+      "Rolling, forging, drawing, casting, welding",
+      "Seams, laminations, laps, bursts, hot tears, cold shuts, incomplete fusion [1]"
+     ],
+     [
+      "Secondary processing",
+      "Machining, heat treatment, grinding, plating",
+      "Machining tears, quench cracks, grinding cracks, plating cracks [1][3]"
+     ],
+     [
+      "Service",
+      "After the part enters use",
+      "Fatigue cracks, stress corrosion cracks, overstress cracks, disbonds [1]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "inherent",
+   "h2": "Inherent discontinuities",
+   "paragraphs": [
+    "**Inherent discontinuities** are present in the metal from its first solidification, before any rolling or forging [3]. Steel shrinks as it freezes, so a cavity called pipe forms at the top of an ingot. If it is not fully cropped, it appears as irregular voids in finished products. Gas trapped during freezing leaves blowholes. Many weld shut in the first rolling, but those that do not can reappear as seams or laminations [1].",
+    "This shows how one discontinuity can change its name and shape. A round gas hole in an ingot becomes a flat [lamination](/glossary/lamination) in plate. The final form depends on the working direction, so inspectors ask which way the product was rolled before choosing a scan direction."
+   ]
+  },
+  {
+   "id": "processing",
+   "h2": "Processing discontinuities",
+   "paragraphs": [
+    "Primary processing discontinuities come from shaping the metal. A forging lap is metal folded onto the surface without bonding. Seams are long, straight surface lines along the axis of bar. Casting and welding are grouped here too, because they yield a semi-finished product [1].",
+    "Secondary processing discontinuities arrive during finishing, which makes them costly because most of the value has already been added. Grinding cracks are thermal cracks caused by local overheating. FAA guidance describes them as usually shallow, very sharp at the root and generally at right angles to the grinding direction, which makes them potential starting points for fatigue [1]. Quench cracks favor section changes, fillets, keyway edges and thread roots [3]."
+   ]
+  },
+  {
+   "id": "weldcast",
+   "h2": "Weld and casting discontinuities compared",
+   "paragraphs": [
+    "Welds and castings both involve molten metal, so they share pores and inclusions, but each has types of its own. TWI lists the main fabrication imperfections in welds as lack of fusion, incomplete penetration, cracks, porosity, inclusions, and incorrect weld shape and size [5]. Incorrect shape is easy to forget: excessive reinforcement and [undercut](/glossary/undercut) are discontinuities even though the metal itself may be sound.",
+    "Castings add three that welders rarely discuss. Shrinkage forms because metal contracts as it solidifies without enough feed metal, and may appear as a cavity or as dendritic, filamentary or sponge patterns. A cold shut occurs when two streams of metal meet and fail to unite. A hot tear is a fracture formed during solidification when the mold or core restrains contraction [2]. The US Air Force inspection manual says hot tears are usually systematic, so finding them across a production run can be a reason to change the casting technique, not just repair the part [2]."
+   ]
+  },
+  {
+   "id": "service",
+   "h2": "Service-induced discontinuities",
+   "paragraphs": [
+    "Service discontinuities did not exist when the part passed its original inspection. Fatigue cracks grow from repeated loading, usually from a stress concentration such as a sharp radius, a poor surface finish or an older seam. Stress corrosion cracks need tensile stress and a corrosive environment together. In bonded and composite structures, disbonds and [delaminations](/glossary/delamination) join the list [1].",
+    "In-service inspection therefore begins with a damage question: what could this operating environment have produced, and where? A baseline record from fabrication helps, because it shows whether an old weld discontinuity has changed or a new one has formed."
+   ]
+  },
+  {
+   "id": "shape",
+   "h2": "Planar or volumetric, surface or internal",
+   "paragraphs": [
+    "Origin explains why a discontinuity exists. Shape and position decide whether you can find it. A **planar** discontinuity has length and depth but almost no thickness; cracks, laminations and incomplete fusion are the main cases. A **volumetric** one has measurable size in every direction, as pores and most inclusions do.",
+    "FAA guidance states the practical result plainly: radiography is more effective when flaws are not planar, and ultrasonic testing is more effective when they are. A crack shows on a radiograph only when it lies essentially along the beam, and delaminations are nearly impossible to detect that way [1]. The [UT versus RT comparison](/compare/ultrasonic-testing-vs-radiographic-testing) expands on this.",
+    "A **surface-breaking discontinuity** is open to the surface. Penetrant testing depends on that opening, since the liquid has to enter. A discontinuity just below the surface may still be found in ferromagnetic steel by magnetic particles, and in conductive metals by eddy current testing."
+   ]
+  },
+  {
+   "id": "method",
+   "h2": "Which discontinuities can each method detect?",
+   "paragraphs": [
+    "No single method finds every type. Use this as a starting guide and confirm the choice against the procedure and part geometry. Our [NDT method selector](/tools/ndt-method-selector) gives a quick first answer."
+   ],
+   "table": {
+    "caption": "Detectability by method",
+    "head": [
+     "Method",
+     "Finds",
+     "Cannot be relied on for"
+    ],
+    "rows": [
+     [
+      "Visual",
+      "Surface discontinuities, generally larger ones [1]",
+      "Anything internal, and very tight cracks"
+     ],
+     [
+      "Penetrant",
+      "Cracks, laps, seams and pores open to the surface [1]",
+      "Closed or buried discontinuities"
+     ],
+     [
+      "Magnetic particle",
+      "Surface and shallow subsurface, in ferromagnetic material [1]",
+      "Aluminum, austenitic stainless, deep discontinuities"
+     ],
+     [
+      "Eddy current",
+      "Surface and subsurface in conductive material [1]",
+      "Non-conductors, deep internal discontinuities"
+     ],
+     [
+      "Ultrasonic",
+      "Internal, especially planar ones facing the beam [1]",
+      "Discontinuities parallel to the beam"
+     ],
+     [
+      "Radiography",
+      "Pores, inclusions, shrinkage [1]",
+      "Tight cracks out of line with the beam [1]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "visual",
+   "h2": "What type of discontinuity cannot be detected by visual inspection?",
+   "paragraphs": [
+    "The short answer is any **internal or subsurface** discontinuity: buried porosity, slag inside a weld, lack of fusion between passes, laminations within plate, and shrinkage in the middle of a casting. Visual testing sees only the surface.",
+    "Tight surface cracks are a second group. They are visible in principle, but often missed because of dirt, coatings, poor light or poor access. The FAA suggests directing a flashlight at 5 to 45 degrees to the surface when searching for cracks, confirming with a 10-power magnifier, and using penetrant, magnetic particle or eddy current testing if that is not enough [1]."
+   ]
+  },
+  {
+   "id": "decision",
+   "h2": "How a discontinuity becomes a defect: a worked example",
+   "paragraphs": [
+    "Three discontinuities are found in the same 12 in. (300 mm) of a pipe girth weld that is judged to the 1999 edition of API 1104. All three are real interruptions in the metal. Only one is a defect.",
+    "In the table below, the smallest item is the one that fails. Length alone does not rank discontinuities; type comes first, because a crack has a sharp tip and can grow. Federal gas pipeline rules follow the same thinking: 49 CFR 192.241 judges welds to section 9 or Appendix A of API 1104 and says Appendix A may not be used to accept cracks [7].",
+    "The example is simplified. The percentage limits for the whole weld and the rules on combined imperfections must also be met, and current work must use the edition named in the contract or regulation. See [acceptance criteria](/glossary/acceptance-criteria) for how limits are structured."
+   ],
+   "table": {
+    "caption": "Same weld, different decisions under API 1104 (1999)",
+    "head": [
+     "Discontinuity found",
+     "Limit in the standard",
+     "Result"
+    ],
+    "rows": [
+     [
+      "Undercut, total 1 in.",
+      "Defect if the total exceeds 2 in. in 12 in. of weld, or one-sixth of weld length [6]",
+      "Acceptable discontinuity"
+     ],
+     [
+      "Incomplete penetration without misalignment, 0.75 in.",
+      "Defect if one indication, or the total in 12 in., exceeds 1 in. [6]",
+      "Acceptable discontinuity"
+     ],
+     [
+      "Crack, 0.25 in., not at a crater",
+      "Defect at any size unless a shallow crater or star crack [6]",
+      "Defect"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cause",
+   "h2": "Using the type to find the cause",
+   "paragraphs": [
+    "Naming the discontinuity correctly is the start of fixing it. Location, direction and pattern usually point to a stage of manufacture, and that points to the person who can stop it happening again. The clues below are starting points for an investigation, not proof."
+   ],
+   "bullets": [
+    "**Long, straight line along a bar:** suspect a seam from rolling or drawing, and check the supplier's billet conditioning.",
+    "**Fine lines at right angles to grinding marks:** suspect grinding cracks, and check wheel dressing, coolant and depth of cut [1].",
+    "**Star-shaped crack at a weld stop:** suspect a crater crack, and check how the welder ends each run [1].",
+    "**Flat reflector at mid-thickness in plate:** suspect a lamination that came with the plate, not the welding.",
+    "**Crack at a fillet or thread root on a used part:** suspect fatigue, and inspect every similar part with similar hours."
+   ]
+  },
+  {
+   "id": "related-terms",
+   "h2": "Discontinuity, flaw, indication and inclusion: wording a report",
+   "paragraphs": [
+    "Four neighboring terms cause most of the confusion. An [indication](/glossary/indication) is what the test displays, and may or may not come from a discontinuity. A [flaw](/glossary/flaw) is a discontinuity discussed in terms of size, detectability and strength. An [inclusion](/glossary/inclusion) is one specific kind of discontinuity, made of trapped foreign material. A [relevant indication](/glossary/relevant-indication) is an indication that has been traced to a condition that must be evaluated.",
+    "For report writing, use \"discontinuity\" when you know something physical is there but the acceptance decision has not been made. It is accurate, neutral and hard to misread.",
+    "FAA guidance asks for the size, shape and location of each discontinuity to be recorded with other pertinent information such as rework or disposition, and says a visible record makes the report more complete [1]. In practice that means a photograph or sketch with a scale, a fixed reference point, the method used, and a separate line for the accept or reject decision. Keeping the finding and the decision on separate lines lets an engineer review the decision later without repeating the inspection. A [digital reporting tool](/free-tools/digital-ndt-reporting) can hold both."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is a discontinuity in simple words?",
+   "a": "A place where the material is interrupted, for example by a crack, a gas hole or a piece of trapped slag [1]."
+  },
+  {
+   "q": "What are inherent discontinuities?",
+   "a": "Those formed when the metal first solidified, such as pipe, blowholes, segregation and non-metallic inclusions [3]."
+  },
+  {
+   "q": "Is every discontinuity a defect?",
+   "a": "No. It is a defect only when it is serious enough to be rejected under the governing code or specification [6]."
+  },
+  {
+   "q": "What are surface-breaking discontinuities?",
+   "a": "Discontinuities open to the surface, such as fatigue cracks, laps and seams. Penetrant testing can find them."
+  },
+  {
+   "q": "What are the main types of discontinuities in NDT?",
+   "a": "By origin: inherent, primary processing, secondary processing and service [3]. By shape: planar and volumetric."
+  },
+  {
+   "q": "Which discontinuity cannot be found visually?",
+   "a": "Any that is internal or below the surface. Very tight surface cracks are also easily missed."
+  },
+  {
+   "q": "Is a drilled hole or keyway a discontinuity?",
+   "a": "It is present by design rather than by accident [3]. It can create a nonrelevant indication in magnetic particle testing, but it is not a fault in the material [4]."
+  }
+ ],
+ "references": [
+  {
+   "title": "FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices: Aircraft Inspection and Repair, Chapter 5 and glossary",
+   "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43.13-1B_w-chg1.pdf"
+  },
+  {
+   "title": "US Air Force T.O. 33B-1-1 / TM 1-1500-335-23, Nondestructive Inspection Methods: Interpretation of radiographs",
+   "url": "https://content.ndtsupply.com/media/Radiography-USAF-Tech-Manual%20Part%20C.pdf"
+  },
+  {
+   "title": "Magnaflux, Magnetic Particle Defect Encyclopedia",
+   "url": "https://magnaflux.com/Files/Brochures/Magnetic-Particle-Defect-Encyclopedia.pdf"
+  },
+  {
+   "title": "TM 1-1500-335-23 / T.O. 33B-1-1, Nondestructive Inspection Methods: indications from keyways and splines",
+   "url": "https://chemical-biological.tpub.com/TM-1-1500-335-23/css/TM-1-1500-335-23_307.htm"
+  },
+  {
+   "title": "TWI Job Knowledge 40, Incomplete root fusion or penetration",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/weld-defects-imperfections-incomplete-root-fusion-or-penetration-040"
+  },
+  {
+   "title": "API 1104, Welding of Pipelines and Related Facilities, 19th ed., September 1999 (public copy)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/002/api.1104.1999.pdf"
+  },
+  {
+   "title": "49 CFR 192.241, Inspection and test of welds",
+   "url": "https://www.law.cornell.edu/cfr/text/49/192.241"
+  }
+ ],
+ "related": [
+  {
+   "label": "Defect",
+   "href": "/glossary/defect"
+  },
+  {
+   "label": "Flaw",
+   "href": "/glossary/flaw"
+  },
+  {
+   "label": "Indication",
+   "href": "/glossary/indication"
+  },
+  {
+   "label": "Inclusion",
+   "href": "/glossary/inclusion"
+  },
+  {
+   "label": "Acceptance criteria",
+   "href": "/glossary/acceptance-criteria"
+  },
+  {
+   "label": "Weld NDE sampling planner",
+   "href": "/tools/weld-nde-sampling-planner"
+  }
+ ]
+}

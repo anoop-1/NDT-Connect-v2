@@ -1,0 +1,376 @@
+{
+ "slug": "standards--astm-e164",
+ "path": "/standards/astm-e164",
+ "section": "standards",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "NDT standards",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "ASTM E164: Contact Ultrasonic Testing of Weldments, Setup, Acceptance and Records",
+ "metaTitle": "ASTM E164: Contact Ultrasonic Testing of Weldments",
+ "description": "ASTM E164 explained from public sources: what it covers, how NASA applies it to welds, beam geometry, calibration blocks and acceptance limits.",
+ "quickAnswer": "**ASTM E164** is the Standard Practice for Contact Ultrasonic Testing of Weldments [1]. It gives techniques for examining welds with a hand-held contact probe, using straight and angle beams, and it calls for calibration on reference blocks with known artificial flaws [5]. It is a **practice, not a pass or fail code**. NASA, which bases its weld inspection specification on E164, takes the acceptance limits from separate documents [2]. Your order needs to do the same. We did not confirm the current edition from the publisher, so check that before citing a year.",
+ "keyTakeaways": [
+  "The current title is Contact Ultrasonic Testing of Weldments; older papers call it Contact Examination of Weldments [1][11].",
+  "Always pair E164 with a named acceptance standard. NASA does [2].",
+  "Weld UT normally needs angle beams from both sides plus a straight beam check of the plate [7].",
+  "A good procedure fixes calibration interval, noise level, scan overlap and coverage, not only probe angle [3].",
+  "Structural steel jobs may control weld UT entirely through AWS D1.1 without citing E164 [6]."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What ASTM E164 is",
+   "paragraphs": [
+    "E164 is a general practice for examining welds with contact ultrasonics. Applied Testing, a testing company, describes the content as calibration with reference blocks, straight and angle beam techniques, evaluation of signals and documentation [5]. The same summary says acceptability depends on the relevant codes, standards or specifications [5].",
+    "NASA gives a clear public example of its place in a system. Johnson Space Center's specification for ultrasonic inspection of welds, PRC-6510, says inspections shall be performed to E164 except where the specification changes it. It applies this to **full penetration welds using A-scan pulse-echo techniques**, and looks for cracks, incomplete fusion and voids [2]. NASA's agency-wide standard for fracture-critical metal parts also names E164 [1].",
+    "A correction to our own earlier page: it used an old form of the title and said E164 covers acceptance criteria for welds, with tabulated limits. The sources we can open point the other way. Limits come from the code, drawing or contract [2][5].",
+    "**This guide uses public sources only and does not reproduce the ASTM text. Work from the purchased edition that your contract names.**"
+   ]
+  },
+  {
+   "id": "fit",
+   "h2": "Does E164 fit your weld?",
+   "paragraphs": [
+    "Start with the joint, not with the instrument. NASA's earlier revision of PRC-6510 left out friction stir, fillet and spot welds [3], and the current one is limited to full penetration welds [2]. Those are NASA's limits, but they show where manual contact weld UT is comfortable."
+   ],
+   "table": {
+    "caption": "Matching common weld jobs to a method. Our guidance; the contract decides.",
+    "head": [
+     "Weld or need",
+     "Manual contact UT to E164?",
+     "Better or added option"
+    ],
+    "rows": [
+     [
+      "Full penetration butt weld in carbon steel",
+      "Good fit",
+      "Add straight beam scan of the plate"
+     ],
+     [
+      "Full penetration T or corner joint",
+      "Good fit with several scan faces",
+      "Straight beam from the flange [7]"
+     ],
+     [
+      "Fillet weld",
+      "Poor fit",
+      "[Magnetic particle](/methods/magnetic-particle-testing) or penetrant for surface cracks"
+     ],
+     [
+      "Austenitic stainless weld",
+      "Only with a proven technique",
+      "Mock-up trial, often with angled longitudinal waves"
+     ],
+     [
+      "Stored, reviewable data needed",
+      "Limited record",
+      "Encoded [phased array](/methods/phased-array-ut) or TOFD"
+     ],
+     [
+      "Scattered porosity is the main concern",
+      "Weak for judging pore patterns",
+      "Radiography"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "acceptance",
+   "h2": "Add the acceptance limits, or the order is incomplete",
+   "paragraphs": [
+    "NASA's standard drawing note shows the two-part structure. One line calls for inspection to PRC-6510. The next gives acceptance: to PRC-6504 Class A for normal flight hardware welds, or to NASA-STD-5009 for fracture-critical welds [2]. Method and acceptance come from different documents.",
+    "The older revision held its own limits, and they show how strict a weld rule can be. Any indication at or above 50% of the reference response was rejected whatever its length, and any linear indication longer than 0.25 in. was rejected whatever its height [3]. These are NASA's former internal limits for its hardware. Do not apply them to your job.",
+    "In building and civil work the usual route is different. The federal guide specification for ultrasonic inspection of weldments has welds inspected and accepted to AWS D1.1, with a table choice that depends on whether the weld is cyclically loaded [6]. E164 does not appear in that document's reference list [6].",
+    "So before you add E164 to an order, check the construction code. If [AWS D1.1](/standards/aws-d1-1) or [ASME Section V](/standards/asme-section-v) already controls, a second procedure can create a conflict. If you do cite both, say which one wins."
+   ]
+  },
+  {
+   "id": "beams",
+   "h2": "Angle beam and straight beam",
+   "paragraphs": [
+    "The weld crown and the direction of most weld flaws stop a straight beam from doing the whole job. Evident, an equipment maker, explains that weld discontinuities are typically not parallel to the plate surface, so the beam is sent in from the side at an angle. The common refracted shear wave angles are 45, 60 and 70 degrees [8].",
+    "In use the beam travels down to the far surface, reflects, and comes back up. Moving the probe back and forth sweeps it through the full height of the weld [8]. Scan from both sides of the weld where you can [7].",
+    "The straight beam has two jobs. It checks for laminar cracking in the heat-affected zone, and it covers T-joints from the flange [7]. It should also check the plate that the angle beam will cross. A lamination there can turn the beam away before it reaches the weld, and the screen will look clean.",
+    "Pick at least one angle that meets the weld preparation squarely. The fusion face of a 30 degree bevel is square to a 60 degree beam, so lack of sidewall fusion there returns a strong signal. A 45 degree beam on the same face may return little."
+   ]
+  },
+  {
+   "id": "geometry",
+   "h2": "Worked example: scan distance on a 1 in. plate",
+   "paragraphs": [
+    "Check early that there is enough clean, flat surface beside the weld. On flat plate, the surface distance for a half skip is thickness times the tangent of the beam angle. A full skip is twice that. Sound path per leg is thickness divided by the cosine of the angle.",
+    "For another thickness, multiply each figure by the thickness in inches. To cover the whole weld from one face you need room for roughly a full skip, plus half the weld width and the length of the probe.",
+    "These are geometry results, not values from E164. The [skip distance calculator](/tools/skip-distance) handles any thickness, and the [Snell's law calculator](/tools/snells-law-angle) shows how the refracted angle changes in aluminum."
+   ],
+   "table": {
+    "caption": "Beam geometry for a 1 in. flat plate (calculated)",
+    "head": [
+     "Refracted angle",
+     "Half skip (in.)",
+     "Full skip (in.)",
+     "Sound path per leg (in.)"
+    ],
+    "rows": [
+     [
+      "45°",
+      "1.00",
+      "2.00",
+      "1.41"
+     ],
+     [
+      "60°",
+      "1.73",
+      "3.46",
+      "2.00"
+     ],
+     [
+      "70°",
+      "2.75",
+      "5.49",
+      "2.92"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "blocks",
+   "h2": "Calibration blocks: what E164 is best known for",
+   "paragraphs": [
+    "Block makers use E164 as a build specification. Arora Technologies lists its IIW-type blocks and its AWS-type distance and sensitivity blocks (DC, SC and DSC) as made to ASTM E164 [10]. Evident also describes an “E-164 or IIW-type block” as the common choice for angle beam setup [9].",
+    "An IIW-type block lets you set the distance range and sensitivity, find the point where sound leaves the wedge, and measure the true refracted angle [4]. Wedges wear, so a probe marked 60 degrees may not deliver 60.",
+    "Two cautions apply. The block should be the same material as the part [9]. And a flat-bottom hole is an ideal reflector, while most natural flaws reflect less well, so comparing signal heights gives a minimum flaw size, not a measured one [4].",
+    "Keep the **calibration reflector** and the **reference reflector** apart in your procedure. NASA's earlier revision allowed a side-drilled hole for calibration, but only after an amplitude transfer to the reference flat-bottom hole or notch at the same metal path [3]. Skipping that step changes the real sensitivity. See our [UT reference block guide](/blog/ut-calibration-reference-blocks-guide) and [DAC steps](/learn/how-to-perform-dac-curve-construction)."
+   ]
+  },
+  {
+   "id": "numbers",
+   "h2": "What a tight E164-based procedure looks like",
+   "paragraphs": [
+    "“Per E164” leaves many choices to the procedure writer. The table shows how NASA filled them in an earlier public revision [3]. The current revision removed text that mirrored E164 and NASA-STD-5009C [2], so read these as a worked example and not as live NASA requirements or as E164 clauses.",
+    "If a provider's procedure is silent on most of these rows, ask why."
+   ],
+   "table": {
+    "caption": "Controls set in an earlier public revision of NASA PRC-6510 [3]",
+    "head": [
+     "Control",
+     "Value in that revision"
+    ],
+    "rows": [
+     [
+      "Coverage",
+      "Entire weld bead and at least 1/4 in. of base metal beyond it"
+     ],
+     [
+      "Signal-to-noise",
+      "4:1 or better on the reference reflector"
+     ],
+     [
+      "Noise limit",
+      "No more than 25% of the reference response"
+     ],
+     [
+      "Scan overlap",
+      "50% of beam width"
+     ],
+     [
+      "Calibration check",
+      "Before and after each inspection, on any change of operator or component, and at most eight hours apart"
+     ],
+     [
+      "Drift",
+      "If sensitivity has moved more than 2 dB, repeat everything since the last good check"
+     ],
+     [
+      "Surface",
+      "Free of spatter, paint and corrosion; 125 microinch RMS or better"
+     ],
+     [
+      "Instrument",
+      "General calibration each year to ASTM E317"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sequence",
+   "h2": "Examination sequence for a butt weld",
+   "paragraphs": [
+    "This is a general order of work for manual contact UT. Your contract procedure takes priority."
+   ],
+   "bullets": [
+    "Read the joint drawing: thickness, bevel, root gap, backing and material.",
+    "Finish visual inspection first, then clean off spatter, loose scale, rust, paint and dirt [6].",
+    "Mark the weld centerline and a datum so indications can be found again.",
+    "Scan the plate on both sides with a straight beam.",
+    "Check exit point, angle, range and reference level on the block.",
+    "Apply transfer correction if the part and block differ in surface or attenuation.",
+    "Scan from each accessible side with the chosen angles, with overlap.",
+    "Add scans along the weld when transverse cracks are possible.",
+    "Plot each signal on a section drawing. The crown and root also produce echoes [8].",
+    "Size, evaluate, recheck calibration and write the report."
+   ]
+  },
+  {
+   "id": "pa",
+   "h2": "Phased array under E164",
+   "paragraphs": [
+    "NASA's current weld specification permits phased array as long as the other requirements of E164 are met [2]. That is a decision by one owner, written into its own specification. The federal guide specification takes another view: before accepting phased array or TOFD in place of conventional UT, the engineer must set acceptance criteria and ask for a separate procedure [6].",
+    "If you want phased array on a job that names E164, raise it before award. Agree the governing document, the reference reflector, how the sweep is calibrated and which data files will be delivered. Our [UT versus phased array comparison](/compare/ultrasonic-testing-vs-phased-array-ut) covers the trade-offs."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Personnel, reports and ordering",
+   "paragraphs": [
+    "NASA wants accept or reject decisions made by people certified to at least Level 2, using NAS 410 for its flight-class hardware and either NAS 410 or SNT-TC-1A for lower classes [2]. The federal guide specification asks for certification to ANSI/ASNT CP-189 [6]. All three are **employer-based**. ISO 9712 is third-party certification, so state which kind you accept.",
+    "The federal guide wants enough detail in the report to repeat the inspection: location, person, date, wave types, probes, frequencies, equipment and calibration data, with rejected areas marked on a sketch. Repairs are examined by the same procedure that found the flaw [6]. Track people in the free [certificate manager](/free-tools/certificate-manager) and instruments in the [calibration reminder](/free-tools/calibration-reminder).",
+    "For quotes, send the items below. The [NDT RFQ builder](/tools/ndt-rfq-builder) puts them in order."
+   ],
+   "bullets": [
+    "E164 edition, controlling code and order of precedence.",
+    "Acceptance document, table or class, and reference reflector.",
+    "Joint list with thickness, bevel, material and access.",
+    "Percentage of welds, and what happens after a reject.",
+    "Waiting time after welding, if the steel is prone to delayed cracking.",
+    "Who cleans and grinds the surface.",
+    "Report format and data to be handed over."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common mistakes",
+   "paragraphs": [
+    "Most of these can be caught by reading the procedure before anyone picks up a probe."
+   ],
+   "bullets": [
+    "Citing E164 with no acceptance document.",
+    "Using a steel block to set up for aluminum.",
+    "Trusting the angle printed on the wedge.",
+    "Skipping the straight beam scan of the plate.",
+    "Scanning from one side only when both are open.",
+    "Calling a root or crown echo a crack, or the reverse, without plotting it.",
+    "Reporting equivalent reflector size as the real flaw size."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is ASTM E164?",
+   "a": "It is ASTM's Standard Practice for Contact Ultrasonic Testing of Weldments [1]. It describes how to examine welds with contact probes using straight and angle beams [5]."
+  },
+  {
+   "q": "Does ASTM E164 include acceptance criteria?",
+   "a": "Do not rely on it for a ready-made pass limit. NASA uses E164 for the technique and takes acceptance from other documents [2]. Name the acceptance standard in your order."
+  },
+  {
+   "q": "What is the current edition of ASTM E164?",
+   "a": "We did not confirm it for this page. Check the publisher's listing, then use the edition named in your contract."
+  },
+  {
+   "q": "Is E164 the same as AWS D1.1 ultrasonic testing?",
+   "a": "No. AWS D1.1 is a structural welding code with its own UT procedure and acceptance tables. A federal guide specification uses it for weld UT without listing E164 [6]."
+  },
+  {
+   "q": "Which calibration block is used with ASTM E164?",
+   "a": "The IIW-type block is the usual choice for angle beam setup [9]. Makers also supply AWS-type DC, SC and DSC blocks to ASTM E164 [10]."
+  },
+  {
+   "q": "Can E164 be used for fillet welds?",
+   "a": "It is a poor fit. NASA's E164-based specification excluded fillet and spot welds in one revision [3] and covers only full penetration welds in the current one [2]."
+  },
+  {
+   "q": "What is the difference between ASTM E164 and E2375?",
+   "a": "E164 is for welds and E2375 is for wrought products such as forgings, plate and bar. NASA cites both, and uses E2375 for the calibration standards that set weld acceptance sensitivity [2]."
+  }
+ ],
+ "references": [
+  {
+   "title": "NASA: NASA-STD-5009C, Nondestructive Evaluation Requirements for Fracture-Critical Metallic Components (2023)",
+   "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/C/0/2023-08-03-NASA-STD-5009C-Approved.pdf"
+  },
+  {
+   "title": "NASA Johnson Space Center: PRC-6510 Rev. C, Process Specification for Ultrasonic Inspection of Welds",
+   "url": "https://www.nasa.gov/wp-content/uploads/2026/11/prc-6510-rev-c.pdf"
+  },
+  {
+   "title": "NASA Johnson Space Center: PRC-6510, earlier public revision",
+   "url": "https://www.nasa.gov/wp-content/uploads/2023/03/prc-6510-current.pdf"
+  },
+  {
+   "title": "IAEA Training Course Series No. 67: Manual for Ultrasonic Testing at Level 2 (2018)",
+   "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TCS-67web.pdf"
+  },
+  {
+   "title": "Applied Testing & Geosciences: ASTM E164 summary",
+   "url": "https://www.appliedtesting.com/standards/astm-e164-contact-ultrasonic-testing-of-weldments"
+  },
+  {
+   "title": "Whole Building Design Guide: UFGS 05 05 23.13 10, Ultrasonic Inspection of Weldments",
+   "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2005%2005%2023.13%2010.pdf"
+  },
+  {
+   "title": "Evident: Probe positions with respect to weld geometry",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/probe-positions"
+  },
+  {
+   "title": "Evident: Angle beam inspection of welds",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/weld-inspection"
+  },
+  {
+   "title": "Evident: Typical angle beam setup procedure",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/angle-beam-setup-procedure"
+  },
+  {
+   "title": "Arora Technologies: Ultrasonic test blocks (leaflet)",
+   "url": "https://arorandt.com/wp-content/uploads/2026/01/Ultrasonic-Test-Blocks.pdf"
+  },
+  {
+   "title": "Evident: An introduction to angle beam assemblies",
+   "url": "https://ims.evidentscientific.com/en/learn/white-papers/an-introduction-to-angle-beam-assemblies"
+  }
+ ],
+ "related": [
+  {
+   "label": "ASTM E2375: UT of wrought products",
+   "href": "/standards/astm-e2375"
+  },
+  {
+   "label": "AWS D1.1 structural welding code",
+   "href": "/standards/aws-d1-1"
+  },
+  {
+   "label": "Skip distance calculator",
+   "href": "/tools/skip-distance"
+  },
+  {
+   "label": "UT vs RT for welds",
+   "href": "/compare/ultrasonic-testing-vs-radiographic-testing"
+  },
+  {
+   "label": "Ultrasonic testing services",
+   "href": "/services/ultrasonic-testing"
+  },
+  {
+   "label": "Weld inspection guide",
+   "href": "/blog/weld-inspection-complete-guide"
+  }
+ ]
+}

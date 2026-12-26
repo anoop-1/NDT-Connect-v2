@@ -1,0 +1,351 @@
+{
+ "slug": "standards--astm-e2375",
+ "path": "/standards/astm-e2375",
+ "section": "standards",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "NDT standards",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "ASTM E2375: Ultrasonic Testing of Wrought Products, Acceptance Classes and How to Apply It",
+ "metaTitle": "ASTM E2375: Ultrasonic Testing of Wrought Products",
+ "description": "ASTM E2375 explained from public sources: scope from 0.250 in., acceptance classes AAA to C, NASA’s stricter rule, drawing call-outs, blocks and records.",
+ "quickAnswer": "**ASTM E2375** is the Standard Practice for Ultrasonic Testing of Wrought Products [1]. It sets minimum requirements for ultrasonic examination of forged, rolled and machined metal at least **0.250 in. (6.35 mm)** thick or in cross section [4]. It provides five acceptance classes, but the drawing, specification or order has to say which one applies [4]. The US Department of Defense lists it, together with SAE AMS-STD-2154, as superseding the canceled MIL-STD-2154 [6]. It is not written for castings [5]. We did not confirm the current edition from the publisher, so check that before you cite a year.",
+ "keyTakeaways": [
+  "The title covers wrought products in general, not only steel forgings [1].",
+  "The minimum thickness or cross section is 0.250 in. (6.35 mm) [4].",
+  "Five classes exist, and the class must come from the drawing or order [4].",
+  "NASA uses E2375 but reports at half the Class A signal level, because the full level gives only about a 50% chance of detection [1].",
+  "Either E2375 or AMS-STD-2154 may appear on drawings that once cited MIL-STD-2154 [6]."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What ASTM E2375 covers",
+   "paragraphs": [
+    "E2375 is a practice: it describes how to carry out an examination and the minimum controls that apply. A testing laboratory's public summary says it covers wrought metals and components made by forging, rolling or machining, with a thickness or cross section of at least 6.35 mm (0.250 in.) [4]. It does not set one universal pass limit. The acceptance class and criteria come from the engineering drawing, specification or contract [4].",
+    "“Wrought” means the metal was worked into shape rather than poured. NASA's Johnson Space Center, which builds its own specification on E2375, lists forging stock, forgings, rolled billet or plate, extruded or rolled bars, and extruded or rolled shapes [2]. It uses ultrasonics on them to find cracks, voids, inclusions, laminations and porosity [2].",
+    "A correction to our own earlier page: it described E2375 as a practice for wrought steel forgings. NASA's standard and other public listings give the title as Ultrasonic Testing of Wrought Products [1][4]. Steel forgings are one product among many.",
+    "**This page is a guide built from public sources. We have not reproduced the ASTM document, and you must work from the edition you have purchased and your contract names.**"
+   ]
+  },
+  {
+   "id": "outside",
+   "h2": "When E2375 is the wrong document",
+   "paragraphs": [
+    "An aviation component shop, AeroKool, sets out the limits well. Castings fall outside because grain structure, porosity and section changes alter how sound travels. Sections under 0.250 in. fall outside too, and what counts is the thickness where the flaw is expected, not the thickest part of the component [5]. A forging with a machined relief can therefore be inside the practice in one zone and outside it in another.",
+    "Product form is not always obvious from a finished part. The material certificate should settle whether it was forged, rolled, extruded or cast [5]. If nobody knows, find out before quoting a procedure."
+   ],
+   "table": {
+    "caption": "Quick check: does E2375 fit the job?",
+    "head": [
+     "Situation",
+     "Does it fit?",
+     "What to do"
+    ],
+    "rows": [
+     [
+      "Forged, rolled or extruded metal, 0.250 in. or thicker",
+      "Yes [4]",
+      "Get the class and edition from the order"
+     ],
+     [
+      "Casting",
+      "No [5]",
+      "Use a casting specification agreed with the buyer"
+     ],
+     [
+      "Thin wall or thin sheet",
+      "Outside the minimum section [5]",
+      "Agree a qualified technique"
+     ],
+     [
+      "Weld",
+      "Written for wrought products, not welds",
+      "See [ASTM E164](/standards/astm-e164) and the construction code"
+     ],
+     [
+      "Wrought aluminum alloy",
+      "Yes, and Practice B594 also applies [4]",
+      "Certify to what the order asks for"
+     ],
+     [
+      "Composite",
+      "No",
+      "Use a composite standard"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "history",
+   "h2": "From MIL-STD-2154 to E2375 and AMS-STD-2154",
+   "paragraphs": [
+    "Many drawings still carry older numbers. The Defense Logistics Agency database shows MIL-STD-2154, dated September 30, 1982, as canceled. A cancellation notice was issued on November 15, 2004, with later notices in 2008 and 2009, and the title line says it is superseded by ASTM E2375 and SAE AMS-STD-2154 [6].",
+    "The same database shows AMS-STD-2154 as active and adopted for defense use on November 15, 2004 [7]. SAE's own page shows Revision E, dated July 2021, as the latest it lists [8]. So two successors exist side by side.",
+    "NASA shows how one organization handled it. Johnson Space Center first changed its references from MIL-STD-2154 to AMS-STD-2154, then later replaced AMS-STD-2154 with E2375 [2]. That was NASA's decision for its own hardware. If your drawing says AMS-STD-2154, you cannot switch to E2375 without the customer's approval, even though the two share a common ancestor."
+   ]
+  },
+  {
+   "id": "edition",
+   "h2": "Which edition is current?",
+   "paragraphs": [
+    "We could not confirm the current edition from a source we are able to use, so this page does not state one. What we can show is that editions do go out of date: the BSI shop lists E2375-16 as withdrawn on January 19, 2023 [12].",
+    "Before work starts, look up the active edition on the publisher's site and compare it with the contract. Three cases come up."
+   ],
+   "bullets": [
+    "**The order gives a year.** Work to that edition unless the customer agrees to a change in writing.",
+    "**The order gives no year.** Record which edition you used and get the buyer to agree. NASA's specification, for instance, assumes current revisions unless one is named [2].",
+    "**Your procedure is older than the order.** Review the changes, update the procedure and have the Level III approve it before inspection."
+   ]
+  },
+  {
+   "id": "classes",
+   "h2": "The acceptance classes: AAA, AA, A, B and C",
+   "paragraphs": [
+    "Five classes run from AAA, the most demanding, to C. The official values sit in the purchased standard. NASA printed its own class table in an earlier public revision of PRC-6504, the specification it builds on E2375 [3]. The current revision, from February 2026, no longer prints it, because text that mirrored E2375 was taken out [2].",
+    "Use the figures below to understand the scale. They are NASA's published values, not a copy of the ASTM table, and **they must not be used to accept or reject a part**.",
+    "Hole sizes are diameters of flat-bottom holes in a reference block. In metric terms 3/64 in. is about 1.2 mm, 5/64 in. about 2.0 mm and 8/64 in. about 3.2 mm."
+   ],
+   "table": {
+    "caption": "Class values printed in an earlier public revision of NASA PRC-6504 [3]. Illustration only.",
+    "head": [
+     "Class",
+     "Single discontinuity (in.)",
+     "Multiple discontinuities (in.)",
+     "Linear: length and response",
+     "Loss of back reflection"
+    ],
+    "rows": [
+     [
+      "AAA",
+      "1/64, or 25% of 3/64",
+      "10% of 3/64",
+      "1/8 in. at 10% of 3/64",
+      "50%"
+     ],
+     [
+      "AA",
+      "3/64",
+      "2/64",
+      "1/2 in. at 2/64",
+      "50%"
+     ],
+     [
+      "A",
+      "5/64",
+      "3/64",
+      "1 in. at 3/64",
+      "50%"
+     ],
+     [
+      "B",
+      "8/64",
+      "5/64",
+      "1 in. at 5/64",
+      "50%"
+     ],
+     [
+      "C",
+      "8/64",
+      "Not applicable",
+      "Not applicable",
+      "50%"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tests",
+   "h2": "A class is several tests, not one hole size",
+   "paragraphs": [
+    "People often quote a class as a single hole. NASA's version shows that several checks run together [3]:",
+    "The back reflection rule is easy to miss. In NASA's version a drop is rejectable when it comes with a rise in noise to at least double the normal background [3]. An operator who watches only the flaw gate will not see it.",
+    "Titanium gets its own treatment. NASA's earlier revision sets different linear limits for titanium in classes AAA and AA [3]. Titanium bar, billet and plate also have a dedicated SAE specification, AMS2631, for sections of 0.25 in. and over [9]. Titanium scatters sound, so run a trial on real material before promising a strict class."
+   ],
+   "bullets": [
+    "**Single:** one indication above the response from the reference hole or equivalent notch at that depth.",
+    "**Multiple:** indications above a smaller reference whose centers are less than 1 in. apart. Not applied to class C.",
+    "**Linear:** an indication longer than the stated length and above the stated response. Not applied to class C.",
+    "**Back reflection:** loss compared with sound material in a similar part.",
+    "**Noise:** background above the stated level."
+   ]
+  },
+  {
+   "id": "nasa",
+   "h2": "Why NASA reports at half the Class A signal",
+   "paragraphs": [
+    "This is the most useful public lesson about E2375. NASA-STD-5009C, the agency's 2023 standard for fracture-critical metal parts, requires wrought products to be inspected to E2375, E164 or an approved internal specification, and then adds rules [1].",
+    "The first says that any single indication above **50%** of the response from a 0.078 in. (1.98 mm) flat-bottom hole must be reported [1]. NASA explains why. E2375 makes an indication unacceptable only when it exceeds the full response from that hole. With the threshold set at the target flaw's own signal, the chance of catching it is only about 50%. Halving the threshold is meant to reach 90% probability of detection at 95% confidence [1].",
+    "The wider point applies outside space work. A signal varies with coupling, angle and flaw shape. If you must reliably find a flaw of a given size, the alarm has to sit below the average signal from that size. Ask your engineer whether the class is there as a workmanship limit or as a proven detection size, because those are different jobs.",
+    "NASA also requires multiple indications above a 0.047 in. (1.19 mm) hole to be reported when centers are less than 1 in. apart, and any crack-like linear indication at or above that same response to be reported whatever its length [1]."
+   ]
+  },
+  {
+   "id": "callout",
+   "h2": "How to write E2375 on a drawing or purchase order",
+   "paragraphs": [
+    "“UT per ASTM E2375” is incomplete because the class is missing. NASA's current specification requires the drawing or referencing document to state the class, and the drawing to be zoned when areas need different classes. If quantity and coverage are not given, every part gets 100 percent coverage, and flaws in all orientations must be looked for unless the engineer limits them [2].",
+    "Its typical note for flight hardware calls for Class A, and fracture-critical parts are accepted to NASA-STD-5009 [2]. Your own product may need something else. The free [NDT RFQ builder](/tools/ndt-rfq-builder) will lay out the request."
+   ],
+   "bullets": [
+    "Standard, edition and any customer document that overrides it.",
+    "Acceptance class, by zone if needed.",
+    "Alloy, product form, condition, dimensions and grain direction.",
+    "Stage of manufacture. Inspecting before final machining leaves stock over the near-surface dead zone.",
+    "Scan surfaces, beam directions and areas that may be left out.",
+    "Surface finish and whether water immersion is allowed.",
+    "Report format and whether scan data must be kept."
+   ]
+  },
+  {
+   "id": "blocks",
+   "h2": "Reference blocks and setup",
+   "paragraphs": [
+    "The result is a comparison with a known reflector, so the block is part of the measurement. Evident, an equipment maker, offers a basic set of ten blocks with 3/64, 5/64 and 8/64 in. holes at set depths, an area-amplitude set from 1/64 to 8/64 in., and a 19-block distance-amplitude set [11]. The area set shows how echo height changes with hole size. The distance set shows how it changes with depth [11].",
+    "The IAEA training manual gives two cautions. The block must have the same acoustic properties as the part. And a flat-bottom hole is an ideal reflector, while most natural flaws reflect less well [10]. An “equivalent hole size” is therefore a lower limit, not a measured flaw size.",
+    "Our [guide to UT reference blocks](/blog/ut-calibration-reference-blocks-guide) covers block types. The [near field calculator](/tools/ut-near-field) helps you avoid judging amplitude too close to the probe, and the [DAC and TCG tool](/tools/dac-tcg) shows how depth correction works."
+   ]
+  },
+  {
+   "id": "scan",
+   "h2": "Planning the scan",
+   "paragraphs": [
+    "NASA's earlier revision asked for four things in a scan plan: the entry surfaces, beam paths, scan paths and scanning index [3]. For fracture-critical parts it also asked for a surface finish of 125 RMS or better, no coating on the scan surface, no compressive load on the part, and a beam as near perpendicular to the flaw as possible [3].",
+    "Flat plate, bar and simple forgings suit [immersion testing](/glossary/immersion-testing), where the water path keeps coupling steady and a C-scan can be stored. Large parts and small lots are often scanned by hand. Neither choice changes the class.",
+    "Think about what the beam cannot see: the zone under the entry surface, corners, radii and any region shadowed by a hole. Scan from the opposite face, add an angle beam, or mark the area as not covered."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Personnel and records",
+   "paragraphs": [
+    "The contract decides who may do the work. NASA requires people who make accept or reject decisions to hold at least Level 2, under NAS 410 for its flight-class and ground support hardware, and under NAS 410 or SNT-TC-1A for lower classes [2]. Both are **employer-based** systems. A central certificate such as ISO 9712 is a different arrangement and does not replace an employer certification that the order asks for.",
+    "Procedures can be written for one part, or as a general procedure with a part-specific technique, and NASA wants all the information E2375 requires in them [2]. Record the heat or lot, part serial, edition, class, instrument, probe and block serials, sensitivity, areas not scanned, and every reportable indication with its depth and position.",
+    "The free [certificate manager](/free-tools/certificate-manager) and [calibration reminder](/free-tools/calibration-reminder) track expiry dates for people and equipment."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is ASTM E2375?",
+   "a": "It is ASTM's Standard Practice for Ultrasonic Testing of Wrought Products [1]. It sets minimum requirements for ultrasonic examination of wrought metal at least 0.250 in. (6.35 mm) thick or in cross section [4]."
+  },
+  {
+   "q": "What is the latest edition of ASTM E2375?",
+   "a": "We did not confirm it, so check the publisher before citing a year. E2375-16 is listed as withdrawn in January 2023 [12], so a procedure still based on it needs review."
+  },
+  {
+   "q": "Does ASTM E2375 replace MIL-STD-2154?",
+   "a": "Yes, as one of two successors. The US defense database lists MIL-STD-2154 as canceled and superseded by ASTM E2375 and SAE AMS-STD-2154 [6]. Follow whichever your drawing cites."
+  },
+  {
+   "q": "What are the E2375 acceptance classes?",
+   "a": "There are five [4]. NASA's published version names them AAA, AA, A, B and C, with AAA the strictest [3]. The buyer has to choose one."
+  },
+  {
+   "q": "What flaw size does Class A use?",
+   "a": "NASA describes E2375's limit in terms of the response from a 0.078 in. (1.98 mm) flat-bottom hole, which matches its Class A quality level [1]. Real flaws can be larger than their equivalent hole size."
+  },
+  {
+   "q": "Can E2375 be used on castings or welds?",
+   "a": "It is written for wrought products. Castings fall outside it [5], and welds are normally examined to a weld practice or construction code."
+  },
+  {
+   "q": "Is ASTM E2375 mandatory?",
+   "a": "Only when a contract, drawing or another specification calls for it. NASA, for example, makes it a requirement for certain fracture-critical parts and adds its own limits [1]."
+  }
+ ],
+ "references": [
+  {
+   "title": "NASA: NASA-STD-5009C, Nondestructive Evaluation Requirements for Fracture-Critical Metallic Components (2023)",
+   "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/C/0/2023-08-03-NASA-STD-5009C-Approved.pdf"
+  },
+  {
+   "title": "NASA Johnson Space Center: PRC-6504 Rev. H, Process Specification for Ultrasonic Inspection of Wrought Metals (February 2026)",
+   "url": "https://www.nasa.gov/wp-content/uploads/2026/11/prc-6504-rev-h.pdf"
+  },
+  {
+   "title": "NASA Johnson Space Center: PRC-6504, earlier public revision with acceptance class table",
+   "url": "https://www.nasa.gov/wp-content/uploads/2023/03/prc-6504-current.pdf"
+  },
+  {
+   "title": "MaTestLabs: ASTM E2375 test standard summary",
+   "url": "https://matestlabs.com/test-standards/astm-e2375/"
+  },
+  {
+   "title": "AeroKool Aviation: Ultrasonic inspection of components, where the practice stops",
+   "url": "https://aerokool.com/ultrasonic-inspection-component-limits/"
+  },
+  {
+   "title": "US Defense Logistics Agency, ASSIST-QuickSearch: MIL-STD-2154 document details",
+   "url": "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=37294"
+  },
+  {
+   "title": "US Defense Logistics Agency, ASSIST-QuickSearch: SAE-AMS-STD-2154 document details",
+   "url": "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=216539"
+  },
+  {
+   "title": "SAE International: AMS-STD-2154E, Inspection, Ultrasonic, Wrought Metals, Process for",
+   "url": "https://saemobilus.sae.org/content/AMSSTD2154E"
+  },
+  {
+   "title": "SAE International: AMS2631G, Ultrasonic Inspection, Titanium and Titanium Alloy Bar, Billet, and Plate",
+   "url": "https://saemobilus.sae.org/content/AMS2631G"
+  },
+  {
+   "title": "IAEA Training Course Series No. 67: Manual for Ultrasonic Testing at Level 2 (2018)",
+   "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TCS-67web.pdf"
+  },
+  {
+   "title": "Evident: Ultrasonic test blocks and reference block sets",
+   "url": "https://ims.evidentscientific.com/en/probes/single-and-dual-element/test-blocks"
+  },
+  {
+   "title": "BSI Knowledge: ASTM E2375-16 listing (withdrawn)",
+   "url": "https://shop.bsigroup.com/ProductDetail?pid=000000000030356564"
+  }
+ ],
+ "related": [
+  {
+   "label": "ASTM E164: contact UT of weldments",
+   "href": "/standards/astm-e164"
+  },
+  {
+   "label": "Ultrasonic testing method guide",
+   "href": "/methods/ultrasonic-testing"
+  },
+  {
+   "label": "UT reference blocks guide",
+   "href": "/blog/ut-calibration-reference-blocks-guide"
+  },
+  {
+   "label": "DAC and TCG tool",
+   "href": "/tools/dac-tcg"
+  },
+  {
+   "label": "NDT for aerospace",
+   "href": "/industries/aerospace"
+  },
+  {
+   "label": "Free certificate manager",
+   "href": "/free-tools/certificate-manager"
+  }
+ ]
+}
