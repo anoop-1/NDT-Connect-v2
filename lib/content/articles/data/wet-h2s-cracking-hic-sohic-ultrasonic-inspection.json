@@ -1,0 +1,342 @@
+{
+ "slug": "wet-h2s-cracking-hic-sohic-ultrasonic-inspection",
+ "title": "Wet H2S Cracking: How to Find HIC, SOHIC and SSC with Ultrasonics and MT",
+ "metaTitle": "Wet H2S Cracking: HIC, SOHIC and SSC Inspection",
+ "description": "Wet H2S cracking inspection guide: how blisters, HIC, SOHIC and sulfide stress cracking differ, which NDT method finds each, scan plans, sizing and follow-up.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Refinery inspection",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Steel in water with hydrogen sulfide can take up hydrogen and crack in four ways: **blistering, hydrogen-induced cracking (HIC), stress-oriented HIC (SOHIC) and sulfide stress cracking (SSC)**. They need different tests. HIC lies parallel to the surface and appears well with a **straight ultrasonic beam**. SOHIC climbs through the wall beside a weld and needs **angle beams, phased array or TOFD**. SSC starts at the wet surface in hard zones and is found with **wet fluorescent magnetic particle testing**. A laboratory comparison of ultrasonic techniques for hydrogen-induced cracks has been published by Kažys and others [1]. The key for the inspector is to separate harmless inclusions from linked steps.",
+ "keyTakeaways": [
+  "- Look for steps. Single flat reflectors are often old laminations, linked steps mean active HIC.",
+  "- SOHIC is the dangerous form, because it runs through the wall near welds.",
+  "- MT from the inside is the main test for surface cracks. Remove scale, but do not grind before the first look.",
+  "- Hardness of the weld and heat affected zone tells you where SSC is likely.",
+  "- Map with raw data and repeat the same area later. Growth matters more than one picture."
+ ],
+ "sections": [
+  {
+   "id": "types",
+   "h2": "Four forms of damage",
+   "paragraphs": [
+    "**How does hydrogen get in?** Corrosion by water with hydrogen sulfide produces hydrogen atoms at the surface. Sulfide slows down their joining into gas, so more atoms enter the steel. They collect at flat inclusions, form gas there, and the pressure splits the steel.",
+    "Three conditions belong together: water, H2S and a sensitive steel. Cyanide in the water and low or high pH make it worse. Old plate with long sulfide inclusions is at much greater risk than modern clean steel."
+   ],
+   "table": {
+    "caption": "Wet H2S damage in one table",
+    "head": [
+     "Form",
+     "Where",
+     "Shape",
+     "Main danger"
+    ],
+    "rows": [
+     [
+      "Blister",
+      "Plate, any place",
+      "Flat cavity, bulge at the surface",
+      "Loss of strength if large, leak when it breaks"
+     ],
+     [
+      "HIC",
+      "Plate, away from welds too",
+      "Small flat cracks on different levels, linked in steps",
+      "Loss of effective wall"
+     ],
+     [
+      "SOHIC",
+      "Beside welds and other places of high stress",
+      "Stack of small cracks, one above the other through the wall",
+      "Rupture"
+     ],
+     [
+      "SSC",
+      "Hard weld metal, hard heat affected zone",
+      "Surface crack across the stress",
+      "Fast fracture"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "where",
+   "h2": "Where to look in a plant",
+   "paragraphs": [
+    "Within a vessel, choose the zones that are wet: the bottom, the water boot, the liquid level with changing contact, and areas below spray nozzles. Then add all welds in these zones, and repairs with higher priority, because repair welds are often hard and have high residual stress.",
+    "Vessels without heat treatment after welding stand first on the list. Read the data book. If it says nothing about heat treatment, assume there was none."
+   ],
+   "bullets": [
+    "**Overhead drums and separators** of catalytic crackers, where water, H2S and cyanide meet.",
+    "**Amine units**, mainly absorbers and contactors with rich amine.",
+    "**Sour water strippers** and their overhead lines.",
+    "**Hydroprocessing units**, in the cold part after the water wash.",
+    "**Coker** fractionation overhead.",
+    "**Sour gas plants**, separators and slug catchers."
+   ]
+  },
+  {
+   "id": "hic",
+   "h2": "Finding HIC with a straight beam",
+   "paragraphs": [
+    "Use a straight beam scan with an encoder, best from the outside, so that the vessel can stay closed.",
+    "What does the picture show? Laminations from the steel mill lie mostly on one level, near the middle of the wall, and stay flat over a large area. HIC appears as many small spots on **different depths**. The B-scan shows them like a staircase. If the back wall echo is lost under a spot, a blister or a large lamination is probable.",
+    "The difference is not always clear. Then compare with data from an earlier inspection. A lamination from 1975 has not moved. HIC grows.",
+    "Three common errors:",
+    "1. Only thickness is recorded. A gauge shows \"7 mm\" in a 14 mm wall, and somebody reports corrosion. In fact it is a lamination or HIC. Look at the wave.",
+    "2. The gain is so high that every small inclusion fills the picture.",
+    "3. The scan ends 50 mm before the weld, because the cap disturbs. Exactly there SOHIC may begin."
+   ],
+   "table": {
+    "caption": "Set-up for a HIC scan",
+    "head": [
+     "Item",
+     "Practical choice"
+    ],
+    "rows": [
+     [
+      "Probe",
+      "Dual element or phased array, 5 to 10 MHz"
+     ],
+     [
+      "Mode",
+      "C-scan with depth map, plus full wave data"
+     ],
+     [
+      "Step",
+      "1 to 2 mm in both directions"
+     ],
+     [
+      "Reference",
+      "Flat-bottom holes of 2 to 3 mm at several depths"
+     ],
+     [
+      "Surface",
+      "Smooth coating is acceptable if it is tight"
+     ],
+     [
+      "Area",
+      "At least a square of 300 mm at each chosen place"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sohic",
+   "h2": "Finding SOHIC beside welds",
+   "paragraphs": [
+    "SOHIC consists of small cracks, stacked like a ladder through the wall. A straight beam sees only the flat steps and not the connection. Therefore scan a strip on each side of the weld with angle beams.",
+    "Signs that speak for SOHIC: several echoes one above another at nearly the same distance from the weld, weak and irregular amplitude, diffraction signals that begin near the inner surface, and HIC in the plate nearby.",
+    "Techniques from hydrogen attack work are similar, as both look for groups of very small cracks [2]. But the damage is different. High temperature hydrogen attack happens at hundreds of degrees, wet H2S damage near room temperature. Our [HTHA guide](/blog/high-temperature-hydrogen-attack-htha-inspection-guide) treats the first one."
+   ],
+   "bullets": [
+    "**Phased array sector scan** from both sides, covering the strip from the fusion line to at least 50 mm away.",
+    "**TOFD** parallel to the weld to see tip signals and height.",
+    "**TFM** if the depth and details need a sharper picture. The [TFM guide](/blog/tfm-fmc-phased-array-weld-inspection-guide) explains the modes.",
+    "A **straight beam scan** of the same strip to detect HIC which acts as the starting point."
+   ]
+  },
+  {
+   "id": "ssc",
+   "h2": "Finding SSC from the wet side",
+   "paragraphs": [
+    "SSC cracks start at the surface that touches the process. The best method is **wet fluorescent magnetic particle testing** from the inside.",
+    "1. Clean by light blasting. Coarse blasting can close fine cracks.",
+    "2. Wash off salts, dry, check for free iron dust.",
+    "3. Test all welds in the wet zone, with fields in two directions.",
+    "4. Use a yoke with a field check and measure the ultraviolet lamp. Our [log for UV lamps](/blog/uv-a-lamp-intensity-and-ambient-light-log) contains the values.",
+    "5. Mark cracks, take photos with a scale, measure the depth with ultrasonics from outside or with an electromagnetic method.",
+    "6. Only then grind, step by step with a repeat of MT, until the crack is gone. Measure the remaining wall.",
+    "**Hardness** gives the reason. Hard spots in weld metal or in the heat affected zone crack first. For common carbon steels, a limit of 200 HB for weld metal is a usual rule in refining. The company specification counts. Use a small portable instrument for the heat affected zone, as a large ball averages over soft and hard areas.",
+    "Eddy current array can scan through thin coating and is useful as a first look. Confirm its signals with MT."
+   ]
+  },
+  {
+   "id": "evaluate",
+   "h2": "From signal to decision",
+   "paragraphs": [
+    "After the inspection, the engineer needs these data for a fitness for service assessment:",
+    "An example with our own numbers: a drum has a wall of 25 mm. The scan shows a HIC area of 180 × 120 mm between 9 and 14 mm depth, 40 mm away from a weld without heat treatment. At first sight 5 mm of 25 mm are affected, so 20 percent. But if the damage links into steps, the steel between 9 and 14 mm carries little load across the thickness, and the small distance to the weld opens the way to SOHIC. The next step is not a calculation, but an angle beam scan of the strip beside the weld. If this is clean, the engineer can calculate and set a repeat scan, for example after 12 months. If it shows a ladder of 8 mm height, the vessel does not go back into service without repair or a detailed assessment.",
+    "Notice the order: one method raises the question, another one answers it."
+   ],
+   "bullets": [
+    "length and width of each damaged area,",
+    "depth of the damage from inside and outside,",
+    "distance to the next weld, nozzle and to the next damaged area,",
+    "height of any crack through the wall,",
+    "true wall thickness beside the area,",
+    "hardness and material,",
+    "pressure, temperature and next planned stop."
+   ]
+  },
+  {
+   "id": "follow",
+   "h2": "Follow-up inspection that shows growth",
+   "paragraphs": [
+    "A repeat scan is useful only if it is comparable.",
+    "Growth of a few millimeters in the scan plane lies within the error of position. Growth over several levels, new steps, or a shorter distance to the weld are serious signs.",
+    "In some cases acoustic emission or permanently installed sensors help between the stops. Hydrogen flux sensors on the outside show if hydrogen is passing through the wall. High values mean that the corrosion on the inside is active, and that it is time to talk about the wash water."
+   ],
+   "table": {
+    "caption": "What must stay equal between two scans",
+    "head": [
+     "Item",
+     "How"
+    ],
+    "rows": [
+     [
+      "Position",
+      "Punch marks or fixed coordinates from a weld crossing"
+     ],
+     [
+      "Probe and wedge",
+      "Same type, serial number noted"
+     ],
+     [
+      "Sensitivity",
+      "Same reference holes, same gain rule"
+     ],
+     [
+      "Step",
+      "Same or finer"
+     ],
+     [
+      "Surface temperature",
+      "Written down, correction if necessary"
+     ],
+     [
+      "Software settings",
+      "Stored with the file"
+     ],
+     [
+      "Person",
+      "Same analyst reviews both files side by side"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "plan",
+   "h2": "An example inspection plan for one drum",
+   "paragraphs": [
+    "This plan uses our own numbers for a horizontal overhead drum with a diameter of 2.4 m and a length of 8 m, without heat treatment after welding.",
+    "1. **Outside, in service, two shifts:** straight beam scan of six squares of 300 mm at the bottom, at the liquid level and near the inlet, plus strips of 100 mm on both sides of the long seam.",
+    "2. **Evaluation, one shift:** compare with the last file, mark steps and changes.",
+    "3. **Angle beam scan, one shift:** strips where the first scan showed HIC closer than 100 mm to a weld.",
+    "4. **At the stop, two shifts:** wet fluorescent MT of all inner welds in the wet zone, hardness at ten places.",
+    "5. **Report, one shift:** map of the drum, table of areas, list of open questions for the engineer.",
+    "The outside work before the stop is the main benefit. If damage is found six months earlier, there is time to order plate, plan heat treatment and find welders. If it is found on the third day of the stop, everything is missing."
+   ]
+  },
+  {
+   "id": "prevent",
+   "h2": "Repair and prevention in short",
+   "paragraphs": [
+    "Inspectors do not choose the repair, but their data influence it. Usual options:",
+    "After a repair, test again after at least 24 to 48 hours, as hydrogen cracks may appear late. After the next start, plan the first check earlier than normal. Data and intervals fit well into a [risk-based program](/blog/rbi-corrosion-management)."
+   ],
+   "bullets": [
+    "**Grind out** shallow surface cracks if enough wall remains.",
+    "**Weld repair** with preheat, hydrogen bake-out before welding, and heat treatment afterward. Without bake-out, new cracks appear during welding.",
+    "**Vent large blisters** by drilling under a strict permit. The gas inside can be under high pressure and contains hydrogen.",
+    "**Replace plate** with clean, HIC-tested steel.",
+    "**Barrier** of alloy or coating. A coating with holes only moves the problem.",
+    "**Process change**: more wash water, inhibitor, less cyanide."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Who should do this work?",
+   "paragraphs": [
+    "HIC and SOHIC scans are no job for a person with a thickness gauge course. Ask for:",
+    "Atlantis NDT, our parent company, offers [consulting by Level III](https://atlantisndt.com/consulting) and [phased array training](https://atlantisndt.com/training). To find local companies, send a [request for service](/request-service) and mention \"wet H2S damage\" in the first line, so that general providers can decide honestly if they are suitable."
+   ],
+   "bullets": [
+    "UT Level II with phased array training and proven work on wet H2S or HTHA scans,",
+    "a demonstration on a sample with real HIC,",
+    "an analyst with experience who is not the same person as the scanner operator,",
+    "examples of maps from former jobs, with names removed,",
+    "a Level III who writes the scan plan for your material and thickness."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between HIC and SOHIC?",
+   "a": "HIC consists of flat cracks parallel to the surface, linked in steps. SOHIC is a stack of such cracks through the wall, driven by stress near welds. SOHIC is more dangerous."
+  },
+  {
+   "q": "Can a normal thickness gauge find HIC?",
+   "a": "It can give a hint by sudden low readings. It cannot separate HIC from corrosion or laminations. Use an instrument with a wave display and a scan."
+  },
+  {
+   "q": "Can the vessel stay in service during the scan?",
+   "a": "For ultrasonic scans from outside often yes, if the surface temperature allows it. MT for SSC needs access to the inside."
+  },
+  {
+   "q": "Is every lamination a problem?",
+   "a": "No. Many old plates contain them. They become important near welds, at the surface or when wet H2S feeds them with hydrogen."
+  },
+  {
+   "q": "Which hardness is safe against SSC?",
+   "a": "Limits depend on steel and service. For carbon steel weld metal in refineries, 200 HB is a common maximum. Follow the specification of the owner."
+  },
+  {
+   "q": "How often should wet H2S vessels be inspected?",
+   "a": "Interval and extent follow from risk, damage found and the inspection code. After the first damage, repeat scans are usually much closer than the normal internal interval."
+  }
+ ],
+ "related": [
+  {
+   "label": "HTHA inspection guide",
+   "href": "/blog/high-temperature-hydrogen-attack-htha-inspection-guide"
+  },
+  {
+   "label": "TFM and FMC guide",
+   "href": "/blog/tfm-fmc-phased-array-weld-inspection-guide"
+  },
+  {
+   "label": "Risk-based inspection and corrosion",
+   "href": "/blog/rbi-corrosion-management"
+  },
+  {
+   "label": "Magnetic particle testing guide",
+   "href": "/blog/magnetic-particle-testing-complete-guide"
+  },
+  {
+   "label": "API 510 inspection interval",
+   "href": "/blog/api-510-inspection-interval-explained"
+  },
+  {
+   "label": "Ammonia tank inspection",
+   "href": "/blog/ammonia-storage-tank-inspection-stress-corrosion-cracking-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "Kažys et al., Comparative Analysis of Ultrasonic NDT Techniques for Hydrogen-Induced Cracking, Materials 2022, 15(13):4551",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9267232"
+  },
+  {
+   "title": "Eddyfi — Assessment of High Temperature Hydrogen Attack Using Advanced Ultrasonic Array Techniques (technical paper)",
+   "url": "https://www.eddyfi.com/doc/LiteratureDownloadables/Assessment-of-High-Temperature-Hydrogren-Attack-Using-Advanced-Ultrasonic-Array-Techniques.pdf"
+  }
+ ]
+}

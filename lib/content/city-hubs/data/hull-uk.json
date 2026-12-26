@@ -1,0 +1,416 @@
+{
+ "slug": "hull-uk",
+ "city": "Hull",
+ "region": "England",
+ "country": "United Kingdom",
+ "countrySlug": "united-kingdom",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Hull and Saltend: Chemicals, Wind Blades, Rail and Port Structures",
+ "metaTitle": "NDT Services in Hull | Saltend, Wind Blades, PSSR",
+ "description": "NDT in Hull, East Yorkshire: acetic acid plant at Saltend and its hydrogen project, wind blade ultrasonic testing, rail bogies, PSSR rules and PCN certificates.",
+ "quickAnswer": "NDT in Hull has two very different centres. At **Saltend**, INEOS makes acetic acid and spent **£30 million** to run on hydrogen, cutting site emissions by 75 percent [1]. On the river front, Siemens Gamesa builds **offshore wind blades** in a factory enlarged for £186 million [2]. Chemical work needs corrosion and weld testing on stainless steel under the Pressure Systems Safety Regulations [3]; blades need ultrasonic testing of glass fibre and glue lines. A planned **£600 million** aviation fuel plant could add much work from 2027 [4]. Radiography needs HSE consent [5].",
+ "keyFacts": [
+  {
+   "label": "Chemical centre",
+   "value": "Saltend, east of the city; INEOS has over 300 staff in Hull [1]"
+  },
+  {
+   "label": "Wind blades",
+   "value": "Siemens Gamesa, opened 2016, £186M extension [2]"
+  },
+  {
+   "label": "Next large project",
+   "value": "LanzaTech fuel plant, £600M, start planned for mid-2027 [4]"
+  },
+  {
+   "label": "Rail",
+   "value": "Siemens Mobility train factory in Goole, £240M [6]"
+  },
+  {
+   "label": "Law",
+   "value": "PSSR 2000, COMAH 2015 [3] [7]"
+  },
+  {
+   "label": "Radiography",
+   "value": "HSE consent, seven days' notice [5] [8]"
+  }
+ ],
+ "industries": [
+  "Chemicals at Saltend",
+  "Offshore wind blades",
+  "Ports and ship repair",
+  "Rail vehicles",
+  "Sustainable aviation fuel"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "The north bank has its own market",
+   "paragraphs": [
+    "Hull lies on the north side of the Humber, about 40 minutes over the bridge from Immingham. The refineries and tank farms are on the south bank and have their own page, [NDT services in Immingham](/ndt-services/immingham-uk). Hull itself lives from chemicals, blades, port work, food, caravans and engineering.",
+    "Arup's 2026 report counts the share of jobs in the chemical cluster at Saltend as about three times the national average [6]. For a service company, this means one good framework contract at one gate can fill half the year."
+   ],
+   "table": {
+    "caption": "Customers on the north bank",
+    "head": [
+     "Customer",
+     "Equipment",
+     "Typical NDT"
+    ],
+    "rows": [
+     [
+      "Chemical companies at Saltend",
+      "Columns, reactors, stainless and high-alloy pipe",
+      "UT, PT, eddy current, PMI"
+     ],
+     [
+      "Blade factory",
+      "Glass and carbon fibre shells, bond lines",
+      "UT, visual, thermography"
+     ],
+     [
+      "Port and ship repair",
+      "Lock gates, cranes, hull plates",
+      "MT, UT, close visual"
+     ],
+     [
+      "Rail factory in Goole",
+      "Welded frames, bogies, aluminium bodies",
+      "MT, PT, UT, visual"
+     ],
+     [
+      "Food and drink",
+      "Boilers, stainless tanks, silos",
+      "UT, PT, visual"
+     ],
+     [
+      "Fabricators",
+      "Wind parts, steel frames",
+      "MT, UT, RT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "saltend",
+   "h2": "Acetic acid: why the material matters",
+   "paragraphs": [
+    "INEOS makes acetic acid and related chemicals in Hull, used for medicines, food and paint [1]. Hot acetic acid is unkind to steel. Carbon steel corrodes quickly, ordinary stainless steel works only in a limited range, and hot sections need molybdenum steel, nickel alloys or zirconium.",
+    "What this means for the inspector:",
+    "Exchanger tubes in such alloys are tested with eddy current; the setting needs a sample tube in the same alloy, and delivery of such a sample may take weeks. Order it before the shutdown."
+   ],
+   "bullets": [
+    "**Mixed-up material is the first danger.** One elbow in the wrong grade can leak in weeks. Test each new part with X-ray fluorescence. See our [PMI guide](/blog/positive-material-identification-pmi-xrf-oes-libs-guide).",
+    "**Chloride and acid together** bring pits and stress corrosion cracks, often from outside under wet insulation.",
+    "**Welds corrode first.** The filler, the root and the heat tint decide. Clean roots and purge gas records are worth more than one more radiograph.",
+    "**Thin linings** and clad plates need UT from the outside with a careful look at the bond echo.",
+    "**Penetrant** is the right surface method for these alloys. Magnetic testing does not work on them."
+   ]
+  },
+  {
+   "id": "hydrogen",
+   "h2": "The change of fuel",
+   "paragraphs": [
+    "The INEOS project was announced on 17 July 2025. The site can now use **hydrogen** instead of natural gas, and the company names a reduction of 75 percent in emissions [1]. For NDT the fuel line is not the hardest part, since pressure and temperature are low. The details are:",
+    "1. **Old gas pipe for new gas.** Check material papers, weld quality and hard spots before the first use.",
+    "2. **Flanges and small fittings.** Hydrogen escapes more easily than methane. Leak tests with a hydrogen sensor or tracer gas belong in the plan.",
+    "3. **Burners and furnace tubes.** The flame is hotter and moves. Compare tube thickness, sagging and scale after six and twelve months with the start values.",
+    "4. **Flue gas.** More water vapour can move the place where acid condenses.",
+    "A base measurement before the change costs little. Without it, nobody can say later whether damage is new. Our [hydrogen pipeline guide](/blog/hydrogen-pipeline-ndt-inspection-guide) covers high-pressure lines."
+   ]
+  },
+  {
+   "id": "blades",
+   "h2": "Testing a wind blade",
+   "paragraphs": [
+    "Siemens Gamesa opened its Hull blade factory in 2016. The government announced in August 2021 an extension for **£186 million** with up to 1,080 jobs, so that longer blades for offshore turbines can be made [2]. A modern offshore blade is over 100 metres long and weighs tens of tonnes. It is made from glass fibre, resin, foam or wood and in parts carbon.",
+    "**Glass fibre is not steel.** Sound is weakened strongly, so probes work at about 0.5 to 2 MHz. The speed changes with fibre direction and resin content. A calibration block of steel is useless; the factory needs samples from its own material with built-in flaws.",
+    "**An example with our own numbers.** Two beams of 100 m with bond lines on two sides are 400 m. At 6 m per minute with an automatic scanner this is 67 minutes plus setup. By hand at 0.7 m per minute it is over nine hours. So factories invest in scanners, and inspectors become data readers.",
+    "Inspectors who come from steel need a few weeks to learn the pictures. People who know boat building, aircraft or caravans often learn it quicker."
+   ],
+   "table": {
+    "caption": "Flaws in blades and suitable tests",
+    "head": [
+     "Flaw",
+     "Where",
+     "Test"
+    ],
+    "rows": [
+     [
+      "Dry places, air",
+      "Thick root and main beam",
+      "UT with low frequency"
+     ],
+     [
+      "Waves in the fibres",
+      "Main beam",
+      "UT phased array, visual before closing"
+     ],
+     [
+      "Missing glue",
+      "Bond of beam and shell, rear edge",
+      "UT, thermography on thin places"
+     ],
+     [
+      "Separated layers",
+      "Shell after transport damage",
+      "UT, tap test"
+     ],
+     [
+      "Cracks in coating",
+      "Front edge",
+      "Visual, camera"
+     ],
+     [
+      "Lightning cable broken",
+      "Inside",
+      "Electrical resistance test"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "saf",
+   "h2": "The fuel plant that may come",
+   "paragraphs": [
+    "LanzaTech presented in January 2026 plans for a plant at Saltend: **80,000 tonnes** of sustainable aviation fuel and 8,000 tonnes of renewable diesel a year from ethanol, 150 permanent jobs and about 300 in construction, building start in mid-2027 and production in 2030 [4]. These are plans. Money and permits decide.",
+    "If it goes ahead, the inspection work would come in this order: material checks at the suppliers from 2027, pipe welds in shops and on site in 2028 and 2029, base thickness measurements before the start, and then normal in-service work. A local company can prepare by qualifying phased array procedures for the usual pipe sizes, so that night radiography on a crowded site is reduced."
+   ]
+  },
+  {
+   "id": "rail",
+   "h2": "Trains from Goole",
+   "paragraphs": [
+    "Siemens Mobility has put about £240 million into its train factory in Goole, 50 km west of Hull, with up to 1,000 jobs [6]. Trains bring regular tests: **bogie frames** with MT on weld ends, **wheelsets** with ultrasound on axles, **aluminium bodies** with PT and phased array on friction stir welds. Railway welding follows EN 15085 and inspectors need ISO 9712 with the railway or multi-sector scope. Suppliers around Hull who weld brackets and boxes should ask at the offer stage which weld class applies, because the class decides how much NDT is paid for."
+   ]
+  },
+  {
+   "id": "port",
+   "h2": "Locks, quays and ships",
+   "paragraphs": [
+    "The docks of Hull work with locks because the tide of the Humber is high. Lock gates, sluices and bridges are old steel in brown salt water.",
+    "Work at the water depends on tide. Two useful windows of three hours a day are normal, so offers \"per day\" and \"per tide\" differ much."
+   ],
+   "bullets": [
+    "**Splash zone:** strongest loss. UT thickness in a fixed grid, with chalk marks replaced by welded or drilled points.",
+    "**Gate bearings and hinges:** MT for fatigue cracks when the gate is dry.",
+    "**Cranes:** weld ends on the jib and the hook. See the [crane guide](/blog/overhead-crane-hook-ndt-inspection-guide).",
+    "**Sheet pile walls:** low-water corrosion can make holes behind the growth. Divers clean and measure at low tide.",
+    "**Ferries and supply ships:** thickness measurement for class needs a firm approved by the class society."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "British rules in brief",
+   "paragraphs": [
+    "**Pressure systems.** The user must have a **written scheme of examination** made or approved by a competent person before the system is used [3], and the examinations must happen on time [9]. NDT is a tool of the scheme, and the scheme says where and how.",
+    "**Major hazards.** Larger chemical sites fall under COMAH, with a duty to show control of the plant's condition [7].",
+    "**Radiography.** Industrial radiography is a practice that requires consent from HSE [5], and site work must be notified, normally seven days before [8]. Night work beside a public road or river path needs people at the barrier.",
+    "**Certificates.** PCN under ISO 9712 is the usual card. HSE has warned of false certificates [10], so check the number with BINDT before the first day."
+   ],
+   "table": {
+    "caption": "Who needs which paper",
+    "head": [
+     "Work",
+     "Usual certificate"
+    ],
+    "rows": [
+     [
+      "Welds in chemical plant",
+      "PCN Level 2 in the method, weld sector"
+     ],
+     [
+      "Tubes in exchangers",
+      "Eddy current Level 2, tube scope"
+     ],
+     [
+      "Blades",
+      "Employer approval for composites, ISO 9712 UT helps"
+     ],
+     [
+      "Trains",
+      "ISO 9712 with rail scope"
+     ],
+     [
+      "Ship thickness",
+      "Class-approved firm"
+     ],
+     [
+      "Site access",
+      "CCNSG safety passport, often face-fit test"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "jobs",
+   "h2": "Jobs and starting points",
+   "paragraphs": [
+    "Recruiters use \"Humber\" and not \"Hull\" in many advertisements, so search on both sides of the river. In early 2026, Oceaneering looked in Immingham for a **visual inspection technician** [11] and for a **site NDT assistant** [12]. Both are good first jobs for people from Hull.",
+    "How to begin:",
+    "1. Safety passport and a driving licence. Without a car, shifts at Saltend at six in the morning are hard.",
+    "2. Assistant for one shutdown season. Learn permits, grinding and labels.",
+    "3. PT and MT Level 2, then UT thickness and UT Level 2.",
+    "4. Choose a direction: phased array for plant, or composite UT for blades.",
+    "Blade work has shift patterns and one place. Plant work has travel and overtime. Families often decide the question, not pay. Theory courses can be done online with Atlantis NDT while you work; the PCN exam itself is at an approved centre."
+   ]
+  },
+  {
+   "id": "shutdown",
+   "h2": "Planning a shutdown at a chemical site",
+   "paragraphs": [
+    "**An example with our own numbers.** A small unit stops for 18 days. The list has 420 thickness points, 60 PT welds, 900 exchanger tubes and 35 new pipe welds.",
+    "Seventeen shifts of work for two people look easy. The real problem is the order: tubes must be clean on day three, scaffold must stand on day two, and the welds come late, on day 13 to 16. So keep one phased array operator for the last week, and do the thickness points that need no opening **before** the stop.",
+    "Agree the limits in advance: at which thickness is the pipe changed, and who may decide at night?"
+   ],
+   "bullets": [
+    "Thickness: 420 points at 70 a shift with scaffold ready: six shifts.",
+    "PT: 60 at 15 a shift: four shifts.",
+    "Tubes: 900 at 300 a shift after cleaning: three shifts.",
+    "New welds: 35 at 10 a shift with phased array: four shifts, spread as they are ready."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "What drives the price",
+   "paragraphs": [
+    "Public prices for Hull do not exist, and we do not invent any. These points change offers most:",
+    "Ask for a price per method and a day rate for waiting. Send photos and drawings with the [service request](/request-service), and three offers will be easier to compare."
+   ],
+   "bullets": [
+    "**Alloys.** Special reference samples and slower tests.",
+    "**Insulation.** Removal and new cover often cost more than the test.",
+    "**Tide and weather** for port work.",
+    "**Radiography at night** with two or three people.",
+    "**Waiting for permits.** Ask what is paid when a permit comes at eleven.",
+    "**Report form.** Data in the client's software costs time."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "Questions before you give the order",
+   "paragraphs": [
+    "1. Which of your people have worked with this alloy or with glass fibre?",
+    "2. Can we see a sample report with a rejected part?",
+    "3. Who is the responsible Level 3, and can we call this person?",
+    "4. How do you check the PCN cards of subcontractors?",
+    "5. What do you do if a flaw is found on Friday night?",
+    "6. Do you hold HSE consent for radiography in your own name?",
+    "A provider for steel is not automatically right for blades, and the blade specialist may never have seen a zirconium weld. In Hull it is normal to have two partners."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which industries use NDT in Hull?",
+   "a": "Chemicals at Saltend, wind blade production, port and ship repair, food plants and the train factory in Goole."
+  },
+  {
+   "q": "How are wind blades tested?",
+   "a": "Mainly with low-frequency ultrasound for bond lines and thick laminates, with visual checks and sometimes thermography. Samples from the same material are necessary."
+  },
+  {
+   "q": "Is hydrogen used at Saltend?",
+   "a": "Yes, INEOS invested £30 million so that its Hull site can use hydrogen in place of natural gas [1]."
+  },
+  {
+   "q": "Will the LanzaTech plant be built?",
+   "a": "It is planned, with a start in mid-2027 and production in 2030 [4]. The final decision was open when we wrote this page."
+  },
+  {
+   "q": "Does radiography in Hull need permission?",
+   "a": "Yes. HSE consent for the practice [5] and a notice before site work, normally seven days [8]."
+  },
+  {
+   "q": "Which certificate should a beginner get?",
+   "a": "PT and MT Level 2 under PCN are a good start, together with a safety passport."
+  }
+ ],
+ "related": [
+  {
+   "label": "PMI guide for alloy checks",
+   "href": "/blog/positive-material-identification-pmi-xrf-oes-libs-guide"
+  },
+  {
+   "label": "Hydrogen pipeline inspection",
+   "href": "/blog/hydrogen-pipeline-ndt-inspection-guide"
+  },
+  {
+   "label": "Exchanger tube decisions",
+   "href": "/blog/heat-exchanger-tube-wall-loss-and-plugging-decisions"
+  },
+  {
+   "label": "Crane and hook inspection",
+   "href": "/blog/overhead-crane-hook-ndt-inspection-guide"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Immingham",
+   "href": "/ndt-services/immingham-uk"
+  },
+  {
+   "name": "Teesside",
+   "href": "/ndt-services/teesside-uk"
+  },
+  {
+   "name": "Ellesmere Port",
+   "href": "/ndt-services/ellesmere-port-uk"
+  },
+  {
+   "name": "London",
+   "href": "/ndt-services/london-uk"
+  }
+ ],
+ "references": [
+  {
+   "title": "INEOS — £30 million to slash emissions at Hull site by 75% (17 July 2025)",
+   "url": "https://www.ineos.com/news/ineos-invests-30-million-to-slash-emissions-at-hull-site-by-752"
+  },
+  {
+   "title": "GOV.UK — Wind of change for the Humber region (August 2021)",
+   "url": "https://www.gov.uk/government/news/wind-of-change-for-the-humber-region"
+  },
+  {
+   "title": "legislation.gov.uk — Pressure Systems Safety Regulations 2000, regulation 8",
+   "url": "https://www.legislation.gov.uk/uksi/2000/128/regulation/8"
+  },
+  {
+   "title": "Bdaily — LanzaTech unveils £600 million factory plans (29 January 2026)",
+   "url": "https://bdaily.co.uk/articles/2026/01/29/green-fuel-firm-lanzatech-unveils-600-million-factory-plans"
+  },
+  {
+   "title": "HSE — Work with ionising radiation that requires consent",
+   "url": "https://www.hse.gov.uk/radiation/ionising/consent.htm"
+  },
+  {
+   "title": "Arup — The State of the Humber 2026",
+   "url": "https://www.arup.com/globalassets/downloads/insights/t/the-state-of-the-humber-2026/the-state-of-the-humber-2026.pdf"
+  },
+  {
+   "title": "HSE — The Control of Major Accident Hazards Regulations 2015",
+   "url": "https://www.hse.gov.uk/comah/background/comah15.htm"
+  },
+  {
+   "title": "HSE — Industrial radiography: site radiography notification and waivers",
+   "url": "https://www.hse.gov.uk/radiation/ionising/indradiography.htm"
+  },
+  {
+   "title": "legislation.gov.uk — Pressure Systems Safety Regulations 2000, regulation 9",
+   "url": "https://www.legislation.gov.uk/uksi/2000/128/regulation/9"
+  },
+  {
+   "title": "HSE safety alert — PCN scheme fraud and certificate verification",
+   "url": "https://www.hse.gov.uk/safetybulletins/pcn-scheme-fraud.htm"
+  },
+  {
+   "title": "DWP Find a job — Oceaneering, NDT Technician Visual, Immingham (January 2026)",
+   "url": "https://findajob.dwp.gov.uk/details/17672247"
+  },
+  {
+   "title": "DWP Find a job — Oceaneering, Site NDT Assistant, Immingham (February 2026)",
+   "url": "https://findajob.dwp.gov.uk/details/17932006"
+  }
+ ]
+}

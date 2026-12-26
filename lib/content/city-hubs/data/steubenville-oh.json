@@ -1,0 +1,372 @@
+{
+ "slug": "steubenville-oh",
+ "city": "Steubenville",
+ "region": "Ohio",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Steubenville and Mingo Junction, Ohio: Slabs, Boilers and River Steel",
+ "metaTitle": "NDT Services in Steubenville, OH | Steel, Power, River",
+ "description": "NDT services in Steubenville, Ohio: slab and caster inspection at Mingo Junction, Cardinal power plant outages from 2027, cranes, ladles and Ohio rules.",
+ "quickAnswer": "NDT around Steubenville follows two large sites. The JSW Steel mill in **Mingo Junction** makes steel slabs in an electric furnace and is adding a **vacuum tank degasser** in a **$145 million** programme [1]. The **Cardinal** power plant at Brilliant has a **$93 million** programme of 27 repair projects, carried out in spring and fall outages from **2027 to 2030** [2]. Around them come cranes, ladles, bridges, docks, gas lines and small workshops. The usual methods are UT, MT, PT, visual and, for welds in thicker piping, phased array or radiography under Ohio's own radiation rules [3].",
+ "keyFacts": [
+  {
+   "label": "Largest steel site",
+   "value": "JSW Steel USA, Mingo Junction: electric furnace and slab caster [4]"
+  },
+  {
+   "label": "New equipment",
+   "value": "Vacuum tank degasser, part of $145 million [1]"
+  },
+  {
+   "label": "Power plant programme",
+   "value": "27 projects, $92,987,055, 2027 to 2030 [2]"
+  },
+  {
+   "label": "Plant units",
+   "value": "Two units of 600 MW net, in service since 1967 [2]"
+  },
+  {
+   "label": "Radiography rules",
+   "value": "Ohio Administrative Code chapter 3701:1-48 [3]"
+  }
+ ],
+ "industries": [
+  "Steelmaking and slab casting",
+  "Coal power",
+  "River bridges and docks",
+  "Gas pipelines",
+  "Fabrication"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "What a small river town needs from NDT",
+   "paragraphs": [
+    "Steubenville lies on the Ohio River, about 40 miles west of Pittsburgh. The town once lived from large integrated mills. Most of them are gone. What is left is smaller, but it is not old-fashioned: an electric furnace mill with a modern caster, a coal plant that is being repaired instead of closed, and a network of gas wells and pipelines in the hills.",
+    "No large NDT company has its head office in the town. Crews come from Pittsburgh, Canton, Cleveland or Weirton across the bridge. For a buyer this means that the travel part of a quote is short, but a single technician for two hours is still expensive. It pays to collect small jobs for one day."
+   ],
+   "table": {
+    "caption": "Where NDT work comes from in Jefferson County",
+    "head": [
+     "Customer group",
+     "Typical objects",
+     "Usual methods"
+    ],
+    "rows": [
+     [
+      "Steel mill",
+      "Slabs, ladles, crane hooks, rolls, furnace shell",
+      "UT, MT, visual, hardness"
+     ],
+     [
+      "Power plant",
+      "Tubes, headers, fans, ducts, turbine parts",
+      "UT thickness, MT, PT, PAUT"
+     ],
+     [
+      "River owners",
+      "Bridges, dock walls, barges, mooring points",
+      "Visual, UT, MT"
+     ],
+     [
+      "Gas companies",
+      "Field welds, valves, compressor piping",
+      "RT, PAUT, MT"
+     ],
+     [
+      "Workshops",
+      "Structural welds, repaired machine parts",
+      "CWI visual, MT, UT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "slab",
+   "h2": "From scrap to slab: where defects begin",
+   "paragraphs": [
+    "The mill at Mingo Junction melts scrap and casts slabs. JSW bought it in 2018. The state documents describe a plant of about 20 years, investment of more than **$119 million** in buildings and equipment, more than 25 new jobs, and slabs for renewable energy and infrastructure customers [4]. The degasser removes hydrogen and other gases from liquid steel, which matters for thick plate [1].",
+    "Defects in a slab are born in the first minutes of its life:",
+    "A slab is hard to test. The surface is rough and covered with scale. The grain is large and scatters sound. So the mill mostly relies on control of the casting process, on etched samples and on visual checks of scarfed surfaces. The real ultrasonic test happens after rolling, on the finished plate."
+   ],
+   "bullets": [
+    "**Centerline segregation:** the last liquid in the middle holds more carbon, manganese and sulfur. After rolling it becomes a hard band.",
+    "**Internal cracks:** they form when the half-solid shell is bent or squeezed.",
+    "**Surface cracks:** long cracks along the face or short ones at the corners.",
+    "**Inclusions:** small pieces of slag or oxide that did not float out.",
+    "**Hydrogen flakes:** tiny internal cracks in thick steel that cooled too fast with too much hydrogen."
+   ]
+  },
+  {
+   "id": "degasser",
+   "h2": "Why a degasser changes the inspection plan",
+   "paragraphs": [
+    "Hydrogen gets into steel from wet scrap, lime and humid air. As steel cools it can hold less hydrogen, and the gas collects at inclusions. The pressure can break the steel from inside. Flakes may form **hours or days** after cooling.",
+    "A mill without a degasser protects itself by slow cooling in stacks. A mill with a degasser takes the gas out before casting. For the buyer of plate the consequences are practical:",
+    "1. Ask for the hydrogen value measured in the liquid steel, in parts per million, not only for a statement that the heat was degassed.",
+    "2. Ask when the ultrasonic test was done. A test directly after rolling can be too early for flakes.",
+    "3. For thick plate under load in the thickness direction, ask for a tensile test through the thickness.",
+    "4. Agree the plate test standard and level in the order. \"UT tested\" alone has no meaning.",
+    "The degasser is itself a vessel with vacuum, heat and thermal shock. Its shell welds, cover, vacuum pipes and lifting lugs need a baseline test before first use. Without this record nobody can say later if a crack is new."
+   ],
+   "table": {
+    "caption": "Baseline tests we would plan for a new vacuum vessel",
+    "head": [
+     "Item",
+     "Test",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Shell and flange welds",
+      "UT or RT, then MT",
+      "Record of the condition at start"
+     ],
+     [
+      "Vacuum piping",
+      "Helium or pressure rise test",
+      "Small leaks spoil the vacuum"
+     ],
+     [
+      "Lifting lugs and trunnions",
+      "MT after load test",
+      "High load near people"
+     ],
+     [
+      "Cooling water channels",
+      "Pressure test",
+      "Water and liquid steel must never meet"
+     ],
+     [
+      "Shell thickness",
+      "UT at a marked grid",
+      "Start value for hot spot checks"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ladle",
+   "h2": "Ladles, hooks and cranes: the tests that protect people",
+   "paragraphs": [
+    "A ladle full of liquid steel over a working floor is the greatest danger in a mill. These parts deserve more NDT than any product:",
+    "An example with our own numbers. A crane lifts a ladle 40 times per day, 340 days per year. This is 13,600 lifts per year. A weld detail that lasts 200,000 cycles at the real stress range is used up after less than 15 years. Many mill cranes are older than this. So an old crane without known cracks is not proven safe; it is an object which needs a shorter interval."
+   ],
+   "bullets": [
+    "**Ladle trunnions and their welds.** MT or UT, after removing dirt and paint. Cracks start at the weld toe and at the change of diameter.",
+    "**Laminated hooks.** They consist of plates. Look between plates, at rivets and at the saddle.",
+    "**Crane girders.** Fatigue cracks appear at the welds of the rail and at the end connections.",
+    "**Wire ropes.** Visual checks see broken wires outside. Magnetic rope testing can find loss inside.",
+    "**Ladle shell.** Bulges and hot spots mean that the brick lining is thin. Infrared cameras show this during use."
+   ]
+  },
+  {
+   "id": "cardinal",
+   "h2": "Cardinal: 27 projects in seven outages",
+   "paragraphs": [
+    "The Cardinal plant is at Brilliant, a few miles south of Steubenville. Buckeye Power owns the operating company. The project paper at the federal energy laboratory names two units of 600 MW net, in service since 1967, burning local Appalachian coal. The programme has **27 projects** in 15 milestones and costs **$92,987,055**. The federal share is $34 million, the owner pays the rest [2].",
+    "The projects cover steam and turbine, boiler and combustion, air and gas path, emission controls and balance of plant. Examples are rotor fan hubs, a catalyst layer and air compressors. Work is done by local unions and plant staff in spring and fall outages, beginning in spring 2027 [2].",
+    "For inspection companies the paper is useful, because it shows the calendar four years ahead. It does not show a contract for NDT, and we know of none. The following is our own reading of what such a list usually needs:"
+   ],
+   "table": {
+    "caption": "Likely NDT behind each project group",
+    "head": [
+     "Project group",
+     "What gets tested",
+     "Method"
+    ],
+    "rows": [
+     [
+      "Boiler and combustion",
+      "New tube welds, wall thickness near burners",
+      "RT or PAUT, UT"
+     ],
+     [
+      "Fan hubs",
+      "Bores, keyways, weld toes",
+      "MT, UT"
+     ],
+     [
+      "Turbine",
+      "Blade roots, bolts, casing",
+      "MT, PT, PAUT, visual"
+     ],
+     [
+      "Ducts and scrubber",
+      "Corroded plate, lining, expansion joints",
+      "UT, spark test, visual"
+     ],
+     [
+      "Compressed air",
+      "Receiver tanks",
+      "UT thickness, visual"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "boiler",
+   "h2": "Old boilers which start and stop more often",
+   "paragraphs": [
+    "A boiler from 1967 was built to run day and night. Many coal units now change load every day. This brings another kind of damage. Slow creep is no longer the only problem; **thermal fatigue** is added.",
+    "Places to look first:",
+    "1. Tube stubs at headers, where thin and thick metal meet.",
+    "2. The inside of economizer inlet headers, where cold water hits hot steel.",
+    "3. Attachments on tubes, such as lugs and spacers.",
+    "4. Drain pipes that sit full of water at one level.",
+    "5. Welds between different steels in the hot section.",
+    "6. Hangers. A pipe that hangs wrong has bending stress at its next weld.",
+    "Thickness readings alone do not find this. A crack needs MT, PT or angled ultrasound. Tell the planner that insulation removal and grinding are needed, because these two tasks take longer than the test.",
+    "Ask also for **oxide scale** readings in the hot tubes. A special ultrasonic probe measures the scale inside the tube. A thick layer means the metal was hotter than planned, and the remaining life is shorter."
+   ]
+  },
+  {
+   "id": "river",
+   "h2": "Bridges, docks and barges",
+   "paragraphs": [
+    "The cable-stayed Veterans Memorial Bridge carries US 22 over the river next to the town. Such bridges are inspected under state programmes with strict rules for inspectors. An ordinary NDT company is usually a subcontractor for special tests: pins, anchor plates, weld cracks or bolts.",
+    "At docks the critical zone lies between low and high water. Steel sheet walls lose metal there faster than below. A simple plan:",
+    "Barges need thickness tests at the bilge corner and in the tank ends. Before anyone enters, the space must be tested for oxygen and gas, and a rescue plan must exist. River mud in a closed tank can use up the oxygen."
+   ],
+   "bullets": [
+    "choose a line every 50 feet along the wall,",
+    "measure at five heights, including one point under water,",
+    "clean each point to bright metal,",
+    "mark the point with a welded or painted number,",
+    "repeat after two or three years at the same points."
+   ]
+  },
+  {
+   "id": "gas",
+   "h2": "Wells and pipelines in the hills",
+   "paragraphs": [
+    "Jefferson County lies in the Utica and Marcellus gas area. Pipelines cross steep hills, and slopes move. A moving slope bends the pipe and pulls at its girth welds. Two kinds of NDT follow from this: weld tests during building, and later checks at places where the ground has moved.",
+    "For a new line, the operator's procedure decides if RT or automated UT is used. A line under federal rules has its own minimum share of tested welds, depending on the place. Small gathering lines can have fewer duties. Ask the customer which rule applies before you price the job, because the number of tested welds can differ by a factor of ten.",
+    "After a landslide, a girth weld with an old, accepted flaw can open. Good records are then worth more than new tests: the original film or scan shows if the flaw was there from the beginning."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Radiation, people and certificates in Ohio",
+   "paragraphs": [
+    "Ohio regulates radioactive sources itself. Training for industrial radiographers is in rule 3701:1-48-16 [3]. Across the river, in West Virginia, the federal NRC is responsible, and Pennsylvania has its own programme. A gamma crew that works in three states in one week needs papers for all three. Our guide to [reciprocity between states](/blog/radiography-license-reciprocity-by-state) explains the steps.",
+    "Certification of technicians is the employer's duty under a [written practice](https://atlantisndt.com/ndt-written-practice-development), usually based on SNT-TC-1A. A customer may ask for more, for example an AWS CWI for structural welds or API 510 and 570 for plant equipment. If your own company needs a written practice or a Level III who checks it, Atlantis NDT offers this as consulting."
+   ],
+   "table": {
+    "caption": "One region, three radiation authorities",
+    "head": [
+     "Work place",
+     "Authority for gamma sources"
+    ],
+    "rows": [
+     [
+      "Steubenville, Mingo Junction, Brilliant",
+      "State of Ohio"
+     ],
+     [
+      "Weirton, Follansbee, Wheeling",
+      "Nuclear Regulatory Commission"
+     ],
+     [
+      "Pittsburgh and Washington County",
+      "Commonwealth of Pennsylvania"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "price",
+   "h2": "How to plan a small job without paying twice",
+   "paragraphs": [
+    "Most buyers in this area do not need a crew for months. They need one or two days, four times a year. Some advice from the way such jobs go wrong:",
+    "An example with our own numbers: a workshop has six lifting beams, two crane hooks and one repaired shaft. Tested alone, each visit costs travel plus a minimum of four hours. Tested together, everything fits into one shift of eight hours. Three separate calls would bill at least twelve hours plus three trips.",
+    "Our [cost guide](/blog/ndt-inspection-cost-guide) shows what day rates include, and a [service request](/request-service) reaches providers on both sides of the river."
+   ],
+   "bullets": [
+    "**Prepare the surface.** Rust and thick paint can double the time. Let your own people clean before the crew arrives.",
+    "**Give a list of items** with numbers and drawings, not \"test the crane\".",
+    "**Name the acceptance standard.** Without it the technician can only describe, not judge.",
+    "**Plan the repair.** If a crack is found at 10 o'clock, is a welder there at 11?",
+    "**Buy the re-test now.** Agree a price for a second visit before the first one."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which NDT methods are used most in Steubenville?",
+   "a": "Ultrasonic thickness and flaw testing, magnetic particle, penetrant and visual testing. Radiography and phased array are used for piping, boiler tubes and pipelines."
+  },
+  {
+   "q": "Is the steel mill at Mingo Junction still working?",
+   "a": "Yes, the electric furnace mill belongs to JSW Steel USA, which bought it in 2018 [4]. A vacuum degasser is part of a $145 million investment announced in May 2023 [1]."
+  },
+  {
+   "q": "When are outages planned at the Cardinal plant?",
+   "a": "The project paper names spring and fall outages from spring 2027 until 2030 [2]. Exact dates come from the plant."
+  },
+  {
+   "q": "Who licenses gamma radiography in Steubenville?",
+   "a": "The State of Ohio. In West Virginia, just across the river, it is the federal NRC."
+  },
+  {
+   "q": "Can slabs be tested by ultrasound?",
+   "a": "Only with limits. Rough scale and large grain disturb the signal. The more reliable test is made on the rolled plate."
+  },
+  {
+   "q": "How often should ladle hooks and trunnions be tested?",
+   "a": "The owner sets it with the crane rules, the maker's advice and the number of lifts. Many mills test them at least once a year, and after each unusual event."
+  }
+ ],
+ "related": [
+  {
+   "label": "License reciprocity by state",
+   "href": "/blog/radiography-license-reciprocity-by-state"
+  },
+  {
+   "label": "Magnetic particle testing guide",
+   "href": "/blog/magnetic-particle-testing-complete-guide"
+  },
+  {
+   "label": "NDT inspection cost guide",
+   "href": "/blog/ndt-inspection-cost-guide"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Weirton",
+   "href": "/ndt-services/weirton-wv"
+  },
+  {
+   "name": "Pittsburgh",
+   "href": "/ndt-services/pittsburgh-pa"
+  },
+  {
+   "name": "Cleveland",
+   "href": "/ndt-services/cleveland-oh"
+  }
+ ],
+ "references": [
+  {
+   "title": "GMK Center — JSW Steel invests $145 million in its US production (May 2023)",
+   "url": "https://gmk.center/en/news/jsw-steel-invests-145-million-in-the-modernization-of-production-in-the-usa/"
+  },
+  {
+   "title": "US DOE NETL — Cardinal plant project, Buckeye Power (presentation)",
+   "url": "https://netl.doe.gov/sites/default/files/netl-file/26CPC/PS1-1-Cardinal-Buckeye%20Power-Jackson.pdf"
+  },
+  {
+   "title": "Ohio Administrative Code 3701:1-48-16 — Training (industrial radiography)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701:1-48-16"
+  },
+  {
+   "title": "Recycling Today — JSW Steel USA Ohio funding for its EAF mill",
+   "url": "https://www.recyclingtoday.com/news/jsw-steel-usa-ohio-funding-investment-recycling-eaf-mill"
+  }
+ ]
+}

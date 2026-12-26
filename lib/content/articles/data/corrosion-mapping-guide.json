@@ -22,7 +22,7 @@
   ]
  },
  "title": "Corrosion Mapping in NDT: Spot UT, Phased Array C-Scans, PEC and When to Use Each",
- "metaTitle": "Corrosion Mapping Guide: UT Spot Readings vs PAUT C-Scan vs PEC",
+ "metaTitle": "Corrosion Mapping: UT Spot vs PAUT C-Scan vs PEC",
  "description": "How corrosion mapping works and when to use spot UT thickness readings, encoded phased array C-scans or pulsed eddy current, with grid and reporting tips.",
  "quickAnswer": "Corrosion mapping measures remaining wall over an area instead of at a few points. **Spot UT** at condition monitoring locations is cheap and good for trending general corrosion but can miss localized pitting between points [1][5]. **Encoded phased array corrosion mapping** collects thickness across the full scanned area as a C-scan, catching localized loss and mid-wall damage [2][3]. **Pulsed eddy current (PEC)** screens through insulation, giving average wall over the probe footprint rather than minimum wall [9]. Choose by the damage you expect: general thinning, localized pitting or corrosion under insulation.",
  "keyTakeaways": [
@@ -251,6 +251,30 @@
   {
    "label": "NDT inspection RFQ builder",
    "href": "/tools/ndt-rfq-builder"
+  },
+  {
+   "label": "Pipeline inspection techniques by threat",
+   "href": "/blog/pipeline-inspection-techniques"
+  },
+  {
+   "label": "49 CFR 195.452 integrity assessments",
+   "href": "/blog/liquid-pipeline-integrity-assessment-49-cfr-195-452"
+  },
+  {
+   "label": "Tank floor MFL scanning guide",
+   "href": "/blog/tank-floor-mfl-scanning-guide"
+  },
+  {
+   "label": "Guided wave testing guide",
+   "href": "/blog/guided-wave-testing-pipe-road-crossings-guide"
+  },
+  {
+   "label": "Flow-accelerated corrosion guide",
+   "href": "/blog/flow-accelerated-corrosion-inspection-ut-grid-guide"
+  },
+  {
+   "label": "Penstock inspection guide",
+   "href": "/blog/penstock-inspection-ultrasonic-thickness-hydropower-guide"
   }
  ]
 }

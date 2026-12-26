@@ -1,0 +1,331 @@
+{
+ "slug": "penstock-inspection-ultrasonic-thickness-hydropower-guide",
+ "title": "Penstock Inspection Guide: Ultrasonic Thickness, Welds, Coatings and Remaining Strength",
+ "metaTitle": "Penstock Inspection: UT Thickness, Welds, Coatings",
+ "description": "How hydropower penstocks are inspected: Bureau of Reclamation practice, UT readings along the invert, joints, linings, ovality and a worked stress example.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Power Generation",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "A penstock inspection combines a **walk along the whole pipe**, an **ultrasonic thickness survey**, checks of **joints, supports and coatings**, and a **stress check** with the measured wall. The Bureau of Reclamation describes typical surveys with **5 to 10 readings every 10 to 30 feet** on the invert, taken from outside or inside [1]. Exposed pipes can be measured from outside without draining; buried ones are measured from inside when they are empty [1]. The survey gives average wall loss. It does not reliably find single deep pits, so visual inspection stays necessary.",
+ "keyTakeaways": [
+  "- Combine thickness, geometry and coating; one alone gives a wrong picture.",
+  "- UT spot readings show average loss, not the deepest pit [1].",
+  "- Compare each reading with the original thickness and the design minimum.",
+  "- Measure the diameter in two directions to find an oval pipe.",
+  "- Never enter an empty penstock without isolation, air test and a rescue plan."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What a penstock is and why it fails",
+   "paragraphs": [
+    "A penstock leads water under pressure from the reservoir to the turbine. It can be 3 feet or more than 30 feet wide, welded or riveted, open on supports or buried in concrete or soil. Many in North America were built between 1910 and 1970. They still work, and this is a success of simple design, but no proof for the next thirty years.",
+    "Water pressure at the lower end grows with height: about 0.433 psi for each foot. With 800 feet of head, the lower end has about 346 psi even before **water hammer**. When a valve closes quickly, pressure rises further for some seconds. So the lower part and the area of the valve are the first priority."
+   ],
+   "table": {
+    "caption": "How penstocks get weak",
+    "head": [
+     "Mechanism",
+     "Typical place",
+     "First sign"
+    ],
+    "rows": [
+     [
+      "Corrosion inside",
+      "Invert, behind failed lining",
+      "Blisters, rust, rough surface"
+     ],
+     [
+      "Corrosion outside",
+      "Below supports, at soil line",
+      "Rust stains, wet spots"
+     ],
+     [
+      "Erosion by sand",
+      "Bends, invert, before the valve",
+      "Smooth, bright steel"
+     ],
+     [
+      "Fatigue",
+      "Welds near the valve, branches",
+      "Fine rust line"
+     ],
+     [
+      "Leaking joints",
+      "Expansion joints, rivets, couplings",
+      "Water, moss, ice"
+     ],
+     [
+      "Buckling",
+      "Thin upper part under vacuum",
+      "Dent or fold"
+     ],
+     [
+      "Moving ground",
+      "Anchor blocks, supports",
+      "Gap, tilt, cracked concrete"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "levels",
+   "h2": "Basic and detailed inspections",
+   "paragraphs": [
+    "The Reclamation manual FIST 2-8, in its edition of August 2022, distinguishes a **basic** and a **detailed** inspection [1]. The first is done often, by plant staff. The second follows a longer schedule and becomes more frequent if a visual check finds much failed coating or corrosion. Access, condition, age, danger for the public and importance of the plant influence the plan [1].",
+    "**A basic inspection** is a walk with eyes and camera while the pipe is full. Look for leaks, wet soil, new plants, falling rock, moved supports and strange noise. Take pictures from the same points each year. The best equipment is the old picture in your hand.",
+    "**A detailed inspection** includes the inside, a thickness survey, joints, supports, coatings and a written report with thickness results, stress analysis and important defects [1].",
+    "Owners who are not Reclamation follow other rules, such as those of the federal regulator FERC, the state dam office or their insurer. Take the manual as a good public description and not as your legal duty."
+   ]
+  },
+  {
+   "id": "survey",
+   "h2": "How to lay out the thickness survey",
+   "paragraphs": [
+    "Reclamation speaks of 5 to 10 readings at places 10 to 30 feet apart, on the invert [1]. This is a start for a pipe without special damage. We would add positions for these reasons:",
+    "1. **Each plate thickness.** The wall is thicker toward the bottom. Every course with a new nominal value needs its own readings.",
+    "2. **Around the pipe** at chosen rings: 12, 3, 6 and 9 o'clock.",
+    "3. **At supports:** beside the saddle, where water and dirt stay.",
+    "4. **At bends:** outer side for erosion.",
+    "5. **At places with failed lining or coating.**",
+    "Together 728 readings. With 60 to 80 an hour on a prepared surface, this is about ten hours of measuring, spread over two or three days with climbing.",
+    "**Spot or scan?** A spot reading covers less than half a square inch. The 160 readings of the upper zone touch about 0.01 percent of the surface. For pits, use a **B-scan** with an encoder along the invert, corrosion mapping on suspicious plates, or a crawler. Our [corrosion mapping guide](/blog/corrosion-mapping-guide) compares them."
+   ],
+   "table": {
+    "caption": "Example of a survey plan, 1,200 feet of pipe, our own numbers",
+    "head": [
+     "Zone",
+     "Length",
+     "Ring distance",
+     "Readings per ring",
+     "Total"
+    ],
+    "rows": [
+     [
+      "Upper, 3/8 inch",
+      "500 ft",
+      "25 ft",
+      "8",
+      "160"
+     ],
+     [
+      "Middle, 1/2 inch",
+      "400 ft",
+      "25 ft",
+      "8",
+      "128"
+     ],
+     [
+      "Lower, 3/4 inch",
+      "300 ft",
+      "15 ft",
+      "12",
+      "240"
+     ],
+     [
+      "Six supports with rust",
+      "local",
+      "local",
+      "20",
+      "120"
+     ],
+     [
+      "Two bends",
+      "local",
+      "local",
+      "40",
+      "80"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ut",
+   "h2": "Ultrasonic details that cause wrong values",
+   "paragraphs": [
+    "Repeat 5 percent of the points by a second person. If the difference is often larger than 0.010 inch, look at the surface and the couplant before you go on."
+   ],
+   "bullets": [
+    "**Coating.** An old enamel of 3 mm adds steel thickness in the display, often more than double its own thickness, since sound is slower in it. Use a multi-echo mode or remove a small window.",
+    "**Rough inside.** The echo is weak and jumps to the second back wall. A reading of exactly double the neighbour value is a mistake, not a miracle.",
+    "**Laminations.** Old plates have them. A sudden value at half thickness over a large area with a clear edge is a lamination. Check with an angle probe that it does not run into the weld.",
+    "**Cold steel and curved surface.** Use a small probe on small pipes and calibrate at the temperature of the pipe.",
+    "**Paint marks.** Write the position on the pipe and in the record with stations, so that the next team finds it."
+   ]
+  },
+  {
+   "id": "stress",
+   "h2": "From thickness to stress: a worked example",
+   "paragraphs": [
+    "Hoop stress in a thin pipe is pressure times diameter divided by two times thickness. **An example with our own numbers:** diameter 72 inches, static head 520 feet, pressure rise by the valve 30 percent, measured minimum average wall 0.41 inch, nominal 0.50 inch.",
+    "1. Static pressure: 520 × 0.433 = 225 psi.",
+    "2. With pressure rise: 225 × 1.3 = 293 psi.",
+    "3. Stress at nominal wall: 293 × 72 ÷ (2 × 0.50) = 21,100 psi.",
+    "4. Stress at measured wall: 293 × 72 ÷ (2 × 0.41) = 25,700 psi.",
+    "5. With an old weld or rivet joint of 80 percent efficiency: 32,200 psi.",
+    "If the steel has a yield strength of 30,000 psi, the last value is above it, and the owner must act at once: lower the water level, slow the valve or repair. If the same pipe was fully welded and tested with a yield of 38,000 psi, the engineer still has a margin, but a small one.",
+    "The example shows two things. The **joint efficiency** counts as much as the wall loss. And the **steel grade** must be known. For old pipe, cut a sample or use hardness and chemical analysis to estimate it. Engineers compare the stresses with the original design values and safety margins [1]."
+   ]
+  },
+  {
+   "id": "joints",
+   "h2": "Welds, rivets and expansion joints",
+   "paragraphs": [
+    "**Welds.** Old welds were often made without radiography. Test a sample first: crossing points of long and round seams, the branch, the area by the valve. Reclamation names penetrant, magnetic, radiographic and ultrasonic testing for cracks [1]. On a painted pipe outside, ACFM or eddy current can save paint removal; see our [ACFM guide](/blog/acfm-inspection-guide-crack-sizing-through-paint).",
+    "**Rivets.** Look for rust that leaves the joint, loose heads and leaks. Tap each suspicious head with a small hammer and a finger on the other side. UT from the outer plate shows the first plate only. The second plate and the overlapping area stay hidden, so corrosion between plates is underestimated.",
+    "**Expansion joints and couplings.** Measure the gap at three points around and note the temperature. A joint without movement between summer and winter is stuck, and the force goes into the anchor.",
+    "**Manholes and drains.** Small nozzles corrode first and get forgotten. Put them in the list with number and photo."
+   ]
+  },
+  {
+   "id": "shape",
+   "h2": "Shape, supports and coatings",
+   "paragraphs": [
+    "**Ovality.** Measure the inside diameter horizontally and vertically at chosen rings. The manual uses these values to judge how oval the pipe is [1]. A difference of 1 percent of the diameter at one ring and none at the neighbours points to a support problem.",
+    "**Vacuum.** If the upper gate closes and air cannot enter, the outside air presses the pipe flat. So the air valve is a safety part. Test it at each detailed inspection.",
+    "**Concrete supports.** Rebound tests, ground radar, cores and other methods are available [1]. For most plants, a crack map with dates and a level measurement are the useful beginning.",
+    "**Linings and coatings.** Note size, place and type of each damage: cracked, blistered, missing, rust. Dry film thickness and adhesion tests complete the picture. Coal tar enamel, common in old pipes, is no longer an option for new lining for environmental reasons [1]. Removing it needs protection of people and special waste handling. Ask for a sample test before you grind windows for UT."
+   ]
+  },
+  {
+   "id": "safety",
+   "h2": "Safety: the pipe is a tunnel with a slope",
+   "paragraphs": [
+    "Inside work is more dangerous than the measurement itself.",
+    "Drones and crawlers can replace the first entry. They bring pictures of the whole length in one shift and show where people must go. They do not replace touching the steel at the bad places. Compare options in our [robot and drone guide](/blog/ut-drones-robotic-crawlers-thickness-inspection)."
+   ],
+   "bullets": [
+    "**Isolation.** A single leaking gate above people is not enough. Use two barriers or a blocked gate with drain, and locks for every person.",
+    "**Air.** Test before entry and all the time. Rust uses oxygen, coating work brings vapours.",
+    "**Slope.** Above about 20 degrees on wet algae nobody stands safely. Use rope access teams with their own rescue.",
+    "**Light and radio.** Signals end behind the first bend. Place a relay person.",
+    "**Weather.** Rain can fill the pipe from side intakes.",
+    "**Refilling.** Slow filling, air valve open, no people at the lower end."
+   ]
+  },
+  {
+   "id": "report",
+   "h2": "The report that is still useful in twenty years",
+   "paragraphs": [
+    "Reclamation asks for a written report and for a review of earlier reports before the inspection [1]. A good one contains:",
+    "1. Drawing with stations, courses, nominal thickness and steel grade.",
+    "2. Table of readings with position, date, device and person.",
+    "3. Trend against the last survey at the **same** points.",
+    "4. Map of coating damage with photos.",
+    "5. Stress calculation with the assumed pressure rise and joint efficiency.",
+    "6. List of repairs with priority and date.",
+    "7. What was **not** inspected and why.",
+    "Keep raw data in an open format. Software of today will not run in 2046. A Level III or engineer should sign the method part; Atlantis NDT offers consulting for procedures and reviews."
+   ]
+  },
+  {
+   "id": "repair",
+   "h2": "Repair, watch or replace",
+   "paragraphs": [
+    "Welding on steel from 1920 needs a test first, as its carbon, sulfur and phosphorus can be high and may lead to cracks. New lining with polymer or a fiber composite inside is possible, but it hides the steel from later visual checks. Plan how the next inspector will measure through it.",
+    "Offers for hydropower inspections can be requested through a [service request](/request-service). Send length, diameter, slope, access points and the last report."
+   ],
+   "table": {
+    "caption": "Typical decisions",
+    "head": [
+     "Finding",
+     "Usual step"
+    ],
+    "rows": [
+     [
+      "Coating failed, no wall loss",
+      "Clean and coat in the next outage"
+     ],
+     [
+      "Single deep pits, wall good",
+      "Weld build-up or patch after engineering check"
+     ],
+     [
+      "General loss below design minimum",
+      "Lower pressure, reinforce or new section"
+     ],
+     [
+      "Crack in weld",
+      "Find the cause, remove, weld, MT, shorter interval"
+     ],
+     [
+      "Loose rivets in one row",
+      "Weld or bolts after engineering check"
+     ],
+     [
+      "Oval at one support",
+      "Repair support, measure again after filling"
+     ]
+    ]
+   }
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How often should a penstock be inspected?",
+   "a": "Simple walks yearly or more often, detailed inspections at longer times according to condition, age and danger. Reclamation shortens the time when coating failure or corrosion is found [1]. Your regulator may set its own dates."
+  },
+  {
+   "q": "How many thickness readings are needed?",
+   "a": "Reclamation describes 5 to 10 readings every 10 to 30 feet along the invert as typical [1]. Add supports, bends and each change of plate thickness."
+  },
+  {
+   "q": "Must the penstock be empty?",
+   "a": "Not for outside thickness measurement on exposed pipe. For inside inspection and for most buried pipe, yes [1]."
+  },
+  {
+   "q": "Can UT find pits?",
+   "a": "Spot readings show the average loss and can miss pits. Use scanning and visual inspection for them."
+  },
+  {
+   "q": "What is the greatest danger for an old penstock?",
+   "a": "A combination of thin wall, weak joint and fast valve closing at the lower end, or vacuum at the upper end."
+  },
+  {
+   "q": "Can a drone inspect it?",
+   "a": "Yes, for pictures and sometimes for contact thickness. People are still needed at critical places."
+  }
+ ],
+ "related": [
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Drones and crawlers for UT",
+   "href": "/blog/ut-drones-robotic-crawlers-thickness-inspection"
+  },
+  {
+   "label": "ACFM crack inspection",
+   "href": "/blog/acfm-inspection-guide-crack-sizing-through-paint"
+  },
+  {
+   "label": "Steel bridge NDT guide",
+   "href": "/blog/steel-bridge-ndt-inspection-nstm-t1-steel-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "US Bureau of Reclamation — FIST 2-8, Inspection of Steel Penstocks and Pressure Conduits (August 2022)",
+   "url": "https://www.usbr.gov/power/data/fist/FIST_2-8_(8-2022).pdf"
+  }
+ ]
+}

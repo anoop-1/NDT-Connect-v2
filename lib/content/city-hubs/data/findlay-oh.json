@@ -1,0 +1,385 @@
+{
+ "slug": "findlay-oh",
+ "city": "Findlay",
+ "region": "Ohio",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Findlay, Ohio: Pipeline Integrity, Automotive Parts and Plant Inspection",
+ "metaTitle": "NDT Services in Findlay, OH | Pipeline Integrity",
+ "description": "NDT in Findlay, Ohio: Marathon Pipe Line integrity work, digs checked against pig data, factory parts testing, Lima refinery jobs and Ohio radiation rules.",
+ "quickAnswer": "Findlay is a **decision center** for NDT more than a place with many plants. Marathon Petroleum has its headquarters here [1], and a pipeline operations center controls **thousands of miles** of line [2]. Marathon Pipe Line's integrity engineers in Findlay work on **external corrosion, cracking, coatings, internal corrosion and pigging** and deal with the federal regulator PHMSA [3]. Local NDT serves car parts, tires and metal shops, while refinery crews work in **Lima**, 35 miles away, where Acuren offered up to a **$5,000 sign-on bonus** for an RT Level II [4].",
+ "keyFacts": [
+  {
+   "label": "Headquarters",
+   "value": "Marathon Petroleum, Findlay [1]"
+  },
+  {
+   "label": "Pipeline control",
+   "value": "Operations center for thousands of miles of line [2]"
+  },
+  {
+   "label": "Integrity work",
+   "value": "Corrosion, cracking, coatings, pigging, PHMSA contact [3]"
+  },
+  {
+   "label": "Refinery jobs nearby",
+   "value": "Lima: RT Level II, API 510/570, rope access [4] [5] [6]"
+  },
+  {
+   "label": "Radiography",
+   "value": "Ohio is an Agreement State [7]"
+  }
+ ],
+ "industries": [
+  "Pipeline operations",
+  "Tire and automotive",
+  "Refining management",
+  "Manufacturing and fabrication",
+  "Terminals and storage"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "A headquarters town with factories around it",
+   "paragraphs": [
+    "Findlay lies on Interstate 75 between Toledo and Lima. Two kinds of NDT customers live here side by side and hardly know each other. In the offices, engineers buy inline inspection, digs and tank inspections for places in many states. In the industrial parks, factories need tests of castings, welds and molds.",
+    "If you sell NDT, this means two sales talks. The pipeline engineer asks for data quality and field safety over 800 miles. The factory manager asks for the cost per part and the time until the truck leaves."
+   ],
+   "table": {
+    "caption": "NDT demand in and near Findlay",
+    "head": [
+     "Customer",
+     "What is tested",
+     "Methods"
+    ],
+    "rows": [
+     [
+      "Pipeline owners",
+      "Digs, stations, tanks, new pipe",
+      "MT, UT, laser, PAUT, RT"
+     ],
+     [
+      "Car part makers",
+      "Castings, spindles, welds, brake parts",
+      "MT, eddy current, X-ray, UT"
+     ],
+     [
+      "Tire industry",
+      "Molds, presses, boilers, steam pipe",
+      "UT, MT, shearography for tires"
+     ],
+     [
+      "Machine and tank builders",
+      "Welds, lifting parts",
+      "MT, PT, UT, CWI visual"
+     ],
+     [
+      "Farm supply and grain",
+      "Ammonia vessels, elevators",
+      "WFMT, UT"
+     ],
+     [
+      "Lima refinery and chemical area",
+      "Process units",
+      "All methods, API inspectors"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pipeline",
+   "h2": "How a pipeline town began",
+   "paragraphs": [
+    "The Ohio Oil Company built its first pipeline in 1905, 191 miles between Martinsville in Illinois and Preble in Indiana. Trenches were 20 inches deep and dug by hand. Marathon Pipe Line became a company of its own in 1960, and in 2015 its partnership MPLX bought MarkWest [2]. The American Petroleum Institute gave Marathon Pipe Line its Distinguished Pipeline Safety Award for 2023 [8].",
+    "For NDT, the age of the lines is important. Pipe of the 1920s to 1960s has seams of different kinds: lap weld, low-frequency electric weld, flash weld. Each has its own typical flaw. Before a dig on old pipe, ask for three things: year, maker and seam type. The test plan follows from this:"
+   ],
+   "bullets": [
+    "**Low-frequency ERW:** hook cracks and lack of fusion along the bond line. Use shear wave or phased array and be careful with depth sizing.",
+    "**Lap weld:** lamination-like bond faults. UT pictures are difficult.",
+    "**Seamless:** changes in wall thickness that are normal and not corrosion.",
+    "**Coating:** coal tar holds well or fails under shielding tape. Tape is the classic place for stress corrosion cracking."
+   ]
+  },
+  {
+   "id": "integrity",
+   "h2": "What the integrity team does and what it buys",
+   "paragraphs": [
+    "An integrity engineer post in Findlay, removed from the job board on June 29, 2026, describes the tasks: improve and watch corrosion control for the pipelines, including outside corrosion, cracking, coatings, inside corrosion and pigging; root cause analysis of failures; company standards; contact with **PHMSA**; support of projects; and leading outside consultants. A bachelor's degree in engineering is required and three to five years of experience are preferred [3].",
+    "So the buyer is an engineer who compares **your field data with the pig's data**. Useful habits for a dig crew:",
+    "1. Use the same reference as the inline tool: weld number, distance, clock position.",
+    "2. Measure the whole anomaly, also the parts beyond the called box.",
+    "3. Report the depth of the deepest point and the profile, with raw laser file.",
+    "4. Say clearly when the pig was **wrong**. This is more valuable than ten agreements.",
+    "5. Send a first result on the same day, because a trench costs money every hour.",
+    "Federal rules for liquid lines are in 49 CFR Part 195; our [guide to 195.452](/blog/liquid-pipeline-integrity-assessment-49-cfr-195-452) explains intervals and repair times."
+   ],
+   "table": {
+    "caption": "Field result against inline call, our own example",
+    "head": [
+     "Item",
+     "Pig",
+     "Field",
+     "Comment"
+    ],
+    "rows": [
+     [
+      "Depth",
+      "38%",
+      "46%",
+      "Under-called, tell the engineer at once"
+     ],
+     [
+      "Length",
+      "3.1 in",
+      "5.4 in",
+      "Two pits joined together"
+     ],
+     [
+      "Width",
+      "1.0 in",
+      "1.2 in",
+      "Agreement"
+     ],
+     [
+      "Clock",
+      "5:30",
+      "5:45",
+      "Agreement"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "remaining",
+   "h2": "From pit to pressure: a short example",
+   "paragraphs": [
+    "**An example with our own numbers.** Pipe 12.75 inches, wall 0.250 inch, grade X42, maximum pressure 1,100 psi. A corroded place is 46 percent deep and 5.4 inches long.",
+    "With the modified B31G method we take a flow stress of 52,000 psi, which is the yield strength plus 10,000. For this place the method gives a failure pressure of about **1,470 psi**. Multiplied by 0.72, the safe pressure is about **1,060 psi**. This is **below 1,100**, so the operator must lower the pressure or repair.",
+    "With the pig's values of 38 percent and 3.1 inches, the same method gives about 1,710 psi and a safe pressure of about 1,230 psi, above the limit. This shows why eight percent of depth and two inches of length matter. The calculation itself is the engineer's job, with software and the exact flow stress."
+   ]
+  },
+  {
+   "id": "digs",
+   "h2": "How a good dig day runs",
+   "paragraphs": [
+    "A dig in Hancock County is short in distance and long in preparation. The difference between a good and a bad day is order.",
+    "1. **Day before:** one-call locate checked, tile map read, landowner informed, pressure reduction confirmed in writing.",
+    "2. **7:00:** safety talk, gas test, hand digging near the pipe.",
+    "3. **9:00:** find the girth weld and measure from it to the anomaly. If the distance is off by more than a foot or two, stop. You may be looking at the wrong joint.",
+    "4. **10:00:** photos of the coating **before** it is removed. Look for wet places under it, and take samples if bacteria are suspected.",
+    "5. **11:00:** clean by blasting to the finish that MT needs.",
+    "6. **12:00:** MT for cracks, then laser scan, then UT for wall thickness around the anomaly and for laminations where a sleeve would sit.",
+    "7. **14:00:** calculation, call with the engineer, decision.",
+    "8. **16:00:** coating or sleeve, holiday test, backfill the next morning.",
+    "Two people with mixed certificates can do steps 4 to 7. The usual reason for a second day is not technique but a missing decision. So agree on a phone number of an engineer who may decide until six in the evening.",
+    "Take soil resistivity and pipe-to-soil potential as well. They cost ten minutes and explain why this place corroded and its neighbour did not."
+   ]
+  },
+  {
+   "id": "factories",
+   "h2": "Parts testing for cars and tires",
+   "paragraphs": [
+    "In factories around Findlay NDT is a step in production. A robot loads, a coil or camera tests, a bin takes the rejects.",
+    "**An example with our own numbers.** 6,000 knuckles a day, 0.3 percent with cracks: 18 bad parts. A manual MT line finds 90 percent, and about two bad parts a day go on. A second look at the critical radius with an automatic eddy current probe finds 90 percent of the rest. The two methods together let one part pass every five days. A second weak test often helps more than one better test.",
+    "Outside laboratories in Toledo, Lima or Dayton serve small lots. For large lots, an own line with a yearly Level III audit is cheaper. Atlantis NDT offers [Level III consulting](https://atlantisndt.com/consulting/ndt-consulting-level-iii) for such procedures."
+   ],
+   "bullets": [
+    "**MT on forged and cast steel:** spindles, knuckles, hooks. Wet fluorescent bench with a check piece at each shift start.",
+    "**Eddy current:** hardness, cracks in bores, mixed material. Very quick, but it needs good and bad samples from **your** production.",
+    "**X-ray or CT:** aluminium castings with pores.",
+    "**Resonance testing:** the part is struck and rings. Good for cracks in simple cast parts.",
+    "**Tire industry:** shearography finds air between layers; steam presses and boilers fall under pressure rules."
+   ]
+  },
+  {
+   "id": "lima",
+   "h2": "Refinery work half an hour away",
+   "paragraphs": [
+    "Technicians who live in Findlay often work in Lima. The jobs show the choice:",
+    "The refinery planned a turnaround for **September or October 2026** with crude, vacuum, hydrocracker and reformer units, after work on the catalytic cracker and cokers in October 2025 [9]. Embedded work with fixed hours is rare in this industry. People with children should note such posts. Details about the plant and the Army tank factory are on our [Lima page](/ndt-services/lima-oh).",
+    "All Lima posts ask for a drug test, in one case with hair and a view back over 90 to 120 days [4]."
+   ],
+   "table": {
+    "caption": "Openings in Lima",
+    "head": [
+     "Employer",
+     "Job",
+     "Main points"
+    ],
+    "rows": [
+     [
+      "Acuren",
+      "RT Level II, embedded",
+      "40 hours guaranteed, Monday to Friday 7:00 to 3:30, bonus up to $5,000, relocation help [4]"
+     ],
+     [
+      "MISTRAS",
+      "API 510/570 inspector",
+      "Vessels, pipe, tanks; local people only [5]"
+     ],
+     [
+      "Acuren",
+      "Rope access NDT, entry level",
+      "IRATA or SPRAT Level 1 [6]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "stations",
+   "h2": "Tanks and pump stations in northwest Ohio",
+   "paragraphs": [
+    "Flat land and clay soil: tanks settle, water stands on the ring wall, and frost lifts small foundations. For stations and terminals around Findlay we suggest this yearly rhythm:",
+    "1. **March:** after frost, measure levels of tanks and check small-bore pipe for bent supports.",
+    "2. **April to June:** UT on shells and pipe, coating repair, digs on farmland before planting where the farmer agrees.",
+    "3. **July to September:** tanks out of service for floors with MFL and vacuum box.",
+    "4. **October to November:** digs after harvest, when crop damage is low.",
+    "5. **Winter:** paper, planning, training, shop spools.",
+    "Drain tiles in the fields are a local trap. A digger breaks them quickly, water enters the trench and the farmer sends a bill. Ask for the tile map."
+   ]
+  },
+  {
+   "id": "radiation",
+   "h2": "Ohio rules for radiography",
+   "paragraphs": [
+    "Ohio is an Agreement State. The state rule on radiographer training is OAC 3701:1-48-16 [7], in the same line as 10 CFR 34.43 [10]: classroom safety course, supervised practice, certification and yearly refresher. Companies from Michigan need extra care, since Michigan itself is not an Agreement State and its firms hold NRC licenses for sources. For work in Ohio they apply for reciprocity.",
+    "Many factories have fixed X-ray cabinets. These are registered as machines with the state, and operators need training for them, but no gamma license. Check the door switch and take a leak reading on a fixed schedule."
+   ]
+  },
+  {
+   "id": "career",
+   "h2": "Careers: field, factory or office",
+   "paragraphs": [
+    "Findlay offers something unusual, the way from the field into the **integrity office**. Engineers who have stood in a trench read pig data better.",
+    "Public pay data for Findlay itself are thin, and we do not guess. The state values in our [pay study](/blog/ndt-technician-pay-in-job-postings-2026) are a better start."
+   ],
+   "bullets": [
+    "**From dig crew:** MT and UT Level II, laser scanner, PAUT, then data analyst or integrity specialist.",
+    "**From factory:** MT Level II, then responsible person for the NDT line, later Level III.",
+    "**From university:** an engineering degree, internship with a pipeline company, corrosion courses. The integrity post requires a degree [3].",
+    "**From school:** Toledo and Cleveland colleges have courses. See our [school list](/blog/ndt-schools-and-college-programs-usa)."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "How to choose a provider in Findlay",
+   "paragraphs": [
+    "Companies in Toledo and Lima can be on site within an hour. Compare three offers with a [service request](/request-service), and state whether you need a field crew, a laboratory or a Level III."
+   ],
+   "bullets": [
+    "**For digs:** Do they own laser scanners, and can they send a raw file and remaining strength the same day?",
+    "**For factories:** Can they qualify the test with your reject samples, and calculate the detection rate?",
+    "**For tanks:** Is an API 653 inspector in the team, or only a scanner operator?",
+    "**For all:** Written practice, certificates, eye tests, calibration list.",
+    "Ask for one reference in northwest Ohio.",
+    "Ask who comes if the first technician is sick. In a small market this question decides."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which company drives NDT demand in Findlay?",
+   "a": "Marathon Petroleum with its pipeline business. The headquarters and a pipeline operations center are here [1] [2], while most field work happens elsewhere."
+  },
+  {
+   "q": "Are there refinery jobs in Findlay?",
+   "a": "The refinery is in Lima, about 35 miles southwest. Acuren and MISTRAS had openings there in 2026 [4] [5]."
+  },
+  {
+   "q": "What does a pipeline integrity engineer need?",
+   "a": "Marathon asked for a bachelor's degree in engineering and preferred three to five years of experience [3]."
+  },
+  {
+   "q": "Who licenses radiography?",
+   "a": "The State of Ohio for sources and X-ray machines, with training under OAC 3701:1-48-16 [7]."
+  },
+  {
+   "q": "Can factories do NDT themselves?",
+   "a": "Yes, with own Level I and II people under a [written practice](https://atlantisndt.com/ndt-written-practice-development) and a Level III, inside or outside the company."
+  },
+  {
+   "q": "Which method is best for old pipe seams?",
+   "a": "Shear wave or phased array ultrasound with MT for surface cracks. The seam type must be known first."
+  }
+ ],
+ "related": [
+  {
+   "label": "Liquid pipeline integrity rule",
+   "href": "/blog/liquid-pipeline-integrity-assessment-49-cfr-195-452"
+  },
+  {
+   "label": "Pipeline inspection techniques",
+   "href": "/blog/pipeline-inspection-techniques"
+  },
+  {
+   "label": "Pay in job postings 2026",
+   "href": "/blog/ndt-technician-pay-in-job-postings-2026"
+  },
+  {
+   "label": "Tank settlement and API 653",
+   "href": "/blog/tank-shell-settlement-api-653-annex-b"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Lima",
+   "href": "/ndt-services/lima-oh"
+  },
+  {
+   "name": "Toledo",
+   "href": "/ndt-services/toledo-oh"
+  },
+  {
+   "name": "Dayton",
+   "href": "/ndt-services/dayton-oh"
+  },
+  {
+   "name": "Cleveland",
+   "href": "/ndt-services/cleveland-oh"
+  }
+ ],
+ "references": [
+  {
+   "title": "Marathon Petroleum — Mandan Refinery page with company headquarters address",
+   "url": "https://www.marathonpetroleum.com/Operations/Refining/Mandan-Refinery/"
+  },
+  {
+   "title": "Historical Marker Database — Beneath the Surface, Findlay, Ohio",
+   "url": "https://www.hmdb.org/m.asp?m=166960"
+  },
+  {
+   "title": "Built In — Marathon Petroleum, Integrity Engineer, Findlay, OH (closed June 2026)",
+   "url": "https://builtin.com/job/integrity-engineer/9721638"
+  },
+  {
+   "title": "Acuren — RT Level II Technician (embedded), Lima, OH (2026)",
+   "url": "https://uscareers-acuren.icims.com/jobs/21264/rt-level-ii-technician-%28embedded%29/job"
+  },
+  {
+   "title": "Built In — MISTRAS, API 510/570 Inspectors, Lima, OH (closed June 2026)",
+   "url": "https://builtin.com/job/api-510-570-inspectors-lima-oh/9311167"
+  },
+  {
+   "title": "CareerBuilder — Acuren, Rope Access NDT Technician, Lima, OH",
+   "url": "https://www.careerbuilder.com/job-details/rope-access-ndt-technician-lima-oh--9ebd16bc-5a24-4362-b536-80b20c2274bc"
+  },
+  {
+   "title": "Ohio Administrative Code 3701:1-48-16 — Training (industrial radiography)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/rule-3701:1-48-16"
+  },
+  {
+   "title": "MPLX — Operations",
+   "url": "https://www.mplx.com/Operations/"
+  },
+  {
+   "title": "OPIS — Cenovus plans turnaround at Lima, Ohio, refinery (July 2026)",
+   "url": "https://www.opis.com/resources/energy-market-news-from-opis/canadas-cenovus-plans-turnaround-at-lima-ohio-refinery-sees-record-oil-sands-production/"
+  },
+  {
+   "title": "eCFR — 10 CFR 34.43, Training (industrial radiography)",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34/subpart-D/section-34.43"
+  }
+ ]
+}

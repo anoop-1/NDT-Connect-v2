@@ -1,0 +1,386 @@
+{
+ "slug": "ellesmere-port-uk",
+ "city": "Ellesmere Port",
+ "region": "England",
+ "country": "United Kingdom",
+ "countrySlug": "united-kingdom",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Ellesmere Port and Stanlow: Refinery, Hydrogen and PSSR Inspection",
+ "metaTitle": "NDT Services in Ellesmere Port | Stanlow, PSSR, PCN",
+ "description": "NDT services in Ellesmere Port, Cheshire: Stanlow refinery, a hydrogen-ready furnace, written schemes under PSSR, PCN certificates and radiography consent.",
+ "quickAnswer": "The centre of NDT in Ellesmere Port is the **Stanlow** complex, run by EET Fuels, a company of the Essar group. A **hydrogen-ready furnace** now works there; it should change to low-carbon hydrogen after **2028** [1]. Its integrity team uses **risk based inspection** and written schemes of examination [2]. Most pressure equipment falls under the Pressure Systems Safety Regulations [3], technicians usually hold **PCN** certificates [4], and radiography needs **HSE consent** [5]. Other work comes from chemical sites, tanks along the Manchester Ship Canal and local fabrication.",
+ "keyFacts": [
+  {
+   "label": "Main site",
+   "value": "Stanlow Manufacturing Complex, EET Fuels [2]"
+  },
+  {
+   "label": "New furnace",
+   "value": "Can run on 100% hydrogen; about 10% of the site's energy [1]"
+  },
+  {
+   "label": "Inspection approach",
+   "value": "Risk based inspection and written schemes [2]"
+  },
+  {
+   "label": "Legal base",
+   "value": "PSSR 2000 and COMAH 2015 [3] [6]"
+  },
+  {
+   "label": "Radiography",
+   "value": "HSE consent and seven days' notice for site work [5] [7]"
+  }
+ ],
+ "industries": [
+  "Oil refining",
+  "Hydrogen and carbon capture",
+  "Chemicals",
+  "Storage and ship canal",
+  "Vehicle and process manufacturing"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "Between the Mersey and the motorway",
+   "paragraphs": [
+    "Ellesmere Port sits on the south bank of the Mersey, between Chester and Liverpool. The refinery and its neighbours form one of the densest process areas of northwest England. Runcorn, Widnes and Warrington, with more chemical plants, are within half an hour.",
+    "Because so many plants are near each other, technicians can live at home and work the year round. This is rare in the industry, and employers use it when they recruit."
+   ],
+   "table": {
+    "caption": "NDT customers around Ellesmere Port",
+    "head": [
+     "Customer",
+     "Equipment",
+     "Typical NDT"
+    ],
+    "rows": [
+     [
+      "Refinery",
+      "Columns, furnaces, exchangers, 24-hour piping",
+      "UT, PAUT, TOFD, MT, RT"
+     ],
+     [
+      "Chemical sites",
+      "Reactors, glass-lined vessels, stainless pipe",
+      "PT, eddy current, UT"
+     ],
+     [
+      "Storage companies",
+      "Atmospheric tanks, jetties, transfer lines",
+      "MFL, UT, vacuum box"
+     ],
+     [
+      "Hydrogen and CO2 projects",
+      "New pipe and vessels",
+      "RT, PAUT, hardness, PMI"
+     ],
+     [
+      "Fabricators",
+      "Skids, spools, steel frames",
+      "MT, PT, RT, visual"
+     ],
+     [
+      "Glass, paper and food plants",
+      "Boilers and air receivers",
+      "UT, MT, visual"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "stanlow",
+   "h2": "What the refinery looks for",
+   "paragraphs": [
+    "A vacancy for an **integrity engineer** at Stanlow, posted on 11 May 2026, says a lot about how inspection is organised. The person delivers risk based inspection reviews and **written schemes of examination** for one production unit, leads monthly meetings, checks the quality of integrity work, watches over inspections and fitness-for-service studies, and supports turnarounds. Wanted are API 571, 580, 510 and 570, or steps towards them, experience with integrity software, knowledge of NDE and codes, and understanding of ISO/IEC 17020 [2].",
+    "What a service company can learn from it:"
+   ],
+   "bullets": [
+    "The client thinks in **damage mechanisms** (API 571), not in methods. Say which damage your method finds, and which it misses.",
+    "Data goes into software. A PDF with a photo of handwriting costs the client extra hours.",
+    "The inspection body works in a quality system. Expect audits of your calibration records.",
+    "A site signature needs local approval. A new inspector cannot sign from the first day."
+   ]
+  },
+  {
+   "id": "furnace",
+   "h2": "The hydrogen-ready furnace",
+   "paragraphs": [
+    "The new furnace arrived in August 2022 and is now in full operation. It replaces **three older furnaces** and uses about 10 percent of the refinery's energy. It can burn refinery gas, a mix, or 100 percent hydrogen. The plan is to use ordinary fuel until 2028 and then hydrogen from the first large plant of the HyNet project. The company says the furnace saves 16,600 tonnes of CO2 per year with refinery gas and **200,000 tonnes** with low-carbon hydrogen [1].",
+    "What hydrogen as fuel changes for inspection:",
+    "Low pressure fuel gas pipes are not the same as high pressure hydrogen at 400 °C in a reactor. In the first case, leaks and hardness count. In the second, [high temperature hydrogen attack](/blog/high-temperature-hydrogen-attack-htha-inspection-guide) must be considered."
+   ],
+   "table": {
+    "caption": "Fuel change and inspection effect",
+    "head": [
+     "Change",
+     "Effect",
+     "What to check"
+    ],
+    "rows": [
+     [
+      "Flame is hotter and faster",
+      "Other tubes get the highest heat",
+      "Infrared survey, tube thickness, oxide scale"
+     ],
+     [
+      "More water vapour in flue gas",
+      "Corrosion in cold parts",
+      "UT of ducts and stack"
+     ],
+     [
+      "Flame is almost invisible",
+      "Leaks and wrong flames are hard to see",
+      "Flame detectors, thermal camera"
+     ],
+     [
+      "Small molecule",
+      "Leaks at threads and gaskets",
+      "Tracer gas test, fewer flanges"
+     ],
+     [
+      "Hydrogen in piping steel",
+      "Faster fatigue crack growth",
+      "Weld hardness, better weld tests"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hydrogen",
+   "h2": "Hydrogen power and carbon plans: what is certain",
+   "paragraphs": [
+    "EET Fuels also plans a power plant which uses hydrogen on the site. A trade report updated in June 2026 calls it a project in active development between concept and early engineering, and says that no start date is given. Money, permits and engineering are still open [8]. The company's wider aim is to cut **95 percent** of its emissions by 2030 [1].",
+    "For NDT companies we would sort the work like this:",
+    "1. **Safe:** running refinery, turnarounds, tanks, statutory examinations.",
+    "2. **Likely:** tie-ins, burner and piping changes for hydrogen in units that exist.",
+    "3. **Open:** new power plant and large new hydrogen units. Prepare, but do not hire for them yet.",
+    "Preparation means weld procedures and test procedures for the steels used, hardness limits, and technicians who have done PAUT on thin wall pipe. This knowledge is also useful without the project."
+   ]
+  },
+  {
+   "id": "pssr",
+   "h2": "Written schemes: the British way",
+   "paragraphs": [
+    "In the United Kingdom the law does not name a fixed interval for most vessels. The user must have a **written scheme** for periodic examination by a competent person before a pressure system is used [3]. The scheme names the parts, the type of examination and the interval. After the examination a written report must follow, normally within **28 days** [9].",
+    "A thickness report from an NDT company is **not** the examination under the law. It is a part which the competent person uses. Buyers of a small boiler often do not know this and miss the legal report.",
+    "For large sites, COMAH also applies [6]. The operator must show that ageing equipment is under control. Missing inspection data can then become a matter with the authority and not only a technical one."
+   ],
+   "table": {
+    "caption": "Three documents which people often confuse",
+    "head": [
+     "Document",
+     "Question it answers",
+     "Who writes it"
+    ],
+    "rows": [
+     [
+      "Written scheme of examination",
+      "What must be examined by law, how and when?",
+      "Competent person"
+     ],
+     [
+      "RBI study",
+      "Where is the risk, and what test reduces it?",
+      "Owner's team"
+     ],
+     [
+      "NDT procedure",
+      "How is this test done exactly?",
+      "Level 3"
+     ],
+     [
+      "NDT report",
+      "What was found at this place on this day?",
+      "Level 2"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "radiography",
+   "h2": "Radiography: consent, seven days and barriers",
+   "paragraphs": [
+    "Industrial radiography is a practice which needs **HSE consent** [5]. For work outside a fixed enclosure, the client must give the contractor written notice at least seven days before, unless a waiver applies [7]. On a busy site this decides the calendar.",
+    "A good plan contains:",
+    "The last point is often forgotten. A gamma source can trigger a nuclear level gauge in a neighbouring unit and even cause a trip. Ask the control room.",
+    "Where the code permits, phased array with TOFD replaces much of this. No area is closed, and the result is there at once. Our article about [ultrasonic testing instead of radiography](/blog/ultrasonic-testing-in-lieu-of-radiography) lists the conditions."
+   ],
+   "bullets": [
+    "a sketch with barrier distance and all doors and stairs inside it,",
+    "names of the radiation protection supervisor and the guards,",
+    "a time window, usually at night,",
+    "a plan for a source that does not return,",
+    "a list of level gauges and smoke or radiation detectors that could be disturbed."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "PCN, checks and careers",
+   "paragraphs": [
+    "Most employers in the northwest ask for **PCN**, the scheme of BINDT under ISO 9712 [4]. CSWIP is common for welding inspectors. After a fraud in which more than 3,000 certificates were withdrawn, HSE advises to check each certificate with BINDT directly [10].",
+    "Ways into the job:",
+    "1. **Apprenticeship** at a refinery or chemical company, then a move into inspection.",
+    "2. **NDT assistant** with a service company, often during shutdowns.",
+    "3. **Welder or fitter** who adds PCN Level 2 in MT and PT, then UT.",
+    "4. **Graduate** in materials or mechanical engineering, towards API and integrity work.",
+    "Each PCN method needs training hours, experience and an exam. For theory parts and Level 3 preparation, Atlantis NDT has online training. Our [comparison of schemes](/blog/ndt-certification-schemes-compared) helps people who come from an American or Gulf system."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tanks, canal and corrosion under insulation",
+   "paragraphs": [
+    "Tank farms stand along the canal and the river. The soil is wet, and salt air comes with the west wind. Typical weak places:",
+    "**Corrosion under insulation** is probably the largest hidden cost in this climate. Rain falls on many days, and lines that run between about 50 and 150 °C keep the insulation damp. Priority goes to low points, damaged covers, vents, and steam-traced lines that were switched off. Pulsed eddy current and guided waves help to choose where to open; they do not replace opening.",
+    "An example with our own numbers: 200 m of insulated line with 40 supports. Removing all insulation costs 200 m of work. A screening finds 6 suspicious places, and 10 percent of the rest is opened as a control. That means about 40 m to open instead of 200 m. If the control finds loss that the screening missed, all must be opened."
+   ],
+   "bullets": [
+    "outer edge of the floor plate, where rain water runs under the tank,",
+    "first shell course inside, at the water layer below the oil,",
+    "roof plates over vapour space,",
+    "wind girders which hold rain water,",
+    "pipe supports with trapped water."
+   ]
+  },
+  {
+   "id": "stainless",
+   "h2": "Chemical plants: stainless steel, glass lining and chlorides",
+   "paragraphs": [
+    "Chemical sites near the refinery use much stainless steel. Thickness loss is rarely their main problem. Cracks are.",
+    "Use penetrant products with low chloride and sulphur for stainless steel, and remove them completely after the test. Keep the batch certificate with the report. A useful rule for planning: test stainless lines with wet insulation first, then those with many supports, and only then the rest."
+   ],
+   "bullets": [
+    "**Chloride stress corrosion.** Rain water with salt, warm metal and stress are enough. It starts under wet insulation and at pipe supports. Penetrant testing finds it after cleaning; eddy current arrays are faster on large areas.",
+    "**Pitting.** A pit can go through the wall while the plate beside it is untouched. A normal thickness reading misses it. Look inside with a camera.",
+    "**Weld decay.** Old grades without low carbon corrode beside the weld.",
+    "**Glass-lined vessels.** Never weld or strike them from outside. The lining is tested with high voltage at a value given by the maker.",
+    "**Wrong material.** After a repair, check each new part with a handheld alloy device, including bolts and gaskets with metal."
+   ]
+  },
+  {
+   "id": "turnaround",
+   "h2": "Working in a turnaround here",
+   "paragraphs": [
+    "Large British shutdowns compete for the same people, mainly in spring and autumn. Stanlow, the Humber sites, Pembroke, Fawley and chemical plants fish in one pond. So:",
+    "Our guide on [winning turnaround NDT work](/blog/winning-turnaround-ndt-work) is written for the supplier's side."
+   ],
+   "bullets": [
+    "reserve names, not numbers of technicians, half a year ahead,",
+    "ask for a safety passport (CCNSG or similar) and confined space training early,",
+    "let the supervisor come one week before the crew,",
+    "fix the rule for overtime and for waiting on permits in writing,",
+    "plan a night shift for radiography and a day shift for UT and MT,",
+    "hold a 15 minute meeting each day with welding, scaffolding and inspection together."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "A short test for providers",
+   "paragraphs": [
+    "Give each bidder the same small case: a 6 inch carbon steel line, insulated, 80 °C, 5 m above ground, built 1985, last thickness readings 2016. Ask what they would do in one day. The good answer starts with questions: What flows in it? Where are supports and low points? What is the minimum thickness? A weak answer starts with a price per point. Also ask who will explain the result to your engineer on the same day, because a number without a judgement does not help the shutdown.",
+    "You can place such a case as a free [service request](/request-service) and compare the replies."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who operates the Stanlow refinery?",
+   "a": "EET Fuels, the trading name of Essar Oil (UK) Ltd [1]."
+  },
+  {
+   "q": "Is Stanlow already using hydrogen as fuel?",
+   "a": "The new furnace can use it. According to the company it runs on conventional fuel until 2028 and should then change to low-carbon hydrogen [1]."
+  },
+  {
+   "q": "Which certificate do NDT technicians need in Ellesmere Port?",
+   "a": "Usually PCN Level 2 under ISO 9712 in the method concerned [4], plus a site safety passport."
+  },
+  {
+   "q": "How much notice is needed for site radiography?",
+   "a": "At least seven days in writing from the client to the contractor, unless a waiver applies [7]."
+  },
+  {
+   "q": "Is an NDT report enough for the pressure regulations?",
+   "a": "No. A competent person must examine the system under a written scheme and sign a report [3] [9]. NDT results support this."
+  },
+  {
+   "q": "Will the hydrogen power plant bring NDT jobs soon?",
+   "a": "Not surely. A June 2026 report says the project has no announced start date [8]."
+  }
+ ],
+ "related": [
+  {
+   "label": "UT in lieu of radiography",
+   "href": "/blog/ultrasonic-testing-in-lieu-of-radiography"
+  },
+  {
+   "label": "Certification schemes compared",
+   "href": "/blog/ndt-certification-schemes-compared"
+  },
+  {
+   "label": "HTHA inspection guide",
+   "href": "/blog/high-temperature-hydrogen-attack-htha-inspection-guide"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Teesside",
+   "href": "/ndt-services/teesside-uk"
+  },
+  {
+   "name": "Milford Haven",
+   "href": "/ndt-services/milford-haven-uk"
+  },
+  {
+   "name": "London",
+   "href": "/ndt-services/london-uk"
+  }
+ ],
+ "references": [
+  {
+   "title": "Hydrocarbon Engineering — EET Fuels Stanlow site powered by new hydrogen-ready furnace (1 May 2025)",
+   "url": "https://www.hydrocarbonengineering.com/the-environment/01052025/eet-fuels-stanlow-site-powered-by-new-hydrogen-ready-furnace/"
+  },
+  {
+   "title": "IT Job Board — Essar Oil, Integrity Engineer, Stanlow (May 2026)",
+   "url": "https://www.itjobboard.co.uk/job/16553426/integrity-engineer/"
+  },
+  {
+   "title": "legislation.gov.uk — Pressure Systems Safety Regulations 2000, regulation 8",
+   "url": "https://www.legislation.gov.uk/uksi/2000/128/regulation/8"
+  },
+  {
+   "title": "BINDT — Personnel certification (PCN)",
+   "url": "https://www.bindt.org/Certification/general-information/Personnel-Certification/"
+  },
+  {
+   "title": "HSE — Work with ionising radiation that requires consent",
+   "url": "https://www.hse.gov.uk/radiation/ionising/consent.htm"
+  },
+  {
+   "title": "HSE — The Control of Major Accident Hazards Regulations 2015",
+   "url": "https://www.hse.gov.uk/comah/background/comah15.htm"
+  },
+  {
+   "title": "HSE — Industrial radiography: site radiography notification and waivers",
+   "url": "https://www.hse.gov.uk/radiation/ionising/indradiography.htm"
+  },
+  {
+   "title": "Construction Review — Stanlow hydrogen power project (updated June 2026)",
+   "url": "https://constructionreviewonline.com/biggest-projects/construction-to-begin-soon-on-largest-blue-hydrogen-plant-in-uk/"
+  },
+  {
+   "title": "legislation.gov.uk — Pressure Systems Safety Regulations 2000, regulation 9",
+   "url": "https://www.legislation.gov.uk/uksi/2000/128/regulation/9"
+  },
+  {
+   "title": "HSE safety alert — PCN scheme fraud and certificate verification",
+   "url": "https://www.hse.gov.uk/safetybulletins/pcn-scheme-fraud.htm"
+  }
+ ]
+}

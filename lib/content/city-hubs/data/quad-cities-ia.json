@@ -1,0 +1,426 @@
+{
+ "slug": "quad-cities-ia",
+ "city": "Quad Cities",
+ "region": "Iowa",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in the Quad Cities: Arsenal Castings, River Bridges and Nuclear Work",
+ "metaTitle": "NDT Services in the Quad Cities | Arsenal, Bridges",
+ "description": "NDT services in the Quad Cities of Iowa and Illinois: Rock Island Arsenal foundry, I-80 bridge replacement, Quad Cities nuclear station, two-state licensing.",
+ "quickAnswer": "The Quad Cities are Davenport and Bettendorf in Iowa and Rock Island and Moline in Illinois. Four kinds of work create demand for NDT: the **Rock Island Arsenal** with the only active US Army foundry [1], two **Mississippi bridge** projects with **$781 million** programmed [2], the two-unit **Quad Cities nuclear plant** in Cordova [3], and machinery and aluminum. The river is also a state border. A radiography company therefore has to look at the rules of two states. An Eaton inspector post in Rock Island paid **$29.46 an hour** in December 2024 [4].",
+ "keyFacts": [
+  {
+   "label": "Arsenal",
+   "value": "About 6,000 civilians, only active US Army foundry [1]"
+  },
+  {
+   "label": "I-80 bridge",
+   "value": "$481 million, construction from 2028 [2]"
+  },
+  {
+   "label": "Centennial Bridge",
+   "value": "$300 million, construction around 2032 [2]"
+  },
+  {
+   "label": "Nuclear plant",
+   "value": "Two units in Cordova, Illinois [3]"
+  },
+  {
+   "label": "Inspector pay example",
+   "value": "$29.46 an hour, Rock Island, 2024 [4]"
+  }
+ ],
+ "industries": [
+  "Defense manufacturing",
+  "Nuclear power",
+  "Bridges",
+  "Farm and construction machinery",
+  "Aluminum"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "One labor market, two states",
+   "paragraphs": [
+    "People here cross the river for work each day. Customers and inspection companies do the same. The industrial mix is unusually wide for a region of this size.",
+    "The aluminum side has its own page: [NDT in Davenport](/ndt-services/davenport-ia). Here we look at the other fields.",
+    "**What is missing** in the region is a large refinery or chemical cluster. API inspectors find less work than in Peoria or Joliet. People with experience in castings, structural steel and nuclear find more."
+   ],
+   "table": {
+    "caption": "Where NDT is needed in the Quad Cities",
+    "head": [
+     "Place",
+     "Customer",
+     "Main tests"
+    ],
+    "rows": [
+     [
+      "Rock Island, IL",
+      "Arsenal: foundry, machining, weapons parts",
+      "RT, MT, PT, UT"
+     ],
+     [
+      "Rock Island, IL",
+      "Eaton: welds, castings, machined parts [4]",
+      "PT, VT"
+     ],
+     [
+      "Moline and East Moline, IL",
+      "Farm machinery and suppliers",
+      "MT, UT, VT"
+     ],
+     [
+      "Riverdale and Davenport, IA",
+      "Aluminum mill",
+      "UT, eddy current"
+     ],
+     [
+      "Cordova, IL",
+      "Nuclear plant",
+      "UT, PAUT, eddy current, VT"
+     ],
+     [
+      "River and highways",
+      "Bridges, locks, dams",
+      "VT, UT, MT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arsenal",
+   "h2": "Rock Island Arsenal: castings and gun parts",
+   "paragraphs": [
+    "The arsenal stands on an island in the Mississippi. It was founded by an act of Congress in 1862. Today it is the largest government-owned weapons manufacturing arsenal in the country, and it has the Army's only active foundry. About 250 soldiers and 6,000 civilians work on the island. Products include howitzers such as the M119 and M198, recoil mechanisms and the gun mount of the Abrams tank. It is also the Army's center of excellence for **additive manufacturing** [1].",
+    "**Printed parts** are the newest topic. Lack of fusion is flat and lies parallel to the layers. A radiograph from the wrong direction does not show it. Computed tomography does, if the part is small enough. For larger parts, samples printed together with the part are cut and tested. The surface is rough, so penetrant needs machining first.",
+    "Private companies usually do not work in the arsenal's lab. But suppliers for the Army need tested castings, and the drawings name military or ASTM standards. Read them carefully, because old standards are often replaced by newer ones without a note on the drawing."
+   ],
+   "table": {
+    "caption": "Test questions in weapons manufacturing",
+    "head": [
+     "Part",
+     "Risk",
+     "Test"
+    ],
+    "rows": [
+     [
+      "Steel and aluminum castings",
+      "Shrinkage, hot tears",
+      "RT, UT, PT"
+     ],
+     [
+      "Recoil cylinders",
+      "Fatigue from inside",
+      "MT, UT, borescope"
+     ],
+     [
+      "Welded gun carriages",
+      "Cracks at corners",
+      "MT, VT"
+     ],
+     [
+      "Titanium parts",
+      "Surface contamination, cracks",
+      "PT, etching"
+     ],
+     [
+      "Printed metal parts",
+      "Lack of fusion, pores",
+      "Computed tomography, PT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bridges",
+   "h2": "The bridges over the Mississippi",
+   "paragraphs": [
+    "**I-80 between Rapids City and LeClaire.** The bridge was opened in 1966 and is near the end of its life. It will be replaced by two plate girder bridges, each with three lanes. Construction begins in 2028 and takes up to four seasons. The program contains $481 million, shared by Illinois and Iowa [2].",
+    "**US 67 Centennial Bridge** between Rock Island and Davenport. Its replacement is still in planning. Four types are possible: a tied arch, a steel plate girder, and two cable-stayed designs. Construction is expected around 2032, with $300 million in the program [2].",
+    "Much of the testing will take place in the **girder shop**. So a local NDT company should not wait for 2028. It should ask the bidders where they fabricate. On site, the work is smaller but needs people who are used to heights, boats and night shifts.",
+    "For structural welds of bridges, the code is AWS D1.5, and not D1.1. The rules for ultrasonic scanning and acceptance differ. A technician needs practice with the D1.5 tables before the first shift.",
+    "An example with our own numbers: a bridge has 12 girder lines with 14 field splices each. These are 168 splices. If they are bolted, the inspector checks tension on 10 percent of the bolts at each one. If they are welded, each splice needs three volumetric tests. The design decision changes the NDT budget more than any price per weld."
+   ],
+   "table": {
+    "caption": "NDT in the life of a girder bridge",
+    "head": [
+     "Phase",
+     "Work",
+     "Place"
+    ],
+    "rows": [
+     [
+      "Plate order",
+      "UT for laminations in thick plates",
+      "Steel mill"
+     ],
+     [
+      "Girder fabrication",
+      "RT or PAUT of butt welds, MT of fillet welds",
+      "Shop, perhaps in another state"
+     ],
+     [
+      "Erection",
+      "Bolt tension checks, field welds",
+      "River"
+     ],
+     [
+      "Foundations",
+      "Integrity test of drilled shafts",
+      "River"
+     ],
+     [
+      "First inspection",
+      "Visual record of all details",
+      "Bridge"
+     ],
+     [
+      "Life",
+      "Fatigue details, bearings, corrosion",
+      "Every 24 months or less"
+     ],
+     [
+      "Old bridge",
+      "Closer checks until demolition",
+      "Bridge"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "nuclear",
+   "h2": "The nuclear plant in Cordova",
+   "paragraphs": [
+    "The Quad Cities station of Constellation has **two units** in Cordova, Illinois, about 20 miles up the river [3]. Both are boiling water reactors [5]. In its review for 2025, the NRC reported that the plant operated safely and that all findings were of very low significance. It also issued an order in July 2025 about a valve that was in the wrong position, and it noted a topic about conservative decisions [3].",
+    "For an NDT technician, the outage is the time of work. A unit is refueled about every two years, and the two units alternate.",
+    "Constellation has worked on inspecting turbines **with the blades in place** at Quad Cities. A trade article of December 2025 calls it a new benchmark and shows the last-stage blades of the low-pressure turbine on Unit 2 in spring 2024 [5]. Testing without removing blades can save much time in an outage.",
+    "Personnel for important welds need a **performance demonstration** on test pieces, in addition to the Level II certificate. The number of qualified people is small, and they travel from outage to outage. If you want this path, start with UT Level II and thickness work on flow-accelerated corrosion. It needs many hands, and it is the usual entrance."
+   ],
+   "table": {
+    "caption": "Inspection in a boiling water reactor outage",
+    "head": [
+     "Object",
+     "Reason",
+     "Test"
+    ],
+    "rows": [
+     [
+      "Recirculation and other stainless piping",
+      "Stress corrosion cracking",
+      "Qualified UT or PAUT"
+     ],
+     [
+      "Reactor vessel internals",
+      "Cracks in welds",
+      "Remote visual under water"
+     ],
+     [
+      "Turbine blades and disks",
+      "Fatigue, corrosion",
+      "PAUT, MT, eddy current"
+     ],
+     [
+      "Feedwater and steam lines",
+      "Flow-accelerated corrosion",
+      "UT thickness grid"
+     ],
+     [
+      "Containment and supports",
+      "Corrosion, loose parts",
+      "Visual"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "machinery",
+   "h2": "Farm and construction machines",
+   "paragraphs": [
+    "Moline is known for farm machinery. For suppliers this means large numbers of welded frames, axles, shafts and cylinders. NDT has three roles:",
+    "1. **Control of the process.** Cut-ups and MT on samples show if the welding robot has moved.",
+    "2. **Safety parts.** Hooks, steering parts and brake parts get 100 percent tests.",
+    "3. **Failure analysis.** A broken part from the field is compared with new ones.",
+    "A common mistake is to test a part because \"we always did\". If no defect was found in 20,000 parts, ask whether the method can find the real failure at all. Put a part with a known crack into the line. If it passes, the test is only a cost.",
+    "For partial-penetration welds, phased array measures the real depth. Our [phased array guide](/blog/phased-array-ultrasonic-testing-guide) shows examples. For surfaces, the [MT guide](/blog/magnetic-particle-testing-complete-guide) is the place to begin."
+   ]
+  },
+  {
+   "id": "licensing",
+   "h2": "Radiography across the river",
+   "paragraphs": [
+    "Iowa and Illinois are both Agreement States. Each has its own license and its own rules. A company based in Davenport needs an arrangement before it takes a source to Moline, and the other way around.",
+    "The simplest way is to file both states at the beginning of the year, before a job exists. See our overview of [reciprocity by state](/blog/radiography-license-reciprocity-by-state)."
+   ],
+   "bullets": [
+    "**Gamma source:** license of the home state plus reciprocity notice in the other.",
+    "**X-ray unit:** registration in each state.",
+    "**Personnel:** Illinois requires an exam and a card for industrial radiographers. According to an industry overview, the needed practice there is 200 hours for radioactive sources, 120 for machines or 320 for both, and the pass mark is 70 percent [6].",
+    "**Island:** the arsenal is federal land. Ask the client who is responsible there.",
+    "**Transport:** crossing the bridge with a source is transport of dangerous goods, with papers, labels and a route."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Jobs, pay and local requirements",
+   "paragraphs": [
+    "**Eaton** advertised for an NDT inspector in Rock Island. The work was visual and penetrant inspection of welds, forgings, castings and machined parts. The post asked for five years with weldments, penetrant Level 2 within 60 days, US person status, and a home within 70 miles of Davenport. The pay was **$29.46 an hour** for a shift from 6:00 to 14:30. It was posted in December 2024 and is closed now [4].",
+    "This is one of the few real numbers for the region. It works out to about $61,000 a year at 2,080 hours. Current offers can differ.",
+    "Local colleges teach welding, which is a good base. Classroom hours for NDT are offered by [Atlantis NDT](https://atlantisndt.com/training). The [entry-level guide](/blog/ndt-apprenticeships-and-entry-level-jobs-usa) explains the first year."
+   ],
+   "table": {
+    "caption": "What the region rewards",
+    "head": [
+     "Profile",
+     "Good places"
+    ],
+    "rows": [
+     [
+      "PT and VT Level II, NAS 410",
+      "Aerospace parts, Eaton"
+     ],
+     [
+      "RT and UT on castings",
+      "Foundry work, defense suppliers"
+     ],
+     [
+      "CWI with UT",
+      "Bridges, structural shops"
+     ],
+     [
+      "UT with nuclear qualification",
+      "Outages in Cordova and other plants"
+     ],
+     [
+      "MT and UT, robust",
+      "Machinery, cranes, maintenance"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "river",
+   "h2": "Locks, dams and barges",
+   "paragraphs": [
+    "The Mississippi here is a chain of pools with locks and dams. The Army engineers have their district office on the arsenal island [1]. Lock gates move many times each day and get fatigue cracks at hinges and lower corners. Normal work happens in winter, when the river is closed for barges. Then gates are lifted or chambers are pumped dry."
+   ],
+   "bullets": [
+    "Clean and dry steel in January needs heated tents.",
+    "MT works below freezing, if the bath does not freeze. Use oil instead of water.",
+    "Couplant must stay soft. Glycol helps.",
+    "Daylight is short. Plan lamps and two shifts.",
+    "Findings must be repaired before the first spring barge. So a welder and an inspector should stand ready together."
+   ]
+  },
+  {
+   "id": "year",
+   "h2": "A calendar for both sides of the river",
+   "paragraphs": [],
+   "bullets": [
+    "**January and February:** locks and gates, cranes in factories, exams and calibration.",
+    "**March to May:** nuclear outages, first bridge inspections, high water on the river.",
+    "**June to August:** road and bridge construction, shutdown weeks of machine makers.",
+    "**September to November:** second outage season, last field welds before frost.",
+    "**December:** reports, license renewals, notices for the other state. It is also a good month to agree on day rates for the coming year, before outage planners reserve the ultrasonic crews."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "Choosing a provider in the Quad Cities",
+   "paragraphs": [
+    "1. Which side of the river is your office, and are you allowed to work on both?",
+    "2. Do you test under AWS D1.1, D1.5, ASME or military standards?",
+    "3. Do you have US persons for controlled drawings?",
+    "4. Can you do castings, with the reference images for the alloy?",
+    "5. How many people can you send in January, and how many in October, when outages take the staff?",
+    "6. Who is your Level III?",
+    "Outage season in spring and autumn pulls ultrasonic people out of the market. Place normal work in summer or winter if you can. For procedures and audits, use an independent [Level III](https://atlantisndt.com/consulting). For offers from several companies, use our [request form](/request-service). National price ranges are in the [cost guide](/blog/ndt-inspection-cost-guide)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which cities belong to the Quad Cities?",
+   "a": "Davenport and Bettendorf in Iowa, Rock Island and Moline in Illinois. East Moline is often included as well."
+  },
+  {
+   "q": "When does construction of the new I-80 bridge begin?",
+   "a": "In 2028, according to the Illinois transportation department. It can take up to four seasons, and $481 million is programmed [2]."
+  },
+  {
+   "q": "Does the arsenal still have a foundry?",
+   "a": "Yes. It is the only active foundry of the US Army [1]."
+  },
+  {
+   "q": "Is the nuclear plant running normally?",
+   "a": "The NRC said that it operated safely in 2025 and stays under normal oversight. An order about a valve event is being followed up [3]."
+  },
+  {
+   "q": "Do I need two radiography licenses?",
+   "a": "You need a license in your home state and permission in the other, normally by reciprocity. X-ray machines are registered in each state."
+  },
+  {
+   "q": "What does an NDT inspector earn there?",
+   "a": "One Eaton posting from December 2024 gave $29.46 an hour [4]."
+  }
+ ],
+ "related": [
+  {
+   "label": "License reciprocity by state",
+   "href": "/blog/radiography-license-reciprocity-by-state"
+  },
+  {
+   "label": "Phased array guide",
+   "href": "/blog/phased-array-ultrasonic-testing-guide"
+  },
+  {
+   "label": "Magnetic particle guide",
+   "href": "/blog/magnetic-particle-testing-complete-guide"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Davenport",
+   "href": "/ndt-services/davenport-ia"
+  },
+  {
+   "name": "Peoria",
+   "href": "/ndt-services/peoria-il"
+  },
+  {
+   "name": "Joliet",
+   "href": "/ndt-services/joliet-il"
+  }
+ ],
+ "references": [
+  {
+   "title": "Wikipedia — Rock Island Arsenal",
+   "url": "https://en.wikipedia.org/wiki/Rock_Island_Arsenal"
+  },
+  {
+   "title": "Illinois Department of Transportation — Two Mississippi River bridge projects in the Quad Cities",
+   "url": "https://idot.illinois.gov/about-idot/stay-connected/idot-blog/two-mississippi-river-bridge-projects-progress-in-the-quad-citie.html"
+  },
+  {
+   "title": "NRC — Open house on the Quad Cities nuclear plant (11 May 2026)",
+   "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-008-iii.pdf"
+  },
+  {
+   "title": "The Muse — Eaton, NDT Inspector, Rock Island IL (December 2024)",
+   "url": "https://www.themuse.com/jobs/eaton/ndt-inspector"
+  },
+  {
+   "title": "Nuclear News — Blades-in turbine inspections at Quad Cities (December 2025)",
+   "url": "https://www.ans.org/news/2025-12-10/article-7557/bladesin-turbine-inspections-at-quad-cities-set-new-benchmark-for-constellation/"
+  },
+  {
+   "title": "Appalachian Integrity — Industrial radiography state card overview",
+   "url": "https://appalachianintegrity.com/academy/industrial-radiography-state-card/"
+  }
+ ]
+}

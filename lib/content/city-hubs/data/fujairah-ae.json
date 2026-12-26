@@ -1,0 +1,362 @@
+{
+ "slug": "fujairah-ae",
+ "city": "Fujairah",
+ "region": "Emirate of Fujairah",
+ "country": "United Arab Emirates",
+ "countrySlug": "united-arab-emirates",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Fujairah: Storage Tanks, Export Pipelines and Marine Work",
+ "metaTitle": "NDT Services in Fujairah | Tanks, Pipelines and Marine",
+ "description": "NDT services in Fujairah, UAE: oil storage tanks, the Habshan pipeline and its new 48-inch twin, checks after the 2026 fires, FANR licences and hiring.",
+ "quickAnswer": "Fujairah lives from oil storage and export outside the Strait of Hormuz. That makes **tank inspection** and **pipeline work** the center of NDT here. The existing pipeline from Habshan carries **1.5 million barrels a day** and has recently run at 1.7 to 1.8 million, and a second line of 48 inches with another 1.5 million is planned to start in **2027** [1]. In March 2026, drone attacks caused fires in the oil zone and the port [2], [3]. So owners have three tasks at once: regular tank inspection, checks after fire, and quality control on new construction. Radiography requires a license from FANR, the federal nuclear regulator [4].",
+ "keyFacts": [
+  {
+   "label": "Existing crude pipeline",
+   "value": "1.5 million barrels a day, in use since 2012 [1]"
+  },
+  {
+   "label": "New West-East pipeline",
+   "value": "48 inches, 1.5 million barrels a day, planned for 2027 [1]"
+  },
+  {
+   "label": "Example tank sizes",
+   "value": "6,000 to 100,000 m³ at Vopak Horizon [5]"
+  },
+  {
+   "label": "BPGIC storage",
+   "value": "1 million m³ after two phases, third phase reported to 3.5 million [2]"
+  },
+  {
+   "label": "2026 incidents",
+   "value": "Fires on 3 March and 14 March [2], [3]"
+  },
+  {
+   "label": "Radiation regulator",
+   "value": "FANR [4]"
+  }
+ ],
+ "industries": [
+  "Oil storage",
+  "Crude export pipelines",
+  "Marine terminals",
+  "Bunkering",
+  "Ship repair"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "Why oil comes to Fujairah",
+   "paragraphs": [
+    "Fujairah lies on the Gulf of Oman. A tanker that loads here does not need to pass the Strait of Hormuz. During the crisis of 2026 this location became even more important. According to Argus, export capacity could reach up to four million barrels a day by 2027 [1].",
+    "For NDT companies three groups of clients matter:",
+    "1. **Terminal operators.** Independent storage companies with dozens of tanks each. Vopak Horizon, founded in 1998, has six berths and a mooring buoy at sea [5].",
+    "2. **Pipeline and national oil company projects.** Large, formal, with approved vendor lists.",
+    "3. **Marine companies.** Barges, bunkering ships, workshops and small yards.",
+    "The work is concentrated in one industrial zone and the port, so travel is short. The distance to Dubai and Sharjah is about 100 to 130 km. Many providers come from there for a job. Ask who stands by at night if a leak appears."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tank inspection: the daily business",
+   "paragraphs": [
+    "What is special about the tanks here?",
+    "How the numbers work is explained in our articles on [minimum shell thickness](/blog/api-653-shell-minimum-thickness-explained), [bottom life](/blog/api-653-tank-bottom-remaining-life) and [settlement](/blog/tank-shell-settlement-api-653-annex-b).",
+    "An example with our own numbers for the size of a job: a tank of 100,000 m³ with a height of 20 m has a diameter of about 80 m. The floor has an area of about 5,000 m². If a scanner covers 350 m² in a shift with all checks, the main scan needs over 14 shifts. With two machines it is one week. Cleaning before the scan often takes longer than the scan itself."
+   ],
+   "table": {
+    "caption": "A tank inspection plan in three stages",
+    "head": [
+     "Stage",
+     "When",
+     "Work"
+    ],
+    "rows": [
+     [
+      "In-service, routine",
+      "Every month",
+      "Visual walk by the operator"
+     ],
+     [
+      "In-service, external",
+      "At intervals under API 653",
+      "UT of shell and roof, settlement, visual by an authorized inspector"
+     ],
+     [
+      "Out-of-service, internal",
+      "When the calculation demands it",
+      "Floor scan, welds, annular plate, coating"
+     ]
+    ]
+   },
+   "bullets": [
+    "**Many product changes.** Trading terminals change between fuel oil, crude, gasoline and blending parts. Each product attacks in another way.",
+    "**Fast turnover.** A tank that fills and empties each week has more load cycles than a strategic reserve. Look for fatigue at the corner weld and at nozzles.",
+    "**Salt and humidity.** Corrosion on roofs, wind girders and stair supports, where dust and salt make a wet paste.",
+    "**Heated tanks.** Fuel oil is stored warm. Insulated shells hide corrosion, mostly at the lowest course.",
+    "**Mountains and sudden rain.** Rare heavy rain can flood tank areas and wash out the foundation edge. After such an event, survey settlement again."
+   ]
+  },
+  {
+   "id": "fire",
+   "h2": "After the fires of March 2026",
+   "paragraphs": [
+    "On 3 March, debris of an intercepted drone caused a fire in the Fujairah Oil Industry Zone. Authorities reported that it was under control and nobody was hurt [2]. On 14 March another attack caused a fire at the port, and part of the loading work was suspended [3]. The reports that we read do not name damaged tanks. The following advice is general.",
+    "A tank near a fire can look intact and still be weaker. Check in this order:",
+    "1. **Shape.** A laser scan shows if the shell has moved. Differences in roundness can block a floating roof.",
+    "2. **Paint as thermometer.** Blistered paint means moderate heat. Burned paint down to bare steel means more. Mark the border on a drawing.",
+    "3. **Hardness** along lines from the cold to the hot area.",
+    "4. **Welds** in the hot area with magnetic particle testing, first at nozzles and stiffeners.",
+    "5. **Roof seals and drains.** Rubber fails first.",
+    "6. **Foam and cooling pipes.** The fire system itself has been hot.",
+    "7. **Bolts** at flanges close to the fire. Replace them when in doubt, since they are cheap.",
+    "8. **Fragments.** Look for small holes and dents high on the shell and on the roof. A drone with a camera finds them faster than a scaffold.",
+    "An engineer must decide with a fitness for service assessment. The NDT team supplies measured facts. If both roles are in one hand, ask for a second review by an independent [Level III consultant](https://atlantisndt.com/consulting)."
+   ]
+  },
+  {
+   "id": "pipeline",
+   "h2": "The second pipeline: welds by the thousand",
+   "paragraphs": [
+    "The new line from the west to the east of the country is under construction and is expected to operate in 2027 [1]. Large pipe with 48 inches means thick walls, automatic welding and automatic ultrasonic testing.",
+    "A calculation with our own assumption: with pipes of 12 m, each 100 km contain about 8,300 girth welds. A repair rate of 2 percent makes 166 repairs for each 100 km. If the rate rises to 5 percent, it is 415. So an inspector who sees a pattern on the first day, for example repeated lack of fusion at 3 o'clock, saves more than anyone who only counts repairs.",
+    "The existing line has been in service since 2012 [1] and has lately carried more than its nominal volume. Higher flow changes pressure cycles and vibration at pump stations. Small-bore connections at pumps deserve a check with magnetic particle testing. Methods for the line itself are in our [guide to pipeline inspection](/blog/pipeline-inspection-techniques)."
+   ],
+   "table": {
+    "caption": "Tests on a large crude pipeline",
+    "head": [
+     "Phase",
+     "Test",
+     "Aim"
+    ],
+    "rows": [
+     [
+      "Pipe mill",
+      "UT and radiography of the seam",
+      "No flaws from production"
+     ],
+     [
+      "Girth welds",
+      "Automatic UT, sometimes X-ray crawler",
+      "Lack of fusion between the narrow bevels"
+     ],
+     [
+      "Repairs",
+      "Manual UT or phased array, MT",
+      "Proof after repair"
+     ],
+     [
+      "Coating",
+      "Holiday detector",
+      "No gaps before lowering"
+     ],
+     [
+      "After backfill",
+      "Coating survey from the surface",
+      "Damage by stones"
+     ],
+     [
+      "Before start",
+      "Water pressure test and caliper pig",
+      "Strength and dents"
+     ],
+     [
+      "First years",
+      "Magnetic or ultrasonic pig",
+      "Zero measurement"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "terminal",
+   "h2": "Piping in a terminal: the forgotten kilometers",
+   "paragraphs": [
+    "Owners speak about tanks, but many leaks in storage terminals begin in the piping between them. There are kilometers of it, with hundreds of supports, drains and dead ends.",
+    "Give each line a number and each measuring point a mark that stays. Without this, a new contractor measures new places each year, and no corrosion rate can be calculated. The guide to [measuring locations](/blog/cml-selection-and-thickness-monitoring-locations) shows how many points are reasonable.",
+    "A good first project for a terminal with little data is a walk of two days. One inspector and one operator look at each support and each dead end, take photos, and sort them into three groups. The expensive methods then go only to the worst group. In our example with 600 supports, 60 may need lifting or scanning. That is a week of work and not a season."
+   ],
+   "table": {
+    "caption": "Weak points in terminal piping",
+    "head": [
+     "Place",
+     "Why it corrodes",
+     "Quick test"
+    ],
+    "rows": [
+     [
+      "Pipe on a support",
+      "Water stays in the gap, paint is worn",
+      "Lift the pipe and look, or guided waves"
+     ],
+     [
+      "Road crossing in a sleeve",
+      "No view, wet soil",
+      "Guided waves, later excavation"
+     ],
+     [
+      "Dead end behind a valve",
+      "Water settles, product never moves",
+      "UT at the bottom"
+     ],
+     [
+      "Heated fuel oil line",
+      "Wet insulation",
+      "Pulsed eddy current, open windows"
+     ],
+     [
+      "Drain and vent branches",
+      "Vibration, thin wall",
+      "Visual, UT, MT"
+     ],
+     [
+      "Ground entry",
+      "Change between air and soil",
+      "Dig 30 cm and measure"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "marine",
+   "h2": "Ships, buoys and barges",
+   "paragraphs": [
+    "Fujairah is one of the great places for ship fuel. Hoses, buoys, barges and jetties need regular tests:",
+    "Weather and traffic decide the plan. Ask the harbor for a window, and add one day of reserve for wind."
+   ],
+   "bullets": [
+    "**Loading buoys:** Chains lose diameter in the splash zone. Divers or robots measure them.",
+    "**Ship hulls:** Thickness measurement under class rules. The measuring company needs approval of the classification society.",
+    "**Barges:** Double bottoms with poor access. Visual, UT and gas measurement before entry.",
+    "**Jetty piles:** Thickness above and below water. Cleaning takes more time than measuring.",
+    "**Lifting gear:** Magnetic particle testing of hooks and shackles."
+   ]
+  },
+  {
+   "id": "license",
+   "h2": "FANR license and personnel",
+   "paragraphs": [
+    "FANR regulates radiation sources in all emirates. A license names the holder, the activity and the approved place [4]. A company from Dubai with a valid license must therefore still check if Fujairah and the storage of the source at the site are covered.",
+    "For personnel, clients in the UAE commonly ask for Level II under ISO 9712, PCN or SNT-TC-1A. A posting for a radiography technician in Abu Dhabi asked for ASNT Level II, three to five years of experience and work under FANR rules [6]. For tank inspection the **API 653** certificate counts most. It is not an NDT certificate, but proves knowledge of the code. An ideal team has one API 653 inspector and two technicians for floor scan and ultrasonics.",
+    "Those who want to grow in this market can combine UT Level II with API 653. Courses are listed on our [Dubai training page](/training/dubai-ae) and at [Atlantis NDT](https://atlantisndt.com/training)."
+   ]
+  },
+  {
+   "id": "heat",
+   "h2": "Summer, dust and safety in the tank",
+   "paragraphs": [
+    "From June to September the steel of a tank shell can reach 60 degrees or more in the sun. Inside, air stands still. Good providers plan for it:",
+    "Heat also changes the measurement. Sound travels a little slower in hot steel, about one percent for each 55 degrees Celsius. A wall of 10.0 mm then reads about 0.1 mm too thick if the calibration was done in a cool room. For a corrosion rate over a short interval, this error is larger than the real loss. So calibrate on a block that has been lying beside the tank for an hour. Write the surface temperature into the report. Next year somebody will compare winter values with summer values, and this one line explains the difference."
+   ],
+   "bullets": [
+    "Entry in the morning and evening, with a break at midday as the summer rules for outdoor work demand.",
+    "Forced ventilation with a measured air flow and not only an open manway.",
+    "Gas measurement before each entry and continuously during the work. Sludge below the floor scan can release vapor when it is moved.",
+    "Lamps and scanners approved for the zone, until the tank is certified gas free.",
+    "A rescue team that has practised with this manway and not on paper.",
+    "Water, salt and a cool place within a two-minute walk."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "Questions for the first call",
+   "paragraphs": [
+    "1. How many tanks over 50 m diameter has your team scanned in the last two years?",
+    "2. Which lining thickness can your floor scanner handle?",
+    "3. Is the API 653 inspector your own employee?",
+    "4. Do you have a valid FANR license for work in Fujairah?",
+    "5. How fast can you be on site after an incident at night?",
+    "6. Do you deliver raw data and a map of areas not scanned?",
+    "A tank out of service costs money each day. So do not ask only for the price of the scan. Ask for the number of days from opening to the list of repairs. We found no public price list for NDT in Fujairah. A [request for service](/request-service) with tank size, product, lining and date brings several offers, and our [scorecard](/blog/choosing-ndt-service-provider) helps to compare them."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the most common NDT job in Fujairah?",
+   "a": "Tank inspection with ultrasonic thickness measurement, floor scanning and weld tests, because the city is one of the large oil storage places of the region."
+  },
+  {
+   "q": "Are the oil terminals working after the attacks of 2026?",
+   "a": "Operations in the oil zone resumed after the fire of 3 March [2]. Some loading was suspended on 14 March [3]. Ask the terminal for the present status."
+  },
+  {
+   "q": "When will the second crude pipeline open?",
+   "a": "Argus reported that it is expected to be in operation in 2027 [1]."
+  },
+  {
+   "q": "Who issues the license for radiography?",
+   "a": "FANR, the Federal Authority for Nuclear Regulation [4]."
+  },
+  {
+   "q": "Can a tank be inspected while it is in service?",
+   "a": "The outside can. Robots for the floor exist, but coverage is lower than in an empty, clean tank."
+  },
+  {
+   "q": "Which certificate helps most for tank work?",
+   "a": "API 653 for the inspector and Level II in UT and MT for the technicians."
+  }
+ ],
+ "related": [
+  {
+   "label": "Tank floor MFL scanning guide",
+   "href": "/blog/tank-floor-mfl-scanning-guide"
+  },
+  {
+   "label": "Tank bottom remaining life",
+   "href": "/blog/api-653-tank-bottom-remaining-life"
+  },
+  {
+   "label": "Pipeline inspection techniques",
+   "href": "/blog/pipeline-inspection-techniques"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Dubai",
+   "href": "/ndt-services/dubai-ae"
+  },
+  {
+   "name": "Sharjah",
+   "href": "/ndt-services/sharjah-ae"
+  },
+  {
+   "name": "Abu Dhabi",
+   "href": "/ndt-services/abu-dhabi-ae"
+  },
+  {
+   "name": "Sohar",
+   "href": "/ndt-services/sohar-om"
+  }
+ ],
+ "references": [
+  {
+   "title": "Argus Media — UAE speeds up Fujairah crude export capacity expansion (May 2026)",
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2827434-uae-speeds-up-fujairah-crude-export-capacity-expansion"
+  },
+  {
+   "title": "MEED — Fujairah oil facility catches fire from drone debris (March 2026)",
+   "url": "https://guest.meed.com/fujairah-oil-facility-catches-fire-from-drone-debris/"
+  },
+  {
+   "title": "Dawn — Drone attack and fire at Fujairah port (14 March 2026)",
+   "url": "https://www.dawn.com/news/1982081"
+  },
+  {
+   "title": "FANR — Example of a radiation safety service licence, FANR/SP/2024/001 (PDF)",
+   "url": "https://ssmc.ae/assets/uploads/2024/12/Licence-for-the-Provision-of-Technical-Service-Related-to-Radiation-Safety-FANR-SP-2024-001.pdf"
+  },
+  {
+   "title": "Vopak — Vopak Horizon Fujairah",
+   "url": "https://www.vopak.com/terminals/vopak-horizon-fujairah"
+  },
+  {
+   "title": "Foundit Gulf — Radiography Technician, Abu Dhabi (2026, closed)",
+   "url": "https://www.founditgulf.com/job/radiography-technician-ndt-non-destructive-testing-mazrui-international-abu-dhabi-47826627"
+  }
+ ]
+}

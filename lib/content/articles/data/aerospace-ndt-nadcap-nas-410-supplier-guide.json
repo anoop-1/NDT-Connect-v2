@@ -1,0 +1,457 @@
+{
+ "slug": "aerospace-ndt-nadcap-nas-410-supplier-guide",
+ "title": "Aerospace NDT for Suppliers: Nadcap, NAS 410 and Customer Approval in Plain Words",
+ "metaTitle": "Aerospace NDT Guide: Nadcap and NAS 410 for Suppliers",
+ "description": "What small aerospace suppliers need to know about NDT: when Nadcap applies, how NAS 410 certification works, how to read drawing notes and pick a processor.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Aerospace",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "If you make aircraft parts, three separate things decide whether an NDT result counts. **NAS 410** covers the person who tests. **Nadcap** is an audit program that accredits the company for a method. **Customer approval** says whether your buyer accepts this company for this part. A good test by a company without the right approval is worth nothing to the customer. L3Harris, for example, asks for documented NAS 410 qualification before it employs an inspector [1]. A laboratory such as Applied Technical Services publishes the exact scope of its Nadcap accreditation [2]. Always check the scope, not only the logo.",
+ "keyTakeaways": [
+  "- NAS 410 certifies people, Nadcap accredits companies, and the customer approves both for a part.",
+  "- A NAS 410 certificate belongs to the employer. It does not move with the person.",
+  "- Accreditation is given per method. Penetrant approval says nothing about ultrasonics.",
+  "- Read the purchase order, the quality clauses and the drawing notes together.",
+  "- For small volumes, an approved processor is nearly always cheaper than an own line."
+ ],
+ "sections": [
+  {
+   "id": "three",
+   "h2": "Three approvals that people confuse",
+   "paragraphs": [
+    "A typical phone call sounds like this: \"Are you Nadcap for NDT?\" \"Yes.\" Two weeks later the parts are rejected, because the customer had not approved this processor, or because the accreditation covered another method.",
+    "All four must fit on the day of the test. If one has expired, the test is not valid for the customer, even if the part is perfect.",
+    "**An example with our own numbers:** a shop sends 80 titanium brackets worth $32,000 to a processor. The eye test of the inspector expired nine days before. An audit finds it six months later. All lots of these nine days must be reported to the customers. Some parts already fly. The cost of this one date is much larger than the invoice."
+   ],
+   "table": {
+    "caption": "Who approves what",
+    "head": [
+     "Level",
+     "Question",
+     "Proof"
+    ],
+    "rows": [
+     [
+      "Person",
+      "Can this inspector do the method?",
+      "NAS 410 certificate, eye test, records"
+     ],
+     [
+      "Company",
+      "Is the process under control?",
+      "Accreditation certificate with scope"
+     ],
+     [
+      "Customer",
+      "Do we accept it for our parts?",
+      "Entry in the approved supplier list"
+     ],
+     [
+      "Procedure",
+      "Does it fit this part?",
+      "Technique sheet, signed by a Level 3"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "nas410",
+   "h2": "NAS 410: how a person becomes certified",
+   "paragraphs": [
+    "NAS 410 is a standard for qualification and certification of NDT personnel in aerospace. Its European twin is EN 4179. Compared with SNT-TC-1A, which is a recommendation that each employer adapts [3], NAS 410 sets minimum values that cannot be lowered by the employer.",
+    "The steps to Level 2 are classroom hours, practical hours under supervision, a **general**, a **specific** and a **practical** exam, and an eye test for near vision and color. Vision is repeated at fixed intervals, normally each year.",
+    "Three points cause trouble in practice:",
+    "1. **Hours without details.** \"2,000 hours NDT\" is not a record. Method, date, task and supervisor are.",
+    "2. **Change of employer.** The new employer must examine and certify again. Old records shorten the way. A posting by L3Harris in Texas shows it: proof of NAS 410 qualification before employment, and certification within six months [1].",
+    "3. **Long breaks.** A person who did not use a method for a long time needs new proof.",
+    "Our articles on [hours and records](/blog/ndt-training-hours-and-experience-records) and [certification schemes](/blog/ndt-certification-schemes-compared) go deeper. For vision tests there is a [record guide](/blog/ndt-vision-exam-records)."
+   ],
+   "table": {
+    "caption": "Levels in simple words",
+    "head": [
+     "Level",
+     "May do",
+     "May not do"
+    ],
+    "rows": [
+     [
+      "Trainee",
+      "Work under supervision",
+      "Decide on acceptance"
+     ],
+     [
+      "Level 1",
+      "Defined tests on defined parts",
+      "Work without a technique sheet"
+     ],
+     [
+      "Level 2",
+      "Set up, test, interpret, decide",
+      "Approve procedures"
+     ],
+     [
+      "Level 3",
+      "Approve procedures, train, examine",
+      "Test products without own practical proof"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "nadcap",
+   "h2": "Nadcap: how a company is accredited",
+   "paragraphs": [
+    "Nadcap is a program of the aerospace industry for so-called **special processes**. These are processes whose result cannot be fully checked afterwards: heat treatment, coating, welding, and also NDT. Large customers use one shared audit instead of sending each their own auditor.",
+    "For NDT, the audit looks at each method on its own checklist: penetrant, magnetic particle, ultrasonic, radiography, eddy current. The published scope of Applied Technical Services in Huntsville is a good example of how such a document looks: it names the site, the methods and the details for which the accreditation is valid [2].",
+    "The auditor watches **real parts**, not a show. So the best preparation is a normal working day with correct papers.",
+    "A first accreditation often takes a year from decision to certificate. It includes a quality system, for example AS9100 or an accepted alternative, procedures, qualified people, an own check with the published checklists, the audit, and answers to findings. The program is run by an organization of the industry. Ask it directly for current fees, because we found no figure that we could confirm."
+   ],
+   "table": {
+    "caption": "What auditors look at",
+    "head": [
+     "Area",
+     "Typical question"
+    ],
+    "rows": [
+     [
+      "Contract review",
+      "How do you make sure that you have the right revision?"
+     ],
+     [
+      "Personnel",
+      "Show me the records of the person at the line now"
+     ],
+     [
+      "Procedure",
+      "Does the technique sheet fit this part?"
+     ],
+     [
+      "Equipment",
+      "Calibration, daily checks, out-of-tolerance reports"
+     ],
+     [
+      "Process",
+      "Watch a real job from start to end"
+     ],
+     [
+      "Records",
+      "Trace this certificate back to the raw data"
+     ],
+     [
+      "Corrective action",
+      "What did you change after the last finding?"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "need",
+   "h2": "Do you need it at all?",
+   "paragraphs": [
+    "An example with our own numbers for the choice between a processor and an own penetrant line:",
+    "At 300 parts the processor wins clearly. At 800 parts the processor costs $11,800, and the line becomes attractive, above all if it saves five days of delivery. The numbers are examples. Put in your own."
+   ],
+   "table": {
+    "caption": "A decision table for small suppliers",
+    "head": [
+     "Your situation",
+     "Best way"
+    ],
+    "rows": [
+     [
+      "Drawing names no NDT",
+      "Nothing. Do not add it to the certificate"
+     ],
+     [
+      "Drawing names NDT, no Nadcap clause",
+      "Qualified processor, agreed with the customer"
+     ],
+     [
+      "Clause demands Nadcap",
+      "Accredited processor from the customer's list"
+     ],
+     [
+      "Fewer than about 300 parts a month",
+      "Processor"
+     ],
+     [
+      "Many parts, short delivery times",
+      "Calculate an own line"
+     ],
+     [
+      "Own line, one method",
+      "One Level 2 for each shift, outside Level 3"
+     ],
+     [
+      "Selling NDT to others",
+      "Accreditation for each method you sell"
+     ]
+    ]
+   },
+   "bullets": [
+    "Processor: 300 parts a month at $14 are $4,200, plus $600 for transport. Sum: $4,800.",
+    "Own line: equipment $90,000 over seven years, about $1,100 a month. One operator $6,500. Chemicals, checks and disposal $700. Outside Level III and audits $900. Sum: $9,200."
+   ]
+  },
+  {
+   "id": "drawing",
+   "h2": "Reading the notes on a drawing",
+   "paragraphs": [
+    "NDT is often hidden in one line. Learn to translate it.",
+    "The **acceptance class** is missing more often than the method. Without it the inspector cannot decide. Ask your customer in writing, and keep the answer with the job.",
+    "Old drawings refer to military standards which have been withdrawn. The successor is often an ASTM document, but only the customer may decide which one applies. The same is valid for revisions: \"latest issue\" and a fixed date are not the same thing."
+   ],
+   "table": {
+    "caption": "Typical notes and what they mean",
+    "head": [
+     "Note",
+     "Meaning",
+     "Question to ask"
+    ],
+    "rows": [
+     [
+      "FPI per ASTM E1417, Type 1, Method A, Level 3",
+      "Fluorescent, water-washable, high sensitivity",
+      "Which acceptance class?"
+     ],
+     [
+      "MPI per ASTM E1444",
+      "Magnetic particle, usually wet fluorescent",
+      "Before or after plating?"
+     ],
+     [
+      "UT, class A",
+      "Ultrasonics with small reference holes",
+      "By which standard, which zone?"
+     ],
+     [
+      "X-ray per ASTM E1742, grade B",
+      "Radiography, medium casting grade",
+      "Which zones, how many views?"
+     ],
+     [
+      "Eddy current, conductivity per AMS",
+      "Check of alloy and heat treatment",
+      "Before or after coating?"
+     ],
+     [
+      "NDT 100 %",
+      "Each part",
+      "Each surface as well?"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sequence",
+   "h2": "The right time in the process",
+   "paragraphs": [
+    "Many rejected lots were tested at the wrong time.",
+    "1. **After** forming, welding, heat treatment, straightening and machining, because each can create cracks.",
+    "2. **Etch** machined soft metal before penetrant, if the customer allows it.",
+    "3. **Before** anodizing, paint, plating or shot peening, because they close or hide cracks.",
+    "4. **After** grinding of hard steel, because of grinding cracks.",
+    "5. **Wait** after plating of high-strength steel. Hydrogen cracks appear with delay. Baking and waiting time are given in the specification.",
+    "6. **Again** after a repair weld, with the original method.",
+    "Draw this order into your router. The step \"NDT\" needs its own line with method, specification, class and stamp. If it is only a remark, somebody will skip it on a busy day.",
+    "A second common error is **fingerprints and oil**. Parts for penetrant must arrive clean and dry. Preserving oil in a crack stops the penetrant from entering. Tell the processor which oil was used."
+   ]
+  },
+  {
+   "id": "certificate",
+   "h2": "What a certificate must show",
+   "paragraphs": [
+    "Check each certificate before you put it in the box.",
+    "The last item matters when a processor has several sites. Accreditation is valid for one address [2].",
+    "Rejected parts must come back separately, marked, with a description of the defect and its place. A photo under UV light helps the customer to decide on rework. Never mix them with good parts, not even in the same carton."
+   ],
+   "bullets": [
+    "your order number and part number with revision,",
+    "serial or lot numbers,",
+    "quantity received, accepted, rejected,",
+    "method, specification with revision, type and sensitivity,",
+    "acceptance standard and class,",
+    "technique sheet number,",
+    "name or stamp and level of the inspector,",
+    "date, and signature,",
+    "name and address of the site which did the work."
+   ]
+  },
+  {
+   "id": "processor",
+   "h2": "Choosing a processor",
+   "paragraphs": [
+    "Ten questions, in the order that saves the most time:",
+    "1. Are you on the approved list of our customer, for this method?",
+    "2. What is the exact scope, and when does it end?",
+    "3. Is a technique sheet needed for our part, and what does it cost?",
+    "4. What is the minimum charge per lot?",
+    "5. What is the normal and the fastest time?",
+    "6. Can you handle the size and weight?",
+    "7. How do you protect surfaces and threads?",
+    "8. Do you etch, and how much metal is removed?",
+    "9. What happens with doubtful indications? Do you call?",
+    "10. How long do you keep records? Aerospace often asks for many years.",
+    "Visit the shop once. Look at the inspection booth, the shelf with waiting parts, and the daily check sheet. A clean floor is nice. A check sheet with all the same values for three months is a warning.",
+    "You can look for companies by city in our [directory](/ndt-locations) or send a [request](/request-service) with drawing, quantity and quality clauses. If you need help with technique sheets or with the first own procedure, an outside Level III can do it; [Atlantis NDT consulting](https://atlantisndt.com/consulting) offers this service."
+   ]
+  },
+  {
+   "id": "own",
+   "h2": "If you build your own line",
+   "paragraphs": [
+    "Plan in this order: people, procedure, equipment. Most shops do it the other way round.",
+    "**Two people** are the minimum. With one, each holiday stops deliveries. Water treatment is the item most often forgotten: penetrant water may not simply go down the drain. Ask the local authority first.",
+    "Training with documented hours for penetrant, magnetic particle, ultrasonic and eddy current is available from [Atlantis NDT](https://atlantisndt.com/training). The [guide to the written practice](/blog/snt-tc-1a-written-practice-guide) was made for SNT-TC-1A, but its structure helps for NAS 410 too."
+   ],
+   "table": {
+    "caption": "A one-year plan for an own penetrant line",
+    "head": [
+     "Month",
+     "Step"
+    ],
+    "rows": [
+     [
+      "1",
+      "Written practice based on NAS 410, contract with a Level 3"
+     ],
+     [
+      "2 to 3",
+      "Classroom hours for two people"
+     ],
+     [
+      "3 to 9",
+      "Practical hours at an approved processor"
+     ],
+     [
+      "4",
+      "Order of the line, water and waste permit"
+     ],
+     [
+      "7",
+      "Installation, first checks, known panels"
+     ],
+     [
+      "8",
+      "Procedures and technique sheets approved"
+     ],
+     [
+      "9",
+      "Exams, eye tests, certificates"
+     ],
+     [
+      "10",
+      "Trial lots, comparison with the processor"
+     ],
+     [
+      "11",
+      "Own audit with the official checklist"
+     ],
+     [
+      "12",
+      "Audit by the customer or by the program"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "findings",
+   "h2": "Findings you can avoid",
+   "paragraphs": [
+    "From general experience with audits, these points return again and again:",
+    "None of these needs money. They need a weekly half hour. Take one job from last week, and try to prove each step with paper. If you can do this without asking anyone, the audit will be quiet."
+   ],
+   "bullets": [
+    "lamp or light meter out of calibration,",
+    "daily check done, but not signed,",
+    "known panel dirty, so that old penetrant shines,",
+    "technique sheet without picture of the test area,",
+    "Level 3 has approved a method outside of the own certificate,",
+    "eye test expired,",
+    "old revision of a standard on the shelf,",
+    "parts processed by a sister site without approval,",
+    "corrections with white fluid instead of a line and initials."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between Nadcap and NAS 410?",
+   "a": "NAS 410 is a standard for qualifying people. Nadcap is an audit and accreditation program for companies and their processes. A company with accreditation still needs certified people."
+  },
+  {
+   "q": "Is Nadcap required by law?",
+   "a": "No. It is a requirement of customers. It applies if it is in your contract or in the quality clauses."
+  },
+  {
+   "q": "Does a NAS 410 certificate move to a new employer?",
+   "a": "No. The new employer must certify. Records of training, hours and exams can be used as proof."
+  },
+  {
+   "q": "Can a small company use an outside Level 3?",
+   "a": "Yes, this is common. The person must be named, approved by the company and able to show own qualification in the method."
+  },
+  {
+   "q": "Is SNT-TC-1A enough for aircraft parts?",
+   "a": "Only if the customer accepts it. Aerospace orders usually name NAS 410 or EN 4179."
+  },
+  {
+   "q": "How do I check an accreditation?",
+   "a": "Ask for the certificate with the scope and compare address, method and end date. Then check the customer's own approval list."
+  },
+  {
+   "q": "How long does a first accreditation take?",
+   "a": "Plan about a year, including training and practical hours. An existing quality system makes it faster."
+  }
+ ],
+ "related": [
+  {
+   "label": "Certification schemes compared",
+   "href": "/blog/ndt-certification-schemes-compared"
+  },
+  {
+   "label": "Training hours and experience records",
+   "href": "/blog/ndt-training-hours-and-experience-records"
+  },
+  {
+   "label": "Jet engine rotor inspection guide",
+   "href": "/blog/jet-engine-rotor-inspection-ndt-guide"
+  },
+  {
+   "label": "Find NDT companies by city",
+   "href": "/ndt-locations"
+  }
+ ],
+ "references": [
+  {
+   "title": "L3Harris — Specialist, Quality Engineering (Nondestructive Inspection), Greenville TX",
+   "url": "https://careers.l3harris.com/en/job/greenville/specialist-quality-engineering-nondestructive-inspection/4832/82146634000"
+  },
+  {
+   "title": "Applied Technical Services — Nadcap NDT scope, Huntsville",
+   "url": "https://atslab.com/wp-content/uploads/2025/12/Nadcap-huntsville-ndt-scope.pdf"
+  },
+  {
+   "title": "ASNT — Explaining employer-based certification programs (SNT-TC-1A)",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "slug": "remote-visual-inspection-borescope-guide",
+ "title": "Remote Visual Inspection with Borescopes: Choosing, Measuring and Reporting",
+ "metaTitle": "Remote Visual Inspection and Borescope Guide",
+ "description": "Remote visual inspection guide: rigid scopes, video borescopes and crawlers, how to pick diameter and length, measure defects, qualify a procedure and report.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Visual testing",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "**Remote visual inspection (RVI)** means looking at a surface that the eye cannot reach directly, with a rigid borescope, a video borescope, or a camera on a crawler or pole [1]. It is a form of visual testing, so the same basic duties apply: enough light, a resolution check, a trained person with tested eyes, and written acceptance criteria. The method finds cracks that are open, corrosion, blockage, weld faults on the root side and foreign objects. It does **not** show what lies below the surface, and a sharp picture on the screen does not prove that a small crack would be visible. That proof needs a test piece.",
+ "keyTakeaways": [
+  "- Choose the tool by three numbers: smallest opening, longest distance and smallest flaw that must be seen.",
+  "- Always do a resolution check at the real working distance, not on a card held in front of the lens.",
+  "- Measurements by stereo or laser depend on distance and angle. Take each one twice from different positions.",
+  "- Light from one side shows depth. Light from the front hides it.",
+  "- Record the way through the object, or nobody can find the place again."
+ ],
+ "sections": [
+  {
+   "id": "tools",
+   "h2": "Four families of tools",
+   "paragraphs": [
+    "The figures are usual ranges on the market. The data sheet of the instrument counts. Older **fiberscopes** carry the image through glass fibers. Broken fibers appear as black dots. Most users have replaced them with video scopes, where a small camera chip sits in the tip.",
+    "Drones are a further family for tall stacks and boilers. We treat them in the [guide to drones and crawlers](/blog/ut-drones-robotic-crawlers-thickness-inspection)."
+   ],
+   "table": {
+    "caption": "RVI equipment compared",
+    "head": [
+     "Tool",
+     "Typical size and reach",
+     "Good for",
+     "Weak point"
+    ],
+    "rows": [
+     [
+      "Rigid borescope",
+      "Small diameter, up to about 1 m",
+      "Straight bores, valves, short tubes",
+      "Cannot turn corners"
+     ],
+     [
+      "Video borescope",
+      "About 4 to 8 mm, 2 to 10 m or more",
+      "Turbines, pipe welds, castings",
+      "Tip can get stuck, limited brightness"
+     ],
+     [
+      "Push camera",
+      "20 to 50 mm, up to about 100 m",
+      "Drains, long pipes",
+      "Little steering, coarse image"
+     ],
+     [
+      "Crawler or pan-tilt camera",
+      "From about 80 mm, long cable",
+      "Tanks, large pipes, vessels",
+      "Needs access and flat ground"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "choose",
+   "h2": "Choosing the right scope",
+   "paragraphs": [
+    "Work through these questions in order:",
+    "1. **What is the smallest opening on the way?** The scope needs free space. For an 8 mm hole take a tip of 6 mm or less.",
+    "2. **How far is the target?** Add the distance outside the object and one more meter for handling.",
+    "3. **How many bends?** Each bend takes away control of the tip. After three or four bends, steering is almost gone.",
+    "4. **What must be found?** General corrosion needs little. A hairline crack needs high resolution at short distance.",
+    "5. **Which view?** A forward view helps to move. A side view shows the wall. Many scopes have changeable tips, so inspect in two passes.",
+    "6. **What is inside?** Heat, oil, acid, radiation or explosive gas limit the choice. Never use a normal scope in an explosive atmosphere.",
+    "An example with our own numbers: the root of a pipe weld with an inside diameter of 40 mm lies 3.5 m behind a valve with two bends. The valve opening is 12 mm. A 6 mm video scope with 6 m length fits. A side-view tip shows the root from a distance of about 17 mm if the tip is in the center. If the tip lies on the bottom, the bottom is only 3 mm away and the top 34 mm. Half of the picture is out of focus. A simple plastic centering ring solves the problem for a few cents."
+   ]
+  },
+  {
+   "id": "light",
+   "h2": "Light, distance and what you can really see",
+   "paragraphs": [
+    "Three effects deceive inspectors more than any missing pixel.",
+    "**Front light removes depth.** The lamp sits beside the lens. A shallow pit and a dark spot look the same. Move the tip so that the light comes from the side. The shadow then shows if there is a step.",
+    "**Reflections hide cracks.** Polished stainless steel sends the light straight back. Reduce the brightness, change the angle, and look at the edge of the reflection.",
+    "**Magnification has no scale.** At 5 mm a scratch fills the screen. At 50 mm the same scratch disappears. A picture without distance is therefore of little value.",
+    "Write the result into the report. If the check after the job fails, repeat the inspection."
+   ],
+   "table": {
+    "caption": "A simple check before and after the job",
+    "head": [
+     "Check",
+     "How"
+    ],
+    "rows": [
+     [
+      "Resolution",
+      "Look at a card with fine lines at the longest working distance"
+     ],
+     [
+      "Realistic flaw",
+      "Look at a sample with a known crack or a thin wire on the same surface finish"
+     ],
+     [
+      "Color",
+      "Compare a red and a gray area, useful for rust and heat tint"
+     ],
+     [
+      "Measurement",
+      "Measure a known length at two distances"
+     ],
+     [
+      "Date and time",
+      "Set the clock of the instrument, as the file needs it"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "weld",
+   "h2": "Example 1: weld roots in piping",
+   "paragraphs": [
+    "RVI is widely used for the inside of welds in stainless and duplex piping, for food, pharmaceuticals, chip plants and data center cooling. The American Welding Society's magazine has published a guide for welding inspectors on video borescopes [2].",
+    "What to look for at the root:",
+    "Inspect in a fixed order: go past the weld, turn to 12 o'clock, pull back slowly, repeat at 3, 6 and 9 o'clock. Put a mark or a small magnet outside as a zero point.",
+    "The image of the root is no replacement for volumetric testing. Lack of fusion within the wall stays invisible. More about piping of this type is in our [data center piping guide](/blog/data-center-piping-weld-inspection-ndt), and the choice between methods is discussed in [radiographic vs visual testing](/compare/radiographic-testing-vs-visual-testing)."
+   ],
+   "bullets": [
+    "**Lack of penetration:** a straight dark line with sharp edges.",
+    "**Lack of fusion on one side:** a line along one edge only.",
+    "**Excess penetration:** drops that narrow the pipe.",
+    "**Concave root:** a groove, visible only with light from the side.",
+    "**Oxidation:** gray, rough \"sugar\" caused by bad purging.",
+    "**Heat tint:** colors from straw to blue. The specification must say which color is acceptable, best with a photo.",
+    "**Misalignment:** a step at one side of the circle."
+   ]
+  },
+  {
+   "id": "turbine",
+   "h2": "Example 2: turbines and engines",
+   "paragraphs": [
+    "Turbines have small ports made for borescopes. The inspector turns the rotor slowly and sees one blade after another in the same view. That gives a natural comparison: 80 blades look alike, and number 43 does not.",
+    "Count the blades aloud and write the number of the first blade on a mark. A finding without blade number is worthless when the engine is open.",
+    "The limits come from the manufacturer's manual, and not from the inspector's experience. For engines of aircraft, only the approved data counts."
+   ],
+   "table": {
+    "caption": "Common findings in turbines",
+    "head": [
+     "Finding",
+     "Look for",
+     "Next step"
+    ],
+    "rows": [
+     [
+      "Nick or dent at the edge",
+      "Sharp bottom, material folded",
+      "Measure depth, compare with the manual"
+     ],
+     [
+      "Crack",
+      "Line from an edge, hole or cooling slot",
+      "Second view, then eddy current or removal"
+     ],
+     [
+      "Loss of coating",
+      "Change of color with sharp border",
+      "Photo with scale, compare at next stop"
+     ],
+     [
+      "Burned area",
+      "Rough, missing metal",
+      "Measure, inform engineering at once"
+     ],
+     [
+      "Rub mark",
+      "Shiny strip at the tip",
+      "Check clearance"
+     ],
+     [
+      "Foreign object",
+      "Anything that does not belong there",
+      "Stop, do not turn further"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "vessel",
+   "h2": "Example 3: tubes, vessels and castings",
+   "paragraphs": [
+    "**Exchanger tubes.** Eddy current shows where metal is missing. A borescope then shows why: pits, deposits, erosion at the inlet, or cracks beside the tube sheet. The combination is strong, because one method finds and the other explains. See [heat exchanger tube decisions](/blog/heat-exchanger-tube-wall-loss-and-plugging-decisions).",
+    "**Vessels without entry.** A camera on a pole through a nozzle can replace a person inside for a first look. This saves gas-free work and rescue teams. But plan the route: every tray and baffle makes shadow. Draw a map and mark the parts that the camera did not see.",
+    "**Castings and machined parts.** Burrs, sand and chips in oil channels destroy engines later. Here the question is simply clean or not clean. A photo of a good part and a photo of a bad part on the wall help more than a page of text."
+   ]
+  },
+  {
+   "id": "measure",
+   "h2": "Measuring on the screen",
+   "paragraphs": [
+    "Modern scopes offer three ways to measure.",
+    "1. **Comparison:** An object with known size in the picture, for example a wire of 1 mm. Simple and honest, but only if both are at the same distance.",
+    "2. **Stereo:** Two views from slightly different points. Software calculates distance and size. The user must place the points exactly on the same detail in both pictures.",
+    "3. **Structured light or laser:** A pattern gives a surface model with depth. Shiny surfaces can cause gaps.",
+    "The error grows quickly with distance. A useful habit: go as near as possible, look as straight as possible, measure three times and report the largest value with the spread.",
+    "Example with our own numbers: a dent is measured with 0.42, 0.47 and 0.44 mm from three positions. The limit in the manual is 0.50 mm. The average is 0.44, but the spread is 0.05. The largest value plus the spread reaches 0.52. A careful inspector does not write \"accepted\", but \"close to the limit, check by replica\". A replica from soft compound can be measured on the bench with much better accuracy."
+   ]
+  },
+  {
+   "id": "procedure",
+   "h2": "A written procedure in ten points",
+   "paragraphs": [
+    "A procedure turns a nice video into an inspection:",
+    "1. Object, area and percentage of coverage.",
+    "2. Reason of the inspection and list of flaws to be found.",
+    "3. Equipment with diameter, length, tips.",
+    "4. Personnel: level in visual testing, special training, eye test.",
+    "5. Surface condition and cleaning.",
+    "6. Resolution check with test piece, distance and interval.",
+    "7. Route and order of positions.",
+    "8. Acceptance criteria with pictures.",
+    "9. Recording: photo at each finding, video of the full route, file names.",
+    "10. Report form and storage.",
+    "Codes such as ASME Section V treat remote visual examination as its own technique and ask for resolution at least equal to that of direct examination. Read the article in the edition that your contract names.",
+    "**Qualification** is simple and convincing: put a sample with real flaws at the longest distance in a copy of the object. Let two inspectors work independently. If both find all flaws, keep the result with the procedure.",
+    "Technicians can prepare with a [visual testing course](https://atlantisndt.com/training), and a [Level III consultant](https://atlantisndt.com/consulting) can approve the procedure."
+   ]
+  },
+  {
+   "id": "stuck",
+   "h2": "How to avoid a stuck scope",
+   "paragraphs": [
+    "A video scope costs as much as a car, and most damage happens on the way out.",
+    "If it is stuck, stop. Release the steering, turn gently, wait, and try with another person watching from a second opening. Force makes the repair larger."
+   ],
+   "bullets": [
+    "Never push against resistance. Look first, then move.",
+    "Straighten the tip before pulling back. Many scopes have a \"home\" key.",
+    "Use a guide tube at sharp edges.",
+    "Know the temperature. Most tips fail above about 80 to 100 °C.",
+    "Lock out the machine. A turning rotor cuts the tube like scissors.",
+    "Count parts. A lost tip or ring inside a turbine becomes a foreign object.",
+    "Clean and dry the scope after each use, and look at the outer braid for broken wires."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "What drives the cost",
+   "paragraphs": [
+    "Price depends less on the camera than on the access. Count hours for one job to compare offers.",
+    "In our example with 60 pipe welds, setup takes 6 minutes, view and photos 9 minutes and notes 5 minutes for each weld. That is 20 minutes per weld or 20 hours in total. If the welder's foreman shows the open ends in advance, setup drops to 3 minutes and the job saves three hours. Ask providers for this kind of calculation and not only for a day rate. A [request for service](/request-service) with photo and drawing brings better answers than a phone call."
+   ],
+   "bullets": [
+    "**Preparation:** opening flanges, cleaning, lockout, permits.",
+    "**Inspection:** number of openings multiplied by the time for each route.",
+    "**Evaluation:** often as long as the inspection, if every weld needs three photos.",
+    "**Closing:** gaskets and leak test."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is remote visual inspection an NDT method?",
+   "a": "Yes. It is a technique of visual testing and needs a procedure, a check of resolution and qualified persons."
+  },
+  {
+   "q": "Can a borescope find all cracks?",
+   "a": "No. It finds cracks that are open to the surface and wide enough for the resolution at that distance. Tight cracks need penetrant, eddy current or other methods."
+  },
+  {
+   "q": "Which diameter do I need?",
+   "a": "Choose the largest that passes the smallest opening with some free space. Larger tips give more light and better pictures."
+  },
+  {
+   "q": "Can RVI replace vessel entry?",
+   "a": "For a first look, often yes. If the code asks for direct examination or thickness readings, somebody or a robot must still go inside."
+  },
+  {
+   "q": "How should videos be stored?",
+   "a": "With object, date, route and finding numbers in the file name, together with the report. A folder of videos without names is lost after one year."
+  },
+  {
+   "q": "What training does an operator need?",
+   "a": "Visual testing at the level that the contract demands, plus practice with the specific scope. Several hours on a test object show quickly who can steer."
+  }
+ ],
+ "related": [
+  {
+   "label": "Radiographic vs visual testing",
+   "href": "/compare/radiographic-testing-vs-visual-testing"
+  },
+  {
+   "label": "Ultrasonic vs visual testing",
+   "href": "/compare/ultrasonic-testing-vs-visual-testing"
+  },
+  {
+   "label": "Data center piping weld inspection",
+   "href": "/blog/data-center-piping-weld-inspection-ndt"
+  },
+  {
+   "label": "Weld inspection guide",
+   "href": "/blog/weld-inspection-complete-guide"
+  },
+  {
+   "label": "Drones and crawlers",
+   "href": "/blog/ut-drones-robotic-crawlers-thickness-inspection"
+  }
+ ],
+ "references": [
+  {
+   "title": "Evident — Remote Visual Inspection (RVI)",
+   "url": "https://ims.evidentscientific.com/en/learn/remote-visual-inspection"
+  },
+  {
+   "title": "AWS Inspection Trends — A CWI's Guide to Video Borescope Inspection (May 2026)",
+   "url": "https://www.aws.org/magazines-and-media/inspection-trends/clearer-views-better-data-a-cwis-guide-to-video-borescope-inspection/"
+  }
+ ]
+}

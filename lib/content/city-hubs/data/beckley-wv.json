@@ -1,0 +1,379 @@
+{
+ "slug": "beckley-wv",
+ "city": "Beckley",
+ "region": "West Virginia",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Beckley, West Virginia: Mine Hoists, Wire Ropes, Bridges and Gas Lines",
+ "metaTitle": "NDT Services in Beckley, WV | Mining and Bridges",
+ "description": "NDT in Beckley, West Virginia: mine hoist ropes under 30 CFR 75.1433, equipment frames, preparation plants, New River Gorge Bridge steel, gas lines, NRC rules.",
+ "quickAnswer": "NDT in Beckley serves **mining, bridges and natural gas**. Federal rule 30 CFR 75.1433 demands that hoist ropes for people are looked at **every 14 days** and tested by NDT or measured **every six months** [1]. The city's neighborhood has the federal mine safety academy in Beaver [2] and the **New River Gorge Bridge** with its 1,700-foot arch of weathering steel [3]. Repair shops need MT and UT for shafts, pins and frames. For radioactive sources, check who is in charge, because West Virginia plans its own state program but was still listed as an applicant in August 2026 [4].",
+ "keyFacts": [
+  {
+   "label": "Hoist rope exam",
+   "value": "At least every 14 days; NDT or diameter every six months [1]"
+  },
+  {
+   "label": "Rope test records",
+   "value": "Kept until the rope is retired [1]"
+  },
+  {
+   "label": "New River Gorge Bridge",
+   "value": "3,030 feet long, over 21,000 tons of structural steel [3]"
+  },
+  {
+   "label": "Mine academy",
+   "value": "76 acres in Beaver, trains federal inspectors [2]"
+  },
+  {
+   "label": "Radiography",
+   "value": "NRC rules, state agreement in process [4]"
+  }
+ ],
+ "industries": [
+  "Coal mining and preparation plants",
+  "Mine hoists and wire ropes",
+  "Steel bridges",
+  "Natural gas pipelines and compressors",
+  "Equipment repair shops"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "What is tested in the southern coalfields",
+   "paragraphs": [
+    "Beckley is the service center for the mines of Raleigh, Fayette and Wyoming counties. Metallurgical coal for steel mills comes from here. The mines themselves are not in the city, but the repair shops, machine shops, suppliers and training places are.",
+    "The market follows the coal price. In good years, shops work in two shifts and MT inspectors are scarce. In weak years, mines close and testers move to pipelines."
+   ],
+   "table": {
+    "caption": "Objects and methods around Beckley",
+    "head": [
+     "Object",
+     "Typical damage",
+     "Method"
+    ],
+    "rows": [
+     [
+      "Hoist and elevator ropes",
+      "Broken wires, corrosion, wear",
+      "Visual, magnetic rope test, diameter"
+     ],
+     [
+      "Continuous miner and shuttle car frames",
+      "Fatigue at welds",
+      "VT, MT"
+     ],
+     [
+      "Drive shafts, pins, gears",
+      "Fatigue cracks",
+      "MT, UT"
+     ],
+     [
+      "Preparation plant structure",
+      "Corrosion by wet coal",
+      "UT thickness, VT"
+     ],
+     [
+      "Silos and conveyor bridges",
+      "Weld cracks, thin legs",
+      "MT, UT"
+     ],
+     [
+      "Highway bridges",
+      "Fatigue, corrosion, pins",
+      "VT, MT, UT"
+     ],
+     [
+      "Gas pipelines and compressors",
+      "New welds, corrosion, vibration",
+      "RT, phased array, MT, UT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ropes",
+   "h2": "The rule for mine hoist ropes in plain words",
+   "paragraphs": [
+    "For underground coal mines, 30 CFR 75.1433 says what must happen with wire ropes used to hoist people [1]:",
+    "1. **At least once every 14 calendar days**, the active length is examined by eye for damage, corrosion and wrong lubrication.",
+    "2. **Stress points** receive special attention: attachments, places where the rope rests on sheaves, where it leaves the drum, crossovers and layer changes.",
+    "3. If something is visible that reduces strength, this part must be examined **daily**.",
+    "4. **At least every six months**, the active length is tested by nondestructive means, or the diameter is measured at the places where wear is evident and at the stress points.",
+    "5. The person who did the exam **signs and dates**. Records of 14-day exams are kept for one year. NDT and diameter records stay until the rope is retired.",
+    "The rule lets the operator choose between NDT and measuring. Our view: **measuring alone is blind for the inside.** A rope can have a good diameter and rusty inner wires. A magnetic test shows loss of metal and broken wires over the full length. The [wire rope guide](/blog/wire-rope-inspection-broken-wires-magnetic-rope-testing-guide) explains how the signals are read."
+   ]
+  },
+  {
+   "id": "roptest",
+   "h2": "How a magnetic rope test at a shaft goes",
+   "paragraphs": [
+    "A test head with strong magnets surrounds the rope. The hoist moves the rope through it at a constant slow speed. Two curves are written: one for the loss of steel area and one for local faults.",
+    "**Preparation that saves time:**",
+    "**An example with our own numbers.** A new rope has a metal area of 1.00 square inch. The curve shows a loss of 4 percent over long sections, and 9 percent at a point 310 feet from the drum. The general loss is normal wear. The 9 percent point lies where the rope stands on the sheave when the cage is at the bottom. Now the inspector opens the lay at this point by eye, counts wires and measures the diameter. The operator can shorten the rope to move the contact point, or replace it. The retirement limits are in the federal rules and must be applied by the responsible person, not guessed from the curve."
+   ],
+   "bullets": [
+    "Clean heavy grease. Balls of grease lift the head and give false signals.",
+    "Fix the head so that it can follow the rope but cannot run away with it.",
+    "Agree on hand or radio signals with the hoist operator. A second person watches the head.",
+    "Note rope construction, date of installation and last cut-off.",
+    "Test the same direction and speed each time, so that curves can be compared."
+   ]
+  },
+  {
+   "id": "equipment",
+   "h2": "Frames, booms and pins of mining machines",
+   "paragraphs": [
+    "A machine that comes to the shop for a rebuild is the ideal moment for NDT. It is clean, open and nobody is waiting underground."
+   ],
+   "bullets": [
+    "**Before welding:** MT of all known crack places. Mark, photograph and grind. Follow the crack until MT shows nothing more, then grind a little further.",
+    "**During welding:** check preheat. Thick, high-strength steel cracks from hydrogen if welded cold.",
+    "**After welding:** wait. Hydrogen cracks can appear a day or two later. For high-strength frames, a final MT after 48 hours is a good habit.",
+    "**Pins and shafts:** UT from the end face finds cracks behind the shoulder without removing the bearing. Learn the normal echoes of the steps first.",
+    "**Gears:** MT with fluorescent ink in the tooth root."
+   ],
+   "table": {
+    "caption": "Typical errors in rebuild shops",
+    "head": [
+     "Error",
+     "Result",
+     "Better"
+    ],
+    "rows": [
+     [
+      "MT over thick paint",
+      "Cracks invisible",
+      "Strip or use eddy current"
+     ],
+     [
+      "Yoke only in one direction",
+      "Half of the cracks missed",
+      "Two directions at 90 degrees"
+     ],
+     [
+      "Repair without a sketch",
+      "Same crack returns, nobody knows",
+      "Crack map per serial number"
+     ],
+     [
+      "New pin without a test",
+      "Forging flaw goes underground",
+      "Sample UT at receipt"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "prep",
+   "h2": "Preparation plants, silos and refuse",
+   "paragraphs": [
+    "Coal is washed. Wet, sour water and vibration attack steel from morning to night. Collapses of walkways and silos have killed people in the industry, so structure is not a side subject.",
+    "Entry into bins needs a confined space permit and lockout. No measurement is worth a person under hanging coal."
+   ],
+   "bullets": [
+    "**Columns** rust at the floor, behind heaps of fine coal. Clean first, then measure thickness.",
+    "**Screens** vibrate and break their welds. Listen for a new sound, then use MT.",
+    "**Conveyor bridges:** look at the lower chord and at places where water drops.",
+    "**Silos:** UT in vertical strips, inside wear is worst where coal slides. Concrete silos need a structural engineer.",
+    "**Heavy media tanks** wear through at bends and pumps. A map from the last shutdown tells when to replace."
+   ]
+  },
+  {
+   "id": "bridge",
+   "h2": "The New River Gorge Bridge and other steel",
+   "paragraphs": [
+    "Twenty minutes north of Beckley stands one of the great steel arches of the world. The state gives these numbers: 3,030 feet long with approaches, a main span of 1,700 feet, 876 feet above the river, over 21,000 tons of structural steel. It is made of **weathering steel without paint** [3].",
+    "Weathering steel protects itself with a dense rust layer, if it can dry. The state explains that road salt used in the early years harmed the steel, so another deicer is used [3]. For an inspector it means:",
+    "Hands-on inspection on such a bridge is work for rope access teams and special lifts. Small bridges in the counties are simpler but far more numerous."
+   ],
+   "bullets": [
+    "Look at the **kind of rust.** Fine, firm and dark brown is good. Loose flakes and layers are bad.",
+    "Joints above steel parts leak salty water. Follow the water downwards.",
+    "Thickness by UT needs a clean spot on both the rust and the steel. Record where you ground, since the patch looks different for years.",
+    "Boxes that form the arch can have water inside. Check drains and look inside with a camera.",
+    "MT needs a removed rust layer. Do it only at planned points such as weld ends."
+   ]
+  },
+  {
+   "id": "gas",
+   "h2": "Natural gas lines in steep country",
+   "paragraphs": [
+    "Gas fields and transmission lines cross the mountains. Welds are made on slopes where a truck cannot stand. The practical consequences:",
+    "See our [reciprocity guide](/blog/radiography-license-reciprocity-by-state) if your crew comes over from Virginia or Ohio."
+   ],
+   "bullets": [
+    "**Radiography** needs a crew of two and a safe area. In a narrow valley with a road, that can be the hard part.",
+    "**Phased array** permits welders to continue working next to it, but it needs a qualified procedure and an experienced operator.",
+    "**Landslides** bend pipelines. After heavy rain, operators look for movement and check girth welds with MT and UT.",
+    "**Compressor stations** vibrate. Small branch welds crack. PT or MT at each socket weld during the yearly stop is money well spent.",
+    "**Old farm taps and gathering lines** have little paper. Measure wall and hardness before a new weld."
+   ]
+  },
+  {
+   "id": "academy",
+   "h2": "Training and knowledge near the city",
+   "paragraphs": [
+    "The National Mine Health and Safety Academy stands on 76 acres in Beaver, next to Beckley. It trains the federal mine inspectors and also welcomes industry people for courses [2]. It is no NDT school, but for a tester who wants to work at mines it explains how inspectors think.",
+    "Before anyone tests at a mine, **miner training under federal rules** is needed: a longer course for people who work regularly at the site, hazard training for short visits. Ask the mine which one applies. A provider who already has trained people starts a day earlier.",
+    "A plan for young people:",
+    "1. Welding or machining at a local technical school.",
+    "2. Job in a rebuild shop, first as a helper for cleaning and MT.",
+    "3. MT and PT Level II, UT for shafts next.",
+    "4. Miner training, then rope testing as a rare specialty.",
+    "5. Pipeline work if the mines slow down."
+   ]
+  },
+  {
+   "id": "radiation",
+   "h2": "Who regulates sources in West Virginia",
+   "paragraphs": [
+    "For many years the federal NRC controlled industrial sources in West Virginia. The Governor sent a letter of intent for an own state program on January 9, 2023. The NRC page of August 2026 shows no completed agreement [4]. Check the present state before you start, since license, fees and reporting address depend on it. In both cases the content is close to 10 CFR Part 34 [5]: 40 hours of training, practice, certification, dosimeters, two people at the site.",
+    "Mines have a special point: many use **gauges with sources** on pipes and belts. Before you test or cut near one, ask for the shutter to be locked."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "Planning a visit",
+   "paragraphs": [
+    "**An example with our own numbers.** A rebuild shop asks for MT on a miner frame. The provider sits in Charleston, one hour away.",
+    "Fourteen hours for one frame. With an own trained Level II in the shop and a yearly visit by a Level III, the driving disappears. From about two frames a month, training a person is usually worth it."
+   ],
+   "table": {
+    "caption": "Time for one frame",
+    "head": [
+     "Step",
+     "Hours"
+    ],
+    "rows": [
+     [
+      "Drive both ways",
+      "2"
+     ],
+     [
+      "Papers, setup, lift checks",
+      "1"
+     ],
+     [
+      "First MT, 120 feet of weld",
+      "5"
+     ],
+     [
+      "Marking, photos, sketch",
+      "1.5"
+     ],
+     [
+      "Second visit after repair, 25 feet",
+      "1.5 plus 2 driving"
+     ],
+     [
+      "Report",
+      "1"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "choose",
+   "h2": "Questions for providers",
+   "paragraphs": [
+    "Describe rope diameter, shaft depth, machine type and date in a [service request](/request-service). Pictures of the drum and headframe help to plan the test head."
+   ],
+   "bullets": [
+    "Do your people have valid miner training for our type of mine?",
+    "Who evaluates the rope test, and how many mine ropes has this person tested?",
+    "Can you do MT with permissible or non-electric equipment where gas is possible? A normal yoke is **not allowed in a dangerous atmosphere.**",
+    "How do you store results for the life of the rope?",
+    "Do you have a license that is valid in West Virginia today?",
+    "Can you come on a weekend, when the hoist is free?",
+    "Will the same evaluator look at the next test in six months, so that small changes are noticed?"
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How often must mine hoist ropes be tested?",
+   "a": "A visual exam at least every 14 days, and NDT or diameter measuring at least every six months [1]."
+  },
+  {
+   "q": "Is NDT required or is measuring enough?",
+   "a": "The rule accepts either one [1]. A magnetic test also shows inner corrosion."
+  },
+  {
+   "q": "How long are rope records kept?",
+   "a": "Visual exam records for one year, NDT and diameter results until the rope is retired [1]."
+  },
+  {
+   "q": "Which method is most common in Beckley's shops?",
+   "a": "Magnetic particle testing on frames, pins and welds, with UT for shafts."
+  },
+  {
+   "q": "Is the New River Gorge Bridge painted?",
+   "a": "No. It is weathering steel with a protective rust layer [3]."
+  },
+  {
+   "q": "Can NDT technicians train at the mine academy?",
+   "a": "It offers mine safety courses [2], not NDT certification."
+  }
+ ],
+ "related": [
+  {
+   "label": "Wire rope inspection guide",
+   "href": "/blog/wire-rope-inspection-broken-wires-magnetic-rope-testing-guide"
+  },
+  {
+   "label": "Steel bridge NDT guide",
+   "href": "/blog/steel-bridge-ndt-inspection-nstm-t1-steel-guide"
+  },
+  {
+   "label": "MT yoke lift test log",
+   "href": "/blog/mt-yoke-lift-test-log"
+  },
+  {
+   "label": "Crane hook inspection",
+   "href": "/blog/overhead-crane-hook-ndt-inspection-guide"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Charleston WV",
+   "href": "/ndt-services/charleston-wv"
+  },
+  {
+   "name": "Huntington",
+   "href": "/ndt-services/huntington-wv"
+  },
+  {
+   "name": "Parkersburg",
+   "href": "/ndt-services/parkersburg-wv"
+  },
+  {
+   "name": "Pittsburgh",
+   "href": "/ndt-services/pittsburgh-pa"
+  }
+ ],
+ "references": [
+  {
+   "title": "30 CFR 75.1433 — Examinations of wire ropes",
+   "url": "https://www.law.cornell.edu/cfr/text/30/75.1433"
+  },
+  {
+   "title": "MSHA — About the National Mine Health and Safety Academy",
+   "url": "https://www.msha.gov/training/training-programs-and-courses/academy-home-page/about-academy"
+  },
+  {
+   "title": "West Virginia DOT — New River Gorge Bridge",
+   "url": "https://transportation.wv.gov/new-river"
+  },
+  {
+   "title": "US NRC — West Virginia state agreement application process",
+   "url": "https://www.nrc.gov/agreement-states/west-virginia/west-virginia-state-agreement-application-process"
+  },
+  {
+   "title": "eCFR — 10 CFR Part 34, Licenses for Industrial Radiography and Radiation Safety Requirements",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34"
+  }
+ ]
+}

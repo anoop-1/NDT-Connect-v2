@@ -1,0 +1,367 @@
+{
+ "slug": "steel-bridge-ndt-inspection-nstm-t1-steel-guide",
+ "title": "Steel Bridge NDT: Tension Members, T-1 Steel Welds, Pins and How Cracks Are Missed",
+ "metaTitle": "Steel Bridge NDT Guide: NSTM, T-1 Steel, Pins, Cracks",
+ "description": "How steel bridges are tested in the US: 24-month hands-on inspections, the T-1 steel weld checks after the I-40 fracture, pin testing and method limits.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Infrastructure",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "On steel bridges, NDT is used where one crack could bring down a span. In the US such parts are called **nonredundant steel tension members (NSTM)**, earlier \"fracture critical\". They get a **hands-on inspection**, within arm's length, usually every **24 months** [1]. Visual inspection is the base, but it misses cracks. After the **I-40 bridge** fracture in Memphis in May 2021, tests found **12 more cracked butt welds** which visual inspection had not seen [2]. Ultrasonic testing finds cracks inside welds and pins, magnetic particle and penetrant testing find surface cracks, and radiography shows volume defects.",
+ "keyTakeaways": [
+  "- Visual inspection finds most problems, but not cracks inside a butt weld.",
+  "- In T-1 steel, hydrogen cracks can appear days after welding, so the time of the test matters.",
+  "- Pins and hangers need ultrasonic testing, because most of the pin is hidden.",
+  "- A crack needs a decision on the same day: who is called, and is the lane closed?",
+  "- Record every tested weld, also the good ones."
+ ],
+ "sections": [
+  {
+   "id": "nstm",
+   "h2": "What an NSTM is and why it gets special care",
+   "paragraphs": [
+    "A bridge with many parallel beams has reserve. If one beam cracks, the others take the load. A bridge with two main girders, or a tied arch with two ties, has little or no reserve. A steel part in tension whose failure would probably cause a collapse is a nonredundant steel tension member.",
+    "Typical examples:",
+    "Texas describes the inspection as **hands-on**: performed within arm's length of the member, visually and with other NDE where useful. The areas are those under tension or stress reversal [1]. Arm's length means a lift, a boat, a climbing team or a special under-bridge vehicle. This access is usually the largest part of the cost."
+   ],
+   "bullets": [
+    "the bottom flange of a two-girder bridge,",
+    "the tie of a tied arch,",
+    "tension chords and diagonals of old trusses,",
+    "eyebars and pin-and-hanger parts,",
+    "steel pier caps with one box."
+   ]
+  },
+  {
+   "id": "intervals",
+   "h2": "How often: 6, 12, 24 or 48 months",
+   "paragraphs": [
+    "The conditions for 48 months are strict: built in **1979 or later** under a fracture control plan, no fatigue details with finite life, no history of fatigue cracks, no pins and hangers, a rating of 6 or higher and enough load capacity [1].",
+    "A new or growing crack counts as recent activity and is a reason to shorten the interval. The reason must be written in the report [1]. The shorter interval is not a punishment. It gives a second point on the curve: is the crack longer than six months ago?",
+    "**An example with our own numbers:** a crack of 1.0 inch is found. After six months it has 1.2 inches. That is 0.4 inch a year, if growth stays equal. But fatigue cracks do not grow equally; they accelerate. So the next check should come after three months and not after six."
+   ],
+   "table": {
+    "caption": "Inspection intervals for tension members in the Texas manual",
+    "head": [
+     "Interval",
+     "When [1]"
+    ],
+    "rows": [
+     [
+      "24 months",
+      "Normal case"
+     ],
+     [
+      "12 or 6 months",
+      "Member rating 4 or lower, chosen by engineering judgement"
+     ],
+     [
+      "Up to 48 months",
+      "Only if all conditions are fulfilled"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "memphis",
+   "h2": "Two bridges which changed the rules",
+   "paragraphs": [
+    "**Sherman-Minton Bridge, I-64, Louisville.** Built in 1960 and 1961. In 2011, cracks were found in butt welds and heat affected zones of the ties made of T-1 steel. Hydrogen from the original fabrication was very likely the cause. The bridge was closed for about **five months** [2].",
+    "**Hernando de Soto Bridge, I-40, Memphis.** Built in 1973. On 11 May 2021 a fracture was found at a butt weld in a tie. Hydrogen cracking was again the probable cause. Tests of the other welds found **12 more** cracked butt welds which visual inspection had missed. The bridge was closed for about **two and a half months** [2].",
+    "Both bridges were made before the fracture control plan, which came in 1978 [2]. The cracks had been inside the welds for decades. Traffic made one of them grow until it broke.",
+    "The lesson for every owner: the question \"Was the bridge inspected?\" is too weak. Ask \"Were these welds ever tested with ultrasound or radiography, and where is the report?\""
+   ]
+  },
+  {
+   "id": "t1",
+   "h2": "T-1 steel: why these welds crack",
+   "paragraphs": [
+    "T-1 is the trade name of a quenched and tempered steel with a yield strength of 100 ksi (ASTM A514 and A517) [2]. Engineers liked it, because thinner plates could carry the same load. Its weak point is welding.",
+    "Three things together create a hydrogen crack:",
+    "1. **Hard structure** beside the weld, from fast cooling,",
+    "2. **Hydrogen** from damp electrodes, flux, rust or humid air,",
+    "3. **Tension** from shrinkage in thick plates.",
+    "The crack can form **hours or days after** the weld is cold. For this reason the federal memo names a waiting time: NDT at least **48 hours** after welding for joints up to 2 inches thick, and **72 hours** for thicker ones [2].",
+    "Rejectable indications are treated as **critical findings** [2]. That means a fast report and a decision, not a note for the next year."
+   ],
+   "table": {
+    "caption": "What the federal memo of December 2021 asked from the states",
+    "head": [
+     "Step",
+     "Content [2]"
+    ],
+    "rows": [
+     [
+      "1",
+      "Search the records for tension members of T-1 steel without a fracture control plan"
+     ],
+     [
+      "2",
+      "Name these members in the inspection procedure"
+     ],
+     [
+      "3",
+      "Check all tension butt welds visually and test them with NDT, unless already documented"
+     ],
+     [
+      "4",
+      "Report the inventory by 31 March 2022, and finish testing by 31 March 2024"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "methods",
+   "h2": "Which method for which detail",
+   "paragraphs": [
+    "The Texas manual says that one method may not be enough and that a combination may be needed [1]. We agree. This table shows practical choices.",
+    "**Eddy current** has one large advantage on bridges: it works through thin paint. The team does not remove lead paint over a long weld, only at the suspicious place.",
+    "**Radiography** has one large disadvantage: the road or the river below must be closed in the danger area. Phased array has mostly replaced it in service."
+   ],
+   "table": {
+    "caption": "Bridge details and suitable NDT",
+    "head": [
+     "Detail",
+     "First method",
+     "Second method"
+    ],
+    "rows": [
+     [
+      "Butt weld in a tension flange or tie",
+      "UT with angle beam or phased array",
+      "RT if both sides are free; MT at the surface"
+     ],
+     [
+      "End of a welded cover plate",
+      "Visual with 10x lens",
+      "MT, eddy current"
+     ],
+     [
+      "Pin in a pin-and-hanger",
+      "Straight beam UT from the end",
+      "Phased array"
+     ],
+     [
+      "Web gap at a cross frame",
+      "Visual",
+      "PT or MT"
+     ],
+     [
+      "Cope and hole edges",
+      "Visual",
+      "Eddy current, MT"
+     ],
+     [
+      "Rivet and bolt holes",
+      "Visual, rust traces",
+      "UT or eddy current"
+     ],
+     [
+      "Eyebar head",
+      "Visual",
+      "UT, phased array"
+     ],
+     [
+      "Anchor rod",
+      "UT from the end",
+      "Guided wave"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pins",
+   "h2": "Pins: the hidden part",
+   "paragraphs": [
+    "A pin sits in several plates. Only its two ends can be seen. Wear and rust occur in the middle, exactly where plates move against each other. A probe on the polished end sends sound along the pin.",
+    "What the technician sees and must understand:",
+    "A groove by wear and a crack look similar. A **sample pin** with a cut groove and a saw cut in the same size makes the decision safer. Turn the probe around the end and draw a map. A crack usually covers a part of the circle; wear often sits on the loaded side.",
+    "**An example with our own numbers:** a pin of 7 inches diameter and 18 inches length. Sound needs about 155 microseconds for the way there and back. A groove at 9 inches gives an echo at half of this time. If the drawing shows a plate edge at 9 inches, wear at this position is plausible.",
+    "Not every pin has free ends. Some have a hole in the center, a cap or a nut. Look at the drawing before you send the team."
+   ],
+   "bullets": [
+    "an echo from the far end: the sound passes,",
+    "echoes from the shoulder and from threads: normal, and always at the same distance,",
+    "an echo between them: groove, wear or crack,",
+    "a lost far echo: strong wear, a crack or only a bad surface."
+   ]
+  },
+  {
+   "id": "fatigue",
+   "h2": "Where fatigue cracks begin",
+   "paragraphs": [
+    "Fatigue cracks need repeated load and a sharp corner. On highway bridges, they are found again and again at the same details:",
+    "1. Ends of welded cover plates and long stiffeners.",
+    "2. Small gaps in the web beside cross frames. The web bends a little with each truck.",
+    "3. Weld defects in old butt welds of stiffeners. Nobody tested them, because they were \"only stiffeners\".",
+    "4. Places where three welds meet.",
+    "5. Tack welds and fittings that somebody added later for a pipe or a sign.",
+    "Point five deserves a rule: **no welding on a tension member without the engineer.** A small bracket for a cable can halve the life of a girder.",
+    "Rust shows cracks. A thin brown line in white paint, often with powder below, is a reason to stop and look with a lens. Clean, then test with MT or PT. When a crack is confirmed, mark both ends with the date. This simple mark has more value than a photo."
+   ]
+  },
+  {
+   "id": "action",
+   "h2": "A crack is found: what to do in the first hours",
+   "paragraphs": [
+    "A good inspection order contains this plan before the team goes out:",
+    "**Stop holes** at the crack tip are a known first help. NDT must prove that the tip is inside the hole. If the tip lies outside, the crack continues, and everybody believes that it is stopped. Test the hole edge with penetrant or eddy current."
+   ],
+   "bullets": [
+    "phone number of the engineer who can close a lane, also at night,",
+    "the size or the member type which means \"call at once\",",
+    "photo with scale, sketch and exact position,",
+    "second test by another method or a second person,",
+    "search at the same detail on the other side and in the other spans,",
+    "decision: close, limit the load, drill a stop hole, or watch."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Who may test",
+   "paragraphs": [
+    "Bridge inspection has its own qualification under the national standards: team leaders need experience and courses. An NDT technician does not replace the team leader. He or she works for the leader, with a certificate in the method.",
+    "What we would ask from an NDT provider for bridges:",
+    "Certificates based on SNT-TC-1A belong to the employer [3]. Ask for the [written practice](https://atlantisndt.com/ndt-written-practice-development) if the job is critical. For procedures and technique sheets, a consultant at Level III can help; Atlantis NDT offers this as consulting."
+   ],
+   "table": {
+    "caption": "Questions before you hire",
+    "head": [
+     "Question",
+     "Good answer"
+    ],
+    "rows": [
+     [
+      "Which code is used for acceptance?",
+      "AASHTO/AWS bridge welding code for new welds, engineer's limit for service"
+     ],
+     [
+      "Did the technician test a similar detail before?",
+      "Yes, with example report"
+     ],
+     [
+      "Is there a sample with defects?",
+      "Yes, in the same thickness"
+     ],
+     [
+      "How is the position recorded?",
+      "Distance from a fixed point, photo, drawing"
+     ],
+     [
+      "Who reads the phased array files?",
+      "Named Level II or III, files stay with the owner"
+     ],
+     [
+      "Is climbing or rope access certified?",
+      "Yes, with rescue plan"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "records",
+   "h2": "Records: what must be readable in 30 years",
+   "paragraphs": [
+    "The federal request to search old files showed how weak many archives are. Keep for each member: steel grade with proof, weld map with numbers, date, method, procedure, name and level of the technician, result for **each** weld and raw data in an open format. \"All welds tested, no findings\" is not enough. In 2051, somebody will ask about weld 14.",
+    "A list of steel grades is also useful for daily work. If a truck hits a girder, the repair team must know within an hour whether it may heat or weld this steel. T-1 loses strength when it gets too hot."
+   ]
+  },
+  {
+   "id": "plan",
+   "h2": "A simple plan for a small bridge owner",
+   "paragraphs": [
+    "1. List bridges with two girders, ties, trusses, pins or T-1 steel.",
+    "2. Look for old NDT reports. Mark each member: tested, not tested, unknown.",
+    "3. Test the unknown butt welds in tension once with UT or phased array. This is the baseline.",
+    "4. Test pins every two to five years, depending on the result.",
+    "5. Do the hands-on inspection in good light and after cleaning.",
+    "6. Put cracks into one list for the whole network, with length and date.",
+    "7. Buy access and NDT in one package, because the lift is more expensive than the test.",
+    "Counties can share one contract for several bridges. A lift that is on site for a week can serve three small bridges. Send the list as a [request](/request-service) and ask for one price per bridge and one for the package."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What does \"fracture critical\" mean today?",
+   "a": "The newer term is nonredundant steel tension member, NSTM. It is a steel part in tension whose failure would probably lead to a collapse of the bridge or a part of it."
+  },
+  {
+   "q": "How often must such members be inspected?",
+   "a": "Usually every 24 months. With a low rating the interval is 6 or 12 months; under strict conditions it can be up to 48 months [1]."
+  },
+  {
+   "q": "Why wait 48 or 72 hours before testing a weld in T-1 steel?",
+   "a": "Hydrogen cracks can form after the weld is cold. The federal memo names 48 hours up to 2 inches and 72 hours above [2]."
+  },
+  {
+   "q": "Can visual inspection find cracks in butt welds?",
+   "a": "Only if they reach the surface. On the I-40 bridge, NDT found 12 cracked welds which visual inspection had missed [2]."
+  },
+  {
+   "q": "Which method is best for bridge pins?",
+   "a": "Ultrasonic testing from the end of the pin, compared with a sample pin."
+  },
+  {
+   "q": "Is radiography still used on bridges?",
+   "a": "Yes in fabrication shops. On bridges in service, ultrasonic methods are easier because no area must be closed for radiation."
+  }
+ ],
+ "related": [
+  {
+   "label": "Weld inspection guide",
+   "href": "/blog/weld-inspection-complete-guide"
+  },
+  {
+   "label": "Phased array testing guide",
+   "href": "/blog/phased-array-ultrasonic-testing-guide"
+  },
+  {
+   "label": "UT in lieu of radiography",
+   "href": "/blog/ultrasonic-testing-in-lieu-of-radiography"
+  },
+  {
+   "label": "Magnetic particle testing guide",
+   "href": "/blog/magnetic-particle-testing-complete-guide"
+  },
+  {
+   "label": "NDT services in Memphis",
+   "href": "/ndt-services/memphis-tn"
+  },
+  {
+   "label": "ACFM inspection through paint",
+   "href": "/blog/acfm-inspection-guide-crack-sizing-through-paint"
+  }
+ ],
+ "references": [
+  {
+   "title": "TxDOT Bridge Inspection Manual — Nonredundant steel tension member inspections",
+   "url": "https://www.txdot.gov/manuals/brg/ins/chapter-4-field-inspection-requirements-and-proced/section-7-nonredundant-steel-tension-member-inspec.html"
+  },
+  {
+   "title": "FHWA memorandum — NDT of fracture critical members fabricated from T-1 steel (13 December 2021)",
+   "url": "https://www.fhwa.dot.gov/bridge/NDT_FCM_Bridges_Fabricated_T1_Steel.pdf"
+  },
+  {
+   "title": "ASNT — Explaining employer-based certification programs (SNT-TC-1A)",
+   "url": "https://www.asnt.org/standards-publications/blog/employer-based-certification-programs"
+  }
+ ]
+}

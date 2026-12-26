@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { searchTitle } from '@/lib/seo-title';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowRight, CalendarDays, BookOpen, CheckCircle2, Scale, Wrench } from 'lucide-react';
@@ -14,7 +15,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const c = getCompareHub(params.slug); if (!c) return {};
   const url = `${BASE}/compare/${c.slug}`;
   return {
-    title: c.metaTitle, description: c.description, alternates: { canonical: url },
+    title: searchTitle(c.metaTitle), description: c.description, alternates: { canonical: url },
     openGraph: { title: c.title, description: c.description, url, type: 'article', modifiedTime: c.updated },
   };
 }

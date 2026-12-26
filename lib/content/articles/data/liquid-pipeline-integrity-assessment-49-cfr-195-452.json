@@ -1,0 +1,349 @@
+{
+ "slug": "liquid-pipeline-integrity-assessment-49-cfr-195-452",
+ "title": "Liquid Pipeline Integrity Assessments: What 49 CFR 195.452 Asks of Inspectors",
+ "metaTitle": "49 CFR 195.452 Integrity Assessments for Inspectors",
+ "description": "49 CFR 195.452 for inspectors: assessment methods and intervals, immediate, 60-day and 180-day repair conditions, dig verification and records.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Pipelines",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "**49 CFR 195.452** is the US federal rule for the integrity of hazardous liquid pipelines that could affect high consequence areas [1]. It asks the operator to assess each segment at intervals of **no more than five years** (68 months), by pig, pressure test, external corrosion direct assessment or another technology. It then sorts findings into **immediate, 60-day and 180-day repair conditions** [1]. For NDT technicians the rule matters in the ditch: their measurement of depth, length and cracks decides which class a finding belongs to, and thus how many days the operator has.",
+ "keyTakeaways": [
+  "- The normal maximum interval between assessments is 5 years, not to exceed 68 months.",
+  "- A loss of more than 80 percent of the wall is an immediate repair condition.",
+  "- Dents are judged by depth, position on the pipe, and any crack or metal loss in them.",
+  "- The operator must have enough information about a finding within 180 days after an assessment.",
+  "- A dig report with clear photos, clock position and tool data is legal evidence, not only a job sheet."
+ ],
+ "sections": [
+  {
+   "id": "who",
+   "h2": "Which pipelines are concerned",
+   "paragraphs": [
+    "The rule covers pipelines for hazardous liquids and carbon dioxide under Part 195 [2] that lie in a **high consequence area** or could affect one. These areas include towns and other places with many people, navigable waterways used by commercial traffic, and areas that are unusually sensitive, such as sources of drinking water.",
+    "\"Could affect\" is a wide term. A line may run outside a town, but a spill could flow down a ditch into a river that supplies it. Operators model this. For a contractor the consequence is simple: a remote field does not mean relaxed rules. Ask the client if the segment \"could affect an HCA\" and write the answer on the job sheet.",
+    "Gas transmission lines are under another part, 49 CFR 192, with other intervals and repair rules. Do not mix the tables. PHMSA explains the general idea of integrity assessment in a fact sheet [3]."
+   ]
+  },
+  {
+   "id": "methods",
+   "h2": "Four ways to assess a line",
+   "paragraphs": [
+    "The operator must choose a method that can find the threats of that line. For older pipe with low-frequency electric resistance welded seams, the method must be able to assess the seam [1]. A simple magnetic pig finds corrosion but can miss a crack along the seam. This is the most common technical mistake in plans: the tool is good, but it is blind for the actual threat.",
+    "Our guide to [pipeline inspection techniques](/blog/pipeline-inspection-techniques) compares the tools in detail."
+   ],
+   "table": {
+    "caption": "Assessment methods in the rule",
+    "head": [
+     "Method",
+     "Finds well",
+     "Limits"
+    ],
+    "rows": [
+     [
+      "In-line inspection with pigs",
+      "Metal loss, dents, with special tools cracks",
+      "Needs launchers, constant diameter, clean pipe"
+     ],
+     [
+      "Pressure test",
+      "Weakest place, also cracks",
+      "Shows only what fails, water must be disposed of"
+     ],
+     [
+      "External corrosion direct assessment",
+      "Outside corrosion and bad coating",
+      "Not for inside corrosion or cracks"
+     ],
+     [
+      "Other technology",
+      "Depends",
+      "Operator must notify PHMSA before use"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "intervals",
+   "h2": "Intervals and dates",
+   "paragraphs": [
+    "All limits are in 195.452 [1]. Exceptions exist, for example a longer interval with an engineering reason and notice to PHMSA. The day of **discovery** starts the clock. It is the day when the operator has adequate information that the condition exists, not the day when the ditch is open.",
+    "An example with our own dates: a pig run ends on 1 March. The preliminary report arrives on 20 March and shows a loss of 84 percent. The information is adequate, so discovery is on 20 March and the condition is immediate. The final report on 15 June shows a 7 percent dent at the bottom. For this one the clock starts on 15 June. The 180-day limit after the run would have ended on 28 August."
+   ],
+   "table": {
+    "caption": "Time limits in the integrity rule",
+    "head": [
+     "Event",
+     "Limit"
+    ],
+    "rows": [
+     [
+      "Next assessment of a segment",
+      "5 years, not more than 68 months"
+     ],
+     [
+      "Enough information about a condition (discovery)",
+      "Promptly, at most 180 days after the assessment"
+     ],
+     [
+      "Immediate repair condition",
+      "Reduce pressure or shut down until repaired"
+     ],
+     [
+      "60-day condition",
+      "Evaluate and repair within 60 days after discovery"
+     ],
+     [
+      "180-day condition",
+      "Evaluate and repair within 180 days after discovery"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "conditions",
+   "h2": "The repair conditions in plain language",
+   "paragraphs": [
+    "This is a short version for orientation. For pipes smaller than 12 inches, the dent limits use fixed depths, for example 0.250 inch in place of 2 percent. The text of the rule decides [1].",
+    "Look at the pattern. The top of the pipe is judged more strictly because dents there often come from machines, and machines leave gouges and cracks. Dents at the bottom come mostly from rocks, which also hold the dent in place."
+   ],
+   "table": {
+    "caption": "Repair conditions for liquid lines (summary)",
+    "head": [
+     "Class",
+     "Finding"
+    ],
+    "rows": [
+     [
+      "Immediate",
+      "Metal loss greater than 80 percent of nominal wall"
+     ],
+     [
+      "Immediate",
+      "Calculated burst pressure below the maximum operating pressure"
+     ],
+     [
+      "Immediate",
+      "Dent on the top (above 4 and 8 o'clock) with metal loss, crack or stress riser"
+     ],
+     [
+      "Immediate",
+      "Dent on the top deeper than 6 percent of the diameter"
+     ],
+     [
+      "60 days",
+      "Dent on the top deeper than 3 percent"
+     ],
+     [
+      "60 days",
+      "Dent on the bottom with metal loss, crack or stress riser"
+     ],
+     [
+      "180 days",
+      "Dent deeper than 2 percent at a girth or longitudinal seam weld"
+     ],
+     [
+      "180 days",
+      "Dent on the top deeper than 2 percent"
+     ],
+     [
+      "180 days",
+      "Dent on the bottom deeper than 6 percent"
+     ],
+     [
+      "180 days",
+      "General corrosion above 50 percent of the wall, or at crossings and girth welds"
+     ],
+     [
+      "180 days",
+      "Possible crack; corrosion of or along a seam weld; gouge deeper than 12.5 percent"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "math",
+   "h2": "From a ditch measurement to a class",
+   "paragraphs": [
+    "Two examples with our own numbers for a pipe of 20 inches with 0.312 inch nominal wall.",
+    "**Corrosion.** The gauge shows a minimum of 0.105 inch in the pit. The loss is 0.312 − 0.105 = 0.207 inch, thus 66 percent. This is not immediate through depth alone. Now the length counts. The engineer calculates the burst pressure with depth and axial length. If it is below the maximum operating pressure, the condition becomes immediate, although the depth is under 80 percent. So a technician who writes only the depth has done half of the job.",
+    "**Dent.** A dent at 2 o'clock has a depth of 0.70 inch. 0.70 divided by 20 is 3.5 percent. On the top of the pipe this is a 60-day condition. Then magnetic particle testing finds a crack of half an inch. The condition is now immediate. The class has changed through a test that takes ten minutes.",
+    "**Tolerance.** Suppose the pig reports 74 percent with a tolerance of plus or minus 10 percent. The real depth may be 84 percent. How the operator treats tolerance should be in its procedure. Report your own measurement with the error of your method, and let the engineer decide."
+   ]
+  },
+  {
+   "id": "ditch",
+   "h2": "Work in the ditch, step by step",
+   "paragraphs": [
+    "1. **Safety first.** Slope or shoring, gas measurement, exit, reduced pressure confirmed in writing.",
+    "2. **Find the right joint.** Measure from the reference weld. Compare the length of the joints upstream and downstream with the pig list.",
+    "3. **Record the coating** before it is removed: type, holes, water below, pH if required.",
+    "4. **Clean** to a grade that suits the test. Do not grind before the measurement.",
+    "5. **Draw a grid** with axial and clock position. Photograph it with a scale and arrow for flow.",
+    "6. **Measure the wall** near the feature with ultrasonics. Nominal wall on paper is often not the real wall.",
+    "7. **Map the corrosion** by laser, pit gauge or ultrasonic scan. Give maximum depth, length and width.",
+    "8. **Look for cracks** with magnetic particle testing in the full cleaned area, and in all dents.",
+    "9. **Size cracks** with phased array or diffraction if found. Do not guess.",
+    "10. **Report the same day** to the person named in the procedure.",
+    "The article on [corrosion mapping](/blog/corrosion-mapping-guide) explains the grid and the file format."
+   ],
+   "table": {
+    "caption": "Typical reasons why a dig must be repeated",
+    "head": [
+     "Reason",
+     "Prevention"
+    ],
+    "rows": [
+     [
+      "Wrong joint opened",
+      "Measure two joints in each direction"
+     ],
+     [
+      "No match with the pig data",
+      "Take GPS, clock position and distance to the weld"
+     ],
+     [
+      "Depth without length",
+      "Send a map, not one number"
+     ],
+     [
+      "Cracks not tested",
+      "Make MT a fixed step for each dent and seam"
+     ],
+     [
+      "Photos without scale",
+      "Use a tape and a board with the dig number"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "plan",
+   "h2": "Planning a dig program after a pig run",
+   "paragraphs": [
+    "A final report can list thousands of features. Only a few become digs. A sensible order looks like this:",
+    "1. **Immediate conditions** at once, with reduced pressure. The operator has to lower the pressure or shut the line until the repair [1].",
+    "2. **60-day conditions.** Permits for land, road and water decide the date, so begin with these on the first day.",
+    "3. **180-day conditions**, grouped by location. Two features within one long ditch cost less than two ditches.",
+    "4. **Verification digs.** Some features with small depth, only to test the accuracy of the pig.",
+    "An example with our own numbers: the report shows 2 immediate, 5 sixty-day and 18 one-hundred-eighty-day conditions. The operator adds 3 verification digs. That makes 28 ditches. With two ditch crews and three days for each site, the work needs 42 crew days for each crew. One NDT team can serve both crews only if their inspection days do not overlap. If they do, the ditch waits, and an open ditch with rented pumps costs far more than a second technician.",
+    "Weather belongs in the plan too. In the northern states frozen ground makes access easier and digging harder. In the Gulf Coast states high water can close a site for weeks. Neither changes the legal date by itself."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Which qualifications help",
+   "paragraphs": [
+    "The rule asks for persons qualified to evaluate the results and for a process that the operator can explain. It does not list a certificate for each method in the ditch. The contracts do: usually Level II in UT and MT, often phased array, and always operator qualification for covered tasks.",
+    "Three skills separate a good dig technician from an average one: a clean map, correct clock positions, and a call to the office when something does not fit. If your company wants to build such a team, a [Level III consultant](https://atlantisndt.com/consulting) can write the ditch procedure, and practical [UT and MT courses](https://atlantisndt.com/training) cover the methods."
+   ]
+  },
+  {
+   "id": "seam",
+   "h2": "The special problem of old seams",
+   "paragraphs": [
+    "Many liquid lines in the United States were built before 1970 with electric resistance welded pipe. The seam of low-frequency pipe can contain places without fusion, hook cracks and selective corrosion that follows the bond line like a knife cut.",
+    "In the ditch this means:",
+    "A groove of 30 percent depth beside the seam may be harmless. The same depth in the bond line can be the start of a rupture. This single difference is a good test question for a new technician."
+   ],
+   "bullets": [
+    "**Find the seam.** On old pipe it is flush and hard to see. Light etching or a magnetic particle test makes it visible.",
+    "**Never treat corrosion on the seam as normal corrosion.** The rule lists corrosion of or along a longitudinal seam weld as its own condition [1].",
+    "**Use ultrasonics with angle beams from both sides**, or phased array, because the flaw stands upright.",
+    "**Tell the engineer the pipe type.** The calculation for normal corrosion is not valid for a seam with low toughness."
+   ]
+  },
+  {
+   "id": "records",
+   "h2": "Records that survive an audit",
+   "paragraphs": [
+    "PHMSA inspectors ask for documents years later. A complete dig file has:",
+    "Compare predicted and measured values for each dig in one table. After 10 to 20 digs you see if the pig reads too deep or too shallow. This table is the cheapest improvement of the next assessment. Free [report templates by method](/blog/ndt-report-templates-by-method) give a starting point."
+   ],
+   "bullets": [
+    "Dig number, line, station, GPS position, date and names.",
+    "Pig run and feature number, predicted depth and length.",
+    "Measured depth, length, width, clock position, wall next to the feature.",
+    "Instrument, probe, calibration block and calibration dates.",
+    "Result of MT and any crack sizing.",
+    "Decision of the engineer with pressure calculation.",
+    "Repair type, new coating, date of backfill."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How often must a hazardous liquid pipeline be assessed?",
+   "a": "Segments that could affect a high consequence area need a new assessment within five years, not more than 68 months [1]."
+  },
+  {
+   "q": "Is 80 percent metal loss always immediate?",
+   "a": "A loss of more than 80 percent of the nominal wall is an immediate repair condition [1]. A smaller loss can be immediate too if the calculated burst pressure is too low."
+  },
+  {
+   "q": "Does the rule apply to gas pipelines?",
+   "a": "No. Gas lines are under 49 CFR Part 192."
+  },
+  {
+   "q": "Is a pressure test better than a pig?",
+   "a": "It proves strength on one day and finds the weakest place, including cracks. It gives no list of smaller defects. Many operators use both at different times."
+  },
+  {
+   "q": "Who decides the repair class?",
+   "a": "The operator. The technician supplies measurements, and the engineer applies the rule."
+  },
+  {
+   "q": "Does the rule include carbon dioxide lines?",
+   "a": "Part 195 covers carbon dioxide pipelines as well [2]. See our [guide to CO2 pipelines](/blog/co2-pipeline-inspection-carbon-capture-ndt) for the special points."
+  }
+ ],
+ "related": [
+  {
+   "label": "Pipeline inspection techniques",
+   "href": "/blog/pipeline-inspection-techniques"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "Hydrogen pipeline inspection",
+   "href": "/blog/hydrogen-pipeline-ndt-inspection-guide"
+  },
+  {
+   "label": "Ultrasonic testing vs magnetic flux leakage",
+   "href": "/compare/ultrasonic-testing-vs-magnetic-flux-leakage"
+  }
+ ],
+ "references": [
+  {
+   "title": "LII / eCFR — 49 CFR 195.452, Pipeline integrity management in high consequence areas",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.452"
+  },
+  {
+   "title": "eCFR — 49 CFR Part 195, Transportation of Hazardous Liquids by Pipeline",
+   "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-195"
+  },
+  {
+   "title": "PHMSA Fact Sheet — Integrity Assessment",
+   "url": "https://primis.phmsa.dot.gov/stakeholder-comms/factsheets/fsintegrityassessment"
+  }
+ ]
+}

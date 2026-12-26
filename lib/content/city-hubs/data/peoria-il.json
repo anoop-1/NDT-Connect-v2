@@ -1,0 +1,454 @@
+{
+ "slug": "peoria-il",
+ "city": "Peoria",
+ "region": "Illinois",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Peoria, Illinois: Castings, Machine Welds and Ethanol Plants",
+ "metaTitle": "NDT Services in Peoria, IL | Castings, Welds, Ethanol",
+ "description": "NDT services in Peoria, Illinois: castings and welds for heavy machinery, ethanol plant integrity in Pekin, chemical plants in Mapleton, local jobs and pay.",
+ "quickAnswer": "NDT in Peoria, Illinois has two very different halves. The first is **heavy machinery**: castings, gears, shafts and welded frames for Caterpillar and its suppliers, with plants in East Peoria, Mapleton and Morton [1]. The second is **process industry** along the Illinois River: ethanol in Pekin, and chemical and starch plants in Mapleton [2]. A posting for Peoria asked for an inspector with **API 510, 570 and 653** to serve ethanol plants, with three weeks of travel and one week at home [3]. A Level II post by TEAM in nearby Decatur gave **$58,240 to $70,720** a year [4].",
+ "keyFacts": [
+  {
+   "label": "Machine building sites",
+   "value": "East Peoria, Mapleton, Morton [1]"
+  },
+  {
+   "label": "Mapleton plants",
+   "value": "Evonik, Arxada, Caterpillar foundry, Ingredion [2]"
+  },
+  {
+   "label": "Pekin ethanol output",
+   "value": "51.8 million gallons in the second quarter of 2026 [5]"
+  },
+  {
+   "label": "API inspector posting",
+   "value": "API 510, 570 and 653, three weeks out, one week home [3]"
+  },
+  {
+   "label": "Level II pay nearby",
+   "value": "$58,240 to $70,720 a year, Decatur [4]"
+  }
+ ],
+ "industries": [
+  "Heavy machinery",
+  "Foundries",
+  "Ethanol and grain processing",
+  "Chemicals",
+  "Power"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "Two markets in one river valley",
+   "paragraphs": [
+    "Peoria is known for yellow machines. Caterpillar moved its headquarters away, but the manufacturing stayed. In July 2026 the company announced up to **$10 million** for workforce training in Illinois and named East Peoria, Mapleton, Morton, Pontiac and Decatur as places with production [1].",
+    "The two halves need different people. A factory inspector works with drawings, sample plans and thousands of equal parts. A plant inspector works with old equipment, codes and corrosion rates. A company which wants to serve both should not send the same person to both without training.",
+    "**Decatur**, about 80 miles to the southeast, is the next industrial place. Our [Decatur page](/ndt-services/decatur-il) covers grain processing there. Peoria's own strength is machines."
+   ],
+   "table": {
+    "caption": "NDT customers around Peoria",
+    "head": [
+     "Customer",
+     "Parts or equipment",
+     "Typical NDT"
+    ],
+    "rows": [
+     [
+      "Machine and engine makers",
+      "Frames, booms, crankshafts, gears",
+      "MT, UT, PAUT, VT"
+     ],
+     [
+      "Foundry in Mapleton [2]",
+      "Engine blocks and other castings",
+      "UT, MT, RT, visual"
+     ],
+     [
+      "Suppliers and job shops",
+      "Forgings, weldments, cylinders",
+      "MT, PT, UT"
+     ],
+     [
+      "Ethanol and starch plants",
+      "Tanks, vessels, dryers, piping",
+      "UT, API visual, PT, eddy current"
+     ],
+     [
+      "Chemical plants in Mapleton [2]",
+      "Reactors, exchangers, piping",
+      "UT, PT, tube testing"
+     ],
+     [
+      "Bridges, locks and cranes",
+      "Steel structures",
+      "UT, MT, visual"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "casting",
+   "h2": "Testing iron and steel castings",
+   "paragraphs": [
+    "A foundry gives the inspector two questions: is the part free of serious defects, and is the material right?",
+    "The last line is less known and very useful. In **ductile iron**, graphite forms small balls. If the treatment of the melt fails, the graphite takes a different form, and the part loses strength. No crack is visible. But the sound velocity drops. So a simple measurement of time and thickness can sort good parts from bad ones in seconds.",
+    "An example with our own numbers: the part is 2.000 inches thick. In good ductile iron the sound needs about 18 microseconds for the way there and back. A bad part of the same thickness may need more than 19. A gauge with a fixed limit makes the decision without a specialist. The limit must come from your own test pieces, checked under the microscope, and not from a book.",
+    "**Coarse grain** in thick castings scatters sound. Use a lower frequency, such as 1 or 2 MHz, and test from two sides. If the back wall echo disappears, do not write \"no indication\". Write \"not testable from this side\"."
+   ],
+   "table": {
+    "caption": "Common casting defects and how to find them",
+    "head": [
+     "Defect",
+     "Where it forms",
+     "Method"
+    ],
+    "rows": [
+     [
+      "Shrinkage",
+      "Thick sections, junctions",
+      "UT, RT, computed tomography for samples"
+     ],
+     [
+      "Gas holes",
+      "Near the top surface",
+      "Visual, UT, RT"
+     ],
+     [
+      "Sand and slag inclusions",
+      "Upper side, gates",
+      "MT after machining, UT"
+     ],
+     [
+      "Cold shut",
+      "Thin walls, where flows meet",
+      "Visual, MT, PT"
+     ],
+     [
+      "Hot tears",
+      "Corners and ribs",
+      "MT, PT"
+     ],
+     [
+      "Wrong graphite form",
+      "Whole part",
+      "Sound velocity, microscope"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "shafts",
+   "h2": "Crankshafts, gears and hardened parts",
+   "paragraphs": [
+    "Parts that turn or carry load under repetition fail by fatigue. The crack starts at the surface, so magnetic particle testing is the main method.",
+    "Bath concentration and lamp intensity must be checked on a schedule. The [MT guide](/blog/magnetic-particle-testing-complete-guide) describes the method. The article on [UV lamp intensity](/blog/uv-a-lamp-intensity-and-ambient-light-log) shows a simple record."
+   ],
+   "bullets": [
+    "**Wet fluorescent MT** on a bench with head shot and coil finds cracks in two directions.",
+    "**Demagnetize** after testing. A magnetized gear collects chips and destroys a bearing.",
+    "**Grinding burns** do not show in MT until they crack. Acid etching or Barkhausen noise shows them earlier.",
+    "**Hardness depth** after induction hardening can be measured by ultrasonic backscatter or by cutting samples.",
+    "**Eddy current** with an encircling coil sorts wrong heat treatment at line speed."
+   ],
+   "table": {
+    "caption": "Example of a daily start check on an MT bench (our own layout)",
+    "head": [
+     "Check",
+     "Accept if",
+     "If not"
+    ],
+    "rows": [
+     [
+      "Settling test",
+      "Within the range of the procedure",
+      "Add or thin the bath"
+     ],
+     [
+      "Known crack part",
+      "All marked cracks visible",
+      "Stop, find the cause"
+     ],
+     [
+      "UV-A at the part",
+      "At or above the required value",
+      "Clean or replace the lamp"
+     ],
+     [
+      "Room light",
+      "Below the limit",
+      "Close the curtain"
+     ],
+     [
+      "Ammeter",
+      "Compared within the interval",
+      "Lock the bench"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "welds",
+   "h2": "Machine frames and structural welds",
+   "paragraphs": [
+    "A large machine frame can have several hundred feet of weld. Nobody tests all of it with ultrasonics. The plan selects joints where a crack would matter, and controls the process for the rest.",
+    "Caterpillar once looked for an engineer for NDT research in **Mossville**, just north of Peoria. The post, now closed, lists the methods used on welds there: ultrasonic, phased array, magnetic particle, penetrant and visual. It also mentions weld inspection plans for critical joints [6].",
+    "What a good weld plan contains:",
+    "1. **Classes of joints** by consequence, not by size.",
+    "2. **Method for each class**, with acceptance limits in numbers.",
+    "3. **Sample rate**, and what happens after a bad result.",
+    "4. **Penetration checks** on partial-penetration joints by phased array, because the drawing depth is often not reached.",
+    "5. **Cut-ups** at regular intervals, to compare the scan with the real weld.",
+    "6. **Feedback** to the welder on the same shift.",
+    "Point 6 decides the value of the test. A result after two weeks is a statistic. A result after two hours changes the next weld. For field repairs of machines, buckets and booms, visual and MT are normally enough. The [weld inspection guide](/blog/weld-inspection-complete-guide) has the basics."
+   ]
+  },
+  {
+   "id": "ethanol",
+   "h2": "Ethanol in Pekin: a different kind of inspection",
+   "paragraphs": [
+    "**Alto Ingredients** runs its Pekin campus about ten miles south of Peoria. It produced 51.8 million gallons in the second quarter of 2026 and sold 45,200 tons of CO2 in the same time [5]. In August 2026 the company settled a long legal case about warm water discharges to the Illinois River. It must pay a civil penalty of $75,000 and give $125,000 for wetland work, without admitting the violations [7].",
+    "Ethanol plants have special damage forms:",
+    "**Molecular sieves** deserve attention. They change pressure many times a day. A vessel which was calculated for steady pressure can get fatigue cracks at nozzles and supports. Ask for the number of cycles since start, and compare it with the design.",
+    "The company has also looked at storing its CO2 underground. In 2024 it named more than **600,000 metric tons** a year as a byproduct of its ethanol production and a letter of intent with a storage company [8]. If such a project is built, pipeline and well inspection follow. Our article on [CO2 pipelines](/blog/co2-pipeline-inspection-carbon-capture-ndt) explains the tests."
+   ],
+   "table": {
+    "caption": "Damage in ethanol plants",
+    "head": [
+     "Equipment",
+     "Damage",
+     "Test"
+    ],
+    "rows": [
+     [
+      "Ethanol tanks and piping in carbon steel",
+      "Stress corrosion cracking near welds",
+      "Wet fluorescent MT, PAUT"
+     ],
+     [
+      "Fermenters and beer lines",
+      "Pitting, corrosion by cleaning acid",
+      "Visual, PT, UT"
+     ],
+     [
+      "Sulfuric acid lines",
+      "Fast attack at bends and valves",
+      "UT grid, profile RT"
+     ],
+     [
+      "Dryers",
+      "Cracks at rings and rollers",
+      "MT, UT"
+     ],
+     [
+      "Molecular sieve vessels",
+      "Fatigue by pressure swings",
+      "UT and MT at nozzles"
+     ],
+     [
+      "CO2 lines",
+      "Carbonic acid corrosion when wet",
+      "UT at low points"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "chemical",
+   "h2": "Mapleton: four plants on one road",
+   "paragraphs": [
+    "Mapleton has only about 250 residents, but four industrial plants along US Route 24: Evonik, Arxada, the Caterpillar foundry and Ingredion [2]. For an inspection company this is a rare advantage. One crew can serve several customers without a long drive.",
+    "Useful services for a group like this:",
+    "Each owner still needs its own reports, own safety training and own confidentiality. But travel cost can be shared if the dates match, and this can be a real saving for small jobs."
+   ],
+   "bullets": [
+    "a shared calendar of shutdowns, so that a crew stays two weeks instead of two days,",
+    "tube testing for exchangers from several plants in a row,",
+    "relief valve and tank inspection in summer,",
+    "thickness routes in autumn, before the cold,",
+    "training of operators in simple visual checks."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Jobs, pay and training",
+   "paragraphs": [
+    "**PROtect** advertised for an API inspector in Peoria. The person needs API 510, 570 and 653, and inspects vessels, piping and tanks at ethanol plants across the Midwest with UT, MT, PT, leak testing and visual. The normal rhythm is three weeks of travel and one week off [3].",
+    "**TEAM** advertised on 25 August 2026 for a Level II technician in Decatur, with RT, MT, PT, UT and VT. Because Illinois requires pay in job ads, there is a number: **$58,240 to $70,720** a year plus benefits [4]. This works out to $28 to $34 an hour for 2,080 hours, before overtime.",
+    "Radiographers need the state exam and card in Illinois. Employers in both halves accept training under a [written practice](https://atlantisndt.com/ndt-written-practice-development). If your company has none, start with our [guide to the written practice](/blog/snt-tc-1a-written-practice-guide). Courses are available from [Atlantis NDT](https://atlantisndt.com/training)."
+   ],
+   "table": {
+    "caption": "Two ways to work in NDT near Peoria",
+    "head": [
+     "Question",
+     "Factory",
+     "Field and plant"
+    ],
+    "rows": [
+     [
+      "Home every night",
+      "Usually yes",
+      "Often no"
+     ],
+     [
+      "Standard",
+      "SNT-TC-1A practice of the employer",
+      "SNT-TC-1A plus API"
+     ],
+     [
+      "Methods",
+      "MT, UT, eddy current",
+      "UT, MT, PT, RT"
+     ],
+     [
+      "Overtime",
+      "With production",
+      "High in shutdowns"
+     ],
+     [
+      "Next step",
+      "Level III, quality engineer",
+      "API inspector"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "river",
+   "h2": "Bridges, locks and barges",
+   "paragraphs": [
+    "The Illinois River divides Peoria from East Peoria, so bridges matter daily. River work includes steel bridges, lock gates, grain loading towers, barge hulls and dock cranes.",
+    "Winter ice and spring floods set the calendar. The best time for river structures is from July to October, when the water is low."
+   ],
+   "bullets": [
+    "**Fatigue details** on older steel bridges need a close visual inspection and MT or eddy current at suspect welds.",
+    "**Pins and hanger plates** can be tested from the end with ultrasonics, without removal.",
+    "**Barge hulls** need thickness readings on a grid, usually in a dry dock.",
+    "**Grain elevators** hold dust that can explode. Use instruments approved for the area, and never grind for surface preparation without a permit."
+   ]
+  },
+  {
+   "id": "calendar",
+   "h2": "A test calendar for the year",
+   "paragraphs": [
+    "Plants and factories around Peoria have different quiet times. Whoever knows them gets better prices."
+   ],
+   "bullets": [
+    "**January to March:** factories inspect cranes, presses and test benches. Field work suffers from ice.",
+    "**April and May:** many ethanol plants stop for their spring cleaning. Book early.",
+    "**June to August:** tanks, bridges and roofs. Heat limits work in vessels.",
+    "**September and October:** second round of plant shutdowns, before and around harvest.",
+    "**November and December:** calibration, exams, eye tests, renewal of procedures."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "Choosing a provider in the Peoria area",
+   "paragraphs": [
+    "First decide which half you belong to. Then ask:",
+    "1. Which parts or plants like ours did you test in the last year?",
+    "2. Can you test at our site, or must we send parts?",
+    "3. How many parts a shift, with how many people?",
+    "4. How do you prove that your method finds our critical defect size?",
+    "5. Who signs, and to which standard?",
+    "6. For plants: which API certificates does the person on site hold?",
+    "For production parts, ask for a **trial with known defects**. Mix ten good and five bad parts, and do not tell the provider how many are bad. The result shows more than any certificate.",
+    "An independent [Level III consultant](https://atlantisndt.com/consulting) can build the test plan and the reference parts. Price ranges are in the [cost guide](/blog/ndt-inspection-cost-guide). To compare offers, send one description through our [request form](/request-service). It should name the material, the size, the quantity and the acceptance limit."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What NDT methods are used most in Peoria?",
+   "a": "Magnetic particle and ultrasonic testing for castings, shafts and welds, and ultrasonic thickness with API inspection in ethanol and chemical plants."
+  },
+  {
+   "q": "Which industrial plants are in Mapleton, Illinois?",
+   "a": "Four plants stand along US Route 24: Evonik, Arxada, a Caterpillar foundry and Ingredion [2]."
+  },
+  {
+   "q": "How much does a Level II technician earn in central Illinois?",
+   "a": "A TEAM posting of 25 August 2026 for Decatur gave $58,240 to $70,720 a year plus benefits [4]."
+  },
+  {
+   "q": "Which certificates do ethanol plant inspectors need?",
+   "a": "The Peoria posting required API 510, 570 and 653 together with NDT experience [3]."
+  },
+  {
+   "q": "Can ultrasonics check the quality of ductile iron?",
+   "a": "Yes. Sound velocity falls when the graphite form is wrong. The limit must be set with own reference pieces."
+  },
+  {
+   "q": "Is there still machine production around Peoria?",
+   "a": "Yes. Caterpillar named East Peoria, Mapleton and Morton among its Illinois manufacturing places in July 2026 [1]."
+  }
+ ],
+ "related": [
+  {
+   "label": "Magnetic particle testing guide",
+   "href": "/blog/magnetic-particle-testing-complete-guide"
+  },
+  {
+   "label": "Written practice guide",
+   "href": "/blog/snt-tc-1a-written-practice-guide"
+  },
+  {
+   "label": "CO2 pipeline inspection",
+   "href": "/blog/co2-pipeline-inspection-carbon-capture-ndt"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Decatur",
+   "href": "/ndt-services/decatur-il"
+  },
+  {
+   "name": "Joliet",
+   "href": "/ndt-services/joliet-il"
+  },
+  {
+   "name": "Chicago",
+   "href": "/ndt-services/chicago-il"
+  }
+ ],
+ "references": [
+  {
+   "title": "Advanced Manufacturing — Caterpillar invests in Illinois manufacturing workforce (31 July 2026)",
+   "url": "https://www.advancedmanufacturing.org/news-desk/caterpillar-invests-millions-into-illinois-manufacturing/article_f624fb6c-e4e2-4b4c-a832-79ad4d5b7394.html"
+  },
+  {
+   "title": "Wikipedia — Mapleton, Illinois",
+   "url": "https://en.wikipedia.org/wiki/Mapleton,_Illinois"
+  },
+  {
+   "title": "Teal — PROtect, API Inspector 510, 570, 653, Peoria IL",
+   "url": "https://www.tealhq.com/job/api-inspector_7ea1a94d542d2acab305a15b49d7afe47f6c5"
+  },
+  {
+   "title": "Illinois JobLink — TEAM, NDE Level II Technician, Decatur IL (25 August 2026)",
+   "url": "https://illinoisjoblink.illinois.gov/jobs/13678246"
+  },
+  {
+   "title": "Finviz — Alto Ingredients second quarter 2026 results",
+   "url": "https://finviz.com/news/377958/alto-ingredients-inc-reports-second-quarter-2026-results"
+  },
+  {
+   "title": "Peoria.org jobs — Caterpillar, Nondestructive Testing Research Engineer, Mossville IL",
+   "url": "https://jobs.peoria.org/companies/caterpillar/jobs/30376166-nondestructive-testing-research-engineer"
+  },
+  {
+   "title": "Prairie Rivers Network — Settlement over the Pekin ethanol plants (August 2026)",
+   "url": "https://prairierivers.org/front-page/2026/08/settlement-resolves-eight-year-fight-over-pekin-ethanol-plants-illinois-river-pollution/"
+  },
+  {
+   "title": "WCBU — Alto Ingredients plans carbon storage near Pekin (11 March 2024)",
+   "url": "https://www.wcbu.org/local-news/2024-03-11/alto-ingredients-plans-major-carbon-sequestration-project-near-pekin-campus"
+  }
+ ]
+}

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { searchTitle } from '@/lib/seo-title';
 import { notFound } from 'next/navigation';
 import { ArticleView } from '@/components/articles/ArticleView';
 import { inSection, getPageHub } from '@/lib/content/page-hubs';
@@ -10,7 +11,7 @@ export function generateStaticParams() { return inSection('certifications').map(
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const p = getPageHub(`/certifications/${params.slug}`); if (!p) return {};
   const url = `${BASE}${p.path}`;
-  return { title: p.metaTitle, description: p.description, alternates: { canonical: url }, authors: [{ name: p.author.name, url: p.author.url }],
+  return { title: searchTitle(p.metaTitle), description: p.description, alternates: { canonical: url }, authors: [{ name: p.author.name, url: p.author.url }],
     openGraph: { title: p.title, description: p.description, url, type: 'article', publishedTime: p.published, modifiedTime: p.updated, authors: [p.author.name] } };
 }
 

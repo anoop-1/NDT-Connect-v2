@@ -1,0 +1,412 @@
+{
+ "slug": "pocatello-id",
+ "city": "Pocatello",
+ "region": "Idaho",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Pocatello, Idaho: Phosphate Plants, Acid Corrosion and NRC Rules",
+ "metaTitle": "NDT Services in Pocatello, ID | Acid Plants, NRC",
+ "description": "NDT in Pocatello, Idaho: phosphoric acid equipment at the Simplot Don Plant, the EPA settlement and its deadlines, NRC radiography rules and local new projects.",
+ "quickAnswer": "The most important NDT customer in the Pocatello area is Simplot's **Don Plant**, which makes phosphoric acid and fertilizer. Under a 2023 federal settlement, the company must carry out about **$150 million** of waste measures and end the use of its cooling towers by **June 27, 2026** [1]. Acid, gypsum slurry and rubber-lined steel make inspection here different from refinery work. Radiography with isotopes is licensed directly by the **NRC**, since Idaho is not an Agreement State [2]. New work may come from a proposed data center and a drone battery plant [3].",
+ "keyFacts": [
+  {
+   "label": "Main plant",
+   "value": "Simplot Don Plant: phosphoric acid and fertilizer [1]"
+  },
+  {
+   "label": "Settlement",
+   "value": "July 11, 2023; $1.5M penalty; about $150M waste measures [1]"
+  },
+  {
+   "label": "Cooling change",
+   "value": "Towers out of use by June 27, 2026, ponds instead [1]"
+  },
+  {
+   "label": "New projects",
+   "value": "Data center proposal at former Hoku site, battery plant [3]"
+  },
+  {
+   "label": "Unemployment",
+   "value": "3.9 percent in the region report of May 2026 [3]"
+  },
+  {
+   "label": "Isotope radiography",
+   "value": "NRC license [2]"
+  }
+ ],
+ "industries": [
+  "Phosphate fertilizer and acids",
+  "Rail and logistics",
+  "Batteries and data centers",
+  "Food processing",
+  "Nuclear research supply"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "A small market with difficult corrosion",
+   "paragraphs": [
+    "Pocatello has no refinery and no shipyard. It has a railway history, a university, food plants along the Snake River and a phosphate industry that uses ore from southeast Idaho. The NDT market is small, and most special crews drive in from Salt Lake City, about 165 miles south, or from Boise and Idaho Falls.",
+    "For a customer, the lesson is to plan early. If a crew comes from Utah, two small jobs on one trip cost far less than two trips."
+   ],
+   "table": {
+    "caption": "Where NDT is needed around Pocatello",
+    "head": [
+     "Customer",
+     "Equipment",
+     "Methods"
+    ],
+    "rows": [
+     [
+      "Phosphoric acid and fertilizer",
+      "Reactors, evaporators, tanks, slurry pipe",
+      "UT, spark test, PT, visual"
+     ],
+     [
+      "Sulfuric acid units",
+      "Towers, coolers, steam drums",
+      "UT, eddy current, PT"
+     ],
+     [
+      "Railway and trucks",
+      "Frames, axles, couplers",
+      "MT, UT"
+     ],
+     [
+      "Food plants in the valley",
+      "Boilers, stainless vessels, ammonia cooling",
+      "UT, PT, visual"
+     ],
+     [
+      "New buildings",
+      "Structural steel, pipe",
+      "CWI visual, UT, MT"
+     ],
+     [
+      "Gas pipelines",
+      "Welds, digs",
+      "RT, PAUT, MT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "donplant",
+   "h2": "What the settlement tells an inspector",
+   "paragraphs": [
+    "The Environmental Protection Agency and the Department of Justice published the agreement with J.R. Simplot on July 11, 2023. Its content, in short [1]:",
+    "For inspection these points mean physical work: new liners, new pumps, new pipelines for water and slurry, demolition around old towers, and new measuring points. New plastic pipe and liners need **their own tests**: spark test, vacuum box and air channel test on liner welds, and visual checks of fusion joints. An inspector with steel experience only is not prepared for this.",
+    "We do not know the present state of each item. Ask the plant about it before you make an offer."
+   ],
+   "bullets": [
+    "Civil penalty of **$1.5 million**.",
+    "About **$150 million** for measures in handling waste.",
+    "About **$108 million** set aside for closing and long care of the gypsum stack.",
+    "The gypsum stack had been lined in 2017.",
+    "Cooling towers that release fluoride go out of use by **June 27, 2026** and cooling ponds take over. Fluoride emissions fall by 84 percent."
+   ]
+  },
+  {
+   "id": "acid",
+   "h2": "How wet phosphoric acid damages equipment",
+   "paragraphs": [
+    "In the usual wet process, phosphate rock reacts with sulfuric acid. The result is phosphoric acid and gypsum. The acid carries fluoride, chloride and sand-like solids.",
+    "**The most important rule:** a rubber-lined tank does not fail evenly. It holds full thickness for years, then loses it in weeks at one point. So an average corrosion rate from ten thickness points says nothing. The lining must be inspected from the inside at each stop, and outside UT is only the second line of defense.",
+    "**The spark test** uses a voltage that fits the lining thickness. Too low finds nothing, too high burns a hole into good rubber. Write voltage, lining type and age into the record, since old rubber conducts differently."
+   ],
+   "table": {
+    "caption": "Damage in a phosphoric acid plant and how to find it",
+    "head": [
+     "Damage",
+     "Place",
+     "Suitable test"
+    ],
+    "rows": [
+     [
+      "Rubber lining loose or cut",
+      "Tanks, reactors, pipe",
+      "Visual, spark test, tapping, hardness of rubber"
+     ],
+     [
+      "Steel attack behind the lining",
+      "Below a small lining hole",
+      "UT from outside in a close grid"
+     ],
+     [
+      "Erosion with corrosion",
+      "Agitator blades, pump casings, elbows",
+      "UT, 3D measure, visual"
+     ],
+     [
+      "Pits in stainless and nickel alloys",
+      "Evaporators, exchangers",
+      "PT, eddy current, visual"
+     ],
+     [
+      "Cracks at welds of agitators",
+      "Shafts, blades",
+      "PT, MT, UT"
+     ],
+     [
+      "Graphite tube cracks",
+      "Acid evaporators",
+      "Pressure test, visual"
+     ],
+     [
+      "Gypsum scale",
+      "Pipe, filters",
+      "Visual, temperature, sometimes RT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sulfuric",
+   "h2": "Sulfuric acid units and steam",
+   "paragraphs": [
+    "Phosphate plants often make their own sulfuric acid from sulfur and use the heat for steam. This gives a second group of tests:",
+    "1. **Acid towers and pipe** in carbon steel, cast iron or special stainless. Flow speed decides. Check elbows, reducers and the pipe behind control valves.",
+    "2. **Acid coolers.** A small tube leak dilutes acid with water and makes it far more aggressive. Eddy current at each large stop.",
+    "3. **Economizers and boilers.** Cold ends collect acid from the gas. UT on tubes and visual checks of fins.",
+    "4. **Ducts** with thin walls. A grid of UT points and thermography for hot spots.",
+    "5. **Storage tanks.** Concentrated acid in carbon steel makes hydrogen, which runs up along the wall and cuts grooves. Look above manways and side nozzles, not only at the floor.",
+    "Before entry, talk to the acid people. Residue under scale can still burn after washing."
+   ]
+  },
+  {
+   "id": "gypsum",
+   "h2": "Slurry lines, pumps and the gypsum stack",
+   "paragraphs": [
+    "Gypsum leaves the filters as a thick slurry and travels by pipe to the stack. This line is one of the hardest places for a pipe in the whole plant, because the solids grind and the acid water corrodes at the same time.",
+    "Three simple habits make inspection of slurry lines useful:",
+    "1. **Measure around the pipe, not at one point.** Solids slide along the bottom, so the loss at six o'clock may be five times that at twelve. Take at least eight positions around the pipe.",
+    "2. **Turn the pipe.** With flanged sections a quarter turn at a planned time gives extra life. Mark the old bottom with paint so that everyone knows the history.",
+    "3. **Follow the pump.** When a pump wears, flow changes and solids settle. A new wear place on the pipe is often a message about the pump.",
+    "**An example with our own numbers.** A steel section starts with 0.500 inch and has 0.410 inch at the bottom after 14 months. The loss is 0.090 inch, or about 0.077 inch a year. If the limit is 0.250 inch, there are about 25 months left on paper. For slurry we would plan the turn at half of this time, since wear is rarely steady.",
+    "Plastic pipe cannot be judged with a normal steel probe. Low-frequency ultrasonic gauges for plastic exist, but the sound speed must be set on a cut piece of the same pipe."
+   ]
+  },
+  {
+   "id": "jobs",
+   "h2": "Who is hired at the plant",
+   "paragraphs": [
+    "A posting for a **maintenance technician** at the Don Plant is one public sign of what the plant needs [4]. Mechanics, welders and pipe fitters in the plant see damage first. NDT technicians who work well with them find more than with any instrument.",
+    "Useful cards for this area:",
+    "A young person in Pocatello usually starts at a plant or fabrication shop, or drives to Salt Lake City for a course. Our [list of NDT schools](/blog/ndt-schools-and-college-programs-usa) shows programs in Utah and elsewhere. Theory can also be learned online with Atlantis NDT before the first practical week."
+   ],
+   "bullets": [
+    "**Rubber lining inspector** experience or coating inspector training.",
+    "**UT Level II** with corrosion mapping.",
+    "**API 510, 570 and 653** for vessels, pipe and tanks, if you want to lead.",
+    "**CWI** for new steel and pipe.",
+    "**MSHA or OSHA training**, depending on the place. Mines and some mills need MSHA papers."
+   ]
+  },
+  {
+   "id": "new",
+   "h2": "New projects: a data center and batteries",
+   "paragraphs": [
+    "The Idaho Department of Labor wrote in May 2026 about two projects [3]. A company proposed to turn the never finished **Hoku** polysilicon plant into a data center with 100 megawatts and an investment of **$2.26 billion**, with 140 to 400 construction jobs and 150 to 300 permanent jobs. A public hearing was planned for May 14; we have not confirmed the result. **Titan Batteries** opened a head office and plant for drone battery packs.",
+    "What this can mean for NDT:",
+    "A proposal is not an order. We would not hire people on this basis, but would introduce ourselves to the general contractors."
+   ],
+   "bullets": [
+    "A data center has kilometres of cooling water pipe. Weld maps, visual tests and sample radiography or phased array are usual. See our [data center piping guide](/blog/data-center-piping-weld-inspection-ndt).",
+    "Old steel on the Hoku site has stood for years. Before new use, it needs a condition survey: thickness, bolts, weld quality, missing papers.",
+    "Battery packs need checks of small welds by resistance, pull tests and X-ray."
+   ]
+  },
+  {
+   "id": "radiation",
+   "h2": "Radiography in Idaho: NRC and not the state",
+   "paragraphs": [
+    "Idaho has no agreement with the NRC for radioactive materials. A company that uses iridium or selenium sources needs an **NRC license** or works here under the reciprocity rules with a license from an Agreement State [2]. X-ray machines are a state matter under Idaho's radiation rules [5].",
+    "Practical points for crews from Utah or Wyoming:",
+    "Our [reciprocity guide](/blog/radiography-license-reciprocity-by-state) lists deadlines and fees by state."
+   ],
+   "bullets": [
+    "Utah is an Agreement State. A Utah license alone is not enough. File for reciprocity with the NRC before the job.",
+    "Take the proof into the truck. Clients ask at the gate.",
+    "Two qualified people are necessary for work outside a permanent room [6].",
+    "Exposures near the railway or Interstate 15 need a plan for the barrier."
+   ]
+  },
+  {
+   "id": "winter",
+   "h2": "Height, cold and wind",
+   "paragraphs": [
+    "Pocatello lies at about 4,460 feet. Winter nights are often far below freezing, and wind in the valley is strong. This has effects on tests:",
+    "Put a weather day in every winter offer. A price without one is a guess."
+   ],
+   "table": {
+    "caption": "Weather and test quality",
+    "head": [
+     "Method",
+     "Problem",
+     "What helps"
+    ],
+    "rows": [
+     [
+      "PT",
+      "Penetrant slow below about 40 °F",
+      "Low-temperature products, heating, test sample at the same temperature"
+     ],
+     [
+      "UT",
+      "Couplant freezes, sound speed changes",
+      "Glycol couplant, calibrate on a cold block"
+     ],
+     [
+      "MT",
+      "Wet ink freezes",
+      "Dry powder, tent"
+     ],
+     [
+      "RT",
+      "Film and developer cold, batteries weak",
+      "Heated dark room, spare batteries"
+     ],
+     [
+      "Rope access",
+      "Wind",
+      "Fixed limit in the plan, usually a stop value"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "turnaround",
+   "h2": "Example of a tank and pipe stop",
+   "paragraphs": [
+    "**An example with our own numbers.** An acid tank with rubber lining, 40 feet wide, is open for nine days.",
+    "If the UT crew had come on day 1 and measured a fixed grid outside, it would probably have missed all three places. The order \"inside first, then outside at the marks\" is the point of this example."
+   ],
+   "bullets": [
+    "Day 1 and 2: wash, ventilate, gas test, light.",
+    "Day 3: full visual inspection inside and spark test. Marks with chalk on 14 places.",
+    "Day 4: UT from outside opposite each mark. Three places have lost more than 30 percent of the wall.",
+    "Day 5 and 6: rubber removed at three places, steel patched, MT or PT on welds.",
+    "Day 7 and 8: new rubber and curing.",
+    "Day 9: spark test of the repairs, hardness of rubber, closing."
+   ]
+  },
+  {
+   "id": "cost",
+   "h2": "Costs in a place far from the crews",
+   "paragraphs": [
+    "We found no public price list for Pocatello. These parts shape a fair offer:",
+    "1. Travel from Salt Lake City or Boise, two and a half to three and a half hours each way.",
+    "2. Hotel and daily allowance, more in summer because of Yellowstone visitors.",
+    "3. Minimum of one full day, sometimes two for radiography.",
+    "4. Extra persons for tank entry.",
+    "5. Safety training of the plant, often half a day per person.",
+    "Ask neighbours in the industrial area whether they need thickness tests or crane checks in the same week. Sharing travel is the easiest saving. A [service request](/request-service) with dates that can move by a week often gets a better offer."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "Questions for a provider",
+   "paragraphs": [
+    "If a provider answers the second question with one fixed number for all linings, keep looking."
+   ],
+   "bullets": [
+    "Have you inspected rubber-lined or brick-lined vessels? Show a report.",
+    "Which voltage do you use for a quarter inch of rubber, and why?",
+    "Is your NRC license or reciprocity valid on our dates [2]?",
+    "Who signs, and which method and level has this person?",
+    "What is the plan if we find a hole on Saturday?",
+    "Can we keep the raw data and the position map?"
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who needs NDT in Pocatello?",
+   "a": "Mainly the phosphate industry with the Simplot Don Plant, food plants, rail and truck shops, pipelines and construction."
+  },
+  {
+   "q": "Is Idaho an NRC state?",
+   "a": "Yes. Radioactive sources for radiography are licensed by the NRC and not by the state [2]."
+  },
+  {
+   "q": "How is a rubber-lined tank inspected?",
+   "a": "By visual inspection and a spark test inside, then with ultrasonic thickness measurement from outside at suspicious places."
+  },
+  {
+   "q": "What changes at the Don Plant?",
+   "a": "Under the 2023 settlement, cooling towers go out of use by June 27, 2026, replaced by ponds, together with waste measures of about $150 million [1]."
+  },
+  {
+   "q": "Are there local NDT schools?",
+   "a": "We know of no full NDT program in the city. Salt Lake City is the nearest larger training place."
+  },
+  {
+   "q": "Will the data center be built?",
+   "a": "It was proposed in 2026 with $2.26 billion [3]. We could not confirm a final decision."
+  }
+ ],
+ "related": [
+  {
+   "label": "Data center piping inspection",
+   "href": "/blog/data-center-piping-weld-inspection-ndt"
+  },
+  {
+   "label": "Corrosion mapping guide",
+   "href": "/blog/corrosion-mapping-guide"
+  },
+  {
+   "label": "License reciprocity by state",
+   "href": "/blog/radiography-license-reciprocity-by-state"
+  },
+  {
+   "label": "Schools and college programs",
+   "href": "/blog/ndt-schools-and-college-programs-usa"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Idaho Falls",
+   "href": "/ndt-services/idaho-falls-id"
+  },
+  {
+   "name": "Boise",
+   "href": "/ndt-services/boise-id"
+  },
+  {
+   "name": "Rock Springs",
+   "href": "/ndt-services/rock-springs-wy"
+  },
+  {
+   "name": "Cheyenne",
+   "href": "/ndt-services/cheyenne-wy"
+  }
+ ],
+ "references": [
+  {
+   "title": "US EPA — J.R. Simplot settlement information sheet (July 11, 2023)",
+   "url": "https://www.epa.gov/enforcement/jr-simplot-settlement-information-sheet"
+  },
+  {
+   "title": "US NRC — Idaho: Non-Agreement State information",
+   "url": "https://www.nrc.gov/agreement-states/idaho"
+  },
+  {
+   "title": "Idaho Department of Labor — Southeastern Idaho economic activity (May 2026)",
+   "url": "https://lmi.idaho.gov/regional-info/news/around-southeastern-idaho-economic-activity-may-2026/"
+  },
+  {
+   "title": "Teal — Simplot, Maintenance Technician, Don Plant (job posting)",
+   "url": "https://www.tealhq.com/job/maintenance-technician_7ea1a278d090e84167085415cacbc1ea8a856"
+  },
+  {
+   "title": "Idaho Administrative Code — IDAPA 16.02.27, radiation control rules",
+   "url": "https://regulations.justia.com/states/idaho/16/16-02-27"
+  },
+  {
+   "title": "eCFR — 10 CFR Part 34, Licenses for Industrial Radiography and Radiation Safety Requirements",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34"
+  }
+ ]
+}

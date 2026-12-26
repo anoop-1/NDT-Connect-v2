@@ -1,0 +1,374 @@
+{
+ "slug": "ulsan-kr",
+ "city": "Ulsan",
+ "region": "Ulsan",
+ "country": "South Korea",
+ "countrySlug": "south-korea",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT in Ulsan, South Korea: Shipyards, the Shaheen Complex and Radiography Dose Data",
+ "metaTitle": "NDT Services in Ulsan, South Korea | Ships, Shaheen",
+ "description": "NDT in Ulsan: weld testing at the HD Hyundai shipyard, S-Oil's 9.26 trillion won Shaheen complex, tank and piping inspection, and Korean radiography doses.",
+ "quickAnswer": "Ulsan is Korea's largest industrial city for ships and petrochemicals, and one of the densest weld testing markets in Asia. The **HD Hyundai** yard covers **5.45 million m²** and booked **189 vessels** in 2026 up to the time of a press visit [1]. In Onsan, S-Oil celebrated the completion of the **9.26 trillion won Shaheen** petrochemical complex in November 2026; commercial operation is planned for the first half of 2027 [2]. That moves NDT from construction radiography to start-up checks and in-service inspection. A Korean study gives radiography workers an average dose of about **1.1 to 1.4 mSv** a year [3].",
+ "keyFacts": [
+  {
+   "label": "Shipyard",
+   "value": "HD Hyundai Ulsan, 5.45 million m², over 10 km of quay [1]"
+  },
+  {
+   "label": "Orders",
+   "value": "189 vessels in 2026 at the time of report, 137 in all of 2025 [1]"
+  },
+  {
+   "label": "Petrochemical project",
+   "value": "Shaheen, 9.26 trillion won, up to 1.8 million t of ethylene a year [2]"
+  },
+  {
+   "label": "Construction peak",
+   "value": "About 11,000 workers a day, 98,000 t of steel structure [4]"
+  },
+  {
+   "label": "Radiographer dose",
+   "value": "1.14 to 1.40 mSv a year on average for active workers [3]"
+  }
+ ],
+ "industries": [
+  "Shipbuilding",
+  "Petrochemicals and refining",
+  "Large storage tanks",
+  "Offshore structures",
+  "Vehicle manufacturing"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "Two worlds on one coast",
+   "paragraphs": [
+    "Ulsan has about one million people and three giant industries: ships in the east, cars in the middle, refineries and chemicals in the south. NDT companies in the city usually serve either ships or plants, because the rules, customers and working hours are different.",
+    "The demand is high in both worlds in 2026, but not for the same people."
+   ],
+   "table": {
+    "caption": "NDT in the two main industries",
+    "head": [
+     "Topic",
+     "Shipyard",
+     "Refinery and chemical plant"
+    ],
+    "rows": [
+     [
+      "Customer's rule book",
+      "Classification society rules",
+      "ASME, KS, owner standards"
+     ],
+     [
+      "Main objects",
+      "Butt and fillet welds in blocks",
+      "Pipe, vessels, columns, tanks"
+     ],
+     [
+      "Main methods",
+      "UT, PAUT, RT, MT, visual",
+      "RT, PAUT, MT, PT, PMI"
+     ],
+     [
+      "Volume",
+      "Same tests each day, all year",
+      "Peaks in projects and shutdowns"
+     ],
+     [
+      "Who accepts",
+      "Surveyor of the class and the owner",
+      "Owner, inspection body"
+     ],
+     [
+      "Time pressure",
+      "Dock must be free",
+      "Start-up date"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "yard",
+   "h2": "The shipyard: full docks and fewer old hands",
+   "paragraphs": [
+    "A press visit in 2026 described full dry docks without a free place, blocks stacked over the whole site, and more than 10 km of quay with ships in outfitting. One dock can build **four vessels at once**. More than **500 skilled workers retire every year**. About 260 robots work in the yard, and the company wants 3,000 by 2030. Welding with collaborative robots raised productivity by 40 percent against ordinary methods, according to the report [1].",
+    "The article does not speak about inspection. But the effects on NDT are easy to see:",
+    "An example with our own numbers: a robot welds 60 m per shift. If 5 percent is tested at random, 3 m are checked. A setting fault that starts after the check can run for 57 m. Testing the first and last 200 mm of each run finds such faults better than random places."
+   ],
+   "bullets": [
+    "**More weld metres per day** need more test capacity, or a smarter sampling plan.",
+    "**Robots make regular defects.** A wrong setting repeats the same lack of fusion over many metres. One bad sample should stop the line.",
+    "**Welders used to notice problems themselves.** A robot operator watches four machines and sees less.",
+    "**Start and stop points** and the end of a robot path remain the weak places.",
+    "**Handwork remains** in corners, at erection joints and at repairs, and exactly there experience is leaving."
+   ]
+  },
+  {
+   "id": "ships",
+   "h2": "What gets tested on a ship",
+   "paragraphs": [
+    "Large container ships use very thick high strength steel at the upper deck. In thick plate, a crack can start small and run fast. So phased array or TOFD with a tested procedure is the better choice than film, which is slow in thick steel.",
+    "LNG ships need special attention. Membrane tanks have thin corrugated metal sheets with kilometres of weld. They are tested by leak methods and penetrant, not by classical UT.",
+    "Coating is another subject. The yard's owner company has introduced an artificial intelligence system for checking ship coatings [5]. For companies in the city it shows where the work goes: cameras and software for surfaces, qualified people for hidden defects."
+   ],
+   "table": {
+    "caption": "Typical ship welds and tests",
+    "head": [
+     "Place",
+     "Why it is important",
+     "Usual test"
+    ],
+    "rows": [
+     [
+      "Deck and bottom butt welds",
+      "Highest bending stress of the hull",
+      "UT or RT, more points at midship"
+     ],
+     [
+      "Hatch corners on container ships",
+      "Stress peaks, very thick plate",
+      "UT, PAUT, MT"
+     ],
+     [
+      "Cross joints between blocks",
+      "Welded outside, often with a bad gap",
+      "UT, visual"
+     ],
+     [
+      "Cargo tanks for gas",
+      "Cold and tightness",
+      "RT or PAUT, PT, leak test"
+     ],
+     [
+      "Rudder, stern frame castings",
+      "Large steel castings",
+      "UT, MT"
+     ],
+     [
+      "Fillet welds of tanks",
+      "Tightness",
+      "Air or vacuum box test"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "shaheen",
+   "h2": "Shaheen: from building to operating",
+   "paragraphs": [
+    "S-Oil's Shaheen project stands in the Onsan national industrial complex. It contains a unit which turns crude and residue directly into chemicals, a **steam cracker** for up to **1.8 million tonnes of ethylene** per year, and a polymer plant [2]. The site has 880,000 m². By October 2025, 85 percent was finished; about 11,000 people worked there per day, and large parts were prefabricated in modules [4]. The completion was celebrated on **24 and 25 November 2026**, and commercial operation is planned for the first half of 2027 [2].",
+    "What an inspection company can expect now:",
+    "1. **Start-up phase.** Loose bolts, vibration of small branches, leaks at flanges. Vibration cracks at small bore piping appear in the first weeks.",
+    "2. **First hot run.** Pipes move. Check hangers, supports and expansion gaps in hot condition.",
+    "3. **Baseline.** Thickness of all critical points before corrosion starts. Many plants forget this and later calculate from nominal wall, which gives wrong corrosion rates.",
+    "4. **First opening.** After one to two years the first units are opened. Here one sees which corrosion mechanism really acts.",
+    "5. **Guarantee.** Weld defects from building must be claimed in the guarantee period. Good tests in the first year pay for themselves."
+   ]
+  },
+  {
+   "id": "cracker",
+   "h2": "Steam cracker: special inspection tasks",
+   "paragraphs": [
+    "A steam cracker is not a refinery unit. Furnace tubes glow at more than 1,000 °C on the outside, and a few metres later gas is cooled down to far below zero.",
+    "A crude-to-chemicals unit is new in the world at this size [4]. There is no long table of old corrosion rates for it. So the first inspection intervals should be short, and measurement points should be more than usual."
+   ],
+   "bullets": [
+    "**Furnace coils** of cast high-alloy steel. They take up carbon and become magnetic. A simple magnet or special device shows the depth. They creep and bend.",
+    "**Transfer line exchangers.** Tubes crack and erode at the inlet.",
+    "**Quench system.** Water with acid and coke, corrosion and erosion together.",
+    "**Caustic tower.** Danger of caustic cracks at welds without heat treatment.",
+    "**Cold part.** Aluminium exchangers and stainless pipes. No MT possible; PT, RT and leak tests.",
+    "**Ethylene tanks.** Double wall with 9 percent nickel or stainless steel inside. After filling, the inner tank cannot be seen for many years."
+   ]
+  },
+  {
+   "id": "dose",
+   "h2": "Radiation dose of Korean radiographers: real data",
+   "paragraphs": [
+    "Most articles about radiography only say \"be careful\". For Korea there are numbers. A study published in 2024 used personal dosimeter values from 13 radiography offices between 2017 and 2019 [3].",
+    "Two lessons for each company. First, the **average hides the few**: about one percent of the people received 10 to 16 percent of the total dose [3]. Second, a limit inside the company of about 5 mSv would touch only a small group, and exactly there it helps.",
+    "How to use it: make a list of the five persons with the highest dose each month. Ask which jobs they did. Usually it is one place without space for distance, or one supervisor who plans badly. Change the job, not only the person."
+   ],
+   "table": {
+    "caption": "Doses of radiography workers in Korea, 2017 to 2019",
+    "head": [
+     "Value",
+     "Result"
+    ],
+    "rows": [
+     [
+      "Average per year, all registered workers",
+      "0.73, 0.74 and 0.53 mSv"
+     ],
+     [
+      "Average per year, active workers",
+      "1.40, 1.28 and 1.14 mSv"
+     ],
+     [
+      "Monthly values below 0.5 mSv",
+      "About 80.7 percent"
+     ],
+     [
+      "Monthly values above 1 mSv",
+      "About 6.1 percent"
+     ],
+     [
+      "People above 10 mSv in a year",
+      "20, 18 and 13 persons"
+     ],
+     [
+      "Proposed dose constraint",
+      "About 5.15 mSv a year"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "less",
+   "h2": "How to reduce radiography without losing quality",
+   "paragraphs": [
+    "Our [guide on UT instead of radiography](/blog/ultrasonic-testing-in-lieu-of-radiography) gives code conditions. For stainless steel and nickel welds, make a trial first: coarse grain can block the ultrasound."
+   ],
+   "bullets": [
+    "**Shift RT to the shop.** Spools can be tested in a shielded room, before they go to site.",
+    "**Use X-ray instead of iridium** for thin pipe. Better picture and no source which must be carried.",
+    "**Digital detectors** need less exposure time than film.",
+    "**Phased array with an encoder** where the code permits. No closed area, and the welder gets the answer on the same shift.",
+    "**Collimators** always, also for short exposures.",
+    "**Night work with a plan.** Tired people make the serious mistakes."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tanks, jetties and the energy hub",
+   "paragraphs": [
+    "Ulsan plans to grow as an energy hub for Northeast Asia, with a second phase of storage at the new south harbour, and the city invited Saudi Aramco to take part [2]. Storage means tank floors, shells, roofs, jetties and loading arms.",
+    "Practical points in this climate:"
+   ],
+   "bullets": [
+    "Typhoon season is from summer to early autumn. Roofs, wind girders and anchor bolts should be checked before it.",
+    "Salt air attacks bolts and thin roof plates first.",
+    "Refrigerated tanks need checks of foundation heating and of ice on the outer shell. An ice spot is a sign of damaged insulation.",
+    "Earthquakes: since the quakes near Gyeongju and Pohang, owners in this region look more closely at supports and anchors."
+   ]
+  },
+  {
+   "id": "work",
+   "h2": "Working as a foreign company or technician",
+   "paragraphs": [
+    "Large yards and plants work with registered local NDT companies. A foreign specialist comes usually for one special method: long-range guided waves, tube arrays, acoustic emission, automated UT, or as an owner's representative.",
+    "Before you travel, clear these points in writing:",
+    "1. Which certificate does the final customer accept: ISO 9712, SNT-TC-1A, the Korean national certificate, or class approval?",
+    "2. Is the report language Korean, English or both?",
+    "3. Can equipment with lithium batteries and test blocks pass customs in time? A temporary import paper helps.",
+    "4. Radiography: use a local licensed company. Do not bring sources.",
+    "5. Who translates safety training? Many sites give it only in Korean.",
+    "Shipowners who build in Ulsan often send their own supervision team. For them, a person with phased array knowledge and class experience is valuable, because he or she can read raw data and not just the report. For method courses and [Level III support](https://atlantisndt.com/consulting/ndt-consulting-level-iii) in English, Atlantis NDT offers online training."
+   ]
+  },
+  {
+   "id": "owner",
+   "h2": "Checklist for an owner's inspector at a new ship",
+   "paragraphs": [
+    "An example with our own numbers: a yard reports 1.2 percent repair rate for the whole ship. One block has 6 percent. The average looks good, but this block needs double testing and a talk with the welding team."
+   ],
+   "bullets": [
+    "Get the NDT plan with positions **before** steel cutting. Later nobody wants to change it.",
+    "Choose some test positions yourself. Do not tell them long before.",
+    "Ask for the repair rate per block and per welding process each week.",
+    "Look at raw phased array files of ten welds, not at a thousand reports.",
+    "Check who tests on Sundays and at night, and with which certificate.",
+    "See repairs at the second time: a weld repaired twice at the same place needs an engineer.",
+    "Keep the data. In 15 years the same place will be tested again."
+   ]
+  },
+  {
+   "id": "request",
+   "h2": "What to put in an inquiry",
+   "paragraphs": [
+    "Name the ship type or plant unit, thickness, material, quantity of welds, the rule book, working time, language of the report and your dates. With this, companies can answer in one day. You can send an [inspection request](/request-service) on NDT-Connect free of charge, or ask us for [help with the scope](/contact)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which industries need NDT in Ulsan?",
+   "a": "Shipbuilding, refining and petrochemicals, tank storage, offshore structures and vehicle production."
+  },
+  {
+   "q": "Is the Shaheen project finished?",
+   "a": "The completion ceremony was in November 2026. Commercial operation is planned for the first half of 2027 [2]."
+  },
+  {
+   "q": "How busy is the Ulsan shipyard?",
+   "a": "A 2026 report counted 189 booked vessels in the year so far, against 137 in the whole year before [1]."
+  },
+  {
+   "q": "How much dose does a radiographer in Korea receive?",
+   "a": "In a study of 2017 to 2019 data, active workers had on average 1.14 to 1.40 mSv per year. About one percent had more than 10 mSv [3]."
+  },
+  {
+   "q": "Can phased array replace radiography on ship welds?",
+   "a": "Often, if the classification society and the owner accept the procedure. Thin plate and coarse-grain steel need trials."
+  },
+  {
+   "q": "Can a foreign technician do gamma radiography in Ulsan?",
+   "a": "Plan with a local licensed company. Do not bring a source and do not rely on a foreign licence."
+  }
+ ],
+ "related": [
+  {
+   "label": "UT in lieu of radiography",
+   "href": "/blog/ultrasonic-testing-in-lieu-of-radiography"
+  },
+  {
+   "label": "Phased array testing guide",
+   "href": "/blog/phased-array-ultrasonic-testing-guide"
+  },
+  {
+   "label": "TFM and FMC weld inspection",
+   "href": "/blog/tfm-fmc-phased-array-weld-inspection-guide"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Singapore",
+   "href": "/ndt-services/singapore-sg"
+  },
+  {
+   "name": "Perth",
+   "href": "/ndt-services/perth-au"
+  },
+  {
+   "name": "Houston",
+   "href": "/ndt-services/houston-tx"
+  }
+ ],
+ "references": [
+  {
+   "title": "Herald Business — A visit to HD Hyundai Heavy Industries' Ulsan shipyard (2026)",
+   "url": "https://biz.heraldcorp.com/article/10932052"
+  },
+  {
+   "title": "Herald Business — Ulsan and the completion of the Shaheen Project (25 November 2026)",
+   "url": "https://mbiz.heraldcorp.com/article/10948875"
+  },
+  {
+   "title": "Journal of the Korean Society of Radiology — Dose constraint for radiography testing workers (2024)",
+   "url": "https://koreascience.kr/article/JAKO202431849466149.page?lang=en"
+  },
+  {
+   "title": "The Korea Herald — With construction 85% done, Ulsan complex on track (October 2025)",
+   "url": "https://www.koreaherald.com/article/10598721"
+  },
+  {
+   "title": "Herald Business — HD Hyundai Heavy Industries, AI coating inspection for ships",
+   "url": "https://biz.heraldcorp.com/article/10920540"
+  }
+ ]
+}

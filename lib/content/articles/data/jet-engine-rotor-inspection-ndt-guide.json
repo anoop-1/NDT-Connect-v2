@@ -1,0 +1,340 @@
+{
+ "slug": "jet-engine-rotor-inspection-ndt-guide",
+ "title": "Jet Engine Rotor Inspection: Ultrasonic, Eddy Current and Penetrant from Billet to Overhaul",
+ "metaTitle": "Jet Engine Rotor Inspection: UT, ECT and FPI Guide",
+ "description": "How jet engine rotors are inspected from titanium billet to overhaul: ultrasonic C-scan, eddy current, fluorescent penetrant, POD, NAS 410 and shop checks.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Aerospace",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "A cracked engine disk can fail with so much energy that the engine case may not hold the pieces. For this reason rotating parts are tested **several times with several methods**: ultrasonics on billet and forging, fluorescent penetrant on machined surfaces, and eddy current on critical places such as bores and bolt holes. **FAA Advisory Circular 33.70-3** describes this approach for titanium rotors. It includes recorded ultrasonic C-scans, and a sensitivity of a **2/64-inch flat-bottom hole** for billet of 5 to 10 inches diameter [1]. Personnel usually need **NAS 410 Level 2** in the method [2]. The manual and the customer's approval decide everything else.",
+ "keyTakeaways": [
+  "- Each method covers a blind spot of the others. None is enough alone.",
+  "- Detection is described by probability (POD), not by the smallest flaw ever found.",
+  "- Penetrant quality depends on cleaning more than on the inspector's eyes.",
+  "- Eddy current needs a scan path and a reference notch for each shape.",
+  "- A Nadcap certificate covers named methods only. Read the scope."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why rotors get so much attention",
+   "paragraphs": [
+    "A blade that breaks is usually caught by the case. A disk is heavier and holds all blades of a stage. The advisory material for life-limited parts therefore looks at the whole chain: melting, forging, machining, inspection and maintenance [1].",
+    "Hard alpha is the best-known example. It has nearly the same density as the metal around it, so radiography sees little. Ultrasonics sees it best if it contains small voids or cracks. Without them the echo is weak. That is why clean melting and testing belong together."
+   ],
+   "table": {
+    "caption": "Typical flaws and where they come from",
+    "head": [
+     "Origin",
+     "Flaw",
+     "Why it matters"
+    ],
+    "rows": [
+     [
+      "Melting of titanium",
+      "Hard alpha, a brittle zone with nitrogen or oxygen",
+      "Starts a crack early in life"
+     ],
+     [
+      "Melting of nickel alloy",
+      "Slag or oxide inclusion, segregation",
+      "Weak place inside the disk"
+     ],
+     [
+      "Forging",
+      "Laps, cracks, coarse grain",
+      "Surface and inner flaws"
+     ],
+     [
+      "Machining",
+      "Tool marks, overheated surface, distorted layer",
+      "Fatigue crack at holes"
+     ],
+     [
+      "Service",
+      "Fatigue at bores, slots and bolt holes",
+      "Growth with each flight"
+     ],
+     [
+      "Maintenance",
+      "Scratches, dents, arc burns",
+      "New starting points"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "chain",
+   "h2": "The inspection chain from billet to engine",
+   "paragraphs": [
+    "Forgings are tested in a simple rectangular outline, larger than the final part. The inspector needs flat faces for the beam, and the extra metal hides the dead zone near the surface. After machining, the surface zone of the forging is gone.",
+    "The order counts. If penetrant is used **before** etching, smeared metal can cover a crack. If a part is shot peened before the last penetrant test, the surface is closed in the same way. Follow the routing card, and stop if a step is missing."
+   ],
+   "table": {
+    "caption": "Stages of inspection",
+    "head": [
+     "Stage",
+     "Method",
+     "Purpose"
+    ],
+    "rows": [
+     [
+      "Billet",
+      "Immersion ultrasonics, several zones",
+      "Inner flaws while the shape is simple"
+     ],
+     [
+      "Forging in \"sonic shape\"",
+      "Immersion ultrasonics with recorded C-scan",
+      "Same volume again with other directions"
+     ],
+     [
+      "After etching",
+      "Visual on etched surface",
+      "Segregation, overheated places, laps"
+     ],
+     [
+      "Finished part",
+      "Fluorescent penetrant",
+      "Open surface cracks"
+     ],
+     [
+      "Critical features",
+      "Eddy current, automatic",
+      "Very small surface cracks at bores, holes, slots"
+     ],
+     [
+      "Overhaul",
+      "Cleaning, penetrant, eddy current, sometimes ultrasonics",
+      "Damage from service"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ut",
+   "h2": "Ultrasonics: zones, grain noise and C-scan",
+   "paragraphs": [
+    "In a thick billet a single probe cannot focus at all depths. The solution is **multizone testing**: several probes or a phased array, each focused on its own depth.",
+    "The sensitivity is set with flat-bottom holes. The number 2/64 inch in the FAA circular for billet between 5 and 10 inches [1] equals about 0.8 mm. The hole is only a reference. A real flaw of the same size, rough and tilted, gives a smaller echo.",
+    "**Grain noise** is the natural limit. Titanium has a structure that scatters sound. If the noise is close to the reporting level, you have two choices: a better focus, or a rule that judges signal to noise ratio and not only amplitude. A recorded C-scan helps, since an eye sees a pattern that a simple gate does not. The circular asks for recorded C-scan data for this reason [1].",
+    "Points to check in a review:",
+    "The basics are in our [guide to ultrasonic testing](/blog/ultimate-guide-ultrasonic-testing) and in the glossary page on [immersion testing](/glossary/immersion-testing)."
+   ],
+   "bullets": [
+    "Is the water path equal for reference and part?",
+    "Is the step smaller than half the beam width?",
+    "Is the correction for the curved surface included?",
+    "Were all zones scanned with overlap?",
+    "Is the noise level written in the report?",
+    "Who evaluated the image, and with which color scale?"
+   ]
+  },
+  {
+   "id": "fpi",
+   "h2": "Fluorescent penetrant inspection",
+   "paragraphs": [
+    "Penetrant is the main test for finished surfaces and for overhaul. It looks simple, and here lies the danger.",
+    "1. **Clean.** Oil, carbon, paint and scale block the crack. Each kind of dirt needs its own cleaner.",
+    "2. **Dry.** Water in the crack keeps penetrant out. Heat gently, within the limit of the procedure.",
+    "3. **Apply penetrant** and wait for the dwell time.",
+    "4. **Pre-rinse and emulsify.** For high-sensitivity postemulsified systems, time is controlled in seconds.",
+    "5. **Final rinse** with controlled pressure and temperature.",
+    "6. **Dry** again.",
+    "7. **Develop**, usually with dry powder.",
+    "8. **Inspect** under UV-A light in a dark place, after the eyes have adapted.",
+    "Keep a log. Values for lamps are explained in our article on [UV-A intensity and ambient light](/blog/uv-a-lamp-intensity-and-ambient-light-log).",
+    "**Handling matters too.** A finger mark glows. A part that was moved after developing can lose the powder at the crack. Use clean gloves and fixtures."
+   ],
+   "table": {
+    "caption": "Daily and weekly checks in a penetrant line",
+    "head": [
+     "Check",
+     "Reason"
+    ],
+    "rows": [
+     [
+      "Test panel with known cracks",
+      "The whole system works"
+     ],
+     [
+      "UV-A intensity and white light",
+      "The crack becomes visible"
+     ],
+     [
+      "Water pressure and temperature",
+      "No washing out"
+     ],
+     [
+      "Oven temperature",
+      "Penetrant does not dry in the crack"
+     ],
+     [
+      "Developer condition",
+      "No clumps, no fluorescence"
+     ],
+     [
+      "Concentration of emulsifier",
+      "Right removal time"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "et",
+   "h2": "Eddy current on critical features",
+   "paragraphs": [
+    "Eddy current finds smaller surface cracks than penetrant at defined places, and it can be automatic. A probe rotates in each bolt hole or follows the contour of a slot, and software stores the signal.",
+    "What makes it reliable?",
+    "Edges are difficult. At the edge of a hole the signal of the edge hides the signal of a corner crack, although corner cracks are the most dangerous. Ask how the procedure treats the last 0.5 mm.",
+    "A shop that uses only hand-held eddy current for critical holes depends on the steady hand of one person. For a few parts this can be acceptable, if the manual allows it. For many parts a fixture pays for itself.",
+    "The comparison [eddy current vs phased array](/compare/eddy-current-testing-vs-phased-array-ut) shows where surface and volume methods meet."
+   ],
+   "bullets": [
+    "A **reference standard** in the same alloy with narrow notches of known depth.",
+    "A **probe** that fits the shape with constant distance.",
+    "A **scan plan** with step and speed.",
+    "A **filter** that removes slow changes from the shape but not the crack.",
+    "A clear **reject level** and a rule for signals between noise and reject."
+   ]
+  },
+  {
+   "id": "pod",
+   "h2": "Probability of detection in plain words",
+   "paragraphs": [
+    "\"We find cracks of 0.5 mm\" is a sentence without value. How often? With which certainty?",
+    "**Probability of detection** describes this. A famous value is written as a90/95: the size that is found in 90 percent of cases, shown with 95 percent confidence. Engineers use such curves to calculate how long a disk may fly between two inspections. The FAA circular uses detection data for eddy current and penetrant in this sense [1].",
+    "An example with our own numbers: a shop tests 29 cracked samples of the same size and finds all 29. Statistics then say that the true rate is at least 90 percent with 95 percent confidence. If one of the 29 is missed, this proof fails, and about 46 samples with only one miss are needed. That is why such studies are expensive, and why a procedure should not be changed \"a little\" afterward. New lamp, new cleaner, new probe: each change can move the curve.",
+    "For daily work, remember the human side. After 40 parts without a crack, attention falls. Blind samples in the normal flow keep it awake and give honest data on the line."
+   ]
+  },
+  {
+   "id": "finding",
+   "h2": "What happens when an indication appears",
+   "paragraphs": [
+    "A clear order protects the part and the inspector.",
+    "1. **Stop and mark** the place beside the indication, never on it. Use only markers approved for the alloy. Some inks attack titanium or nickel at high temperature.",
+    "2. **Photograph** under UV-A light and again under white light with a scale.",
+    "3. **Wipe once** with solvent on a swab and develop again. If the line returns in the same place, it is real or holds a relevant amount of penetrant. If it does not return, write this down and repeat the full process.",
+    "4. **Magnify** at 10 times. Look for a scratch, a tool mark, a fold or a crack.",
+    "5. **Use a second method**, normally eddy current for depth or confirmation.",
+    "6. **Do not polish** without written permission. Polishing can close the crack and removes the evidence.",
+    "7. **Quarantine** the part with a red tag and inform engineering.",
+    "8. **Look at the sister parts.** If one bolt hole has a crack, the other holes and the parts of the same batch need attention.",
+    "The last point is often the most valuable one. A single finding can be an accident. Three parts with the same finding from one machine show a process that has gone wrong.",
+    "Write facts and no guesses. \"Linear indication, 1.1 mm, at bolt hole 7, forward side, 2 o'clock, repeated after wipe\" is a good sentence. \"Probably a scratch\" is not. The engineer who reads the report cannot see the part, and the sentence may still be important after ten years."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "People, approvals and jobs",
+   "paragraphs": [
+    "Aerospace companies normally certify to **NAS 410**, or EN 4179 in Europe. A GE Aerospace posting for a penetrant job in Indianapolis accepted NAS 410 or SNT-TC-1A Level II [2]. A Boeing posting for NDT specialists showed $57,800 to $78,200 a year at Level 2 and $68,000 to $92,000 at Level 3 [3]. An official job at Hill Air Force Base for a training leader named $74,527 to $86,986 and covered X-ray, ultrasonic, eddy current, penetrant and magnetic particle testing [4].",
+    "**Nadcap** is the audit program for special processes in the supply chain. The scope of a certificate lists the methods. A laboratory in Huntsville, for example, shows penetrant and magnetic particle testing in its scope [5]. Such a certificate says nothing about eddy current or ultrasonics at the same address.",
+    "For beginners, penetrant is the usual entry, then eddy current. More about pay and entrance is in the articles on [NDT pay](/blog/ndt-technician-pay-in-job-postings-2026) and [apprenticeships](/blog/ndt-apprenticeships-and-entry-level-jobs-usa). [Courses for these methods](https://atlantisndt.com/training) are available from our parent company."
+   ]
+  },
+  {
+   "id": "buy",
+   "h2": "How to choose a laboratory for rotor parts",
+   "paragraphs": [
+    "1. Ask for the **Nadcap scope** and the approval of the engine maker for your part number.",
+    "2. Ask who is the **responsible Level 3** and visit this person.",
+    "3. Look at the **cleaning area** first. If it is dirty, the rest does not matter.",
+    "4. Ask for the **last three failed system checks** and what was done. A shop without failures does not look.",
+    "5. Check the **handling**: racks, gloves, protection of edges.",
+    "6. Read a **real report**. It must contain part number, serial number, procedure with revision, equipment, checks, person and result.",
+    "7. Agree on what happens with an indication: photo, second inspector, decision by whom and within which time.",
+    "If you have no specialist yourself, an [independent Level III](https://atlantisndt.com/consulting) can accompany the visit. Price should be the last question. An inspection that misses one crack in a disk is the most expensive of all."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which NDT methods are used on jet engine disks?",
+   "a": "Ultrasonics on billet and forgings, fluorescent penetrant on finished surfaces, and eddy current at critical features. FAA AC 33.70-3 discusses them for titanium rotors [1]."
+  },
+  {
+   "q": "Why not use X-ray for disks?",
+   "a": "Hard alpha and tight cracks give little contrast. X-ray and computed tomography are used more for castings and cooled blades."
+  },
+  {
+   "q": "What does a 2/64-inch flat-bottom hole mean?",
+   "a": "It is a drilled reference hole with a diameter of about 0.8 mm. The instrument is set to its echo. It is not the smallest natural flaw that will always be found."
+  },
+  {
+   "q": "Is penetrant enough at overhaul?",
+   "a": "The manual decides. Many life-limited parts need eddy current at bores and holes in addition."
+  },
+  {
+   "q": "What certification do inspectors need?",
+   "a": "Usually NAS 410 or EN 4179 Level 2 in the method, plus approval by the customer."
+  },
+  {
+   "q": "How often are rotors inspected?",
+   "a": "At intervals given by the engine maker and the airworthiness limits, often when the module is opened in the shop."
+  }
+ ],
+ "related": [
+  {
+   "label": "Eddy current vs phased array",
+   "href": "/compare/eddy-current-testing-vs-phased-array-ut"
+  },
+  {
+   "label": "UV-A lamp intensity log",
+   "href": "/blog/uv-a-lamp-intensity-and-ambient-light-log"
+  },
+  {
+   "label": "AI defect recognition in radiography",
+   "href": "/blog/ai-automated-defect-recognition-radiography-ndt"
+  },
+  {
+   "label": "NDT certification schemes compared",
+   "href": "/blog/ndt-certification-schemes-compared"
+  },
+  {
+   "label": "Aerospace NDT supplier guide",
+   "href": "/blog/aerospace-ndt-nadcap-nas-410-supplier-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "FAA — Advisory Circular 33.70-3, titanium life-limited engine rotors",
+   "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_33.70-3.pdf"
+  },
+  {
+   "title": "GE Aerospace — FPI Inspector, Indianapolis (job posting)",
+   "url": "https://jobs.hiringourheroes.org/jobs/168297068-fpi-inspector-2nd-shift"
+  },
+  {
+   "title": "Built In — Boeing, NDT Quality Test Specialist, North Charleston (2026 posting, closed)",
+   "url": "https://builtin.com/job/ndt-quality-test-specialist/9680495"
+  },
+  {
+   "title": "Monster / USAJOBS — Nondestructive Tester Training Leader, Hill Air Force Base, UT (2026)",
+   "url": "https://www.monster.com/job-openings/nondestructive-tester-training-leader-hill-air-force-base-ut--a8c37e1d-6955-4a5e-8b85-09976e10f341"
+  },
+  {
+   "title": "Applied Technical Services — Nadcap NDT scope, Huntsville",
+   "url": "https://atslab.com/wp-content/uploads/2025/12/Nadcap-huntsville-ndt-scope.pdf"
+  }
+ ]
+}

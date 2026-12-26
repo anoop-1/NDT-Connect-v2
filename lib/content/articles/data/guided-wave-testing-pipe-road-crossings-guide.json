@@ -1,0 +1,433 @@
+{
+ "slug": "guided-wave-testing-pipe-road-crossings-guide",
+ "title": "Guided Wave Testing of Pipes: Road Crossings, Range, Limits and How to Buy It",
+ "metaTitle": "Guided Wave Testing: Range, Limits, Road Crossings",
+ "description": "Guided wave testing explained: how one probe ring screens long pipe runs, what range to expect, what it cannot see, costs, reports and use at road crossings.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Ultrasonic testing",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "Guided wave testing sends low-frequency sound **along** a pipe instead of through its wall. From one probe ring you can screen many feet in both directions, also under insulation, through walls and at road crossings. ASTM describes the technique for above-ground steel pipe in practice **E2775** [1]. It is a **screening** method: it tells you where the cross-section has changed, and roughly how much, but not the remaining wall thickness at the deepest pit. So each important indication needs a second test. It works best on long, straight, welded pipe with few branches and thin coating.",
+ "keyTakeaways": [
+  "- Guided waves find changes in cross-section, not wall thickness.",
+  "- Typical use: places nobody can reach, such as road crossings, wall penetrations and pipe racks.",
+  "- The range depends on coating, soil, product and fittings. Ask for the range reached, not the range promised.",
+  "- Small deep pits can be missed. Never accept a pipe on guided waves alone.",
+  "- A good report shows dead zones, end of test and the noise level for each shot."
+ ],
+ "sections": [
+  {
+   "id": "how",
+   "h2": "How it works",
+   "paragraphs": [
+    "In normal ultrasonic testing the sound goes straight into the wall and comes back from the inner surface. It covers an area as large as the probe. Guided waves work differently. A ring with many elements is placed around the pipe. It sends a pulse of low frequency, typically some tens of kilohertz. The whole wall of the pipe becomes the guide, and the sound runs along it like a train in a tube.",
+    "Whenever the cross-section changes, a part of the sound comes back. A girth weld has more metal than the pipe, so it gives a clear echo from the full circumference. Corrosion takes metal away on one side, so its echo is not symmetrical. The instrument compares the two components and shows them as different lines.",
+    "Two wave types are common. **Torsional** waves twist the pipe. They are not disturbed by liquid inside, and are therefore the usual choice. **Longitudinal** waves stretch it, and lose energy into the liquid."
+   ],
+   "table": {
+    "caption": "Ultrasonic thickness and guided waves side by side",
+    "head": [
+     "Point",
+     "UT thickness",
+     "Guided waves"
+    ],
+    "rows": [
+     [
+      "Direction of sound",
+      "Through the wall",
+      "Along the pipe"
+     ],
+     [
+      "Area per setup",
+      "Size of the probe",
+      "Many feet in both directions"
+     ],
+     [
+      "Result",
+      "Thickness in inches",
+      "Change of cross-section in percent"
+     ],
+     [
+      "Access",
+      "At each point",
+      "One ring position"
+     ],
+     [
+      "Surface",
+      "Clean metal or thin paint",
+      "Clean ring position"
+     ],
+     [
+      "Use",
+      "Measuring",
+      "Searching"
+     ],
+     [
+      "Decision on fitness",
+      "Yes, with enough points",
+      "No, needs follow-up"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "uses",
+   "h2": "Where guided waves are worth the money",
+   "paragraphs": [
+    "The method is not better than thickness readings. It is better at **reaching**. Good cases are:",
+    "1. **Road and rail crossings**, with or without casing.",
+    "2. **Walls and dikes**, where the pipe passes through concrete.",
+    "3. **Pipe racks**, where a scaffold for each support would cost more than the test.",
+    "4. **Insulated lines**, from one small opening.",
+    "5. **Pipe supports**, where rust hides between pipe and shoe.",
+    "6. **Jetty lines** above the water.",
+    "7. **Short buried parts** at stations.",
+    "Less suitable are short runs with many bends, thread connections, spiral-welded pipe, very thick coating, and hot lines above the limit of the probe ring.",
+    "For liquid pipelines in the US, federal rules list the accepted ways for integrity assessment, and an operator must justify other technology [2]. If you plan guided waves for a regulated line, clear this question before the test. Our article on [49 CFR 195.452](/blog/liquid-pipeline-integrity-assessment-49-cfr-195-452) explains the frame."
+   ]
+  },
+  {
+   "id": "range",
+   "h2": "What range is realistic",
+   "paragraphs": [
+    "Sales sheets like large numbers. The real range is decided by the pipe.",
+    "In general: a bare or painted pipe above ground can be screened over a hundred feet or more in each direction. A buried pipe with old, thick coating may give 20 or 30 feet. These are orders of magnitude from general practice and not a guarantee for your line.",
+    "Do a **trial shot** before you order a week of work. One ring position on the real pipe shows the loss per foot. From this the crew can calculate how many positions are needed.",
+    "An example with our own numbers: a road crossing is 60 feet long. The trial shows a usable range of 38 feet in the buried part. From one side, 22 feet would stay untested. From both sides the shots overlap by 16 feet, and the middle is seen twice. So the crossing needs access on both sides, and the offer must include it."
+   ],
+   "table": {
+    "caption": "What shortens the range",
+    "head": [
+     "Factor",
+     "Effect",
+     "What helps"
+    ],
+    "rows": [
+     [
+      "Thick bitumen or coal tar coating",
+      "Strong loss",
+      "Lower frequency, more ring positions"
+     ],
+     [
+      "Wet clay around the pipe",
+      "Strong loss",
+      "Test from both sides"
+     ],
+     [
+      "Concrete around the pipe",
+      "Strong loss",
+      "Expect only a few feet"
+     ],
+     [
+      "General corrosion",
+      "Scatters sound",
+      "Accept shorter shots"
+     ],
+     [
+      "Many welds, supports, branches",
+      "Each takes energy",
+      "Place the ring between them"
+     ],
+     [
+      "Bends",
+      "Distort the wave after the bend",
+      "Treat results behind the second bend with care"
+     ],
+     [
+      "Flanges",
+      "End of the test",
+      "New position on the other side"
+     ],
+     [
+      "Viscous product",
+      "Loss, for some waves",
+      "Torsional mode"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "crossing",
+   "h2": "Road crossings step by step",
+   "paragraphs": [
+    "A crossing is the classic case, because digging is expensive or not allowed.",
+    "1. **Papers.** Length, diameter, wall, coating, casing, year, earlier inspections.",
+    "2. **Access.** A dig on each side, so that the ring sits on straight pipe with some feet to the road.",
+    "3. **Clean** the ring position. Remove coating for about one foot, or test through thin coating.",
+    "4. **Thickness check** around the ring position by UT. If the pipe is thin here, the ring stands in the wrong place.",
+    "5. **Shots** with several frequencies in both directions.",
+    "6. **Find known echoes**: welds, casing ends, supports. They calibrate the distance and the loss.",
+    "7. **Mark** indications with distance, clock position and class.",
+    "8. **Confirm** what can be reached. For what cannot be reached, decide on further steps.",
+    "9. **Repeat from the other side.**",
+    "**Casings** are a special topic. If spacers are metal, they give echoes. If water stands in the casing, the outer surface may be corroded over a long distance, with low, wide signals. A contact between casing and pipe shows as an echo at one point.",
+    "What if the test shows an indication in the middle of the road? The options are a tool inside the line, a pressure test, a replacement by drilling, or a dig under traffic control. Think about this before the test, because the answer will come within an hour."
+   ]
+  },
+  {
+   "id": "amplitude",
+   "h2": "What the percentage means",
+   "paragraphs": [
+    "Results are given as a change of cross-section in percent. Beginners read \"10 percent\" as \"10 percent wall loss\". This is wrong.",
+    "An example with our own numbers: a 10-inch pipe has an outside diameter of 10.75 inches and a wall of 0.365 inch. Its cross-section is about 11.9 square inches. A pit is 2 inches wide around the circumference and half as deep as the wall. It removes about 2 times 0.18, or 0.36 square inch. That is only **3 percent** of the cross-section, although the pipe has lost **50 percent** of its wall at this place.",
+    "So the **shape around the circumference** is as important as the number. Modern instruments focus the sound and show how wide an indication is. Ask for this function, and ask to see the picture in the report.",
+    "Below a certain size, a signal disappears in the noise. This limit is called detection threshold or call level. It rises with distance. The report must show at which distance it is no longer good enough. Everything beyond is **not tested**, even if the graph continues."
+   ],
+   "table": {
+    "caption": "Same percentage, different danger",
+    "head": [
+     "Damage",
+     "Cross-section lost",
+     "Wall lost"
+    ],
+    "rows": [
+     [
+      "Ring-shaped shallow corrosion",
+      "10 %",
+      "10 %"
+     ],
+     [
+      "Wide patch, a quarter of the circumference",
+      "10 %",
+      "About 40 %"
+     ],
+     [
+      "Narrow deep groove, 3 inches wide",
+      "Under 10 %",
+      "Up to 100 %"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "limits",
+   "h2": "What guided waves do not find",
+   "paragraphs": [
+    "The last point surprises many owners. If a line has lost 30 percent equally over its whole length, guided waves may show a quiet, clean graph. That is why UT thickness at the ring and at some other points belongs to each job.",
+    "Therefore the sentence \"guided wave test passed\" should not appear in a report. Better: \"No indication above 5 percent of cross-section between 4 and 38 feet north of position 2.\""
+   ],
+   "bullets": [
+    "**Small deep pits**, as shown above.",
+    "**Axial cracks** along the pipe. They hardly change the cross-section.",
+    "**Damage directly at a weld or flange**, because the large echo hides it.",
+    "**Damage in the dead zone** near the ring, often a few feet on each side.",
+    "**Damage behind a flange** or a large branch.",
+    "**Slow general thinning** over a long distance, because there is no step that reflects."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "Which method when",
+   "paragraphs": [
+    "Our article on [pulsed eddy current](/blog/pulsed-eddy-current-testing-cui-guide) covers the method for insulation. The overview of [pipeline techniques](/blog/pipeline-inspection-techniques) compares the tools for long lines.",
+    "Guided waves can also stay in place. **Permanent rings** are glued to the pipe under the insulation or in the soil, with a cable to a box. The same place is tested every half year, and only the difference counts. A change of 1 percent can become visible, although a single test would never show it."
+   ],
+   "table": {
+    "caption": "Methods for hidden pipe",
+    "head": [
+     "Situation",
+     "First choice",
+     "Second step"
+    ],
+    "rows": [
+     [
+      "Long rack, painted",
+      "Guided waves",
+      "UT at indications"
+     ],
+     [
+      "Insulated pipe, all places reachable",
+      "Pulsed eddy current, profile RT",
+      "UT after opening"
+     ],
+     [
+      "Road crossing, piggable",
+      "In-line inspection",
+      "Dig"
+     ],
+     [
+      "Road crossing, not piggable",
+      "Guided waves from both sides",
+      "Pressure test or dig"
+     ],
+     [
+      "Contact point at supports",
+      "Guided waves, special UT",
+      "Lift the pipe, visual"
+     ],
+     [
+      "Crack danger",
+      "UT, MT, special tools",
+      "Laboratory"
+     ],
+     [
+      "Mixed small-bore piping",
+      "Profile RT",
+      "UT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "people",
+   "h2": "Training and qualification",
+   "paragraphs": [
+    "A person with UT Level II is not automatically able to read guided wave graphs. The physics, the software and the typical false echoes are different. Makers of the instruments offer courses with their own levels, and standards such as E2775 expect trained persons under a [written practice](https://atlantisndt.com/ndt-written-practice-development) [1].",
+    "Ask for:",
+    "A company which wants to offer the method should start with racks. There, each indication can be checked on the same day, and the eye learns fast. Road crossings come later. A [Level III consultant](https://atlantisndt.com/consulting) can write the procedure, and [training in ultrasonics](https://atlantisndt.com/training) is the base for the course of the maker."
+   ],
+   "bullets": [
+    "the certificate for the instrument used,",
+    "number of jobs with **buried** pipe, not only racks,",
+    "name of the person who reviews difficult shots,",
+    "a written procedure with frequencies, call levels and follow-up."
+   ]
+  },
+  {
+   "id": "report",
+   "h2": "What a good report contains",
+   "paragraphs": [
+    "1. Drawing or sketch with the ring position, measured from a fixed point.",
+    "2. Pipe data and UT readings at the ring.",
+    "3. Graph for each shot, with marked welds and known objects.",
+    "4. **Tested length** in both directions, with dead zones.",
+    "5. Noise and call level over distance.",
+    "6. Table of indications: distance, clock position, extent, class.",
+    "7. Follow-up result, or a clear note that it is missing.",
+    "8. Name, level, instrument, ring, software version, date.",
+    "9. A copy of raw data for a later comparison.",
+    "Point 9 is worth insisting on. In five years another company may repeat the test. With the raw data, a comparison is possible. With a PDF, only guesses are."
+   ],
+   "table": {
+    "caption": "A simple scheme for follow-up (example, to be adapted)",
+    "head": [
+     "Class",
+     "Meaning",
+     "Action"
+    ],
+    "rows": [
+     [
+      "A",
+      "Clear signal, narrow",
+      "Direct test within days"
+     ],
+     [
+      "B",
+      "Medium signal or wide",
+      "Direct test within weeks"
+     ],
+     [
+      "C",
+      "Weak, near the noise",
+      "Repeat with other frequency, watch"
+     ],
+     [
+      "None",
+      "No signal in tested length",
+      "Next test by plan"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cost",
+   "h2": "What determines the price",
+   "paragraphs": [
+    "We did not find a reliable public price per foot, so we give none. The price is built from these parts:",
+    "Compare offers by **tested foot with proven range**, and not by ring position. A company that promises 200 feet per shot looks cheap until the trial shows 40. General day rates for ultrasonic crews are in our [cost guide](/blog/ndt-inspection-cost-guide).",
+    "An example with our own numbers: a rack of 2,400 feet has 120 supports. Scaffolds and UT at each support would take 25 days. Guided waves need 24 ring positions in two days, and mark nine supports. Those nine are reached by a lift and tested in one day. The full job is done in three days, and the 111 other supports have at least been screened."
+   ],
+   "bullets": [
+    "day rate for a crew of two and the instrument,",
+    "number of ring positions per day. On a rack with lifts, perhaps 10 to 20; with digs, often one or two,",
+    "digs, traffic control, scaffolds and insulation work, which often cost more than the test,",
+    "follow-up tests by UT or radiography,",
+    "report."
+   ]
+  },
+  {
+   "id": "order",
+   "h2": "Text for your order",
+   "paragraphs": [
+    "You can copy and adapt this:",
+    "\"Screening of line no. ___ by guided wave testing according to a written procedure based on ASTM E2775 or an agreed equal. Before start, one trial shot at a place chosen by the owner. The tested length ends where the call level exceeds 5 percent of the cross-section. Overlap of shots at least 10 percent. UT thickness at eight points around each ring position. Indications of class A and B are confirmed by a direct method where access exists. Delivery: field list on the same day, report within 10 days, raw data included.\"",
+    "Send this text with line data and photos through our [request form](/request-service) and you will get offers that can be compared."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How far can guided wave testing see?",
+   "a": "It depends on the pipe. Painted pipe above ground may allow a hundred feet or more per direction. Buried pipe with thick coating may allow only some tens of feet. A trial shot gives the real value."
+  },
+  {
+   "q": "Does guided wave testing measure wall thickness?",
+   "a": "No. It shows changes of the cross-section. Thickness must be measured by ultrasonics or another direct method."
+  },
+  {
+   "q": "Which standard covers guided wave testing?",
+   "a": "ASTM E2775 covers guided wave testing of above-ground steel piping [1]. For buried pipe other documents and the owner's procedure are used."
+  },
+  {
+   "q": "Can it find cracks?",
+   "a": "Large cracks around the circumference may give a signal. Axial cracks are normally not found."
+  },
+  {
+   "q": "Can the line stay in operation?",
+   "a": "Yes, in most cases. The surface temperature at the ring must be within the limit of the equipment."
+  },
+  {
+   "q": "Is guided wave testing accepted for pipelines under federal rules?",
+   "a": "Not automatically for every purpose. The operator must check which assessment methods the rule accepts for the line and document the choice [2]."
+  },
+  {
+   "q": "Do I need to remove all insulation?",
+   "a": "No. An opening of a few feet at each ring position is normally enough, plus openings at indications."
+  }
+ ],
+ "related": [
+  {
+   "label": "Pipeline inspection techniques",
+   "href": "/blog/pipeline-inspection-techniques"
+  },
+  {
+   "label": "Pulsed eddy current for CUI",
+   "href": "/blog/pulsed-eddy-current-testing-cui-guide"
+  },
+  {
+   "label": "49 CFR 195.452 integrity assessment",
+   "href": "/blog/liquid-pipeline-integrity-assessment-49-cfr-195-452"
+  },
+  {
+   "label": "Request an inspection",
+   "href": "/request-service"
+  }
+ ],
+ "references": [
+  {
+   "title": "ASTM E2775-16(2023) — Guided wave testing of above ground steel pipework (scope)",
+   "url": "https://store.astm.org/e2775-16r23.html"
+  },
+  {
+   "title": "LII / eCFR — 49 CFR 195.452, Pipeline integrity management in high consequence areas",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.452"
+  }
+ ]
+}

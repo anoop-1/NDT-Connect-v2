@@ -1,0 +1,281 @@
+{
+ "slug": "hazira-in",
+ "city": "Hazira",
+ "region": "Gujarat",
+ "country": "India",
+ "countrySlug": "india",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Hazira: Steam Generators, Thick-Wall Reactors and Flat Steel",
+ "metaTitle": "NDT Services in Hazira | Heavy Vessel & Steel NDT",
+ "description": "NDT services in Hazira, Surat: thick-wall reactors and nuclear steam generators at L&T, AM/NS automotive steel, TOFD and PAUT, AERB rules, provider checks.",
+ "quickAnswer": "Hazira, near Surat, is a place for **very thick welds and very large steel volumes**. L&T builds nuclear steam generators there and sent out the eighth unit for India's 700 MW reactors in 2026 [1]. Next to it, AM/NS India opened an automotive steel complex worth about **₹8,500 crore** [2] and is expanding its plant from **9 to 15 million tonnes a year** [3]. Buyers need a provider with proven ultrasonic procedures for thick walls, a strong X-ray source or accelerator, and Level III support. Small thickness jobs are easy to place; heavy vessels are not.",
+ "keyFacts": [
+  {
+   "label": "Steam generators",
+   "value": "Eighth 700 MW unit sent out, three months early [1]"
+  },
+  {
+   "label": "Where they are made",
+   "value": "L&T complex at Hazira and Vadodara [4]"
+  },
+  {
+   "label": "Automotive steel complex",
+   "value": "2 million tonnes a year [2]"
+  },
+  {
+   "label": "Investment in it",
+   "value": "About ₹8,500 crore [2]"
+  },
+  {
+   "label": "Steel plant growth",
+   "value": "From 9 to 15 million tonnes a year [3]"
+  },
+  {
+   "label": "Start of expansion",
+   "value": "Ground broken on 1 January 2026 [3]"
+  }
+ ],
+ "industries": [
+  "Heavy pressure vessels",
+  "Nuclear steam generators",
+  "Flat steel",
+  "Process reactors",
+  "Marine terminals"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "A peninsula of heavy industry",
+   "paragraphs": [
+    "Hazira stands on the coast of the Gulf of Khambhat, a short drive from Surat. Deep water, gas landings and flat land attracted heavy industry. Today its workshops make reactors for refineries and nuclear stations, its steelworks supplies car makers, and terminals and gas plants work next door.",
+    "For NDT this creates an unusual demand. In most cities, a weld of 25 millimetres is thick. In a heavy vessel shop, 150 or 250 millimetres is normal. Instruments, probes, reference blocks and even the crane for the reference block are different. A provider with a good name in pipeline work may have no experience here at all.",
+    "The second demand is speed. A modern steel line moves strip at several metres per second. No person with a handheld probe can follow it. Testing is built into the line, and people calibrate, check and interpret it."
+   ],
+   "table": {
+    "caption": "What has to be tested in Hazira",
+    "head": [
+     "Product",
+     "Typical question",
+     "Method"
+    ],
+    "rows": [
+     [
+      "Steam generator shell and nozzles",
+      "Is the thick weld free of cracks?",
+      "UT, TOFD, phased array, radiography"
+     ],
+     [
+      "Tube to tubesheet welds",
+      "Is each of thousands of joints tight?",
+      "PT, helium leak test, eddy current"
+     ],
+     [
+      "Hydrogen reactors with clad layer",
+      "Is the layer bonded and free of cracks?",
+      "Straight beam UT, PT, ferrite check"
+     ],
+     [
+      "Hot rolled plate",
+      "Are there layers inside?",
+      "Automated straight beam UT"
+     ],
+     [
+      "Coated car body strip",
+      "Is the surface free of defects?",
+      "Camera systems, eddy current"
+     ],
+     [
+      "Terminal piping and tanks",
+      "How much wall is left?",
+      "UT thickness, floor scan"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "nuclear",
+   "h2": "Eight steam generators and what they teach",
+   "paragraphs": [
+    "In April 2026 L&T reported the seventh steam generator of 700 MWe for the Nuclear Power Corporation of India, made at its complex at Hazira and Vadodara and shipped ahead of schedule [4]. In October trade press reported the eighth, three months before the contract date [1]. The same works also makes headers, pressurisers, end shields and calandrias [1].",
+    "A steam generator is a heat exchanger with a safety function. Radioactive heavy water flows inside thousands of thin tubes, and clean water boils outside. A leak in a tube connects two circuits that must stay apart. For this reason, the tubes and their end welds receive more testing than any other part.",
+    "Three features of this work are useful for all buyers:",
+    "You do not need nuclear quality for a water tank. But if you take one idea from this list, take the second. A demonstration on a realistic block says more than twenty certificates."
+   ],
+   "bullets": [
+    "**Every test has a written plan before the steel arrives.** The plan names the point in the production, the method, the procedure number, the acceptance limit and the witness.",
+    "**Procedures are proven on blocks with known flaws.** The block has the same material, thickness and shape as the real part.",
+    "**Records live as long as the plant.** Raw data must be readable after decades, so formats and storage are agreed at the start."
+   ]
+  },
+  {
+   "id": "thick",
+   "h2": "How thick welds are tested",
+   "paragraphs": [
+    "Radiography becomes slow when steel is thick. Iridium-192 is practical up to roughly 75 millimetres, cobalt-60 up to about 150 to 200. Above this, a linear accelerator in a concrete hall is needed. Ultrasonic testing has no such hard limit, but it has other traps.",
+    "The first trap is the direction of the flaw. A crack that stands upright in the middle of a thick weld reflects the sound away from a single probe. Time of flight diffraction solves this problem, because it uses the weak waves from the tips of the crack. It sizes height very well. It has a blind area near the surface, normally some millimetres deep, so other methods must cover the surface.",
+    "The second trap is distance. Sound spreads and becomes weaker. For a wall of 200 millimetres, the technician divides the depth into zones and uses separate probes or focal settings for each zone, with a reference reflector in each.",
+    "The third trap is the temperature. Wedges and couplant change their properties on warm steel. After preheating or an intermediate heat treatment, wait or use qualified probes.",
+    "Good practice for a vessel of this class combines TOFD for the volume, phased array for the zones near the surfaces and for the direction of flaws, and magnetic particle testing of both surfaces. The [reference block guide](/blog/ut-calibration-reference-blocks-guide) explains which blocks belong to which step."
+   ]
+  },
+  {
+   "id": "hydrogen",
+   "h2": "Reactors for refineries",
+   "paragraphs": [
+    "Hazira's vessel shops also serve refineries, oil and gas, petrochemical and fertiliser plants [4]. Many such reactors hold hydrogen at high pressure and temperature. The steel contains chromium and molybdenum, sometimes with vanadium, and the inside has a stainless layer.",
+    "Vanadium steels bring better strength and one difficulty. Small cracks can appear in the weld metal during reheating, often lying across the weld and only a few millimetres long. A standard scan that looks for flaws along the weld can miss them. The scan plan must include beams parallel to the weld, with high sensitivity, and it must be done **after** the heat treatment that can cause these cracks.",
+    "For plants in service, the United States Chemical Safety Board has published a warning on high-temperature hydrogen attack after a fatal accident. It recommends prevention by better materials, because the inspection for this damage is difficult and not fully reliable [5]. If you order a new reactor, the correct steel is worth more than any later inspection. If you own an old one, ask for a review of the operating temperature before you ask for a test."
+   ]
+  },
+  {
+   "id": "steel",
+   "h2": "Strip for cars and plate for industry",
+   "paragraphs": [
+    "The complex that AM/NS India opened in December 2026 has a capacity of 2 million tonnes a year and includes cold rolling, annealing and coating lines. It makes high-strength steel for cars that was imported before. It is part of a plan of ₹60,000 crore for the site [2]. In parallel, the crude steel capacity is to grow from 9 to 15 million tonnes with new blast furnaces and processing lines [3].",
+    "NDT in a steelworks has two sides. **Product testing** protects the customer. Plate is scanned for internal layers, and strip is watched by cameras and electromagnetic sensors. **Plant testing** protects the works. Rolls, crane hooks, ladle trunnions, gear shafts and pressure vessels need cracks to be found before they break.",
+    "Rolls are a good example. A small crack from heat grows under the surface during each pass, until a piece as large as a hand breaks out and damages the strip. Roll shops therefore test with eddy current for the surface and with surface waves or straight beams for the depth after each grinding. If you supply rolls or grind them, show these records without being asked.",
+    "Crane parts for liquid steel deserve the strictest intervals. Magnetic particle testing of hooks and trunnions, with the paint removed at the critical places, is not a field for savings."
+   ]
+  },
+  {
+   "id": "project",
+   "h2": "Help for construction teams",
+   "paragraphs": [
+    "Blast furnaces, coating lines and utilities need thousands of ordinary welds: gas mains, water lines, structural steel, hot stoves. Here the difficulty is quantity.",
+    "A short example shows the effect of planning. Assume 1,200 pipe joints in twelve weeks, or 100 a week. The specification asks for 10% radiography, which means ten joints a week. If two of the ten fail, the code usually demands more joints from the same welder. With a slow film service, the welder has made forty further joints before the first result arrives. With results on the next morning, it is only eight. **Fast reports reduce repairs more than additional tests do.**",
+    "Write the maximum time for a result into the contract, not only the price per film. Ask for a weekly list with the repair rate for each welder. A provider with a good digital process sends it automatically."
+   ]
+  },
+  {
+   "id": "coast",
+   "h2": "Terminals, gas plants and salt",
+   "paragraphs": [
+    "Gas terminals, jetties and tank farms on the coast suffer from salt and from the strong tide in the gulf. The zone between high and low water is long, so piles lose metal over several metres. Measure at three heights at least.",
+    "Low-temperature piping for liquefied gas is a special case. The stainless steel inside is healthy as long as it is cold and dry. The danger is outside: when ice melts or the vapour barrier leaks, water with salt touches warm stainless steel at the ends of the insulated line. Look at the transitions, supports and valve boxes first. Penetrant testing after careful cleaning finds the fine cracks.",
+    "Carbon steel lines at ambient temperature are simpler. Use thickness readings at supports and low points, and compare them over the years with the [corrosion rate tool](/tools/corrosion-rate-remaining-life)."
+   ]
+  },
+  {
+   "id": "radiation",
+   "h2": "Strong sources need strong rules",
+   "paragraphs": [
+    "Thick steel means high energy, and high energy means thick walls around the work. Work with cobalt or an accelerator belongs in a hall that is approved for it. Transporting a vessel of several hundred tonnes to the hall is difficult, so plan the position of the hall in the production sequence early.",
+    "For work outside a hall, the Atomic Energy Regulatory Board asks for certified radiographers under a safety officer, a cordon with a warning light, a survey meter, and emergency tools such as tongs and a storage container [6]. Licence conditions in a published example also cover the registration of staff and the movement of sources [7]. The limit for workers is 20 millisieverts a year as an average over five years [6].",
+    "Many codes allow ultrasonic testing in place of radiography for thick vessels when the procedure is demonstrated and the data are recorded. ASME has such a route. It saves weeks for a heavy vessel. Ask the client and the authorised inspector for a written agreement before production starts. Our [comparison of ultrasonic and radiographic testing](/compare/ultrasonic-testing-vs-radiographic-testing) covers the basics."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "Selecting a provider and building skills",
+   "paragraphs": [
+    "For heavy vessels, invite only companies that can answer yes to these points:",
+    "We found no public prices for this work in Hazira. Thick welds are normally priced per metre of weld with a separate amount for the procedure and the demonstration. Do not accept one single sum, since the demonstration may be reused for your next vessel. The [cost guide](/blog/ndt-inspection-cost-guide) helps with the structure. If you have no Level III of your own, an outside [NDT consultant](https://atlantisndt.com/consulting) can check the scan plan before the first plate is welded.",
+    "For technicians, Hazira is one of the best places in India to learn advanced ultrasonics. The usual order is Level II in conventional ultrasonic testing, then TOFD, then phased array, each with real hours. [NDT training](https://atlantisndt.com/ndt-training) gives the basis. The skill comes from hundreds of scans in which a senior person asks why."
+   ],
+   "bullets": [
+    "A written TOFD and phased array procedure for a wall within your range, demonstrated on a block.",
+    "A Level III who has signed such a procedure and can come to the shop within a day.",
+    "Two complete instruments with recorded linearity checks.",
+    "Raw data in a format that your own reviewer can open.",
+    "Experience with an authorised inspector or a nuclear client as witness."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is Hazira known for in heavy engineering?",
+   "a": "For very thick pressure vessels and nuclear equipment. L&T makes steam generators for India's 700 MW reactors at its Hazira and Vadodara complex [4]."
+  },
+  {
+   "q": "How large is the new steel complex of AM/NS India?",
+   "a": "The automotive complex can make 2 million tonnes a year and cost about ₹8,500 crore [2]. The wider plant is to grow from 9 to 15 million tonnes [3]."
+  },
+  {
+   "q": "Up to which thickness can gamma sources be used?",
+   "a": "As a rough guide, iridium-192 to about 75 millimetres of steel and cobalt-60 to about 150 to 200. The code and the image quality requirement decide."
+  },
+  {
+   "q": "Is TOFD alone enough for a thick weld?",
+   "a": "No. It has a blind area near the surfaces and gives little about the type of flaw. Combine it with phased array and surface testing."
+  },
+  {
+   "q": "Can ultrasonic testing replace radiography on a pressure vessel?",
+   "a": "Often yes, if the code allows it, the procedure is demonstrated and the client agrees in writing before the work starts."
+  },
+  {
+   "q": "Is Hazira the same as Surat?",
+   "a": "Hazira is an industrial area on the coast near the city of Surat. Many providers with a Surat address work there."
+  }
+ ],
+ "related": [
+  {
+   "label": "UT calibration and reference blocks",
+   "href": "/blog/ut-calibration-reference-blocks-guide"
+  },
+  {
+   "label": "Ultrasonic or radiographic testing",
+   "href": "/compare/ultrasonic-testing-vs-radiographic-testing"
+  },
+  {
+   "label": "Corrosion rate calculator",
+   "href": "/tools/corrosion-rate-remaining-life"
+  },
+  {
+   "label": "NDT cost guide",
+   "href": "/blog/ndt-inspection-cost-guide"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Vadodara",
+   "href": "/ndt-services/vadodara-in"
+  },
+  {
+   "name": "Ahmedabad",
+   "href": "/ndt-services/ahmedabad-in"
+  },
+  {
+   "name": "Mumbai",
+   "href": "/ndt-services/mumbai-in"
+  },
+  {
+   "name": "Pune",
+   "href": "/ndt-services/pune-in"
+  }
+ ],
+ "references": [
+  {
+   "title": "Construction World — L&T dispatches eighth steam generator for India's nuclear expansion (28 October 2026)",
+   "url": "https://www.constructionworld.in/policy-updates-and-economic-news/lt-dispatches-eighth-steam-generator-for-indias-nuclear-expansion/99437"
+  },
+  {
+   "title": "Deccan Herald — AM/NS India commissions automotive steel complex at Hazira (21 December 2026)",
+   "url": "https://deccanherald.com/business/arcelormittal-nippon-steel-commissions-rs-8500-crore-automotive-steel-complex-at-hazira-4262665"
+  },
+  {
+   "title": "SMM — AM/NS India breaks ground on Hazira Phase 2 expansion (January 2026)",
+   "url": "https://news.metal.com/newscontent/103701211/"
+  },
+  {
+   "title": "Larsen & Toubro — L&T dispatches another 700 MWe steam generator (15 April 2026)",
+   "url": "https://www.larsentoubro.com/pressreleases/2026/2026-04-15-lt-dispatches-another-700-mwe-steam-generator-for-indias-nuclear-fleet-programme/"
+  },
+  {
+   "title": "U.S. Chemical Safety Board — Safety alert on high temperature hydrogen attack",
+   "url": "https://www.csb.gov/assets/1/20/Safety_Alert_HTHA_Final.pdf"
+  },
+  {
+   "title": "AERB — Leaflet on open field radiography",
+   "url": "https://aerb.gov.in/images/PDF/Leaflet_NDE_Open-field-radiography.pdf"
+  },
+  {
+   "title": "AERB licence for industrial radiography, 2024 to 2027 (example with conditions)",
+   "url": "https://www.zetwerk.com/wp-content/uploads/2026/08/AERB-LICENCE-2024-2027.pdf"
+  }
+ ]
+}

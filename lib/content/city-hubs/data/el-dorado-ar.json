@@ -1,0 +1,407 @@
+{
+ "slug": "el-dorado-ar",
+ "city": "El Dorado",
+ "region": "Arkansas",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in El Dorado, Arkansas: Refinery, Ammonia Plant and CO2 Injection",
+ "metaTitle": "NDT Services in El Dorado, AR | Refinery and Ammonia",
+ "description": "NDT services in El Dorado, Arkansas: the 80,000 b/d Delek refinery, LSB ammonia plant and CO2 project, bromine corrosion, state radiography rules and hiring.",
+ "quickAnswer": "El Dorado in southern Arkansas has more process industry than most cities of its size. The **Delek refinery** runs 80,000 barrels a day [1], **LSB Industries** produces ammonia and other nitrogen products, and Lanxess runs bromine plants in the same county [2]. LSB finished a turnaround of its ammonia plant in the second quarter of 2026 and plans to inject **400,000 to 500,000 tonnes of CO2 a year** from early 2027 [3]. NDT work here means pressure vessels, piping, tanks and soon CO2 lines and wells. Arkansas has its own radiography rules, with 320 hours of supervised practice for radioactive sources [4].",
+ "keyFacts": [
+  {
+   "label": "Refinery",
+   "value": "Delek, 80,000 barrels a day [1]"
+  },
+  {
+   "label": "Ammonia plant turnaround",
+   "value": "Completed in Q2 2026 [3]"
+  },
+  {
+   "label": "CO2 project",
+   "value": "400,000 to 500,000 tonnes a year, planned for Q1 2027 [3]"
+  },
+  {
+   "label": "Permit still needed",
+   "value": "EPA Class VI well permit [3]"
+  },
+  {
+   "label": "Radiography practice",
+   "value": "320 hours with sources, 160 with X-ray, 480 for both [4]"
+  },
+  {
+   "label": "Nearest larger markets",
+   "value": "Shreveport and Monroe in Louisiana, Little Rock"
+  }
+ ],
+ "industries": [
+  "Oil refining",
+  "Ammonia and nitric acid",
+  "Bromine",
+  "Carbon storage",
+  "Pipelines"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "Small city, heavy industry",
+   "paragraphs": [
+    "Oil made El Dorado rich in the 1920s, and the plants stayed. Today three groups order inspection: the refinery, the chemical plants, and the companies that move oil, gas and brine through pipelines. All of them compete for the same small number of technicians.",
+    "Most service companies drive in from Louisiana, Texas or Little Rock. For a planned stop this works well. For a leak on Saturday it does not. A framework contract with a guaranteed response time is more useful here than a low daily rate."
+   ],
+   "table": {
+    "caption": "Industry and inspection focus",
+    "head": [
+     "Site type",
+     "Typical equipment",
+     "Main damage"
+    ],
+    "rows": [
+     [
+      "Refinery",
+      "Crude unit, cracker, tanks",
+      "Sulfur corrosion, wet H2S, corrosion under insulation"
+     ],
+     [
+      "Ammonia",
+      "Reformer, converter, cold storage",
+      "Creep, hydrogen, nitriding, stress corrosion"
+     ],
+     [
+      "Nitric acid",
+      "Stainless vessels and pipes",
+      "Attack at welds, chloride cracks"
+     ],
+     [
+      "Bromine",
+      "Titanium, glass, lined steel",
+      "Fast local corrosion when wet or wrong alloy is used"
+     ],
+     [
+      "Pipelines and wells",
+      "Steel pipe, valves",
+      "Outside corrosion, CO2 with water"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "refinery",
+   "h2": "Refinery work and digital planning",
+   "paragraphs": [
+    "Trade press described how Delek introduced a **digital twin** at the El Dorado refinery to plan shutdowns. The project started in June 2024 and took about ten weeks. Surveyors spent five days on site to take pictures, and data from maintenance and thickness software was connected [1].",
+    "For inspectors this is important. If the thickness database is visible in a 3D model, each point needs the right place and a clean name. A provider who writes \"elbow near pump\" makes work for others. One who uses the point number, side and clock position gives value.",
+    "Before the next stop, both sides should check five things:",
+    "1. Do the point names in the drawing, in the software and on the pipe agree?",
+    "2. Which points cannot be reached without scaffold? The model shows this from the desk.",
+    "3. Which insulation must be opened, and who closes it?",
+    "4. Which results are needed within an hour, and which can wait a day?",
+    "5. Who may change the scope during the stop?"
+   ],
+   "table": {
+    "caption": "Typical refinery inspections during a stop",
+    "head": [
+     "Item",
+     "Method",
+     "Hint"
+    ],
+    "rows": [
+     [
+      "Column shell and trays",
+      "Visual, UT",
+      "Look below nozzles and at the feed entry"
+     ],
+     [
+      "Exchanger bundles",
+      "Eddy current, IRIS",
+      "Clean first, then test"
+     ],
+     [
+      "Heater tubes",
+      "UT, diameter, hardness, replicas",
+      "Bulges show overheating"
+     ],
+     [
+      "Wet H2S vessels",
+      "Wet fluorescent MT, UT scan",
+      "See our [wet H2S guide](/blog/wet-h2s-cracking-hic-sohic-ultrasonic-inspection)"
+     ],
+     [
+      "Relief lines",
+      "Visual, UT at low points",
+      "Often forgotten"
+     ],
+     [
+      "Tanks",
+      "MFL floor scan, UT",
+      "See [floor scanning](/blog/tank-floor-mfl-scanning-guide)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ammonia",
+   "h2": "Ammonia and nitric acid: special metallurgy",
+   "paragraphs": [
+    "LSB reported that the turnaround at El Dorado was completed on time, within budget and without injuries, and that the plant showed higher production afterward [3]. The company does not describe the inspections. The following points are general knowledge about such plants.",
+    "**Reformer.** Tubes from cast alloy work above 1,500 °F. They fail by creep from inside the wall. Inspectors measure diameter, use eddy current or ultrasonic attenuation, and compare each tube with its neighbors.",
+    "**Hydrogen service.** Hot carbon and low-alloy steel can suffer hydrogen attack. Check temperature and pressure against the current limits. The [HTHA guide](/blog/high-temperature-hydrogen-attack-htha-inspection-guide) describes the test methods.",
+    "**Converter and loop.** Nitrogen makes the surface hard and brittle. Dissimilar welds deserve ultrasonic and penetrant tests.",
+    "**Cold ammonia tanks.** Ammonia with a little oxygen can crack carbon steel. A small amount of water in the ammonia reduces the danger. Tanks are opened seldom, because each opening brings oxygen. Risk studies decide, and inspection from outside gains importance.",
+    "**Nitric acid.** Stainless steel with wrong heat input corrodes beside the weld. Penetrant testing and visual checks with a borescope find the attack. Ferrite and chemical checks confirm the filler metal.",
+    "A technician who comes from oil work should study these points before the first day. The same crack picture can have a different reason here."
+   ]
+  },
+  {
+   "id": "co2",
+   "h2": "The CO2 project: a new field for inspection",
+   "paragraphs": [
+    "LSB agreed in May 2026 to take over full ownership of the carbon project from its partner. The plan is to capture and store 400,000 to 500,000 tonnes of CO2 each year, starting in the first quarter of 2027, if the EPA gives the Class VI permit. A test well was finished in June 2025 [3].",
+    "What does CO2 mean for steel? Dry CO2 is almost harmless. **With free water it forms acid** and can attack carbon steel fast. So the control of water content is the first protection, and inspection is the second.",
+    "Leaks are cold. Fast release makes dry ice and can cool the steel below its safe temperature. Therefore toughness tests and a check of the material certificates belong in the inspection plan. More details are in our [CO2 pipeline guide](/blog/co2-pipeline-inspection-carbon-capture-ndt).",
+    "A calculation with our own assumptions: a line of 5 miles with pipes of 40 feet has 660 girth welds. With full ultrasonic testing and 40 welds a day, the test takes about 17 working days. That is a manageable contract for a regional company that prepares its procedure now."
+   ],
+   "table": {
+    "caption": "Inspection needs in a CO2 capture and injection system",
+    "head": [
+     "Part",
+     "Risk",
+     "Method"
+    ],
+    "rows": [
+     [
+      "Compressor coolers",
+      "Water drops out, acid",
+      "UT, eddy current of tubes"
+     ],
+     [
+      "Dehydration unit",
+      "Wet zone, stainless parts",
+      "UT, PT"
+     ],
+     [
+      "Pipeline",
+      "Running fracture, dents, corrosion",
+      "Weld tests, pigging"
+     ],
+     [
+      "Valves and seals",
+      "Swelling of rubber, icing",
+      "Leak test, visual"
+     ],
+     [
+      "Wellhead",
+      "Erosion, corrosion, seal faults",
+      "UT, MT, pressure test"
+     ],
+     [
+      "Well casing",
+      "Corrosion outside and inside, cement",
+      "Logging tools"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bromine",
+   "h2": "Bromine plants: the material decides",
+   "paragraphs": [
+    "Southern Arkansas is a center of bromine production. Lanxess, formerly Great Lakes Chemical, has its South and Central plants in Union County [2].",
+    "Bromine is a heavy, toxic liquid. Some metals resist dry bromine and fail in wet bromine, others behave in the opposite way. Titanium, for example, is suitable for wet halogens, but can react dangerously in very dry ones. Consequently:",
+    "Clean all residues before grinding or heating. Even small amounts release poisonous vapor."
+   ],
+   "bullets": [
+    "**Material identification** before each repair is the most important test. A wrong bolt can destroy a joint in days.",
+    "**Lined pipe** hides the damage. Look at vent holes, use holiday tests on accessible linings, and thickness from outside.",
+    "**Glass and graphite parts** need visual inspection by people who know them.",
+    "**Protective equipment** limits working time. Plan shorter shifts and more people."
+   ]
+  },
+  {
+   "id": "proof",
+   "h2": "A local lesson about inspection records",
+   "paragraphs": [
+    "In June 2025 the Arkansas Advocate reported on an order against Lanxess. According to the report, a contractor had not really carried out about **ten months of required leak inspections** in 2023, and position data were not recorded correctly. The company agreed to a civil penalty of $27,000 without admitting or denying the claims [2].",
+    "This was leak detection and not classic NDT, but the lesson is the same: **the owner carries the responsibility for work that exists only on paper**. How can a plant protect itself?",
+    "Tell the provider about these controls in the contract. Honest companies welcome them, because they keep out cheap offers that cannot be real. Our article on [choosing a provider](/blog/choosing-ndt-service-provider) contains further questions."
+   ],
+   "table": {
+    "caption": "Simple controls against invented results",
+    "head": [
+     "Control",
+     "How it works"
+    ],
+    "rows": [
+     [
+      "Time stamps",
+      "Compare instrument files with gate records"
+     ],
+     [
+      "Raw data",
+      "Ask for the file and not only for the table"
+     ],
+     [
+      "Position",
+      "Photo with point number, or GPS where suitable"
+     ],
+     [
+      "Repeat test",
+      "A second person measures 5 percent of the points again"
+     ],
+     [
+      "Statistics",
+      "Real readings vary. Ten equal values in a row are suspicious"
+     ],
+     [
+      "Hidden sample",
+      "Place a known reference among the parts"
+     ],
+     [
+      "Speed check",
+      "300 points in a day by one person with a ladder is not credible"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "radiation",
+   "h2": "Radiography in Arkansas",
+   "paragraphs": [
+    "The state regulates sources itself. An overview of state rules gives the following picture [4]:",
+    "This matters in El Dorado, because the border with Louisiana is less than 20 miles away and most crews come from there. Louisiana cards and licenses need this step in time. Our [guide to reciprocity](/blog/radiography-license-reciprocity-by-state) explains the general procedure. Read the text of the state before you apply."
+   ],
+   "bullets": [
+    "The rule names **no fixed number of classroom hours**. An older guide of the department recommends at least 40 hours.",
+    "Practice: 320 hours with radioactive material, 160 hours with X-ray machines, or 480 hours for both.",
+    "Exam of a certifying body, plus tests by the employer on procedures and practice.",
+    "Cards from other states are accepted if the standards are comparable and they are shown to the department **before** the person enters."
+   ]
+  },
+  {
+   "id": "calendar",
+   "h2": "Planning around the Gulf Coast season",
+   "paragraphs": [
+    "El Dorado competes with much larger places. In February, March, September and October the refineries in Louisiana and Texas take thousands of inspection hours. A plant in southern Arkansas that asks for ten technicians in the same weeks receives either high prices or beginners.",
+    "**On-stream work** takes pressure from the stops. Thickness readings, guided waves on pipe racks, infrared pictures of heaters and external tank inspections need no shutdown. In our example with 3,000 thickness points a year, one pair of technicians with 120 points a day needs 25 days. Spread over the quiet months, this keeps two local people employed, and the stop loses 25 days of work.",
+    "Heat and thunderstorms are the price for summer work. Start at six in the morning, drink enough water, stop at the first lightning, and keep calibration blocks in the shade beside the work."
+   ],
+   "table": {
+    "caption": "A practical year for plants in Union County",
+    "head": [
+     "Months",
+     "Good use"
+    ],
+    "rows": [
+     [
+      "November to January",
+      "Vessel and exchanger work, before the Gulf season"
+     ],
+     [
+      "February to April",
+      "Only urgent work, prices are high"
+     ],
+     [
+      "May to August",
+      "Outside thickness readings, tank shells, pipelines, training"
+     ],
+     [
+      "September and October",
+      "Again a busy season elsewhere, small jobs only"
+     ],
+     [
+      "Any month",
+      "Routes with fixed local technicians"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "choose",
+   "h2": "How to find and select a provider",
+   "paragraphs": [
+    "1. **Name the process.** \"Vessel in ammonia service, 1978, not heat treated\" attracts the right people. \"Vessel inspection\" attracts everybody.",
+    "2. **Ask for experience by damage type**, not only by method.",
+    "3. **Ask for the driving time** and the price of a call at night.",
+    "4. **Check the radiation card** for Arkansas.",
+    "5. **Look at one data file.** Does it fit your thickness software?",
+    "6. **Ask for the Level III** who approves procedures for special materials. An outside [consultant](https://atlantisndt.com/consulting) can help with titanium, cast alloys and dissimilar welds.",
+    "Look also at what happens after the last day of work: a provider who answers questions about old reports two years later is worth a slightly higher price. Two plants with different stop dates could share one inspection contract. It gives the provider steady work and the plants a crew that knows the area. In a small city this may be the best way to keep good technicians.",
+    "Send a [request for service](/request-service) at least three months before a stop. Local people who want to enter the trade find a plan in our [career guide](/blog/ndt-career-guide-2026) and [courses at Atlantis NDT](https://atlantisndt.com/training)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which plants need NDT in El Dorado?",
+   "a": "The Delek refinery [1], the LSB nitrogen plant [3], bromine plants in the region, and pipelines."
+  },
+  {
+   "q": "When will CO2 injection start?",
+   "a": "LSB expects the first quarter of 2027, if the EPA approves the Class VI permit [3]."
+  },
+  {
+   "q": "Does Arkansas accept a radiographer card from Louisiana?",
+   "a": "It can be accepted if the certifying body has comparable standards and the card is shown to the department before the work [4]."
+  },
+  {
+   "q": "Which method finds hydrogen damage?",
+   "a": "Special ultrasonic techniques such as phased array, TOFD and TFM. Normal thickness readings are not enough."
+  },
+  {
+   "q": "Is El Dorado, Arkansas the same as El Dorado, Kansas?",
+   "a": "No. Both cities have a refinery, but with different owners. The one in Kansas belongs to HF Sinclair."
+  },
+  {
+   "q": "How early should a turnaround crew be booked?",
+   "a": "At least three to six months ahead, as spring and fall stops on the Gulf Coast need the same people."
+  }
+ ],
+ "related": [
+  {
+   "label": "CO2 pipeline inspection",
+   "href": "/blog/co2-pipeline-inspection-carbon-capture-ndt"
+  },
+  {
+   "label": "Winning turnaround NDT work",
+   "href": "/blog/winning-turnaround-ndt-work"
+  },
+  {
+   "label": "HTHA inspection guide",
+   "href": "/blog/high-temperature-hydrogen-attack-htha-inspection-guide"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Shreveport",
+   "href": "/ndt-services/shreveport-la"
+  },
+  {
+   "name": "Baton Rouge",
+   "href": "/ndt-services/baton-rouge-la"
+  }
+ ],
+ "references": [
+  {
+   "title": "Oil & Gas Journal — Digital twin at Delek's El Dorado refinery (October 2024)",
+   "url": "https://www.ogj.com/members/article/55234045/digital-twin-improves-turnaround-planning-execution-at-deleks-el-dorado-refinery"
+  },
+  {
+   "title": "Arkansas Advocate — State regulators fine Arkansas bromine plant (June 2025)",
+   "url": "https://arkansasadvocate.com/2025/06/16/arkansas-bromine-plant-fined-for-clean-air-act-violations/"
+  },
+  {
+   "title": "LSB Industries — Results for the second quarter of 2026",
+   "url": "https://investors.lsbindustries.com/news-releases/news-release-details/lsb-industries-inc-reports-operating-results-2026-second-quarter"
+  },
+  {
+   "title": "Appalachian Integrity — Industrial radiography state card: rules, hours and test by state",
+   "url": "https://appalachianintegrity.com/academy/industrial-radiography-state-card/"
+  }
+ ]
+}

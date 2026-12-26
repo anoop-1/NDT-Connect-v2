@@ -1,0 +1,424 @@
+{
+ "slug": "geelong-au",
+ "city": "Geelong",
+ "region": "Victoria",
+ "country": "Australia",
+ "countrySlug": "australia",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Geelong, Victoria: Refinery, Port, Tanks and Pressure Equipment",
+ "metaTitle": "NDT Services in Geelong, VIC | Refinery, Port and Plant",
+ "description": "NDT services in Geelong, Victoria: lessons from the April 2026 refinery fire, alkylation piping, turnarounds, tanks, port steel, licences and AS 3788.",
+ "quickAnswer": "NDT in Geelong is dominated by the **Viva Energy refinery**, about **120,000 barrels a day** [1]. On **15 April 2026** a pipe section failed in its alkylation unit and caused a fire [2]. The refinery returned to more than 90 percent of capacity in June, but the unit will stay offline through 2027 [2]. The refinery's large shutdowns come about every **five years** [3]. Other work comes from the port, storage tanks, wind farms, water pipes and workshops. Radiographers need a Victorian **use licence**, and companies a management licence [4] [5].",
+ "keyFacts": [
+  {
+   "label": "Main customer",
+   "value": "Viva Energy refinery, about 120,000 barrels a day [1]"
+  },
+  {
+   "label": "Fire",
+   "value": "15 April 2026, piping failure in the alkylation unit [2]"
+  },
+  {
+   "label": "Last large turnaround",
+   "value": "About ten weeks from August 2025 [1]"
+  },
+  {
+   "label": "Upgrade cost",
+   "value": "About A$280 million net for low sulphur gasoline [1]"
+  },
+  {
+   "label": "Licences",
+   "value": "Victorian use licence and management licence [4] [5]"
+  }
+ ],
+ "industries": [
+  "Oil refining",
+  "Port and storage",
+  "Wind and composites",
+  "Manufacturing",
+  "Water and power infrastructure"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "A refinery town with many smaller customers",
+   "paragraphs": [
+    "Geelong lies 75 km southwest of Melbourne on Corio Bay. After the closure of other plants, its refinery is one of only two left in the country. This gives inspection in the town a national importance: if the refinery stops, fuel must arrive by ship.",
+    "Crews from Melbourne are an hour away. This keeps prices fair, but in a shutdown year all of them are booked at the same time."
+   ],
+   "table": {
+    "caption": "NDT demand in Geelong by customer",
+    "head": [
+     "Customer",
+     "Objects",
+     "Typical methods"
+    ],
+    "rows": [
+     [
+      "Refinery",
+      "Piping, vessels, columns, tubes, tanks",
+      "UT, PAUT, RT, eddy current, MT"
+     ],
+     [
+      "Port of Geelong",
+      "Piles, jetties, cranes, loaders",
+      "UT, visual, MT"
+     ],
+     [
+      "Fuel and chemical storage",
+      "Tank floors, shells, fire lines",
+      "MFL, UT, vacuum box"
+     ],
+     [
+      "Wind farms in the west",
+      "Bolts, tower welds, blades",
+      "UT, MT, visual, thermography"
+     ],
+     [
+      "Water and energy utilities",
+      "Steel mains, welds, bridges",
+      "UT, RT, guided wave"
+     ],
+     [
+      "Workshops",
+      "Trailers, vessels, repaired parts",
+      "MT, PT, RT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "fire",
+   "h2": "What the fire of April 2026 teaches",
+   "paragraphs": [
+    "The known facts are short. On the evening of 15 April 2026 a fire started in the alkylation section of the gasoline complex. Nobody was hurt. The crude units and the reformer were not damaged; the catalytic cracker was shut for safety [6]. Preliminary information says that **a section of piping failed** and the released fuel caught fire. The cracker was off for more than two months. The owner is still deciding whether the alkylation unit is repaired or replaced, and expects to run without it through 2027 [2].",
+    "The report on the cause is not public as far as we know. So we do not say why this pipe failed. But the industry knows well how alkylation piping gets damaged in general:"
+   ],
+   "bullets": [
+    "**Thin walls in one small area.** Acid with some water, or a mixing point, can remove metal at one elbow while the pipe one metre away is as new.",
+    "**Different steels in one line.** In hydrofluoric acid units, carbon steel with more copper, nickel and chromium can corrode faster than its neighbour. One old spool can be the weak point.",
+    "**Dead legs and small branches.** They are not in the normal flow and are forgotten in the plan.",
+    "**Flanges and bolts.** Small acid leaks attack them from outside.",
+    "**Under insulation or at supports.** Water collects where nobody looks."
+   ],
+   "table": {
+    "caption": "Questions for every operator with acid piping",
+    "head": [
+     "Question",
+     "A good answer"
+    ],
+    "rows": [
+     [
+      "Is each pipe component measured, or only sample points?",
+      "Each component in the critical circuits"
+     ],
+     [
+      "Are mixing and injection points separate circuits?",
+      "Yes, with their own dates"
+     ],
+     [
+      "Are dead legs on a list?",
+      "Yes, with photos and thickness"
+     ],
+     [
+      "Is the steel chemistry known?",
+      "Yes, tested on site where papers are missing"
+     ],
+     [
+      "Who may extend a date?",
+      "A named engineer in writing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "circuits",
+   "h2": "Thickness data: the lowest number counts",
+   "paragraphs": [
+    "An average value hides danger. An example with our own numbers: a pipe has 25 thickness points. 24 points show 9.0 mm, one shows 5.2 mm. The average is 8.85 mm and looks healthy. If the needed thickness is 4.5 mm and the bad point loses 0.35 mm a year, it has only **two years** left.",
+    "Rules that help:",
+    "1. Report the minimum of each component, not of the line.",
+    "2. Repeat a surprising reading at once, with another probe and after cleaning.",
+    "3. If a reading is **thicker** than the last one, something is wrong with the point, the calibration or the coating.",
+    "4. Calculate short-term and long-term corrosion rate and use the worse one.",
+    "5. Move from points to scanned areas where the damage is local.",
+    "Our articles on [choosing measurement locations](/blog/cml-selection-and-thickness-monitoring-locations) and [remaining life](/blog/api-570-piping-corrosion-rate-and-remaining-life) show how this is done."
+   ]
+  },
+  {
+   "id": "turnaround",
+   "h2": "Shutdowns: every five years, for ten weeks",
+   "paragraphs": [
+    "In August 2025 a turnaround of about ten weeks began, and the catalytic cracker was restarted in mid-October. A new unit for **ultra-low sulphur gasoline** followed. The upgrade cost about A$280 million after A$150 million of federal support [1]. The contractor UGL called it the largest shutdown in the refinery's schedule; planning took more than 12 months, vessels and exchangers were made in its own workshop in New South Wales, and such shutdowns happen every five years [3].",
+    "The next regular large shutdown would fall around **2030**, if the five-year rhythm holds. Repair or replacement of the alkylation unit may bring earlier work. This is our estimate, not a plan of the owner."
+   ],
+   "table": {
+    "caption": "NDT calendar around a large shutdown",
+    "head": [
+     "Time",
+     "Task"
+    ],
+    "rows": [
+     [
+      "12 to 9 months before",
+      "Inspection scope from AS 3788 plan and risk review"
+     ],
+     [
+      "9 to 6 months",
+      "Tests of long-lead vessels in the workshop"
+     ],
+     [
+      "6 to 3 months",
+      "Procedures, sample blocks, licences, names"
+     ],
+     [
+      "3 months to start",
+      "On-stream UT and RT of piping, scaffolding list"
+     ],
+     [
+      "Shutdown weeks 1 to 3",
+      "Opening, cleaning, first inspection, repair list"
+     ],
+     [
+      "Weeks 4 to 8",
+      "Repair welds, re-tests, tubes"
+     ],
+     [
+      "Last weeks",
+      "Pressure tests, final reports, baseline data"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cracker",
+   "h2": "The catalytic cracker: heat, catalyst, thin steel",
+   "paragraphs": [
+    "The cracker is the heart of this refinery. For inspection it has its own problems:",
+    "A cracker which stands still for two months after a sudden stop deserves its own check before restart: refractory can fall when it cools quickly, and water that entered can freeze or corrode."
+   ],
+   "bullets": [
+    "**Erosion** by catalyst dust at cyclones, slide valves and bends. Visual inspection and UT.",
+    "**Loose refractory.** Hot spots on the shell are found by infrared camera during operation.",
+    "**Expansion joints.** Thin bellows crack. Penetrant testing and visual checks at each stop.",
+    "**Wet gas section.** Cyanides and hydrogen sulphide can cause blisters and cracks in the plate. Wet fluorescent MT and straight beam UT.",
+    "**Hot piping.** Creep and graphitisation after long years. Replication and phased array."
+   ]
+  },
+  {
+   "id": "hf",
+   "h2": "Safety when testing near acid units",
+   "paragraphs": [
+    "An alkylation unit needs a strong acid as catalyst. Technicians who work near such a unit carry a special risk. Ask the site which acid is used, and follow its class of protective clothing without exception.",
+    "Practical points for the NDT team:",
+    "Radiography from a distance is often better than contact testing here. **Profile radiography** shows the wall of a small pipe with insulation in place, without touching it. Its limit is the pipe diameter and the strength of the source."
+   ],
+   "bullets": [
+    "Do the site's acid training **before** the first day. It can take half a day, and nobody may enter without it.",
+    "Do not scrape scale from flanges or pipes without permission. Scale can hold acid even after washing.",
+    "Devices, cables and wedges that touched the pipe must be cleaned in the marked area.",
+    "Work with a second person who can reach the safety shower.",
+    "Do not lean on small branches and vents. Thin walls are the reason why you are there."
+   ]
+  },
+  {
+   "id": "methods",
+   "h2": "Which method for which question",
+   "paragraphs": [
+    "Spark emission can measure carbon, normal handheld X-ray devices cannot. This matters when old carbon steel spools have to be separated by small differences in chemistry."
+   ],
+   "table": {
+    "caption": "Choosing a method for refinery piping",
+    "head": [
+     "Question",
+     "Good choice",
+     "Weak choice"
+    ],
+    "rows": [
+     [
+      "Is the wall thinner anywhere in this elbow?",
+      "Scanned UT or corrosion mapping",
+      "Four single points"
+     ],
+     [
+      "Is there loss under the support?",
+      "Lift and look, or guided wave as first scan",
+      "Visual from the ground"
+     ],
+     [
+      "Is this the right steel?",
+      "Portable X-ray fluorescence or spark emission",
+      "Reading of the paint mark"
+     ],
+     [
+      "Is the small branch thin?",
+      "Profile radiography",
+      "Large UT probe"
+     ],
+     [
+      "Is there a crack at the weld toe?",
+      "Wet fluorescent MT",
+      "Normal thickness test"
+     ],
+     [
+      "How deep is the crack?",
+      "Phased array or TOFD",
+      "MT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cost",
+   "h2": "What makes a job in Geelong cheap or expensive",
+   "paragraphs": [
+    "The test itself is often less than half of the bill. The rest is access, waiting and papers. An example with our own numbers: 40 thickness points at height need 3 hours of measuring. Scaffolding that was not ready costs 4 hours of waiting for two persons. The job is then paid with 14 person-hours instead of 6.",
+    "Ways to save real money:",
+    "1. Release the work permit the evening before.",
+    "2. Remove insulation in advance and mark points with numbers.",
+    "3. Bundle work for the same crew: UT in the morning, MT after grinding in the afternoon.",
+    "4. Use rope access where scaffolding would stand for a single hour of testing.",
+    "5. Decide the acceptance limit before the test, so that the crew can go deeper at once when a value is low.",
+    "Outside shutdown months, technicians are easier to get and the same person can come each time. Knowledge of the plant saves more time than a lower rate."
+   ]
+  },
+  {
+   "id": "tanks",
+   "h2": "Tanks and the port",
+   "paragraphs": [
+    "Storage grows in importance when a refinery makes less or when more fuel comes by ship. Floor inspection needs the tank to be empty and clean, and this is often the most expensive part. Magnetic flux leakage scans the floor quickly; UT confirms the depth. Our [guide to floor scanning](/blog/tank-floor-mfl-scanning-guide) explains the limits.",
+    "On the port side, steel piles lose metal fastest just above the low water line. Measure at fixed heights and at the same marks each time. Concrete covers and wraps hide loss, so open some of them.",
+    "For cranes and ship loaders: MT at rail welds, slewing ring bolts by UT, rope testing, and visual checks of high strength pins."
+   ]
+  },
+  {
+   "id": "wind",
+   "h2": "Wind farms, workshops and water mains",
+   "paragraphs": [
+    "Western Victoria has many wind farms, and large parts pass through the port. NDT tasks are bolt testing in flanges, weld testing of tower sections and blade inspection. Blades are glass or carbon fibre; tapping, ultrasound and thermography are used there, not MT.",
+    "Workshops around Geelong build trailers, tanks and pressure parts. For small companies a weekly visit from one technician with MT, PT and UT is cheaper than single calls.",
+    "Old steel water mains are often lined with cement. Normal thickness gauges see the steel from outside if paint is removed. Pulsed eddy current helps when the coating must stay."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Victorian rules in short",
+   "paragraphs": [
+    "Licences from Western Australia or Queensland are not automatically valid. Start recognition some weeks before the job.",
+    "Technicians who want to add a method can compare [course prices by country](/blog/ndt-course-prices-by-country). Atlantis NDT offers online training and consulting for written procedures."
+   ],
+   "bullets": [
+    "**Company:** a radiation management licence before it owns an industrial radiography unit. An enclosed bay needs a shielding assessment [5].",
+    "**Person:** a use licence for the type of equipment, after a recognised safety course in industrial radiography [4].",
+    "**In-service inspection:** AS 3788 for boilers, vessels and piping [7].",
+    "**NDT certificate:** AS/NZS ISO 9712:2023, usually from AINDT [8]."
+   ]
+  },
+  {
+   "id": "hire",
+   "h2": "How to choose a provider in Geelong",
+   "paragraphs": [
+    "Five questions that show quality quickly:",
+    "1. Which of your people worked in the last turnaround here, and will the same people come?",
+    "2. Show me a corrosion map with a real minimum value and its position.",
+    "3. How do you test a pipe support without lifting the pipe?",
+    "4. What do you do when film or scan quality is not good enough?",
+    "5. Who signs the report, and is this person at Level 3 or Level 2?",
+    "For a first contact, send photos, drawings, temperature and access height. A [request on NDT-Connect](/request-service) reaches several companies at once and is free."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the Geelong refinery working again after the fire?",
+   "a": "Yes. In June 2026 the owner expected more than 90 percent of capacity after the restart of the catalytic cracker. The alkylation unit stays offline through 2027 [2]."
+  },
+  {
+   "q": "What caused the fire in April 2026?",
+   "a": "Preliminary information points to a failed section of piping in the alkylation unit [2]. We found no public final report."
+  },
+  {
+   "q": "How often does the refinery have a large shutdown?",
+   "a": "About every five years, according to the contractor [3]. The last one was in 2025."
+  },
+  {
+   "q": "Which licence does a radiographer need in Victoria?",
+   "a": "A personal use licence after a recognised safety course. The company needs a management licence [4] [5]."
+  },
+  {
+   "q": "Which certificate is accepted?",
+   "a": "ISO 9712 Level 2, usually from AINDT. The Australian version is AS/NZS ISO 9712:2023 [8]."
+  },
+  {
+   "q": "Can a pipe be tested while it is in use?",
+   "a": "Yes. UT works on hot pipes with special probes, and radiography can show wall loss through insulation. Very hot lines need a tested procedure."
+  }
+ ],
+ "related": [
+  {
+   "label": "Choosing thickness locations",
+   "href": "/blog/cml-selection-and-thickness-monitoring-locations"
+  },
+  {
+   "label": "Tank floor scanning guide",
+   "href": "/blog/tank-floor-mfl-scanning-guide"
+  },
+  {
+   "label": "Winning turnaround NDT work",
+   "href": "/blog/winning-turnaround-ndt-work"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Melbourne",
+   "href": "/ndt-services/melbourne-au"
+  },
+  {
+   "name": "Newcastle",
+   "href": "/ndt-services/newcastle-au"
+  },
+  {
+   "name": "Sydney",
+   "href": "/ndt-services/sydney-au"
+  }
+ ],
+ "references": [
+  {
+   "title": "Argus — Viva refining margin up, output down in 3Q (27 October 2025)",
+   "url": "https://www.argusmedia.com/de/news-and-insights/latest-market-news/2746505-australia-s-viva-refining-margin-up-output-down-in-3q"
+  },
+  {
+   "title": "Hydrocarbon Processing — Viva Energy to restart Geelong refinery, alkylation unit offline (June 2026)",
+   "url": "https://hydrocarbonprocessing.com/news/2026/06/viva-energy-to-restart-geelong-refinery-this-week-alkylation-unit-offline/"
+  },
+  {
+   "title": "UGL — UGL powers Viva Energy's largest shutdown (20 October 2025)",
+   "url": "https://www.ugllimited.com/news/2025/ugl-powers-viva-energys-largest-shutdown"
+  },
+  {
+   "title": "Victorian Department of Health — Industrial radiographers (use licence)",
+   "url": "https://health.vic.gov.au/radiation/industrial-radiographers"
+  },
+  {
+   "title": "Victorian Department of Health — Industrial radiography unit (management licence)",
+   "url": "https://health.vic.gov.au/radiation/industrial-radiography-unit"
+  },
+  {
+   "title": "Energy Magazine — How the Geelong oil refinery is bouncing back from fire (April 2026)",
+   "url": "https://www.energymagazine.com.au/how-the-geelong-oil-refinery-is-bouncing-back-from-fire/"
+  },
+  {
+   "title": "Standards Australia — AS 3788:2024 Pressure equipment, in-service inspection",
+   "url": "https://store.standards.org.au/product/as-3788-2024"
+  },
+  {
+   "title": "Standards Australia — AS/NZS ISO 9712:2023",
+   "url": "https://store.standards.org.au/product/as-nzs-iso-9712-2023"
+  }
+ ]
+}

@@ -1,0 +1,373 @@
+{
+ "slug": "rock-springs-wy",
+ "city": "Rock Springs",
+ "region": "Wyoming",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 7,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Rock Springs and Green River, Wyoming: Trona, Gas and Power",
+ "metaTitle": "NDT Services in Rock Springs, WY | Trona, Gas, Power",
+ "description": "NDT services in Rock Springs, Wyoming: trona plants, calciners and evaporators, a new CO2 pipeline, boilers, winter work, NRC gamma rules and API jobs.",
+ "quickAnswer": "NDT work around Rock Springs and Green River comes from **trona**, gas and power. Four trona operations employ about **2,500 people** and made around **10 million tons** in a year [1]. The largest producer is cutting 350 of 850 jobs, while the Solvay plant plans **600,000 tons more** per year [2]. ExxonMobil's Shute Creek gas plant is adding a carbon capture project with a nine-mile CO2 pipeline [2]. Typical tasks are thickness testing of evaporators and pipes, crack tests of kiln drives, API inspection and weld tests. Gamma radiography needs a licence from the federal **NRC**.",
+ "keyFacts": [
+  {
+   "label": "Trona industry",
+   "value": "Four operations, about 2,500 workers, $1.3 billion in sales last year [1]"
+  },
+  {
+   "label": "Growing plant",
+   "value": "Solvay, from 2.97 to more than 3.5 million tons per year [2]"
+  },
+  {
+   "label": "Shrinking plant",
+   "value": "WE Soda, 350 of 850 jobs over two years [1]"
+  },
+  {
+   "label": "Carbon project",
+   "value": "Nine-mile CO2 pipeline at Shute Creek [2]"
+  },
+  {
+   "label": "Gamma radiography",
+   "value": "Licensed by the NRC in Wyoming [3]"
+  }
+ ],
+ "industries": [
+  "Trona mining and soda ash",
+  "Gas processing and CO2",
+  "Power generation",
+  "Rail",
+  "Pipelines"
+ ],
+ "sections": [
+  {
+   "id": "market",
+   "h2": "A mining region with refinery-type equipment",
+   "paragraphs": [
+    "Sweetwater County has the largest known trona deposits in the world. Trona is dug from about 1,500 feet deep and turned into **soda ash**, a white powder for glass, detergents and batteries. The mine is a mining business, but the surface plant looks like a chemical factory: rotating kilns, evaporators, crystallizers, steam boilers, dryers, tanks and hundreds of pumps.",
+    "For an NDT company this mix is attractive. The same crew can test a mine hoist in the morning and an evaporator in the afternoon.",
+    "Distances are large. Salt Lake City is about 180 miles to the west, Casper about 230 miles to the northeast. A crew that must come from there bills a travel day."
+   ],
+   "table": {
+    "caption": "Who needs NDT between Green River and Kemmerer",
+    "head": [
+     "Site type",
+     "What wears or cracks",
+     "First method"
+    ],
+    "rows": [
+     [
+      "Trona mine",
+      "Hoist shafts, conveyor drives, miners",
+      "MT, UT"
+     ],
+     [
+      "Soda ash plant",
+      "Calciner shell, evaporator tubes, slurry pipe",
+      "UT, eddy current, visual"
+     ],
+     [
+      "Gas plant",
+      "Vessels, amine piping, sulfur equipment",
+      "UT, wet MT, PAUT"
+     ],
+     [
+      "CO2 pipeline",
+      "Girth welds, valves",
+      "RT or automated UT"
+     ],
+     [
+      "Power plant",
+      "Boiler tubes, headers, stack",
+      "UT, MT, PAUT"
+     ],
+     [
+      "Railway",
+      "Wheels, axles, couplers",
+      "UT, MT"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "change",
+   "h2": "Two plants, two directions",
+   "paragraphs": [
+    "The news of 2026 is mixed, and suppliers should read both sides.",
+    "WE Soda announced in November 2026 that about **350 of 850 workers** will lose their jobs over two years. The company moves from digging by people and machines to **solution mining**, in which water dissolves the trona underground, and lowers its output by about 1.5 million tons a year. The state stopped a planned grant of $13 million [1].",
+    "The Solvay plant goes the other way: an expansion from 2.97 million to more than 3.5 million tons per year [2].",
+    "What this means for inspection:"
+   ],
+   "bullets": [
+    "Less underground equipment at one site means fewer crack tests of miners, belts and hoists there.",
+    "Solution mining needs **wells, casing, brine pipelines and pumps**. These bring thickness, weld and pressure tests of another kind.",
+    "An expansion brings new vessel and pipe welds for one or two years, and then a larger plant to maintain.",
+    "A shrinking site often delays maintenance. If you buy used equipment from it, test before you pay."
+   ]
+  },
+  {
+   "id": "calciner",
+   "h2": "Calciners and dryers",
+   "paragraphs": [
+    "A calciner is a rotating steel tube, often more than 100 feet long, in which trona is heated and gives up water and CO2. It rests on steel tires and is turned by a gear.",
+    "Damage follows a pattern:",
+    "1. **Shell cracks** beside the tires, where the tube bends at each turn.",
+    "2. **Tire cracks** from the rolling contact, first under the surface.",
+    "3. **Thin shell** at the feed end, where wet material corrodes and grinds.",
+    "4. **Gear teeth** with cracks at the root.",
+    "5. **Welds of lifters** inside the drum.",
+    "An example with our own numbers: a drum turns 4 times per minute for 8,000 hours a year. That is 1.92 million bending cycles a year. A small crack at a weld can therefore grow quickly even at low stress. A crack found by MT should not simply \"be watched until next year\" without a calculation."
+   ],
+   "table": {
+    "caption": "A practical test plan for a rotating kiln",
+    "head": [
+     "Part",
+     "During operation",
+     "At the stop"
+    ],
+    "rows": [
+     [
+      "Shell",
+      "Infrared scan for hot spots",
+      "UT grid, MT at welds beside tires"
+     ],
+     [
+      "Tires",
+      "Check of gap and movement",
+      "UT from the side, MT of the face"
+     ],
+     [
+      "Support rollers",
+      "Temperature, noise, visual",
+      "MT, UT of the shaft"
+     ],
+     [
+      "Main gear",
+      "Strobe light visual check",
+      "MT or eddy current of teeth"
+     ],
+     [
+      "Foundation bolts",
+      "Hammer sound check",
+      "UT from the bolt end"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "evaporator",
+   "h2": "Evaporators, crystallizers and hot carbonate",
+   "paragraphs": [
+    "The solution in a soda ash plant is hot and strongly alkaline. Carbon steel often lives well in it, but not everywhere.",
+    "For tubes, choose the method by material. Stainless and titanium: eddy current. Carbon steel: remote field, near field or IRIS. IRIS needs clean tubes; hard carbonate scale must be removed first, or the test shows only the scale.",
+    "A tip for thickness tests at elbows of slurry lines: do not measure four points only. Loss can be a narrow groove on the outer curve. Scan a band with a small grid, for example one inch, and record the lowest value."
+   ],
+   "bullets": [
+    "**Erosion-corrosion** attacks elbows, pump outlets and the bottom of crystallizers, because crystals work like sand.",
+    "**Caustic cracking** may occur in carbon steel if hot caustic is concentrated and welds were not stress relieved.",
+    "**Chloride cracking** may occur in stainless steel if brine contains chloride and the metal is above roughly 140 °F.",
+    "**Heat exchanger tubes** get thin at the inlet or blocked by scale."
+   ]
+  },
+  {
+   "id": "gas",
+   "h2": "Gas plants, sour gas and the CO2 pipeline",
+   "paragraphs": [
+    "The fields north of Kemmerer contain much CO2 and hydrogen sulfide. ExxonMobil's Shute Creek plant treats this gas. A carbon capture project with a **nine-mile pipeline** for CO2 was listed among the energy projects of Wyoming in January 2025 [2].",
+    "CO2 is harmless for steel as long as it is dry. With water it becomes carbonic acid and can remove millimeters in months. Inspection of a CO2 system therefore starts with the question: where can water collect? Low points, dead legs and the first cooler after a compressor come first.",
+    "Other points for CO2 lines:",
+    "In sour service, look for hydrogen damage. Wet fluorescent MT finds surface cracks at welds. Phased array or TOFD finds stepwise cracks inside the plate. Our guide to [cracking in wet H2S](/blog/wet-h2s-cracking-hic-sohic-ultrasonic-inspection) explains the differences, and the [guide to CO2 pipelines](/blog/co2-pipeline-inspection-carbon-capture-ndt) goes deeper into welds."
+   ],
+   "bullets": [
+    "Toughness of the pipe matters, because a crack in dense CO2 can run far. Plate and weld tests must prove it before building.",
+    "Valves and seals need material that survives sudden pressure loss.",
+    "A leak is cold, heavy and hard to see. It flows into valleys. Technicians need gas detectors."
+   ]
+  },
+  {
+   "id": "api",
+   "h2": "API inspectors: a real job as example",
+   "paragraphs": [
+    "Some plants want people who know the whole equipment, not only a test method. One post for the Sinclair area in southern Wyoming asked for an inspector with **API 510 and 570** certificates and at least **two years** of experience [4]. The refinery there lies about two hours east of Rock Springs.",
+    "A thickness reading of 0.212 inch is only a number. The API inspector decides what it means: corrosion rate, remaining life, next date. A company that buys thickness tests without this second step pays for data that nobody uses. Our article on [corrosion rate and remaining life](/blog/api-570-piping-corrosion-rate-and-remaining-life) shows the calculation.",
+    "Technicians who want to go this way can prepare with a course. Atlantis NDT offers training for several methods and for API exams."
+   ],
+   "table": {
+    "caption": "Who may do what",
+    "head": [
+     "Person",
+     "Main duty",
+     "Typical proof"
+    ],
+    "rows": [
+     [
+      "NDT Level II",
+      "Test, read and report the result",
+      "Employer certificate per method"
+     ],
+     [
+      "API 510 inspector",
+      "Judge pressure vessels in service",
+      "API exam"
+     ],
+     [
+      "API 570 inspector",
+      "Judge process piping",
+      "API exam"
+     ],
+     [
+      "CWI",
+      "Check new and repaired welds",
+      "AWS exam"
+     ],
+     [
+      "Level III",
+      "Write and approve procedures",
+      "Exam and written practice"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hoist",
+   "h2": "Mine hoists, belts and steel underground",
+   "paragraphs": [
+    "A mine shaft hoist carries people. Parts of it can only be judged by NDT:",
+    "Mines work under federal mine safety rules, not under the normal workplace rules. Technicians need mine training before they go underground, and test devices need approval for areas with gas. Trona mines can release methane. A normal UT device with a lithium battery may not be allowed. Ask the mine's safety office for its list **weeks** before the visit."
+   ],
+   "bullets": [
+    "drum shaft and brake pins by UT and MT,",
+    "rope attachments by visual test and MT after opening,",
+    "wire rope by magnetic rope test and by cutting samples,",
+    "headframe welds and bolts by visual test and MT."
+   ]
+  },
+  {
+   "id": "power",
+   "h2": "Boilers that change their fuel",
+   "paragraphs": [
+    "The **Jim Bridger** plant east of Rock Springs has four units of 578 to 586 MW, started between 1974 and 1979. Units 1 and 2 stopped burning coal at the end of 2023 and now use natural gas; units 3 and 4 still burn coal [5]. Carbon capture is being studied for these two, at a cost that local reporting puts near a billion dollars per unit, so nobody should plan staff for it yet [6]. For the Naughton plant near Kemmerer the owner applied in November 2024 to change to gas as well [6].",
+    "So one plant now has two kinds of boiler life side by side. A change of fuel changes the inspection plan:",
+    "1. Less ash means less erosion of tubes.",
+    "2. The gas flame gives heat to other places. Superheater tubes can become hotter than before.",
+    "3. New burners need openings, new bent tubes and many tube welds.",
+    "4. Gas piping inside the building must be built and tested to its code.",
+    "5. Old damage from coal does not disappear. Measure tubes **before** the change, as a baseline.",
+    "A good moment for a full survey is the outage in which the burners are exchanged, because scaffolding stands already in the furnace."
+   ]
+  },
+  {
+   "id": "winter",
+   "h2": "Cold, wind and long roads",
+   "paragraphs": [
+    "Rock Springs lies above 6,000 feet. In January, work outside happens often below 0 °F, with strong wind. This influences results.",
+    "Say in the contract who pays for a day of bad weather. This one line prevents most arguments in Wyoming winters."
+   ],
+   "bullets": [
+    "**Couplant** freezes. Use a low temperature gel or glycol, and calibrate on a block with the same temperature as the part.",
+    "**Magnetic bath** with water freezes. Use oil based liquid or dry powder.",
+    "**Penetrant** below 40 °F needs a special qualified procedure.",
+    "**Sound speed** changes with temperature. A block from a warm truck and a cold pipe give an error.",
+    "**Batteries** lose capacity. Keep spare ones warm in the jacket.",
+    "**Interstate 80** is closed at times by snow and wind. Put a reserve day into the contract."
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Radiation rules: Wyoming is a special case",
+   "paragraphs": [
+    "Wyoming has only a **limited agreement** with the NRC, for uranium milling and similar material. Industrial gamma radiography is still licensed by the NRC [3]. The rules are in 10 CFR Part 34 [7]. A company from Utah or Colorado, where the state gives the licence, must ask for permission to work in Wyoming before the job.",
+    "X-ray machines are another matter: the federal agency does not regulate them, so ask the state what registration is needed.",
+    "For work at a trona plant, plan radiography at night or on Sunday. If this is not possible, phased array is often easier, because no area must be closed. The code and the customer must accept it first."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What NDT work exists in Rock Springs, Wyoming?",
+   "a": "Thickness tests of piping and vessels, tube testing, crack tests of kilns, gears, cranes and hoists, weld tests at new plants, and API inspection in gas and soda ash plants."
+  },
+  {
+   "q": "Are the trona plants growing or shrinking?",
+   "a": "Both. WE Soda plans to cut 350 of 850 jobs over two years [1], while Solvay plans to add 600,000 tons of yearly output [2]."
+  },
+  {
+   "q": "Who licenses gamma radiography in Wyoming?",
+   "a": "The Nuclear Regulatory Commission. The state's agreement does not cover industrial radiography [3]."
+  },
+  {
+   "q": "Which certificates help for a job at a gas plant?",
+   "a": "UT Level II, wet fluorescent MT and phased array, and for plant inspectors API 510 and 570. One posting asked for both API certificates and two years of experience [4]."
+  },
+  {
+   "q": "Can ultrasonic testing be done at minus 10 °F?",
+   "a": "Yes, with a suitable couplant and calibration at the same temperature. Penetrant and water based magnetic baths are more limited."
+  },
+  {
+   "q": "Which method is best for carbon steel heat exchanger tubes?",
+   "a": "Remote field or near field testing for a quick survey, IRIS for exact wall thickness after good cleaning."
+  }
+ ],
+ "related": [
+  {
+   "label": "CO2 pipeline inspection",
+   "href": "/blog/co2-pipeline-inspection-carbon-capture-ndt"
+  },
+  {
+   "label": "Wet H2S cracking and UT",
+   "href": "/blog/wet-h2s-cracking-hic-sohic-ultrasonic-inspection"
+  },
+  {
+   "label": "Heat exchanger tube decisions",
+   "href": "/blog/heat-exchanger-tube-wall-loss-and-plugging-decisions"
+  },
+  {
+   "label": "All NDT locations",
+   "href": "/ndt-locations"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Gillette",
+   "href": "/ndt-services/gillette-wy"
+  },
+  {
+   "name": "Cheyenne",
+   "href": "/ndt-services/cheyenne-wy"
+  },
+  {
+   "name": "Idaho Falls",
+   "href": "/ndt-services/idaho-falls-id"
+  }
+ ],
+ "references": [
+  {
+   "title": "Buffalo Bulletin / WyoFile — Southwest Wyoming braces for trona layoffs (November 2026)",
+   "url": "https://www.buffalobulletin.com/from-wyofile-my-job-s-gone-southwest-wyoming-braces-for-impact-of-trona-layoffs/article_1bed0f9c-d4a0-407f-a167-ca2fd1b6a6a7.html"
+  },
+  {
+   "title": "Industrial Info Resources — Wyoming projects under construction (10 January 2025)",
+   "url": "https://www.industrialinfo.com/news/article/data-centers-lead-wyomings-42-billion-of-projects-under-construction--337843"
+  },
+  {
+   "title": "US NRC — Wyoming, Agreement State information",
+   "url": "https://www.nrc.gov/agreement-states/wyoming"
+  },
+  {
+   "title": "Teal — Apave, API 510/570/653 inspectors, Sinclair, WY",
+   "url": "https://www.tealhq.com/job/api-510-570-653-inspectors_7ea1a3984b787f92f8cad8d543a79be81848f"
+  },
+  {
+   "title": "Global Energy Monitor — Jim Bridger Steam Plant",
+   "url": "https://www.gem.wiki/Jim_Bridger_Steam_Plant"
+  },
+  {
+   "title": "Wyoming Public Media — Coal-to-gas conversions in southwest Wyoming (December 2024)",
+   "url": "https://www.wyomingpublicmedia.org/natural-resources-energy/2024-12-06/coal-to-natural-gas-conversions-are-full-steam-ahead-in-southwest-wyoming"
+  },
+  {
+   "title": "eCFR — 10 CFR Part 34, Licenses for Industrial Radiography and Radiation Safety Requirements",
+   "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-34"
+  }
+ ]
+}

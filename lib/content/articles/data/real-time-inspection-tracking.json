@@ -1,0 +1,314 @@
+{
+ "slug": "real-time-inspection-tracking",
+ "title": "Real-Time Inspection Tracking for NDT Jobs: What to Track, Alert On and Close Out",
+ "metaTitle": "Real-Time Inspection Tracking for NDT Jobs",
+ "description": "Real-time inspection tracking for NDT work: the statuses, time stamps, alerts and dashboards that matter, a worked shutdown example and free tools to start.",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Digital NDT",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "quickAnswer": "**Real-time inspection tracking** means that everybody involved sees the same status of every weld, measuring point and finding while the work is still going on. It needs a short list of statuses, a time stamp for each change, clear alerts for dangerous results, and a rule that a finding stays open until somebody proves that it is solved. The software matters less than this last rule. In the investigation of the 2012 Chevron Richmond fire, inspection recommendations had been made several times over ten years and not carried out [1].",
+ "keyTakeaways": [
+  "Track recommendations until closure, not only results. That was the gap in the Chevron Richmond case [1].",
+  "Seven statuses are enough for most jobs.",
+  "Send alerts only for things that need action within hours.",
+  "Track what was **not** inspected with the same care as what was.",
+  "OSHA treats equipment outside its acceptable limits as deficient: correct it before further use, or operate safely with interim measures [2]."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why \"we will send the report on Friday\" is no longer enough",
+   "paragraphs": [
+    "On a normal inspection job, information travels like this: the technician writes on paper, the supervisor types it in the evening, the office checks it, and the client receives a PDF a week later. In the meantime the scaffold is gone, the insulation is back, and the welder who made the bad joint has made forty more.",
+    "Every hour between finding and knowing costs money. Some costs are visible, such as a second scaffold. Others are hidden, such as welds made with a wrong setting. Our page on [UT vs RT](/blog/ut-vs-rt-comparison) shows how the delay of the result changes the cost of a project.",
+    "Real-time tracking does not need sensors or artificial intelligence. It needs a phone, a common list and discipline."
+   ]
+  },
+  {
+   "id": "lesson",
+   "h2": "What an accident report teaches about tracking",
+   "paragraphs": [
+    "The US Chemical Safety Board investigated the fire at the Chevron refinery in Richmond, California, in August 2012. A pipe thinned by sulfidation corrosion had failed. For anyone who builds an inspection list, several findings are worth reading [1]:",
+    "So there was a dashboard, there were data, and there were competent people. What was missing was one line on the screen: \"recommendation still open, age: several years\". **Build this line first.** Everything else in this article is a detail."
+   ],
+   "bullets": [
+    "The piping had the highest priority in an internal program of 2009, but it was not inspected component by component before the accident.",
+    "Data came from fittings with high silicon content and suggested safe operation through 2016. The part that failed had low silicon and had never been measured.",
+    "Staff recommended full inspection or better material several times in ten years. The proposals were rejected in the planning of shutdowns.",
+    "An experimental monitoring method was installed on a part of the line. When it proved unreliable, no manual inspection took its place.",
+    "The company's dashboard followed 26 safety indicators, but not whether the experts' recommendations had been carried out.",
+    "The alert thickness for the line was lowered in 2011 without a formal review by several people."
+   ]
+  },
+  {
+   "id": "status",
+   "h2": "Seven statuses that cover almost every job",
+   "paragraphs": [
+    "Too many statuses confuse people, and they stop using them. Try this list:",
+    "Two of these deserve attention. **Ready** shows whether the delay comes from the inspectors or from missing scaffolds. This ends many arguments about waiting time. **Not possible** prevents the most dangerous gap: a point that silently disappears from the list, because a valve was in the way.",
+    "Avoid \"in progress\". It says nothing, and it stays for weeks."
+   ],
+   "table": {
+    "caption": "A simple status list for welds and measuring points",
+    "head": [
+     "Status",
+     "Meaning",
+     "Who sets it"
+    ],
+    "rows": [
+     [
+      "Planned",
+      "On the list, not ready",
+      "Planner"
+     ],
+     [
+      "Ready",
+      "Access, cleaning and permit are done",
+      "Site supervisor"
+     ],
+     [
+      "Tested",
+      "Examination finished, evaluation open",
+      "Technician"
+     ],
+     [
+      "Accepted",
+      "Meets the limit",
+      "Level II or III"
+     ],
+     [
+      "Rejected",
+      "Exceeds the limit, action needed",
+      "Level II or III"
+     ],
+     [
+      "Not possible",
+      "Could not be tested, with reason",
+      "Technician"
+     ],
+     [
+      "Closed",
+      "Repaired or assessed, proof attached",
+      "Engineer"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "data",
+   "h2": "Which data to record with each change",
+   "paragraphs": [
+    "For each change of status, record five things automatically if possible: who, when, where, what and with which equipment. In addition, each test needs its own fields.",
+    "The last two can stop errors at the source. If the list refuses a gauge whose calibration has expired, nobody has to repeat a day of work."
+   ],
+   "bullets": [
+    "**Welds:** weld number, welder, procedure, end time of welding, time of the test. The end time matters, because several standards ask for a waiting period of 8 to 48 hours before the final test [3].",
+    "**Thickness points:** reading, minimum required value, previous reading, temperature, photo of the position.",
+    "**Findings:** type, size, position, limit, picture with scale, proposed action.",
+    "**Equipment:** serial number and calibration date. Our [equipment register guide](/blog/ndt-equipment-register-guide) explains how to manage them.",
+    "**People:** certificate level and expiry date for the method."
+   ]
+  },
+  {
+   "id": "alerts",
+   "h2": "Alerts: few, clear and answered",
+   "paragraphs": [
+    "A system that sends 200 messages a day is as good as none. Divide results into three classes:",
+    "For red alerts, a message is not enough. The technician calls, and the person who answers confirms in the system. If nobody confirms within the hour, the next person on the list is called.",
+    "Law gives good reasons for this speed. For US hazardous liquid pipelines, federal rules name conditions that need immediate repair, for example metal loss above 80 percent of the wall [4]. For process plants, OSHA's memo of 2016 says that equipment outside the acceptable limits must be corrected before further use, or operated safely with interim measures until a timely permanent repair, and that this needs a management of change procedure [2]. The clock starts when somebody knows. Keep the proof of what you did next."
+   ],
+   "table": {
+    "caption": "Alert classes and response",
+    "head": [
+     "Class",
+     "Example",
+     "Message to",
+     "Answer within"
+    ],
+    "rows": [
+     [
+      "Red",
+      "Thickness below the minimum, crack in a pressure part, leak",
+      "Operations and engineer, by phone",
+      "1 hour"
+     ],
+     [
+      "Yellow",
+      "Reading far below the last one, second reject of one welder",
+      "Supervisor and engineer",
+      "Same shift"
+     ],
+     [
+      "Green",
+      "Accepted, planned progress",
+      "Nobody, visible on the board",
+      "None"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "example",
+   "h2": "Worked example: a shutdown with 400 points",
+   "paragraphs": [
+    "A plant stops for 14 days. The list has 400 thickness points and 60 welds. Two crews can test about 45 points each per day. All numbers are ours and serve as an illustration.",
+    "**On paper:** 400 divided by 90 is 4.5 days. Easy.",
+    "**On day 3 the board shows:** 160 tested, 40 ready, 170 planned, 30 not possible. The crews are on schedule for now. But only 40 points are ready, which is less than half a day of work. Without the board, the crews would stand still tomorrow at ten o'clock. With the board, the scaffold team is moved this afternoon.",
+    "**On day 5 a yellow alert arrives:** three points on one line have lost 1.1 millimeters since the last measurement, while all others lost 0.2. The engineer adds 12 points on this line on the same day, while the scaffold still stands. One of them is below the minimum. The spool is replaced within the shutdown. A week later, this would have been a separate stop.",
+    "**On day 12:** 30 points are still \"not possible\". The engineer decides on each one: 18 get another method, 7 are covered by neighbors, and 5 move to the next opportunity with a written reason and a date. These five are the most valuable lines of the final report."
+   ]
+  },
+  {
+   "id": "dashboard",
+   "h2": "A dashboard that people look at",
+   "paragraphs": [
+    "One screen, readable from three meters away. Show no more than six numbers:",
+    "Do not show the number of tests as the main success figure. It rewards speed and easy places. The age of open findings is a much better measure of safety."
+   ],
+   "bullets": [
+    "Points planned, ready, tested, closed.",
+    "Work that is ready, in hours per crew.",
+    "Open red and yellow findings with age in hours.",
+    "Reject rate by welder or process in the last three days.",
+    "Points not possible without a decision.",
+    "**Recommendations open from earlier inspections, with age.**"
+   ]
+  },
+  {
+   "id": "offline",
+   "h2": "Practical problems on site",
+   "paragraphs": [
+    "**No network.** Vessels and basements are steel cages. The tool must work without a connection and synchronize later. Check what happens when two people change the same point.",
+    "**Gloves and dirt.** Large buttons, few text fields, photos instead of descriptions. A QR code on the point saves typing errors.",
+    "**Hazardous areas.** Normal phones are not allowed in many zones. Plan certified devices, or enter data at the edge of the zone.",
+    "**Photos and confidentiality.** Some plants forbid cameras. Clarify this in the first meeting.",
+    "**Double work.** If technicians must fill in paper as well as the app, the app loses. Decide on one, and make a printed copy from the system.",
+    "**Results before review.** A live board shows raw values. Mark them clearly as preliminary until the responsible person has checked them, or a wrong reading will start a panic."
+   ]
+  },
+  {
+   "id": "roles",
+   "h2": "Who does what",
+   "paragraphs": [
+    "A tool without owners becomes a graveyard of entries. Four roles are enough, and in a small company one person can hold two of them.",
+    "**The planner** creates the list, gives each item a unique number and removes nothing without a reason. **The technician** updates the status directly after the test and not in the evening. **The evaluator**, a Level II or Level III, accepts or rejects. **The owner of the finding** is an engineer or plant person who decides what happens next and closes the item with proof.",
+    "The last role is the one that is forgotten most often. A finding without a name behind it belongs to nobody. Set a simple rule: if a red or yellow item has no owner after one shift, it goes to the site manager automatically.",
+    "Agree also on a short daily meeting, ten minutes in front of the board. Only three questions are allowed: what is blocked, which findings are getting old, and what must be ready for tomorrow."
+   ]
+  },
+  {
+   "id": "changes",
+   "h2": "Protect the limits, not only the data",
+   "paragraphs": [
+    "The Chevron case contains a second lesson. A lower alert value makes red points green without any repair. The Board recommended a technical review before such values are changed in the inspection database [1].",
+    "Set up three simple protections. Only two named people can change limits. Each change needs a reason and a calculation. And the system keeps the old value with the date. The same applies to deleted points and to findings that are closed without a photo or report.",
+    "Good tracking therefore makes some things **harder** on purpose. The [guide to risk-based inspection](/blog/rbi-corrosion-management) shows how these data feed the next inspection plan."
+   ]
+  },
+  {
+   "id": "start",
+   "h2": "Starting in one week, without a budget",
+   "paragraphs": [
+    "You can try the principle with free means:",
+    "When the spreadsheet becomes slow or people overwrite each other, change to a tool. On NDT-Connect, the [free ERP](/free-erp) links quotations, jobs, timesheets and inspection reports, and the [equipment tracker](/free-tools/equipment-tracker) and [certificate manager](/free-tools/certificate-manager) watch expiry dates. For findings on three-dimensional equipment, a [digital twin](/blog/ndt-digital-twins-guide) shows the position instead of describing it.",
+    "If you are the client and not the inspection company, put the tracking into the contract: statuses, time to update, access for your people, and export of all data at the end. If you want a neutral person to design the rules, an [NDT consultant](https://atlantisndt.com/consulting) can do it together with your plan."
+   ],
+   "bullets": [
+    "**Day 1:** take one running job and number each weld or point.",
+    "**Day 2:** agree on the seven statuses and the three alert classes.",
+    "**Day 3:** create the list. A shared spreadsheet is fine for a start.",
+    "**Day 4 and 5:** technicians update it from the phone after each point.",
+    "**Day 6:** review. Which fields were never used? Delete them.",
+    "**Day 7:** write one page of rules and continue."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is real-time inspection tracking?",
+   "a": "A shared, current list of all inspection items with status, time stamp and responsible person, updated during the work and not after it."
+  },
+  {
+   "q": "Do I need special software?",
+   "a": "Not at the beginning. A shared spreadsheet shows if the rules work. Software helps with offline use, photos, access rights and many users."
+  },
+  {
+   "q": "Which items should be tracked first?",
+   "a": "Open recommendations from earlier inspections, followed by rejected items and items that could not be tested."
+  },
+  {
+   "q": "How quickly must a critical finding be reported?",
+   "a": "At once by phone. Set a limit of one hour for confirmation in your own rules, and check the law that applies to your equipment."
+  },
+  {
+   "q": "Can the client see results before the review?",
+   "a": "Yes, if they are marked as preliminary. The final decision belongs to the qualified person."
+  },
+  {
+   "q": "Does tracking replace the inspection report?",
+   "a": "No. The report is the signed record. Tracking makes sure that it is complete and that somebody acts on it."
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT report templates by method",
+   "href": "/blog/ndt-report-templates-by-method"
+  },
+  {
+   "label": "NDT equipment register",
+   "href": "/blog/ndt-equipment-register-guide"
+  },
+  {
+   "label": "Risk-based inspection guide",
+   "href": "/blog/rbi-corrosion-management"
+  },
+  {
+   "label": "Winning turnaround work",
+   "href": "/blog/winning-turnaround-ndt-work"
+  },
+  {
+   "label": "Free ERP for NDT companies",
+   "href": "/free-erp"
+  },
+  {
+   "label": "Weld inspection guide",
+   "href": "/blog/weld-inspection-complete-guide"
+  }
+ ],
+ "references": [
+  {
+   "title": "US Chemical Safety Board — Final Investigation Report, Chevron Richmond Refinery Pipe Rupture and Fire (January 2015)",
+   "url": "https://www.csb.gov/assets/1/17/Chevron_Final_Investigation_Report_2015-01-28.pdf?15397"
+  },
+  {
+   "title": "OSHA — RAGAGEP in Process Safety Management Enforcement (11 May 2016)",
+   "url": "https://www.osha.gov/laws-regs/standardinterpretations/2016-05-11"
+  },
+  {
+   "title": "TWI — Which standards stipulate a delay time before inspecting welds?",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-which-standards-stipulate-delay-time-before-inspecting-welds"
+  },
+  {
+   "title": "LII / eCFR — 49 CFR 195.452, Pipeline integrity management in high consequence areas",
+   "url": "https://www.law.cornell.edu/cfr/text/49/195.452"
+  }
+ ]
+}
