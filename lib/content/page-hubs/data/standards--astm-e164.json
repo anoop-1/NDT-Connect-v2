@@ -156,7 +156,7 @@
    "paragraphs": [
     "Block makers use E164 as a build specification. Arora Technologies lists its IIW-type blocks and its AWS-type distance and sensitivity blocks (DC, SC and DSC) as made to ASTM E164 [10]. Evident also describes an “E-164 or IIW-type block” as the common choice for angle beam setup [9].",
     "An IIW-type block lets you set the distance range and sensitivity, find the point where sound leaves the wedge, and measure the true refracted angle [4]. Wedges wear, so a probe marked 60 degrees may not deliver 60.",
-    "Two cautions apply. The block should be the same material as the part [9]. And a flat-bottom hole is an ideal reflector, while most natural flaws reflect less well, so signal height gives a lower limit and not a measured size [4].",
+    "Two cautions apply. The block should be the same material as the part [9]. And a flat-bottom hole is an ideal reflector, while most natural flaws reflect less well, so comparing signal heights gives a minimum flaw size, not a measured one [4].",
     "Keep the **calibration reflector** and the **reference reflector** apart in your procedure. NASA's earlier revision allowed a side-drilled hole for calibration, but only after an amplitude transfer to the reference flat-bottom hole or notch at the same metal path [3]. Skipping that step changes the real sensitivity. See our [UT reference block guide](/blog/ut-calibration-reference-blocks-guide) and [DAC steps](/learn/how-to-perform-dac-curve-construction)."
    ]
   },

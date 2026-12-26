@@ -227,7 +227,7 @@
    "id": "field",
    "h2": "Why field crews use it, and its limits",
    "paragraphs": [
-    "Isotope sources need no electric power supply and are easy to use in the field [5]. Iridium devices are also much lighter than cobalt-60 ones. One maker, India's Board of Radiation and Isotope Technology, lists its two iridium-192 cameras at about 25 kg and 38 kg (55 and 84 lb) and its cobalt-60 camera at about 316 kg (697 lb) [19]. Weights differ by model, so check the data sheet for the device you will use.",
+    "Isotope sources need no electric power supply and are easy to use in the field [5]. Iridium devices are also much lighter than cobalt-60 ones. One maker, India's Board of Radiation and Isotope Technology, lists its two iridium-192 cameras at about 25 kg and 38 kg (55 and 84 lb) and its cobalt-60 camera at about 316 kg (697 lb) [10]. Weights differ by model, so check the data sheet for the device you will use.",
     "The limits are real too. The energy is fixed, so you cannot lower it for thin parts as you can with an [X-ray tube](/glossary/x-ray-tube). Activity falls every day, so exposure charts must be corrected for decay. And the job needs a controlled area, licensing, transport and security. Where these are a problem, [ultrasonic testing may be an alternative](/blog/ut-vs-rt-comparison) if the code allows it."
    ]
   },
@@ -239,7 +239,7 @@
     "The IAEA ranks sources from Category 1, the most dangerous, to Category 5. Radiography sources are in Category 2: if not safely managed, they could permanently injure a person who handles them for minutes to hours, and could possibly kill someone close by for hours to days [6].",
     "This is not theory. In 1984 a 30 Ci iridium-192 source came loose from its drive cable and was left on the ground. A passer-by took the small metal cylinder home, and eight people died. The IAEA notes that no radiation surveys were made, and that a survey would have revealed the problem [2].",
     "The case reports in the IAEA safety guide follow a pattern: the source is not where people think it is, and nobody checks with a meter. In one case, a device with an 80 Ci iridium source was tilted while being put on a shelf and the source assembly fell to the floor. The latch had jammed because dirt had built up in it. A radiation alarm in the storage room warned the worker [2].",
-    "The lessons are plain. Keep the equipment maintained, use a working survey meter every time, and never assume that a crank handle position proves the source is shielded. NRC rules also require the crew to keep continuous direct visual watch over the operation to prevent unauthorized entry, except at permanent installations with locked entryways that meet the rule [18]."
+    "The lessons are plain. Keep the equipment maintained, use a working survey meter every time, and never assume that a crank handle position proves the source is shielded. NRC rules also require the crew to keep continuous direct visual watch over the operation to prevent unauthorized entry, except at permanent installations with locked entryways that meet the rule (10 CFR 34.51) [4]."
    ]
   },
   {
@@ -247,7 +247,7 @@
    "h2": "Reading the source label: curies, becquerels and dates",
    "paragraphs": [
     "Source strength is given in curies (Ci) in most US paperwork and in becquerels elsewhere. One curie is 37 GBq, so a 100 Ci source is 3.7 TBq. The IAEA lists 100 Ci as a typical iridium-192 radiography source and 200 Ci as a high one [6].",
-    "An activity number means little without its date. NRC rules require a durable label on each exposure device showing the radionuclide and mass number, the activity and the date it was last measured, the source model and serial number, the source manufacturer, and the licensee's name, address and phone number [17]. Work out today's activity from that date before using an exposure chart."
+    "An activity number means little without its date. NRC rules require a durable label on each exposure device showing the radionuclide and mass number, the activity and the date it was last measured, the source model and serial number, the source manufacturer, and the licensee's name, address and phone number (10 CFR 34.20) [4]. Work out today's activity from that date before using an exposure chart."
    ],
    "bullets": [
     "**Using the delivery activity weeks later** makes the film or image underexposed. After 30 days, about a quarter of the activity has gone.",
@@ -270,31 +270,31 @@
     "rows": [
      [
       "Two-person rule",
-      "Away from a permanent installation, at least two qualified people must be present [8]"
+      "Away from a permanent installation, at least two qualified people must be present (10 CFR 34.41) [4]"
      ],
      [
       "Radiographer training",
-      "Training, at least 2 months on the job and certification by a recognized certifying entity [9]"
+      "Training, at least 2 months on the job and certification by a recognized certifying entity (10 CFR 34.43) [4]"
      ],
      [
       "Personal monitoring",
-      "Direct reading dosimeter, personnel dosimeter and operating alarm ratemeter on the trunk of the body [10]"
+      "Direct reading dosimeter, personnel dosimeter and operating alarm ratemeter on the trunk of the body (10 CFR 34.47) [4]"
      ],
      [
       "Alarm setting",
-      "Ratemeter alarms at 5 mSv/h (500 mrem/h) [10]"
+      "Ratemeter alarms at 5 mSv/h (500 mrem/h) (10 CFR 34.47) [4]"
      ],
      [
       "Survey after every exposure",
-      "Survey the device and guide tube to confirm the source is back in its shield [11]"
+      "Survey the device and guide tube to confirm the source is back in its shield (10 CFR 34.49) [4]"
      ],
      [
       "Survey meter calibration",
-      "At least every 6 months and after servicing, except battery changes [12]"
+      "At least every 6 months and after servicing, except battery changes (10 CFR 34.25) [4]"
      ],
      [
       "Leak test",
-      "Sealed sources in use tested at least every 6 months [13]"
+      "Sealed sources in use tested at least every 6 months (10 CFR 34.27) [4]"
      ],
      [
       "Worker dose limit",
@@ -302,7 +302,7 @@
      ],
      [
       "Public limits",
-      "0.1 rem (1 mSv) per year, and 0.002 rem (0.02 mSv) in any one hour in unrestricted areas [14]"
+      "0.1 rem (1 mSv) per year, and 0.002 rem (0.02 mSv) in any one hour in unrestricted areas [8]"
      ]
     ]
    }
@@ -311,7 +311,7 @@
    "id": "security",
    "h2": "Security and licensing thresholds",
    "paragraphs": [
-    "Iridium-192 is also a security concern. Under 10 CFR Part 37, the Category 2 threshold for iridium-192 is 0.8 TBq (21.6 Ci) and the Category 1 threshold is 80 TBq (2,160 Ci) [15]. A fresh radiography source is usually well above the Category 2 line. By decay alone, a 100 Ci source takes about 163 days to drop below it, and sources stored together are added up.",
+    "Iridium-192 is also a security concern. Under 10 CFR Part 37, the Category 2 threshold for iridium-192 is 0.8 TBq (21.6 Ci) and the Category 1 threshold is 80 TBq (2,160 Ci) [9]. A fresh radiography source is usually well above the Category 2 line. By decay alone, a 100 Ci source takes about 163 days to drop below it, and sources stored together are added up.",
     "Buying radiography from a contractor does not remove your own duties on site. Ask for the license, the reciprocity paperwork if the crew comes from another jurisdiction, the radiographer cards and the survey meter calibration dates. Our note on [survey meter calibration records](/blog/rt-survey-meter-calibration-records) explains what to look for."
    ]
   },
@@ -321,7 +321,7 @@
    "paragraphs": [
     "**If you are not part of the radiography crew:** stay outside the barriers. If you ever find a small unmarked metal capsule or cable end near a work site, do not touch it. Move away, keep other people away, and call emergency services and the site RSO.",
     "**If you are on the crew:** follow your licensed operating and emergency procedures, keep people out and contact the RSO at once. Source recovery is only for people who are specifically trained, equipped and authorized. No web page is a substitute for that plan.",
-    "US licensees must send the NRC a written report within 30 days if a source assembly disconnects unintentionally, cannot be returned to its fully shielded position and secured, or if a safety-critical component fails [16]. Other rules can require much faster notice, so the RSO should check every reporting duty that applies."
+    "US licensees must send the NRC a written report within 30 days if a source assembly disconnects unintentionally, cannot be returned to its fully shielded position and secured, or if a safety-critical component fails (10 CFR 34.101) [4]. Other rules can require much faster notice, so the RSO should check every reporting duty that applies."
    ]
   },
   {
@@ -361,11 +361,11 @@
   },
   {
    "q": "Is iridium-192 better than cobalt-60?",
-   "a": "It suits thinner steel and lighter equipment. Cobalt-60 has higher energy for thicker sections and a longer half-life, but its shielding is far heavier [2][19]."
+   "a": "It suits thinner steel and lighter equipment. Cobalt-60 has higher energy for thicker sections and a longer half-life, but its exposure devices are far heavier [2][10]."
   },
   {
    "q": "Who can use an iridium-192 source in the US?",
-   "a": "Only people working under an NRC or Agreement State license. Radiographers need the required training, on-the-job experience and certification [9]. A Level II certificate in radiographic testing alone does not authorize source use."
+   "a": "Only people working under an NRC or Agreement State license. Radiographers need the required training, on-the-job experience and certification (10 CFR 34.43) [4]. A Level II certificate in radiographic testing alone does not authorize source use."
   }
  ],
  "references": [
@@ -382,8 +382,8 @@
    "url": "https://www.isoflex.com/index.php/docman-all-categories/general/135-iridium-192-pdf-1/file"
   },
   {
-   "title": "NRC regulations, 10 CFR Part 34: Industrial radiography (Cornell LII)",
-   "url": "https://www.law.cornell.edu/cfr/text/10/part-34"
+   "title": "US Code of Federal Regulations, 10 CFR Part 34: Industrial radiography (govinfo, 1 January 2026 edition)",
+   "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol1/pdf/CFR-2026-title10-vol1-part34.pdf"
   },
   {
    "title": "GE Inspection Technologies: Industrial Radiography, Image forming techniques",
@@ -398,48 +398,12 @@
    "url": "https://www.law.cornell.edu/cfr/text/10/20.1201"
   },
   {
-   "title": "NRC, 10 CFR 34.41: Conducting industrial radiographic operations (Cornell LII)",
-   "url": "https://www.law.cornell.edu/cfr/text/10/34.41"
-  },
-  {
-   "title": "NRC, 10 CFR 34.43: Training (Cornell LII)",
-   "url": "https://www.law.cornell.edu/cfr/text/10/34.43"
-  },
-  {
-   "title": "NRC, 10 CFR 34.47: Personnel monitoring (Cornell LII)",
-   "url": "https://www.law.cornell.edu/cfr/text/10/34.47"
-  },
-  {
-   "title": "NRC, 10 CFR 34.49: Radiation surveys (Cornell LII)",
-   "url": "https://www.law.cornell.edu/cfr/text/10/34.49"
-  },
-  {
-   "title": "NRC, 10 CFR 34.25: Radiation survey instruments (Cornell LII)",
-   "url": "https://www.law.cornell.edu/cfr/text/10/34.25"
-  },
-  {
-   "title": "NRC, 10 CFR 34.27: Leak testing and replacement of sealed sources (Cornell LII)",
-   "url": "https://www.law.cornell.edu/cfr/text/10/34.27"
-  },
-  {
    "title": "NRC, 10 CFR 20.1301: Dose limits for individual members of the public (Cornell LII)",
    "url": "https://www.law.cornell.edu/cfr/text/10/20.1301"
   },
   {
    "title": "NRC, 10 CFR Part 37 Appendix A: Category 1 and Category 2 materials (Cornell LII)",
    "url": "https://www.law.cornell.edu/cfr/text/10/appendix-A_to_part_37"
-  },
-  {
-   "title": "NRC, 10 CFR 34.101: Notifications (Cornell LII)",
-   "url": "https://www.law.cornell.edu/cfr/text/10/34.101"
-  },
-  {
-   "title": "NRC, 10 CFR 34.20: Performance requirements for industrial radiography equipment (Cornell LII)",
-   "url": "https://www.law.cornell.edu/cfr/text/10/34.20"
-  },
-  {
-   "title": "NRC, 10 CFR 34.51: Surveillance (Cornell LII)",
-   "url": "https://www.law.cornell.edu/cfr/text/10/34.51"
   },
   {
    "title": "Board of Radiation and Isotope Technology, Government of India: Radiation technology equipment",
