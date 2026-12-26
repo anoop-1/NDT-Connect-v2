@@ -1,0 +1,380 @@
+{
+ "slug": "ndt-equipment-rfq-guide",
+ "published": "2026-10-31",
+ "updated": "2026-12-25",
+ "category": "Buying Guides",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "NDT Equipment Quote Guide: How to Write an RFQ and Compare Offers",
+ "metaTitle": "NDT Equipment Quote: RFQ Checklist and Price Comparison",
+ "description": "How to get an NDT equipment quote you can compare: RFQ checklist by method, calibration evidence, rental terms, warranty traps, used kit and total cost.",
+ "quickAnswer": "To get a usable **NDT equipment quote**, send each supplier the same one-page brief covering the component, flaw type, governing procedure, output and need-by date. Ask for an itemized price that separates the instrument, probes, software options, calibration certificate, training, freight and support. Check the terms as closely as the price: warranties may exclude probes and calibration, and delivery may be priced from the supplier's site [1]. For rental, confirm when charging starts and who insures the kit [1][4]. NDT-Connect does not sell equipment or forward equipment RFQs, so send yours directly to the suppliers you choose.",
+ "keyTakeaways": [
+  "Compare systems, not instruments: a standard package may leave out probes and paid software options [3].",
+  "\"NIST traceable\" needs a certificate with uncertainty and suitable test points behind it [5][7].",
+  "Rental terms can make you responsible for insurance and loss from the shipping date [1].",
+  "Gamma sources need a license that the supplier must verify before transfer [11].",
+  "Write \"not quoted\" for missing lines; never treat a blank as zero."
+ ],
+ "sections": [
+  {
+   "id": "route",
+   "h2": "Decide first: buy, rent, lease or hire the inspection out",
+   "paragraphs": [
+    "An NDT equipment quote is only useful if you have picked the right commercial route. Buying makes sense when the method is part of your regular work. Renting suits a single outage, a trial of a new technique or a gap while your own unit is away. Hiring an inspection company is a different purchase altogether: you are buying a result, with the people and procedure included.",
+    "Rental is easy to find for common instruments. Evident, for example, rents thickness gauges, ultrasonic, eddy current and phased array flaw detectors, video borescopes and handheld XRF analyzers in the United States and Canada, for periods from a day to many months, and offers a rental credit toward new equipment [2].",
+    "Use a simple break-even check. One marketplace listing for an EPOCH 650 flaw detector showed a rental rate of $799 per week or $1,400 per month, against a stated replacement value of $12,000 [4]. On those figures, about eight and a half months of rental equals the replacement value. That is one supplier's listing, seen in December 2026, not a market average, but the arithmetic works with any quote you receive. Add calibration, probes, storage and training to the purchase side before you compare.",
+    "If you need the inspection rather than the instrument, use our [NDT inspection RFQ builder](/tools/ndt-rfq-builder) and the [inspection cost guide](/blog/ndt-inspection-cost-guide) instead of this page."
+   ]
+  },
+  {
+   "id": "brief",
+   "h2": "Write a one-page application brief",
+   "paragraphs": [
+    "Send every supplier the same brief. It should describe the work, not name a favorite model. A supplier who knows the job can tell you that your preferred probe is wrong or that a cheaper instrument will do it."
+   ],
+   "bullets": [
+    "**Component and material:** product form, alloy, thickness range, diameter, weld or casting details, coatings.",
+    "**Damage or flaw of interest:** corrosion, lack of fusion, fatigue cracks, porosity, and the smallest size that matters.",
+    "**Governing document:** the code, customer specification or procedure, with its revision.",
+    "**Conditions:** surface temperature, access, hazardous area, power, rope or confined-space work.",
+    "**Output:** a number, an image, an encoded scan, a report, or raw data the client will keep.",
+    "**Existing kit:** probes, wedges, scanners, cables and software you want to reuse, with part numbers.",
+    "**Dates and place:** need-by date, delivery address and expected working hours."
+   ]
+  },
+  {
+   "id": "config",
+   "h2": "Get the configuration itemized: what \"standard package\" really means",
+   "paragraphs": [
+    "The most common gap in an NDT quote is the difference between the instrument and a working system. The EPOCH 650 is a good public example. Evident lists its standard package as the instrument, charger, battery, transport case, USB cable, quick reference card and manual [3]. Transducers, angle beam wedges, couplant and calibration blocks are not on that list.",
+    "Software is the second gap. On the same product page, DAC/TCG and DGS/AVG sizing are described as standard, while template storage, API 5UE flaw sizing, waveform averaging, interface gate, backwall echo attenuator and the corrosion module are listed as separate software options with their own part numbers [3]. Two quotes for the same model can therefore describe quite different instruments.",
+    "Ask for one line per item, each marked included, optional, supplied by you or not available. Request part numbers, quantities and the software version. For array work, our guides to [phased array probe replacement RFQs](/learn/equipment-record-phased-array-probe-replacement-rfq) and [PAUT and TOFD package quotations](/learn/equipment-record-paut-tofd-package-quotation) list the extra lines to add."
+   ]
+  },
+  {
+   "id": "methods",
+   "h2": "What to add to the RFQ for each method",
+   "paragraphs": [
+    "The core request is the same for every method. The lines below are the ones buyers most often leave out. They are a planning list, not a specification, so have your Level III add what your procedure requires."
+   ],
+   "table": {
+    "caption": "RFQ lines to add by NDT method",
+    "head": [
+     "Equipment",
+     "Ask the supplier to quote",
+     "Evidence to request"
+    ],
+    "rows": [
+     [
+      "Conventional UT and thickness gauges",
+      "Probes, wedges, cables, velocity and step blocks, data logging, echo-to-echo mode",
+      "Instrument calibration certificate; block certificate with material and dimensions"
+     ],
+     [
+      "Phased array and TOFD",
+      "Channel configuration, probes, wedges, scanner, encoder, analysis software seats",
+      "Sample data file you can open on your own computer"
+     ],
+     [
+      "Magnetic particle",
+      "Yoke or bench, power cord type, test weight, field indicator, UV-A lamp",
+      "Lift or field check record; lamp output data"
+     ],
+     [
+      "Penetrant",
+      "Full material family from one maker, batch numbers, shelf life",
+      "Batch certificates and safety data sheets"
+     ],
+     [
+      "Eddy current",
+      "Probes by frequency and size, reference standards, encoder",
+      "Reference standard drawing and certificate"
+     ],
+     [
+      "Digital or computed radiography",
+      "Detector or scanner, generator, viewing workstation, image quality indicators",
+      "Radiation compliance papers; export format demonstration"
+     ],
+     [
+      "Visual and borescope",
+      "Probe diameter and length, tip adapters, measurement function",
+      "Measurement check on a known target"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cal",
+   "h2": "Calibration certificates: ask for more than \"NIST traceable\"",
+   "paragraphs": [
+    "The phrase on its own tells you little. NIST defines traceability as a property of a measurement result, linked to a reference through a documented, unbroken chain of calibrations, each adding to the uncertainty [5]. NIST also says it does not certify the traceability of other people's results, that the party making the claim must support it, and that traceability alone does not show an instrument is fit for your purpose [5].",
+    "State in the RFQ whether you need an accredited ISO/IEC 17025 certificate or a manufacturer's certificate, because the choice can change the price and lead time. The accreditation body A2LA lists the faults its assessors often find on certificates, and they make a handy receiving check: uncertainty smaller than the laboratory's accredited capability, no statement of how the result is traceable, and test points that do not cover the range the customer uses [7].",
+    "Do not assume a universal one-year interval. NIST generally does not require or recommend a set recalibration interval, and says it depends on factors such as the accuracy you need. It also suggests recalibration reports show both the as-submitted and post-calibration data [6]. Your code, customer or procedure may set a fixed period, so check those first. Ask for as-found and as-left readings on every future calibration, then log the due date in the free [calibration reminder](/free-tools/calibration-reminder)."
+   ]
+  },
+  {
+   "id": "radiation",
+   "h2": "Radiography equipment: sort out licensing before you order",
+   "paragraphs": [
+    "Gamma sources cannot be bought like other instruments. Before a licensee transfers byproduct material to a specific licensee, it must verify that the recipient's license covers the type, form and quantity [11]. Expect the supplier to ask for your license early. Whether you apply to the NRC or your state depends on location: Agreement States license and inspect these materials within their own borders [15].",
+    "Budget for the items around the device. For NRC licensees, radiation survey instruments must be calibrated at intervals of no more than six months and after servicing [12]. A sealed source that arrives without a certificate showing a leak test within the previous six months may not be used until it is tested [13]. Radiographers must also be certified and complete the required training before they work in that role [14].",
+    "X-ray equipment follows a different path. FDA sets the performance standard that manufacturers of cabinet x-ray systems must meet, while use is regulated by OSHA or the state [16]. Ask the maker for its compliance documentation and call your state radiation control program about registration before delivery. Your radiation safety officer should approve the RFQ. This page is a buying checklist, not licensing advice."
+   ]
+  },
+  {
+   "id": "terms",
+   "h2": "Read the terms: warranty, delivery, returns and software",
+   "paragraphs": [
+    "Supplier terms often matter more than a small price difference. Eddyfi publishes its general sale and rental terms, and the 2021 revision shows what to look for [1]. Other suppliers will differ, so ask each one for its current terms with the quote."
+   ],
+   "bullets": [
+    "**Warranty:** 12 months from delivery, to the original customer only. Probes and cables are treated as consumables with no warranted service life, and calibration is excluded [1].",
+    "**Delivery point:** FCA the manufacturing site unless the quote says otherwise, so freight and transit risk sit with the buyer [1].",
+    "**Shipping errors:** claims must be made within 10 days of receipt [1]. Inspect the kit the day it lands.",
+    "**Returns:** not accepted outside the warranty unless approved, and then subject to a restocking fee [1].",
+    "**Software:** licensed, not sold, and tied to the supplied hardware or key [1].",
+    "**Support:** no obligation for hardware without a valid calibration certificate or maintenance plan [1].",
+    "**Whose terms win:** the supplier's terms override conflicting terms on your purchase order [1]. If you need different terms, agree them in writing first."
+   ]
+  },
+  {
+   "id": "rental",
+   "h2": "Rental quotes: when the clock starts and who carries the risk",
+   "paragraphs": [
+    "Rental rates look simple until you ask when charging begins. On one marketplace, the rental starts when you receive the equipment and ends when you ship it back, with a seven-day week and a 30-day month and no charge for transit time [4]. Other suppliers may count from dispatch to return, which can add several days to a short job.",
+    "Risk is the bigger issue. Under the Eddyfi terms, the renter bears loss, damage and theft from the shipping date until the supplier receives the unit back [1]. The renter must also insure the product for replacement cost, carry at least US$2 million per occurrence of liability cover, and send the insurance certificate before shipment. A minimum US$200 cleaning fee can apply [1]. If your insurer needs a week to issue that certificate, your rental starts a week late.",
+    "Ask five things in writing: start and stop dates, minimum period, extension rate, damage or loss terms, and whether calibration is included. Evident, for instance, advertises no maintenance or calibration costs on its rentals [2]. Photograph the kit and check it against the packing list at both ends."
+   ]
+  },
+  {
+   "id": "support",
+   "h2": "Service, repair time and product life",
+   "paragraphs": [
+    "A flaw detector that is away for a month costs you jobs. Published service terms show how much this varies. Sonatest says it aims to complete most calibrations and repairs on its own equipment within seven working days, with a three-month warranty on fitted parts [9]. Evident offers one-year extended warranties from about 10% of the instrument price, with annual calibration included for the length of the plan [10]. Zetec recommends an annual electronic calibration of its instruments [8].",
+    "Ask where the unit would be sent, the usual turnaround, whether a loaner is available and at what price, and who pays freight. Ask also where the model sits in its life cycle. Zetec sorts products into active, end of active life and end of life. It says it tries to support products for five years after the last production date [8].",
+    "That question matters most for **used equipment**. A low price on a unit that can no longer be repaired is not a bargain. Before you pay, get the serial number checked by the manufacturer, a list of enabled software options, confirmation that the licenses pass to you, recent calibration data and a return right. An original-customer-only warranty will not transfer [1]. The [used NDT instrument guide](/learn/equipment-record-used-ndt-instrument-purchase) has a fuller record check."
+   ]
+  },
+  {
+   "id": "compare",
+   "h2": "Compare quotes on total cost, with the blanks showing",
+   "paragraphs": [
+    "Put every quote in one table with the same rows. Never enter zero for an item a supplier did not mention. Write \"not quoted\" and ask. The lowest first page often belongs to the quote with the most blanks.",
+    "Here is an invented example. Supplier A quotes an instrument alone. Supplier B quotes a higher figure that includes two probes, wedges, a block, the sizing option your procedure needs and a day of training. Ask A to price the same list. Only then do you know which is cheaper, and by how much over three years of calibration and probe wear."
+   ],
+   "table": {
+    "caption": "Quote comparison sheet",
+    "head": [
+     "Line",
+     "What to record",
+     "Why it changes the total"
+    ],
+    "rows": [
+     [
+      "Base instrument",
+      "Model, configuration, software version, condition",
+      "Similar names can hide different builds"
+     ],
+     [
+      "Required options",
+      "Each license, one-time or yearly",
+      "Renewals continue after purchase"
+     ],
+     [
+      "Probes and accessories",
+      "Part number, quantity, expected replacement",
+      "Consumables wear out"
+     ],
+     [
+      "Calibration",
+      "Type of certificate, first due date, price of the next one",
+      "A repeat cost for the life of the unit"
+     ],
+     [
+      "Training",
+      "Hours, place, number of people",
+      "Product training is not certification"
+     ],
+     [
+      "Freight, tax and duty",
+      "Delivery term and who insures transit",
+      "Can be outside the headline price"
+     ],
+     [
+      "Support",
+      "Warranty length, turnaround, loaner",
+      "Downtime has a cost too"
+     ],
+     [
+      "Validity",
+      "Quote expiry and lead time",
+      "Late orders may be re-quoted"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tax",
+   "h2": "US tax and purchasing notes",
+   "paragraphs": [
+    "Timing can affect the after-tax cost. For tax years beginning in 2026, the IRS gives a maximum section 179 deduction of $2,560,000, reduced once section 179 property placed in service passes $4,090,000 [17]. A 100% special depreciation allowance also applies to certain qualified property acquired and placed in service after January 19, 2025 [17]. Property counts as placed in service when it is ready and available for its use, not when you sign the order [17]. Confirm your position with a tax adviser.",
+    "If you sell to or buy for a federal agency, remember that a quotation is not an offer under the Federal Acquisition Regulation. The government's order is the offer, and a contract forms when the supplier accepts it [18]. In private purchases, check the supplier's terms: under Eddyfi's, an order counts as accepted only when it issues a written acknowledgment [1]."
+   ]
+  },
+  {
+   "id": "receive",
+   "h2": "From accepted quote to controlled equipment",
+   "paragraphs": [
+    "Keep the RFQ, final quote, approved substitutions and order acknowledgment together. On arrival, check serial numbers against the certificates, power up the unit, confirm each software option is enabled and run a check on a known block. Until your technical reviewer accepts the paperwork, tag the unit as received but not released.",
+    "Then create its record. The free [equipment tracker](/free-tools/equipment-tracker) holds serial numbers, certificates and due dates, and the [equipment register guide](/blog/ndt-equipment-register-guide) explains which fields auditors ask for. These tools organize what you enter; they do not approve equipment for use. Supplier product training is also not personnel certification. If you have no Level III to approve the setup and procedure, arrange outsourced Level III support before the instrument goes on a job."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What should an NDT equipment quote include?",
+   "a": "The exact configuration with part numbers, probes and accessories, software licenses, calibration certificate type, training, freight, warranty, lead time, quote expiry and anything excluded."
+  },
+  {
+   "q": "How much does it cost to rent an ultrasonic flaw detector?",
+   "a": "One US listing for an EPOCH 650 showed $799 per week or $1,400 per month in December 2026 [4]. Rates vary by supplier, kit and term, so treat it as a single example and get written quotes."
+  },
+  {
+   "q": "Is it better to rent or buy NDT equipment?",
+   "a": "Buy for steady work and rent for one-off jobs or trials. Divide the full purchase cost, including calibration and probes, by the monthly rental to find your break-even point."
+  },
+  {
+   "q": "Does new NDT equipment come with a calibration certificate?",
+   "a": "Often, but the type varies. State in the RFQ whether you need an accredited ISO/IEC 17025 certificate or a manufacturer's certificate, and which ranges it must cover."
+  },
+  {
+   "q": "Can I buy a gamma radiography source without a license?",
+   "a": "No. The transferring licensee must verify that your license authorizes the type, form and quantity before transfer [11]. Contact the NRC or your Agreement State program first [15]."
+  },
+  {
+   "q": "What should I check before buying used NDT equipment?",
+   "a": "Manufacturer support status, serial number, enabled software options, license transfer, calibration history and return rights. Warranty may be limited to the original customer [1]."
+  },
+  {
+   "q": "Does NDT-Connect sell or quote NDT equipment?",
+   "a": "No. This guide helps you prepare an RFQ for suppliers you choose. The NDT-Connect service request is for inspection work, not equipment."
+  }
+ ],
+ "references": [
+  {
+   "title": "Eddyfi NDT: General Terms and Conditions, Sale / Rental (revision 2021-03-15)",
+   "url": "https://www.eddyfi.com/doc/SalesTermDownloadables/Eddyfi-NDTGeneral-Sales-Terms-Conditions-(2021-03-15).pdf"
+  },
+  {
+   "title": "Evident: Rental program, United States and Canada",
+   "url": "https://ims.evidentscientific.com/en/rentals"
+  },
+  {
+   "title": "Evident: EPOCH 650 standard package and software options",
+   "url": "https://ims.evidentscientific.com/en/products/flaw-detectors/epoch-650"
+  },
+  {
+   "title": "KWIPPED: EPOCH 650 rental listing and rental terms",
+   "url": "https://www.kwipped.com/rentals/product/olympus-epoch-650-digital-ultrasonic-flaw-detector/29070"
+  },
+  {
+   "title": "NIST: Metrological traceability, FAQ and policy",
+   "url": "https://www.nist.gov/metrology/metrological-traceability"
+  },
+  {
+   "title": "NIST: Recommended calibration interval",
+   "url": "https://www.nist.gov/calibrations/recommended-calibration-interval"
+  },
+  {
+   "title": "A2LA: Common calibration certificate findings",
+   "url": "https://a2la.org/common-calibration-certificate-findings/"
+  },
+  {
+   "title": "Zetec: Calibration, repair and product life cycle",
+   "url": "https://www.zetec.com/services/after-market-services/calibration-repair/"
+  },
+  {
+   "title": "Sonatest: Service, calibration and repair",
+   "url": "https://sonatest.com/services/service"
+  },
+  {
+   "title": "Evident: NDT service and extended warranties",
+   "url": "https://ims.evidentscientific.com/en/support/ndt-service"
+  },
+  {
+   "title": "10 CFR 30.41: Transfer of byproduct material (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/10/30.41"
+  },
+  {
+   "title": "10 CFR 34.25: Radiation survey instruments (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/10/34.25"
+  },
+  {
+   "title": "10 CFR 34.27: Leak testing of sealed sources (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/10/34.27"
+  },
+  {
+   "title": "10 CFR 34.43: Radiographer training (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/10/34.43"
+  },
+  {
+   "title": "NRC: Agreement States",
+   "url": "https://www.nrc.gov/agreement-states"
+  },
+  {
+   "title": "FDA: Cabinet x-ray systems",
+   "url": "https://www.fda.gov/radiation-emitting-products/security-systems/cabinet-x-ray-systems-closed-x-ray-systems"
+  },
+  {
+   "title": "IRS Publication 946: How to depreciate property",
+   "url": "https://www.irs.gov/publications/p946"
+  },
+  {
+   "title": "FAR 13.004: Legal effect of quotations",
+   "url": "https://www.acquisition.gov/far/13.004"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT inspection RFQ builder",
+   "href": "/tools/ndt-rfq-builder"
+  },
+  {
+   "label": "Free equipment tracker",
+   "href": "/free-tools/equipment-tracker"
+  },
+  {
+   "label": "Free calibration reminder",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "NDT equipment register guide",
+   "href": "/blog/ndt-equipment-register-guide"
+  },
+  {
+   "label": "Used NDT instrument purchase record",
+   "href": "/learn/equipment-record-used-ndt-instrument-purchase"
+  },
+  {
+   "label": "NDT software selection guide",
+   "href": "/blog/ndt-software-selection-guide"
+  }
+ ]
+}

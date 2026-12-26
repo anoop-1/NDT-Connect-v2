@@ -1,0 +1,389 @@
+{
+ "slug": "reno-nv",
+ "city": "Reno",
+ "region": "Nevada",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 8,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Reno, NV: Geothermal, Mining, Lithium and Manufacturing Inspection",
+ "metaTitle": "NDT Services in Reno, NV: Geothermal, Mine & Weld Testing",
+ "description": "NDT in Reno and Sparks, Nevada: geothermal wells and exchangers, mine plant, lithium construction, Tesla suppliers, state radiation and boiler rules, and pay.",
+ "quickAnswer": "NDT companies working from Reno serve **geothermal plants, mines, battery and vehicle factories, wind farms and new buildings**. The Steamboat geothermal plants sit about 10 miles south of the city [1]. Tesla builds its Semi truck and battery products in the Sparks area [2], and the Thacker Pass lithium project in Humboldt County is entering its piping stage [3]. Expect to pay for travel, because many Nevada sites are hours away. Nevada runs its own radiation program [4], and visiting **X-ray crews cannot use reciprocity** [5]. The Reno metro median for the federal wage group that includes NDT specialists is $37.92 an hour [6].",
+ "keyFacts": [
+  {
+   "label": "Local geothermal",
+   "value": "Six power plants at Steamboat feed one injection permit [1]"
+  },
+  {
+   "label": "Largest nearby mine project",
+   "value": "Thacker Pass lithium: mechanical completion targeted for late 2027 [3]"
+  },
+  {
+   "label": "Radiation regulator",
+   "value": "Nevada Radiation Control Program, an Agreement State program [4][5]"
+  },
+  {
+   "label": "Pressure vessel interval",
+   "value": "Unfired vessels: at installation, then at least every 4 years [7]"
+  }
+ ],
+ "industries": [
+  "Geothermal power",
+  "Gold, silver and lithium mining",
+  "Battery and truck manufacturing",
+  "Wind energy",
+  "Building construction",
+  "Warehousing and logistics"
+ ],
+ "sections": [
+  {
+   "id": "match",
+   "h2": "What do you need tested, and where?",
+   "paragraphs": [
+    "Start with the site, not the method. A shop job in Sparks and a shutdown at a remote mine need different companies even when both ask for ultrasonic testing."
+   ],
+   "table": {
+    "caption": "Reno-area NDT jobs at a glance",
+    "head": [
+     "Where",
+     "Typical request",
+     "What drives the price"
+    ],
+    "rows": [
+     [
+      "Fabrication shop in Reno or Sparks",
+      "Magnetic particle or ultrasonic testing of welds",
+      "Hours on site, minimum charge"
+     ],
+     [
+      "Geothermal plant",
+      "Thickness surveys, exchanger tube testing",
+      "Outage window, night work, insulation removal"
+     ],
+     [
+      "Mine or mill",
+      "Crack checks on mobile and rotating plant",
+      "Travel, mine safety training, standby time"
+     ],
+     [
+      "Remote construction project",
+      "Radiography or phased array of pipe welds",
+      "Camp, crew rotation, radiation controls"
+     ],
+     [
+      "Factory floor",
+      "Inspection of lifting gear, robots and frames",
+      "Access between shifts"
+     ],
+     [
+      "Building site",
+      "Special inspection plus weld testing",
+      "Number of visits and permit paperwork"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "geothermal",
+   "h2": "Geothermal plants: brine, scale and thin walls",
+   "paragraphs": [
+    "The Steamboat complex is unusually close to a city. State documents describe injected fluid that has passed through six plants, of binary or combined flash and binary design. It is salty water, high in bicarbonate, with about 2,300 milligrams of dissolved solids per liter and 800 to 900 milligrams of chloride [1]. A 2020 rebuild of the Steamboat Hills plant raised the complex to 84 megawatts [8]. We have not confirmed the current net figure.",
+    "In a binary plant the hot water never touches the turbine. It gives its heat to a second fluid through a heat exchanger [9]. That tells you where the inspection work is:"
+   ],
+   "bullets": [
+    "**Brine piping:** ultrasonic thickness readings at elbows, reducers, and just after valves and pumps, where flow is rough.",
+    "**Exchanger tubes:** eddy current testing for nonmagnetic tubes. Carbon steel tubes need a method made for magnetic metal, such as remote field testing or an internal ultrasonic probe.",
+    "**Working fluid side:** hydrocarbon fluids burn, so leaks matter more than metal loss. Weld quality, flange condition and leak detection come first.",
+    "**Wellheads and casing:** wall thickness at the surface, plus specialist downhole logging for the casing.",
+    "**Under insulation:** moisture trapped beneath jackets can corrode pipe from outside, unseen."
+   ]
+  },
+  {
+   "id": "scale",
+   "h2": "Getting thickness readings right on scaled pipe",
+   "paragraphs": [
+    "Scale on the inside of brine pipe confuses simple thickness gauges. A gauge may read steel plus attached scale, or lose the echo altogether. Ask the technician to look at the waveform rather than a bare number, and to confirm doubtful points with an angle probe, a scan or a radiographic profile.",
+    "Hot pipe adds a second error. Sound travels more slowly in hot steel, so an uncorrected reading comes out too thick. The report should record surface temperature and state whether a correction was applied. Once you have two good surveys, the [corrosion rate and remaining life calculator](/tools/corrosion-rate-remaining-life) turns them into a date, and our [corrosion mapping guide](/blog/corrosion-mapping-guide) explains when scanning beats spot checks."
+   ]
+  },
+  {
+   "id": "lithium",
+   "h2": "Thacker Pass: pipe weld work moving north",
+   "paragraphs": [
+    "The biggest nearby construction job is the Thacker Pass lithium plant in Humboldt County. In November 2026 its owner said the first phase was approaching peak construction, with work advancing to piping and electrical installation. It still aims for mechanical completion in late 2027 and ramp-up through 2028 [3]. Earlier in the year about 1,065 people were on site, and more than 1,000 workers lived at a company housing hub in Winnemucca. A fabrication yard there receives equipment, and the plant includes a sulfuric acid unit [10].",
+    "Acid plants mix carbon steel, stainless steel and lined or special alloy pipe. That raises three inspection points beyond ordinary weld testing. First, **alloy verification** with an X-ray fluorescence or optical emission analyzer, since one wrong fitting can fail quickly. Second, checks that weld repairs have not harmed corrosion resistance. Third, lining tests, which are usually spark tests and not weld NDT.",
+    "We do not know which NDT contractors hold work there. Companies wanting a share should approach the main contractor and its piping subcontractors, not the mine owner."
+   ]
+  },
+  {
+   "id": "mines",
+   "h2": "Mine and mill equipment",
+   "paragraphs": [
+    "Reno is a supply base for mines across northern Nevada. Much of the inspection there looks for **fatigue cracks**, not thin walls. Haul truck frames, shovel booms, mill trunnions, girth gear teeth, crusher shafts and conveyor pulleys all see repeated load.",
+    "Magnetic particle testing suits most of these steel parts once paint and grease are off. Eddy current can screen some welds through a coating. Ultrasonic testing from the end of a shaft or pin can find cracks without removing it, but only if the technician has a drawing and knows where the steps and holes are.",
+    "Pressure equipment has its own federal rule at mines. Air receivers and other unfired vessels must be inspected by people holding a National Board commission, and the records must be available to mine safety officials [11]. An NDT certificate is not a commission, so a thickness survey supports that inspection but does not replace it. See our [mining NDT overview](/industries/mining) for more."
+   ]
+  },
+  {
+   "id": "factory",
+   "h2": "Tesla, batteries and their suppliers",
+   "paragraphs": [
+    "Tesla's dedicated Semi factory stands next to Gigafactory Nevada in Sparks. It covers 1.7 million square feet and is designed for up to 50,000 trucks a year, though analysts expected far fewer in 2026 [2]. Tesla also showed an iron-phosphate battery cell plant in Nevada in 2025, reported at about 10 gigawatt-hours a year [12]. We did not find a confirmed start date for it.",
+    "Suppliers should not assume that vehicle makers want paper weld reports. They often want process data, automated inspection and proof that the inspection itself is repeatable. For heavy truck frames, the core tools are visual inspection, weld cross-sections, ultrasonic testing and magnetic particle testing. For cells and packs, look at X-ray, CT and leak testing, covered in our guide to [battery weld inspection](/blog/battery-weld-ndt-inspection-planning).",
+    "There is steady plant work too: overhead cranes, lifting beams, storage racking, compressed air vessels and fire water tanks. It rarely makes headlines, but it repeats every year."
+   ]
+  },
+  {
+   "id": "wind",
+   "h2": "Wind turbines and rope access",
+   "paragraphs": [
+    "One national inspection company, MISTRAS, describes its Reno branch as specializing in wind turbine blades and towers, using rope access, and also runs a rope and tower climbing school there [13]. That is useful for a buyer to know: the local office of a big NDT firm may focus on a different job from yours. Ask which crews are really based in Reno, and which would travel from California or Utah.",
+    "Blade inspection relies on visual and drone photography, tap testing, thermography and ultrasonic testing of bond lines. Tower work is mostly weld and bolt inspection. These need separate skills."
+   ]
+  },
+  {
+   "id": "building",
+   "h2": "Building sites in Reno and Washoe County",
+   "paragraphs": [
+    "Washoe County's special inspection agreement, based on the 2024 building code, has the **owner** sign that they are responsible for hiring the special inspectors. The project engineer or architect identifies which inspections apply, and structural welding and high-strength bolting are on the list [14]. Projects inside Reno or Sparks file with those cities, which have their own forms, so confirm with the right building department.",
+    "Northern Nevada is earthquake country, and steel frames designed to resist it have critical welds, often called demand-critical. The project's quality plan should list them by location with the test method and extent. If the plan only says \"UT as required\", ask the engineer to fill the gap before steel goes up. Background is in our [AWS D1.1 overview](/standards/aws-d1-1)."
+   ]
+  },
+  {
+   "id": "boiler",
+   "h2": "Nevada boiler and pressure vessel rules",
+   "paragraphs": [
+    "The state's Mechanical Compliance Section issues operating permits, which depend on an inspection by an approved agency or a state safety specialist [15]. The minimum intervals are set by rule [7]:"
+   ],
+   "table": {
+    "caption": "Nevada inspection intervals",
+    "head": [
+     "Equipment",
+     "Minimum frequency after installation"
+    ],
+    "rows": [
+     [
+      "Power boilers",
+      "Internal inspection every year if the design allows, plus an external one about 6 months later [7]"
+     ],
+     [
+      "Low-pressure steam heating boilers",
+      "Every year [7]"
+     ],
+     [
+      "Hot water heating and supply boilers",
+      "Every 2 years [7]"
+     ],
+     [
+      "Unfired pressure vessels",
+      "Every 4 years [7]"
+     ],
+     [
+      "Refrigeration pressure vessels",
+      "Every 4 years [7]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "radiation",
+   "h2": "Radiography rules for Nevada jobs",
+   "paragraphs": [
+    "Nevada adopts the federal industrial radiography rules for sealed sources, with small wording changes [16]. Two of them matter to every customer. Away from a permanent radiography room, at least **two qualified people** must be present [17]. And a radiographer needs at least two months of on-the-job training plus certification by a recognized body [18]. If one person arrives alone with an isotope camera, stop the job.",
+    "Licensees from other states can ask for reciprocity with three working days' notice, a fee, and proof of training. It is good for 180 days in a calendar year, and crews may not enter while paperwork is pending. **X-ray machines are different.** They must be registered with Nevada, with shielding plans, a two-day notice and payment before entry [5]. Many California contractors cross the state line for Reno work, so ask for the Nevada paperwork and not just the home license. For a rough check of boundary distances use the [radiation safe distance tool](/tools/radiation-safe-distance), but let the radiation safety officer decide."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Pay and local training",
+   "paragraphs": [
+    "The Reno median for the wage group containing NDT specialists was **$37.92 an hour ($78,870 a year)** in 2025 data. The middle half earned $31.94 to $38.34, and the top tenth $47.55 or more. Statewide the median was $45.03, so Reno sits below the Nevada figure [6]. The group mixes several technician jobs. Production inspectors and testers in Reno had a median of $23.86 [19]. Remote mine work often adds travel time, overtime and a daily allowance, so compare whole offers with the [contract offer comparison tool](/tools/ndt-contract-offer-comparison).",
+    "Local colleges are stronger in welding than in NDT. Western Nevada College says its center is the only accredited welding test facility in northern Nevada [20]. Truckee Meadows Community College received $1.8 million to expand advanced manufacturing training, including a machine technician apprenticeship [21]. We found no full NDT program at either. Our [Reno training page](/training/reno-nv) sets out other routes."
+   ]
+  },
+  {
+   "id": "hire",
+   "h2": "Questions to ask an NDT company in Reno",
+   "paragraphs": [
+    "Remote work punishes weak planning. Settle these points before the crew leaves town:"
+   ],
+   "bullets": [
+    "Where does the crew start from, and when does the travel charge begin?",
+    "Do the technicians have current mine safety training for this type of site?",
+    "What happens to the price if the equipment is not ready, or weather closes the road?",
+    "Are spare probes, batteries and a second instrument in the truck?",
+    "Can preliminary results be given before the crew leaves, so that repairs can be re-tested on the same trip?",
+    "Who is the Level III, and has that person approved the procedure for this material and thickness?",
+    "Will the readings arrive as a data file that can be compared with the next survey?"
+   ]
+  },
+  {
+   "id": "ndtc",
+   "h2": "Free tools for the job",
+   "paragraphs": [
+    "NDT-Connect is owned by Atlantis NDT and has no office in Reno. The [NDT RFQ builder](/tools/ndt-rfq-builder) puts the points above into one request, and the [equipment tracker](/free-tools/equipment-tracker) helps with instruments that spend months at distant sites. A mine or shop that has technicians but no senior expert may use an outsourced Level III to write and approve procedures."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What industries use NDT in Reno?",
+   "a": "Geothermal power, mining, battery and truck manufacturing, wind energy and construction. The Steamboat geothermal plants are about 10 miles south of Reno [1]."
+  },
+  {
+   "q": "Can a California radiography company work in Reno?",
+   "a": "Yes, with Nevada approval. Isotope licensees can apply for reciprocity, but X-ray machines must be registered with the state instead [5]."
+  },
+  {
+   "q": "How many people are needed for field radiography?",
+   "a": "At least two qualified people whenever it is done outside a permanent radiographic installation [17]."
+  },
+  {
+   "q": "How often are pressure vessels inspected in Nevada?",
+   "a": "Unfired vessels are inspected at installation and at least every four years after that. Power boilers are on a yearly internal and mid-year external cycle [7]."
+  },
+  {
+   "q": "Does Nevada recognize API 510?",
+   "a": "The state adopted the 2014 edition of the API 510 pressure vessel inspection code by reference, according to its bulletin on the revised rules [22]. Ask the Mechanical Compliance Section how it applies to your vessel."
+  },
+  {
+   "q": "How much do NDT technicians earn in Reno?",
+   "a": "The closest federal group has a median of $37.92 an hour in the Reno metro area [6]. Travel pay for remote sites comes on top of that."
+  },
+  {
+   "q": "Which NDT method is best for geothermal pipe?",
+   "a": "Ultrasonic thickness testing is the usual start. Scale and heat can both distort readings, so waveform display and temperature records matter."
+  }
+ ],
+ "references": [
+  {
+   "title": "Nevada Division of Environmental Protection — Steamboat Geothermal Power Project fact sheet (2025)",
+   "url": "https://ndep.nv.gov/uploads/documents/25613_UNEV2007204_T2025_factsheet.pdf"
+  },
+  {
+   "title": "Electrek — Tesla to inaugurate new Semi factory in Nevada (August 2026)",
+   "url": "https://electrek.co/2026/08/24/tesla-semi-factory-inauguration-nevada/"
+  },
+  {
+   "title": "Lithium Americas — Thacker Pass project update (November 2026)",
+   "url": "https://finviz.com/news/420877/lithium-americas-provides-thacker-pass-project-update"
+  },
+  {
+   "title": "US NRC — Nevada Agreement State information",
+   "url": "https://www.nrc.gov/agreement-states/nevada"
+  },
+  {
+   "title": "Nevada Radioactive Material Program — FAQs",
+   "url": "https://dpbh.nv.gov/Reg/RAM/dta/FAQs/Radioactive_Material_Program_(RAM)_-_FAQs"
+  },
+  {
+   "title": "O*NET OnLine — Nevada wages, non-destructive testing specialists group (BLS 2025 data)",
+   "url": "https://www.onetonline.org/link/localwages/17-3029.01?st=NV"
+  },
+  {
+   "title": "Nev. Admin. Code 455C.156 — Frequency and scope of boiler and pressure vessel inspections",
+   "url": "https://www.law.cornell.edu/regulations/nevada/NAC-455C-156"
+  },
+  {
+   "title": "ThinkGeoEnergy — Expanded Steamboat Hills geothermal plant in operation",
+   "url": "https://www.thinkgeoenergy.com/commercial-operation-started-for-expanded-steamboat-hills-geothermal-plant-in-nevada/"
+  },
+  {
+   "title": "US Department of Energy — Geothermal electricity generation",
+   "url": "https://www.energy.gov/eere/geothermal/electricity-generation"
+  },
+  {
+   "title": "Lithium Americas — First quarter 2026 results",
+   "url": "https://www.bnnbloomberg.ca/press-releases/2026/05/14/lithium-americas-reports-first-quarter-2026-results/"
+  },
+  {
+   "title": "30 CFR 56.13015 — Inspection of compressed-air receivers and unfired pressure vessels at mines",
+   "url": "https://www.law.cornell.edu/cfr/text/30/56.13015"
+  },
+  {
+   "title": "Electrek — Tesla unveils LFP battery factory in Nevada (July 2025)",
+   "url": "https://electrek.co/2025/07/01/tesla-unveils-lfp-battery-factory-claims-almost-ready/"
+  },
+  {
+   "title": "MISTRAS Group — Reno field services branch",
+   "url": "https://www.mistrasgroup.com/about-us/branches/reno-nv-usa"
+  },
+  {
+   "title": "Washoe County — Special inspection and testing agreement (2025)",
+   "url": "https://www.washoecounty.gov/building/Files/Files/Handouts/2025%20Special%20Inspection%20Testing%20Agreement.pdf"
+  },
+  {
+   "title": "Nevada Division of Industrial Relations — About the Mechanical Compliance Section",
+   "url": "https://dir.nv.gov/MCS/About_Us"
+  },
+  {
+   "title": "Nev. Admin. Code 459.737 — Industrial radiography with sealed sources",
+   "url": "https://www.law.cornell.edu/regulations/nevada/NAC-459-737"
+  },
+  {
+   "title": "10 CFR 34.41 — Conducting industrial radiographic operations",
+   "url": "https://www.law.cornell.edu/cfr/text/10/34.41"
+  },
+  {
+   "title": "10 CFR 34.43 — Radiographer training",
+   "url": "https://www.law.cornell.edu/cfr/text/10/34.43"
+  },
+  {
+   "title": "O*NET OnLine — Nevada wages, inspectors, testers and sorters (BLS 2025 data)",
+   "url": "https://www.onetonline.org/link/localwages/51-9061.00?st=NV"
+  },
+  {
+   "title": "Western Nevada College — Welding technology",
+   "url": "https://wnc.edu/discipline/welding/"
+  },
+  {
+   "title": "University of Nevada, Reno — Nevada Tech Hub current initiatives",
+   "url": "https://www.unr.edu/tech-hub/current-initiatives"
+  },
+  {
+   "title": "Nevada Mechanical Compliance Section — Bulletin MCS 2301 on revised NAC 455C",
+   "url": "https://dir.nv.gov/uploadedFiles/dirnvgov/content/About/Bulletin-MCS-2301(1).pdf"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Sacramento",
+   "href": "/ndt-services/sacramento-ca"
+  },
+  {
+   "name": "San Francisco",
+   "href": "/ndt-services/san-francisco-ca"
+  },
+  {
+   "name": "Boise",
+   "href": "/ndt-services/boise-id"
+  },
+  {
+   "name": "Salt Lake City",
+   "href": "/ndt-services/salt-lake-city-ut"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT training in Reno",
+   "href": "/training/reno-nv"
+  },
+  {
+   "label": "Mining NDT",
+   "href": "/industries/mining"
+  },
+  {
+   "label": "Corrosion mapping services",
+   "href": "/services/corrosion-mapping"
+  },
+  {
+   "label": "Ultrasonic testing services",
+   "href": "/services/ultrasonic-testing"
+  },
+  {
+   "label": "API 510 certification",
+   "href": "/certifications/api-510"
+  }
+ ]
+}

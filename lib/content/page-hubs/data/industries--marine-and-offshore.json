@@ -1,0 +1,335 @@
+{
+ "slug": "industries--marine-and-offshore",
+ "path": "/industries/marine-and-offshore",
+ "section": "industries",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Industry",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "Marine and Offshore NDT: Hull Gauging, Weld Testing, Underwater and Platform Inspection",
+ "metaTitle": "Marine and Offshore NDT Inspection Services: Buyer Guide",
+ "description": "Plan marine and offshore NDT: hull thickness gauging, ship weld tests, diver and ROV inspection, US platform rules, Navy work, class approval and reports.",
+ "quickAnswer": "Marine and offshore NDT checks ships, barges, rigs and platforms for **corrosion, cracks and weld flaws**. The main services are ultrasonic hull thickness gauging, weld testing in the shipyard, and underwater inspection by divers or remotely operated vehicles (ROVs). Before hiring, find out who will rely on the results: the **Coast Guard, a classification society, the Bureau of Safety and Environmental Enforcement (BSEE), the Navy or only the owner**. That decides which supplier approvals, procedures and reports will count.",
+ "keyTakeaways": [
+  "A good technician is not enough for class work. The firm itself may need approval for that exact service [1][2].",
+  "Coast Guard rules set 2.5 year drydock intervals for single hull cargo ships in salt water, while several barge types get 5 years [3].",
+  "US offshore platform owners must send BSEE an in-service inspection report by November 1 each year [4].",
+  "Alternating current field measurement (ACFM) can find surface cracks through paint, by diver or ROV [5][6].",
+  "Tie every reading to a frame, strake or member number so the next survey can repeat it."
+ ],
+ "sections": [
+  {
+   "id": "who",
+   "h2": "Start with who will accept the results",
+   "paragraphs": [
+    "The same ultrasonic reading can be accepted by an owner and rejected by a surveyor, because the firm or procedure was not approved. Use this table to find the right question before you ask for prices."
+   ],
+   "table": {
+    "caption": "Who relies on marine NDT results and what to ask",
+    "head": [
+     "Reviewer",
+     "Typical work",
+     "Ask first"
+    ],
+    "rows": [
+     [
+      "US Coast Guard",
+      "Drydock and internal structural exams, underwater survey",
+      "What will the local marine inspector need, and when?"
+     ],
+     [
+      "Classification society",
+      "Class surveys, new construction, repairs",
+      "Is this firm approved for this service and location?"
+     ],
+     [
+      "BSEE",
+      "Platforms on the outer continental shelf",
+      "Which survey level and interval applies?"
+     ],
+     [
+      "US Navy",
+      "Shipbuilding and repair contracts",
+      "Which technical publication, revision and acceptance standard?"
+     ],
+     [
+      "Owner, buyer or insurer",
+      "Condition survey, damage check, purchase",
+      "What decision will the report support?"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "gauging",
+   "h2": "Hull thickness gauging",
+   "paragraphs": [
+    "Steel hulls thin through corrosion and wear. The National Transportation Safety Board (NTSB) says regular ultrasonic gauging is an effective way to find deteriorated plating. It said so after the fishing vessel Captain Alex sank off Texas in 2022. Its last survey had noted that no recent gauging report was available, although the cause of the hole could not be confirmed [7].",
+    "Another NTSB case shows why old repairs matter. The towing vessel Uncle Blue flooded in 2023, and investigators found many wastage holes and doubler plates nearby. NTSB said doublers can be a temporary repair but are generally unsuitable as a permanent hull repair [8]. Ask the gauging crew to mark doublers on the plan, since a reading on a doubler does not describe the original shell.",
+    "The International Association of Classification Societies (IACS) sets rules for approving suppliers. The 2020 revision we read calls for multiple-echo, pulse-echo gauges on coated surfaces and documented procedures for choosing and marking test locations [2]. Multiple-echo readings help keep paint thickness out of the steel measurement."
+   ]
+  },
+  {
+   "id": "drydock",
+   "h2": "Drydock dates, underwater survey and US rules",
+   "paragraphs": [
+    "For cargo and miscellaneous vessels, Coast Guard rules set drydock, internal structural and cargo tank intervals in tables. Where the table shows 2.5 years, the vessel needs two examinations in five years with no more than three years between them. If damage or deterioration is found, the marine inspector may require drydocking for further assessment and repair [3].",
+    "An underwater survey can sometimes replace a drydock examination. The passenger vessel rule is a useful example. The owner applies at least 90 days before the due date and explains matters such as how the position of the diver or ROV will be found. For vessels 15 years or older, a full set of hull gaugings from the previous drydocking must show no appreciable deterioration [9]. Passenger, cargo, tank and drilling units have different rules, so confirm yours with the local Officer in Charge, Marine Inspection."
+   ]
+  },
+  {
+   "id": "welds",
+   "h2": "Ship weld and shipyard inspection",
+   "paragraphs": [
+    "New construction, repairs and in-service cracking raise different questions. A construction check asks whether a weld meets the building rules. A repair check asks whether the crack was fully removed and the new weld is sound. An in-service check looks for fatigue at brackets, hatch corners, foundations and cutouts. Say which one you need."
+   ],
+   "bullets": [
+    "**Visual testing** comes first and catches poor profile, undercut and missed weld.",
+    "**[Magnetic particle testing](/services/magnetic-particle-testing)** finds surface cracks in steel. Use penetrant on aluminum and nonmagnetic stainless.",
+    "**Ultrasonic or phased array testing** checks the inside of full penetration welds without a radiation zone.",
+    "**Radiography** gives an image, but it clears people from the area. Nuclear Regulatory Commission rules require at least two qualified people for work away from a permanent facility. Lay-barge, offshore platform and underwater radiography also needs procedures approved by the Commission or an Agreement State [10].",
+    "**ACFM or eddy current** screens coated welds for surface cracks."
+   ]
+  },
+  {
+   "id": "machinery",
+   "h2": "Shafts, rudders and forgings",
+   "paragraphs": [
+    "Do not hide machinery parts inside a hull inspection order. Shafts, rudder stocks, crankshafts and other forgings have their own geometry and rules. IACS Recommendation 68 covers testing of hull and machinery steel forgings, which is separate guidance from plate and weld testing [11]. Give each part a line with drawing, serial number, material, stage of overhaul and the areas of concern. Decide whether it will be tested in place or in a shop, because access and cleaning can change the result."
+   ]
+  },
+  {
+   "id": "underwater",
+   "h2": "Underwater NDT by diver or ROV",
+   "paragraphs": [
+    "Underwater work begins with cleaning and location. Marine growth hides the surface, and a reading with no reliable position is of little value. The 2020 IACS supplier rule expects ROV firms to have a way of determining the vehicle's position and orientation relative to the vessel. Firms that measure thickness underwater also need certification as a thickness measurement firm [2]."
+   ],
+   "table": {
+    "caption": "Common underwater inspection tasks",
+    "head": [
+     "Task",
+     "What it tells you",
+     "Main limit"
+    ],
+    "rows": [
+     [
+      "General video",
+      "Missing parts, impact damage, debris",
+      "Will not show fine cracks"
+     ],
+     [
+      "Close visual after cleaning",
+      "Weld surface, pitting, coating damage",
+      "Needs clear water and good cleaning"
+     ],
+     [
+      "Ultrasonic thickness",
+      "Remaining steel at each point",
+      "Only covers the points measured"
+     ],
+     [
+      "ACFM at welds",
+      "Surface crack length and estimated depth",
+      "Trained operator and probe access"
+     ],
+     [
+      "Flooded member detection",
+      "Water inside a normally dry brace",
+      "A crack must already be through the wall"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "acfm",
+   "h2": "ACFM and flooded member detection",
+   "paragraphs": [
+    "ACFM was developed for offshore welds. A paper abstract held by the US Department of Energy says trials found it better than magnetic particle inspection for detection and as good as existing methods for sizing, with the ability to work through coatings [5]. Eddyfi, which sells the equipment, says divers and ROVs have used it for over 30 years [6]. Ask for performance data on joints like yours.",
+    "Flooded member detection is quick because an ROV can check many braces. TWI, a welding research organization, reports that operators have relied on it heavily. It also gives the catch: the joint must keep enough strength and fatigue life after a crack has gone through the wall [12]. It is a check for advanced damage, not early cracks. An engineer should decide where it is acceptable."
+   ]
+  },
+  {
+   "id": "platform",
+   "h2": "Offshore platform inspection in US waters",
+   "paragraphs": [
+    "BSEE rules for oil and gas platforms on the outer continental shelf require an annual report by November 1. It lists the platforms inspected, the areas covered above and below water, the type of inspection used, overall condition including corrosion protection, and repairs needed [4].",
+    "Intervals come from the default inspection program in API RP 2SIM, matched to the platform's accepted exposure category and survey level. The current text says operators are not required to follow that document's risk-based interval section. After a hurricane, earthquake or tropical storm, BSEE may ask for an initial damage report and an inspection plan [4]. This rule was amended in June 2026, so check that older inspection plans still match it.",
+    "Build your NDT order from that report. If the contractor's results do not state area, method and member number, your engineer will have to reconstruct them later. The [offshore inspection guide](/pillars/offshore-inspection-pillar) and this [platform leg phased array example](/case-studies/offshore-platform-leg-paut) go further."
+   ]
+  },
+  {
+   "id": "approval",
+   "h2": "Class approval: what to check",
+   "paragraphs": [
+    "Approval belongs to a named firm for a named service. ABS lists NDT, in-water survey by divers or ROVs, and remote inspection techniques as separate service types [1]. Under IACS rules, thickness measurement approvals must be renewed or endorsed at least every three years, against a maximum of five years for other services [13]. Bureau Veritas has its own rule note for firms testing new ships and offshore structures [14].",
+    "Ask for the certificate, then check the legal name, branch, service, expiry date and any limits against the society's own list. Ask about subcontractors too.",
+    "People need separate proof. The 2020 IACS text names ISO 9712 as an example standard for gauging staff, with Level II for supervisors and Level I for operators [2]. That is central certification by an outside body. Many US firms certify through the employer under SNT-TC-1A instead. Get the surveyor's written view if a bidder offers one in place of the other."
+   ]
+  },
+  {
+   "id": "navy",
+   "h2": "NAVSEA and US Navy NDT requirements",
+   "paragraphs": [
+    "Navy contracts often call up NAVSEA technical publication T9074-AS-GIB-010/271. The 1999 text hosted by shipbuilder HII covers radiography, magnetic particle, penetrant, ultrasonic, eddy current and visual inspection. It requires personnel to be certified following SNT-TC-1A with added conditions [15].",
+    "Two points are easy to miss. That document contains no acceptance criteria, so the contract must name them. It also sends underwater testing to a separate Navy publication [15]. A newer revision exists, and we have not read it, so use the revision in your contract. For staffing, see this [guide to Level III roles at naval shipbuilders](/learn/cert-record-naval-shipbuilders-level-three)."
+   ]
+  },
+  {
+   "id": "scope",
+   "h2": "Scope checklist and cost drivers",
+   "paragraphs": [
+    "We found no reliable public rate for marine NDT and give none. Price depends mostly on access and waiting time. Send each bidder the same facts, using the [NDT RFQ builder](/tools/ndt-rfq-builder) if helpful:"
+   ],
+   "bullets": [
+    "Vessel or platform name, type, age, location, class society and official number.",
+    "Reason for the work and who must accept it, with that person's contact.",
+    "Structural drawings, last gauging report, known repairs and doublers.",
+    "Exact areas, number of readings, weld lengths, methods and acceptance standard.",
+    "Coating type, cleaning method and who restores the coating.",
+    "Tank cleaning, gas-free certificate, ventilation, staging, rope access and rescue.",
+    "For offshore work: transport, bunks, safety training, weather standby and vessel support.",
+    "For underwater work: depth, current, visibility, dive or ROV spread and position method.",
+    "Rates for extra readings, repeat testing after repair and lost shifts."
+   ]
+  },
+  {
+   "id": "report",
+   "h2": "Reports that help the next survey",
+   "paragraphs": [
+    "Require results by frame, strake, compartment and side, or by platform member and elevation. The file should show original thickness, measured thickness, percent loss, instrument and calibration details, technician, procedure revision and photographs. List every area that was not tested and why. Ask for a spreadsheet as well as a PDF, so that later surveys can be compared.",
+    "Set a rule for urgent findings before work starts: who is told, how fast and who can expand the scope while staging is still up. In a yard, a crack reported on the last day may cost more than the entire inspection. For large thinning areas, [corrosion mapping](/services/corrosion-mapping) may serve better than more single points. Track approvals and calibration dates with the free [certificate manager](/free-tools/certificate-manager)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is marine NDT?",
+   "a": "It is nondestructive testing of ships, barges, rigs, platforms and their machinery. The most common jobs are hull thickness gauging, weld testing and crack detection."
+  },
+  {
+   "q": "Can an ROV replace a drydock inspection?",
+   "a": "Sometimes, for an approved period and vessel. Coast Guard rules allow certain vessels to use an underwater survey in place of some drydock examinations, with an application and conditions [3][9]."
+  },
+  {
+   "q": "Which NDT methods can be used underwater?",
+   "a": "Visual inspection, ultrasonic thickness, ACFM and magnetic particle testing are common choices, by diver or ROV where equipment allows. Flooded member detection is used on platform braces."
+  },
+  {
+   "q": "Do marine NDT companies need class approval?",
+   "a": "Often, when results support a class survey. Approval is specific to the firm and service. Ask the society's surveyor before awarding the job [1][2]."
+  },
+  {
+   "q": "How often must offshore platforms be inspected?",
+   "a": "For BSEE-regulated platforms, intervals follow the default table in API RP 2SIM, based on exposure category and survey level. Results are reported annually [4]."
+  },
+  {
+   "q": "What are NAVSEA NDT requirements?",
+   "a": "They are Navy rules for test methods, personnel and equipment, commonly T9074-AS-GIB-010/271 plus the acceptance standard named in the contract [15]."
+  },
+  {
+   "q": "Does NDT-Connect approve vessels or inspectors?",
+   "a": "No. NDT-Connect is a directory and planning resource. Approval stays with the regulator, class society, Navy authority or owner."
+  }
+ ],
+ "references": [
+  {
+   "title": "ABS: Service supplier certification",
+   "url": "https://ww2.eagle.org/en/Products-and-Services/vendor-certification/service-supplier.html"
+  },
+  {
+   "title": "IACS UR Z17 Rev.15 (2020), Requirements for service suppliers (copy hosted by Roxtec)",
+   "url": "https://www.roxtec.com/globalassets/03.-files/tecnical-specification/new-iacs-requirements/iacs-ur_z17_rev_15.pdf"
+  },
+  {
+   "title": "46 CFR 91.40-3, Drydock and underwater survey intervals, cargo vessels, Cornell LII",
+   "url": "https://www.law.cornell.edu/cfr/text/46/91.40-3"
+  },
+  {
+   "title": "30 CFR 250.919, In-service inspection requirements for platforms, Cornell LII",
+   "url": "https://www.law.cornell.edu/cfr/text/30/250.919"
+  },
+  {
+   "title": "OSTI: NDT of oil and gas installations using the ACFM technique (abstract)",
+   "url": "https://www.osti.gov/biblio/227923"
+  },
+  {
+   "title": "Eddyfi Technologies: Offshore inspection",
+   "url": "https://eddyfi.com/en/application/offshore-inspection"
+  },
+  {
+   "title": "NTSB: Engine room flooding leads to sinking of fishing vessel Captain Alex (2024)",
+   "url": "https://www.ntsb.gov/news/press-releases/Pages/NR20240111.aspx"
+  },
+  {
+   "title": "NTSB: Poor hull condition leads to flooding of towing vessel Uncle Blue (2024)",
+   "url": "https://www.ntsb.gov/news/press-releases/Pages/NR20240829.aspx"
+  },
+  {
+   "title": "46 CFR 71.50-5, Underwater survey in lieu of drydocking, passenger vessels, Cornell LII",
+   "url": "https://www.law.cornell.edu/cfr/text/46/71.50-5"
+  },
+  {
+   "title": "10 CFR 34.41, Conducting industrial radiographic operations, Cornell LII",
+   "url": "https://www.law.cornell.edu/cfr/text/10/34.41"
+  },
+  {
+   "title": "IACS Recommendation 68 Rev.1: NDT of hull and machinery steel forgings",
+   "url": "https://iacs.org.uk/resolutions/recommendations/61-80/rec-68-rev1-cln"
+  },
+  {
+   "title": "TWI: Fatigue data for offshore components containing through-thickness cracks (2008)",
+   "url": "https://www.twi-global.com/technical-knowledge/published-papers/review-and-assessment-of-fatigue-data-for-offshore-structural-components-containing-through-thickness-cracks-june-2008"
+  },
+  {
+   "title": "Indian Register of Shipping: Relevant sections of IACS UR Z17 Rev.16 (2021)",
+   "url": "https://www.irclass.org/media/5751/2-relevant-sections-of-ur-z17-rev16.pdf"
+  },
+  {
+   "title": "Bureau Veritas NR669: Requirements for non-destructive testing suppliers",
+   "url": "https://marine-offshore.bureauveritas.com/nr669-requirements-non-destructive-testing-suppliers"
+  },
+  {
+   "title": "NAVSEA T9074-AS-GIB-010/271 (1999 text hosted by HII)",
+   "url": "https://www.hii.com/documents/navsea-tech-pub-t9074-as-gib-010-271"
+  }
+ ],
+ "related": [
+  {
+   "label": "Offshore inspection guide",
+   "href": "/pillars/offshore-inspection-pillar"
+  },
+  {
+   "label": "Planning NDT contractors in a shipyard",
+   "href": "/learn/career-practice-shipyard-ndt-contractor-planning"
+  },
+  {
+   "label": "ABS rules overview",
+   "href": "/standards/abs-rules"
+  },
+  {
+   "label": "IACS unified rules overview",
+   "href": "/standards/iacs-unified-rules"
+  },
+  {
+   "label": "ACFM instrument and probe records",
+   "href": "/learn/equipment-record-acfm-instrument-probe-package"
+  }
+ ]
+}

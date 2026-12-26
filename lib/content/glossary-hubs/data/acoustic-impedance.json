@@ -1,0 +1,394 @@
+{
+ "slug": "acoustic-impedance",
+ "term": "Acoustic Impedance",
+ "updated": "2026-12-25",
+ "category": "Physics",
+ "title": "Acoustic Impedance: Definition, Formula, Units and Values for Common Materials",
+ "metaTitle": "Acoustic Impedance: Formula, Units and Value Table",
+ "description": "Acoustic impedance is density times sound velocity. See the formula, units, a table of values and how to calculate how much ultrasound reflects at a boundary.",
+ "shortDefinition": "**Acoustic impedance** is a material's resistance to the passage of a sound wave. It equals density multiplied by sound velocity, Z = ρ × v [1], and is measured in kg/(m²·s), also called the rayl. When sound meets a boundary between two materials, the difference in impedance decides how much is reflected and how much passes through [2].",
+ "keyFacts": [
+  {
+   "label": "Formula",
+   "value": "Z = ρ × v [1]"
+  },
+  {
+   "label": "Unit",
+   "value": "kg/(m²·s), or rayl; 1 MRayl is 10⁶ rayl"
+  },
+  {
+   "label": "Low alloy steel",
+   "value": "About 46.6 MRayl [3]"
+  },
+  {
+   "label": "Water",
+   "value": "About 1.48 MRayl [3]"
+  },
+  {
+   "label": "Air",
+   "value": "About 0.0004 MRayl [3]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "definition",
+   "h2": "What is acoustic impedance?",
+   "paragraphs": [
+    "Push a child's swing and it moves easily. Push a parked car and it barely moves. Materials respond to sound pressure in a similar way. A material with low acoustic impedance, such as air, moves a lot for a small pressure. A material with high impedance, such as steel, moves very little.",
+    "The property depends on two things: how dense the material is and how fast sound travels in it. The IAEA training manual points out that it is a property of the material alone and does not depend on the frequency of the wave [1]. Changing from a 2 MHz to a 5 MHz probe does not change the impedance of the steel.",
+    "The term is sometimes searched for as \"acoustic impediment\". The correct word is **impedance**. It is borrowed from electrical work, where impedance describes opposition to alternating current."
+   ]
+  },
+  {
+   "id": "formula",
+   "h2": "Acoustic impedance formula and units",
+   "paragraphs": [
+    "**Z = ρ × v**, where Z is acoustic impedance, ρ is density in kg/m³ and v is sound velocity in m/s [1]. The result is in kg/(m²·s). One of these is called a rayl, and because solids give very large numbers, most tables use the megarayl (MRayl), equal to one million rayl.",
+    "**Worked example.** Low alloy steel has a density of 7,850 kg/m³ and a longitudinal velocity of 5,940 m/s. Multiply them and Z = 46.6 × 10⁶ kg/(m²·s), or **46.6 MRayl**, which matches the published value [1]. For fat tissue, OpenStax multiplies 925 by 1,450 to get 1.34 MRayl [4].",
+    "Two unit traps are worth knowing. Densities in g/cm³ must be multiplied by 1,000 first. And velocity must be the one for the wave type in use. Tables nearly always quote longitudinal impedance, because that is the usual case at a perpendicular surface."
+   ]
+  },
+  {
+   "id": "table",
+   "h2": "Acoustic impedance values for common materials",
+   "paragraphs": [
+    "These figures come from a published university table [3]. Impedance varies with alloy, temperature and processing, so treat them as typical values and not as constants. Different tables disagree slightly because they start from different densities and velocities."
+   ],
+   "table": {
+    "caption": "Density, longitudinal velocity and acoustic impedance",
+    "head": [
+     "Material",
+     "Density (g/cm³)",
+     "Velocity (m/s)",
+     "Impedance (MRayl)"
+    ],
+    "rows": [
+     [
+      "Air, 20 °C",
+      "0.0012",
+      "344",
+      "0.000413"
+     ],
+     [
+      "Motor oil",
+      "0.87",
+      "1,740",
+      "1.5"
+     ],
+     [
+      "Water, 20 °C",
+      "1.0",
+      "1,480",
+      "1.48"
+     ],
+     [
+      "Glycerin",
+      "1.3",
+      "1,920",
+      "2.5"
+     ],
+     [
+      "Acrylic",
+      "1.18",
+      "2,730",
+      "3.2"
+     ],
+     [
+      "Concrete",
+      "2.3",
+      "5,250",
+      "12.1"
+     ],
+     [
+      "Aluminum",
+      "2.7",
+      "6,320",
+      "17"
+     ],
+     [
+      "Titanium",
+      "4.54",
+      "6,230",
+      "28.3"
+     ],
+     [
+      "Copper",
+      "8.9",
+      "4,700",
+      "41.8"
+     ],
+     [
+      "Steel, 1020",
+      "7.7",
+      "5,890",
+      "45.4"
+     ],
+     [
+      "302 stainless steel",
+      "8.03",
+      "5,660",
+      "45.45"
+     ],
+     [
+      "Nickel",
+      "8.88",
+      "5,630",
+      "50"
+     ],
+     [
+      "Tungsten",
+      "19.25",
+      "5,180",
+      "99.7"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "reflection",
+   "h2": "Impedance mismatch: how much sound is reflected?",
+   "paragraphs": [
+    "For a wave arriving square to a boundary, the share of energy reflected is **R = ((Z₂ − Z₁) ÷ (Z₂ + Z₁))²**. The rest, 1 − R, is transmitted [2]. If the impedances match, nothing is reflected. If they are very different, nearly everything is.",
+    "**Worked example: water to steel.** Z₁ = 1.48 and Z₂ = 45.4. The difference is 43.92 and the sum is 46.88. Divide and square: 0.878, so about **88% reflects and 12% enters**. NDE-Ed gives the same split for water and stainless steel [2]. For water to aluminum the IAEA manual calculates 70.6% reflected and 29.4% transmitted [1].",
+    "The answer is the same in both directions. Steel to water also reflects 88%, which is why a pipe full of water still gives a strong back-wall echo."
+   ],
+   "table": {
+    "caption": "Calculated energy reflected at a flat boundary, perpendicular sound",
+    "head": [
+     "Boundary",
+     "Reflected",
+     "Transmitted"
+    ],
+    "rows": [
+     [
+      "Steel to air",
+      "99.996%",
+      "0.004%"
+     ],
+     [
+      "Water to steel",
+      "88%",
+      "12%"
+     ],
+     [
+      "Acrylic to steel",
+      "75%",
+      "25%"
+     ],
+     [
+      "Water to aluminum",
+      "71%",
+      "29%"
+     ],
+     [
+      "Steel to aluminum",
+      "21%",
+      "79%"
+     ],
+     [
+      "Steel to titanium",
+      "5%",
+      "95%"
+     ],
+     [
+      "Steel to copper",
+      "0.2%",
+      "99.8%"
+     ],
+     [
+      "1020 steel to 302 stainless",
+      "Less than 0.01%",
+      "Almost all"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "amplitude",
+   "h2": "Energy or amplitude? A common source of error",
+   "paragraphs": [
+    "The formula above gives energy. A flaw detector displays amplitude, and the amplitude coefficient for pressure is the same fraction **without squaring** it [2]. For water to steel, 88% of the energy is reflected but about 94% of the pressure amplitude is.",
+    "Transmitted pressure looks even stranger. Going from water into steel, the pressure coefficient is 2Z₂ ÷ (Z₁ + Z₂), or about 1.94. The pressure in the steel is higher than in the incoming wave, yet only 12% of the energy crosses. Nothing is broken. A stiff, dense material carries high pressure with very little movement, and energy depends on both. NDE-Ed notes that the amplitude coefficients do not in general add up to one [2].",
+    "When comparing a calculation with a screen reading, decide first which kind of number you have."
+   ]
+  },
+  {
+   "id": "couplant",
+   "h2": "Why ultrasonic testing needs couplant",
+   "paragraphs": [
+    "Steel to air reflects 99.996% of the energy. A dry probe always has some air under it, so almost nothing gets into the part. Even an extremely thin air gap makes conventional testing impossible [5].",
+    "A couplant replaces air with a liquid that has thousands of times higher impedance. Within the liquids there are smaller differences. Evident lists glycerin at 2.42, propylene glycol at 1.61 and water at 1.48 MRayl, and reports that glycerin typically gives 3 to 6 dB more signal on metal than propylene glycol [5].",
+    "The simple two-material formula overstates the loss through a thin film, because the film is far thinner than a wavelength and the metal on the other side still influences the wave. That is why steady pressure and a thin, even layer improve the signal. See [couplant](/glossary/couplant) for choosing one."
+   ]
+  },
+  {
+   "id": "flaws",
+   "h2": "What impedance says about finding flaws",
+   "paragraphs": [
+    "A flaw is detectable because its contents differ from the metal around it. The mismatch sets the most sound it could possibly return. Size, angle and roughness then reduce that."
+   ],
+   "bullets": [
+    "**Cracks, porosity and laminations** contain gas, so the mismatch is close to total.",
+    "**Slag and other inclusions** are solid. They reflect less than a gas gap of the same shape.",
+    "**A crack filled with water or oil** still reflects strongly in steel, since water to steel returns 88% in the simple case. A very tight liquid-filled crack can pass more, and one pressed shut can pass more still.",
+    "**Tungsten inclusions** in a steel weld return about 14% by calculation from the values above. They usually show far better on a radiograph, because their density stands out.",
+    "**Joints between similar metals** return almost nothing. A strong echo from a carbon steel to stainless interface points to a lack of bond, a change in grain structure or geometry, not to the impedance step between the metals."
+   ]
+  },
+  {
+   "id": "bond",
+   "h2": "Bonds, linings and phase reversal",
+   "paragraphs": [
+    "When testing a bonded or brazed joint, even a good one gives some echo because the filler differs from the parent metal. A missing bond gives a larger echo, so the height of the bond-line signal is used as a guide to condition [6].",
+    "Impedance also explains **phase reversal**. If sound meets a lower impedance, such as metal backed by air, the echo is flipped compared with one from a higher impedance. Evident gives glass or plastic liners over metal, and copper over steel, as cases where the usual relationship is reversed and the gauge polarity must be changed to stay accurate [7].",
+    "This gives a useful test on rubber or plastic linings. The echo from the lining-to-steel boundary and the echo from a lining-to-air gap have opposite polarity. An unrectified waveform can show which one is present even when the heights are similar. Prove the method on a sample with a known disbond first."
+   ]
+  },
+  {
+   "id": "transducer",
+   "h2": "Impedance matching inside a transducer",
+   "paragraphs": [
+    "The ceramic in a probe has a high impedance. The IAEA manual lists lead zirconate titanate at about 30 MRayl [1]. Against water at 1.48, most of the energy would stay trapped in the element.",
+    "A **matching layer** solves this. It sits on the front of the element, has an impedance between the two sides, and is one quarter of a wavelength thick so that internal reflections leave in step [8]. A common design rule takes the square root of the two impedances multiplied together. For 30 and 1.48 that is about 6.7 MRayl.",
+    "Backing is chosen the other way round. A backing with impedance close to the element soaks up energy and shortens the ring [1]. Composite elements help too, since the epoxy between the ceramic blocks lowers overall impedance and improves coupling into water, wedges and plastics [9]. More on construction is on the [transducer page](/glossary/transducer)."
+   ]
+  },
+  {
+   "id": "air",
+   "h2": "Can you test without couplant? Air-coupled ultrasound",
+   "paragraphs": [
+    "Impedance also explains the limits of couplant-free testing. Special air-coupled probes use matching layers to get more sound out of the probe and into the air, but the second boundary, from air into the part, remains. The IAEA manual says that internal tests of this kind are typically limited to low-density materials such as wood, rubber, particle board, paper and nonmetallic composites, because their lower impedance lets more sound in [1].",
+    "For steel plate or welds, the loss at each air-to-metal surface is far too large for ordinary flaw detection. Where couplant is not acceptable on metal, inspectors look instead at dry-contact membranes, roller probes or electromagnetic transducers, which create the wave inside the metal itself."
+   ]
+  },
+  {
+   "id": "medical",
+   "h2": "Acoustic impedance in medical ultrasound",
+   "paragraphs": [
+    "Soft tissues are close to each other in impedance, which lets sound pass through many layers with a faint echo from each. OpenStax lists fat at 1.34, muscle at 1.70 and bone at 5.7 to 7.8 MRayl, and calculates that a fat-to-muscle boundary reflects 1.4% [4].",
+    "Using the same table, muscle to the densest bone reflects about 41%, and tissue to air reflects nearly all. That is why gel is spread on the skin and why lungs and bowel gas block the view. The figures here explain physics and are not medical advice."
+   ]
+  },
+  {
+   "id": "measure",
+   "h2": "How acoustic impedance is found in practice",
+   "paragraphs": [
+    "Nobody reads impedance directly from a flaw detector. It is calculated from two separate measurements."
+   ],
+   "bullets": [
+    "**Density:** weigh the sample and divide by its volume, using water displacement for awkward shapes.",
+    "**Velocity:** time an echo through a known thickness. The [UT thickness calculator](/tools/ut-thickness) can be used in reverse for this.",
+    "**Multiply** the two in SI units and divide by one million for MRayl.",
+    "**Record temperature.** Plastics and liquids shift much more than metals.",
+    "For porous or layered materials, measure the actual product. A handbook value for concrete or composite may be well off."
+   ]
+  },
+  {
+   "id": "limits",
+   "h2": "Limits of the simple formula",
+   "paragraphs": [
+    "The reflection formula assumes a flat, wide boundary, sound arriving square to it, and two thick materials. Tilt the beam and the shares change, and part of the energy converts to another wave type. The direction of the refracted beam then follows [Snell's law](/glossary/snells-law), which uses velocity only.",
+    "Do not confuse impedance with [attenuation](/glossary/attenuation). Impedance controls what happens **at** a boundary. Attenuation is loss **within** a material. Rubber and water have similar impedances, so sound passes easily from one to the other, but rubber then absorbs it quickly.",
+    "Finally, a calculated percentage is not an echo height. Beam spread, roughness and flaw angle all come between the two. Use a reference block for sizing."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is acoustic impedance in simple terms?",
+   "a": "It is how strongly a material resists being moved by a sound wave. Dense materials with high sound velocity, such as steel, have high impedance."
+  },
+  {
+   "q": "What is the formula for acoustic impedance?",
+   "a": "Z = ρ × v, density multiplied by sound velocity [1]. In SI units the answer is in kg/(m²·s), or rayl."
+  },
+  {
+   "q": "What is the acoustic impedance of steel?",
+   "a": "About 45 to 47 MRayl for common grades [3]. Low alloy steel at 7,850 kg/m³ and 5,940 m/s gives 46.6 MRayl."
+  },
+  {
+   "q": "What is the acoustic impedance of water and air?",
+   "a": "Water is about 1.48 MRayl and air about 0.0004 MRayl at 20 °C [3]. The gap explains why sound passes so poorly from a solid into air."
+  },
+  {
+   "q": "Is it acoustic impedance or acoustic impediment?",
+   "a": "Acoustic impedance is the correct term. Acoustic impediment is a common mistyping of the same thing."
+  },
+  {
+   "q": "What is acoustic incidence?",
+   "a": "It refers to how a sound wave arrives at a surface. The angle of incidence is measured from the perpendicular. It affects reflection together with impedance but is a separate idea."
+  },
+  {
+   "q": "Does acoustic impedance depend on frequency?",
+   "a": "Not in this simple form. It depends on density and velocity, and the IAEA manual treats it as independent of frequency [1]."
+  },
+  {
+   "q": "What is an impedance mismatch?",
+   "a": "A difference in impedance between two materials that meet. The greater the mismatch, the more energy is reflected [2]."
+  }
+ ],
+ "references": [
+  {
+   "title": "IAEA Training Course Series No. 67: Manual for Ultrasonic Testing at Level 2 (2018)",
+   "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TCS-67web.pdf"
+  },
+  {
+   "title": "NDE-Ed (Iowa State University): Reflection and transmission coefficients",
+   "url": "https://www.nde-ed.org/Physics/Waves/reflectiontransmission.xhtml"
+  },
+  {
+   "title": "Hashemite University: Acoustic properties of materials (table)",
+   "url": "https://eis.hu.edu.jo/acuploads/10526/UT%20Mat%20Prop.pdf"
+  },
+  {
+   "title": "OpenStax College Physics 2e: Ultrasound",
+   "url": "https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound"
+  },
+  {
+   "title": "Evident: Ultrasonic couplants",
+   "url": "https://ims.evidentscientific.com/en/applications/ultrasonic-couplant"
+  },
+  {
+   "title": "Evident: Straight beam tests",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/straight-beam-tests"
+  },
+  {
+   "title": "Evident: Factors that can impact ultrasonic gauging",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/thickness-gauge/factors"
+  },
+  {
+   "title": "NDE-Ed (Iowa State University): Characteristics of piezoelectric transducers",
+   "url": "https://www.nde-ed.org/NDETechniques/Ultrasonics/EquipmentTrans/characteristicspt.xhtml"
+  },
+  {
+   "title": "Evident: Composite monolithic transducers",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/transducers/composite-mono"
+  }
+ ],
+ "related": [
+  {
+   "label": "Couplant",
+   "href": "/glossary/couplant"
+  },
+  {
+   "label": "Echo",
+   "href": "/glossary/echo"
+  },
+  {
+   "label": "Reflection",
+   "href": "/glossary/reflection"
+  },
+  {
+   "label": "Sound velocity",
+   "href": "/glossary/sound-velocity"
+  },
+  {
+   "label": "Transmission",
+   "href": "/glossary/transmission"
+  },
+  {
+   "label": "Snell's law",
+   "href": "/glossary/snells-law"
+  }
+ ]
+}

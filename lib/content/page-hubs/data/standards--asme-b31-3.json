@@ -1,0 +1,389 @@
+{
+ "slug": "standards--asme-b31-3",
+ "path": "/standards/asme-b31-3",
+ "section": "standards",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Piping codes",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "ASME B31.3 Process Piping: NDT Requirements, Fluid Service and Roles",
+ "metaTitle": "ASME B31.3 Process Piping: NDT and Inspection Guide",
+ "description": "ASME B31.3 explained for NDT: current edition, fluid service, 5% random examination, progressive sampling, examiner and Inspector roles, records.",
+ "quickAnswer": "**ASME B31.3** is the construction code for process piping in refineries, chemical plants and similar facilities [1]. The amount of NDT depends on the fluid service. For normal service, a Department of Energy report describes visual examination plus 5% radiography, with extra welds examined when one fails [4]. The fabricator's examiner does the NDT, and the owner's Inspector verifies it [4]. The 2024 edition was still shown by ASME in late December 2026, with a 2026 edition due [1][2]. Work from the licensed edition named in your contract.",
+ "keyTakeaways": [
+  "B31.3 covers new process piping; API 570 covers it in service [1][12].",
+  "Fluid service sets the extent of NDT, so get it in writing [4].",
+  "Agree the designated lot before welding begins [5].",
+  "One rejected weld brings in two more from the same welder and lot [4][5].",
+  "Examination belongs to the fabricator, inspection to the owner [4].",
+  "A 2026 edition with a hydrogen chapter is due [2]."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What ASME B31.3 covers",
+   "paragraphs": [
+    "ASME B31.3 is the American code for **process piping**. ASME says it applies to piping typically found in refineries and in chemical, pharmaceutical, hydrogen, textile, pulp and paper, power generation, semiconductor and cryogenic plants, and in related processing plants and terminals [1].",
+    "It follows the pipe through its whole construction: materials, components, design, fabrication, assembly, erection, examination, inspection and testing [1]. For an NDT company, the last three matter most. They decide which welds are examined, by which method, by whom, and what is acceptable.",
+    "B31.3 is a **construction code**. It tells you how to build new piping. Once the line is in service, most US plants turn to [API 570](/standards/api-570), which covers inspection, repair and alteration of piping after commissioning [12]."
+   ]
+  },
+  {
+   "id": "edition",
+   "h2": "Current edition: 2024, with 2026 arriving",
+   "paragraphs": [
+    "ASME's product page still showed the **2024 edition** when we checked in late December 2026 [1]. A new one is close. Becht, an engineering firm that trains on the code, says the **2026 edition** is scheduled for publication in December 2026 [2]. We could not confirm that it was on sale, so look at the ASME store before you order.",
+    "Several of the reported 2026 changes touch inspection work [2]:"
+   ],
+   "bullets": [
+    "Personnel qualified as AWS Certified Welding Inspectors under QC1 may carry out visual examination.",
+    "Location marks for radiographs need not be kept on the pipe after a weld is accepted.",
+    "Welds may not be coated before leak testing unless otherwise specified.",
+    "A new Chapter XI covers hydrogen fluid service, with its own examination rules."
+   ]
+  },
+  {
+   "id": "which",
+   "h2": "Which edition applies to your job?",
+   "paragraphs": [
+    "The newest edition is not automatically the right one. The contract, the owner's specification or a regulation may name a specific year. Two public examples show how far apart they can be. California's petroleum safety orders cite B31.3-2002 for certain drilling and production piping [10], and Coast Guard marine engineering rules cite the 2018 edition [11].",
+    "In plants covered by OSHA's process safety rule, the employer must document that equipment complies with recognized and generally accepted good engineering practices, and inspection and test procedures must follow them too [9]. That text does not name B31.3, but the code is a common way to show it for piping.",
+    "Changes between editions reach the inspector's checklist. The 2024 edition revised examination requirements and acceptance criteria, and it widened the cases in which a leak-tested mechanical joint can be taken apart and remade without a new leak test [3]. Write the edition year on every NDT procedure and report."
+   ]
+  },
+  {
+   "id": "service",
+   "h2": "Fluid service decides how much NDT you need",
+   "paragraphs": [
+    "The first question to ask about any B31.3 line is its fluid service. **The owner's side must tell you; an NDT contractor should never guess it.** The code takes a graded approach, so a harmless low-pressure line gets far less examination than a toxic or high-pressure one [4].",
+    "A 2024 report published by the US Department of Energy, based on the 2022 edition, sums it up. Normal fluid service calls for visual examination and 5% radiography. Category D calls for visual examination, with no surface or volumetric method required [4]. The same report groups toxic, cyclic and high-pressure service at a much higher level, but other public summaries give different figures for Category M. Read the clause for your service in the licensed code."
+   ],
+   "table": {
+    "caption": "Fluid service in plain words",
+    "head": [
+     "Service",
+     "Typical idea",
+     "Effect on NDT"
+    ],
+    "rows": [
+     [
+      "Category D",
+      "Low-hazard fluid at modest pressure and temperature",
+      "Visual examination only as a base [4]"
+     ],
+     [
+      "Normal",
+      "Most process lines; the default",
+      "Visual plus a random share of radiography or ultrasonics [4]"
+     ],
+     [
+      "Severe cyclic conditions",
+      "Fatigue loading that the owner or designer flags [4]",
+      "Much heavier volumetric and surface examination"
+     ],
+     [
+      "Category M",
+      "Highly toxic fluid",
+      "Heavier than normal; check the chapter"
+     ],
+     [
+      "High pressure",
+      "Designated by the owner",
+      "Heaviest; in-process examination cannot replace NDT [4]"
+     ],
+     [
+      "Hydrogen (2026)",
+      "New Chapter XI service",
+      "Depends on design conditions [2]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "methods",
+   "h2": "Which NDT methods are used, and where",
+   "paragraphs": [
+    "The usual split is by weld type. Butt welds get a volumetric method, either radiography or ultrasonics. Fillet welds get a surface method, magnetic particle or liquid penetrant [4]. Visual examination comes first on all of them.",
+    "[Radiographic testing](/methods/radiographic-testing) gives an image that is easy to review but needs an exclusion zone. [Phased array](/methods/phased-array-ut) and [TOFD](/methods/tofd-testing) avoid radiation and are good at finding lack of fusion, but they need a qualified procedure, access and suitable thickness. Our [example TOFD procedure for a girth weld](/tools/ndt-procedure-generator/examples/tofd-girth-weld-asme-b31-3) shows the kind of detail a reviewer expects.",
+    "For how to perform each method, B31.3 leans on [ASME Section V](/standards/asme-section-v). B31.3 tells you what to examine and what to accept. Section V tells you how. Welding procedures and welders are a separate matter, qualified by the employer that does the welding [4].",
+    "**In-process examination** is a special case. It means watching the joint being made, from fit-up to final pass. For normal service it can replace radiography or ultrasonics weld for weld, but only if the engineering design specifies it or the Inspector authorizes it. The examiner must not be a person doing the production work [4]."
+   ]
+  },
+  {
+   "id": "random",
+   "h2": "How random examination and progressive sampling work",
+   "paragraphs": [
+    "Five percent sounds simple, yet it causes many disputes. Random examination means full examination of a percentage of items in a **designated lot**. The code notes say that the size of the lot should be agreed between the parties before work starts [5]. If you do not agree, one side will count by line and the other by month.",
+    "When a sampled weld fails, the sample grows. This is progressive sampling:"
+   ],
+   "bullets": [
+    "A random weld is rejected. Two more of the same kind, by the same welder and from the same lot, are examined [4][5].",
+    "If both pass, the lot can be accepted once the first weld is repaired and re-examined.",
+    "If one fails, two further welds are examined for each failure [5].",
+    "If any of those fail, the whole lot is examined, or replaced and examined [5].",
+    "Rejected repairs do not restart the sampling count, but the repair must meet the same criteria [5]."
+   ]
+  },
+  {
+   "id": "plan",
+   "h2": "Plan the sample before welding starts",
+   "paragraphs": [
+    "Mark each weld with the welder's ID, line number and lot. Pick samples that represent every welder, and pick them after welding, not before. Our [weld NDE sampling planner](/tools/weld-nde-sampling-planner) helps to set out the numbers.",
+    "Remember what random examination is for. A note in the code warns that it does not guarantee a given quality level in the welds that were not examined. If every radiographic defect has to be found, 100% radiography must be specified [5]. An owner who expects zero defects at a 5% price has bought the wrong scope."
+   ]
+  },
+  {
+   "id": "accept",
+   "h2": "Acceptance criteria: use the right column",
+   "paragraphs": [
+    "B31.3 sets its limits by weld type, method and fluid service, so one imperfection may pass on one line and fail on another. The Energy Department report notes that cracks and lack of fusion are rejected, while items such as incomplete penetration, rounded indications and undercut are judged against limits that depend on the service [4].",
+    "We do not reproduce the table here, because the edition and column matter too much. The interpreter should have the licensed table open and should name the edition, table and service on the report. Do not borrow limits from [API 1104](/standards/api-1104) or a pressure vessel code because the film looks similar."
+   ]
+  },
+  {
+   "id": "roles",
+   "h2": "Examination and inspection are different jobs",
+   "paragraphs": [
+    "This is the point newcomers miss. In B31.3, **examination** is quality control done by the manufacturer, fabricator or erector. **Inspection** is done for the owner by the owner's Inspector, who verifies that the required examinations and tests have been completed [4]. Having an Inspector does not relieve the fabricator of its own duty [4].",
+    "The Inspector must be independent of the fabricator, unless the owner is also the fabricator. There are several routes to qualify, based on experience, engineering registration, AWS welding inspector certification or API 570 authorization, each with a minimum number of years [4]. Unlike pressure vessels under ASME Section VIII, process piping does not need a third-party authorized inspection agency [4]."
+   ],
+   "table": {
+    "caption": "Who does what",
+    "head": [
+     "Role",
+     "Works for",
+     "Main duty"
+    ],
+    "rows": [
+     [
+      "Owner",
+      "Itself",
+      "Overall responsibility; names the fluid service and the Inspector"
+     ],
+     [
+      "Designer",
+      "Owner",
+      "Engineering design, extra examination, special limits"
+     ],
+     [
+      "Fabricator or erector",
+      "Contract",
+      "Makes the piping, arranges examination, prepares records [4]"
+     ],
+     [
+      "NDT examiner",
+      "Usually the fabricator",
+      "Performs and reports the examination"
+     ],
+     [
+      "Owner's Inspector",
+      "Owner",
+      "Verifies that examination and testing are complete [4]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "people",
+   "h2": "NDT personnel qualification",
+   "paragraphs": [
+    "Examiners must be qualified and certified for the method under **their employer's written practice**. As quoted in the 2024 report, that practice can be based on ASME Section V Article 1, ANSI/ASNT CP-189, SNT-TC-1A, or another national or international central certification program [4].",
+    "Those are two different systems. SNT-TC-1A and CP-189 are run by the employer. [ISO 9712](/standards/iso-9712) is central certification issued by an outside body. A central certificate can support the employer's program, but the employer still has to authorize the person for the work. Before mobilization, ask for the written practice, the certificate, the latest eye test and the procedure qualification. The [certificate manager](/free-tools/certificate-manager) can track expiry dates."
+   ]
+  },
+  {
+   "id": "leak",
+   "h2": "Leak testing and records",
+   "paragraphs": [
+    "Every system is leak tested before first operation, after the required examinations are complete. The normal method is hydrostatic. Pneumatic and sensitive leak tests are allowed in defined cases, and Category D has a simpler route [4]. A pneumatic test stores much more energy than water, so it needs its own risk assessment and exclusion zone.",
+    "The fabricator prepares the examination and test records for the Inspector. The leak test record identifies the system, date, fluid, pressure and the examiner's certification [4]. Keep these together:"
+   ],
+   "bullets": [
+    "Line list with fluid service and edition of the code.",
+    "Weld map with welder IDs, lots and samples chosen.",
+    "NDT procedures, technician certificates and equipment calibration.",
+    "Reports, images or scan files, with repairs linked to the first reject.",
+    "Leak test record and the Inspector's acceptance.",
+    "First wall thickness readings, which give the in-service program a true starting point."
+   ]
+  },
+  {
+   "id": "neighbours",
+   "h2": "B31.3 and its neighbors",
+   "paragraphs": [
+    "Plants often contain more than one piping code. The boundary should be drawn on the P&ID, not decided by the inspector on the day. ASME describes B31.3 as a companion to B31.1 and the rest of the B31 series [1]."
+   ],
+   "table": {
+    "caption": "Where the neighboring codes apply",
+    "head": [
+     "Code",
+     "Use"
+    ],
+    "rows": [
+     [
+      "ASME B31.1",
+      "Power piping: generating stations, industrial and institutional plants, heating systems, boiler external piping [6]"
+     ],
+     [
+      "ASME B31.4",
+      "Pipeline transportation of liquids and slurries [8]"
+     ],
+     [
+      "ASME B31.8",
+      "Gas transmission and distribution piping [7]"
+     ],
+     [
+      "ASME Section V",
+      "How to perform the NDT methods"
+     ],
+     [
+      "API 570",
+      "In-service inspection, repair and alteration [12]"
+     ],
+     [
+      "API 579",
+      "Fitness for service of damaged equipment"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common mistakes",
+   "paragraphs": [
+    "These errors turn up in quotations as often as in reports:"
+   ],
+   "bullets": [
+    "Asking for \"5% RT to B31.3\" without stating fluid service, lot or edition.",
+    "Choosing the easiest welds, or leaving one welder out of the sample.",
+    "Repairing a reject and forgetting the two extra welds.",
+    "Replacing radiography with ultrasonics without agreement or a qualified procedure.",
+    "Treating the fabricator's examiner as the owner's Inspector.",
+    "Applying new-construction limits to old in-service damage without an engineering review."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is ASME B31.3 used for?",
+   "a": "Designing, building, examining and testing process piping in refineries, chemical plants and similar facilities [1]."
+  },
+  {
+   "q": "What is the latest edition of ASME B31.3?",
+   "a": "ASME's page showed 2024 in late December 2026 [1]. Becht reports that the 2026 edition is scheduled for December 2026 [2], so check the ASME store."
+  },
+  {
+   "q": "How much radiography does B31.3 require?",
+   "a": "For normal fluid service, 5% plus visual examination, according to a 2024 report published by the Department of Energy [4]. Other services differ, and the owner can ask for more."
+  },
+  {
+   "q": "Can ultrasonic testing replace radiography under B31.3?",
+   "a": "Both are used for butt welds [4]. The procedure, technician and acceptance criteria must fit the method, and the choice should be agreed before welding."
+  },
+  {
+   "q": "What is the difference between B31.1 and B31.3?",
+   "a": "B31.1 is for power piping, such as generating stations and boiler external piping [6]. B31.3 is for process plants [1]."
+  },
+  {
+   "q": "Does B31.3 apply to piping already in service?",
+   "a": "It is written for new construction. API 570 is the usual code for in-service inspection, repair and alteration [12]."
+  },
+  {
+   "q": "Is ASME B31.3 a legal requirement?",
+   "a": "It can be, when a law or contract names it. California and Coast Guard rules cite specific editions [10][11]."
+  }
+ ],
+ "references": [
+  {
+   "title": "ASME: B31.3 Process Piping, product page",
+   "url": "https://www.asme.org/codes-standards/find-codes-standards/b31-3-process-piping"
+  },
+  {
+   "title": "Becht: Significant changes in the 2026 edition of ASME B31.3",
+   "url": "https://becht.com/becht-blog/entry/asme-b31-3-process-piping-significant-changes-in-the-2026-edition/"
+  },
+  {
+   "title": "Becht: Changes in the 2024 edition of ASME B31.3",
+   "url": "https://becht.com/becht-blog/entry/asme-b31-3-process-piping-changes-in-the-2024-edition/"
+  },
+  {
+   "title": "US Department of Energy: Assessment of safety equivalency, EN 13480 and ASME B31.3 (2024, PDF)",
+   "url": "https://www.energy.gov/sites/default/files/2024-08/Report%20-%20EN%2013480%2C%20ASME%20B31%20Comparison%20-%2021%20A.pdf"
+  },
+  {
+   "title": "Quality Inspection Forms: ASME B31.3 progressive weld sampling",
+   "url": "https://elk-bugle-6b5g.squarespace.com/blog/progressive-weld-sampling"
+  },
+  {
+   "title": "ASME: B31.1 Power Piping, product page",
+   "url": "https://www.asme.org/codes-standards/find-codes-standards/b31-1-power-piping"
+  },
+  {
+   "title": "ASME: B31.8 Gas Transmission and Distribution Piping, product page",
+   "url": "https://www.asme.org/codes-standards/find-codes-standards/b31-8-gas-transmission-distribution-piping-systems"
+  },
+  {
+   "title": "PHMSA: Direct final rule on ASME B31.4 for hazardous liquid pipelines, 2026 (PDF)",
+   "url": "https://public-inspection.federalregister.gov/2026-08053.pdf"
+  },
+  {
+   "title": "29 CFR 1910.119, process safety management (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/29/1910.119"
+  },
+  {
+   "title": "California Title 8, Section 6533, pipe lines, fittings and valves",
+   "url": "https://www.dir.ca.gov/title8/6533.html"
+  },
+  {
+   "title": "46 CFR 56.01-2, incorporation by reference (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/46/56.01-2"
+  },
+  {
+   "title": "Inspectioneering: API 570 topic overview",
+   "url": "https://inspectioneering.com/tag/api+570"
+  }
+ ],
+ "related": [
+  {
+   "label": "API 570 piping inspection",
+   "href": "/standards/api-570"
+  },
+  {
+   "label": "ASME Section V",
+   "href": "/standards/asme-section-v"
+  },
+  {
+   "label": "Weld NDE sampling planner",
+   "href": "/tools/weld-nde-sampling-planner"
+  },
+  {
+   "label": "API 570 corrosion rate and remaining life",
+   "href": "/blog/api-570-piping-corrosion-rate-and-remaining-life"
+  },
+  {
+   "label": "Radiographic testing",
+   "href": "/methods/radiographic-testing"
+  },
+  {
+   "label": "Certificate manager",
+   "href": "/free-tools/certificate-manager"
+  }
+ ]
+}

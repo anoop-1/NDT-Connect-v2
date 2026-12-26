@@ -1,0 +1,383 @@
+{
+ "slug": "standards--ieee-45",
+ "path": "/standards/ieee-45",
+ "section": "standards",
+ "published": "2026-12-25",
+ "updated": "2026-12-25",
+ "category": "Codes & standards",
+ "author": {
+  "name": "Anoop Rayavarapu",
+  "jobTitle": "ASNT NDT Level III (RT, UT, MT, PT, VT) · Founder, Atlantis NDT",
+  "credentials": [
+   "ASNT NDT Level III — Radiographic Testing",
+   "ASNT NDT Level III — Ultrasonic Testing",
+   "ASNT NDT Level III — Magnetic Particle Testing",
+   "ASNT NDT Level III — Penetrant Testing",
+   "ASNT NDT Level III — Visual Testing",
+   "MBA, Golden Gate University",
+   "Mechanical engineering degree"
+  ],
+  "bio": "Anoop Rayavarapu is an ASNT NDT Level III in radiographic, ultrasonic, magnetic particle, penetrant and visual testing with more than 11 years of international NDT field experience across oil and gas, petrochemical, power, maritime and aerospace work. He founded Atlantis NDT, an NDT consulting, training and technology firm with offices in Houston, Texas and Hyderabad, India, serving clients worldwide, and NDT-Connect. He writes procedures, trains and examines technicians, and reviews inspection programmes.",
+  "url": "https://atlantisndt.com",
+  "sameAs": [
+   "https://atlantisndt.com"
+  ]
+ },
+ "title": "IEEE 45: Electrical Installations on Ships, Its Parts and Testing",
+ "metaTitle": "IEEE 45 Explained: Shipboard Electrical Parts and Cable",
+ "description": "IEEE 45 covers electrical installations on ships. See the status of each part, how it relates to IEEE 1580 cable, Coast Guard rules and testing.",
+ "quickAnswer": "**IEEE 45** is a series of recommended practices for electrical installations on ships. It is not a nondestructive testing standard. The single-volume 45-2002 is now inactive [1], and its content has moved into parts 45.1 to 45.8, covering design, controls, safety, testing, switchboards and cable systems [2]. US Coast Guard rules incorporate specific older editions by reference, so check 46 CFR 110.10-1 before you choose one [7]. For how marine cable is built, look at IEEE 1580 [6].",
+ "keyTakeaways": [
+  "IEEE 45 is about shipboard electrical systems, not weld or material NDT.",
+  "IEEE 45-2002 is inactive-reserved; use the dotted parts [1][2].",
+  "Coast Guard rules name fixed editions, some older than those on sale [7].",
+  "Cable construction belongs to IEEE 1580; cable systems on board to 45.8 [5][6].",
+  "Insulation trends matter more than a single reading [11].",
+  "Infrared surveys are useful but separate from IEEE 45 testing [12]."
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What IEEE 45 covers",
+   "paragraphs": [
+    "IEEE 45 is the IEEE's family of **recommended practices for electrical installations on ships**. The 2002 edition gave recommendations for the design, selection and installation of equipment on merchant vessels, covering lighting, signaling, communication, power and propulsion [1]. The later parts also deal with controls, safety, testing and cable [2].",
+    "It is **not a nondestructive testing standard**. It has no eddy current calibration, weld acceptance level or technician certification scheme. If a job specification lists \"NDT to IEEE 45\", something has been mixed up, and it should be queried before anyone quotes for the work.",
+    "There is still a real link to inspection. The testing part covers insulation resistance and other electrical checks [11], and ship owners often buy infrared surveys of the same switchboards. This page explains both."
+   ]
+  },
+  {
+   "id": "status",
+   "h2": "Current status: a series, not one book",
+   "paragraphs": [
+    "The single-volume **IEEE 45-2002 is listed by IEEE as inactive-reserved** [1]. In 2008 the working group chose to split the subject into separate documents, because one book covering everything would have been too large to ballot [11]. So \"the latest IEEE 45\" is really a set of dotted parts, each with its own year.",
+    "Two points matter if you are buying now. Part 45.5 on safety has a new edition: IEEE shows 45.5-2026 as active, approved in November 2026 and replacing the 2014 text [3]. And the society's list gives 31 December 2026 as the expiration date for the 2016 editions of 45.6 and 45.8 [2]. A revision project for 45.8 is open [5]. Check the IEEE page on the day you order."
+   ],
+   "table": {
+    "caption": "IEEE 45 series, as listed by IEEE in December 2026",
+    "head": [
+     "Part",
+     "Subject",
+     "Edition and status"
+    ],
+    "rows": [
+     [
+      "45",
+      "Original single volume",
+      "2002, inactive-reserved [1]"
+     ],
+     [
+      "45.1",
+      "Design",
+      "2023, active [2]"
+     ],
+     [
+      "45.2",
+      "Controls and automation",
+      "2023, active [2]"
+     ],
+     [
+      "45.3",
+      "Systems engineering",
+      "2015, on the active list with an end-2025 expiration date [2]"
+     ],
+     [
+      "45.4",
+      "Marine sectors and mission systems",
+      "2018, active [2]"
+     ],
+     [
+      "45.5",
+      "Safety considerations",
+      "2026, active [3]"
+     ],
+     [
+      "45.6",
+      "Electrical testing",
+      "2016, active [2]"
+     ],
+     [
+      "45.7",
+      "AC switchboards",
+      "2012, inactive-reserved since 2023 [4]"
+     ],
+     [
+      "45.8",
+      "Cable systems",
+      "2016, active, revision under way [2][5]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "law",
+   "h2": "Is IEEE 45 mandatory in the United States?",
+   "paragraphs": [
+    "By itself, no. A recommended practice is voluntary until a law, a class rule or a contract calls for it. For US-flag vessels under Coast Guard electrical rules, parts of it are law, because 46 CFR 110.10-1 incorporates named editions by reference [7].",
+    "Those named editions are older than the ones on sale. The regulation lists 45.1-2017, 45.2-2011, 45.6-2016, 45.7-2012 and 45.8-2016 [7]. IEEE has since replaced 45.1 and 45.2 [2] and made 45.7 inactive [4]. **For a Coast Guard submittal, the edition in the regulation counts.** Using a newer one is a matter to agree with the Coast Guard.",
+    "The reference is also limited to certain sections. Cable insulation tests, for instance, point to one section of 45.6 [9]. Read the regulation first, then open the standard at the clause it names. Other flags and the class societies have their own rules, so see [ABS Rules](/standards/abs-rules) and the [IACS Unified Rules](/standards/iacs-unified-rules)."
+   ]
+  },
+  {
+   "id": "cable",
+   "h2": "IEEE 45 cable and IEEE 1580: which one do you order to?",
+   "paragraphs": [
+    "Many people search for IEEE 45 because it is printed on a cable data sheet. The construction of marine cable is now the subject of **IEEE 1580**, which covers single and multiconductor cables for ships and offshore units rated from 300 V to 35 kV AC, or up to 2000 V DC [6]. IEEE 45.8 deals with selecting, applying and installing cable systems [5].",
+    "Coast Guard rules reflect this split. The cable construction rule lists IEEE 1580, UL 1309, several IEC 60092 parts and military specifications as acceptable routes. It does not name IEEE 45 [8]. In 2001 the picture was different: the rule then in force relied on numbered sections of a single IEEE 45 [15].",
+    "Manufacturers still quote both. A Prysmian sheet for Type P-MR power cable lists approvals to IEEE 1580 and IEEE 45, UL 1309, CSA 22.2 No. 245 and several class societies. It describes the Type P insulation as a cross-linked polyolefin meeting IEEE 1580 [14].",
+    "A purchase order that says only \"IEEE 45 cable\" is therefore incomplete. State:"
+   ],
+   "bullets": [
+    "The construction standard and edition, such as IEEE 1580 or the IEC 60092 part.",
+    "Insulation and jacket type, voltage rating and conductor size.",
+    "Armored or unarmored, and any sheath over the armor.",
+    "The listing or type approval needed by the flag and class society.",
+    "Flame, smoke and mud resistance requirements, if any.",
+    "Test certificates to be delivered with each reel."
+   ]
+  },
+  {
+   "id": "testing",
+   "h2": "What IEEE 45.6 says about electrical testing",
+   "paragraphs": [
+    "Part 45.6 covers testing of shipboard power generation, distribution and propulsion systems [11]. It expects the whole electric plant to be inspected and tested at the dock before sea trials. Those tests are in addition to factory tests on each item, not a replacement for them [11].",
+    "**Insulation resistance** is the check most people know. A meter applies a direct voltage and shows how well the insulation keeps current from leaking to ground or between conductors. The document describes a 500 V test for normal circuits, with other voltages for low or high voltage circuits, and warns that solid-state devices must be disconnected or protected first [11].",
+    "For US vessels this is a legal check. Cable for power and lighting, with its associated equipment, must be tested to ground and between conductors, and must meet the minimums in Section 5.1 of IEEE 45.6-2016 [9]. The values depend on the circuit load, so take them from the standard itself."
+   ]
+  },
+  {
+   "id": "existing",
+   "h2": "Checks on ships already in service",
+   "paragraphs": [
+    "New construction is only half of it. A separate clause of 45.6 covers existing installations and asks for periodic inspection and test, at intervals set by the class society or national authority [11]. US rules likewise require electric installations to be inspected at the inspection for certification and at periodic inspections, with attention to circuits added or changed since the certificate was first issued [10].",
+    "The best advice in that clause is about trends. A change from the last reading tells you more than the reading alone, so it recommends a log for each important machine and circuit [11]. A sudden drop should be investigated at once. Often the cause is only dirt or moisture, and cleaning and drying restore the value [11].",
+    "A useful log entry includes:"
+   ],
+   "bullets": [
+    "Machine or circuit name, exactly as marked on board.",
+    "Test voltage, duration and instrument serial number.",
+    "Reading, with temperature and humidity.",
+    "Whether supply cables and loads were connected.",
+    "Condition: clean, dusty, oily or wet.",
+    "Repairs, cleaning or drying since the last reading."
+   ]
+  },
+  {
+   "id": "thermography",
+   "h2": "Where infrared thermography fits",
+   "paragraphs": [
+    "Infrared thermography is the NDT-type service most often bought for ship electrical systems. A loose or corroded joint has higher resistance, so it heats up under load, and a thermal camera can show it without contact.",
+    "The need is well documented. A UK Maritime and Coastguard Agency notice describes fires and loss of steering traced to loose electrical connections. It advises owners to consider thermal imaging to verify the security of connections and find problems early [12]. It is a guidance note, not an IEEE 45 clause; our word search of the public copy of 45.6-2016 found no mention of thermography or infrared.",
+    "Ships make the work harder than a building does. A marine thermographer notes that space is tight, that twin equipment is easily mixed up in reports, and that propulsion equipment has to be surveyed under way so that it carries load [13]. He lists switchboards, motor controllers, breaker panels, and motor and generator connection boxes as typical targets [13].",
+    "Thermography does not replace insulation testing. The first finds hot joints on live equipment. The second finds weak insulation on isolated equipment."
+   ],
+   "table": {
+    "caption": "Which check finds which problem",
+    "head": [
+     "Check",
+     "Equipment state",
+     "Finds",
+     "Does not find"
+    ],
+    "rows": [
+     [
+      "Infrared survey",
+      "Live and loaded",
+      "Loose joints, overloads, unbalanced phases",
+      "Weak insulation that is not yet heating"
+     ],
+     [
+      "Insulation resistance",
+      "Isolated",
+      "Moisture, dirt, damaged or aged insulation",
+      "A loose joint in a sound conductor"
+     ],
+     [
+      "Visual inspection",
+      "Isolated or live, as safe",
+      "Damage, corrosion, poor support, wrong cable",
+      "Hidden defects inside insulation"
+     ],
+     [
+      "Partial discharge test",
+      "Special test set-up",
+      "Early insulation breakdown at higher voltages",
+      "Problems on ordinary low voltage circuits"
+     ],
+     [
+      "Functional trip test",
+      "Running",
+      "Protection that does not operate",
+      "Slow deterioration of cable"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hullndt",
+   "h2": "What to use for hull and machinery NDT instead",
+   "paragraphs": [
+    "If the job is about steel, welds or shafts, IEEE 45 is the wrong document. Class rules decide the extent of examination, and the method standard tells the technician how to do it. [Ultrasonic testing](/methods/ultrasonic-testing) is used for plate thickness and welds, [magnetic particle testing](/methods/magnetic-particle-testing) for surface cracks in steel, and [penetrant testing](/methods/penetrant-testing) for nonmagnetic parts such as bronze propellers.",
+    "Vessel owners often combine an electrical survey and a hull survey in one yard period. Keep the two scopes, competences and reports separate, even if one company supplies both. Our guide to [planning shipyard NDT contractors](/learn/career-practice-shipyard-ndt-contractor-planning) covers the hull side, and the [marine and offshore](/industries/marine-and-offshore) page gives the wider picture."
+   ]
+  },
+  {
+   "id": "people",
+   "h2": "Who should do the work",
+   "paragraphs": [
+    "IEEE 45 does not create an inspector certificate. Electrical tests belong to qualified electrical personnel who can isolate, prove dead, test and restore the system. IEEE 45.6 repeats the US workplace rule that a qualified person uses test equipment to verify that parts are de-energized [11].",
+    "For thermography, ask two questions: is the person trained in infrared work, and who opens the panels? A camera operator with a thermography certificate is not automatically allowed to work near live parts. On most surveys the ship's electrician removes covers while the thermographer records. Agree arc flash precautions, permits and rescue arrangements before boarding."
+   ]
+  },
+  {
+   "id": "rfq",
+   "h2": "How to specify an electrical survey on a vessel",
+   "paragraphs": [
+    "A clear request brings comparable quotes. The [RFQ builder](/tools/ndt-rfq-builder) can turn the list below into a document."
+   ],
+   "bullets": [
+    "Vessel name, flag, class society, voltage systems and year built.",
+    "Reason for the survey: class or flag due date, insurer request, repair or purchase.",
+    "Document and edition that applies, with the clause.",
+    "Equipment list using the names marked on board.",
+    "Operating condition needed, including any part to be done under way.",
+    "Who isolates, opens and closes the panels.",
+    "Report content: photo, thermal image, load at the time, severity and action.",
+    "Instrument calibration certificates. A [calibration reminder](/free-tools/calibration-reminder) helps keep these in date."
+   ]
+  },
+  {
+   "id": "mistakes",
+   "h2": "Common mistakes",
+   "paragraphs": [
+    "Most problems with IEEE 45 are paperwork problems. They still cost time when a plan is rejected or cable is refused at the yard."
+   ],
+   "bullets": [
+    "Writing \"to IEEE 45, latest edition\". The original volume is inactive and the parts have different dates.",
+    "Using a new edition when the federal rule names an older one.",
+    "Ordering cable to IEEE 45 without naming IEEE 1580 or another construction standard.",
+    "Listing IEEE 45 as an NDT procedure or acceptance standard.",
+    "Recording an insulation reading without temperature, humidity or connection state.",
+    "Running an infrared survey alongside with almost no load, then reporting that all is well.",
+    "Relying on a web summary, including this one, instead of the licensed text."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is IEEE 45?",
+   "a": "A family of recommended practices for electrical installations on ships. It began as one volume and is now split into parts such as 45.1 for design, 45.6 for testing and 45.8 for cable systems [2]."
+  },
+  {
+   "q": "Is IEEE 45 still current?",
+   "a": "The single-volume 45-2002 is inactive-reserved [1]. The current guidance sits in the dotted parts, most of which are on the IEEE active list [2]."
+  },
+  {
+   "q": "Is IEEE 45 an NDT standard?",
+   "a": "No. It covers electrical design, installation and testing. It does not contain weld or material examination rules."
+  },
+  {
+   "q": "What is the difference between IEEE 45 and IEEE 1580?",
+   "a": "IEEE 1580 covers how marine cable is built and rated [6]. IEEE 45.8 covers selecting, applying and installing cable systems on board [5]."
+  },
+  {
+   "q": "What is IEEE 45.1?",
+   "a": "The part on electrical design. The 2023 edition is active [2], while Coast Guard rules still name the 2017 edition [7]."
+  },
+  {
+   "q": "Where can I get an IEEE 45 PDF?",
+   "a": "Buy each part from IEEE. Editions incorporated into federal rules can also be inspected at the Coast Guard and the National Archives [7]. Avoid unlicensed downloads, which are often outdated."
+  },
+  {
+   "q": "Does IEEE 45 require thermal imaging?",
+   "a": "We found no such requirement in the public copy of 45.6-2016. Owners use it as good practice, and a UK maritime notice recommends considering it [12]."
+  }
+ ],
+ "references": [
+  {
+   "title": "IEEE SA: IEEE 45-2002 status page (inactive-reserved)",
+   "url": "https://standards.ieee.org/ieee/45/193/"
+  },
+  {
+   "title": "IEEE Industry Applications Society: active standards list",
+   "url": "https://ias.ieee.org/technical-activities/active-standards/"
+  },
+  {
+   "title": "IEEE SA: IEEE 45.5-2026, safety considerations",
+   "url": "https://standards.ieee.org/ieee/45.5/12257/"
+  },
+  {
+   "title": "IEEE SA: IEEE 45.7-2012, AC switchboards (inactive-reserved)",
+   "url": "https://standards.ieee.org/ieee/45.7/5209/"
+  },
+  {
+   "title": "IEEE SA: P45.8, draft revision of cable systems",
+   "url": "https://standards.ieee.org/ieee/45.8/11044/"
+  },
+  {
+   "title": "IEEE SA: IEEE 1580-2021, marine cable",
+   "url": "https://standards.ieee.org/ieee/1580/7228/"
+  },
+  {
+   "title": "46 CFR 110.10-1, incorporation by reference (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/46/110.10-1"
+  },
+  {
+   "title": "46 CFR 111.60-1, construction and testing of cable (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/46/111.60-1"
+  },
+  {
+   "title": "46 CFR 111.60-21, cable insulation tests (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/46/111.60-21"
+  },
+  {
+   "title": "46 CFR 110.30-5, inspection for certification (Cornell LII)",
+   "url": "https://www.law.cornell.edu/cfr/text/46/110.30-5"
+  },
+  {
+   "title": "IEEE 45.6-2016, copy incorporated by reference in US law (PDF)",
+   "url": "https://law.resource.org/pub/us/cfr/ibr/inc/ieee/ieee.45.6.2016.pdf"
+  },
+  {
+   "title": "UK Maritime and Coastguard Agency: MGN 132, electrical equipment, maintenance and incidents (PDF)",
+   "url": "https://assets.publishing.service.gov.uk/media/5a7cb9e2e5274a2f304efb4f/mgn132.pdf"
+  },
+  {
+   "title": "S. Handlin: Infrared thermography in the marine industry",
+   "url": "https://irinfo.org/articles/06-01-2004-handlin"
+  },
+  {
+   "title": "Prysmian: Bostrig Type P-MR power cable data sheet (PDF)",
+   "url": "https://na.prysmian.com/sites/na.prysmian.com/files/2025-05/Bostrig_TypeP_PowerCables_LR.pdf"
+  },
+  {
+   "title": "Federal Register, June 4, 2001: Coast Guard rule on marine shipboard electrical cable",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2001-06-04/html/01-13706.htm"
+  }
+ ],
+ "related": [
+  {
+   "label": "Marine and offshore NDT",
+   "href": "/industries/marine-and-offshore"
+  },
+  {
+   "label": "ABS Rules",
+   "href": "/standards/abs-rules"
+  },
+  {
+   "label": "IACS Unified Rules",
+   "href": "/standards/iacs-unified-rules"
+  },
+  {
+   "label": "RFQ builder",
+   "href": "/tools/ndt-rfq-builder"
+  },
+  {
+   "label": "Calibration reminder",
+   "href": "/free-tools/calibration-reminder"
+  },
+  {
+   "label": "Shipyard NDT contractor planning",
+   "href": "/learn/career-practice-shipyard-ndt-contractor-planning"
+  }
+ ]
+}

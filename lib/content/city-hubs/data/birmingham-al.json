@@ -1,0 +1,372 @@
+{
+ "slug": "birmingham-al",
+ "city": "Birmingham",
+ "region": "Alabama",
+ "country": "United States",
+ "countrySlug": "united-states",
+ "wave": 8,
+ "updated": "2026-12-25",
+ "title": "NDT Services in Birmingham, AL: Pipe Mills, Foundries, Power Plants and Steel",
+ "metaTitle": "NDT Services in Birmingham, AL: Pipe, Casting & Weld Tests",
+ "description": "NDT in Birmingham, Alabama: seamless and welded pipe, ductile iron castings, power plant boilers, mine equipment, the 30-day radiography limit, rules and pay.",
+ "quickAnswer": "Birmingham's NDT market is built on **pipe, castings and heavy industry**. U.S. Steel makes seamless pipe at Fairfield [1], AMERICAN makes ductile iron and welded steel pipe in the city [2], and the country's three domestic ductile iron pipe producers are all based here [3]. Power plant and mine maintenance adds field work. The rule most visiting companies miss is radiation: Alabama allows only **30 days a year** of isotope work under reciprocity [4]. The metro median for the federal wage group that includes NDT specialists is $21.98 an hour, well below the Alabama median of $35.89 [5].",
+ "keyFacts": [
+  {
+   "label": "Seamless pipe",
+   "value": "U.S. Steel Fairfield: $475 million heat-treatment line under construction [6]"
+  },
+  {
+   "label": "Iron and welded pipe",
+   "value": "AMERICAN: more than $800 million of investment announced [2]"
+  },
+  {
+   "label": "Reciprocity limit",
+   "value": "30 days per calendar year for most licensed isotope work [4]"
+  },
+  {
+   "label": "Pressure vessel certificate",
+   "value": "Inspection every two years [7]"
+  }
+ ],
+ "industries": [
+  "Seamless and welded steel pipe",
+  "Ductile iron pipe and foundries",
+  "Coal and gas power plants",
+  "Coal mining",
+  "Vehicle manufacturing",
+  "Commercial construction"
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What Birmingham companies need tested",
+   "paragraphs": [
+    "Start from the product form. A pipe mill, a foundry and a boiler house use the same physics in very different ways."
+   ],
+   "table": {
+    "caption": "Birmingham work by product",
+    "head": [
+     "Product or asset",
+     "Flaws that matter",
+     "Methods to ask about"
+    ],
+    "rows": [
+     [
+      "Seamless steel pipe",
+      "Laps, seams, wall variation, end cracks",
+      "Flux leakage, ultrasonic scanning, magnetic particle at ends"
+     ],
+     [
+      "Welded steel pipe",
+      "Lack of fusion or hook cracks in the seam",
+      "Automated ultrasonic testing, pressure test"
+     ],
+     [
+      "Ductile iron castings",
+      "Shrinkage, poor graphite shape, cold laps",
+      "Ultrasonic velocity, radiography, visual"
+     ],
+     [
+      "Boiler tubes and headers",
+      "Thinning, creep and fatigue cracks",
+      "Thickness survey, phased array, magnetic particle, replicas"
+     ],
+     [
+      "Mine hoists and draglines",
+      "Fatigue cracks, worn rope",
+      "Ultrasonic shaft tests, magnetic particle, rope testing"
+     ],
+     [
+      "Building frames",
+      "Weld lack of fusion",
+      "Visual, ultrasonic testing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "fairfield",
+   "h2": "Fairfield: testing seamless pipe",
+   "paragraphs": [
+    "U.S. Steel has made its own steel for the Fairfield pipe operation in an electric arc furnace since 2020, using mostly regional scrap. The products include oil well casing and tubing, line pipe and coupling stock [1]. In June 2026 the company approved a $475 million quench and temper line there [8]. Early construction started in July, the last air permit came by September, and full production is expected in 2029 [6].",
+    "Heat treatment matters to inspectors for a simple reason: **quenching can crack steel**. A pipe that was sound before the line may not be sound after it, so final testing belongs after heat treatment. Mills use automated lines for this. Magnetic flux leakage equipment, for example, can look for lengthwise, crosswise and angled flaws on both surfaces, while also watching for wall loss [9]. Ultrasonic systems add accurate wall thickness.",
+    "Automated heads do not cover the last few inches of each pipe well. Those ends, where threads will be cut, usually get separate magnetic particle or manual ultrasonic testing. Threading shops and distributors who buy pipe should ask whether end testing is included in the mill certificate or must be ordered."
+   ]
+  },
+  {
+   "id": "erw",
+   "h2": "Welded line pipe",
+   "paragraphs": [
+    "AMERICAN has made line pipe in Birmingham since 1963. It runs two mills producing high-frequency-welded pipe from 12.75 to 24 inches in diameter to API standards [10]. This pipe has one long seam made without filler metal, so its typical flaws are flat and tight against the bond line.",
+    "Radiography is a poor tool for that shape. Angle-beam ultrasonic testing suits it better, with several probes aimed at the inner surface, the middle and the outer surface. When a pipeline company audits a pipe order, useful evidence includes the reference pipe drawing, the calibration interval, records of what happened to pipe made since the last good calibration, and flattening test results. For field girth welds on that pipe, see our [API 1104 overview](/standards/api-1104)."
+   ]
+  },
+  {
+   "id": "iron",
+   "h2": "Ductile iron: checking graphite shape with sound",
+   "paragraphs": [
+    "AMERICAN's December 2026 announcement covers new electric furnaces, a coatings and linings facility and later work on casting operations [2]. Its melt project replaces one cupola with four induction furnaces, raises melting capacity by 25 percent and is due in 2030 [11]. Changing how iron is melted is exactly when a foundry needs good process checks.",
+    "Ductile iron gets its toughness from graphite in round nodules. Flakes instead of nodules make it brittle. **Sound travels faster in nodular iron** than in gray iron, about 0.222 against 0.192 inches per microsecond in one equipment maker's guide [12]. A simple velocity reading at a known thickness can therefore sort suspect castings.",
+    "The guide also advises each plant to build its own chart, since alloy and grain structure move the numbers, and the relationship is not a straight line [12]. Velocity does not find every flaw either. Shrinkage hidden in a flange or valve body needs pulse-echo ultrasonic testing or radiography. For complex shapes, compare [CT and radiography for castings](/blog/industrial-ct-vs-radiography-castings)."
+   ]
+  },
+  {
+   "id": "power",
+   "h2": "Power plants: Miller and Gaston",
+   "paragraphs": [
+    "Alabama Power lists two large steam plants within reach of the city. **Plant Miller**, about 20 miles northwest, has four coal units with 2,640 megawatts of nameplate capacity. **Plant Gaston**, near Wilsonville, has five units with 1,880 megawatts, fueled by coal and gas [13].",
+    "Outage work at coal units follows the heat and the ash. Tube walls thin where ash strikes them, so crews take thousands of ultrasonic readings. Headers and main steam pipes run hot enough for slow creep damage, which calls for surface replicas and phased array at welds. Older low-alloy pipe with a lengthwise seam deserves special attention.",
+    "The commercial trap is the reading count. Agree on the grid, the elevations and the minimum wall values before scaffolding goes up. A price per reading with no map leads to arguments. The [remaining life calculator](/tools/corrosion-rate-remaining-life) helps to rank tubes once you have two sets of data."
+   ]
+  },
+  {
+   "id": "mines",
+   "h2": "Coal mines west of the city",
+   "paragraphs": [
+    "Warrior Met Coal's Blue Creek mine is an investment of roughly $1 billion that supports more than 300 jobs. It produces metallurgical coal, which goes into steelmaking [14]. New equipment still needs a baseline: crack tests on hoist shafts, sheaves and lifting points before years of loading begin.",
+    "Federal rules for surface areas of coal mines require hoists to be examined every day, including rope fastenings and sheaves, with a visual check of elevator ropes for wear, broken wires and corrosion [15]. Periodic NDT adds to that daily look and does not replace it. Magnetic rope testing can detect broken wires inside a rope that nobody can see. Any crew going to a mine needs the right safety training first, so ask the operator which course applies."
+   ]
+  },
+  {
+   "id": "auto",
+   "h2": "Vehicle suppliers along the I-20/59 corridor",
+   "paragraphs": [
+    "Mercedes-Benz plans to invest $4 billion by 2030 in its Tuscaloosa County plant, which employs about 5,800 people [16]. Suppliers between there and Birmingham stamp, cast and weld parts at high volume. Their inspection needs are quick and repetitive: eddy current sorting for hardness or cracks, automated X-ray for castings, and ultrasonic or destructive checks on spot welds.",
+    "A field NDT company can help to set up such a test, but the plant has to run it every shift. Budget for training two or three of your own operators, reference parts and a monthly check. Our [manufacturing page](/industries/manufacturing) gives a wider view."
+   ]
+  },
+  {
+   "id": "radiation",
+   "h2": "Alabama radiography: the 30-day limit",
+   "paragraphs": [
+    "Alabama is an Agreement State [17], so the state health department, not the NRC, handles these approvals. These published rules affect bids:"
+   ],
+   "bullets": [
+    "**Isotope work under another state's license:** written notice at least three days ahead, and at most 30 days in a calendar year. Any day with material at the site and ready for use counts [4].",
+    "**Beyond 30 days:** the company must apply for an Alabama license, though it does not need a permanent office in the state [4].",
+    "**Cost:** the state says it has charged no reciprocity fee since August 2023 [4].",
+    "**X-ray machines:** industrial units must be registered with the Office of Radiation Control [18].",
+    "**Certification:** radiographers need a card from an approved body. Alabama no longer runs its own exam program, and accepts valid cards from ASNT and from states in the national exam program [19].",
+    "**On site:** at least one person at a temporary job must carry a valid card for the type of source in use [19]."
+   ]
+  },
+  {
+   "id": "radplan",
+   "h2": "Planning a long outage around that limit",
+   "paragraphs": [
+    "A six-week outage can use up a visiting company's whole allowance. Ask bidders how many Alabama days they have already used this year, and get the answer in writing. If the scope is large, choose a company with an Alabama license or cut the radiography by using phased array where the code allows it.",
+    "Night radiography in a working plant also needs a written plan for barriers, alarms and people on scaffolding above the source. The licensee's radiation safety officer sets the boundary. A calculator such as our [source decay tool](/tools/source-decay) is useful for exposure planning and nothing more."
+   ]
+  },
+  {
+   "id": "boiler",
+   "h2": "Boilers, vessels and weld repairs",
+   "paragraphs": [
+    "Alabama requires a yearly certificate inspection for power boilers, internal where the construction permits. Pressure vessels and most low-pressure boilers are on a two-year cycle [7]. The owner has to prepare the equipment, including lockout, draining, washing and opening access covers [20].",
+    "Repairs and alterations must follow the National Board Inspection Code or the API pressure vessel code, as applicable. Work under the National Board route must be done by a holder of its **\"R\" certificate** covering that type of work, accepted by the in-service inspector, and documented to the state's chief inspector [21]. Book the NDT crew after the repair company and the inspector agree on the plan. Otherwise you may test a weld that has to be cut out anyway."
+   ]
+  },
+  {
+   "id": "pay",
+   "h2": "Pay in Birmingham",
+   "paragraphs": [
+    "Birmingham's figures need care. In 2025 data the federal group holding NDT specialists had a metro median of **$21.98 an hour, or $45,720 a year**. The top quarter started at $30.76 and the top tenth at $47.60. Huntsville's median was $44.42 [5]. The group includes many other kinds of technician and the mix varies by city, so this does not prove that a Level II earns half as much in Birmingham.",
+    "Production inspectors and testers had a median of $21.29 [22]. For field staff, outage overtime and daily allowances can change the total more than the base rate. Local welding courses give a base to build on: Jefferson State offers certificates and a two-year degree [23], and Lawson State has a certified welding inspector on its staff [24]. Neither page describes an NDT program. See [NDT training in Birmingham](/training/birmingham-al) for other options."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "Choosing an NDT company in Birmingham",
+   "paragraphs": [
+    "Match the questions to local work:"
+   ],
+   "bullets": [
+    "For pipe: can they show a calibration pipe of the same size, wall and grade as yours?",
+    "For castings: have they tested iron before, and do they know the noise and sound loss it causes?",
+    "For boilers: how will readings be located, stored and compared with the last outage?",
+    "For radiography: what license do they hold, and how many reciprocity days are left?",
+    "For all work: which Level III approved the procedure, and does the customer accept that person's certification scheme?",
+    "For urgent work: where is the crew coming from tonight?"
+   ]
+  },
+  {
+   "id": "tools",
+   "h2": "Free tools",
+   "paragraphs": [
+    "NDT-Connect, owned by Atlantis NDT, offers a free [certificate manager](/free-tools/certificate-manager) for radiographer cards and method certificates, and a [job quote builder](/tools/ndt-job-quote-builder) for contractors. We do not have a Birmingham office. Mills and foundries that test in house may use an outsourced Level III for written practices and audits."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How long can an out-of-state radiography company work in Alabama?",
+   "a": "Up to 30 days in a calendar year under reciprocity for most isotope work. After that the company must apply for an Alabama license [4]."
+  },
+  {
+   "q": "Does Alabama still give radiographer exams?",
+   "a": "No. The state ended its own certification program and recognizes valid cards from ASNT and from other states in the national exam program [19]."
+  },
+  {
+   "q": "How is ductile iron tested without cutting it?",
+   "a": "Ultrasonic velocity shows whether the graphite is mostly round or flaky [12]. Radiography or pulse-echo ultrasonic testing looks for shrinkage and other internal flaws."
+  },
+  {
+   "q": "What NDT is used on seamless pipe?",
+   "a": "Mills commonly combine magnetic flux leakage and ultrasonic testing on the body, with separate checks at the ends. The pipe standard and the purchase order decide the exact mix."
+  },
+  {
+   "q": "How often are pressure vessels inspected in Alabama?",
+   "a": "They receive a certificate inspection every two years. Power boilers are inspected yearly [7]."
+  },
+  {
+   "q": "Who can weld a repair on a pressure vessel in Alabama?",
+   "a": "Under the National Board route, a company holding an R certificate that covers the work. The in-service inspector must also accept the repair [21]."
+  },
+  {
+   "q": "How much do NDT technicians earn in Birmingham?",
+   "a": "The nearest federal group has a metro median of $21.98 an hour, but its top tenth earn $47.60 or more [5]. Methods held, travel and overtime explain much of the spread."
+  }
+ ],
+ "references": [
+  {
+   "title": "U. S. Steel — Energy tubular products and Fairfield steelmaking",
+   "url": "https://www.ussteel.com/customers/solutions/energy"
+  },
+  {
+   "title": "Made in Alabama — AMERICAN Cast Iron Pipe $800 million expansion (December 2026)",
+   "url": "https://www.madeinalabama.com/2026/12/american-cast-iron-pipe-company-investing-more-than-800m-in-hq-expansion/"
+  },
+  {
+   "title": "Alabama Political Reporter — Ductile iron pipe plant tours (November 2026)",
+   "url": "https://www.alreporter.com/2026/11/03/epa-region-4-administrator-welcomed-for-tour-of-alabama-ductile-iron-pipe-facilities"
+  },
+  {
+   "title": "Alabama Department of Public Health — Reciprocity and fees",
+   "url": "https://www.alabamapublichealth.gov/radiation/reciprocity.html"
+  },
+  {
+   "title": "O*NET OnLine — Alabama wages, non-destructive testing specialists group (BLS 2025 data)",
+   "url": "https://www.onetonline.org/link/localwages/17-3029.01?st=AL"
+  },
+  {
+   "title": "World Oil — U.S. Steel clears final permit for Fairfield heat-treatment line (September 2026)",
+   "url": "https://www.worldoil.com/news/2026/9/15/u-s-steel-clears-final-permit-for-475-million-oil-and-gas-tubular-facility/"
+  },
+  {
+   "title": "Ala. Admin. Code r. 480-7-5-.01 — Boiler and pressure vessel inspection requirements",
+   "url": "https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-480-7-5-.01"
+  },
+  {
+   "title": "World Oil — U.S. Steel approves $475 million Fairfield investment (June 2026)",
+   "url": "https://worldoil.com/news/2026/6/24/u-s-steel-invests-475-million-to-expand-octg-production-capacity/"
+  },
+  {
+   "title": "Foerster — Electromagnetic inspection line for oil country tubular goods",
+   "url": "https://www.foerstergroup.com/en/pipeproof"
+  },
+  {
+   "title": "AMERICAN — High-frequency-welded steel pipe",
+   "url": "https://american-usa.com/products/high-frequency-welded-steel-pipe"
+  },
+  {
+   "title": "AMERICAN — Next Generation Melt project",
+   "url": "https://american-usa.com/next-gen-melt-project"
+  },
+  {
+   "title": "Evident — Testing nodularity in cast iron",
+   "url": "https://ims.evidentscientific.com/en/applications/testing-nodularity-cast-iron"
+  },
+  {
+   "title": "Alabama Power — Generating plants",
+   "url": "https://www.alabamapower.com/company/about-us/generating-plants.html"
+  },
+  {
+   "title": "US Bureau of Land Management — Blue Creek Mine expansion (February 2026)",
+   "url": "https://www.blm.gov/blog/2026-02-17/department-interior-blm-and-warrior-met-celebrate-blue-creek-mine-expansion-and"
+  },
+  {
+   "title": "30 CFR 77.1403 — Daily examination of hoisting equipment",
+   "url": "https://www.law.cornell.edu/cfr/text/30/77.1403"
+  },
+  {
+   "title": "Made in Alabama — Mercedes to invest $4 billion at its Tuscaloosa County plant (March 2026)",
+   "url": "https://madeinalabama.com/2026/03/mercedes-to-invest-4-billion-in-alabama-plant"
+  },
+  {
+   "title": "US NRC — Alabama Agreement State information",
+   "url": "https://www.nrc.gov/agreement-states/alabama"
+  },
+  {
+   "title": "Alabama Department of Public Health — Industrial X-ray registration",
+   "url": "https://www.alabamapublichealth.gov/radiation/industrial-xray.html"
+  },
+  {
+   "title": "Alabama Department of Public Health — Industrial radiography certification",
+   "url": "https://www.alabamapublichealth.gov/radiation/certification.html"
+  },
+  {
+   "title": "Ala. Admin. Code r. 480-7-5-.07 — Preparation for certificate inspection",
+   "url": "https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-480-7-5-.07"
+  },
+  {
+   "title": "Ala. Admin. Code r. 480-7-5-.06 — Repairs and alterations",
+   "url": "https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-480-7-5-.06"
+  },
+  {
+   "title": "O*NET OnLine — Alabama wages, inspectors, testers and sorters (BLS 2025 data)",
+   "url": "https://www.onetonline.org/link/localwages/51-9061.00?st=AL"
+  },
+  {
+   "title": "Jefferson State Community College — Welding technology",
+   "url": "https://www.jeffersonstate.edu/academics/programs/welding-technology/about-welding-technology/"
+  },
+  {
+   "title": "Lawson State Community College — Welding technology",
+   "url": "https://www.lawsonstate.edu/learn_at_lawson/programs_and_divisions/career_technical_education_programs/welding.aspx"
+  }
+ ],
+ "nearby": [
+  {
+   "name": "Huntsville",
+   "href": "/ndt-services/huntsville-al"
+  },
+  {
+   "name": "Atlanta",
+   "href": "/ndt-services/atlanta-ga"
+  },
+  {
+   "name": "Chattanooga",
+   "href": "/ndt-services/chattanooga-tn"
+  },
+  {
+   "name": "Mobile",
+   "href": "/ndt-services/mobile-al"
+  },
+  {
+   "name": "Jackson",
+   "href": "/ndt-services/jackson-ms"
+  }
+ ],
+ "related": [
+  {
+   "label": "NDT training in Birmingham",
+   "href": "/training/birmingham-al"
+  },
+  {
+   "label": "Magnetic flux leakage services",
+   "href": "/services/magnetic-flux-leakage"
+  },
+  {
+   "label": "Power generation NDT",
+   "href": "/industries/power-generation"
+  },
+  {
+   "label": "Ultrasonic testing services",
+   "href": "/services/ultrasonic-testing"
+  },
+  {
+   "label": "API 510 certification",
+   "href": "/certifications/api-510"
+  }
+ ]
+}

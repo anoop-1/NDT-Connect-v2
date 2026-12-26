@@ -1,0 +1,322 @@
+{
+ "slug": "wedge",
+ "term": "Wedge",
+ "updated": "2026-12-25",
+ "category": "Equipment",
+ "title": "Wedge in Ultrasonic Testing: What It Does, Wedge Angles, Types and Checks",
+ "metaTitle": "UT Wedges: Wedge Angle, Beam, Types and Checks",
+ "description": "A UT wedge is the shaped plastic block that sends sound into a part at an angle. Learn what wedge angle means, which type to use and how to spot a worn wedge.",
+ "shortDefinition": "A **wedge** in ultrasonic testing is a shaped plastic block between the transducer and the part. It tilts the incoming sound so that it refracts into the part at a set angle, usually as a 45°, 60° or 70° shear wave [1]. This lets an inspector find weld flaws and upright cracks that a straight beam would miss.",
+ "keyFacts": [
+  {
+   "label": "Purpose",
+   "value": "Sends sound into the part at a chosen angle [2]"
+  },
+  {
+   "label": "Standard angles",
+   "value": "45°, 60° and 70° [1]"
+  },
+  {
+   "label": "Marked angle refers to",
+   "value": "The beam in the part, usually steel [2]"
+  },
+  {
+   "label": "Usual material",
+   "value": "Machined plastic [3]"
+  },
+  {
+   "label": "Contour the wedge when",
+   "value": "The gap to the surface is over 0.5 mm [3]"
+  }
+ ],
+ "sections": [
+  {
+   "id": "what",
+   "h2": "What a wedge does",
+   "paragraphs": [
+    "A probe held flat on a plate sends sound straight down. That is ideal for laminations, but a crack standing upright shows the beam only its thin edge and returns almost nothing. Turn the beam to an angle and the crack and the far surface form a corner that reflects sound back to the probe [3].",
+    "The wedge provides that angle. The transducer sits on its sloping face and sends a longitudinal wave through the plastic. At the bottom face the sound refracts into the metal and changes to a shear wave. The slope is chosen to be past the first critical angle, so that only the shear wave enters [4].",
+    "The wedge also protects the transducer face from wear, holds it at a fixed position, and adds a short delay before sound enters the part. Together, transducer and wedge are called an **angle beam assembly** or angle beam probe. Some are sold as one sealed unit, and others let you swap the wedge [1]."
+   ]
+  },
+  {
+   "id": "angle",
+   "h2": "What is wedge angle? Three different meanings",
+   "paragraphs": [
+    "The phrase causes real confusion because people use it for three things."
+   ],
+   "bullets": [
+    "**Marked or nominal angle.** The beam angle in the test material, such as 60°. This is what a procedure means when it asks for a 60 degree wedge. It is correct for one material only, usually steel [2].",
+    "**Physical or incident angle.** The actual slope of the plastic. For a 60° shear beam in steel from an acrylic wedge it is about 46.7° [4]. Phased array setups ask for this one.",
+    "**Measured angle.** The beam angle found on a calibration block today, with this wedge in its present condition. Use this value for plotting.",
+    "The link between the first two is [Snell's law](/glossary/snells-law), and the [angle calculator](/tools/snells-law-angle) does the conversion."
+   ]
+  },
+  {
+   "id": "beam",
+   "h2": "What is a wedge beam?",
+   "paragraphs": [
+    "In inspection, a wedge beam is simply the angled sound beam that leaves the wedge and travels through the part. It leaves from the **beam index point**, the spot on the bottom face where the center of the beam enters the metal, normally marked on the side of the probe [4]. All surface distances are measured from there and not from the front edge of the plastic.",
+    "From the index point the beam runs down to the far wall and bounces back up. The straight run before the first bounce is called the first leg. In a 20 mm plate, a 60° beam reaches the far wall 34.6 mm in front of the index point and returns to the top surface at 69.3 mm. The [skip distance tool](/tools/skip-distance) gives these figures for any thickness and angle.",
+    "In radiotherapy, a wedge beam means something else: an X-ray treatment beam shaped by a metal wedge filter so that the dose lines tilt. There, the wedge angle describes the slope of the dose line at a reference depth [5]. If that is what you were looking for, a medical physics source will serve you better than this page."
+   ]
+  },
+  {
+   "id": "choose",
+   "h2": "Choosing between 45, 60 and 70 degrees",
+   "paragraphs": [
+    "The code or procedure often names the angle, and then there is no choice to make. When there is one, Evident's rule of thumb is higher angles for thin metal and lower angles for thick metal [1]. The reason is geometry. A steep beam in thick plate gives a very long sound path. A shallow one in thin plate leaves the probe sitting on the weld cap.",
+    "Next consider the flaw. Sound returns best when it strikes a flat reflector squarely. For lack of fusion on a weld bevel, pick the angle closest to a right angle with that bevel. For a single-V weld with a 60° included angle, each bevel face leans 30° from vertical, and a 60° beam meets it squarely."
+   ],
+   "table": {
+    "caption": "Starting points for wedge angle",
+    "head": [
+     "Marked angle",
+     "Typical use",
+     "Watch for"
+    ],
+    "rows": [
+     [
+      "45°",
+      "Thickness above about 50 mm [1]; corner cracks",
+      "Probe may not clear the weld cap on thin plate"
+     ],
+     [
+      "60°",
+      "Below about 25 mm [1], and general weld scanning",
+      "Weak response from upright faces at a corner"
+     ],
+     [
+      "70°",
+      "Below about 25 mm [1]; upper weld zones",
+      "Angle drifts most with wear and heat"
+     ],
+     [
+      "90°",
+      "Surface wave wedge for surface-breaking cracks [3]",
+      "Grease, scratches and edges also reflect"
+     ],
+     [
+      "0°",
+      "Phased array linear scans [6]",
+      "Extra echoes from the wedge itself"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "types",
+   "h2": "Types of UT wedge",
+   "paragraphs": [
+    "Shear wave wedges make up nearly all of the ones in use [3], but several variations solve specific problems."
+   ],
+   "bullets": [
+    "**Contoured.** Machined to fit a pipe or bar. Reduces couplant gaps and stray echoes.",
+    "**Longitudinal wave.** Keeps the longitudinal beam for coarse-grained metal, where its longer wavelength reduces scatter noise at some cost in sensitivity to small flaws [3]. A shear beam is present too, so interpretation needs care.",
+    "**High temperature.** Insulates the transducer. Some designs tolerate brief contact at up to 480 °C [3].",
+    "**Phased array.** Larger, with documented velocity, angle and element height that must be entered in the instrument. Many have couplant feed holes [6].",
+    "**Dual element.** Separate transmit and receive halves, which cuts wedge noise in highly scattering metal [3].",
+    "**Damped composite.** A clear insert carries the sound while the surrounding material absorbs stray reflections and resists wear [3]."
+   ]
+  },
+  {
+   "id": "material",
+   "h2": "Why wedges are made of plastic",
+   "paragraphs": [
+    "A wedge material has one essential property: its longitudinal velocity must be lower than the shear velocity of the metal being tested, or the beam cannot be bent far enough from the perpendicular [4]. Acrylic at about 2,730 m/s against steel at 3,250 m/s meets that rule [4].",
+    "Not all wedge plastics are the same speed. A published simulation of an angle beam probe uses a wedge velocity of 2,080 m/s on aluminum and gets critical angles of about 19.5° and 44.7° [7], well below the 25.6° and 60.7° calculated for acrylic at 2,730 m/s. Never assume that a wedge which looks like acrylic has acrylic's velocity; take the figure from the maker's data sheet.",
+    "Plastic has other advantages. It is easy to machine to a precise slope or curve, wears instead of scratching the part, and absorbs internal reflections. It is also closer in impedance to the couplant than metal would be.",
+    "The drawbacks are wear and heat. As plastic warms, its velocity falls and the beam in the metal becomes steeper [3]. Attenuation matters too. In Evident's trials of a heat-resistant wedge plastic, 5 MHz probes shifted down to about 4 MHz at room temperature, and the company advised against using higher frequencies with that wedge [8]."
+   ]
+  },
+  {
+   "id": "contour",
+   "h2": "When does a wedge need contouring?",
+   "paragraphs": [
+    "A flat wedge on a pipe touches along a line. The rest of the face hangs over a gap filled with couplant, which weakens the beam and adds noise. The guideline quoted from the IIW handbook is to contour whenever that gap exceeds 0.5 mm. As a formula, contour when the part radius is less than W² ÷ 4, with both in millimeters, where W is the wedge dimension across the curve [3].",
+    "**Worked example.** A wedge 25 mm across gives 25² ÷ 4 = 156 mm. Any pipe with a radius below 156 mm, or about 312 mm diameter, calls for a contoured wedge. Swap to a wedge 12 mm across and the limit falls to 36 mm radius. A smaller wedge is often the cheaper answer.",
+    "Contouring removes plastic, so it shortens the path and can shift the index point. Recalibrate after it is done, and keep the contoured wedge for that diameter. The IAEA manual says calibration should be done with the same contact wedges used in the examination [4]."
+   ],
+   "table": {
+    "caption": "Part radius below which contouring is advised (calculated from the 0.5 mm gap rule)",
+    "head": [
+     "Wedge dimension across the curve",
+     "Radius limit",
+     "Diameter limit"
+    ],
+    "rows": [
+     [
+      "10 mm",
+      "25 mm",
+      "50 mm"
+     ],
+     [
+      "12 mm",
+      "36 mm",
+      "72 mm"
+     ],
+     [
+      "20 mm",
+      "100 mm",
+      "200 mm"
+     ],
+     [
+      "25 mm",
+      "156 mm",
+      "312 mm"
+     ],
+     [
+      "40 mm",
+      "400 mm",
+      "800 mm"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "delay",
+   "h2": "Wedge delay and zero offset",
+   "paragraphs": [
+    "Sound spends time in the plastic before it reaches the metal. If that time is left in, every reflector is reported too deep. The IAEA manual describes using the delay control to make the time base wait for exactly the time the sound spends in the plastic [4].",
+    "The effect is large. Suppose the path inside an acrylic wedge is 15 mm. The round trip takes 30 ÷ 2,730 m/s, or 11.0 microseconds. At the shear velocity of steel, that is the same as about 18 mm of metal path. A two-point calibration on known radii removes it by solving for velocity and zero together.",
+    "Because the delay depends on that wedge, changing the wedge means recalibrating, even if the new one has the same part number."
+   ]
+  },
+  {
+   "id": "wear",
+   "h2": "Wedge wear and wedge error",
+   "paragraphs": [
+    "Wedges are consumables. Scanning on rough steel removes plastic, and hand pressure usually removes more from one end than the other. A worn heel or toe tilts the whole assembly. By calculation, one degree of tilt changes a 70° beam by about two degrees.",
+    "The resulting wedge error shows up as flaws plotted at the wrong depth, a moved index point, or an echo that will not match the drawing. Colorado DOT's bridge weld procedure sets a useful benchmark: after each eight hours of use, the contact face must be flat within 0.005 inch, the index point must be verified, and the measured angle must be within 2 degrees of nominal [9]. Other procedures set their own intervals.",
+    "Internal reflections are the other check. With the probe lifted off the block and gain raised by 20 dB, the same procedure requires the screen beyond half an inch of sound path to stay below reference level [9]. A wedge that fails this will produce echoes that look like flaws."
+   ],
+   "bullets": [
+    "Look for scratches, chips, rounded edges and a rocking contact face.",
+    "Check for dried couplant or air bubbles between transducer and wedge. This joint is often forgotten.",
+    "Tighten the screws evenly. A loose transducer changes the angle.",
+    "Give each wedge an ID and log it in an [equipment tracker](/free-tools/equipment-tracker) with its last measured angle."
+   ]
+  },
+  {
+   "id": "other",
+   "h2": "Other wedges in NDT: step and tapered blocks",
+   "paragraphs": [
+    "The word also describes calibration pieces. A **step wedge** is a metal block with several known thicknesses, used to set up thickness gauges. A **tapered wedge** changes thickness evenly along its length [10]. Radiographers use stepped pieces as well, to compare film or detector response over a range of thicknesses.",
+    "None of these produces an angled beam. When ordering or writing a procedure, say angle beam wedge or step wedge so that nobody has to guess. See [calibration blocks](/glossary/calibration-block) for the metal versions."
+   ]
+  },
+  {
+   "id": "buy",
+   "h2": "What to specify when ordering a wedge",
+   "paragraphs": [
+    "Most wrong deliveries come from one missing detail. Send the supplier the following."
+   ],
+   "bullets": [
+    "Transducer model, element size and connector or screw pattern.",
+    "Beam angle wanted, wave type, and the material it applies to. Wedges for aluminum are stocked separately from those for steel [3].",
+    "Part diameter and scan direction, if a contour is needed. Axial and circumferential contours are different.",
+    "Highest surface temperature and contact time.",
+    "Need for couplant feed, wear pins or encoder mounting.",
+    "For phased array, a data sheet with velocity, wedge angle and first element height."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is a wedge in ultrasonic testing?",
+   "a": "A shaped plastic block that holds the transducer at a slope so that sound enters the part at an angle, usually as a shear wave [2]."
+  },
+  {
+   "q": "What does the angle on a wedge mean?",
+   "a": "It is the beam angle in the material the wedge was designed for, usually steel [2]. It is not the slope of the plastic."
+  },
+  {
+   "q": "What is the difference between a wedge and a delay line?",
+   "a": "A wedge tilts the beam. A delay line keeps it straight and separates the transmit pulse from echoes near the surface."
+  },
+  {
+   "q": "Can I use a steel wedge on aluminum?",
+   "a": "Only if you correct for the new angle. A 60° steel wedge gives about 56.5° in aluminum by Snell's law. Confirm it on an aluminum block."
+  },
+  {
+   "q": "Do I need couplant between the transducer and wedge?",
+   "a": "Yes. Air in that joint blocks sound just as it does under the wedge. Renew the film if it dries out."
+  },
+  {
+   "q": "How often should a wedge be checked?",
+   "a": "As the procedure states. One state bridge procedure checks flatness, index point and angle after every eight hours of use [9]."
+  },
+  {
+   "q": "How do I know a wedge is worn out?",
+   "a": "The measured angle or index point is out of tolerance, the face rocks on a flat block, or internal noise has risen. Refinish or replace it and then recalibrate."
+  }
+ ],
+ "references": [
+  {
+   "title": "Evident: Angle beam probe selection",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/angle-beam-probe-selection"
+  },
+  {
+   "title": "NDE-Ed (Iowa State University): Transducer types",
+   "url": "https://www.nde-ed.org/NDETechniques/Ultrasonics/EquipmentTrans/transducertypes.xhtml"
+  },
+  {
+   "title": "Evident: An introduction to angle beam assemblies",
+   "url": "https://ims.evidentscientific.com/en/learn/white-papers/an-introduction-to-angle-beam-assemblies"
+  },
+  {
+   "title": "IAEA Training Course Series No. 67: Manual for Ultrasonic Testing at Level 2 (2018)",
+   "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TCS-67web.pdf"
+  },
+  {
+   "title": "Reports of Practical Oncology and Radiotherapy: calculating wedge filter angles",
+   "url": "https://journals.viamedica.pl/rpor/article/download/73028/53119"
+  },
+  {
+   "title": "Evident: Phased array wedges",
+   "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/transducers/pa-definitions/wedges"
+  },
+  {
+   "title": "COMSOL Application Library: Angle beam nondestructive testing",
+   "url": "https://doc.comsol.com/6.4/doc/com.comsol.help.models.aco.angle_beam_ndt/models.aco.angle_beam_ndt.pdf"
+  },
+  {
+   "title": "Evident: Phased array wedge for high-temperature parts up to 150 °C",
+   "url": "https://ims.evidentscientific.com/en/applications/ultrasonic-phased-array-wedge-for-inspecting-high-temperature-parts-up-to-150c"
+  },
+  {
+   "title": "Colorado Department of Transportation: QAP 5951, ultrasonic inspection procedure for butt welds (2018)",
+   "url": "https://www.codot.gov/programs/bridge/bridge-manuals/quality-assurance-procedures/qap_5951_2018_09.pdf/@@download/file/QAP%205951%202018%2009.pdf"
+  },
+  {
+   "title": "NDE-Ed (Iowa State University): Calibration methods",
+   "url": "https://www.nde-ed.org/NDETechniques/Ultrasonics/CalibrationMeth/calibrationmethods.xhtml"
+  }
+ ],
+ "related": [
+  {
+   "label": "Snell's law",
+   "href": "/glossary/snells-law"
+  },
+  {
+   "label": "Angle beam testing",
+   "href": "/glossary/angle-beam-testing"
+  },
+  {
+   "label": "Probe types",
+   "href": "/glossary/probe"
+  },
+  {
+   "label": "Shear wave",
+   "href": "/glossary/shear-wave"
+  },
+  {
+   "label": "Snell's law calculator",
+   "href": "/tools/snells-law-angle"
+  },
+  {
+   "label": "Calibration block",
+   "href": "/glossary/calibration-block"
+  }
+ ]
+}
