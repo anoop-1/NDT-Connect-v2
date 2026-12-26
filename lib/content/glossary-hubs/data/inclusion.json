@@ -6,7 +6,7 @@
  "title": "Inclusion in Welding and Metals: Meaning, Types, Causes and How NDT Finds It",
  "metaTitle": "Inclusion in Welding and Metals: Meaning and Types",
  "description": "An inclusion is foreign material trapped in a weld, casting or steel. Slag, tungsten, oxide, sand and sulfide types, X-ray appearance and code limits.",
- "shortDefinition": "An **inclusion** is a piece of foreign material trapped inside solid metal. In a weld it may be slag, oxide or tungsten; in a casting, sand or dross; in rolled steel, microscopic oxides and sulfides [1][2][3]. An inclusion is a type of discontinuity. It becomes a defect only when its size, number or position exceeds the limits of the governing code [4].",
+ "shortDefinition": "An **inclusion** is a piece of foreign material trapped inside solid metal. In a weld it may be slag, oxide or tungsten; in a casting, sand or dross; in rolled steel, microscopic oxides and sulfides [1][2]. An inclusion is a type of discontinuity. It becomes a defect only when its size, number or position exceeds the limits of the governing code [3].",
  "keyFacts": [
   {
    "label": "Simple meaning",
@@ -18,19 +18,19 @@
   },
   {
    "label": "Casting types",
-   "value": "Sand inclusions and dross, both nonmetallic oxides [2]"
+   "value": "Sand inclusions and dross, both nonmetallic oxides [1]"
   },
   {
    "label": "Steel types",
-   "value": "Manganese sulfides, silicates and oxides are common indigenous inclusions [3]"
+   "value": "Manganese sulfides, silicates and oxides are common indigenous inclusions [2]"
   },
   {
    "label": "On a radiograph",
-   "value": "Lighter if denser than the metal (tungsten); darker if less dense (slag, oxide, sand) [1][2]"
+   "value": "Lighter if denser than the metal (tungsten); darker if less dense (slag, oxide, sand) [1]"
   },
   {
    "label": "Always rejectable?",
-   "value": "No. The code or purchase specification sets the limit [4]"
+   "value": "No. The code or purchase specification sets the limit [3]"
   }
  ],
  "sections": [
@@ -39,7 +39,7 @@
    "h2": "What an inclusion is, in plain terms",
    "paragraphs": [
     "An inclusion is matter that does not belong in the metal but was sealed in when the metal solidified. If you met this as a multiple-choice question, the answer is the option describing **little bits of foreign material trapped in the weld**. A row of gas cavities is [porosity](/glossary/porosity), a groove beside the weld is [undercut](/glossary/undercut), and an unfilled part of the joint is incomplete penetration or underfill.",
-    "The word covers two very different scales. Weld and casting inclusions are usually large enough to appear individually on a radiograph or an ultrasonic screen. Inclusions in wrought steel are often microscopic, are present in very large numbers, and are measured by metallography. Researchers at the Colorado School of Mines describe them as inherent to steel because of how steel is made [3]. So \"inclusion\" on a mill certificate and \"inclusion\" on a weld report rarely mean the same thing."
+    "The word covers two very different scales. Weld and casting inclusions are usually large enough to appear individually on a radiograph or an ultrasonic screen. Inclusions in wrought steel are often microscopic, are present in very large numbers, and are measured by metallography. Researchers at the Colorado School of Mines describe them as inherent to steel because of how steel is made [2]. So \"inclusion\" on a mill certificate and \"inclusion\" on a weld report rarely mean the same thing."
    ]
   },
   {
@@ -58,7 +58,7 @@
     "rows": [
      [
       "Slag (weld)",
-      "Flux residue left between beads or at the sidewall [5]",
+      "Flux residue left between beads or at the sidewall [4]",
       "Dark, jagged, uneven shapes or lines along the joint [1]"
      ],
      [
@@ -73,17 +73,17 @@
      ],
      [
       "Sand and dross (casting)",
-      "Broken mold or core wall, or melt oxides not skimmed off [2]",
-      "Irregular dark blotches [2]"
+      "Broken mold or core wall, or melt oxides not skimmed off [1]",
+      "Irregular dark blotches [1]"
      ],
      [
       "Indigenous (steel)",
-      "Deoxidation additions and reactions during steelmaking [3]",
+      "Deoxidation additions and reactions during steelmaking [2]",
       "Usually too fine for radiography; rated under a microscope"
      ],
      [
       "Exogenous (steel)",
-      "Entrained slag, refractory or mold powder [3]",
+      "Entrained slag, refractory or mold powder [2]",
       "Varies; can be large enough for ultrasonic detection"
      ]
     ]
@@ -93,39 +93,39 @@
    "id": "weld",
    "h2": "Inclusions in welding: causes by process",
    "paragraphs": [
-    "In flux-shielded welding the usual culprit is slag. TWI links slag inclusions mainly to manual metal arc, flux-cored and submerged arc welding, while noting that they can also occur in MIG welding. They form when neighboring beads overlap poorly and leave a pocket, and the next pass does not melt the slag out [5]. Our separate [slag inclusion guide](/glossary/slag-inclusion) covers flux types, bead shape and repair in detail.",
+    "In flux-shielded welding the usual culprit is slag. TWI links slag inclusions mainly to manual metal arc, flux-cored and submerged arc welding, while noting that they can also occur in MIG welding. They form when neighboring beads overlap poorly and leave a pocket, and the next pass does not melt the slag out [4]. Our separate [slag inclusion guide](/glossary/slag-inclusion) covers flux types, bead shape and repair in detail.",
     "TIG welding uses no flux, so slag from the process is not expected. The inclusion to look for is tungsten, which is entrapped when the welding procedure is not followed properly [1]. Because tungsten is denser than steel or aluminum it shows up bright on film, the opposite of nearly every other weld discontinuity.",
-    "Oxide inclusions matter most on aluminum, where oxide on the surface being welded can be carried into the pool [1]. Cleaning the joint immediately before welding and keeping the gas shield intact are the practical controls."
+    "Oxide inclusions matter most on aluminum, where oxide is often visible on the surface being welded [1]. Cleaning the joint immediately before welding and keeping the gas shield intact are the practical controls."
    ]
   },
   {
    "id": "casting",
    "h2": "Inclusions in castings",
    "paragraphs": [
-    "Casting inclusions come from the mold or from the melt. The nondestructive evaluation course at Iowa State University describes sand inclusions and dross as nonmetallic oxides from disintegrated mold or core walls, or from oxides that were not skimmed before pouring. It lists control of the melt, proper holding time in the ladle and skimming during the pour as the remedies [2].",
-    "The same source makes a point that catches new film readers. A casting inclusion may be more or less dense than the surrounding alloy, so it can appear lighter **or** darker, and the lighter type is more common in light-metal castings [2]. Never assume that a bright spot is harmless or that it must be a film artifact.",
-    "Acceptance is often agreed by comparing the production image with reference radiographs graded by severity. Researchers from the University of Iowa and the Steel Founders' Society of America criticize this as subjective, because neighboring severity levels look alike, and describe such references as workmanship standards that are not tied to performance [6]. If a casting is critical, agree the class and the areas to be examined in the purchase order."
+    "Casting inclusions come from the mold or from the melt. The US Air Force inspection manual describes sand inclusions and dross as nonmetallic oxides from disintegrated mold or core walls, or from oxides that were not skimmed before pouring. It lists control of the melt, proper holding time in the ladle and skimming during the pour as the remedies [1].",
+    "The same source makes a point that catches new film readers. A casting inclusion may be more or less dense than the surrounding alloy, so it can appear lighter **or** darker, and the lighter type is more common in light-metal castings [1]. Never assume that a bright spot is harmless or that it must be a film artifact.",
+    "Acceptance is often agreed by comparing the production image with reference radiographs graded by severity. Researchers from the University of Iowa and the Steel Founders' Society of America criticize this as subjective, because neighboring severity levels look alike, and describe such references as workmanship standards that are not tied to performance [5]. If a casting is critical, agree the class and the areas to be examined in the purchase order."
    ]
   },
   {
    "id": "steel",
    "h2": "Non-metallic inclusions in steel",
    "paragraphs": [
-    "Indigenous inclusions result from deliberate additions and chemical reactions in the melt. Exogenous inclusions come from foreign material introduced by accident [3]. FAA guidance groups inclusions with inherent flaws, meaning those formed at first solidification, and attributes them to slag, oxides and sulfides left by incomplete refining or incomplete mixing of deoxidizers [7].",
-    "Rolling changes their shape. Hard oxides such as alumina have little plasticity at hot-working temperature, so clusters break up into strings of particles. Softer manganese sulfides and silicates stretch in the rolling direction [3]. The resulting stringers explain why plate properties differ with direction, and why a [lamination](/glossary/lamination) check and an inclusion rating answer different questions."
+    "Indigenous inclusions result from deliberate additions and chemical reactions in the melt. Exogenous inclusions come from foreign material introduced by accident [2]. FAA guidance groups inclusions with inherent flaws, meaning those formed at first solidification, and attributes them to slag, oxides and sulfides left by incomplete refining or incomplete mixing of deoxidizers [6].",
+    "Rolling changes their shape. Hard oxides such as alumina have little plasticity at hot-working temperature, so clusters break up into strings of particles. Softer manganese sulfides and silicates stretch in the rolling direction [2]. The resulting stringers explain why plate properties differ with direction, and why a [lamination](/glossary/lamination) check and an inclusion rating answer different questions."
    ]
   },
   {
    "id": "analysis",
    "h2": "Inclusion analysis: how steel cleanliness is rated",
    "paragraphs": [
-    "Inclusion analysis normally means a metallographic rating, not an NDT scan. In the widely used E45 microscopic methods, a polished, unetched section cut along the working direction is compared with standard charts. Inclusions are sorted into Type A (sulfide), Type B (alumina), Type C (silicate) and Type D (globular oxide), each split into thin and heavy series [8].",
-    "The method letter changes the answer. Method A reports the worst field found for each type, while Method D scores every field and shows the whole distribution [9]. The microscopic methods sort by shape and appearance, do not measure chemistry, and are not intended for exogenous inclusions from slag or refractory. Where origin is in doubt, microanalysis such as energy dispersive spectroscopy is used. Acceptance limits come from the product specification or an agreement [8]."
+    "Inclusion analysis normally means a metallographic rating, not an NDT scan. In the widely used E45 microscopic methods, a polished, unetched section cut along the working direction is compared with standard charts. Inclusions are sorted into Type A (sulfide), Type B (alumina), Type C (silicate) and Type D (globular oxide), each split into thin and heavy series [7].",
+    "The method letter changes the answer. Method A reports the worst field found for each type, while Method D scores every field and shows the whole distribution [8]. The microscopic methods sort by shape and appearance, do not measure chemistry, and are not intended for exogenous inclusions from slag or refractory. Where origin is in doubt, microanalysis such as energy dispersive spectroscopy is used. Acceptance limits come from the product specification or an agreement [7]."
    ],
    "bullets": [
     "State the method letter and standard edition on the purchase order.",
     "State the limit for each inclusion type and for both thin and heavy series.",
-    "Ask how the specimen was prepared, since stains, scratches and pits can look like inclusions [8].",
+    "Ask how the specimen was prepared, since stains, scratches and pits can look like inclusions [7].",
     "Ask for microanalysis only when origin matters, such as a failure investigation."
    ]
   },
@@ -133,24 +133,24 @@
    "id": "effect",
    "h2": "Why inclusions matter: fatigue, toughness and hydrogen",
    "paragraphs": [
-    "An inclusion interrupts the metal and concentrates stress. In ductile fracture, inclusions are prominent sites where voids start. In fatigue, the largest ones control crack nucleation, particularly in high-strength steels, and the critical inclusion size falls as strength rises [3]. A stringer that is harmless in a mild steel bracket may be unacceptable in a bearing or gear.",
-    "Type matters as well as size. Inclusions that deform with the steel are less likely to separate from it, and separation is part of how a fatigue crack starts [3]. Large hard oxides are therefore a particular concern in bearing steels, where they control rolling contact fatigue [8].",
-    "In pipeline steel exposed to wet hydrogen sulfide, hydrogen collects at inclusions, recombines as gas and can start hydrogen-induced cracks, often along the plate centerline [3]. This is why sour-service plate is ordered with tight control of inclusion shape and segregation."
+    "An inclusion interrupts the metal and concentrates stress. In ductile fracture, inclusions are prominent sites where voids start. In fatigue, the largest ones control crack nucleation, particularly in high-strength steels, and the critical inclusion size falls as strength rises [2]. A stringer that is harmless in a mild steel bracket may be unacceptable in a bearing or gear.",
+    "Type matters as well as size. Inclusions that deform with the steel are less likely to separate from it, and separation is part of how a fatigue crack starts [2]. Large hard oxides are therefore a particular concern in bearing steels, where they control rolling contact fatigue [7].",
+    "In pipeline steel exposed to wet hydrogen sulfide, hydrogen collects at inclusions, recombines as gas and can start hydrogen-induced cracks, often along the plate centerline [2]. This is why sour-service plate is ordered with tight control of inclusion shape and segregation."
    ]
   },
   {
    "id": "wanted",
    "h2": "When inclusions are intentional",
    "paragraphs": [
-    "Not every inclusion is undesirable. Magnaflux notes that lead or sulfur is added to some steels on purpose because the resulting inclusions break up chips and extend tool life. Magnetic particle testing of these free-machining grades can show alarming patterns that have no significance as defects, although such steels should not be used for highly stressed or fatigue-loaded parts [10].",
-    "An **undesirable inclusion** is therefore one that breaches the specification or sits where it can start a crack: at or just below a highly stressed surface, in a bearing race, or clustered in a load-bearing weld. Magnaflux says that finely divided, evenly distributed non-metallic matter does not usually injure the steel, while large stringers at the surface of a highly stressed part may lead to fatigue cracking [10]."
+    "Not every inclusion is undesirable. Magnaflux notes that lead or sulfur is added to some steels on purpose because the resulting inclusions break up chips and extend tool life. Magnetic particle testing of these free-machining grades can show alarming patterns that have no significance as defects, although such steels should not be used for highly stressed or fatigue-loaded parts [9].",
+    "An **undesirable inclusion** is therefore one that breaches the specification or sits where it can start a crack: at or just below a highly stressed surface, in a bearing race, or clustered in a load-bearing weld. Magnaflux says that finely divided, evenly distributed non-metallic matter does not usually injure the steel, while large stringers at the surface of a highly stressed part may lead to fatigue cracking [9]."
    ]
   },
   {
    "id": "detect",
    "h2": "Which NDT method finds inclusions",
    "paragraphs": [
-    "FAA guidance explains why [radiographic testing](/methods/radiographic-testing) suits this job: discontinuities with measurable thickness in all directions, such as voids and inclusions, can be detected if they are not too small relative to section thickness. As a general guide, a feature needs about a 2 percent difference in radiation absorption to show. Minute inclusions in wrought material may be missed [7]."
+    "FAA guidance explains why [radiographic testing](/methods/radiographic-testing) suits this job: discontinuities with measurable thickness in all directions, such as voids and inclusions, can be detected if they are not too small relative to section thickness. As a general guide, a feature needs about a 2 percent difference in radiation absorption to show. Minute inclusions in wrought material may be missed [6]."
    ],
    "table": {
     "caption": "Method choice for inclusions",
@@ -163,7 +163,7 @@
      [
       "Radiography",
       "Slag, tungsten, sand and dross; shows shape and density",
-      "No depth from a single view; tiny inclusions missed [7]"
+      "No depth from a single view; tiny inclusions missed [6]"
      ],
      [
       "Ultrasonic testing",
@@ -172,8 +172,8 @@
      ],
      [
       "Magnetic particle",
-      "Stringers at or near the surface of ferromagnetic steel [10]",
-      "Ferromagnetic materials only [7]"
+      "Stringers at or near the surface of ferromagnetic steel [9]",
+      "Ferromagnetic materials only [6]"
      ],
      [
       "Penetrant",
@@ -182,7 +182,7 @@
      ],
      [
       "Metallography",
-      "Cleanliness rating of wrought steel [8]",
+      "Cleanliness rating of wrought steel [7]",
       "Destructive; samples only the polished plane"
      ]
     ]
@@ -192,9 +192,9 @@
    "id": "example",
    "h2": "Worked example: judging slag inclusions on a pipeline weld",
    "paragraphs": [
-    "The 1999 edition of API 1104, readable in full online, shows how a code turns an inclusion into an accept or reject decision. For pipe of 2.375 in. outside diameter or larger, elongated slag is a defect if one indication is longer than 2 in., if the total exceeds 2 in. in any continuous 12 in. of weld, or if the width exceeds 1/16 in. Elongated and isolated slag together may not exceed 8 percent of the weld length [4].",
+    "The 1999 edition of API 1104, readable in full online, shows how a code turns an inclusion into an accept or reject decision. For pipe of 2.375 in. outside diameter or larger, elongated slag is a defect if one indication is longer than 2 in., if the total exceeds 2 in. in any continuous 12 in. of weld, or if the width exceeds 1/16 in. Elongated and isolated slag together may not exceed 8 percent of the weld length [3].",
     "Take a girth weld on 14 in. pipe, about 44 in. around. The film shows two slag lines, 1.25 in. and 0.5 in. long, each 1/32 in. wide, in the same 12 in. of weld. The total is 1.75 in., under both the 2 in. limit and the 8 percent limit of about 3.5 in. The slag passes these criteria. Add a third 0.5 in. line in that 12 in. and the total becomes 2.25 in., which is a defect.",
-    "Two cautions apply. The same standard lets the company reject a weld that appears to pass if it believes the depth of an imperfection may be harmful [4]. And newer editions exist, so use the one named in your contract. The [API 1104 overview](/standards/api-1104) gives more background."
+    "Two cautions apply. The same standard lets the company reject a weld that appears to pass if it believes the depth of an imperfection may be harmful [3]. And newer editions exist, so use the one named in your contract. The [API 1104 overview](/standards/api-1104) gives more background."
    ]
   },
   {
@@ -202,7 +202,7 @@
    "h2": "How to report an inclusion",
    "paragraphs": [
     "A useful report entry lets someone who never saw the film or screen reach the same decision. Name the type only if the evidence supports it. \"Elongated slag, 1.25 in. long\" is a statement about cause; \"linear indication, 1.25 in. long, cause not determined\" is the honest wording when the image could also be lack of fusion. Slag and incomplete fusion often occur together at the sidewall, because the same poor bead shape encourages both.",
-    "API 1104 uses the maximum dimension of a slag indication as its length, and treats two parallel slag lines about a root-bead width apart as one indication unless either is wider than 1/32 in. [4]. Small counting rules like these change results, so note which one you applied. When the type is in doubt, the standard allows verification by another NDT method for surface and ultrasonic indications [4]."
+    "API 1104 uses the maximum dimension of a slag indication as its length, and treats two parallel slag lines about a root-bead width apart as one indication unless either is wider than 1/32 in. [3]. Small counting rules like these change results, so note which one you applied. When the type is in doubt, the standard allows verification by another NDT method for surface and ultrasonic indications [3]."
    ],
    "bullets": [
     "Weld or part number, and distance from a marked datum.",
@@ -219,12 +219,12 @@
     "Prevention is cheaper than repair, because removing a buried inclusion means excavating sound metal, rewelding and testing again. The controls below follow the source of each type."
    ],
    "bullets": [
-    "Remove all slag before the next run by grinding, chipping or wire brushing [5].",
-    "Shape beads smoothly, with enough overlap that no pocket is left [5].",
-    "Avoid sidewall undercut, which makes slag hard to remove [5].",
+    "Remove all slag before the next run by grinding, chipping or wire brushing [4].",
+    "Shape beads smoothly, with enough overlap that no pocket is left [4].",
+    "Avoid sidewall undercut, which makes slag hard to remove [4].",
     "In TIG welding, keep the electrode out of the pool and use a suitable size and current.",
     "Clean aluminum oxide from the joint shortly before welding.",
-    "In the foundry, control ladle holding time and skim the melt [2].",
+    "In the foundry, control ladle holding time and skim the melt [1].",
     "For critical steel, specify cleanliness in the order rather than relying on incoming NDT."
    ]
   }
@@ -236,7 +236,7 @@
   },
   {
    "q": "What is an undesirable or defective inclusion?",
-   "a": "One that exceeds the size, length, number or location limits in the governing code or specification. Below those limits it is an acceptable discontinuity [4]."
+   "a": "One that exceeds the size, length, number or location limits in the governing code or specification. Below those limits it is an acceptable discontinuity [3]."
   },
   {
    "q": "Is an inclusion the same as porosity?",
@@ -244,7 +244,7 @@
   },
   {
    "q": "What is the difference between an inclusion and a slag inclusion?",
-   "a": "Slag is one type of inclusion. Tungsten, oxides, sand and sulfides are others [1][2][3]."
+   "a": "Slag is one type of inclusion. Tungsten, oxides, sand and sulfides are others [1][2]."
   },
   {
    "q": "Why does a tungsten inclusion look white on an X-ray?",
@@ -256,21 +256,17 @@
   },
   {
    "q": "What is inclusion analysis?",
-   "a": "A laboratory rating of the non-metallic inclusions in steel, commonly to ASTM E45, which sorts them into sulfide, alumina, silicate and globular oxide types [8]."
+   "a": "A laboratory rating of the non-metallic inclusions in steel, commonly to ASTM E45, which sorts them into sulfide, alumina, silicate and globular oxide types [7]."
   },
   {
    "q": "Are inclusions in steel always bad?",
-   "a": "No. Fine, evenly spread inclusions usually do little harm, and some are added deliberately to improve machinability [10]."
+   "a": "No. Fine, evenly spread inclusions usually do little harm, and some are added deliberately to improve machinability [9]."
   }
  ],
  "references": [
   {
-   "title": "Iowa State University Center for NDE, Radiograph Interpretation: Welds",
-   "url": "https://www.nde-ed.org/NDETechniques/Radiography/TechCalibrations/RadiographInterp.xhtml"
-  },
-  {
-   "title": "Iowa State University Center for NDE, Radiograph Interpretation: Castings",
-   "url": "https://www.nde-ed.org/NDETechniques/Radiography/TechCalibrations/RadiographInterp_Castings.xhtml"
+   "title": "US Air Force T.O. 33B-1-1 / TM 1-1500-335-23, Nondestructive Inspection Methods: Interpretation of radiographs",
+   "url": "https://content.ndtsupply.com/media/Radiography-USAF-Tech-Manual%20Part%20C.pdf"
   },
   {
    "title": "Findley and Damm, The Effects of Non-Metallic Inclusions on Mechanical Properties and Performance of Steel (Colorado School of Mines)",

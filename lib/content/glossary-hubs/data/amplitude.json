@@ -6,11 +6,11 @@
  "title": "Amplitude: Definition, Units and What It Means in Sound and Ultrasonic Testing",
  "metaTitle": "What Is Amplitude? Definition, Units and Examples",
  "description": "Amplitude is the maximum displacement of a wave from rest. Its units for sound, vibration and signals, and how inspectors read echo amplitude in % FSH and dB.",
- "shortDefinition": "**Amplitude** is the maximum distance a wave moves from its rest position, so it describes how strong the wave is [1]. Its unit depends on the wave: meters for displacement, pascals for sound pressure [3] and volts for electrical signals. In ultrasonic testing it is the height of an echo, given as a percentage of full screen height [4].",
+ "shortDefinition": "**Amplitude** is the maximum distance a wave moves from its rest position, so it describes how strong the wave is [1]. Its unit depends on the wave: meters for displacement, pascals for sound pressure [1] and volts for electrical signals. In ultrasonic testing it is the height of an echo, given as a percentage of full screen height [4].",
  "keyFacts": [
   {
    "label": "Definition",
-   "value": "Maximum displacement from equilibrium [1]"
+   "value": "Greatest displacement from the resting state [1]"
   },
   {
    "label": "Unit",
@@ -18,7 +18,7 @@
   },
   {
    "label": "In sound",
-   "value": "Pressure amplitude, in pascals [3]"
+   "value": "Pressure amplitude, in pascals [1]"
   },
   {
    "label": "In ultrasonic testing",
@@ -34,9 +34,9 @@
    "id": "definition",
    "h2": "Amplitude definition in plain words",
    "paragraphs": [
-    "Every wave moves something away from its resting position and back again. Amplitude is how far it goes from rest to the peak. OpenStax defines it as the maximum displacement of the medium from equilibrium [1]. On a drawing of a wave it is the height from the center line to the top of a crest, not the full height from trough to crest.",
+    "Every wave moves something away from its resting position and back again. Amplitude is how far it goes from rest to the peak. An Indiana University acoustics text describes it as how far a medium is displaced, or disturbed at most, from its resting state [1]. On a drawing of a wave it is the height from the center line to the top of a crest, not the full height from trough to crest.",
     "The full trough-to-crest height is called **peak-to-peak** amplitude, and for a symmetrical wave it is twice the amplitude. Some fields use it by default, so check which is meant when you read a value.",
-    "Amplitude tells you how strong the disturbance is. It does not tell you how fast the wave travels or how often it repeats. The size of a disturbance is independent of its speed [2], and frequency is a separate property."
+    "Amplitude tells you how strong the disturbance is. It does not tell you how fast the wave travels or how often it repeats. Wave speed is worked out from frequency and wavelength [2]. Amplitude does not appear in that formula at all."
    ]
   },
   {
@@ -59,12 +59,12 @@
      [
       "Water wave, string, vibration",
       "Position",
-      "Meters, centimeters or millimeters [1]"
+      "Meters, centimeters or millimeters"
      ],
      [
       "Sound in air",
       "Pressure",
-      "Pascals (Pa) [3]"
+      "Pascals (Pa) [1]"
      ],
      [
       "Ultrasound echo at the probe",
@@ -88,10 +88,10 @@
    "id": "sound",
    "h2": "What is amplitude in sound?",
    "paragraphs": [
-    "In sound, amplitude is the size of the pressure change above and below normal air pressure. OpenStax calls it pressure amplitude: half the difference between the highest and lowest pressure in the wave, in pascals [3]. Bigger pressure swings carry more energy, and we generally hear them as louder.",
+    "In sound, amplitude is the size of the pressure change above and below normal air pressure. It is normally given in pascals and measured from the resting pressure to one extreme, not from peak to peak [1]. Bigger pressure swings carry more energy, and we generally hear them as louder.",
     "Intensity, the power passing through each square meter, goes with the square of pressure amplitude [3]. Double the amplitude and the intensity is four times greater.",
-    "**Worked example from OpenStax.** A sound in air with a pressure amplitude of 0.656 Pa has an intensity of about 5.04 × 10⁻⁴ W/m², which is a sound intensity level of 87 dB [3]. The pressure change is tiny next to atmospheric pressure of about 101,000 Pa, yet the sound is loud.",
-    "Loudness is not quite the same thing. The ear responds differently at different pitches, so two sounds of equal intensity can seem unequal [5]. Amplitude is a measurement; loudness is a perception."
+    "**Worked example.** The quietest 1 kHz tone people can hear is about 20 millionths of a pascal, and normal conversation can reach about 0.2 Pa [1]. That is 10,000 times more pressure. Every tenfold step in pressure is 20 dB [20], so the gap is 80 dB. Yet 0.2 Pa is still tiny next to normal air pressure of about 100,000 Pa [1].",
+    "Loudness is not quite the same thing. Loudness is how strong a sound seems to us, and it depends on how sensitive the ear is to the frequencies in the sound [5]. Amplitude is a measurement; loudness is a perception."
    ]
   },
   {
@@ -268,7 +268,7 @@
  "faqs": [
   {
    "q": "What is amplitude?",
-   "a": "The maximum displacement of a wave from its rest position [1]. In simple terms, it is the height of the wave from the center line to the peak."
+   "a": "The furthest a wave moves from its rest position [1]. In simple terms, it is the height of the wave from the center line to the peak."
   },
   {
    "q": "What is amplitude and its unit?",
@@ -276,7 +276,7 @@
   },
   {
    "q": "What is amplitude of sound?",
-   "a": "The size of the pressure change in a sound wave, measured in pascals [3]. Larger amplitude usually sounds louder."
+   "a": "The size of the pressure change in a sound wave, measured in pascals [1]. Larger amplitude usually sounds louder."
   },
   {
    "q": "Is amplitude measured in decibels?",
@@ -301,24 +301,24 @@
  ],
  "references": [
   {
-   "title": "OpenStax University Physics Volume 1: Traveling waves",
-   "url": "https://openstax.org/books/university-physics-volume-1/pages/16-1-traveling-waves"
+   "title": "Indiana University, Introduction to Computer Music: What is amplitude? (page 2)",
+   "url": "https://cmtext.com/acoustics/chapter1_amplitude2.php"
   },
   {
-   "title": "OpenStax College Physics 2e: Waves",
-   "url": "https://openstax.org/books/college-physics-2e/pages/16-9-waves"
+   "title": "HyperPhysics (Georgia State University): Traveling wave relationship",
+   "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/wavrel.html"
   },
   {
-   "title": "OpenStax College Physics 2e: Sound intensity and sound level",
-   "url": "https://openstax.org/books/college-physics-2e/pages/17-3-sound-intensity-and-sound-level"
+   "title": "Indiana University, Introduction to Computer Music: Power and intensity",
+   "url": "https://cmtext.com/acoustics/chapter1_amplitude3.php"
   },
   {
    "title": "Evident: Glossary of flaw detection terms",
    "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/glossary"
   },
   {
-   "title": "OpenStax College Physics 2e: Hearing",
-   "url": "https://openstax.org/books/college-physics-2e/pages/17-6-hearing"
+   "title": "HyperPhysics (Georgia State University): Loudness",
+   "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/loud.html"
   },
   {
    "title": "Evident: Display formats",
@@ -375,6 +375,10 @@
   {
    "title": "ASNT: Acoustic emission testing",
    "url": "https://www.asnt.org/what-is-nondestructive-testing/methods/acoustic-emission-testing"
+  },
+  {
+   "title": "University of New South Wales: dB, what is a decibel?",
+   "url": "https://www.animations.physics.unsw.edu.au/jw/dB.htm"
   }
  ],
  "related": [

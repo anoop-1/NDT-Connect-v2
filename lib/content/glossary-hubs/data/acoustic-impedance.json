@@ -6,7 +6,7 @@
  "title": "Acoustic Impedance: Definition, Formula, Units and Values for Common Materials",
  "metaTitle": "Acoustic Impedance: Formula, Units and Value Table",
  "description": "Acoustic impedance is density times sound velocity. See the formula, units, a table of values and how to calculate how much ultrasound reflects at a boundary.",
- "shortDefinition": "**Acoustic impedance** is a material's resistance to the passage of a sound wave. It equals density multiplied by sound velocity, Z = ρ × v [1], and is measured in kg/(m²·s), also called the rayl. When sound meets a boundary between two materials, the difference in impedance decides how much is reflected and how much passes through [2].",
+ "shortDefinition": "**Acoustic impedance** is a material's resistance to the passage of a sound wave. It equals density multiplied by sound velocity, Z = ρ × v [1], and is measured in kg/(m²·s), also called the rayl. When sound meets a boundary between two materials, the difference in impedance decides how much is reflected and how much passes through [1].",
  "keyFacts": [
   {
    "label": "Formula",
@@ -43,8 +43,8 @@
    "id": "formula",
    "h2": "Acoustic impedance formula and units",
    "paragraphs": [
-    "**Z = ρ × v**, where Z is acoustic impedance, ρ is density in kg/m³ and v is sound velocity in m/s [1]. The result is in kg/(m²·s). One of these is called a rayl, and because solids give very large numbers, most tables use the megarayl (MRayl), equal to one million rayl.",
-    "**Worked example.** Low alloy steel has a density of 7,850 kg/m³ and a longitudinal velocity of 5,940 m/s. Multiply them and Z = 46.6 × 10⁶ kg/(m²·s), or **46.6 MRayl**, which matches the published value [1]. For fat tissue, OpenStax multiplies 925 by 1,450 to get 1.34 MRayl [4].",
+    "**Z = ρ × v**, where Z is acoustic impedance, ρ is density in kg/m³ and v is sound velocity in m/s [1]. The result is in kg/(m²·s). One of these is called a rayl, and because solids give very large numbers, most tables use the megarayl (MRayl), equal to one million rayl. Sound in air follows the same rule: its wave impedance is the density of the air times the speed of sound [10].",
+    "**Worked example.** Low alloy steel has a density of 7,850 kg/m³ and a longitudinal velocity of 5,940 m/s. Multiply them and Z = 46.6 × 10⁶ kg/(m²·s), or **46.6 MRayl**, which matches the published value [1]. For fat tissue, a density of 928 kg/m³ and a speed of 1,430 m/s give 1.33 MRayl [4].",
     "Two unit traps are worth knowing. Densities in g/cm³ must be multiplied by 1,000 first. And velocity must be the one for the wave type in use. Tables nearly always quote longitudinal impedance, because that is the usual case at a perpendicular surface."
    ]
   },
@@ -148,8 +148,8 @@
    "id": "reflection",
    "h2": "Impedance mismatch: how much sound is reflected?",
    "paragraphs": [
-    "For a wave arriving square to a boundary, the share of energy reflected is **R = ((Z₂ − Z₁) ÷ (Z₂ + Z₁))²**. The rest, 1 − R, is transmitted [2]. If the impedances match, nothing is reflected. If they are very different, nearly everything is.",
-    "**Worked example: water to steel.** Z₁ = 1.48 and Z₂ = 45.4. The difference is 43.92 and the sum is 46.88. Divide and square: 0.878, so about **88% reflects and 12% enters**. NDE-Ed gives the same split for water and stainless steel [2]. For water to aluminum the IAEA manual calculates 70.6% reflected and 29.4% transmitted [1].",
+    "For a wave arriving square to a boundary, the share of energy reflected is **R = ((Z₂ − Z₁) ÷ (Z₂ + Z₁))²**. The rest, 1 − R, is transmitted [1]. If the impedances match, nothing is reflected. If they are very different, nearly everything is.",
+    "**Worked example: water to steel.** Z₁ = 1.48 and Z₂ = 45.4. The difference is 43.92 and the sum is 46.88. Divide and square: 0.878, so about **88% reflects and 12% enters**. The IAEA manual gets the same split for water and steel [1]. For water to aluminum it calculates 70.6% reflected and 29.4% transmitted [1].",
     "The answer is the same in both directions. Steel to water also reflects 88%, which is why a pipe full of water still gives a strong back-wall echo."
    ],
    "table": {
@@ -208,7 +208,7 @@
    "h2": "Energy or amplitude? A common source of error",
    "paragraphs": [
     "The formula above gives energy. A flaw detector displays amplitude, and the amplitude coefficient for pressure is the same fraction **without squaring** it [2]. For water to steel, 88% of the energy is reflected but about 94% of the pressure amplitude is.",
-    "Transmitted pressure looks even stranger. Going from water into steel, the pressure coefficient is 2Z₂ ÷ (Z₁ + Z₂), or about 1.94. The pressure in the steel is higher than in the incoming wave, yet only 12% of the energy crosses. Nothing is broken. A stiff, dense material carries high pressure with very little movement, and energy depends on both. NDE-Ed notes that the amplitude coefficients do not in general add up to one [2].",
+    "Transmitted pressure looks even stranger. Going from water into steel, the pressure coefficient is 2Z₂ ÷ (Z₁ + Z₂), or about 1.94. The pressure in the steel is higher than in the incoming wave, yet only 12% of the energy crosses. Nothing is broken. A stiff, dense material carries high pressure with very little movement, and energy depends on both. For pressure, the transmitted coefficient is simply one plus the reflected one [2], so the two do not add up to one.",
     "When comparing a calculation with a screen reading, decide first which kind of number you have."
    ]
   },
@@ -249,7 +249,7 @@
    "h2": "Impedance matching inside a transducer",
    "paragraphs": [
     "The ceramic in a probe has a high impedance. The IAEA manual lists lead zirconate titanate at about 30 MRayl [1]. Against water at 1.48, most of the energy would stay trapped in the element.",
-    "A **matching layer** solves this. It sits on the front of the element, has an impedance between the two sides, and is one quarter of a wavelength thick so that internal reflections leave in step [8]. A common design rule takes the square root of the two impedances multiplied together. For 30 and 1.48 that is about 6.7 MRayl.",
+    "A **matching layer** solves this. It sits on the front of the element, has an impedance between the two sides, and is usually one quarter of a wavelength thick [8]. A common design rule takes the square root of the two impedances multiplied together [8]. For 30 and 1.48 that is about 6.7 MRayl.",
     "Backing is chosen the other way round. A backing with impedance close to the element soaks up energy and shortens the ring [1]. Composite elements help too, since the epoxy between the ceramic blocks lowers overall impedance and improves coupling into water, wedges and plastics [9]. More on construction is on the [transducer page](/glossary/transducer)."
    ]
   },
@@ -265,8 +265,8 @@
    "id": "medical",
    "h2": "Acoustic impedance in medical ultrasound",
    "paragraphs": [
-    "Soft tissues are close to each other in impedance, which lets sound pass through many layers with a faint echo from each. OpenStax lists fat at 1.34, muscle at 1.70 and bone at 5.7 to 7.8 MRayl, and calculates that a fat-to-muscle boundary reflects 1.4% [4].",
-    "Using the same table, muscle to the densest bone reflects about 41%, and tissue to air reflects nearly all. That is why gel is spread on the skin and why lungs and bowel gas block the view. The figures here explain physics and are not medical advice."
+    "Soft tissues are close to each other in impedance, which lets sound pass through many layers with a faint echo from each. Stanford University lecture slides list fat at 1.33, muscle at 1.65 and bone at 5.69 MRayl, and work out that a fat-to-muscle boundary reflects about 1.1% [4].",
+    "The same slides get 41% for muscle to bone, using a higher bone value of 7.8 MRayl [4]. Air is listed at only 0.0004 MRayl [4], so tissue to air reflects nearly all. That is why gel is spread on the skin and why lungs and bowel gas block the view. The figures here explain physics and are not medical advice."
    ]
   },
   {
@@ -324,7 +324,7 @@
   },
   {
    "q": "What is an impedance mismatch?",
-   "a": "A difference in impedance between two materials that meet. The greater the mismatch, the more energy is reflected [2]."
+   "a": "A difference in impedance between two materials that meet. The greater the mismatch, the more energy is reflected [1]."
   }
  ],
  "references": [
@@ -333,16 +333,16 @@
    "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TCS-67web.pdf"
   },
   {
-   "title": "NDE-Ed (Iowa State University): Reflection and transmission coefficients",
-   "url": "https://www.nde-ed.org/Physics/Waves/reflectiontransmission.xhtml"
+   "title": "Lines, Robinson and Treitel, Canadian Journal of Exploration Geophysics (2012): Amplitudes upon reflection in acoustical experiments",
+   "url": "https://cseg.ca/wp-content/uploads/2012_06_Amplitudes_Upon_Reflection.pdf"
   },
   {
    "title": "Hashemite University: Acoustic properties of materials (table)",
    "url": "https://eis.hu.edu.jo/acuploads/10526/UT%20Mat%20Prop.pdf"
   },
   {
-   "title": "OpenStax College Physics 2e: Ultrasound",
-   "url": "https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound"
+   "title": "Stanford University, Rad225: Acoustic properties of tissue (lecture slides)",
+   "url": "https://web.stanford.edu/class/rad225/subdir/Class3.pdf"
   },
   {
    "title": "Evident: Ultrasonic couplants",
@@ -357,12 +357,16 @@
    "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/thickness-gauge/factors"
   },
   {
-   "title": "NDE-Ed (Iowa State University): Characteristics of piezoelectric transducers",
-   "url": "https://www.nde-ed.org/NDETechniques/Ultrasonics/EquipmentTrans/characteristicspt.xhtml"
+   "title": "NASA/TM-2014-218400: Ultrasonic impedance matching to air",
+   "url": "https://ntrs.nasa.gov/api/citations/20140017344/downloads/20140017344.pdf"
   },
   {
    "title": "Evident: Composite monolithic transducers",
    "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/transducers/composite-mono"
+  },
+  {
+   "title": "HyperPhysics (Georgia State University): Sound intensity and pressure",
+   "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/intens.html"
   }
  ],
  "related": [

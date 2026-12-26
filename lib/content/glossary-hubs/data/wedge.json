@@ -10,7 +10,7 @@
  "keyFacts": [
   {
    "label": "Purpose",
-   "value": "Sends sound into the part at a chosen angle [2]"
+   "value": "Sends sound into the part at a chosen angle [4]"
   },
   {
    "label": "Standard angles",
@@ -18,7 +18,7 @@
   },
   {
    "label": "Marked angle refers to",
-   "value": "The beam in the part, usually steel [2]"
+   "value": "The beam in the part, usually steel [3]"
   },
   {
    "label": "Usual material",
@@ -46,7 +46,7 @@
     "The phrase causes real confusion because people use it for three things."
    ],
    "bullets": [
-    "**Marked or nominal angle.** The beam angle in the test material, such as 60°. This is what a procedure means when it asks for a 60 degree wedge. It is correct for one material only, usually steel [2].",
+    "**Marked or nominal angle.** The beam angle in the test material, such as 60°. This is what a procedure means when it asks for a 60 degree wedge. It is correct for one material only, usually steel [3].",
     "**Physical or incident angle.** The actual slope of the plastic. For a 60° shear beam in steel from an acrylic wedge it is about 46.7° [4]. Phased array setups ask for this one.",
     "**Measured angle.** The beam angle found on a calibration block today, with this wedge in its present condition. Use this value for plotting.",
     "The link between the first two is [Snell's law](/glossary/snells-law), and the [angle calculator](/tools/snells-law-angle) does the conversion."
@@ -201,7 +201,7 @@
    "id": "other",
    "h2": "Other wedges in NDT: step and tapered blocks",
    "paragraphs": [
-    "The word also describes calibration pieces. A **step wedge** is a metal block with several known thicknesses, used to set up thickness gauges. A **tapered wedge** changes thickness evenly along its length [10]. Radiographers use stepped pieces as well, to compare film or detector response over a range of thicknesses.",
+    "The word also describes calibration pieces. A **step wedge** is a metal block with several known thicknesses, used to set up thickness gauges [2]. One maker sells 4, 5 and 10-step versions [10]. A **tapered wedge** slopes instead of stepping, and serves the same purpose [4]. Radiographers use stepped pieces as well, to compare film or detector response over a range of thicknesses.",
     "None of these produces an angled beam. When ordering or writing a procedure, say angle beam wedge or step wedge so that nobody has to guess. See [calibration blocks](/glossary/calibration-block) for the metal versions."
    ]
   },
@@ -224,11 +224,11 @@
  "faqs": [
   {
    "q": "What is a wedge in ultrasonic testing?",
-   "a": "A shaped plastic block that holds the transducer at a slope so that sound enters the part at an angle, usually as a shear wave [2]."
+   "a": "A shaped plastic block that holds the transducer at a slope so that sound enters the part at an angle, usually as a shear wave [4]."
   },
   {
    "q": "What does the angle on a wedge mean?",
-   "a": "It is the beam angle in the material the wedge was designed for, usually steel [2]. It is not the slope of the plastic."
+   "a": "It is the beam angle in the material the wedge was designed for, usually steel [3]. It is not the slope of the plastic."
   },
   {
    "q": "What is the difference between a wedge and a delay line?",
@@ -257,8 +257,8 @@
    "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/angle-beam-probe-selection"
   },
   {
-   "title": "NDE-Ed (Iowa State University): Transducer types",
-   "url": "https://www.nde-ed.org/NDETechniques/Ultrasonics/EquipmentTrans/transducertypes.xhtml"
+   "title": "TWI Job Knowledge 128: Ultrasonic examination, part 2",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ultrasonic-examination-part-2-128"
   },
   {
    "title": "Evident: An introduction to angle beam assemblies",
@@ -289,8 +289,8 @@
    "url": "https://www.codot.gov/programs/bridge/bridge-manuals/quality-assurance-procedures/qap_5951_2018_09.pdf/@@download/file/QAP%205951%202018%2009.pdf"
   },
   {
-   "title": "NDE-Ed (Iowa State University): Calibration methods",
-   "url": "https://www.nde-ed.org/NDETechniques/Ultrasonics/CalibrationMeth/calibrationmethods.xhtml"
+   "title": "Arora Technologies: Ultrasonic test blocks (leaflet)",
+   "url": "https://arorandt.com/wp-content/uploads/2026/01/Ultrasonic-Test-Blocks.pdf"
   }
  ],
  "related": [

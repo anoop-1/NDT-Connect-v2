@@ -96,7 +96,7 @@
    "bullets": [
     "**1. Calibrate distance.** Set velocity and zero on a block of matching material.",
     "**2. Set the reference.** Peak the echo from the specified hole or notch and bring it to the stated height. Note the gain.",
-    "**3. Build the curve if required.** A [DAC curve](/tools/dac-tcg) gives a reference level that varies with distance [7].",
+    "**3. Build the curve if required.** A [DAC curve](/tools/dac-tcg) gives a reference level that varies with distance [3].",
     "**4. Measure transfer.** Compare the same type of reflector on the block and on the part, and add the difference [6].",
     "**5. Add scanning gain.** Use the amount in the procedure. The IAEA manual describes twice the primary reference level, +6 dB, on top of transfer loss [1].",
     "**6. Check the noise.** With the probe on the part, confirm that background signals stay well below the level where you must react.",
@@ -153,7 +153,7 @@
      [
       "Colorado DOT QAP 5951",
       "Two-probe (pitch-catch) butt weld test",
-      "20 dB [8]"
+      "20 dB [7]"
      ],
      [
       "US military NDI manual",
@@ -212,7 +212,7 @@
    "paragraphs": [
     "Reference blocks are smooth and clean. Real parts are not. Differences in surface finish and grain structure make the same flaw look smaller in the part than in the block [6]. Transfer correction measures that gap.",
     "The US military manual asks for the same type of reflector on both pieces, at least four readings from different places on the part where possible, and the **lowest** of them for the comparison [6]. It works through a plate whose back-wall signal is 6 dB down, so 6 dB is added before evaluation [2]. It also warns against applying transfer using signals above 90% of saturation, where the display may not respond evenly [2].",
-    "Transfer belongs in the evaluation gain as well as the scanning gain. Coated surfaces need particular care. Colorado DOT permits evaluation over paint only if a transfer correction has been developed [8]."
+    "Transfer belongs in the evaluation gain as well as the scanning gain. Coated surfaces need particular care. Colorado DOT permits evaluation over paint only if a transfer correction has been developed [7]."
    ]
   },
   {
@@ -241,7 +241,7 @@
    "id": "phased",
    "h2": "Scanning sensitivity in phased array and encoded scans",
    "paragraphs": [
-    "A phased array makes many beams, and each has a different path in the wedge and a different efficiency. Without correction, a reflector would look strong in one beam and weak in another. Calibration of sensitivity across all beams evens out the response [9]. Set scanning gain only after that is done.",
+    "A phased array makes many beams, and each has a different path in the wedge and a different efficiency. Without correction, a reflector would look strong in one beam and weak in another. Calibration of sensitivity across all beams evens out the response [8]. Set scanning gain only after that is done.",
     "Encoded data changes the role of scanning gain. If the raw waveforms are saved, software gain can be raised later, so the main concern at collection is to avoid clipping strong signals while keeping weak ones above the electronic noise. If only an image is saved, whatever was lost at collection stays lost. State in the procedure which gain applies to collection and which to analysis."
    ]
   },
@@ -330,10 +330,6 @@
   {
    "title": "US military NDI methods manual T.O. 33B-1-1 / TM 1-1500-335-23: Transfer, general procedure",
    "url": "https://chemical-biological.tpub.com/TM-1-1500-335-23/css/TM-1-1500-335-23_469.htm"
-  },
-  {
-   "title": "NDE-Ed (Iowa State University): Distance amplitude correction",
-   "url": "https://www.nde-ed.org/NDETechniques/Ultrasonics/CalibrationMeth/DAC_Curve.xhtml"
   },
   {
    "title": "Colorado Department of Transportation: QAP 5951, ultrasonic inspection procedure for butt welds (2018)",

@@ -227,7 +227,7 @@
    "id": "field",
    "h2": "Why field crews use it, and its limits",
    "paragraphs": [
-    "An iridium exposure device needs no electrical power and fits where an X-ray tube cannot. NDE-Ed gives about 45 pounds of shielding for an iridium-192 device compared with 500 pounds for cobalt-60 [5]. That is a large part of why iridium is the everyday field source.",
+    "Isotope sources need no electric power supply and are easy to use in the field [5]. Iridium devices are also much lighter than cobalt-60 ones. One maker, India's Board of Radiation and Isotope Technology, lists its two iridium-192 cameras at about 25 kg and 38 kg (55 and 84 lb) and its cobalt-60 camera at about 316 kg (697 lb) [19]. Weights differ by model, so check the data sheet for the device you will use.",
     "The limits are real too. The energy is fixed, so you cannot lower it for thin parts as you can with an [X-ray tube](/glossary/x-ray-tube). Activity falls every day, so exposure charts must be corrected for decay. And the job needs a controlled area, licensing, transport and security. Where these are a problem, [ultrasonic testing may be an alternative](/blog/ut-vs-rt-comparison) if the code allows it."
    ]
   },
@@ -361,7 +361,7 @@
   },
   {
    "q": "Is iridium-192 better than cobalt-60?",
-   "a": "It suits thinner steel and lighter equipment. Cobalt-60 has higher energy for thicker sections and a longer half-life, but its shielding is far heavier [2][5]."
+   "a": "It suits thinner steel and lighter equipment. Cobalt-60 has higher energy for thicker sections and a longer half-life, but its shielding is far heavier [2][19]."
   },
   {
    "q": "Who can use an iridium-192 source in the US?",
@@ -386,8 +386,8 @@
    "url": "https://www.law.cornell.edu/cfr/text/10/part-34"
   },
   {
-   "title": "NDE-Ed: Radio Isotope (Gamma) Sources",
-   "url": "https://www.nde-ed.org/NDETechniques/Radiography/EquipmentMaterials/isotopesources.xhtml"
+   "title": "GE Inspection Technologies: Industrial Radiography, Image forming techniques",
+   "url": "https://www.jwjndt.com/wp-content/uploads/2016/01/industrial_radiography_image_forming_techniques.pdf"
   },
   {
    "title": "IAEA Safety Guide RS-G-1.9: Categorization of Radioactive Sources",
@@ -440,6 +440,10 @@
   {
    "title": "NRC, 10 CFR 34.51: Surveillance (Cornell LII)",
    "url": "https://www.law.cornell.edu/cfr/text/10/34.51"
+  },
+  {
+   "title": "Board of Radiation and Isotope Technology, Government of India: Radiation technology equipment",
+   "url": "https://britatom.gov.in/en/product/radiation-technology-equipment"
   }
  ],
  "related": [

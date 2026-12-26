@@ -154,7 +154,7 @@
    "id": "evaluate",
    "h2": "How to evaluate an indication, step by step",
    "paragraphs": [
-    "The Iowa State University course breaks radiographic work into three steps: detection, interpretation and evaluation [6]. The same order works for every method. The sequence below is a practical version that fits most procedures; the written procedure always takes priority."
+    "Magnaflux describes magnetic particle work as a sequence. Everything found starts as an indication, its cause then decides whether it is relevant, and only after that is it judged for rejection [2]. The same order works for every method. The sequence below is a practical version that fits most procedures; the written procedure always takes priority."
    ],
    "bullets": [
     "**Establish it.** Confirm the test was valid: calibration in date, reference standard shown, surface clean, lighting correct.",
@@ -181,7 +181,7 @@
    "h2": "How to number and record indications",
    "paragraphs": [
     "Numbering turns a list of marks into data that can be tracked through repair and future inspections. A simple scheme combines the weld, the method and a running number, for example W12-UT-03. Keep the number when the area is retested, and add a suffix such as R1 after the first repair instead of issuing a new one.",
-    "The military inspection manual TM 1-1500-335-23 says the simplest record is a sketch showing the location and extent of indications. It also describes fixing magnetic particle indications with clear lacquer, covering them with transparent tape, transferring them to a record sheet and photographing them [7]. Digital photographs with a scale in view now do most of that work."
+    "The military inspection manual TM 1-1500-335-23 says the simplest record is a sketch showing the location and extent of indications. It also describes fixing magnetic particle indications with clear lacquer, covering them with transparent tape, transferring them to a record sheet and photographing them [6]. Digital photographs with a scale in view now do most of that work."
    ],
    "bullets": [
     "Unique number, component and weld identification.",
@@ -205,8 +205,8 @@
    "id": "threshold",
    "h2": "Why some indications never appear, and others appear for nothing",
    "paragraphs": [
-    "Whether an instrument reports an indication often depends on a threshold. NASA separates two kinds of inspection data. In **hit-miss** data the only thing recorded is whether an indication is present or not. In **signal response** data the sensor gives a measured output, such as a voltage, and an indication is called when that output passes a set value [8]. Penetrant is usually the first kind; eddy current and ultrasonic testing are often the second.",
-    "Set the threshold too high and small real conditions go unreported. Set it too low and noise is called as an indication. NASA guidance on inspection reliability studies treats a call at a place with no flaw as a false positive and recommends that individual inspectors show a false call probability of no more than 1 percent, demonstrated at 50 percent confidence [9]. That figure applies to those studies and is not a general rule for field work, but the idea travels well: a clean result only means something if the test was sensitive enough to have shown the condition.",
+    "Whether an instrument reports an indication often depends on a threshold. NASA separates two kinds of inspection data. In **hit-miss** data the only thing recorded is whether an indication is present or not. In **signal response** data the sensor gives a measured output, such as a voltage, and an indication is called when that output passes a set value [7]. Penetrant is usually the first kind; eddy current and ultrasonic testing are often the second.",
+    "Set the threshold too high and small real conditions go unreported. Set it too low and noise is called as an indication. NASA guidance on inspection reliability studies treats a call at a place with no flaw as a false positive and recommends that individual inspectors show a false call probability of no more than 1 percent, demonstrated at 50 percent confidence [8]. That figure applies to those studies and is not a general rule for field work, but the idea travels well: a clean result only means something if the test was sensitive enough to have shown the condition.",
     "For that reason a report of \"no recordable indications\" should always state the sensitivity used, the area covered and any restrictions. See our notes on [sensitivity](/glossary/sensitivity) for how each method proves it."
    ]
   },
@@ -286,12 +286,8 @@
    "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-are-the-subclasses-of-magnetic-particle-indications"
   },
   {
-   "title": "Iowa State University Center for NDE, Radiograph Interpretation: Castings",
-   "url": "https://www.nde-ed.org/NDETechniques/Radiography/TechCalibrations/RadiographInterp_Castings.xhtml"
-  },
-  {
-   "title": "Iowa State University Center for NDE, Radiograph Interpretation: Welds",
-   "url": "https://www.nde-ed.org/NDETechniques/Radiography/TechCalibrations/RadiographInterp.xhtml"
+   "title": "US Air Force T.O. 33B-1-1 / TM 1-1500-335-23, Nondestructive Inspection Methods: Interpretation of radiographs",
+   "url": "https://content.ndtsupply.com/media/Radiography-USAF-Tech-Manual%20Part%20C.pdf"
   },
   {
    "title": "TM 1-1500-335-23 / T.O. 33B-1-1, Nondestructive Inspection Methods: types of records and preserving indications",

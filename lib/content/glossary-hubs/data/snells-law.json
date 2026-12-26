@@ -6,11 +6,11 @@
  "title": "Snell's Law: Definition, Formula and How It Sets the Beam Angle in Ultrasound",
  "metaTitle": "Snell's Law in Ultrasound: Formula and Examples",
  "description": "Snell's law links the angle of a wave to its speed on each side of a boundary. Formula, critical angles, worked wedge examples and use in ultrasonic testing.",
- "shortDefinition": "**Snell's law** says how much a wave bends when it crosses from one material into another. The sine of each angle, divided by the wave speed on that side, is equal: sin θ₁ ÷ V₁ = sin θ₂ ÷ V₂ [1]. Angles are measured from the perpendicular. In ultrasonic testing it sets the beam angle a wedge produces.",
+ "shortDefinition": "**Snell's law** says how much a wave bends when it crosses from one material into another. The sine of each angle, divided by the wave speed on that side, is equal: sin θ₁ ÷ V₁ = sin θ₂ ÷ V₂ [3]. Angles are measured from the perpendicular. In ultrasonic testing it sets the beam angle a wedge produces.",
  "keyFacts": [
   {
    "label": "Formula",
-   "value": "sin θ₁ ÷ V₁ = sin θ₂ ÷ V₂ [1]"
+   "value": "sin θ₁ ÷ V₁ = sin θ₂ ÷ V₂ [3]"
   },
   {
    "label": "Light version",
@@ -35,16 +35,16 @@
    "h2": "What is Snell's law?",
    "paragraphs": [
     "Snell's law, also called the law of refraction, describes the change of direction when a wave passes at an angle into a material where it travels at a different speed. If the wave speeds up, it bends away from the perpendicular. If it slows down, it bends towards it. If it arrives square to the surface, it carries straight on whatever the speeds are.",
-    "A marching band gives a fair picture. When a row crosses at a slant from mud onto a hard road, the people who reach the road first take longer strides and the whole row swings round. The front of a wave does the same, because one side of it reaches the new material and changes speed before the other [1].",
-    "The law is named after the Dutch mathematician Willebrord Snell (1591-1626), although OpenStax notes that the Arabian physicist Ibn Sahl had found it in 984 [2]. It was worked out for light, but it holds for sound as well."
+    "A row of marchers gives a fair picture. When the row crosses at a slant from a hard road onto mud, the people who reach the mud first slow down and the whole row swings round. The front of a wave does the same, because one side of it reaches the new material and changes speed before the other [1].",
+    "The law is named after the Dutch mathematician Willebrord Snell (1580-1626), who found it in 1621 but did not publish it [10]. Thomas Harriot knew it by 1602. A work by Ibn Sahl from 984 already uses it, although a San Diego State University account doubts that this counts as a discovery [11]. It was worked out for light, but it holds for sound as well."
    ]
   },
   {
    "id": "formula",
    "h2": "Snell's law formula for sound and for light",
    "paragraphs": [
-    "For sound: **sin θ₁ ÷ V₁ = sin θ₂ ÷ V₂**. Here θ₁ is the incident angle, V₁ is the velocity in the first material, θ₂ is the refracted angle and V₂ is the velocity in the second [1]. To find the refracted angle, rearrange it: sin θ₂ = sin θ₁ × V₂ ÷ V₁.",
-    "For light the usual form is **n₁ sin θ₁ = n₂ sin θ₂**, where n is the index of refraction [2]. The two forms look upside down compared with each other. That is because a high index means a slow wave, so n is on the opposite side of the fraction from V. OpenStax gives the example of light entering water from air at 30° and refracting to 22°, which leads to an index of 1.33 for water [2].",
+    "For sound: **sin θ₁ ÷ V₁ = sin θ₂ ÷ V₂**. Here θ₁ is the incident angle, V₁ is the velocity in the first material, θ₂ is the refracted angle and V₂ is the velocity in the second [3]. To find the refracted angle, rearrange it: sin θ₂ = sin θ₁ × V₂ ÷ V₁.",
+    "For light the usual form is **n₁ sin θ₁ = n₂ sin θ₂**, where n is the index of refraction [2]. The two forms look upside down compared with each other. That is because a high index means a slow wave, so n is on the opposite side of the fraction from V. For example, water has an index of about 4/3 and air is very close to 1 [2]. Light that enters water from air at 30° therefore has sin θ₂ = 0.5 ÷ 1.333 = 0.375, so it refracts to about 22°.",
     "Three habits prevent most errors: measure angles from the perpendicular and not from the surface, keep both velocities in the same units, and use the velocity of the **wave type** that is actually travelling in each material."
    ]
   },
@@ -52,7 +52,7 @@
    "id": "modes",
    "h2": "One incoming beam, two refracted beams",
    "paragraphs": [
-    "Sound in solids has a complication that light does not. A longitudinal wave that hits a boundary at an angle can create a second wave, a shear wave, in the solid. This is mode conversion, and Snell's law applies to each wave separately using its own velocity [4].",
+    "Sound in solids has a complication that light does not. A longitudinal wave that hits a boundary at an angle can create a second wave, a shear wave, in the solid. This is mode conversion, and Snell's law applies to each wave separately using its own velocity [3].",
     "Shear waves are slower than longitudinal waves in the same material, so they always refract at a smaller angle [3]. Take a longitudinal wave in acrylic at 2,730 m/s arriving at steel at 10°. With 5,940 m/s for longitudinal and 3,250 m/s for shear waves in steel [3], the longitudinal beam leaves at 22.2° and the shear beam at 11.9°.",
     "Two beams at once is a problem for inspection. An echo could belong to either one, and each would give a different position. Angle beam probes avoid this by using a steep enough wedge to remove the longitudinal beam. Our [longitudinal wave page](/glossary/longitudinal-wave) covers the two wave types in more detail."
    ]
@@ -61,7 +61,7 @@
    "id": "critical",
    "h2": "First and second critical angles",
    "paragraphs": [
-    "Increase the incident angle and the refracted angles grow. The faster longitudinal wave reaches 90° first and runs along the surface. The incident angle at that point is the **first critical angle**. Beyond it, only the shear wave travels into the part [4]. Increase the angle further and the shear wave also reaches 90°. That is the **second critical angle**, and surface waves are generated slightly beyond it [4].",
+    "Increase the incident angle and the refracted angles grow. The faster longitudinal wave reaches 90° first and runs along the surface. The incident angle at that point is the **first critical angle**. Beyond it, only the shear wave travels into the part [3]. Increase the angle further and the shear wave also reaches 90°. That is the **second critical angle**, where the sound becomes a surface wave [3].",
     "Put sin 90° = 1 into the formula and the critical angle is simply the inverse sine of V₁ ÷ V₂. The IAEA manual works this out for water to aluminum as 13.54° and 28.2° [3]. The table uses the same method with velocities from the same manual [3]."
    ],
    "bullets": [
@@ -137,11 +137,11 @@
    "id": "materials",
    "h2": "Why the same probe gives a different angle in aluminum or titanium",
    "paragraphs": [
-    "Standard wedges are designed for steel with a shear velocity of about 3,250 m/s. In any other metal the angle changes, and Evident gives a shortcut: treat the marked angle as θ₁ and the steel shear velocity as V₁, then solve for the new metal [5].",
-    "The table does this with published shear velocities [6]. In aluminum a 70° probe gives about 65°. In copper the change is so large that a steel wedge is the wrong tool."
+    "Standard wedges are designed for steel with a shear velocity of about 3,250 m/s. In any other metal the angle changes, and Evident gives a shortcut: treat the marked angle as θ₁ and the steel shear velocity as V₁, then solve for the new metal [4].",
+    "The table does this with published shear velocities [5]. In aluminum a 70° probe gives about 65°. In copper the change is so large that a steel wedge is the wrong tool."
    ],
    "bullets": [
-    "In slow plastics the refracted wave is longitudinal, so use the longitudinal velocity of the plastic for V₂ [5].",
+    "In slow plastics the refracted wave is longitudinal, so use the longitudinal velocity of the plastic for V₂ [4].",
     "Published velocities are starting points. Alloy, heat treatment and rolling direction all shift them, so confirm on a block of the actual material."
    ],
    "table": {
@@ -186,15 +186,15 @@
    "paragraphs": [
     "The sine curve flattens near 90°, so a small change in sin θ produces a large change in angle. This has a practical result that surprises new inspectors: a 70° probe drifts more than a 45° probe for the same fault.",
     "Suppose a wedge has worn unevenly and now sits one degree steeper. By calculation the 45° beam becomes 46.4°, the 60° beam becomes 61.7° and the 70° beam becomes **72.2°**. If the wear goes the other way, the angle falls instead.",
-    "The error then moves into the report. For a 50 mm sound path, depth is path × cos θ. At 70° that is 17.1 mm. If the beam is really at 67° it is 19.5 mm. A reflector can then be plotted in the wrong part of the weld and given the wrong name. Colorado DOT's bridge weld procedure makes the same point: accurate location needs the real refracted angle, and it checks that angle after every eight hours of probe use against a tolerance of 2 degrees [7]."
+    "The error then moves into the report. For a 50 mm sound path, depth is path × cos θ. At 70° that is 17.1 mm. If the beam is really at 67° it is 19.5 mm. A reflector can then be plotted in the wrong part of the weld and given the wrong name. Colorado DOT's bridge weld procedure makes the same point: accurate location needs the real refracted angle, and it checks that angle after every eight hours of probe use against a tolerance of 2 degrees [6]."
    ]
   },
   {
    "id": "temperature",
    "h2": "Temperature changes the answer",
    "paragraphs": [
-    "Velocity falls as a material warms, and it falls much faster in plastics than in metals. Evident gives about 1% per 55 °C for steel and says the change in plastics is far greater [8]. Snell's law depends on the ratio of the two speeds, so a hot wedge on steel gives a **steeper** beam than the label says [5].",
-    "For scale, if only the wedge velocity fell by 2%, a 45° beam would become 46.2°, a 60° beam 62.1° and a 70° beam 73.5°. Evident's tests of a high-temperature phased array wedge found shifts of a few degrees when the part reached 150 °C, with the wedge velocity dropping from 2,470 to 2,270 m/s [9].",
+    "Velocity falls as a material warms, and it falls much faster in plastics than in metals. Evident gives about 1% per 55 °C for steel and says the change in plastics is far greater [7]. Snell's law depends on the ratio of the two speeds, so a hot wedge on steel gives a **steeper** beam than the label says [4].",
+    "For scale, if only the wedge velocity fell by 2%, a 45° beam would become 46.2°, a 60° beam 62.1° and a 70° beam 73.5°. Evident's tests of a high-temperature phased array wedge found shifts of a few degrees when the part reached 150 °C, with the wedge velocity dropping from 2,470 to 2,270 m/s [8].",
     "The cure is to check the angle at the working temperature, not in the van. In cold weather, let the probe and block settle to the same temperature as the part. The [temperature correction tool](/tools/ut-temperature-correction) helps with the thickness side of the problem."
    ]
   },
@@ -202,7 +202,7 @@
    "id": "phased",
    "h2": "Snell's law in phased array and curved parts",
    "paragraphs": [
-    "A phased array probe steers its beam with time delays, yet refraction at the wedge is still part of how each beam forms [10]. The software solves Snell's law for every angle in the fan, using the wedge angle and velocity the operator selected. Pick the wrong wedge from the menu and every beam is plotted in the wrong place, with no warning on the screen.",
+    "A phased array probe steers its beam with time delays, yet refraction at the wedge is still part of how each beam forms [9]. The software solves Snell's law for every angle in the fan, using the wedge angle and velocity the operator selected. Pick the wrong wedge from the menu and every beam is plotted in the wrong place, with no warning on the screen.",
     "Curved surfaces add another twist. The perpendicular changes direction from point to point, so rays from different parts of a flat wedge strike a pipe at different incident angles and the beam spreads. This is one reason to use a [contoured wedge](/glossary/wedge) or a smaller probe on small diameters."
    ]
   },
@@ -219,7 +219,7 @@
    "id": "check",
    "h2": "How to confirm the angle in practice",
    "paragraphs": [
-    "IIW-type blocks are used to find both the point where sound leaves the probe and the refracted angle [11]. The steps below are a general outline; your written procedure controls the details."
+    "IIW-type blocks are used to find both the point where sound leaves the probe and the refracted angle [3]. The steps below are a general outline; your written procedure controls the details."
    ],
    "bullets": [
     "Find the exit point first, using the curved face of the block, and mark it on the probe if it has moved.",
@@ -247,11 +247,11 @@
  "faqs": [
   {
    "q": "What is Snell's law in simple terms?",
-   "a": "A wave bends when it enters a material where its speed is different, and the ratio of the sines of the two angles equals the ratio of the two speeds [1]."
+   "a": "A wave bends when it enters a material where its speed is different, and the ratio of the sines of the two angles equals the ratio of the two speeds [3]."
   },
   {
    "q": "What is the formula for Snell's law?",
-   "a": "For sound, sin θ₁ ÷ V₁ = sin θ₂ ÷ V₂ [1]. For light, n₁ sin θ₁ = n₂ sin θ₂ [2]."
+   "a": "For sound, sin θ₁ ÷ V₁ = sin θ₂ ÷ V₂ [3]. For light, n₁ sin θ₁ = n₂ sin θ₂ [2]."
   },
   {
    "q": "How is Snell's law used in ultrasound?",
@@ -259,11 +259,11 @@
   },
   {
    "q": "What is the first critical angle?",
-   "a": "The incident angle at which the refracted longitudinal wave reaches 90° [4]. For acrylic to steel it is about 27°."
+   "a": "The incident angle at which the refracted longitudinal wave reaches 90° [3]. For acrylic to steel it is about 27°."
   },
   {
    "q": "What is the second critical angle?",
-   "a": "The incident angle at which the refracted shear wave reaches 90° [4]. For acrylic to steel it is about 57°."
+   "a": "The incident angle at which the refracted shear wave reaches 90° [3]. For acrylic to steel it is about 57°."
   },
   {
    "q": "Does frequency affect the refracted angle?",
@@ -271,25 +271,21 @@
   },
   {
    "q": "Does Snell's law apply to reflection?",
-   "a": "Yes. A reflected wave of the same type stays in the same material at the same speed, so it leaves at the same angle it arrived [1]. A mode-converted reflection leaves at a different angle."
+   "a": "Yes. A reflected wave of the same type stays in the same material at the same speed, so it leaves at the same angle it arrived [3]. A mode-converted reflection leaves at a different angle."
   }
  ],
  "references": [
   {
-   "title": "NDE-Ed (Iowa State University): Refraction and Snell's law",
-   "url": "https://www.nde-ed.org/Physics/Waves/refractionsnells.xhtml"
+   "title": "HyperPhysics (Georgia State University): Refraction of sound",
+   "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Sound/refrac.html"
   },
   {
-   "title": "OpenStax College Physics 2e: The law of refraction",
-   "url": "https://openstax.org/books/college-physics-2e/pages/25-3-the-law-of-refraction"
+   "title": "HyperPhysics (Georgia State University): Refraction of light and Snell's law",
+   "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/geoopt/refr.html"
   },
   {
    "title": "IAEA Training Course Series No. 67: Manual for Ultrasonic Testing at Level 2 (2018)",
    "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TCS-67web.pdf"
-  },
-  {
-   "title": "NDE-Ed (Iowa State University): Mode conversion",
-   "url": "https://www.nde-ed.org/Physics/Waves/modeconversion.xhtml"
   },
   {
    "title": "Evident: An introduction to angle beam assemblies",
@@ -316,8 +312,12 @@
    "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/transducers/pa-definitions/wedges"
   },
   {
-   "title": "NDE-Ed (Iowa State University): Calibration methods",
-   "url": "https://www.nde-ed.org/NDETechniques/Ultrasonics/CalibrationMeth/calibrationmethods.xhtml"
+   "title": "MacTutor, University of St Andrews: Willebrord van Royen Snell",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Snell/"
+  },
+  {
+   "title": "San Diego State University, Andrew T. Young: Discovery of the law of refraction",
+   "url": "https://aty.sdsu.edu/explain/optics/discovery.html"
   }
  ],
  "related": [

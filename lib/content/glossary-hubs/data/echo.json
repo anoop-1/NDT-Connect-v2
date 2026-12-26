@@ -6,7 +6,7 @@
  "title": "Echo in Ultrasonics: Meaning, How Sensors Use It and Echo-to-Echo Thickness",
  "metaTitle": "Ultrasonic Echo: Meaning, Sensors and Echo-to-Echo",
  "description": "An echo is sound reflected back to its source. How ultrasonic sensors and NDT probes turn echoes into distance, what each echo means and how echo-to-echo works.",
- "shortDefinition": "An **echo** is a sound wave that reflects off a surface and returns to where it started [1]. Ultrasonic sensors and test probes send a short pulse, time the echo and work out distance as speed multiplied by time, divided by two [2]. In non-destructive testing, echoes come from the back wall, from flaws and from the shape of the part.",
+ "shortDefinition": "An **echo** is a sound wave that reflects off a surface and returns to where it started [1]. Ultrasonic sensors and test probes send a short pulse, time the echo and work out distance as speed multiplied by time, divided by two [1]. In non-destructive testing, echoes come from the back wall, from flaws and from the shape of the part.",
  "keyFacts": [
   {
    "label": "Meaning",
@@ -14,19 +14,19 @@
   },
   {
    "label": "Distance formula",
-   "value": "d = v × t ÷ 2 [2]"
+   "value": "d = v × t ÷ 2 [1]"
   },
   {
    "label": "What causes it",
-   "value": "A change in acoustic impedance at a boundary [3]"
+   "value": "A change in acoustic impedance at a boundary [7]"
   },
   {
    "label": "In a hobby ultrasonic sensor",
-   "value": "Pulse width on the Echo pin gives the distance [4]"
+   "value": "Pulse width on the Echo pin gives the distance [3]"
   },
   {
    "label": "Echo-to-echo",
-   "value": "Time between two back-wall echoes, so paint is ignored [5]"
+   "value": "Time between two back-wall echoes, so paint is ignored [4]"
   }
  ],
  "sections": [
@@ -35,8 +35,8 @@
    "h2": "What is an echo? The physics in plain words",
    "paragraphs": [
     "Shout towards a cliff and you hear your own voice a moment later. The sound travelled out, bounced off the rock and came back [1]. The delay depends on how far away the cliff is, so an echo carries information about distance as well as sound.",
-    "Ships use the same idea. Active sonar sends a pulse into the water, receives the echo from an object, and uses the time between sending and receiving to find the range [6]. An ultrasonic parking sensor, a hospital scanner and a flaw detector all work this way. They differ in frequency, in the material the sound passes through and in what they do with the answer.",
-    "An echo should not be confused with reverberation. Reverberation is sound that keeps bouncing around a space until its energy is gone [1]. In a metal plate both can be seen at once: a first clear echo from the far side, then a train of weaker repeats."
+    "Ships use the same idea. Active sonar sends a pulse into the water, receives the echo from an object, and uses the time between sending and receiving to find the range [5]. An ultrasonic parking sensor, a hospital scanner and a flaw detector all work this way. They differ in frequency, in the material the sound passes through and in what they do with the answer.",
+    "An echo should not be confused with reverberation. Reverberation is many reflected sounds in an enclosed space that blend and overlap [2]. In a metal plate both can be seen at once: a first clear echo from the far side, then a train of weaker repeats."
    ]
   },
   {
@@ -44,13 +44,13 @@
    "h2": "What is echo in an ultrasonic sensor?",
    "paragraphs": [
     "In an ultrasonic distance sensor, the echo is the part of the transmitted burst that returns from the nearest object. On the common HC-SR04 module, **Echo** is also the name of an output pin, which is why the word appears in so many beginner projects.",
-    "A 10 microsecond pulse on the Trig pin starts a measurement. The module sends eight cycles of sound at 40 kHz and sets the Echo pin high. When the first reflection comes back, the pin goes low again. The width of that pulse is the round-trip travel time [4].",
-    "**Worked example.** The Echo pin stays high for 5.8 milliseconds. Using 343.2 m/s for sound in air [4], the total path is 343.2 × 0.0058 = 1.99 m. Half of that puts the object about **1.0 m** away. An object at the rated maximum of 4 m would need about 23 ms, so the next trigger must wait at least that long or a late echo will be read as an early one."
+    "A 10 microsecond pulse on the Trig pin starts a measurement. The module sends eight cycles of sound at 40 kHz and sets the Echo pin high. When the first reflection comes back, the pin goes low again. The width of that pulse is the round-trip travel time [3].",
+    "**Worked example.** The Echo pin stays high for 5.8 milliseconds. Using 343.2 m/s for sound in air [3], the total path is 343.2 × 0.0058 = 1.99 m. Half of that puts the object about **1.0 m** away. An object at the rated maximum of 4 m would need about 23 ms, so the next trigger must wait at least that long or a late echo will be read as an early one."
    ],
    "bullets": [
     "**No echo:** the target may be too far away, too small, soft enough to absorb the sound, or tilted so that it reflects elsewhere.",
-    "**Jumping readings:** look for a second object inside the beam. The published measuring angle is 15 degrees [4].",
-    "**Reading stuck near zero:** the target may be closer than the 2 cm minimum range [4]."
+    "**Jumping readings:** look for a second object inside the beam. The published measuring angle is 15 degrees [3].",
+    "**Reading stuck near zero:** the target may be closer than the 2 cm minimum range [3]."
    ]
   },
   {
@@ -69,13 +69,13 @@
     "rows": [
      [
       "Frequency",
-      "40 kHz [4]",
-      "Commonly 500 kHz to 100 MHz for precision gauges [2]"
+      "40 kHz [3]",
+      "Usually 0.5 to 20 MHz [7]"
      ],
      [
       "Sound speed used",
-      "About 343 m/s in air [4]",
-      "About 5,890 m/s in 1020 steel [7]"
+      "About 343 m/s in air [3]",
+      "About 5,890 m/s in 1020 steel [6]"
      ],
      [
       "Contact",
@@ -85,11 +85,11 @@
      [
       "Typical echo time",
       "Milliseconds",
-      "Microseconds [2]"
+      "Microseconds: about 3.4 for 10 mm of steel"
      ],
      [
       "Echoes used",
-      "The first one only [4]",
+      "The first one only [3]",
       "Any echo the operator selects with a gate"
      ],
      [
@@ -104,7 +104,7 @@
    "id": "forms",
    "h2": "How an ultrasonic echo forms inside a part",
    "paragraphs": [
-    "Sound keeps going through a uniform material until it meets a boundary with something different. At that boundary the waves split. Part goes on and part comes back, and the share that comes back grows with the mismatch in [acoustic impedance](/glossary/acoustic-impedance) [3].",
+    "Sound keeps going through a uniform material until it meets a boundary with something different. At that boundary the waves split. Part goes on and part comes back, and the share that comes back grows with the mismatch in [acoustic impedance](/glossary/acoustic-impedance) [7].",
     "A crack or void contains air, which is a severe mismatch with metal, so it can return a strong echo even when it is very thin. A slag particle or a bonded layer is a milder change and returns less. The echo therefore shows that something changes at that depth. It does not identify what the change is.",
     "Direction matters as much as mismatch. A flat reflector facing the probe sends sound straight home. The same reflector tilted by several degrees may send nearly all of it somewhere else, and the screen can look clean."
    ]
@@ -113,7 +113,7 @@
    "id": "energy",
    "h2": "How much sound actually comes back?",
    "paragraphs": [
-    "Surprisingly little. NDE-Ed works through an immersion test of a steel block. At the water-to-steel surface only 12% of the energy enters. The back wall returns 88% of that, and only 12% of the returning sound gets out into the water again. The result is about **1.3% of the original energy**, before any loss in the material is counted [3].",
+    "Surprisingly little. The IAEA manual works through an immersion test of a steel part. At the water-to-steel surface only 12% of the energy enters. The back wall returns 88% of that, and only 12% of the returning sound gets out into the water again. The result is about **1.3% of the original energy**, before any loss in the material is counted [7].",
     "As a power ratio, 1.3% is a drop of about 19 dB. This is why instruments need high gain and why small losses at the surface show up so clearly in echo height. It is also why contact testing with good [couplant](/glossary/couplant) and a consistent pressure matters: each echo passes through that film twice."
    ]
   },
@@ -138,32 +138,32 @@
      ],
      [
       "Flaw or defect echo",
-      "A reflector between the two surfaces [8]",
+      "A reflector between the two surfaces [7]",
       "Depth and response of the discontinuity"
      ],
      [
       "Back-wall or bottom echo",
-      "The far surface [8]",
+      "The far surface [7]",
       "Thickness, and proof that sound crossed the part"
      ],
      [
       "Multiple echoes",
-      "Repeated trips between the surfaces [8]",
+      "Repeated trips between the surfaces [7]",
       "Echo-to-echo thickness; decay rate shows loss"
      ],
      [
       "Tip echo",
-      "The end of a crack; weaker and earlier than the base echo [9]",
+      "The end of a crack, where the sound diffracts [7]",
       "Estimating crack height"
      ],
      [
       "Geometry echo",
-      "Weld root, cap, step, bolt hole or corner [10]",
+      "Weld root, cap, step, bolt hole or corner [8]",
       "Often mistaken for a flaw"
      ],
      [
       "Scatter echoes",
-      "Grains, fibres or pores [11]",
+      "Grains, fibres or pores [9]",
       "Background noise that hides small echoes"
      ]
     ]
@@ -186,10 +186,10 @@
    "id": "e2e",
    "h2": "Echo-to-echo thickness measurement through paint",
    "paragraphs": [
-    "Paint slows sound down. A gauge set for steel times the paint as if it were steel, and the reading is typically too high by more than twice the paint thickness [5]. On a corrosion survey that is an error in the unsafe direction.",
-    "In echo-to-echo mode the gauge times the gap between two successive back-wall echoes. Those repeats bounce inside the metal only, so the coating drops out [5].",
-    "**Worked example.** A 10.0 mm steel wall carries 0.25 mm of paint. Take 5,890 m/s for steel [7] and assume 2,500 m/s for the paint. The metal round trip is 3.40 microseconds and the paint adds 0.20. A single-echo gauge sees 3.60 microseconds and shows about 10.6 mm. The gap between the first and second back-wall echoes is still 3.40 microseconds, which gives 10.0 mm.",
-    "The method has limits. Badly corroded metal may not produce a second echo at all, because the rough surface scatters it. In that case a coating-compensation mode that needs one echo may work better, within its own limits on coating type and smoothness [5]."
+    "Paint slows sound down. A gauge set for steel times the paint as if it were steel, and the reading is typically too high by more than twice the paint thickness [4]. On a corrosion survey that is an error in the unsafe direction.",
+    "In echo-to-echo mode the gauge times the gap between two successive back-wall echoes. Those repeats bounce inside the metal only, so the coating drops out [4].",
+    "**Worked example.** A 10.0 mm steel wall carries 0.25 mm of paint. Take 5,890 m/s for steel [6] and assume 2,500 m/s for the paint. The metal round trip is 3.40 microseconds and the paint adds 0.20. A single-echo gauge sees 3.60 microseconds and shows about 10.6 mm. The gap between the first and second back-wall echoes is still 3.40 microseconds, which gives 10.0 mm.",
+    "The method has limits. Badly corroded metal may not produce a second echo at all, because the rough surface scatters it. In that case a coating-compensation mode that needs one echo may work better, within its own limits on coating type and smoothness [4]."
    ],
    "table": {
     "caption": "Echo-to-echo and single-echo coating compensation (Evident's THRU-COAT)",
@@ -201,28 +201,28 @@
     "rows": [
      [
       "Back-wall echoes needed",
-      "Two or more [5]",
-      "One [5]"
+      "Two or more [4]",
+      "One [4]"
      ],
      [
       "Rough coatings",
-      "Often works [5]",
-      "Needs a relatively smooth coating [5]"
+      "Often works [4]",
+      "Needs a relatively smooth coating [4]"
      ],
      [
       "Coating type",
       "Cancelled from the reading",
-      "Nonmetallic, at least 0.125 mm thick [5]"
+      "Nonmetallic, at least 0.125 mm thick [4]"
      ],
      [
       "Hot surfaces",
-      "To about 500 °C with suitable probes [5]",
-      "To about 50 °C [5]"
+      "To about 500 °C with suitable probes [4]",
+      "To about 50 °C [4]"
      ],
      [
       "Heavy pitting",
-      "May lose the second echo [5]",
-      "May find the minimum wall more accurately [5]"
+      "May lose the second echo [4]",
+      "May find the minimum wall more accurately [4]"
      ]
     ]
    }
@@ -231,22 +231,22 @@
    "id": "decay",
    "h2": "What repeat echoes reveal about bonds and laminations",
    "paragraphs": [
-    "On a sound plate with parallel faces, multiple echoes are evenly spaced and fall away smoothly. The spacing equals the thickness, and the fall comes from material loss, beam spread and a small loss at the probe [8]. Any change in that pattern is useful.",
-    "For plate under about 10 mm, a [lamination](/glossary/lamination) echo can be hard to separate from crowded back-wall echoes. The IAEA manual describes watching the whole decay pattern instead. Over a lamination the echoes bunch together and the pattern collapses [8].",
-    "The same trick works on glued joints. Where the bond is good, energy leaks into the second layer at every bounce and the train of echoes is short. Where there is no bond, the energy stays in the first layer and the train is noticeably longer [8]. Compare against a known good and a known bad sample, not against memory."
+    "On a sound plate with parallel faces, multiple echoes are evenly spaced and fall away smoothly. The spacing equals the thickness, and the fall comes from material loss, beam spread and a small loss at the probe [7]. Any change in that pattern is useful.",
+    "For plate under about 10 mm, a [lamination](/glossary/lamination) echo can be hard to separate from crowded back-wall echoes. The IAEA manual describes watching the whole decay pattern instead. Over a lamination the echoes bunch together and the pattern collapses [7].",
+    "The same trick works on glued joints. Where the bond is good, energy leaks into the second layer at every bounce and the train of echoes is short. Where there is no bond, the energy stays in the first layer and the train is noticeably longer [7]. Compare against a known good and a known bad sample, not against memory."
    ]
   },
   {
    "id": "false",
    "h2": "False, ghost and geometry echoes",
    "paragraphs": [
-    "Not every echo is a flaw. Weld root shape is described in one Polish welding institute paper as the most frequent and most troublesome source of false indications in butt joints. The same paper warns against the opposite error: writing off every echo near full thickness as root shape can hide real lack of penetration or root cracks [10].",
-    "A **ghost or wrap-around echo** appears when the instrument fires again before the last echo has died away. The IAEA manual explains that a 500 mm steel section takes about 160 microseconds for the round trip, so a high pulse rate can cause confusion [8]. Reduce the pulse repetition frequency: a ghost will shift or vanish while a real echo stays put."
+    "Not every echo is a flaw. Weld root shape is described in one Polish welding institute paper as the most frequent and most troublesome source of false indications in butt joints. The same paper warns against the opposite error: writing off every echo near full thickness as root shape can hide real lack of penetration or root cracks [8].",
+    "A **ghost or wrap-around echo** appears when the instrument fires again before the last echo has died away. The IAEA manual explains that a 500 mm steel section takes about 160 microseconds for the round trip, so a high pulse rate can cause confusion [7]. Reduce the pulse repetition frequency: a ghost will shift or vanish while a real echo stays put."
    ],
    "bullets": [
-    "Press a couplant-wet finger on the suspected surface feature. If sound is reaching it, the echo drops [12].",
-    "Look at the part from another side or with another angle [12]. Geometry stays with the drawing; a flaw keeps its own position.",
-    "Be suspicious of an echo that is unusually constant along the whole length [12], but plot its position before dismissing it.",
+    "Press a couplant-wet finger on the suspected surface feature. If sound is reaching it, the echo drops [10].",
+    "Look at the part from another side or with another angle [10]. Geometry stays with the drawing; a flaw keeps its own position.",
+    "Be suspicious of an echo that is unusually constant along the whole length [10], but plot its position before dismissing it.",
     "Wiggle the cable. Electrical noise often changes when nothing on the part has moved."
    ]
   },
@@ -254,16 +254,16 @@
    "id": "detection",
    "h2": "Echo detection: how an instrument decides an echo is there",
    "paragraphs": [
-    "An instrument needs a rule to separate an echo from noise. Most use a gate, which marks part of the time range, and a threshold height inside it [13]. The first signal to cross the threshold is taken as the echo.",
+    "An instrument needs a rule to separate an echo from noise. Most use a gate, which marks part of the time range, and a threshold height inside it [11]. The first signal to cross the threshold is taken as the echo.",
     "That rule can fail in two ways. If gain is too high, grain scatter crosses the line and the reading is too thin. If gain is too low, the true echo stays under the line and the gauge either blanks or jumps to a later echo, which can double the displayed thickness.",
-    "Polarity matters as well. An echo from a boundary with a stiffer, denser backing is inverted compared with one from air, as with copper cladding over steel, and the detection setting may need to change to match [11]. Always look at the waveform before accepting an unexpected number."
+    "Polarity matters as well. An echo from a boundary with a stiffer, denser backing is inverted compared with one from air, as with copper cladding over steel, and the detection setting may need to change to match [9]. Always look at the waveform before accepting an unexpected number."
    ]
   },
   {
    "id": "medical",
    "h2": "Echoes in medical ultrasound",
    "paragraphs": [
-    "In a medical scan, short pulses are sent into the body and echoes are recorded from different depths. Soft tissues have similar impedances, so most boundaries return only a faint echo. OpenStax calculates that a fat-to-muscle boundary reflects about 1.4% of the intensity [14]. The scanner turns the timing and strength of thousands of these echoes into a picture. Ask your clinician about your own results; this page does not give medical advice."
+    "In a medical scan, short pulses are sent into the body and echoes are recorded from different depths. Soft tissues have similar impedances, so most boundaries return only a faint echo. Stanford University lecture slides work out a reflection of about 1.1% where fat meets muscle [12]. The scanner turns the timing and strength of thousands of these echoes into a picture. Ask your clinician about your own results; this page does not give medical advice."
    ]
   },
   {
@@ -282,19 +282,19 @@
   },
   {
    "q": "What is echo in an ultrasonic sensor?",
-   "a": "The returned burst of sound. On an HC-SR04 it is also the output pin, which stays high from transmission until the first reflection arrives [4]."
+   "a": "The returned burst of sound. On an HC-SR04 it is also the output pin, which stays high from transmission until the first reflection arrives [3]."
   },
   {
    "q": "How do you calculate distance from an echo?",
-   "a": "Multiply the speed of sound by the echo time and divide by two [2]. The division is needed because the sound travels out and back."
+   "a": "Multiply the speed of sound by the echo time and divide by two [1]. The division is needed because the sound travels out and back."
   },
   {
    "q": "What is echo-to-echo in ultrasonic thickness testing?",
-   "a": "A mode that times the interval between two successive back-wall echoes. Paint is not included because the repeats happen only in the metal [5]."
+   "a": "A mode that times the interval between two successive back-wall echoes. Paint is not included because the repeats happen only in the metal [4]."
   },
   {
    "q": "What does an echo ahead of the back wall mean?",
-   "a": "Something is reflecting sound before the far surface, which can be a lamination, crack or void [15]. It can also be geometry, so check position before reporting a flaw."
+   "a": "Something is reflecting sound before the far surface, which can be a lamination, crack or void [13]. It can also be geometry, so check position before reporting a flaw."
   },
   {
    "q": "Why is there no echo?",
@@ -307,16 +307,12 @@
  ],
  "references": [
   {
-   "title": "NDE-Ed (Iowa State University): Reflection of sound",
-   "url": "https://www.nde-ed.org/Physics/Sound/reflection.xhtml"
+   "title": "Berg and Courtney, US Air Force Academy: Echo-based measurement of the speed of sound",
+   "url": "https://arxiv.org/pdf/1102.2664"
   },
   {
-   "title": "NDE-Ed (Iowa State University): Normal beam inspection",
-   "url": "https://www.nde-ed.org/NDETechniques/Ultrasonics/MeasurementTech/beaminspection.xhtml"
-  },
-  {
-   "title": "NDE-Ed (Iowa State University): Reflection and transmission coefficients",
-   "url": "https://www.nde-ed.org/Physics/Waves/reflectiontransmission.xhtml"
+   "title": "HyperPhysics (Georgia State University): Reverberation",
+   "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Acoustic/reverb.html"
   },
   {
    "title": "University of Illinois, ECE 110: Ultrasonic sensor tutorial (HC-SR04)",
@@ -339,10 +335,6 @@
    "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/TCS-67web.pdf"
   },
   {
-   "title": "NDE-Ed (Iowa State University): Crack tip diffraction",
-   "url": "https://www.nde-ed.org/NDETechniques/Ultrasonics/MeasurementTech/cracktip.xhtml"
-  },
-  {
    "title": "Biuletyn Instytutu Spawalnictwa 2/2017: Joint geometry indications in conventional ultrasonic tests and phased array tests",
    "url": "https://bulletin.is.gliwice.pl/download/file/fid/466"
   },
@@ -359,8 +351,8 @@
    "url": "https://ims.evidentscientific.com/en/learn/ndt-tutorials/flaw-detection/glossary"
   },
   {
-   "title": "OpenStax College Physics 2e: Ultrasound",
-   "url": "https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound"
+   "title": "Stanford University, Rad225: Acoustic properties of tissue (lecture slides)",
+   "url": "https://web.stanford.edu/class/rad225/subdir/Class3.pdf"
   },
   {
    "title": "Evident: Straight beam tests",

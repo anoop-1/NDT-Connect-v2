@@ -6,7 +6,7 @@
  "title": "Discontinuity: Meaning, Types by Origin, and Discontinuity vs Defect in NDT",
  "metaTitle": "What Is a Discontinuity? Types and vs Defect in NDT",
  "description": "A discontinuity is any break in the normal structure of a part. Inherent, processing and service types, surface vs internal, and when it becomes a defect.",
- "shortDefinition": "A **discontinuity** is any interruption in the normal physical structure or configuration of a part, such as a crack, lap, seam, inclusion or porosity [1]. It is a neutral term: it says the material is interrupted, not that the part is bad. A discontinuity becomes a **defect** only when it fails the requirements of the applicable code or specification [2].",
+ "shortDefinition": "A **discontinuity** is any interruption in the normal physical structure or configuration of a part, such as a crack, lap, seam, inclusion or porosity [1]. It is a neutral term: it says the material is interrupted, not that the part is bad. A discontinuity becomes a **defect** only when it is serious enough to be rejected under the governing standard [6].",
  "keyFacts": [
   {
    "label": "Plain meaning",
@@ -26,7 +26,7 @@
   },
   {
    "label": "Discontinuity vs defect",
-   "value": "Every defect is a discontinuity; many discontinuities are not defects [2][3]"
+   "value": "Every defect is a discontinuity; many discontinuities are not defects [6][3]"
   },
   {
    "label": "Can it be intentional?",
@@ -38,7 +38,7 @@
    "id": "meaning",
    "h2": "What does discontinuity mean?",
    "paragraphs": [
-    "In everyday English a discontinuity is a break in something that would otherwise carry on without interruption. In nondestructive testing the \"something\" is the material. The FAA's aircraft inspection guidance defines the word as an interruption in the normal physical structure or configuration of a part and gives crack, lap, seam, inclusion and porosity as examples [1]. The Iowa State University course adds that in welded work the interruption may be in the base metal, the weld metal or the heat-affected zone [2].",
+    "In everyday English a discontinuity is a break in something that would otherwise carry on without interruption. In nondestructive testing the \"something\" is the material. The FAA's aircraft inspection guidance defines the word as an interruption in the normal physical structure or configuration of a part and gives crack, lap, seam, inclusion and porosity as examples [1]. The API 1104 pipeline welding standard builds on the same word: it calls a discontinuity or irregularity that its test methods can detect an “imperfection” [6].",
     "The plural is discontinuities. The word also has separate uses in mathematics, geology and medicine, which this page does not cover. If you saw it in an inspection report, the material sense is the one intended, and the report is telling you what was found before anyone has judged it."
    ]
   },
@@ -46,7 +46,7 @@
    "id": "vs-defect",
    "h2": "What is the difference between a discontinuity and a defect?",
    "paragraphs": [
-    "The difference is a decision. A discontinuity is found; a defect is judged. The Iowa State University course reserves the word defect for discontinuities that do not meet the codes or specifications controlling the inspection [2]. Magnaflux adds that a discontinuity which makes one part defective may be harmless in another part designed for a different service [3].",
+    "The difference is a decision. A discontinuity is found; a defect is judged. API 1104 reserves the word defect for an imperfection large enough to be rejected under that standard [6]. Magnaflux adds that a discontinuity which makes one part defective may be harmless in another part designed for a different service [3].",
     "The same source gives an everyday illustration. A stain would not affect a connecting rod inside an engine, but on a stainless steel exterior panel the same stain could make the panel unusable [3]. The condition is identical and the requirement is different.",
     "TWI prefers the word **imperfection** for the neutral sense, because an imperfection may not make a component unsuitable for its purpose [5]. In the 1999 edition of API 1104, an imperfection is a discontinuity or irregularity detectable by the standard's methods, and a defect is an imperfection large enough to warrant rejection [6]. Different words, same two-step logic."
    ]
@@ -109,7 +109,7 @@
    "h2": "Weld and casting discontinuities compared",
    "paragraphs": [
     "Welds and castings both involve molten metal, so they share pores and inclusions, but each has types of its own. TWI lists the main fabrication imperfections in welds as lack of fusion, incomplete penetration, cracks, porosity, inclusions, and incorrect weld shape and size [5]. Incorrect shape is easy to forget: excessive reinforcement and [undercut](/glossary/undercut) are discontinuities even though the metal itself may be sound.",
-    "Castings add three that welders rarely discuss. Shrinkage forms because metal contracts as it solidifies without enough feed metal, and may appear as a cavity or as dendritic, filamentary or sponge patterns. A cold shut occurs when two streams of metal meet and fail to unite. A hot tear is a fracture formed during solidification when the mold restrains contraction [8]. Iowa State's course notes that hot tears are usually systematic, so finding one in a production run is a reason to change the casting technique, not just repair the part [8]."
+    "Castings add three that welders rarely discuss. Shrinkage forms because metal contracts as it solidifies without enough feed metal, and may appear as a cavity or as dendritic, filamentary or sponge patterns. A cold shut occurs when two streams of metal meet and fail to unite. A hot tear is a fracture formed during solidification when the mold or core restrains contraction [2]. The US Air Force inspection manual says hot tears are usually systematic, so finding them across a production run can be a reason to change the casting technique, not just repair the part [2]."
    ]
   },
   {
@@ -253,7 +253,7 @@
   },
   {
    "q": "Is every discontinuity a defect?",
-   "a": "No. It is a defect only when it does not meet the governing code or specification [2]."
+   "a": "No. It is a defect only when it is serious enough to be rejected under the governing code or specification [6]."
   },
   {
    "q": "What are surface-breaking discontinuities?",
@@ -278,8 +278,8 @@
    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43.13-1B_w-chg1.pdf"
   },
   {
-   "title": "Iowa State University Center for NDE, Radiograph Interpretation: Welds",
-   "url": "https://www.nde-ed.org/NDETechniques/Radiography/TechCalibrations/RadiographInterp.xhtml"
+   "title": "US Air Force T.O. 33B-1-1 / TM 1-1500-335-23, Nondestructive Inspection Methods: Interpretation of radiographs",
+   "url": "https://content.ndtsupply.com/media/Radiography-USAF-Tech-Manual%20Part%20C.pdf"
   },
   {
    "title": "Magnaflux, Magnetic Particle Defect Encyclopedia",
@@ -300,10 +300,6 @@
   {
    "title": "49 CFR 192.241, Inspection and test of welds",
    "url": "https://www.law.cornell.edu/cfr/text/49/192.241"
-  },
-  {
-   "title": "Iowa State University Center for NDE, Radiograph Interpretation: Castings",
-   "url": "https://www.nde-ed.org/NDETechniques/Radiography/TechCalibrations/RadiographInterp_Castings.xhtml"
   }
  ],
  "related": [
