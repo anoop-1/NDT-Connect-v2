@@ -116,7 +116,7 @@
    "id": "tanks",
    "h2": "Terminal tanks and breakout tanks",
    "paragraphs": [
-    "Tanks that serve as breakout tanks on regulated liquid lines must be inspected at least once each calendar year, never more than 15 months apart, and steel atmospheric and low-pressure tanks are inspected for physical integrity under API Std 653 [13]. Out-of-service inspections add full shell and floor thickness surveys.",
+    "Steel atmospheric and low-pressure breakout tanks on regulated liquid lines are inspected for physical integrity under API Std 653, and breakout tanks outside that inspection must be looked at in every calendar year, never more than 15 months apart [13]. Out-of-service inspections add full shell and floor thickness surveys.",
     "The storage tank model reads shell data with a Location column for height (h1, h2 and so on) and reading columns S1, S2 and onward around the shell. Decide whether each h row is a course or a fixed elevation, mark the S1 datum on the tank, and enter the nominal per course. Save the spreadsheet as CSV before upload; .xlsx files are not accepted.",
     "Floor plate maps from scanning are usually reported separately. Keep the twin to the shell unless a custom GLB model with a defined floor grid is available, and attach the floor map to the signed report."
    ]

@@ -156,7 +156,7 @@
    "h2": "Tankage, breakout tanks and the barge dock",
    "paragraphs": [
     "The refinery's tank farm and LPG storage [3] generate shell surveys by height and position. The storage tank model reads a Location column (h1, h2 and so on) and reading columns S1 to Sn. Fix S1 to a marked datum, decide whether each h row is a course or a height band, and enter the nominal for each course. Spheres do not match the cylindrical tank model, so use a custom GLB for them.",
-    "Tanks inside the plant fence sit in the refinery's own integrity program [7]. Breakout tanks on regulated liquid pipelines in the corridor have a federal requirement: inspection each calendar year with no more than 15 months between inspections, and API Std 653 for the integrity of steel atmospheric and low-pressure tanks [9].",
+    "Tanks inside the plant fence sit in the refinery's own integrity program [7]. Breakout tanks on regulated liquid pipelines in the corridor have a federal requirement: API Std 653 for the integrity of steel atmospheric and low-pressure tanks, and an inspection each calendar year, with no more than 15 months between, for in-service tanks not inspected to an API standard [9].",
     "Dock piping at the barge loading dock [3] sees atmospheric corrosion and occasional impact. A pipeline twin with readings in order from the shore valve to the loading arm makes it easy to see whether loss is worst at supports or at the river end."
    ]
   },

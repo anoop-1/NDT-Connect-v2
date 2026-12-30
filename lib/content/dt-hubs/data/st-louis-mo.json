@@ -10,7 +10,7 @@
  "title": "Digital Twin Refinery, Power Plant and Terminal Reporting in St. Louis, Missouri",
  "metaTitle": "Digital Twin Refinery & Boiler Reports in St. Louis, MO",
  "description": "Digital twin thickness reporting for Wood River refinery piping, Ameren boilers and condensers, and St. Louis terminal tanks. Load UT CSVs, see wall loss in 3D.",
- "quickAnswer": "St. Louis thickness twins draw on two big asset groups across the river from each other. On the Illinois side, the Wood River plant carries an EIA rating of 345,000 barrels per calendar day [2], covered by OSHA process safety management [7]. On the Missouri side, Ameren's Labadie and Sioux coal plants and the Callaway nuclear plant run large steam cycles [3]. Terminal breakout tanks are inspected yearly to API Std 653 [12]. Digital Twin Reporting by Atlantis NDT lets contractors load UT readings as CSV and see wall loss on 3D tank, exchanger, pipeline, boiler and condenser models, free with an Atlantis account.",
+ "quickAnswer": "St. Louis thickness twins draw on two big asset groups across the river from each other. On the Illinois side, the Wood River plant carries an EIA rating of 345,000 barrels per calendar day [2], covered by OSHA process safety management [7]. On the Missouri side, Ameren's Labadie and Sioux coal plants and the Callaway nuclear plant run large steam cycles [3]. Steel breakout tanks at pipeline terminals are inspected to API Std 653 [12]. Digital Twin Reporting by Atlantis NDT lets contractors load UT readings as CSV and see wall loss on 3D tank, exchanger, pipeline, boiler and condenser models, free with an Atlantis account.",
  "keyFacts": [
   {
    "label": "Refining",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Tanks",
-   "value": "Breakout tanks inspected yearly, max 15 months; API Std 653 [12]"
+   "value": "Steel breakout tanks: API Std 653; other breakout tanks: yearly, max 15 months [12]"
   },
   {
    "label": "Tool",
@@ -124,7 +124,7 @@
    "id": "tanks",
    "h2": "Refinery and terminal tanks",
    "paragraphs": [
-    "A refinery of Wood River's size depends on tank farms at both ends of its supply lines, and pipelines carrying crude and products pass through the region. Where a tank is an in-service breakout tank on a regulated line, it must be inspected at least once each calendar year at intervals not over 15 months, with API Std 653 governing steel atmospheric and low-pressure tanks [12]. Hazardous liquid lines in high consequence areas are also reassessed on a cycle that normally does not exceed five years [10].",
+    "A refinery of Wood River's size depends on tank farms at both ends of its supply lines, and pipelines carrying crude and products pass through the region. Where a steel atmospheric or low-pressure tank is an in-service breakout tank on a regulated line, API Std 653 governs its integrity inspection; a breakout tank not inspected under an API standard must be inspected each calendar year at intervals not over 15 months [12]. Hazardous liquid lines in high consequence areas are also reassessed on a cycle that normally does not exceed five years [10].",
     "The storage tank model reads shell readings as a Location column for height (h1, h2 and so on) with reading columns S1, S2 and onward around the shell. Decide whether each h row is a course or a fixed elevation, tie S1 to a marked datum, and enter the nominal per course. Save field sheets as CSV, because direct .xlsx upload is not supported.",
     "Floor maps from out-of-service inspections are usually reported separately. Keep the twin to the shell unless a custom GLB model with a floor grid is available.",
     "River terminals add their own pattern. Tanks close to the Mississippi see wide swings in temperature and humidity, and dock and transfer piping is exposed to splash and wet insulation. Record the surface temperature at the time of reading and whether insulation was removed, so later surveys are compared on the same basis."

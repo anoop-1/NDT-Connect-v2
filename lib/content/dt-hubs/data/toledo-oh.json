@@ -160,7 +160,7 @@
    "id": "tanks",
    "h2": "Refinery and terminal tanks",
    "paragraphs": [
-    "For breakout tanks on regulated liquid lines, 49 CFR 195.432 sets a check every calendar year, never more than 15 months apart, and points steel atmospheric and low-pressure tanks to API Std 653 while ruling out its risk-based internal interval in section 6.4.3 [6]. Tanks inside the refinery fence are handled by the plant's mechanical integrity program instead [8]. Terminals elsewhere in the city may keep storage of their own under different rules, so confirm which regime applies before the survey.",
+    "For breakout tanks on regulated liquid lines, 49 CFR 195.432 points steel atmospheric and low-pressure tanks to API Std 653 while ruling out its risk-based internal interval in section 6.4.3, and sets a check every calendar year, never more than 15 months apart, for tanks outside the API programs [6]. Tanks inside the refinery fence are handled by the plant's mechanical integrity program instead [8]. Terminals elsewhere in the city may keep storage of their own under different rules, so confirm which regime applies before the survey.",
     "Shell readings go into the tank model as a grid: rows labeled h1, h2 and upward in a Location column, readings across in columns S1, S2 and beyond. Agree whether each h is a course or a height band and mark a zero bearing on the shell so S1 is in the same place every time. Enter the nominal thickness for each course. The upload accepts CSV only, so export the workbook to CSV on the way out of Excel. Tank inspectors working toward certification can use [API 653 exam preparation](https://atlantisndt.com/api-653-training)."
    ]
   },

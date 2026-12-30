@@ -26,7 +26,7 @@
   },
   {
    "label": "Tanks",
-   "value": "Breakout tanks inspected yearly, max 15 months; API Std 653 [8]"
+   "value": "Steel breakout tanks: API Std 653; other breakout tanks: yearly, max 15 months [8]"
   },
   {
    "label": "Climate",
@@ -156,7 +156,7 @@
    "id": "tanks",
    "h2": "Terminal and refinery tanks",
    "paragraphs": [
-    "Federal liquid pipeline rules call for a yearly integrity check of every in-service steel breakout tank, with a ceiling of 15 months between checks, and point to API Std 653 for atmospheric and low-pressure tanks [8]. Refinery tanks inside the plant fence fall under the site's mechanical integrity program instead [7]. Either way, the data is shell thickness by height and bearing, plus floor data when a tank is out of service.",
+    "Federal liquid pipeline rules send steel atmospheric and low-pressure breakout tanks to API Std 653 for their integrity inspection, and set a yearly check, with a ceiling of 15 months, for in-service breakout tanks left outside that program [8]. Refinery tanks inside the plant fence fall under the site's mechanical integrity program instead [7]. Either way, the data is shell thickness by height and bearing, plus floor data when a tank is out of service.",
     "The storage tank model reads shell data as a Location column (h1, h2 and so on) with reading columns S1, S2 and onward. Decide whether h means a shell course or a fixed height band, fix the S bearings to a marked datum, and enter the nominal thickness for each course you report. Save the Excel sheet as CSV before upload; direct .xlsx upload is not supported."
    ]
   },
