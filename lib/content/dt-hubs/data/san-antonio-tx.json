@@ -10,7 +10,7 @@
  "title": "Digital Twin Pipeline, Power Plant and Refinery Reporting in San Antonio, Texas",
  "metaTitle": "Digital Twin Pipeline & Plant Reports in San Antonio, TX",
  "description": "Digital twin thickness reporting for Eagle Ford pipelines, San Antonio power plant boilers and condensers, refinery piping and tanks. Upload UT CSVs, see 3D.",
- "quickAnswer": "San Antonio's fixed equipment for thickness twins sits in three groups: Eagle Ford pipelines and terminals south and east of the city [4][5], CPS Energy's Calaveras power plants [7], and a small refinery that EIA lists at 20,000 barrels per calendar day [13]. Breakout tanks on regulated lines are checked yearly to API Std 653 [10], and Texas boilers carry certificate inspections every 12 to 36 months [12]. Digital Twin Reporting by Atlantis NDT lets local contractors load UT surveys as CSV and see wall loss color-coded on 3D models, free with an Atlantis account.",
+ "quickAnswer": "San Antonio's fixed equipment for thickness twins sits in three groups: Eagle Ford pipelines and terminals south and east of the city [4][5], CPS Energy's Calaveras power plants [7], and a small refinery that EIA lists at 20,000 barrels per calendar day [13]. Steel breakout tanks on regulated lines are inspected to API Std 653 [10], and Texas boilers carry certificate inspections every 12 to 36 months [12]. Digital Twin Reporting by Atlantis NDT lets local contractors load UT surveys as CSV and see wall loss color-coded on 3D models, free with an Atlantis account.",
  "keyFacts": [
   {
    "label": "Shale",
@@ -111,7 +111,7 @@
    "id": "tanks",
    "h2": "Breakout and terminal tanks",
    "paragraphs": [
-    "Pipelines moving Eagle Ford crude toward the coast need tankage at stations and terminals. Where a tank is an in-service breakout tank, the operator must inspect it at least once each calendar year, never more than 15 months apart, and atmospheric and low-pressure steel tanks are inspected for physical integrity under API Std 653 [10]. Those yearly checks sit alongside the fuller out-of-service inspections where shell and floor thickness are measured in detail.",
+    "Pipelines moving Eagle Ford crude toward the coast need tankage at stations and terminals. Where a tank is an in-service breakout tank, atmospheric and low-pressure steel tanks are inspected for physical integrity under API Std 653, and a tank outside that program must be inspected at least once each calendar year, never more than 15 months apart [10]. Those in-service checks sit alongside the fuller out-of-service inspections where shell and floor thickness are measured in detail.",
     "On the storage tank model, shell readings use a Location column for height (h1, h2 and so on) and reading columns S1, S2 and onward around the tank. Choose whether each h is a course or a fixed elevation, mark the S1 datum on the tank, and enter the nominal per course. Save the field sheet as CSV before upload, because .xlsx files are not accepted.",
     "Inspectors working toward tank certification can prepare with [API 653 exam preparation](https://atlantisndt.com/api-653-training)."
    ]

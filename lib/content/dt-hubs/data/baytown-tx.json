@@ -172,7 +172,7 @@
    "id": "tanks",
    "h2": "Tank shells in the Baytown tank farms",
    "paragraphs": [
-    "Tanks inside a covered process fall under the plant's mechanical integrity program [8]. Where a tank serves as a breakout tank on a regulated liquid pipeline, the federal rule asks for an inspection at least once each calendar year at intervals not over 15 months, and points to API Std 653 for steel atmospheric and low-pressure tanks [7].",
+    "Tanks inside a covered process fall under the plant's mechanical integrity program [8]. Where a tank serves as a breakout tank on a regulated liquid pipeline, the federal rule points to API Std 653 for steel atmospheric and low-pressure tanks, and asks for an inspection each calendar year, not over 15 months apart, for breakout tanks not inspected to an API standard [7].",
     "The storage tank model reads shell readings with a Location column (h1, h2 and so on) and reading columns S1, S2 and onward. Decide before mobilizing whether each h row is a shell course or a fixed elevation, and tie S1 to a marked datum such as the manway. Excel sheets need to be saved as CSV first, because direct .xlsx upload is not supported."
    ]
   },

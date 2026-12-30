@@ -108,7 +108,7 @@
    "id": "terminals",
    "h2": "Crude export terminals and breakout tanks",
    "paragraphs": [
-    "Crude storage around the inner harbor and Ingleside runs to large floating-roof tanks. Tanks that act as breakout tanks in a hazardous liquid pipeline system fall under 49 CFR 195.432: inspect each calendar year at intervals not exceeding 15 months, and check physical integrity to API Std 653 without the standard's risk-based internal interval option [7]. Process tanks inside refineries follow the owner's program under API 653 and OSHA's process safety rules instead.",
+    "Crude storage around the inner harbor and Ingleside runs to large floating-roof tanks. Tanks that act as breakout tanks in a hazardous liquid pipeline system fall under 49 CFR 195.432: physical integrity of steel atmospheric and low-pressure tanks to API Std 653 without the standard's risk-based internal interval option, and a calendar-year inspection, 15 months apart at most, for tanks not inspected that way [7]. Process tanks inside refineries follow the owner's program under API 653 and OSHA's process safety rules instead.",
     "For a tank shell twin, the CSV uses a Location column for height positions (h1, h2 and so on) and columns S1, S2 and onward for stations around the circumference. On a large crude tank, readings per course at fixed stations give a clear picture of where the shell thins. Tie S1 to the main shell manway or a marked seam so stations land in the same place every time.",
     "Dock lines and terminal transfer lines go into the pipeline model. With 90 pipelines on port property [1], consistent naming matters: use the owner's line number in each twin's name so the record can be found again."
    ]
@@ -200,7 +200,7 @@
   },
   {
    "q": "Which rule covers breakout tanks?",
-   "a": "49 CFR 195.432 requires annual inspections at intervals not exceeding 15 months and integrity checks to API Std 653, without its risk-based internal interval option [7]."
+   "a": "For steel atmospheric and low-pressure tanks, 49 CFR 195.432 requires integrity inspection to API Std 653, without its risk-based internal interval option. Breakout tanks not inspected under an API standard need a check every calendar year, at intervals not exceeding 15 months [7]."
   },
   {
    "q": "Does the twin set inspection intervals?",

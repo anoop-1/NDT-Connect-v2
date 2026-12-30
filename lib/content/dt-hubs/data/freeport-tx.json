@@ -117,7 +117,7 @@
    "id": "storage",
    "h2": "Crude storage, breakout tanks and pipelines",
    "paragraphs": [
-    "Crude moves through the Freeport area by pipeline and ship. Tanks that act as breakout tanks in a hazardous liquid pipeline system fall under 49 CFR 195.432, which calls for an inspection each calendar year at intervals not exceeding 15 months and integrity checks to API Std 653, without that standard's risk-based internal interval option [9].",
+    "Crude moves through the Freeport area by pipeline and ship. Tanks that act as breakout tanks in a hazardous liquid pipeline system fall under 49 CFR 195.432, which calls for integrity inspection of steel atmospheric and low-pressure tanks to API Std 653, without that standard's risk-based internal interval option, and a calendar-year check at intervals not exceeding 15 months for tanks not covered by it [9].",
     "For an above-ground tank, the CSV uses a Location column for heights (h1, h2 and so on) and reading columns S1, S2 and onward for stations around the shell. Fix S1 to a permanent feature, such as the main manway, so the next survey lands on the same points. Pipeline runs between tanks, docks and plants load into the pipeline model with readings in the same order every time.",
     "The SPR stores crude in underground caverns, so the surface piping and site equipment are where thickness data applies, not the caverns themselves [5]."
    ]

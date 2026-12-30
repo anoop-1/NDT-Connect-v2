@@ -10,7 +10,7 @@
  "title": "Digital Twin Refinery, Tank and Plant Utility Reporting in Wichita, Kansas",
  "metaTitle": "Digital Twin Refinery & Tank Reports in Wichita, KS",
  "description": "Digital twin thickness reporting for El Dorado refinery piping, Kansas pipeline tanks and Wichita plant boilers. Upload UT CSVs and see wall loss in 3D.",
- "quickAnswer": "Wichita's aircraft work is crack inspection on parts, not thickness trending, so its thickness twins center on other assets. The largest sits roughly 30 miles to the northeast at El Dorado, where HF Sinclair runs a refinery [5] which EIA lists at 162,000 barrels per calendar day [11] and which falls under OSHA process safety management [10]. Pipeline breakout tanks across Kansas are inspected yearly to API Std 653 [9], and factory utilities add boilers and condensers. Digital Twin Reporting by Atlantis NDT lets contractors load UT readings as CSV and see wall loss on 3D models, free with an Atlantis account.",
+ "quickAnswer": "Wichita's aircraft work is crack inspection on parts, not thickness trending, so its thickness twins center on other assets. The largest sits roughly 30 miles to the northeast at El Dorado, where HF Sinclair runs a refinery [5] which EIA lists at 162,000 barrels per calendar day [11] and which falls under OSHA process safety management [10]. Steel pipeline breakout tanks across Kansas are inspected to API Std 653 [9], and factory utilities add boilers and condensers. Digital Twin Reporting by Atlantis NDT lets contractors load UT readings as CSV and see wall loss on 3D models, free with an Atlantis account.",
  "keyFacts": [
   {
    "label": "Refining",
@@ -26,7 +26,7 @@
   },
   {
    "label": "Tanks",
-   "value": "Breakout tanks inspected yearly, max 15 months; API Std 653 [9]"
+   "value": "Steel breakout tanks: API Std 653; other breakout tanks: yearly, max 15 months [9]"
   },
   {
    "label": "Aviation base",
@@ -132,7 +132,7 @@
    "id": "tanks",
    "h2": "Refinery and pipeline tanks across Kansas",
    "paragraphs": [
-    "Crude and product pipelines cross Kansas, and tanks at their stations and terminals are often breakout tanks. Federal rules require each in-service breakout tank to be inspected at least once each calendar year at intervals not over 15 months, and point to API Std 653 for steel atmospheric and low-pressure tanks [9]. Refinery tanks inside a covered process are handled in the plant's mechanical integrity program instead [10].",
+    "Crude and product pipelines cross Kansas, and tanks at their stations and terminals are often breakout tanks. Federal rules point to API Std 653 for steel atmospheric and low-pressure breakout tanks, and require in-service breakout tanks that are not inspected under an API standard to be inspected at least once each calendar year at intervals not over 15 months [9]. Refinery tanks inside a covered process are handled in the plant's mechanical integrity program instead [10].",
     "On the storage tank model, shell readings use a Location column (h1, h2 and so on) and reading columns S1, S2 and onward. Choose whether each h row is a shell course or a fixed elevation, tie S1 to a marked datum, and enter the nominal per course. Save field sheets as CSV, since .xlsx files cannot be uploaded directly.",
     "Out-of-service inspections add floor plate data, usually from scanning and follow-up UT. Keep the twin to the shell unless a custom GLB model with a defined floor grid has been built; otherwise attach the floor map to the signed report. Record which tanks were measured in service and which empty, since access to the lower courses differs.",
     "Technicians preparing to move into tank inspector roles can use [API 653 exam preparation](https://atlantisndt.com/api-653-training)."
