@@ -40,7 +40,7 @@ const nextConfig = {
               "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://api.mapbox.com",
               "font-src 'self' https://fonts.gstatic.com data:",
               "img-src 'self' data: blob: https: https://placehold.co https://images.unsplash.com https://api.mapbox.com https://*.tile.openstreetmap.org",
-              "connect-src 'self' https://*.google-analytics.com https://www.googletagmanager.com https://api.mapbox.com https://*.pusher.com wss://*.pusher.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.g.doubleclick.net",
+              "connect-src 'self' https://*.google-analytics.com https://www.googletagmanager.com https://api.mapbox.com https://*.pusher.com wss://*.pusher.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.g.doubleclick.net https://*.lambda-url.us-east-2.on.aws",
               "frame-src 'self' https://www.google.com https://www.youtube.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com",
               "object-src 'none'",
               "base-uri 'self'",
