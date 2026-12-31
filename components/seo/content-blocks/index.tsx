@@ -39,7 +39,7 @@ export function LocalMarketOverview({
       <CardHeader>
         <CardTitle className="flex items-center gap-2 text-lg">
           <MapPin className="h-5 w-5 text-primary" />
-          Local market overview — {cityName}
+          What drives the cost in {cityName}
         </CardTitle>
       </CardHeader>
       <CardContent>
@@ -73,7 +73,7 @@ export function RegionalCodeContext({
       <CardHeader>
         <CardTitle className="flex items-center gap-2 text-lg">
           <Scale className="h-5 w-5 text-primary" />
-          Regional code context — {methodCode} in {cityName}
+          Codes and acceptance — {methodCode}
         </CardTitle>
       </CardHeader>
       <CardContent>
@@ -164,7 +164,7 @@ export function TopLocalProviders({
       <CardHeader>
         <CardTitle className="flex items-center gap-2 text-lg">
           <ShieldCheck className="h-5 w-5 text-primary" />
-          Top local providers — {methodCode} in {cityName}
+          Checking a {methodCode} provider for {cityName}
         </CardTitle>
       </CardHeader>
       <CardContent>
@@ -217,7 +217,7 @@ export function MethodInThisCity({
       <CardHeader>
         <CardTitle className="flex items-center gap-2 text-lg">
           <Wrench className="h-5 w-5 text-primary" />
-          {methodCode} in {cityName} — local applications
+          How to ask for a {methodCode} quote in {cityName}
         </CardTitle>
       </CardHeader>
       <CardContent>
@@ -247,38 +247,12 @@ export function LocalCertificationPath({
       <CardHeader>
         <CardTitle className="flex items-center gap-2 text-lg">
           <Award className="h-5 w-5 text-primary" />
-          Local certification path — {cityName}
+          Technician certification
         </CardTitle>
       </CardHeader>
       <CardContent>
         <p className="text-sm text-slate-700 leading-relaxed mb-3">{data.paragraph}</p>
-        <ul className="mt-3 space-y-2 text-sm">
-          {data.asntChapter && (
-            <li className="flex items-start gap-2 text-slate-700">
-              <CheckCircle className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
-              <span>
-                <span className="font-semibold">ASNT chapter: </span>
-                {data.asntChapter}
-              </span>
-            </li>
-          )}
-          {data.awsSection && (
-            <li className="flex items-start gap-2 text-slate-700">
-              <CheckCircle className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
-              <span>
-                <span className="font-semibold">AWS section: </span>
-                {data.awsSection}
-              </span>
-            </li>
-          )}
-          <li className="flex items-start gap-2 text-slate-700">
-            <CheckCircle className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
-            <span>
-              <span className="font-semibold">API exam centre: </span>
-              {data.apiExamCenter ? 'hosted locally' : 'access via nearest regional centre'}
-            </span>
-          </li>
-        </ul>
+        
       </CardContent>
     </Card>
   );

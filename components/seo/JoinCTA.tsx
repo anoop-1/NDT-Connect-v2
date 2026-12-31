@@ -70,14 +70,14 @@ export function JoinCTA({ context }: JoinCTAProps) {
             I need an inspection
           </span>
           <span className="text-xs text-slate-600 leading-snug">
-            Post your job free and get quotes from vetted NDT providers — most respond within 24 hours.
+            Post your job free and ask NDT providers for quotes.
           </span>
           <ArrowRight className="h-4 w-4 text-primary group-hover:translate-x-0.5 transition-transform" aria-hidden="true" />
         </Link>
       </div>
 
       <p className="mt-5 text-xs text-center text-slate-500">
-        Free to join · No credit card · Provider profiles verified against ASNT &amp; API rosters ·{' '}
+        Free to join · No credit card ·{' '}
         <Link href="/find-providers" className="underline hover:text-primary">Browse providers</Link>
       </p>
     </section>

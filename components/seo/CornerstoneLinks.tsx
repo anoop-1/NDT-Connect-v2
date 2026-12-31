@@ -132,7 +132,7 @@ export function CornerstoneLinks({ methodAbbr, topicHints = [], count = 5 }: Cor
         Continue Reading — In-Depth Guides
       </h2>
       <p className="text-sm text-slate-600 mb-5">
-        Authored by ASNT Level III inspectors. Real procedures, real numbers, real codes.
+        Method pages and guides for further reading.
       </p>
       <ul className="grid gap-3 sm:grid-cols-2">
         {picks.map((p) => (

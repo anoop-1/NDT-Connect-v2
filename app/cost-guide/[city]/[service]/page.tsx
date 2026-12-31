@@ -11,7 +11,6 @@ import { nearestCities, buildAlternates } from '@/lib/seo-helpers';
 import { DollarSign, AlertCircle, ArrowRight } from 'lucide-react';
 import { BreadcrumbListSchema } from '@/components/seo/SchemaMarkup';
 import { CornerstoneLinks } from '@/components/seo/CornerstoneLinks';
-import { CityDataAnchors } from '@/components/seo/CityDataAnchors';
 import { shouldIndexCity, robotsFor } from '@/lib/seo/indexability';
 import JoinCTA from '@/components/seo/JoinCTA';
 import { CityMethodContentBlocks } from '@/components/seo/CityMethodContent';
@@ -323,9 +322,6 @@ export default function CostGuidePage({ params }: Props) {
             {method.name} ({method.abbreviation}) costs {formatRate(rate)} in the US, according to two public 2026
             price guides. {scopeNote} Travel, overtime, waiting time and reporting are charged on top.
           </p>
-          <blockquote className="border-l-4 border-primary/50 pl-4 italic text-slate-700 mb-6">
-            {city.localPainQuote}
-          </blockquote>
 
           {/* Pricing table */}
           <div className="grid sm:grid-cols-3 gap-4 pt-6 border-t border-primary/10">
@@ -411,12 +407,6 @@ export default function CostGuidePage({ params }: Props) {
                     {formatRate(regional ?? rate)}
                   </p>
                 </div>
-                <div>
-                  <p className="text-xs font-semibold text-muted-foreground uppercase mb-1">
-                    Code authority
-                  </p>
-                  <p className="text-sm text-slate-700">{city.codeAuthorities[0]}</p>
-                </div>
               </CardContent>
             </Card>
 
@@ -424,8 +414,7 @@ export default function CostGuidePage({ params }: Props) {
               <CardContent className="pt-6">
                 <h3 className="font-semibold text-primary mb-3">Get a quote</h3>
                 <p className="text-sm text-muted-foreground mb-4">
-                  Post a {method.abbreviation} scope and receive parallel quotes from certified{' '}
-                  {city.name} providers.
+                  Post a {method.abbreviation} scope and ask providers for written quotes for your {city.name} job.
                 </p>
                 <Link
                   href={`/request-inspection?city=${params.city}&service=${params.service}`}
@@ -502,7 +491,6 @@ export default function CostGuidePage({ params }: Props) {
           </div>
         )}
 
-        <CityDataAnchors citySlug={params.city} methodAbbr={method.abbreviation} />
         <CornerstoneLinks methodAbbr={method.abbreviation} />
         <JoinCTA context={`Get ${method.abbreviation} inspection quotes in ${city.name}, or list your services — free on NDT Connect.`} />
 
