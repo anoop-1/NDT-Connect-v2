@@ -6,7 +6,7 @@ import { shouldIndexCity } from '@/lib/seo/indexability';
 export const dynamic = 'force-static';
 const BASE = 'https://ndt-connect.com';
 // Date the published-rates content last changed (lib/content/published-rates.ts). Update with the rates.
-const LASTMOD = '2026-12-30';
+const LASTMOD = '2026-12-31';
 const METHODS = ['ultrasonic-testing', 'radiographic-testing', 'magnetic-particle-testing', 'penetrant-testing', 'visual-testing', 'phased-array-ut'];
 export function GET() {
   const paths = [
