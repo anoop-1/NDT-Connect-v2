@@ -7,6 +7,7 @@ const BASE = 'https://ndt-connect.com';
 export function GET() {
   const urls = [
     { loc: `${BASE}/tools`, lastmod: '2026-12-02' },
+    { loc: `${BASE}/ndt-jobs`, lastmod: '2026-12-31' },
     ...LEAD_TOOLS.map((t) => ({ loc: `${BASE}/tools/${t.slug}`, lastmod: t.updated })),
     ...ARTICLES.map((a) => ({ loc: `${BASE}/blog/${a.slug}`, lastmod: a.updated })),
     ...PAGE_HUBS.map((p) => ({ loc: `${BASE}${p.path}`, lastmod: p.updated })),

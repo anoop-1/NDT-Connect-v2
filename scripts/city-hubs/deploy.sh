@@ -20,7 +20,7 @@ if ls lib/content/dt-hubs/data/*.json >/dev/null 2>&1; then CITY_DIR=lib/content
 rsync -a --delete "$R/lib/" $B/lib/; rsync -a --delete "$R/components/" $B/components/; rsync -a "$R/data/" $B/data/
 mkdir -p "$B/app/learn" && rsync -a --delete "$R/app/learn/[slug]" "$B/app/learn/"
 mkdir -p "$B/app/api/datasets" && rsync -a --delete "$R/app/api/datasets/cost-index" "$B/app/api/datasets/"
-for d in erp free-erp buyers-guide ndt-leaders ndt-locations cost-guide; do rsync -a --delete "$R/app/$d/" $B/app/$d/; done
+for d in erp free-erp buyers-guide ndt-leaders ndt-locations cost-guide ndt-jobs; do rsync -a --delete "$R/app/$d/" $B/app/$d/; done
 rsync -a --delete "$R/app/api/erp/" $B/app/api/erp/
 rm -rf $B/app/ndt-services && cp -r "$R/sidecar-routes/ndt-services" $B/app/ndt-services
 rm -rf $B/app/training && cp -r "$R/sidecar-routes/training" $B/app/training
@@ -48,6 +48,7 @@ px="""    proxy_pass http://127.0.0.1:3002;
 print("# Side-car lead tools hub + new tools + Anoop Rayavarapu articles + guides sitemap. Regenerated on each deploy.")
 print("location = /tools {\n"+px+"\n}")
 print("location = /sitemap-guides.xml {\n"+px+"\n}")
+print("location = /ndt-jobs {\n"+px+"\n}")
 # Corrected cost pages. Opt-in (COST_GUIDE=1) because they replace main-app pages: needs the owner's approval.
 if os.environ.get('COST_GUIDE') == '1':
     root=os.path.expanduser('~/erpbuild/.next/server/app/cost-guide')
@@ -75,7 +76,7 @@ ssh -i $KEY $VPS "set -e; PREV=\$(readlink -f /var/www/ndt-erp); R=/var/www/ndt-
   [ '${COST_GUIDE:-}' != 1 ] || grep -q sitemap-cost /var/www/ndt-static/robots.txt || printf '\nSitemap: https://ndt-connect.com/sitemap-cost.xml\n' >> /var/www/ndt-static/robots.txt
   nginx -t -q && ln -sfn \$R /var/www/ndt-erp && systemctl restart ndt-erp && sleep 6 && systemctl is-active ndt-erp && systemctl reload nginx && echo live: \$R prev: \$PREV"
 fail=0; for s in $(echo $SLUGS | tr '|' ' '); do c=$(curl -s -o /dev/null -w '%{http_code}' https://ndt-connect.com/ndt-services/$s); [ "$c" = 200 ] || { echo "FAIL $s $c"; fail=1; }; done
-for u in /ndt-locations /ndt-services/houston-tx /free-erp /erp; do printf "%-28s %s\n" $u $(curl -s -o /dev/null -w '%{http_code}' https://ndt-connect.com$u); done
+for u in /ndt-locations /ndt-services/houston-tx /free-erp /erp /ndt-jobs; do printf "%-28s %s\n" $u $(curl -s -o /dev/null -w '%{http_code}' https://ndt-connect.com$u); done
 for s in $(echo $TSLUGS | tr '|' ' '); do [ "$s" = none-yet ] && continue; c=$(curl -s -o /dev/null -w '%{http_code}' https://ndt-connect.com/training/$s); [ "$c" = 200 ] || { echo "FAIL training/$s $c"; fail=1; }; done
 for s in $(echo $CSLUGS | tr '|' ' '); do [ "$s" = none-yet ] && continue; c=$(curl -s -o /dev/null -w '%{http_code}' https://ndt-connect.com/compare/$s); [ "$c" = 200 ] || { echo "FAIL compare/$s $c"; fail=1; }; done
 for u in /tools /sitemap-guides.xml $(python3 -c "import json;m=json.load(open('$R/lib/content/sidecar-manifest.json'));print(' '.join(['/tools/'+t for t in m['tools']]+['/blog/'+b for b in m['blog']]+['/glossary/'+g for g in m.get('glossary',[])]+m.get('pages',[])+(['/digital-twin-reporting','/digital-twin-reporting/sample-tank-shell-thickness.csv'] if m.get('dt') else [])+['/digital-twin-reporting/'+d for d in m.get('dt',[]) if d!='digital-twin-reporting']))"); do c=$(curl -s -o /dev/null -w '%{http_code}' https://ndt-connect.com$u); h=$(curl -s https://ndt-connect.com$u | grep -c erp-assets || true); [ "$c" = 200 ] || { echo "FAIL $u $c"; fail=1; }; case $u in /sitemap-guides.xml|*.csv) h=1;; esac; [ "$h" -gt 0 ] || { echo "NOT SIDECAR $u"; fail=1; }; done
