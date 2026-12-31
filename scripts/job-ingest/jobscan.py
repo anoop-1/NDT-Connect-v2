@@ -26,7 +26,15 @@ def http_get(url: str, delay: float) -> str:
     time.sleep(delay)
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read(3_000_000).decode(r.headers.get_content_charset() or "utf-8", "replace")
+        return decode(r.read(3_000_000), r.headers.get_content_charset())
+
+
+def decode(raw: bytes, charset: str | None) -> str:
+    """NDT.org declares no charset and mixes in Windows-1252 bytes, so fall back to that."""
+    try:
+        return raw.decode(charset or "utf-8")
+    except (UnicodeDecodeError, LookupError):
+        return raw.decode("cp1252", "replace")
 
 
 def load_keywords(path: Path) -> list[tuple[str, re.Pattern]]:
@@ -78,9 +86,11 @@ def ndt_org_detail(page: str) -> dict[str, str]:
 
     def field(label: str) -> str:
         m = re.search(label + r"\s*:\s*\n?\s*([^\n]{1,100})", text, re.I)
-        return m.group(1).strip() if m else ""
+        value = m.group(1).strip() if m else ""
+        return "" if value.endswith(":") else value  # blank field: the next label is not its value
 
-    title = re.search(r"(?is)<h1[^>]*>(.*?)</h1>", page)
+    # Only a real posting has a headline; the board's own menu link does not.
+    title = re.search(r"""(?is)<span[^>]*itemprop=["']headline["'][^>]*>(.*?)</span>""", page)
     state = re.sub(r"^[A-Z]{2} ", "", field("State"))
     return {"title": clean(title.group(1)) if title else "", "company": field("Company"),
             "location": state, "country": field("Country"), "posted": field("Posted").split(" ")[0]}
@@ -114,14 +124,14 @@ def scan_ndt_org(cfg: dict, keywords, known: dict, delay: float) -> list[dict]:
         except OSError as e:
             print(f"ndt_org {oid}: {e}", file=sys.stderr)
             continue
-        title = d.pop("title") or anchor
-        if len(title) < 6 and len(anchor) > len(title):
-            title = anchor
+        title = d.pop("title")  # the list page's link text is cut off, so only the headline is used
         if not title:
             continue
         # NDT.org is an NDT-only board, so every posting is kept; keywords only tag it.
         jobs.append({"id": job_id, "source": "ndt_org", "url": url, "title": title[:200],
                      **{k: v[:120] for k, v in d.items()}, "keywords": matches(title, keywords)})
+    if not jobs:
+        raise RuntimeError("no posting could be read (layout changed?)")
     return jobs
 
 
